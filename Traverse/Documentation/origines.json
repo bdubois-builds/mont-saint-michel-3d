@@ -1,0 +1,410 @@
+{
+  "granit": {
+    "source": "https://polyhaven.com/a/castle_wall_varriation",
+    "nom": "Castle Wall Variation",
+    "licence": "CC0 1.0",
+    "auteurs": [
+      "Rob Tuytel"
+    ],
+    "fichiers_originals": [
+      [
+        "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/castle_wall_varriation/castle_wall_varriation_arm_1k.jpg",
+        "0dd8e0a5e22baaa4ee31c83583e3724c"
+      ],
+      [
+        "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/castle_wall_varriation/castle_wall_varriation_nor_gl_2k.jpg",
+        "2cd29f8ff4ec186842b7219dc0495039"
+      ],
+      [
+        "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/castle_wall_varriation/castle_wall_varriation_diff_4k.jpg",
+        "1b5fee78d5c52552f074f9ac6a1219d1"
+      ]
+    ],
+    "fichiers_adaptes": {
+      "granit_rugosite.jpg": {
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "sha256": "7931c9b1b9868cbfc4aa7bbc35357d263ff8113645c7628812459438aaf073cd"
+      },
+      "granit_normal.jpg": {
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "sha256": "f15ac22d46e581691111f2ba451140923ebca861a5f9ce30031b2df986c38f5e"
+      },
+      "granit_couleur.jpg": {
+        "dimensions": [
+          4096,
+          4096
+        ],
+        "sha256": "d33793028d8d6d92afb51c3cb690c636bd8910c35f083951987aa5fa9fe79b13"
+      }
+    }
+  },
+  "granit2": {
+    "source": "https://polyhaven.com/a/rock_wall_04",
+    "nom": "Rock Wall 04",
+    "licence": "CC0 1.0",
+    "auteurs": [
+      "Dario Barresi",
+      "Charlotte Baglioni"
+    ],
+    "fichiers_originals": [
+      [
+        "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rock_wall_04/rock_wall_04_arm_1k.jpg",
+        "ad5f569d73685e0d6ef08e4c86d20a60"
+      ],
+      [
+        "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_wall_04/rock_wall_04_nor_gl_2k.jpg",
+        "5559f0489f9113641a33643775aadf99"
+      ],
+      [
+        "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/rock_wall_04/rock_wall_04_diff_4k.jpg",
+        "db1d8360143ba40504896d3fcd6159b0"
+      ]
+    ],
+    "fichiers_adaptes": {
+      "granit2_rugosite.jpg": {
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "sha256": "5cb8ad0b7d11b9177d7fb2249a05cac355027e67c1f3f19e2f5d44b2aafda542"
+      },
+      "granit2_normal.jpg": {
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "sha256": "49419b5c15976d6a333b59700dd605e07dd8d574c2dfdb58733c6ee69e1c7a86"
+      },
+      "granit2_couleur.jpg": {
+        "dimensions": [
+          4096,
+          4096
+        ],
+        "sha256": "6d8501e38a38994f59b751b7215d2aafa21c0a78fc3121a4e6d9789d85318f4c"
+      }
+    }
+  },
+  "paves": {
+    "source": "https://polyhaven.com/a/cobblestone_pavement",
+    "nom": "Cobblestone Pavement",
+    "licence": "CC0 1.0",
+    "auteurs": [
+      "Charlotte Baglioni"
+    ],
+    "fichiers_originals": [
+      [
+        "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cobblestone_pavement/cobblestone_pavement_arm_1k.jpg",
+        "3339342e14a182f451dc624642a99e5d"
+      ],
+      [
+        "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/cobblestone_pavement/cobblestone_pavement_nor_gl_2k.jpg",
+        "f42cf901d5d00d9c14b309b32266f0f2"
+      ],
+      [
+        "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/cobblestone_pavement/cobblestone_pavement_diff_4k.jpg",
+        "de6e3b0b2e96630b84ffeaac5092eb27"
+      ]
+    ],
+    "fichiers_adaptes": {
+      "paves_rugosite.jpg": {
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "sha256": "41dfb441fd744d11daa1e8b78485c750edfbfa433887e59342ec2c4274a6c78c"
+      },
+      "paves_normal.jpg": {
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "sha256": "7a4893be47d9d61e6723e9acd7c174eed8ab1d3e3acf8f7b05517ba9e26c528d"
+      },
+      "paves_couleur.jpg": {
+        "dimensions": [
+          4096,
+          4096
+        ],
+        "sha256": "a159ee76672154c90450e89499e4e6756ca83f53dc43879783866f8e7a485e3b"
+      }
+    }
+  },
+  "ardoise": {
+    "source": "https://polyhaven.com/a/roof_slates_03",
+    "nom": "Roof Slates 03",
+    "licence": "CC0 1.0",
+    "auteurs": [
+      "Rob Tuytel"
+    ],
+    "fichiers_originals": [
+      [
+        "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/roof_slates_03/roof_slates_03_arm_1k.jpg",
+        "3a24a4e9ac51277bcd7423f46c5bb689"
+      ],
+      [
+        "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/roof_slates_03/roof_slates_03_nor_gl_2k.jpg",
+        "3d52d34312b0e44096ce0db7ad9ee3d2"
+      ],
+      [
+        "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/roof_slates_03/roof_slates_03_diff_4k.jpg",
+        "0f5ea24a29da5bc4e9dbfa2bd78c96c9"
+      ]
+    ],
+    "fichiers_adaptes": {
+      "ardoise_rugosite.jpg": {
+        "dimensions": [
+          1024,
+          921
+        ],
+        "sha256": "6e1190606b15af7e5d880513361d47e123241f2de4c11ad8f32481f0f9af6f3c"
+      },
+      "ardoise_normal.jpg": {
+        "dimensions": [
+          2048,
+          1842
+        ],
+        "sha256": "5b63e49816f9767927eb09cfaae6e09454813754d503d2c398a98e55167a33ff"
+      },
+      "ardoise_couleur.jpg": {
+        "dimensions": [
+          4096,
+          3684
+        ],
+        "sha256": "8a66b4022473e977f9a2134ca7e900bed2b2a7a0d540166bf1aa5ca36d66acf6"
+      }
+    }
+  },
+  "bois": {
+    "source": "https://polyhaven.com/a/dark_wood",
+    "nom": "Dark Wood",
+    "licence": "CC0 1.0",
+    "auteurs": [
+      "Dario Barresi",
+      "Dimitrios Savva",
+      "Rico Cilliers"
+    ],
+    "fichiers_originals": [
+      [
+        "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/dark_wood/dark_wood_arm_1k.jpg",
+        "5fcd59b788282269a279fef1d8fb3300"
+      ],
+      [
+        "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/dark_wood/dark_wood_nor_gl_2k.jpg",
+        "0b47748d5559eb91c1fe19b9394ef95f"
+      ],
+      [
+        "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/dark_wood/dark_wood_diff_2k.jpg",
+        "f6e205a05ff7f1b45c675795b18ea0f5"
+      ]
+    ],
+    "fichiers_adaptes": {
+      "bois_rugosite.jpg": {
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "sha256": "ef49033355eae99ff7be0f23fa04b0cfbf526514129c2a72975dc9027e89245c"
+      },
+      "bois_normal.jpg": {
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "sha256": "2a75902b8f9904fdb9ab53bc1686beff2f23204551d92b755fcc5885a1891297"
+      },
+      "bois_couleur.jpg": {
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "sha256": "00571b4116a016a16510ed3b1f13ce3ec92e6a25d7797ae6eaf85a72fff0a75b"
+      }
+    }
+  },
+  "herbe": {
+    "source": "https://polyhaven.com/a/grass_ground",
+    "nom": "Grass Ground",
+    "licence": "CC0 1.0",
+    "auteurs": [
+      "Charlotte Baglioni"
+    ],
+    "fichiers_originals": [
+      [
+        "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grass_ground/grass_ground_arm_1k.jpg",
+        "e0499d084eaddc110671ebfee26bd941"
+      ],
+      [
+        "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/grass_ground/grass_ground_nor_gl_2k.jpg",
+        "c8b2dd95f09868c4aacb91f62c673344"
+      ],
+      [
+        "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/grass_ground/grass_ground_diff_2k.jpg",
+        "fd97f2402677e6686b2d9159fc3a4256"
+      ]
+    ],
+    "fichiers_adaptes": {
+      "herbe_rugosite.jpg": {
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "sha256": "eb5c5bb8bb92a5ca7b78ef053bb6d482766ef6df437f697170729df4d775e5d3"
+      },
+      "herbe_normal.jpg": {
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "sha256": "25a9589c6c74e38a353242c6b49946f9a4e27165c475fcc4dbb3f354bbe963f6"
+      },
+      "herbe_couleur.jpg": {
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "sha256": "86f181e192cc2b6b327eec984ff7300aeec2662043a0a8c8837d003554e7719d"
+      }
+    }
+  },
+  "roche": {
+    "source": "https://polyhaven.com/a/marble_cliff_05",
+    "nom": "Marble Cliff 05",
+    "licence": "CC0 1.0",
+    "auteurs": [
+      "Amal Kumar"
+    ],
+    "fichiers_originals": [
+      [
+        "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/marble_cliff_05/marble_cliff_05_arm_1k.jpg",
+        "95ec8db2fe7f2a7babb78b2b94716e49"
+      ],
+      [
+        "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/marble_cliff_05/marble_cliff_05_nor_gl_2k.jpg",
+        "dd8b59e670fab6f0b7f578fa8814d09c"
+      ],
+      [
+        "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/marble_cliff_05/marble_cliff_05_diff_4k.jpg",
+        "1179955cd22bbab03830d3bbfc1576cb"
+      ]
+    ],
+    "fichiers_adaptes": {
+      "roche_rugosite.jpg": {
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "sha256": "efbc3ec5f004a5e94b3df6ad944daf683bdac8e3ab3e1bef98e5dfe400ecd9ec"
+      },
+      "roche_normal.jpg": {
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "sha256": "6fa73aba66f36f8ad24e5f479d6209412f5673d0c09bb0c08a7e88b9f1441d84"
+      },
+      "roche_couleur.jpg": {
+        "dimensions": [
+          4096,
+          4096
+        ],
+        "sha256": "c5cddcf35b38894cf80b34098a20068cb99a2ac5e4a2e97caf09589653e7d06c"
+      }
+    }
+  },
+  "enduit": {
+    "source": "https://polyhaven.com/a/white_plaster_02",
+    "nom": "White Plaster 02",
+    "licence": "CC0 1.0",
+    "auteurs": [
+      "Rob Tuytel"
+    ],
+    "fichiers_originals": [
+      [
+        "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_plaster_02/white_plaster_02_arm_1k.jpg",
+        "4a5a080e2421fac4fa602680bef4c8b1"
+      ],
+      [
+        "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/white_plaster_02/white_plaster_02_nor_gl_2k.jpg",
+        "a9fa643c4a200686ad89598b545b2adc"
+      ],
+      [
+        "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/white_plaster_02/white_plaster_02_diff_2k.jpg",
+        "35f9c96c16aa0d934da7884b232f6d07"
+      ]
+    ],
+    "fichiers_adaptes": {
+      "enduit_rugosite.jpg": {
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "sha256": "3c4e6e6f088f7aba1c87939cebc6b1fab3a4aaed29ed71245ad409d32643cc96"
+      },
+      "enduit_normal.jpg": {
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "sha256": "7c6323491f2fd3ee5651f6d7daca368045b6c149cbebc16463113abc0ed182c5"
+      },
+      "enduit_couleur.jpg": {
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "sha256": "65358ebf68ba5afccee40a356bdfcdc901f2aa96c80b052bdeee5a3f7fb977a5"
+      }
+    }
+  },
+  "taille": {
+    "source": "https://polyhaven.com/a/stone_wall_03",
+    "nom": "Stone Wall 03",
+    "licence": "CC0 1.0",
+    "auteurs": [
+      "eye-candy.xyz"
+    ],
+    "fichiers_originals": [
+      [
+        "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/stone_wall_03/stone_wall_03_arm_1k.jpg",
+        "8e68ce8c302c76b1aa744c349460e5fa"
+      ],
+      [
+        "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/stone_wall_03/stone_wall_03_nor_gl_2k.jpg",
+        "5890c707545ea31658e56c512d98bd16"
+      ],
+      [
+        "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/stone_wall_03/stone_wall_03_diff_2k.jpg",
+        "fae0ef9ba98456fabc1c78e4a781a173"
+      ]
+    ],
+    "fichiers_adaptes": {
+      "taille_rugosite.jpg": {
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "sha256": "643ec34d3d4bb50bfc9c7689c200a64edd2d95ec91a994444785d80ae5dda91c"
+      },
+      "taille_normal.jpg": {
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "sha256": "9474f8eaa87264054422520df712a26cd9326579ac4b06972187732799370b81"
+      },
+      "taille_couleur.jpg": {
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "sha256": "8a4c3c6998f873b36cb58987e179446edfda6a02cf5040e6545f8d5737d6930a"
+      }
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "film": "Vol sacré — ambiances",
+  "rushes": 15,
+  "plans": 7,
+  "cadence": 24,
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "raccords_s": [
+    14,
+    20,
+    29,
+    37,
+    44,
+    53
+  ],
+  "audio": {
+    "source": "Passages-du-vol.wav",
+    "source_sha256": "e27f6996fa88770e3c26c20c396dc706d6693cb611332823e1d6c759890c9ad8",
+    "gain_dB": 8.9,
+    "LUFS_I": -21.01,
+    "dBTP": -2.13,
+    "echantillons_stereo": 2880000,
+    "WAV_sha256": "5c72586c78b2c85008fb6935c9313483d005eb093da83c672b09e206e6ef353c",
+    "PCM_identique_source_WAV_ProRes_sha256": "7e3319d267e81cde7748cb281de28e26d921cd2cf24142444392e5cb24b5baee",
+    "AAC_identique_encodage_du_WAV_sha256": "7372536a1ffbc3d3de432dfabd5190eaed24607bd790e6713772f84e982ac9ec"
+  },
+  "exports": {
+    "Vol-sacre-ambiances-Master.mov": {
+      "sha256": "4ef08de91993da5bb960eb35e52711423e61eb8f93867e09dfdf09d434b9a191",
+      "octets": 1259720767,
+      "images_decodees": 1440,
+      "profil": "HQ",
+      "couleur": "Rec.709",
+      "codec_audio": "pcm_s24le",
+      "duree_s": 60,
+      "images_comparees_aux_lots": 75,
+      "ecart_moyen_RVB_max_sur_255": 0.069
+    },
+    "Vol-sacre-ambiances.mp4": {
+      "sha256": "0175df9f2c2a90466d05e0418ea379240809d92c395e9a66587a88aa91792d38",
+      "octets": 138598196,
+      "images_decodees": 1440,
+      "profil": "High",
+      "couleur": "Rec.709",
+      "codec_audio": "aac",
+      "duree_s": 60,
+      "images_comparees_aux_lots": 75,
+      "ecart_moyen_RVB_max_sur_255": 0.4551
+    }
+  }
+}

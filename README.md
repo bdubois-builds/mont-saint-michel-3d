@@ -1,2 +1,42 @@
-# mont-saint-michel-3d
-Maquette Blender indépendante du Mont-Saint-Michel, sources de reconstruction et atelier de cinéma architectural
+# Le Mont-Saint-Michel en 3D
+
+Depuis la baie jusqu’à la crypte des Gros Piliers, cette reconstruction indépendante propose une visite à taille humaine dans Blender et un atelier de cinéma réutilisable. Le modèle associe un scan extérieur de Drones-Center, le relief de l’IGN, la voirie d’OpenStreetMap et des décors modélisés pour les plans au sol.
+
+[Site de téléchargement](https://bdubois-builds.github.io/mont-saint-michel-3d/) · [Atelier de montage, plan par plan](https://bdubois-builds.github.io/mont-saint-michel-3d/atelier.html) · [Tous les fichiers de la version 1.0](https://github.com/bdubois-builds/mont-saint-michel-3d/releases/tag/v1.0.0) · [Guide pour Claude et prompt de réalisation](CLAUDE.md) · [Crédits et licences](Credits.md)
+
+## Ouvrir ou remonter le projet
+
+| Objectif | Téléchargement |
+|---|---|
+| Explorer et modifier l’architecture | [Maquette Blender](https://github.com/bdubois-builds/mont-saint-michel-3d/releases/download/v1.0.0/Maquette-Blender.zip). Extraire l’archive et ouvrir `Traverse/Traverse.blend` dans Blender 4.5 LTS. Le dossier `scripts` reste à côté de la scène pour la visite guidée. |
+| Reprendre l’expérience sous Unreal | [Projet Unreal](https://github.com/bdubois-builds/mont-saint-michel-3d/releases/download/v1.0.0/Projet-Unreal.zip), centré sur le parvis et l’abbatiale. Ouvrir `Projet-Unreal/TraverseUE/TraverseUE.uproject` avec un éditeur compatible. Les essais du projet ont utilisé Unreal Engine 5.8.4. |
+| Modifier les trajectoires ou filmer sous un autre angle | [Bibliothèque des 13 caméras éditables](https://github.com/bdubois-builds/mont-saint-michel-3d/releases/download/v1.0.0/Cameras-des-deux-films.blend), avec les focales et les marqueurs. Associer les caméras à la maquette architecturale. |
+| Raconter une autre histoire avec les images déjà rendues | 33 rushes de montage muets, en ProRes 422 10 bits. Les deux timelines modifiables [Sous le chœur](Films/Montage/Sous-le-choeur.otio) et [Vol sacré — ambiances](Films/Montage/Vol-sacre-ambiances.otio) sont au format OpenTimelineIO. Les feuilles FFconcat et les 33 manifestes accompagnent les plans. [Repères des 13 plans](CLAUDE.md) |
+| Étalonner les images | 33 archives TAR contenant les 3 456 images OpenEXR linéaires, en demi-précision. Les fichiers sont regroupés par plan et plage d’images. |
+| Comparer la maquette aux lieux photographiés | [14 photos de référence et leurs notices](https://github.com/bdubois-builds/mont-saint-michel-3d/releases/download/v1.0.0/Photos-de-reference.zip). Les auteurs et licences sont indiqués image par image. |
+| Retrouver les mesures et les sources | [Sources géographiques](https://github.com/bdubois-builds/mont-saint-michel-3d/releases/download/v1.0.0/Sources-geographiques.zip) et [base géographique dérivée](https://github.com/bdubois-builds/mont-saint-michel-3d/releases/download/v1.0.0/Cartographie.zip). [Système de coordonnées et limites des relevés](Traverse/Sources.md) |
+
+Pour un montage, un clone du code et les groupes `rushes` et `son` suffisent, soit 2,26 Go de médias. L’ensemble des 80 fichiers de la version représente 16,49 Go avant extraction. Les archives de la maquette et d’Unreal servent à modifier les décors ou les caméras. Les commandes suivantes s’exécutent à la racine du clone avec Python 3.9 ou ultérieur.
+
+```sh
+python3 recuperer.py --lister
+python3 recuperer.py --groupe rushes son --destination .
+```
+
+Le script vérifie la taille et l’empreinte SHA-256 de chaque fichier. Utiliser `--tout` pour récupérer tous les groupes. Les chemins, les tailles en octets et les empreintes figurent dans le [catalogue](catalogue.json). Un téléchargement du code seul depuis GitHub contient les scripts et la documentation. Les fichiers volumineux se trouvent dans les pièces jointes de la version.
+
+## Les deux films
+
+**Sous le chœur**, 1 min 24 s. La caméra suit la progression d’un visiteur, de la baie au parvis puis du sanctuaire à la crypte. Le son réunit le vent, le ressac, les pas sur le granit, la cloche et les réverbérations des salles. [MP4](https://github.com/bdubois-builds/mont-saint-michel-3d/releases/download/v1.0.0/Sous-le-choeur.mp4) · [Master ProRes 422 HQ](https://github.com/bdubois-builds/mont-saint-michel-3d/releases/download/v1.0.0/Sous-le-choeur-Master.mov)
+
+**Vol sacré — ambiances**, 1 min. Une orbite autour du Mont précède la plongée dans le bourg et le passage à travers deux intérieurs. Le dernier mouvement s’élève vers les voûtes de l’abbatiale. Cette édition publique est sonorisée avec les bruitages originaux du projet. [MP4](https://github.com/bdubois-builds/mont-saint-michel-3d/releases/download/v1.0.0/Vol-sacre-ambiances.mp4) · [Master ProRes 422 HQ](https://github.com/bdubois-builds/mont-saint-michel-3d/releases/download/v1.0.0/Vol-sacre-ambiances-Master.mov)
+
+Les films sont en 1920 × 1080, à 24 images par seconde. Les enchaînements de plans, la marée et la lumière sont mis en scène. L’auberge, le fournil et certaines circulations intérieures sont des interprétations. [Détails de la production](Films/Atelier/Reprendre-les-films.md)
+
+## Reprendre la méthode
+
+Le [skill filmer-un-patrimoine-3d](.claude/skills/filmer-un-patrimoine-3d/SKILL.md) décrit le passage des relevés à la modélisation, la navigation à hauteur humaine, le calcul distribué, les vérifications son et image, puis la sauvegarde. Il peut être découvert par Claude Code dans ce clone. Pour Codex, copier son dossier dans le répertoire personnel des skills. Le [brief de Claude](CLAUDE.md) contient un prompt pour un nouveau montage et un autre pour un projet similaire sur un autre lieu.
+
+## Réutiliser et distribuer
+
+Le code original est sous GPL-3.0-or-later. Les apports artistiques originaux et la documentation sont sous CC BY 4.0, dans la mesure des droits détenus. La cartographie dérivée d’OpenStreetMap est disponible sous ODbL. La photogrammétrie, les données IGN et les matières de Poly Haven conservent leurs licences respectives. Les téléchargements de cette édition sont gratuits. [Texte de la GPL](LICENSE) · [Attributions et conditions par composant](Credits.md)

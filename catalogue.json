@@ -1,0 +1,565 @@
+{
+  "version": "v1.0.0",
+  "fichiers": [
+    {
+      "nom": "Maquette-Blender.zip",
+      "groupe": "blender",
+      "chemin": "Archives/Maquette-Blender.zip",
+      "octets": 1319131375,
+      "sha256": "009ca1f2bd311f1d5fb6217690b3be0edeab4de699c63b1027610cfa37705750"
+    },
+    {
+      "nom": "Cameras-des-deux-films.blend",
+      "groupe": "cameras",
+      "chemin": "Films/Atelier/Cameras-des-deux-films.blend",
+      "octets": 555826,
+      "sha256": "f99d379c9ec5a4d3c4df3b7dc5296c4b4a36ae7d41e3cd8df5218bfc7e8562d3"
+    },
+    {
+      "nom": "drone-01-0001-0120.tar",
+      "groupe": "exr",
+      "chemin": "Films/Atelier/EXR/drone-01-0001-0120.tar",
+      "octets": 308326400,
+      "sha256": "7b660f363658297f9f0538fbcf24072b68ccfc81c617ef4e5b2517e9f3b5d225"
+    },
+    {
+      "nom": "drone-01-0121-0240.tar",
+      "groupe": "exr",
+      "chemin": "Films/Atelier/EXR/drone-01-0121-0240.tar",
+      "octets": 264898560,
+      "sha256": "fdecd8af7d22733e076c4006a576e9e686a54f500dbc3a6b6d28a428c9c54f5b"
+    },
+    {
+      "nom": "drone-01-0241-0336.tar",
+      "groupe": "exr",
+      "chemin": "Films/Atelier/EXR/drone-01-0241-0336.tar",
+      "octets": 210503680,
+      "sha256": "561214d776d35157f1f373f0f8f2e8939099c91840bbabe90f1618d411518acd"
+    },
+    {
+      "nom": "drone-02-0001-0120.tar",
+      "groupe": "exr",
+      "chemin": "Films/Atelier/EXR/drone-02-0001-0120.tar",
+      "octets": 321658880,
+      "sha256": "7d0146f45bab7eb0c0e2e8842fea316da1ff66b78eee13b4ae385210ccb8e82a"
+    },
+    {
+      "nom": "drone-02-0121-0144.tar",
+      "groupe": "exr",
+      "chemin": "Films/Atelier/EXR/drone-02-0121-0144.tar",
+      "octets": 74997760,
+      "sha256": "763cb40afdc5aae69d80f1191f5c180eb500193a901043d94a871bea3c63fcac"
+    },
+    {
+      "nom": "drone-03-0001-0120.tar",
+      "groupe": "exr",
+      "chemin": "Films/Atelier/EXR/drone-03-0001-0120.tar",
+      "octets": 241182720,
+      "sha256": "5c6354565deae816946345b1e4c41b6a6d075cd1963eda85931a11ba0d893c2d"
+    },
+    {
+      "nom": "drone-03-0121-0216.tar",
+      "groupe": "exr",
+      "chemin": "Films/Atelier/EXR/drone-03-0121-0216.tar",
+      "octets": 203591680,
+      "sha256": "f67d2a7fdd8161c1237e3273807ace0dc8ea4f417f9c19583186b447404618c9"
+    },
+    {
+      "nom": "drone-04-0001-0120.tar",
+      "groupe": "exr",
+      "chemin": "Films/Atelier/EXR/drone-04-0001-0120.tar",
+      "octets": 256696320,
+      "sha256": "30aada3f5330af89651dca5ff86cca03ddfc1b5a068b7436bd05536b2e868581"
+    },
+    {
+      "nom": "drone-04-0121-0192.tar",
+      "groupe": "exr",
+      "chemin": "Films/Atelier/EXR/drone-04-0121-0192.tar",
+      "octets": 172482560,
+      "sha256": "6b69a0dce4a21d63cbfaef5ea0473be68571cbdc2651de734469421427fdab85"
+    },
+    {
+      "nom": "drone-05-0001-0120.tar",
+      "groupe": "exr",
+      "chemin": "Films/Atelier/EXR/drone-05-0001-0120.tar",
+      "octets": 244715520,
+      "sha256": "7916f6f72905cd9aad8e9c520941d477e74e9ad522e081646ac91d9667720185"
+    },
+    {
+      "nom": "drone-05-0121-0168.tar",
+      "groupe": "exr",
+      "chemin": "Films/Atelier/EXR/drone-05-0121-0168.tar",
+      "octets": 85442560,
+      "sha256": "b179e7945b9219adef5469c84a2b8107b4a696107eb6959032f366c651c6b275"
+    },
+    {
+      "nom": "drone-06-0001-0120.tar",
+      "groupe": "exr",
+      "chemin": "Films/Atelier/EXR/drone-06-0001-0120.tar",
+      "octets": 347412480,
+      "sha256": "50a78fa88a6bc484809913cf63803477b7fa1597ce3bfd1039a86ed85e37483d"
+    },
+    {
+      "nom": "drone-06-0121-0216.tar",
+      "groupe": "exr",
+      "chemin": "Films/Atelier/EXR/drone-06-0121-0216.tar",
+      "octets": 250634240,
+      "sha256": "f0072ddd9273d55ebf1eeb95ebdb191b7ea538c5f1dc44ad14f57826978cab08"
+    },
+    {
+      "nom": "drone-07-0001-0120.tar",
+      "groupe": "exr",
+      "chemin": "Films/Atelier/EXR/drone-07-0001-0120.tar",
+      "octets": 387870720,
+      "sha256": "0af466f2f389ed8d90db910d2ec9bb61c9092ce5c5ac6f48a75da19b37dfac4d"
+    },
+    {
+      "nom": "drone-07-0121-0168.tar",
+      "groupe": "exr",
+      "chemin": "Films/Atelier/EXR/drone-07-0121-0168.tar",
+      "octets": 165857280,
+      "sha256": "fa04e866005b2fe94c0542384118f035fb522525a0763176732d6122a0924966"
+    },
+    {
+      "nom": "lent-01-0001-0120.tar",
+      "groupe": "exr",
+      "chemin": "Films/Atelier/EXR/lent-01-0001-0120.tar",
+      "octets": 252241920,
+      "sha256": "345974d2eba10473895c99601ae65e3f917aa33ed1cf1a57ee9c1ab1ee628bc5"
+    },
+    {
+      "nom": "lent-01-0121-0240.tar",
+      "groupe": "exr",
+      "chemin": "Films/Atelier/EXR/lent-01-0121-0240.tar",
+      "octets": 254617600,
+      "sha256": "93a9a59fb2088d2d63f4d3d658ee9741415ae61612ace338b39ca3e62fd977b0"
+    },
+    {
+      "nom": "lent-02-0001-0120.tar",
+      "groupe": "exr",
+      "chemin": "Films/Atelier/EXR/lent-02-0001-0120.tar",
+      "octets": 277678080,
+      "sha256": "af8d73be0bf6ffd34adf0bccf6c2b48dbd82730dfc5df64557ebd90b45101144"
+    },
+    {
+      "nom": "lent-02-0121-0240.tar",
+      "groupe": "exr",
+      "chemin": "Films/Atelier/EXR/lent-02-0121-0240.tar",
+      "octets": 249026560,
+      "sha256": "1dc721443843a0cd2d36b85f9c5ac8752c333db2b430e07f1783702439f999e4"
+    },
+    {
+      "nom": "lent-02-0241-0312.tar",
+      "groupe": "exr",
+      "chemin": "Films/Atelier/EXR/lent-02-0241-0312.tar",
+      "octets": 145920000,
+      "sha256": "c5f434e3596502b33a39ec0dd2d9bde59fa031b66141c5431f20e61475a9a863"
+    },
+    {
+      "nom": "lent-03-0001-0120.tar",
+      "groupe": "exr",
+      "chemin": "Films/Atelier/EXR/lent-03-0001-0120.tar",
+      "octets": 244142080,
+      "sha256": "bc5508b105e443ae7c4011bf5357da9bc8d8489d9d71bc6414fc9243b23801fd"
+    },
+    {
+      "nom": "lent-03-0121-0240.tar",
+      "groupe": "exr",
+      "chemin": "Films/Atelier/EXR/lent-03-0121-0240.tar",
+      "octets": 257587200,
+      "sha256": "17a329324895733e9ef6b39a4feb230a7541fa09fe481c5a3d56bbd8ad705a83"
+    },
+    {
+      "nom": "lent-03-0241-0312.tar",
+      "groupe": "exr",
+      "chemin": "Films/Atelier/EXR/lent-03-0241-0312.tar",
+      "octets": 162938880,
+      "sha256": "20a3988c001ae06311fb8066450208ef79356dc9162a5fa4bc1e01a66184e996"
+    },
+    {
+      "nom": "lent-04-0001-0120.tar",
+      "groupe": "exr",
+      "chemin": "Films/Atelier/EXR/lent-04-0001-0120.tar",
+      "octets": 407971840,
+      "sha256": "e701bc51b8d0dac0eb3d2cbdf83ac7cf05d91dd32fd934e67a1beb162545f553"
+    },
+    {
+      "nom": "lent-04-0121-0240.tar",
+      "groupe": "exr",
+      "chemin": "Films/Atelier/EXR/lent-04-0121-0240.tar",
+      "octets": 303646720,
+      "sha256": "4135a16914723c03c2d15888ecc9d6e8f602a0e2b65c4385a5f9dd00313b0aef"
+    },
+    {
+      "nom": "lent-04-0241-0336.tar",
+      "groupe": "exr",
+      "chemin": "Films/Atelier/EXR/lent-04-0241-0336.tar",
+      "octets": 266209280,
+      "sha256": "439dfc93d8d8f4bec23d024c29fca8058a3fb954b44fdcf8e58c8980394fb743"
+    },
+    {
+      "nom": "lent-05-0001-0120.tar",
+      "groupe": "exr",
+      "chemin": "Films/Atelier/EXR/lent-05-0001-0120.tar",
+      "octets": 393594880,
+      "sha256": "537aa5b416cfb4c6e175c523a2b349020098c76039b31343395573b575f857d7"
+    },
+    {
+      "nom": "lent-05-0121-0240.tar",
+      "groupe": "exr",
+      "chemin": "Films/Atelier/EXR/lent-05-0121-0240.tar",
+      "octets": 384286720,
+      "sha256": "8ced0c29fa56bbf0563ee419494024d630de8c75f1014f86ad0303d94baf78c4"
+    },
+    {
+      "nom": "lent-05-0241-0360.tar",
+      "groupe": "exr",
+      "chemin": "Films/Atelier/EXR/lent-05-0241-0360.tar",
+      "octets": 412928000,
+      "sha256": "ebcb15fcb1b317a37611d022bfb29a2c2ca13da0c6485f7b94f8a89482e00a2b"
+    },
+    {
+      "nom": "lent-06-0001-0120.tar",
+      "groupe": "exr",
+      "chemin": "Films/Atelier/EXR/lent-06-0001-0120.tar",
+      "octets": 290447360,
+      "sha256": "0033562793394a3c72dbc69640ea53ad8623a7fa50fd8d9773a47472fbd866d3"
+    },
+    {
+      "nom": "lent-06-0121-0240.tar",
+      "groupe": "exr",
+      "chemin": "Films/Atelier/EXR/lent-06-0121-0240.tar",
+      "octets": 294666240,
+      "sha256": "b575c5110c64f8ff9c18f09e32f4e0003489c72a8d68cf1ba4a2e22fc3cf9ddc"
+    },
+    {
+      "nom": "lent-06-0241-0360.tar",
+      "groupe": "exr",
+      "chemin": "Films/Atelier/EXR/lent-06-0241-0360.tar",
+      "octets": 302254080,
+      "sha256": "678b3900a0cfacb48ab705e2dd31ab3b5d48e945db77f02943daea341f04aba5"
+    },
+    {
+      "nom": "lent-06-0361-0456.tar",
+      "groupe": "exr",
+      "chemin": "Films/Atelier/EXR/lent-06-0361-0456.tar",
+      "octets": 243097600,
+      "sha256": "966da6b46cc9b363bc319da717a51871d5c9a57c00ccf7a11faaf86c71fa4555"
+    },
+    {
+      "nom": "Sous-le-choeur.mp4",
+      "groupe": "films",
+      "chemin": "Films/Sous-le-choeur.mp4",
+      "octets": 170545538,
+      "sha256": "1c9fafbff7ccca117490c17d2ca8cf4b7b9f23dae463551d55e2bbd9a1053320"
+    },
+    {
+      "nom": "Vol-sacre-ambiances.mp4",
+      "groupe": "films",
+      "chemin": "Films/Vol-sacre-ambiances.mp4",
+      "octets": 138598196,
+      "sha256": "0175df9f2c2a90466d05e0418ea379240809d92c395e9a66587a88aa91792d38"
+    },
+    {
+      "nom": "Cartographie.zip",
+      "groupe": "geodesie",
+      "chemin": "Films/Atelier/Cartographie.zip",
+      "octets": 7670484,
+      "sha256": "827b6d4e8134ee3008737f2267ac7449f721580cf2e55049d21549b797c98839"
+    },
+    {
+      "nom": "Sources-geographiques.zip",
+      "groupe": "geodesie",
+      "chemin": "Archives/Sources-geographiques.zip",
+      "octets": 322847034,
+      "sha256": "750225760aca589173af866d4d1644a62d5fd78152aad58e6f196f358213c6b0"
+    },
+    {
+      "nom": "Sous-le-choeur-Master.mov",
+      "groupe": "masters",
+      "chemin": "Films/Sous-le-choeur-Master.mov",
+      "octets": 1859130215,
+      "sha256": "43ca7d35cbb0684ca3365d91b095de6de39f7de2bab6187a029189acc32752e3"
+    },
+    {
+      "nom": "Vol-sacre-ambiances-Master.mov",
+      "groupe": "masters",
+      "chemin": "Films/Vol-sacre-ambiances-Master.mov",
+      "octets": 1259720767,
+      "sha256": "4ef08de91993da5bb960eb35e52711423e61eb8f93867e09dfdf09d434b9a191"
+    },
+    {
+      "nom": "Photos-de-reference.zip",
+      "groupe": "references",
+      "chemin": "Archives/Photos-de-reference.zip",
+      "octets": 7098665,
+      "sha256": "171c21cfc305efd2ea3df24c6f8c8a0e18b206fb146e213b467c4df94a0b359a"
+    },
+    {
+      "nom": "drone-01-0001-0120.mov",
+      "groupe": "rushes",
+      "chemin": "Films/Plans/drone-01-0001-0120.mov",
+      "octets": 68690602,
+      "sha256": "0368cf47dac6a999ff7f7d61a1f08951f0a10772f33e51e3b53acc02e2d86f10"
+    },
+    {
+      "nom": "drone-01-0121-0240.mov",
+      "groupe": "rushes",
+      "chemin": "Films/Plans/drone-01-0121-0240.mov",
+      "octets": 66003983,
+      "sha256": "7c6576192a5474b05424611cbe5a99027783cb6947a36fc1e9f87ee00f69cdcf"
+    },
+    {
+      "nom": "drone-01-0241-0336.mov",
+      "groupe": "rushes",
+      "chemin": "Films/Plans/drone-01-0241-0336.mov",
+      "octets": 52736669,
+      "sha256": "b8636826d50cdd1e2706e775c55929b36d315acf10309e2f4303c5a654be2c57"
+    },
+    {
+      "nom": "drone-02-0001-0120.mov",
+      "groupe": "rushes",
+      "chemin": "Films/Plans/drone-02-0001-0120.mov",
+      "octets": 74709754,
+      "sha256": "2080a6c635abe98411cb7d8d3ba529dc81c0285d05db32f584d6d7d7b6ff6cc4"
+    },
+    {
+      "nom": "drone-02-0121-0144.mov",
+      "groupe": "rushes",
+      "chemin": "Films/Plans/drone-02-0121-0144.mov",
+      "octets": 15604235,
+      "sha256": "6b45a01248336eca5e69d80cb38db91691af7da7a4c88f123f55ae50402de16e"
+    },
+    {
+      "nom": "drone-03-0001-0120.mov",
+      "groupe": "rushes",
+      "chemin": "Films/Plans/drone-03-0001-0120.mov",
+      "octets": 76803506,
+      "sha256": "2c376f1bee1f9c968955e0001abdaf4e05d6c0257692cd60490f590f1d2389fd"
+    },
+    {
+      "nom": "drone-03-0121-0216.mov",
+      "groupe": "rushes",
+      "chemin": "Films/Plans/drone-03-0121-0216.mov",
+      "octets": 61532107,
+      "sha256": "2c267fddf5ea5240dd14472ffa39780f5c79ee14e3b249b7618449bee391868b"
+    },
+    {
+      "nom": "drone-04-0001-0120.mov",
+      "groupe": "rushes",
+      "chemin": "Films/Plans/drone-04-0001-0120.mov",
+      "octets": 76715063,
+      "sha256": "8d1b9f6d4931a1a806e7d204c79081f93c2212f5b28cb74343f293b2b80dd21b"
+    },
+    {
+      "nom": "drone-04-0121-0192.mov",
+      "groupe": "rushes",
+      "chemin": "Films/Plans/drone-04-0121-0192.mov",
+      "octets": 45733927,
+      "sha256": "ce651657301c789e64c66f1faeca3cd6d97efc44e0b0f1948234f2b3c964471c"
+    },
+    {
+      "nom": "drone-05-0001-0120.mov",
+      "groupe": "rushes",
+      "chemin": "Films/Plans/drone-05-0001-0120.mov",
+      "octets": 75692435,
+      "sha256": "1cdeafdb40ce2908eddfcb1585f51afc19d4fb450f9d92fddc3d19ee8af64100"
+    },
+    {
+      "nom": "drone-05-0121-0168.mov",
+      "groupe": "rushes",
+      "chemin": "Films/Plans/drone-05-0121-0168.mov",
+      "octets": 28642882,
+      "sha256": "5d4b676ed5c397d6ebc6882f28c6da4b27cb4bf9bb4eeae9b4e83305395af0c4"
+    },
+    {
+      "nom": "drone-06-0001-0120.mov",
+      "groupe": "rushes",
+      "chemin": "Films/Plans/drone-06-0001-0120.mov",
+      "octets": 77258648,
+      "sha256": "5abfdbb6efae50eeeb74dbc489ddd13d1d5cd90e210d7584a31138ec386056d1"
+    },
+    {
+      "nom": "drone-06-0121-0216.mov",
+      "groupe": "rushes",
+      "chemin": "Films/Plans/drone-06-0121-0216.mov",
+      "octets": 62268033,
+      "sha256": "f6a72decca325d4d50fb4cb7ae60a046fe70a4406dc9507b91107caac3b124b1"
+    },
+    {
+      "nom": "drone-07-0001-0120.mov",
+      "groupe": "rushes",
+      "chemin": "Films/Plans/drone-07-0001-0120.mov",
+      "octets": 78024525,
+      "sha256": "16c72912e2eccb462fc1411444d46d69d53e1d8a5976f42d18d36ad9ce05554b"
+    },
+    {
+      "nom": "drone-07-0121-0168.mov",
+      "groupe": "rushes",
+      "chemin": "Films/Plans/drone-07-0121-0168.mov",
+      "octets": 31196773,
+      "sha256": "d52ebc4f15ba1b41a15ac12a116ab0fc02354b6380f5f7c411729a88aa7bebb9"
+    },
+    {
+      "nom": "lent-01-0001-0120.mov",
+      "groupe": "rushes",
+      "chemin": "Films/Plans/lent-01-0001-0120.mov",
+      "octets": 61440551,
+      "sha256": "e28511eee9ab409ed05b784104014156ef52c96e33f6f83973ffd976f0d12f90"
+    },
+    {
+      "nom": "lent-01-0121-0240.mov",
+      "groupe": "rushes",
+      "chemin": "Films/Plans/lent-01-0121-0240.mov",
+      "octets": 62045130,
+      "sha256": "4569add1fc4ccea3f2c4fd029e02f1f95d087205d26d74932c76ee8dad5ba8af"
+    },
+    {
+      "nom": "lent-02-0001-0120.mov",
+      "groupe": "rushes",
+      "chemin": "Films/Plans/lent-02-0001-0120.mov",
+      "octets": 77702220,
+      "sha256": "ae575ac36bb84c87f8d7cadf657875beb7d59a762ca53eacccd98c8c98279d6f"
+    },
+    {
+      "nom": "lent-02-0121-0240.mov",
+      "groupe": "rushes",
+      "chemin": "Films/Plans/lent-02-0121-0240.mov",
+      "octets": 77748139,
+      "sha256": "d43398d28950b0d4dca0e06a295ec16e771adf5d6f408bdaa936ba680865615b"
+    },
+    {
+      "nom": "lent-02-0241-0312.mov",
+      "groupe": "rushes",
+      "chemin": "Films/Plans/lent-02-0241-0312.mov",
+      "octets": 46228497,
+      "sha256": "a7c3fc11351f547c9eaa6726550ac76195751d35f8a2c91c56a8edeef5951408"
+    },
+    {
+      "nom": "lent-03-0001-0120.mov",
+      "groupe": "rushes",
+      "chemin": "Films/Plans/lent-03-0001-0120.mov",
+      "octets": 78087315,
+      "sha256": "d90728fd92c8e65d2e5d2ebd1b115987a8b3075601aecb3fea65cda4753bd4c9"
+    },
+    {
+      "nom": "lent-03-0121-0240.mov",
+      "groupe": "rushes",
+      "chemin": "Films/Plans/lent-03-0121-0240.mov",
+      "octets": 78116078,
+      "sha256": "409d1b1dc33b20bd1c5a3f80b03c680363775caf872f8a013ef3ea08fe209de5"
+    },
+    {
+      "nom": "lent-03-0241-0312.mov",
+      "groupe": "rushes",
+      "chemin": "Films/Plans/lent-03-0241-0312.mov",
+      "octets": 46840953,
+      "sha256": "eca3056fa485dbca1d25264cce2da75d2b2ca6ae1df28f5be3225bbc7f11c8e4"
+    },
+    {
+      "nom": "lent-04-0001-0120.mov",
+      "groupe": "rushes",
+      "chemin": "Films/Plans/lent-04-0001-0120.mov",
+      "octets": 77759368,
+      "sha256": "e3b1b22bb06f20a3a2eea6fbd5baf7f059aee1d10f03363e2fe3313621d96175"
+    },
+    {
+      "nom": "lent-04-0121-0240.mov",
+      "groupe": "rushes",
+      "chemin": "Films/Plans/lent-04-0121-0240.mov",
+      "octets": 76694682,
+      "sha256": "7a4bfe45762a67f2feec1ce1ba2715841da33d5d4678e9af5cef644465d9eb06"
+    },
+    {
+      "nom": "lent-04-0241-0336.mov",
+      "groupe": "rushes",
+      "chemin": "Films/Plans/lent-04-0241-0336.mov",
+      "octets": 62276579,
+      "sha256": "48e905d42e61026d798f7cdeb4f666d2adae1810780c0adbf3f644efa797d1c7"
+    },
+    {
+      "nom": "lent-05-0001-0120.mov",
+      "groupe": "rushes",
+      "chemin": "Films/Plans/lent-05-0001-0120.mov",
+      "octets": 77912571,
+      "sha256": "3b38475bd635d6548405d521a0066da84a2a48cafa6b059ec1632535bbdd276c"
+    },
+    {
+      "nom": "lent-05-0121-0240.mov",
+      "groupe": "rushes",
+      "chemin": "Films/Plans/lent-05-0121-0240.mov",
+      "octets": 77908018,
+      "sha256": "8dc4e5b926cf2deaccefd2195d4df022e197dcd217bc9468aefe70911df7c7e5"
+    },
+    {
+      "nom": "lent-05-0241-0360.mov",
+      "groupe": "rushes",
+      "chemin": "Films/Plans/lent-05-0241-0360.mov",
+      "octets": 77955438,
+      "sha256": "4112da888859d2aac0e69b2400e3e2bf4667412c65e893f77136c27adc8c0c64"
+    },
+    {
+      "nom": "lent-06-0001-0120.mov",
+      "groupe": "rushes",
+      "chemin": "Films/Plans/lent-06-0001-0120.mov",
+      "octets": 77924312,
+      "sha256": "3fd62f8a352bdb47cd187e07b43735fa0d42987d008f45b377a16d1e155338f3"
+    },
+    {
+      "nom": "lent-06-0121-0240.mov",
+      "groupe": "rushes",
+      "chemin": "Films/Plans/lent-06-0121-0240.mov",
+      "octets": 77826241,
+      "sha256": "049c20d5a1226bd6704d1644b6a97909984df40181b4a31a54726849d2c8bee9"
+    },
+    {
+      "nom": "lent-06-0241-0360.mov",
+      "groupe": "rushes",
+      "chemin": "Films/Plans/lent-06-0241-0360.mov",
+      "octets": 77800915,
+      "sha256": "903ca75e6a9c2d89e98bb4998ba3c9f5a01689f32e1d839bce2fe7bb79384640"
+    },
+    {
+      "nom": "lent-06-0361-0456.mov",
+      "groupe": "rushes",
+      "chemin": "Films/Plans/lent-06-0361-0456.mov",
+      "octets": 62157148,
+      "sha256": "7171c1af8d4c7e8561e5d4e92464698460879f9db531ed1fae5c4ee356bbf0d2"
+    },
+    {
+      "nom": "Ambiance-Sous-le-choeur.wav",
+      "groupe": "son",
+      "chemin": "Films/Audio/Pistes/Ambiance-Sous-le-choeur.wav",
+      "octets": 32256092,
+      "sha256": "a85c1ddfe33e1c816393ae3d01faea0752445498da95275bcf0fb7d9b7d8a0c5"
+    },
+    {
+      "nom": "Passages-du-vol.wav",
+      "groupe": "son",
+      "chemin": "Films/Audio/Pistes/Passages-du-vol.wav",
+      "octets": 23040092,
+      "sha256": "e27f6996fa88770e3c26c20c396dc706d6693cb611332823e1d6c759890c9ad8"
+    },
+    {
+      "nom": "Sous-le-choeur.wav",
+      "groupe": "son",
+      "chemin": "Films/Audio/Sous-le-choeur.wav",
+      "octets": 24192102,
+      "sha256": "b889e3732abf599e9c156242fe8be3fab1753b0dff7b68642c48894e3575b8a5"
+    },
+    {
+      "nom": "Vol-sacre-ambiances.wav",
+      "groupe": "son",
+      "chemin": "Films/Audio/Vol-sacre-ambiances.wav",
+      "octets": 17280102,
+      "sha256": "5c72586c78b2c85008fb6935c9313483d005eb093da83c672b09e206e6ef353c"
+    },
+    {
+      "nom": "Projet-Unreal.zip",
+      "groupe": "unreal",
+      "chemin": "Archives/Projet-Unreal.zip",
+      "octets": 459432886,
+      "sha256": "744b8b340bd0ef53a6b222a1cd8ebc5c1d25421f08993b36947024acc02a5354"
+    }
+  ]
+}

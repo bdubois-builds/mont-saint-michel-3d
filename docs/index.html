@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#203b37">
+  <meta name="description" content="Explorer la restitution indépendante du Mont-Saint-Michel en 3D. Télécharger la scène Blender, le projet Unreal et deux films d’architecture.">
+  <meta property="og:title" content="Le Mont-Saint-Michel en 3D">
+  <meta property="og:description" content="La maquette, deux films et les sources pour parcourir le Mont depuis la baie jusqu’à la crypte.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://bdubois-builds.github.io/mont-saint-michel-3d/images/baie-1280.webp">
+  <link rel="icon" href="data:,">
+  <title>Le Mont-Saint-Michel en 3D — Maquette et films</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="top">
+  <div class="wrap masthead">
+    <a class="wordmark" href="#contenu" aria-label="Le Mont en 3D, accueil">Le Mont <i>en 3D</i></a>
+    <nav aria-label="Navigation principale">
+      <a href="#films">Films</a>
+      <a href="#maquettes">Maquettes</a>
+      <a href="atelier.html">Atelier</a>
+      <a class="github" href="https://github.com/bdubois-builds/mont-saint-michel-3d">GitHub <span aria-hidden="true">↗</span></a>
+    </nav>
+  </div>
+</header>
+<main id="contenu">
+  <div class="wrap hero">
+    <div class="hero-copy">
+      <p class="overline"><span class="line" aria-hidden="true"></span> Restitution architecturale</p>
+      <h1>Le Mont-<br>Saint-Michel <em>en 3D</em></h1>
+      <p class="lead">Depuis la baie jusqu’à la crypte des Gros Piliers, parcourez le monument à travers une maquette numérique et deux films.</p>
+      <a class="button" href="#maquettes">Télécharger la maquette <span aria-hidden="true">↓</span></a>
+    </div>
+    <figure class="cover">
+      <img src="images/baie-1280.webp" srcset="images/baie-720.webp 720w, images/baie-1280.webp 1280w, images/baie-1920.webp 1920w" sizes="(max-width: 760px) 92vw, (min-width: 1500px) 838px, 56vw" width="1280" height="720" fetchpriority="high" alt="Vue depuis la baie de l’îlot fortifié, du village et de l’abbaye couronnée par sa flèche.">
+      <figcaption><span>Le Mont depuis la baie</span><span>Rendu Blender</span></figcaption>
+    </figure>
+  </div>
+
+  <section id="films" class="wrap section" aria-labelledby="titre-films">
+    <div class="section-title"><h2 id="titre-films">Les films</h2><p>Deux parcours rendus dans Blender, en 1080p à 24 images par seconde.</p></div>
+    <div class="films">
+      <article class="film">
+        <img src="images/sous-le-choeur-1080.webp" srcset="images/sous-le-choeur-600.webp 600w, images/sous-le-choeur-1080.webp 1080w" sizes="(max-width: 760px) 92vw, (min-width: 1500px) 725px, 46vw" width="1080" height="608" loading="lazy" alt="Depuis la nef de l’abbatiale, des piliers encadrent le chœur éclairé par les verrières.">
+        <div class="film-meta">Promenade sonore <span>1 min 24 s</span></div>
+        <h3>Sous le chœur</h3>
+        <p>Le ressac cède la place aux pas sur les pavés. Du Grand Degré à la nef, la caméra suit le visiteur, puis descend sous le chœur.</p>
+        <a class="text-link" href="https://github.com/bdubois-builds/mont-saint-michel-3d/releases/download/v1.0.0/Sous-le-choeur.mp4" aria-label="Télécharger Sous le chœur au format MP4">Télécharger le MP4 <span aria-hidden="true">↓</span></a>
+      </article>
+      <article class="film">
+        <img src="images/vol-sacre-1080.webp" srcset="images/vol-sacre-600.webp 600w, images/vol-sacre-1080.webp 1080w" sizes="(max-width: 760px) 92vw, (min-width: 1500px) 725px, 46vw" width="1080" height="608" loading="lazy" alt="Vol à hauteur des enseignes et des lanternes dans une rue pavée, à l’approche de l’auberge.">
+        <div class="film-meta">Édition ambiances <span>1 min</span></div>
+        <h3>Vol sacré</h3>
+        <p>Après un tour complet du Mont, la caméra plonge dans la Grande Rue et traverse des intérieurs imaginés. L’édition publique accompagne le vol de ses bruitages.</p>
+        <a class="text-link" href="https://github.com/bdubois-builds/mont-saint-michel-3d/releases/download/v1.0.0/Vol-sacre-ambiances.mp4" aria-label="Télécharger Vol sacré, édition ambiances, au format MP4">Télécharger le MP4 <span aria-hidden="true">↓</span></a>
+      </article>
+    </div>
+  </section>
+
+  <section id="maquettes" class="downloads" aria-labelledby="titre-maquettes">
+    <div class="wrap archive">
+      <div class="intro">
+        <h2 id="titre-maquettes">Les maquettes</h2>
+        <p>Ouvrez la scène qui correspond à votre logiciel. Les deux archives sont disponibles gratuitement.</p>
+      </div>
+      <div class="archive-list">
+        <article class="package">
+          <div><h3>Maquette Blender</h3><p>La baie, les rues, les salles de l’abbaye et leurs matériaux dans la scène <code>Traverse.blend</code>.</p></div>
+          <a class="file-link" href="https://github.com/bdubois-builds/mont-saint-michel-3d/releases/download/v1.0.0/Maquette-Blender.zip" aria-label="Télécharger la maquette Blender au format ZIP">ZIP · 1,32 Go <span aria-hidden="true">↓</span></a>
+        </article>
+        <article class="package">
+          <div><h3>Projet Unreal</h3><p>Le secteur du portail et de l’abbatiale en temps réel, avec ses matériaux et sa séquence de caméra.</p></div>
+          <a class="file-link" href="https://github.com/bdubois-builds/mont-saint-michel-3d/releases/download/v1.0.0/Projet-Unreal.zip" aria-label="Télécharger le projet Unreal au format ZIP">ZIP · 459 Mo <span aria-hidden="true">↓</span></a>
+        </article>
+        <a class="all-files" href="https://github.com/bdubois-builds/mont-saint-michel-3d/releases/tag/v1.0.0">Tous les téléchargements de la version 1.0 <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="atelier" class="wrap section studio" aria-labelledby="titre-atelier">
+    <div class="intro"><h2 id="titre-atelier">Reprendre le projet</h2><p>La silhouette s’appuie sur la photogrammétrie et le LiDAR. Certains intérieurs, raccords et décors sont interprétés. La marée et la lumière sont des choix de mise en scène.</p></div>
+    <ul class="resource-list">
+      <li><a href="atelier.html"><span>Télécharger les rushes, les masters et le son</span><span aria-hidden="true">→</span></a></li>
+      <li><a href="https://github.com/bdubois-builds/mont-saint-michel-3d"><span>Code et documentation</span><span aria-hidden="true">↗</span></a></li>
+      <li><a href="https://github.com/bdubois-builds/mont-saint-michel-3d/blob/main/CLAUDE.md"><span>Préparer un nouveau montage avec Claude</span><span aria-hidden="true">↗</span></a></li>
+      <li><a href="https://github.com/bdubois-builds/mont-saint-michel-3d/blob/main/.claude/skills/filmer-un-patrimoine-3d/SKILL.md"><span>Réutiliser le skill de production 3D</span><span aria-hidden="true">↗</span></a></li>
+      <li><a href="https://github.com/bdubois-builds/mont-saint-michel-3d/releases/download/v1.0.0/Photos-de-reference.zip"><span>14 photographies documentaires et leurs crédits</span><span aria-hidden="true">↓</span></a></li>
+      <li><a href="https://github.com/bdubois-builds/mont-saint-michel-3d/blob/main/Credits.md"><span>Crédits, licences et usages commerciaux</span><span aria-hidden="true">↗</span></a></li>
+    </ul>
+  </section>
+</main>
+<footer><div class="wrap">
+  <span class="foot-name">Le Mont en 3D</span>
+  <p>Reconstitution indépendante. Photogrammétrie adaptée de Drones-Center pour le Centre des monuments nationaux (2022, <a href="https://creativecommons.org/licenses/by/4.0/deed.fr">CC BY 4.0</a>). Données © IGN et <a href="https://www.openstreetmap.org/copyright">© les contributeurs d’OpenStreetMap</a>. Ciel et textures de Poly Haven. <a href="https://github.com/bdubois-builds/mont-saint-michel-3d/blob/main/Credits.md">Attributions complètes</a>.</p>
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,13 @@
+.DS_Store
+._*
+__pycache__/
+*.pyc
+*.part
+Archives/
+Films/Plans/
+Films/Atelier/EXR/
+Films/Audio/*.wav
+Films/Audio/Pistes/
+Films/*.mov
+Films/*.mp4
+*.blend1

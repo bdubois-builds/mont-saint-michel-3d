@@ -1,0 +1,107 @@
+{
+  "titre": "Sous le chœur",
+  "fichier": "Sous-le-choeur.mp4",
+  "sha256": "1c9fafbff7ccca117490c17d2ca8cf4b7b9f23dae463551d55e2bbd9a1053320",
+  "erreurs": [],
+  "a_examiner": [],
+  "flux": {
+    "duree_lecteur_s": 84.0,
+    "duree_video_s": 84.0,
+    "duree_audio_s": 84.0,
+    "video": "h264",
+    "pixels": "yuv420p",
+    "definition": [
+      1920,
+      1080
+    ],
+    "cadence": "24/1",
+    "couleur": [
+      "bt709",
+      "bt709",
+      "bt709"
+    ],
+    "audio": "aac",
+    "canaux": 2,
+    "frequence_Hz": 48000
+  },
+  "images_decodees": 2016,
+  "horloge": {
+    "paquets": 2016,
+    "avec_PTS": 2016,
+    "debut_s": 0.0,
+    "dernier_s": 83.958333,
+    "intervalle_min_s": 0.041666,
+    "intervalle_max_s": 0.041667,
+    "ecarts_de_cadence": 0
+  },
+  "son": {
+    "LUFS": -22.02,
+    "dBTP": -4.04,
+    "LU": 10.6
+  },
+  "continuite": {
+    "coupes_prevues": [
+      {
+        "temps": 10.0,
+        "delta_RVB": 89.78
+      },
+      {
+        "temps": 23.0,
+        "delta_RVB": 84.66
+      },
+      {
+        "temps": 36.0,
+        "delta_RVB": 48.35
+      },
+      {
+        "temps": 50.0,
+        "delta_RVB": 45.85
+      },
+      {
+        "temps": 65.0,
+        "delta_RVB": 57.18
+      }
+    ],
+    "sauts_internes": [],
+    "plages_noires": [],
+    "plages_fixes": [],
+    "repetitions_par_plan": [
+      {
+        "plan": "Baie",
+        "quasi_identiques": 0,
+        "comparaisons": 239,
+        "fraction": 0.0
+      },
+      {
+        "plan": "Grande Rue",
+        "quasi_identiques": 0,
+        "comparaisons": 311,
+        "fraction": 0.0
+      },
+      {
+        "plan": "Grand Degré",
+        "quasi_identiques": 0,
+        "comparaisons": 311,
+        "fraction": 0.0
+      },
+      {
+        "plan": "Seuil",
+        "quasi_identiques": 0,
+        "comparaisons": 335,
+        "fraction": 0.0
+      },
+      {
+        "plan": "Chœur",
+        "quasi_identiques": 0,
+        "comparaisons": 359,
+        "fraction": 0.0
+      },
+      {
+        "plan": "Crypte",
+        "quasi_identiques": 0,
+        "comparaisons": 359,
+        "fraction": 0.0
+      }
+    ]
+  }
+}

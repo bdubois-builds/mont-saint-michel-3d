@@ -1,0 +1,4 @@
+interface:
+  display_name: "Filmer un patrimoine en 3D"
+  short_description: "Du relevé LiDAR au montage architectural vérifié"
+  default_prompt: "Utilise $filmer-un-patrimoine-3d pour reconstruire ce lieu et réaliser un film dont les vues et le son seront vérifiables."

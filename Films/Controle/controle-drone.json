@@ -1,0 +1,117 @@
+{
+  "titre": "Vol sacré — ambiances",
+  "fichier": "Vol-sacre-ambiances.mp4",
+  "sha256": "0175df9f2c2a90466d05e0418ea379240809d92c395e9a66587a88aa91792d38",
+  "erreurs": [],
+  "a_examiner": [],
+  "flux": {
+    "duree_lecteur_s": 60.0,
+    "duree_video_s": 60.0,
+    "duree_audio_s": 60.0,
+    "video": "h264",
+    "pixels": "yuv420p",
+    "definition": [
+      1920,
+      1080
+    ],
+    "cadence": "24/1",
+    "couleur": [
+      "bt709",
+      "bt709",
+      "bt709"
+    ],
+    "audio": "aac",
+    "canaux": 2,
+    "frequence_Hz": 48000
+  },
+  "images_decodees": 1440,
+  "horloge": {
+    "paquets": 1440,
+    "avec_PTS": 1440,
+    "debut_s": 0.0,
+    "dernier_s": 59.958333,
+    "intervalle_min_s": 0.041666,
+    "intervalle_max_s": 0.041667,
+    "ecarts_de_cadence": 0
+  },
+  "son": {
+    "LUFS": -21.1,
+    "dBTP": -2.39,
+    "LU": 13.3
+  },
+  "continuite": {
+    "coupes_prevues": [
+      {
+        "temps": 14.0,
+        "delta_RVB": 5.36
+      },
+      {
+        "temps": 20.0,
+        "delta_RVB": 42.69
+      },
+      {
+        "temps": 29.0,
+        "delta_RVB": 30.58
+      },
+      {
+        "temps": 37.0,
+        "delta_RVB": 67.58
+      },
+      {
+        "temps": 44.0,
+        "delta_RVB": 82.15
+      },
+      {
+        "temps": 53.0,
+        "delta_RVB": 21.53
+      }
+    ],
+    "sauts_internes": [],
+    "plages_noires": [],
+    "plages_fixes": [],
+    "repetitions_par_plan": [
+      {
+        "plan": "Orbite",
+        "quasi_identiques": 0,
+        "comparaisons": 335,
+        "fraction": 0.0
+      },
+      {
+        "plan": "Plongée",
+        "quasi_identiques": 0,
+        "comparaisons": 143,
+        "fraction": 0.0
+      },
+      {
+        "plan": "Grande Rue",
+        "quasi_identiques": 0,
+        "comparaisons": 215,
+        "fraction": 0.0
+      },
+      {
+        "plan": "Maison I",
+        "quasi_identiques": 0,
+        "comparaisons": 191,
+        "fraction": 0.0
+      },
+      {
+        "plan": "Maison II",
+        "quasi_identiques": 0,
+        "comparaisons": 167,
+        "fraction": 0.0
+      },
+      {
+        "plan": "Nef",
+        "quasi_identiques": 0,
+        "comparaisons": 215,
+        "fraction": 0.0
+      },
+      {
+        "plan": "Élévation",
+        "quasi_identiques": 0,
+        "comparaisons": 167,
+        "fraction": 0.0
+      }
+    ]
+  }
+}

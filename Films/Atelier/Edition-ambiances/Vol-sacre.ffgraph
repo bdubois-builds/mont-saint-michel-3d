@@ -1,0 +1,5 @@
+[0:v]setpts=PTS-STARTPTS[base];
+[1:v]setpts=PTS-STARTPTS,format=rgba,fade=t=in:st=0.540:d=0.72:alpha=1,fade=t=out:st=4.050:d=0.65:alpha=1[title];
+[2:v]setpts=PTS-STARTPTS,format=rgba,fade=t=in:st=54.750:d=0.48:alpha=1[endtitle];
+[base][title]overlay=format=auto:enable='between(t,0.540,4.700)':shortest=1[first];
+[first][endtitle]overlay=format=auto:enable='gte(t,54.750)':shortest=1,format=yuv420p[v]
