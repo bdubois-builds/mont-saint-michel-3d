@@ -1,0 +1,26 @@
+{
+ "enseigne-poisson": {
+  "task": "01a25834-dddb-7bdf-891e-9c771661946c",
+  "model": "01a25836-0c98-7ab1-9e03-2ebe5f9a0d01",
+  "cle": "msm-haut-enseigne-poisson-v1",
+  "prompt": "A medieval-style hanging shop sign: a straight black wrought-iron wall bracket with one large curled scroll underneath, from which hangs on two short chains a flat cut-out fish silhouette made of hammered copper with a green patina, no text, no letters, old French fishing village inn sign, single isolated object"
+ },
+ "jardiniere-mur": {
+  "task": "01a25834-e0b6-7258-805c-9b4e67d9cb3b",
+  "cle": "msm-haut-jardiniere-mur-v1",
+  "prompt": "A long rectangular window flower box made of weathered grey wood planks resting on two small black wrought-iron wall brackets, overflowing with red and pink geraniums and trailing green ivy leaves, no text, old French village house, single isolated object",
+  "model": "01a25837-0609-7463-b516-569a4d71fd6d"
+ },
+ "banc-granit": {
+  "task": "01a25836-6093-74fa-b9ad-8c5fee260dd8",
+  "cle": "msm-haut-banc-granit-v1",
+  "prompt": "An old street bench made of one long thick rough-hewn grey granite slab resting on two squat granite block supports, worn edges, a little lichen, no backrest, no text, old Breton village street furniture, single isolated object",
+  "model": "01a25837-6484-7823-bada-64f719f5cae8"
+ },
+ "roses-tremieres": {
+  "task": "01a25837-455f-7aae-96f4-1d1c38ad57ae",
+  "cle": "msm-haut-roses-tremieres-v1",
+  "prompt": "A clump of tall hollyhock plants growing from a small patch of soil: five upright green stalks about two metres high with large round leaves at the base and pink and white open flowers along the stems, cottage garden plant at the foot of a wall, no pot, no text, single isolated object",
+  "model": "01a25838-880e-7302-805b-52104e178678"
+ }
+}

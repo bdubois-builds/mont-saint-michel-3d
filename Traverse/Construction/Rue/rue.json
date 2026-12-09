@@ -15,23 +15,47 @@
    "ressaut": 0.09
   },
   {
-   "nom": "039 • rive est",
-   "s": 62,
+   "nom": "039 • rive est, maison rouge",
+   "s": 61,
    "cote": "d",
    "bois": "#6e2a2a",
    "torchis": "#e6dcc6",
    "limite": [
-    4.0,
-    4.0
+    3.0,
+    1.6
    ],
    "ressaut": 0.1
   },
   {
-   "nom": "077 • au coude de la rue",
+   "nom": "039 • rive est, maison gris-vert",
+   "s": 65.5,
+   "cote": "d",
+   "bois": "#7f938a",
+   "torchis": "#ebe8df",
+   "limite": [
+    1.6,
+    3.0
+   ],
+   "ressaut": 0.1
+  },
+  {
+   "nom": "009 • au coude de la rue",
+   "s": 55,
+   "cote": "d",
+   "bois": "#3f7a72",
+   "torchis": "#eee2bc",
+   "limite": [
+    3.0,
+    3.0
+   ],
+   "ressaut": 0.1
+  },
+  {
+   "nom": "077 • adossée au rempart",
    "s": 47,
    "cote": "d",
-   "bois": "#4f7f78",
-   "torchis": "#e6d7a6",
+   "bois": "#4a504c",
+   "torchis": "#e9dba6",
    "limite": [
     3.5,
     3.5
@@ -48,13 +72,13 @@
    "h": 3.6
   },
   {
-   "glb": "enseigne-coquille",
+   "glb": "enseigne-clef",
    "s": 70,
    "cote": "d",
    "h": 3.5
   },
   {
-   "glb": "enseigne-coquille",
+   "glb": "enseigne-ble",
    "s": 88,
    "cote": "g",
    "h": 3.5
@@ -66,7 +90,7 @@
    "h": 3.7
   },
   {
-   "glb": "enseigne-voilier",
+   "glb": "enseigne-ancre",
    "s": 78,
    "cote": "g",
    "h": 3.5
@@ -166,6 +190,50 @@
    "cote": "d",
    "sol": true,
    "ecart": 0.42
+  },
+  {
+   "glb": "tonneau",
+   "s": 63,
+   "cote": "g",
+   "sol": true,
+   "ecart": 0.48
+  },
+  {
+   "glb": "cageots-cidre",
+   "s": 75,
+   "cote": "g",
+   "sol": true,
+   "ecart": 0.08,
+   "angle": 0
+  },
+  {
+   "glb": "chevalet-ardoise",
+   "s": 70.5,
+   "cote": "d",
+   "sol": true,
+   "ecart": 0.45
+  },
+  {
+   "glb": "banc-bois",
+   "s": 47.5,
+   "cote": "g",
+   "sol": true,
+   "ecart": 0.08,
+   "angle": 0
+  },
+  {
+   "glb": "table-bistrot",
+   "s": 51.5,
+   "cote": "g",
+   "sol": true,
+   "ecart": 0.1,
+   "angle": 0
+  },
+  {
+   "glb": "lanterne-chaine",
+   "s": 90,
+   "cote": "d",
+   "h": 3.7
   }
  ],
  "fanions": [
@@ -268,6 +336,101 @@
     0.0
    ],
    "tache": "tâche 01a25815-21bf-7557-b75c-7ebf388dd1dc"
+  },
+  "enseigne-clef": {
+   "tourner": 180,
+   "mesure": "z",
+   "taille": 1.15,
+   "ancre": [
+    0.5,
+    1.0,
+    0.75
+   ],
+   "tache": "tâche 01a25840-80a6-7554-88fe-af7fb2b6108e"
+  },
+  "enseigne-ancre": {
+   "mesure": "y",
+   "taille": 0.95,
+   "ancre": [
+    0.5,
+    1.0,
+    0.63
+   ],
+   "tache": "tâche 01a25840-8382-73b7-9973-c6d9a1d064cd"
+  },
+  "enseigne-ble": {
+   "mesure": "y",
+   "taille": 0.95,
+   "ancre": [
+    0.5,
+    1.0,
+    0.72
+   ],
+   "tache": "tâche 01a25840-865b-79fd-8ec8-d32278231745"
+  },
+  "tonneau": {
+   "mesure": "z",
+   "taille": 0.9,
+   "ancre": [
+    0.5,
+    0.5,
+    0.0
+   ],
+   "tache": "tâche 01a25815-2838-76d0-9aec-5efab127428f"
+  },
+  "cageots-cidre": {
+   "tourner": 90,
+   "mesure": "z",
+   "taille": 0.8,
+   "ancre": [
+    0.5,
+    1.0,
+    0.0
+   ],
+   "tache": "tâche 01a25841-b5d8-74d7-b66f-4c42104393e0"
+  },
+  "chevalet-ardoise": {
+   "tourner": 90,
+   "mesure": "z",
+   "taille": 1.0,
+   "ancre": [
+    0.5,
+    0.5,
+    0.0
+   ],
+   "tache": "tâche 01a25841-b892-76d3-9011-d79929a06b43"
+  },
+  "banc-bois": {
+   "tourner": -90,
+   "mesure": "x",
+   "taille": 1.6,
+   "ancre": [
+    0.5,
+    1.0,
+    0.0
+   ],
+   "tache": "tâche 01a25841-b2e8-7c13-b3aa-38bdc35d3a66"
+  },
+  "table-bistrot": {
+   "tourner": 90,
+   "mesure": "z",
+   "taille": 0.88,
+   "ancre": [
+    0.5,
+    1.0,
+    0.0
+   ],
+   "tache": "tâche 01a25841-bb47-7030-8e03-c12343d89963"
+  },
+  "lanterne-chaine": {
+   "mesure": "z",
+   "taille": 1.0,
+   "ancre": [
+    0.5,
+    1.0,
+    0.72
+   ],
+   "tache": "tâche 01a25841-161b-7eb4-98b1-9726004e9e6f"
   }
  }
 }

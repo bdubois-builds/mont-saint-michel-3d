@@ -13,6 +13,7 @@ from mathutils import Vector, Matrix
 
 ICI = os.path.dirname(os.path.abspath(__file__))
 COLLECTION = "Grande Rue • habillage d’après photos"
+DOSSIERS_KIT = []          # dossiers kit/ de la configuration en cours, consultés avant le kit commun
 
 
 # ---------------------------------------------------------------- repères
@@ -219,6 +220,7 @@ def pan_de_bois(coll, nom, f, spec, mats):
     n = spec.get("niveaux") or max(1, round((z1 - z0) / 2.75)); h = (z1 - z0) / n
     g = Peau(f["a"], f["n"], L)
     enc0 = spec.get("encorbellement", .28); pas = spec.get("ressaut", .14); ep = .045
+    essente = spec.get("type") == "essentage"                # bardage de bardeaux : ni poteaux ni décharges apparents
     trame = max(2, round(L / spec.get("trame", 1.15)))
     axes = [.09 + (L - .18) * i / trame for i in range(trame + 1)]
     for k in range(n):
@@ -230,13 +232,14 @@ def pan_de_bois(coll, nom, f, spec, mats):
             g.console(bois, u, zb - .11, .13, .34 if k == 0 else .22, -.02 if k == 0 else d - pas + ep - .01, d + ep)
         g.boite(bois, 0, L, zh - .15, zh, d, d + ep, "h")                         # sablière haute
         appui = zb + .13 + min(.92, (h - .28) * .36); linteau = min(zh - .15 - .32, appui + 1.22)
-        g.boite(bois, 0, L, appui - .055, appui + .055, d, d + ep - .008, "h")
-        g.boite(bois, 0, L, linteau - .055, linteau + .055, d, d + ep - .008, "h")
-        for u in axes:                                                            # poteaux
+        if not essente:
+            g.boite(bois, 0, L, appui - .055, appui + .055, d, d + ep - .008, "h")
+            g.boite(bois, 0, L, linteau - .055, linteau + .055, d, d + ep - .008, "h")
+        for u in ([] if essente else axes):                                       # poteaux
             g.boite(bois, u - .075, u + .075, zb + .13, zh - .15, d, d + ep)
         for i in range(trame):
             A, B = axes[i] + .075, axes[i + 1] - .075; bout = i in (0, trame - 1) and trame >= 4
-            baie = not bout and (trame < 3 or rng.random() < spec.get("vitrage", .72))
+            baie = not bout and (trame < 3 or rng.random() < spec.get("vitrage", .45 if essente else .72))
             if baie:
                 g.boite(verre, A, B, appui + .055, linteau - .055, d, d + .012)
                 for q in (1, 2):                                                  # petits bois
@@ -245,36 +248,46 @@ def pan_de_bois(coll, nom, f, spec, mats):
                 for q in (1, 2, 3):
                     zm = appui + (linteau - appui) * q / 4
                     g.boite(bois, A, B, zm - .014, zm + .014, d + .012, d + .028, "h")
-                if rng.random() < .55:                                            # croix de Saint-André en allège
+                g.boite(bois, A - .05, B + .05, appui - .05, appui + .05, d, d + ep, "h")
+                g.boite(bois, A - .05, B + .05, linteau - .05, linteau + .05, d, d + ep, "h")
+                if essente:
+                    for ub in (A - .03, B + .03):
+                        g.boite(bois, ub - .03, ub + .03, appui - .05, linteau + .05, d, d + ep)
+                elif rng.random() < .55:                                          # croix de Saint-André en allège
                     g.bande(bois, A, zb + .13, B, appui - .055, .07, d, d + ep - .012)
                     g.bande(bois, B, zb + .13, A, appui - .055, .07, d, d + ep - .012)
                 else:
                     um = (A + B) / 2; g.boite(bois, um - .04, um + .04, zb + .13, appui - .055, d, d + ep - .012)
-            else:
+            elif not essente:
                 if bout:                                                          # écharpe vers l'angle
                     (ua, ub) = (A, B) if i == 0 else (B, A)
                     g.bande(bois, ub, zb + .13, ua, zh - .15, .085, d, d + ep - .01)
                 else:
                     um = (A + B) / 2; g.boite(bois, um - .04, um + .04, zb + .13, zh - .15, d, d + ep - .012)
             um = (A + B) / 2
-            g.boite(bois, um - .035, um + .035, linteau + .055, zh - .15, d, d + ep - .014)  # potelet d'imposte
+            if not essente:
+                g.boite(bois, um - .035, um + .035, linteau + .055, zh - .15, d, d + ep - .014)  # potelet d'imposte
         for u_bord, sens in ((0., -1), (L, 1)):                                   # poteaux corniers en retour
             g.boite(bois, min(u_bord, u_bord + sens * ep), max(u_bord, u_bord + sens * ep), zb - .11, zh, -.02, d + ep)
     dh = enc0 + (n - 1) * pas
     g.pente(ardoise, -.08, L + .08, z1 + .16, z1 - .04, -.06, dh + ep + .14)
-    ob = g.objet("Pan de bois   ·   " + nom, coll)
+    ob = g.objet(("Essentage   ·   " if essente else "Pan de bois   ·   ") + nom, coll)
     ob["msm_source"] = "restitution d’après photos Panoramax 2024, structure dessinée pour la visite"
     return ob
 
 
 # ---------------------------------------------------------------- mobilier
-def importer_gabarit(nom, fiche, coll_gabarits):
+def importer_gabarit(nom, fiche, coll_gabarits, dossiers=()):
     """Importe un GLB du kit, l'oriente, le met à l'échelle et place son origine au point d'accroche."""
-    cle = "Gabarit • " + nom
+    chemin = next((c for c in (os.path.join(d, nom + ".glb") for d in list(dossiers) + DOSSIERS_KIT + [os.path.join(ICI, "kit")]) if os.path.exists(c)), None)
+    assert chemin, "objet introuvable dans les dossiers kit : " + nom
+    # Un objet propre à une zone garde son gabarit, même s'il porte le nom d'un objet de la bibliothèque commune.
+    propre = os.path.dirname(os.path.abspath(chemin)) != os.path.abspath(os.path.join(ICI, "kit"))
+    cle = "Gabarit • " + nom + (" • " + os.path.basename(os.path.dirname(os.path.dirname(os.path.abspath(chemin)))) if propre else "")
     if cle in bpy.data.collections:
         return bpy.data.collections[cle]
     avant = set(bpy.data.objects)
-    bpy.ops.import_scene.gltf(filepath=os.path.join(ICI, "kit", nom + ".glb"))
+    bpy.ops.import_scene.gltf(filepath=chemin)
     neufs = [o for o in bpy.data.objects if o not in avant]
     mailles = [o for o in neufs if o.type == "MESH"]
     bpy.context.view_layer.update()
@@ -353,6 +366,7 @@ def couleurs_mats(liste):
 def appliquer(scene, chemin_config):
     cfg = json.load(open(chemin_config)); base = os.path.dirname(os.path.abspath(chemin_config))
     axe = charger_axe(os.path.join(base, cfg.get("axe", "axe_grande_rue.json")))
+    DOSSIERS_KIT[:] = [os.path.join(base, "kit")]
     nom_coll = cfg.get("collection", COLLECTION)
     if nom_coll in bpy.data.collections:
         print("RUE déjà appliquée :", nom_coll); return []
@@ -382,7 +396,10 @@ def appliquer(scene, chemin_config):
         if not f:
             journal.append(dict(facade=e["nom"], etat="mur introuvable")); continue
         bois = variante("Village  •  Bois ancien", "Rue • pan de bois " + e["bois"], e["bois"], e.get("part_bois", .72))
-        torchis = variante("Village  •  Enduit de chaux", "Rue • hourdis " + e["torchis"], e["torchis"], e.get("part_torchis", .8))
+        if e.get("type") == "essentage":
+            torchis = variante("Bardeaux gris • efflorescences et lichens", "Rue • essentes " + e["bois"], e["bois"], e.get("part_torchis", .45))
+        else:
+            torchis = variante("Village  •  Enduit de chaux", "Rue • hourdis " + e["torchis"], e["torchis"], e.get("part_torchis", .8))
         ob = pan_de_bois(coll, e["nom"], f, e, (bois, torchis, verre, ardoise))
         journal.append(dict(facade=e["nom"], mur=f["objet"], longueur=round(f["L"], 2), sol=round(f["sol"], 2), egout=round(f["haut"], 2),
                             a=[round(c, 2) for c in f["a"]], normale=[round(c, 3) for c in f["n"]],
@@ -412,7 +429,7 @@ def appliquer(scene, chemin_config):
         if (Vector((p.x, p.y, 0)) - Vector((station(axe, e["s"])[0].x, station(axe, e["s"])[0].y, 0))).length > e.get("portee_max", 5.5):
             # Le rayon est passé par une porte ouverte ou une venelle : rien à accrocher à cet endroit.
             journal.append(dict(objet=e["glb"], s=e.get("s"), etat="ouverture, objet écarté")); continue
-        gab = importer_gabarit(e["glb"], fiche, gabarits)
+        gab = importer_gabarit(e["glb"], fiche, gabarits, [os.path.join(base, "kit")])
         if e.get("sol"):
             q = p + n * e.get("ecart", .32); q.z = sonde.sol(Vector((q.x, q.y, sol)))
         else:

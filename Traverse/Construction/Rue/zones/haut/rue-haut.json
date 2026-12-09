@@ -1,0 +1,510 @@
+{
+ "collection": "Grande Rue haute • habillage d’après photos",
+ "axe": "axe-haut.json",
+ "graine": 2024,
+ "modules": [
+  "haut.py"
+ ],
+ "couleurs_fanions": [
+  "#ece9e0",
+  "#ece9e0",
+  "#2c4c86",
+  "#ece9e0",
+  "#b3262c"
+ ],
+ "facades": [
+  {
+   "nom": "011 • essentage du restaurant",
+   "type": "essentage",
+   "s": 105.0,
+   "cote": "d",
+   "bois": "#86847d",
+   "torchis": "#86847d",
+   "limite": [
+    1.6,
+    1.5
+   ],
+   "rdc": 3.0,
+   "ressaut": 0.06,
+   "encorbellement": 0.24,
+   "photos": "t105, t106",
+   "releve": "zones/releve/maisons.json, 011 partie basse"
+  },
+  {
+   "nom": "011 • hôtel à pans de bois gris",
+   "s": 108.5,
+   "cote": "d",
+   "bois": "#86867f",
+   "torchis": "#e9e9e3",
+   "limite": [
+    1.9,
+    1.9
+   ],
+   "rdc": 3.0,
+   "ressaut": 0.1,
+   "photos": "t107",
+   "teinte_releve": "#6d6d68 / #ebe8df (relevé documentaire, plus sombre que la lecture des photos)"
+  },
+  {
+   "nom": "088 • essentage sur rue",
+   "type": "essentage",
+   "s": 171.0,
+   "cote": "d",
+   "bois": "#5b5049",
+   "torchis": "#5b5049",
+   "limite": [
+    3.6,
+    4.5
+   ],
+   "rdc": 3.0,
+   "ressaut": 0.05,
+   "encorbellement": 0.2,
+   "photos": "t117, t118",
+   "releve": "zones/releve/maisons.json, 088"
+  },
+  {
+   "nom": "088 • essentage du pignon sud",
+   "type": "essentage",
+   "o": [
+    110.3,
+    13.6
+   ],
+   "d": [
+    0.0,
+    1.0
+   ],
+   "s_ref": 165,
+   "bois": "#5b5049",
+   "torchis": "#5b5049",
+   "limite": [
+    3.5,
+    2.2
+   ],
+   "rdc": 3.0,
+   "ressaut": 0.05,
+   "encorbellement": 0.2,
+   "photos": "t116, t117",
+   "releve": "zones/releve/maisons.json, 088",
+   "rehausse": -3.0
+  },
+  {
+   "nom": "089 • étage sur boutique",
+   "s": 180.0,
+   "cote": "d",
+   "bois": "#4a4441",
+   "torchis": "#efeee9",
+   "limite": [
+    3.3,
+    3.3
+   ],
+   "rdc": 3.0,
+   "ressaut": 0.1,
+   "photos": "t120"
+  },
+  {
+   "nom": "031 • en retrait de la 2e volée",
+   "s": 199.5,
+   "cote": "d",
+   "bois": "#7d7873",
+   "torchis": "#f0f0ec",
+   "limite": [
+    2.8,
+    2.8
+   ],
+   "rdc": 3.55,
+   "ressaut": 0.08,
+   "photos": "t123 à t125",
+   "teinte_releve": "#5d5d58 / #eeeeea"
+  },
+  {
+   "nom": "013 • corps sur rue",
+   "s": 208.5,
+   "cote": "d",
+   "bois": "#4a3f36",
+   "torchis": "#ecebe6",
+   "limite": [
+    2.6,
+    2.8
+   ],
+   "rdc": 3.35,
+   "ressaut": 0.1,
+   "photos": "t124, t126, t127",
+   "encorbellement": 0.4,
+   "teinte_photo": "#45464a / #ecebe6",
+   "releve": "fort surplomb, bois sombre"
+  }
+ ],
+ "auvents": [
+  {
+   "nom": "013 • auvent d’ardoise",
+   "facade": "013 • corps sur rue",
+   "s0": 206.2,
+   "s1": 209.4,
+   "cote": "d",
+   "saillie": 0.6,
+   "chute": 0.26,
+   "bois": "#4a3f36",
+   "photos": "t127"
+  }
+ ],
+ "mains_courantes": [
+  {
+   "nom": "première volée, rive est",
+   "s0": 191.6,
+   "s1": 194.5,
+   "cote": "d",
+   "ecart": 0.3,
+   "h": 0.92,
+   "pas": 0.95,
+   "photos": "t122",
+   "portee": 2.85
+  }
+ ],
+ "objets": [
+  {
+   "glb": "enseigne-poisson",
+   "s": 104.6,
+   "cote": "d",
+   "h": 3.75
+  },
+  {
+   "glb": "enseigne-voilier",
+   "s": 136.5,
+   "cote": "d",
+   "h": 3.6
+  },
+  {
+   "glb": "enseigne-coquille",
+   "s": 161.5,
+   "cote": "d",
+   "h": 3.5
+  },
+  {
+   "glb": "enseigne-poisson",
+   "s": 200.9,
+   "cote": "d",
+   "h": 4.0
+  },
+  {
+   "glb": "lanterne",
+   "s": 103.0,
+   "cote": "d",
+   "h": 3.0
+  },
+  {
+   "glb": "lanterne",
+   "s": 127.0,
+   "cote": "d",
+   "h": 3.8
+  },
+  {
+   "glb": "lanterne",
+   "s": 158.5,
+   "cote": "d",
+   "h": 3.2
+  },
+  {
+   "glb": "lanterne",
+   "s": 177.3,
+   "cote": "d",
+   "h": 3.6
+  },
+  {
+   "glb": "lanterne",
+   "s": 203.9,
+   "cote": "d",
+   "h": 3.3
+  },
+  {
+   "glb": "porte-menu",
+   "s": 134.6,
+   "cote": "d",
+   "h": 1.5
+  },
+  {
+   "glb": "porte-menu",
+   "s": 131.8,
+   "cote": "d",
+   "h": 1.5
+  },
+  {
+   "glb": "porte-menu",
+   "s": 199.6,
+   "cote": "g",
+   "h": 1.35
+  },
+  {
+   "glb": "jardiniere-mur",
+   "s": 123.2,
+   "cote": "d",
+   "h": 1.15
+  },
+  {
+   "glb": "jardiniere-mur",
+   "s": 188.6,
+   "cote": "d",
+   "h": 1.3
+  },
+  {
+   "glb": "pot-fleurs",
+   "s": 112.3,
+   "cote": "g",
+   "sol": true,
+   "ecart": 0.3
+  },
+  {
+   "glb": "pot-fleurs",
+   "s": 128.6,
+   "cote": "d",
+   "sol": true,
+   "ecart": 0.3
+  },
+  {
+   "glb": "pot-fleurs",
+   "s": 129.7,
+   "cote": "d",
+   "sol": true,
+   "ecart": 0.3
+  },
+  {
+   "glb": "pot-fleurs",
+   "s": 190.2,
+   "cote": "d",
+   "sol": true,
+   "ecart": 0.3
+  },
+  {
+   "glb": "pot-fleurs",
+   "s": 191.0,
+   "cote": "d",
+   "sol": true,
+   "ecart": 0.28
+  },
+  {
+   "glb": "banc-granit",
+   "s": 125.6,
+   "cote": "g",
+   "sol": true,
+   "ecart": 0.32,
+   "angle": 0
+  },
+  {
+   "glb": "roses-tremieres",
+   "s": 198.3,
+   "cote": "d",
+   "sol": true,
+   "ecart": 0.27
+  },
+  {
+   "glb": "roses-tremieres",
+   "s": 200.4,
+   "cote": "d",
+   "sol": true,
+   "ecart": 0.45
+  },
+  {
+   "glb": "lanterne",
+   "s": 155.5,
+   "cote": "d",
+   "h": 3.4
+  },
+  {
+   "glb": "porte-menu",
+   "s": 118.6,
+   "cote": "d",
+   "h": 1.5
+  },
+  {
+   "glb": "porte-menu",
+   "s": 121.4,
+   "cote": "d",
+   "h": 1.5
+  }
+ ],
+ "fanions": [
+  {
+   "s": 117.5,
+   "h": 4.9,
+   "fleche": 0.22
+  },
+  {
+   "s": 123.0,
+   "h": 4.8,
+   "fleche": 0.22
+  },
+  {
+   "s": 129.0,
+   "h": 4.8,
+   "fleche": 0.22
+  },
+  {
+   "s": 135.0,
+   "h": 4.8,
+   "fleche": 0.22
+  },
+  {
+   "s": 141.0,
+   "h": 4.9,
+   "fleche": 0.22
+  },
+  {
+   "s": 145.5,
+   "h": 4.9,
+   "fleche": 0.22
+  },
+  {
+   "s": 148.5,
+   "h": 4.9,
+   "fleche": 0.22
+  },
+  {
+   "s": 160.5,
+   "h": 4.8,
+   "fleche": 0.25
+  },
+  {
+   "s": 162.3,
+   "h": 4.8,
+   "fleche": 0.25
+  }
+ ],
+ "kit": {
+  "enseigne-coquille": {
+   "mesure": "y",
+   "taille": 1.15,
+   "ancre": [
+    0.5,
+    1.0,
+    0.72
+   ],
+   "tache": "tâche 01a25814-ec50-700a-ae03-5cb1c4bedaf1"
+  },
+  "enseigne-voilier": {
+   "mesure": "y",
+   "taille": 1.05,
+   "ancre": [
+    0.5,
+    1.0,
+    0.72
+   ],
+   "tache": "tâche 01a25814-ef4b-7a3c-88f3-dc60896723b0"
+  },
+  "lanterne": {
+   "mesure": "z",
+   "taille": 0.95,
+   "ancre": [
+    0.5,
+    1.0,
+    0.22
+   ],
+   "tache": "tâche 01a25814-f24b-79dc-b656-f61ea0a28d9b"
+  },
+  "porte-menu": {
+   "tourner": -90,
+   "mesure": "x",
+   "taille": 0.8,
+   "ancre": [
+    0.5,
+    1.0,
+    0.5
+   ],
+   "tache": "tâche 01a25814-f549-7952-b925-b88d2ea96cb8"
+  },
+  "pot-fleurs": {
+   "mesure": "z",
+   "taille": 0.55,
+   "ancre": [
+    0.5,
+    0.5,
+    0.0
+   ],
+   "tache": "tâche 01a25815-1ece-7961-9180-2a019b9b241c"
+  },
+  "enseigne-poisson": {
+   "tourner": 180,
+   "mesure": "y",
+   "taille": 1.0,
+   "ancre": [
+    0.5,
+    1.0,
+    0.66
+   ],
+   "tache": "tâche 01a25834-dddb-7bdf-891e-9c771661946c"
+  },
+  "jardiniere-mur": {
+   "tourner": -90,
+   "mesure": "x",
+   "taille": 0.95,
+   "ancre": [
+    0.5,
+    0.9,
+    0.3
+   ],
+   "tache": "tâche 01a25834-e0b6-7258-805c-9b4e67d9cb3b"
+  },
+  "banc-granit": {
+   "tourner": 90,
+   "mesure": "x",
+   "taille": 1.7,
+   "ancre": [
+    0.5,
+    0.5,
+    0.0
+   ],
+   "tache": "tâche 01a25836-6093-74fa-b9ad-8c5fee260dd8"
+  },
+  "roses-tremieres": {
+   "tourner": 90,
+   "mesure": "z",
+   "taille": 1.75,
+   "ancre": [
+    0.5,
+    0.5,
+    0.02
+   ],
+   "tache": "tâche 01a25837-455f-7aae-96f4-1d1c38ad57ae"
+  }
+ },
+ "massifs": [
+  {
+   "glb": "roses-tremieres",
+   "s": 214.5,
+   "cote": "g",
+   "recul": 0.65,
+   "photos": "t128, t129"
+  },
+  {
+   "glb": "roses-tremieres",
+   "s": 217.2,
+   "cote": "g",
+   "recul": 0.65,
+   "photos": "t128, t129"
+  },
+  {
+   "glb": "roses-tremieres",
+   "s": 219.8,
+   "cote": "g",
+   "recul": 0.65,
+   "photos": "t128, t129"
+  },
+  {
+   "glb": "roses-tremieres",
+   "s": 222.4,
+   "cote": "g",
+   "recul": 0.65,
+   "photos": "t128, t129"
+  }
+ ],
+ "pignons": [
+  {
+   "nom": "088 • pointe du pignon sud",
+   "facade": "088 • essentage du pignon sud",
+   "vers": [
+    0.0,
+    1.0
+   ],
+   "pas": 0.25,
+   "photos": "t116, t117"
+  }
+ ]
+}

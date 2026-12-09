@@ -1,0 +1,562 @@
+[
+ {
+  "facade": "011 • essentage du restaurant",
+  "mur": "Moellons • 011   Hôtel - Restaurant Le Mouton Blanc",
+  "longueur": 3.3,
+  "sol": 11.89,
+  "egout": 23.15,
+  "a": [
+   112.09,
+   -48.38,
+   16.15
+  ],
+  "normale": [
+   -0.967,
+   0.256,
+   0.0
+  ],
+  "triangles": 852,
+  "etat": "construit"
+ },
+ {
+  "facade": "011 • hôtel à pans de bois gris",
+  "mur": "Vitrage et détails · Baies   ·   Hôtel - Restaurant Le Mout",
+  "longueur": 3.15,
+  "sol": 12.25,
+  "egout": 22.26,
+  "a": [
+   112.92,
+   -45.22,
+   16.66
+  ],
+  "normale": [
+   -0.967,
+   0.256,
+   0.0
+  ],
+  "triangles": 1104,
+  "etat": "construit"
+ },
+ {
+  "facade": "088 • essentage sur rue",
+  "mur": "Baies   ·   Maison.044",
+  "longueur": 8.25,
+  "sol": 21.39,
+  "egout": 27.79,
+  "a": [
+   107.78,
+   15.16,
+   25.59
+  ],
+  "normale": [
+   -0.963,
+   -0.268,
+   0.0
+  ],
+  "triangles": 420,
+  "etat": "construit"
+ },
+ {
+  "facade": "088 • essentage du pignon sud",
+  "mur": "088   Maison",
+  "longueur": 5.4,
+  "sol": 19.38,
+  "egout": 30.2,
+  "a": [
+   113.33,
+   16.47,
+   24.2
+  ],
+  "normale": [
+   0.269,
+   -0.963,
+   0.0
+  ],
+  "triangles": 540,
+  "etat": "construit"
+ },
+ {
+  "facade": "089 • étage sur boutique",
+  "mur": "089   Maison",
+  "longueur": 6.9,
+  "sol": 22.62,
+  "egout": 33.45,
+  "a": [
+   104.2,
+   23.33,
+   26.85
+  ],
+  "normale": [
+   -0.952,
+   -0.307,
+   0.0
+  ],
+  "triangles": 2196,
+  "etat": "construit"
+ },
+ {
+  "facade": "031 • en retrait de la 2e volée",
+  "mur": "Baies   ·   Maison.012",
+  "longueur": 5.7,
+  "sol": 25.78,
+  "egout": 32.96,
+  "a": [
+   96.48,
+   42.86,
+   30.56
+  ],
+  "normale": [
+   -0.885,
+   -0.466,
+   0.0
+  ],
+  "triangles": 588,
+  "etat": "construit"
+ },
+ {
+  "facade": "013 • corps sur rue",
+  "mur": "013   Stella Maris / Logis Saint Symphorien",
+  "longueur": 5.55,
+  "sol": 27.72,
+  "egout": 37.71,
+  "a": [
+   88.97,
+   48.4,
+   32.31
+  ],
+  "normale": [
+   -0.685,
+   -0.728,
+   0.0
+  ],
+  "triangles": 1128,
+  "etat": "construit"
+ },
+ {
+  "objet": "enseigne-poisson",
+  "s": 104.6,
+  "pos": [
+   112.18,
+   -47.12,
+   15.59
+  ],
+  "support": "Essentage   ·   011 • essentage du restaurant",
+  "etat": "posé"
+ },
+ {
+  "objet": "enseigne-voilier",
+  "s": 136.5,
+  "pos": [
+   113.5,
+   -15.15,
+   20.4
+  ],
+  "support": "037   Hôtel - Restaurant La Vieille Auberge",
+  "etat": "posé"
+ },
+ {
+  "objet": "enseigne-coquille",
+  "s": 161.5,
+  "pos": [
+   111.75,
+   10.28,
+   23.27
+  ],
+  "support": "084   Les Terrasses Poulard",
+  "etat": "posé"
+ },
+ {
+  "objet": "enseigne-poisson",
+  "s": 200.9,
+  "pos": [
+   94.19,
+   46.63,
+   30.13
+  ],
+  "support": "Pan de bois   ·   031 • en retrait de la 2e volée",
+  "etat": "posé"
+ },
+ {
+  "objet": "lanterne",
+  "s": 103.0,
+  "pos": [
+   111.98,
+   -48.77,
+   14.6
+  ],
+  "support": "Moellons • 011   Hôtel - Restaurant Le Mouton Blanc",
+  "etat": "posé"
+ },
+ {
+  "objet": "lanterne",
+  "s": 127.0,
+  "pos": [
+   114.3,
+   -24.56,
+   19.3
+  ],
+  "support": "094   Maison",
+  "etat": "posé"
+ },
+ {
+  "objet": "lanterne",
+  "s": 158.5,
+  "pos": [
+   111.89,
+   7.05,
+   22.55
+  ],
+  "support": "084   Les Terrasses Poulard",
+  "etat": "posé"
+ },
+ {
+  "objet": "lanterne",
+  "s": 177.3,
+  "pos": [
+   103.7,
+   23.95,
+   25.87
+  ],
+  "support": "Pan de bois   ·   089 • étage sur boutique",
+  "etat": "posé"
+ },
+ {
+  "objet": "lanterne",
+  "s": 203.9,
+  "pos": [
+   90.39,
+   47.06,
+   30.54
+  ],
+  "support": "013   Stella Maris / Logis Saint Symphorien",
+  "etat": "posé"
+ },
+ {
+  "objet": "porte-menu",
+  "s": 134.6,
+  "pos": [
+   113.35,
+   -17.07,
+   18.06
+  ],
+  "support": "Baies   ·   Hôtel - Restaurant La Vieille Auberge",
+  "etat": "posé"
+ },
+ {
+  "objet": "porte-menu",
+  "s": 131.8,
+  "pos": [
+   113.44,
+   -19.83,
+   17.68
+  ],
+  "support": "094   Maison",
+  "etat": "posé"
+ },
+ {
+  "objet": "porte-menu",
+  "s": 199.6,
+  "pos": [
+   92.07,
+   42.65,
+   27.13
+  ],
+  "support": "Murets, terrasses et garde-corps",
+  "etat": "posé"
+ },
+ {
+  "objet": "jardiniere-mur",
+  "s": 123.2,
+  "pos": [
+   114.37,
+   -28.41,
+   16.04
+  ],
+  "support": "Baies   ·   La Nouvelle Terrasse",
+  "etat": "posé"
+ },
+ {
+  "objet": "jardiniere-mur",
+  "s": 188.6,
+  "pos": [
+   99.87,
+   34.73,
+   24.86
+  ],
+  "support": "Baies   ·   Maison.046",
+  "etat": "posé"
+ },
+ {
+  "objet": "pot-fleurs",
+  "s": 112.3,
+  "pos": [
+   111.84,
+   -39.15,
+   13.04
+  ],
+  "support": "Baies   ·   Hôtel - Restaurant Le Saint-Michel",
+  "etat": "posé"
+ },
+ {
+  "objet": "pot-fleurs",
+  "s": 128.6,
+  "pos": [
+   113.72,
+   -23.01,
+   15.73
+  ],
+  "support": "094   Maison",
+  "etat": "posé"
+ },
+ {
+  "objet": "pot-fleurs",
+  "s": 129.7,
+  "pos": [
+   113.36,
+   -21.94,
+   15.89
+  ],
+  "support": "Baies   ·   Maison.049",
+  "etat": "posé"
+ },
+ {
+  "objet": "pot-fleurs",
+  "s": 190.2,
+  "pos": [
+   99.16,
+   36.38,
+   23.72
+  ],
+  "support": "091   Maison",
+  "etat": "posé"
+ },
+ {
+  "objet": "pot-fleurs",
+  "s": 191.0,
+  "pos": [
+   98.86,
+   37.2,
+   23.82
+  ],
+  "support": "091   Maison",
+  "etat": "posé"
+ },
+ {
+  "objet": "banc-granit",
+  "s": 125.6,
+  "pos": [
+   112.11,
+   -26.18,
+   15.27
+  ],
+  "support": "067   Maison",
+  "etat": "posé"
+ },
+ {
+  "objet": "roses-tremieres",
+  "s": 198.3,
+  "pos": [
+   95.79,
+   44.15,
+   25.63
+  ],
+  "support": "031   Maison",
+  "etat": "posé"
+ },
+ {
+  "objet": "roses-tremieres",
+  "s": 200.4,
+  "pos": [
+   94.45,
+   46.32,
+   25.97
+  ],
+  "support": "031   Maison",
+  "etat": "posé"
+ },
+ {
+  "objet": "lanterne",
+  "s": 155.5,
+  "pos": [
+   111.83,
+   3.78,
+   22.24
+  ],
+  "support": "Baies   ·   Archéoscope",
+  "etat": "posé"
+ },
+ {
+  "objet": "porte-menu",
+  "s": 118.6,
+  "pos": [
+   115.04,
+   -33.82,
+   15.53
+  ],
+  "support": "Baies   ·   Maison.048",
+  "etat": "posé"
+ },
+ {
+  "objet": "porte-menu",
+  "s": 121.4,
+  "pos": [
+   114.86,
+   -30.2,
+   16.1
+  ],
+  "support": "093   La Nouvelle Terrasse",
+  "etat": "posé"
+ },
+ {
+  "fanions": 117.5,
+  "portee": 2.88,
+  "etat": "tendu"
+ },
+ {
+  "fanions": 123.0,
+  "portee": 2.29,
+  "etat": "tendu"
+ },
+ {
+  "fanions": 129.0,
+  "portee": 2.35,
+  "etat": "tendu"
+ },
+ {
+  "fanions": 135.0,
+  "portee": 1.61,
+  "etat": "tendu"
+ },
+ {
+  "fanions": 141.0,
+  "portee": 2.8,
+  "etat": "tendu"
+ },
+ {
+  "fanions": 145.5,
+  "portee": 3.29,
+  "etat": "tendu"
+ },
+ {
+  "fanions": 148.5,
+  "portee": 2.39,
+  "etat": "tendu"
+ },
+ {
+  "fanions": 160.5,
+  "portee": 4.65,
+  "etat": "tendu"
+ },
+ {
+  "fanions": 162.3,
+  "portee": 5.1,
+  "etat": "tendu"
+ },
+ {
+  "auvent": "013 • auvent d’ardoise",
+  "longueur": 3.29,
+  "z_rive": 30.33,
+  "passage": [
+   2.85,
+   2.33
+  ],
+  "impacts": 27,
+  "supports": [
+   "013   Stella Maris / Logis Saint Symphorien",
+   "Baies   ·   Stella Maris / Logis Saint Symphorien",
+   "Vitrage et détails · Baies   ·   Stella Maris / Logis Saint "
+  ],
+  "triangles": 108,
+  "etat": "construit"
+ },
+ {
+  "pignon": "088 • pointe du pignon sud",
+  "z_bas": 27.2,
+  "z_haut": 30.16,
+  "colonnes": 21,
+  "largeur": 5.4,
+  "profil": [
+   0.0,
+   0.4,
+   0.9,
+   1.5,
+   2.0,
+   2.6,
+   3.0,
+   2.4,
+   1.9,
+   1.4,
+   0.9,
+   0.6
+  ],
+  "triangles": 252,
+  "etat": "construit"
+ },
+ {
+  "main_courante": "première volée, rive est",
+  "potelets": 4,
+  "longueur": 3.01,
+  "triangles": 192,
+  "supports": [
+   "091   Maison",
+   "Baies   ·   Maison.047"
+  ],
+  "z": [
+   23.89,
+   24.96
+  ],
+  "etat": "construit"
+ },
+ {
+  "massif": "roses-tremieres",
+  "s": 214.5,
+  "pos": [
+   80.72,
+   52.53,
+   30.62
+  ],
+  "mur": "Murets, terrasses et garde-corps",
+  "terrasse": "Murets, terrasses et garde-corps",
+  "dessus_du_pave": 0.81,
+  "etat": "posé"
+ },
+ {
+  "massif": "roses-tremieres",
+  "s": 217.2,
+  "pos": [
+   79.05,
+   54.65,
+   31.03
+  ],
+  "mur": "Murets, terrasses et garde-corps",
+  "terrasse": "Murets, terrasses et garde-corps",
+  "dessus_du_pave": 0.83,
+  "etat": "posé"
+ },
+ {
+  "massif": "roses-tremieres",
+  "s": 219.8,
+  "pos": [
+   77.45,
+   56.7,
+   31.42
+  ],
+  "mur": "Murets, terrasses et garde-corps",
+  "terrasse": "Murets, terrasses et garde-corps",
+  "dessus_du_pave": 0.82,
+  "etat": "posé"
+ },
+ {
+  "massif": "roses-tremieres",
+  "s": 222.4,
+  "pos": [
+   75.85,
+   58.75,
+   32.02
+  ],
+  "mur": "Murets, terrasses et garde-corps",
+  "terrasse": "Murets, terrasses et garde-corps",
+  "dessus_du_pave": 0.95,
+  "etat": "posé"
+ }
+]

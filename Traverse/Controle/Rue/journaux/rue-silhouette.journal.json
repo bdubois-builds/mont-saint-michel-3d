@@ -1,0 +1,365 @@
+[
+ {
+  "releve": "maisons",
+  "nombre": 78,
+  "faitages": 72,
+  "souches_existantes": 122
+ },
+ {
+  "souches": "003   Hôtel principal des Établissements Poulard",
+  "enrobees": 2,
+  "neuves": 0
+ },
+ {
+  "souches": "005   Maison",
+  "enrobees": 4,
+  "neuves": 0
+ },
+ {
+  "souches": "006   Maison",
+  "enrobees": 4,
+  "neuves": 0
+ },
+ {
+  "souches": "007   La Poste",
+  "enrobees": 2,
+  "neuves": 0
+ },
+ {
+  "souches": "009   Maison",
+  "enrobees": 0,
+  "neuves": 2
+ },
+ {
+  "souches": "010   Restaurant L'Auberge Saint-Pierre",
+  "enrobees": 4,
+  "neuves": 0
+ },
+ {
+  "souches": "011   Hôtel - Restaurant Le Mouton Blanc",
+  "enrobees": 2,
+  "neuves": 0
+ },
+ {
+  "souches": "012   Archéoscope",
+  "enrobees": 4,
+  "neuves": 0
+ },
+ {
+  "souches": "013   Stella Maris / Logis Saint Symphorien",
+  "enrobees": 2,
+  "neuves": 0
+ },
+ {
+  "souches": "014   Maison Mal-Clos",
+  "enrobees": 2,
+  "neuves": 0
+ },
+ {
+  "souches": "016   Maison",
+  "enrobees": 4,
+  "neuves": 0
+ },
+ {
+  "souches": "018   Maisons Ponceau et Eudes",
+  "enrobees": 2,
+  "neuves": 0
+ },
+ {
+  "souches": "021   Villa Bellevue",
+  "enrobees": 2,
+  "neuves": 0
+ },
+ {
+  "souches": "022   Maison",
+  "enrobees": 2,
+  "neuves": 0
+ },
+ {
+  "souches": "023   Maison de la Truie qui File",
+  "enrobees": 4,
+  "neuves": 0
+ },
+ {
+  "souches": "024   Maison",
+  "enrobees": 2,
+  "neuves": 0
+ },
+ {
+  "souches": "031   Maison",
+  "enrobees": 2,
+  "neuves": 0
+ },
+ {
+  "souches": "032   Villa Saint-Michel",
+  "enrobees": 4,
+  "neuves": 0
+ },
+ {
+  "souches": "033   Maison et jardin du Curé",
+  "enrobees": 2,
+  "neuves": 0
+ },
+ {
+  "souches": "034   Maison",
+  "enrobees": 0,
+  "neuves": 3
+ },
+ {
+  "souches": "037   Hôtel - Restaurant La Vieille Auberge",
+  "enrobees": 4,
+  "neuves": 0
+ },
+ {
+  "souches": "039   Maison",
+  "enrobees": 2,
+  "neuves": 0
+ },
+ {
+  "souches": "041   Maison",
+  "enrobees": 2,
+  "neuves": 0
+ },
+ {
+  "souches": "042   Maison",
+  "enrobees": 2,
+  "neuves": 0
+ },
+ {
+  "souches": "057   Maison",
+  "enrobees": 4,
+  "neuves": 0
+ },
+ {
+  "souches": "058   Maison",
+  "enrobees": 2,
+  "neuves": 0
+ },
+ {
+  "souches": "060   Maison",
+  "enrobees": 0,
+  "neuves": 2
+ },
+ {
+  "souches": "061   Maison",
+  "enrobees": 2,
+  "neuves": 0
+ },
+ {
+  "souches": "062   Maison",
+  "enrobees": 2,
+  "neuves": 0
+ },
+ {
+  "souches": "064   Crêperie du Chapeau Rouge",
+  "enrobees": 4,
+  "neuves": 0
+ },
+ {
+  "souches": "065   Hôtel - Restaurant Le Saint-Michel",
+  "enrobees": 2,
+  "neuves": 0
+ },
+ {
+  "souches": "066   Maison",
+  "enrobees": 2,
+  "neuves": 0
+ },
+ {
+  "souches": "067   Maison",
+  "enrobees": 2,
+  "neuves": 0
+ },
+ {
+  "souches": "068   Maison",
+  "enrobees": 2,
+  "neuves": 0
+ },
+ {
+  "souches": "069   Maison",
+  "enrobees": 0,
+  "neuves": 1
+ },
+ {
+  "souches": "070   Maison",
+  "enrobees": 0,
+  "neuves": 1
+ },
+ {
+  "souches": "071   Maison",
+  "enrobees": 0,
+  "neuves": 1
+ },
+ {
+  "souches": "073   Maison",
+  "enrobees": 2,
+  "neuves": 0
+ },
+ {
+  "souches": "074   Café La Mère Poulard",
+  "enrobees": 2,
+  "neuves": 0
+ },
+ {
+  "souches": "079   Maison",
+  "enrobees": 2,
+  "neuves": 0
+ },
+ {
+  "souches": "080   Maison",
+  "enrobees": 4,
+  "neuves": 0
+ },
+ {
+  "souches": "081   Maison",
+  "enrobees": 0,
+  "neuves": 1
+ },
+ {
+  "souches": "082   Hôtel - Bar - Restaurant La Croix Blanche",
+  "enrobees": 4,
+  "neuves": 0
+ },
+ {
+  "souches": "083   Maison",
+  "enrobees": 0,
+  "neuves": 1
+ },
+ {
+  "souches": "084   Les Terrasses Poulard",
+  "enrobees": 2,
+  "neuves": 0
+ },
+ {
+  "souches": "087   Maison",
+  "enrobees": 2,
+  "neuves": 0
+ },
+ {
+  "souches": "088   Maison",
+  "enrobees": 2,
+  "neuves": 0
+ },
+ {
+  "souches": "089   Maison",
+  "enrobees": 2,
+  "neuves": 0
+ },
+ {
+  "souches": "090   Maison",
+  "enrobees": 2,
+  "neuves": 0
+ },
+ {
+  "souches": "091   Maison",
+  "enrobees": 4,
+  "neuves": 0
+ },
+ {
+  "souches": "092   Maison",
+  "enrobees": 2,
+  "neuves": 0
+ },
+ {
+  "souches": "093   La Nouvelle Terrasse",
+  "enrobees": 2,
+  "neuves": 0
+ },
+ {
+  "souches": "094   Maison",
+  "enrobees": 2,
+  "neuves": 0
+ },
+ {
+  "souches": "103   Maison",
+  "enrobees": 0,
+  "neuves": 1
+ },
+ {
+  "souches": "107   Maison",
+  "enrobees": 4,
+  "neuves": 0
+ },
+ {
+  "souches": "097   Bastion de la Tour Boucle",
+  "enrobees": 2,
+  "neuves": 0
+ },
+ {
+  "ouvrage": "souches de cheminée",
+  "enrobees": 122,
+  "neuves": 13,
+  "triangles": 6080,
+  "etat": "construit"
+ },
+ {
+  "pavillon": "tour du Roy",
+  "support": "Placettes • 5",
+  "pied": [
+   43.6,
+   -120.2,
+   17.17
+  ],
+  "mat": 10.5,
+  "triangles": 118,
+  "etat": "hissé"
+ },
+ {
+  "calage": "pied des feuillus du projet",
+  "echantillon": 443,
+  "mediane": 0.0,
+  "quartiles": [
+   -0.0,
+   0.0
+  ]
+ },
+ {
+  "massif": "pied des remparts nord-est",
+  "demandes": 34,
+  "poses": 15,
+  "essais": 1360,
+  "refus": {
+   "altitude": 261,
+   "hors relief": 27,
+   "dégagement d’un ouvrage": 5,
+   "paroi": 3
+  },
+  "etat": "planté"
+ },
+ {
+  "massif": "haut du versant nord",
+  "demandes": 45,
+  "poses": 45,
+  "essais": 144,
+  "refus": {
+   "dégagement d’un ouvrage": 17,
+   "Pavés et marches • réseau pu": 10,
+   "paroi": 3,
+   "033   Maison et jardin du Cu": 3,
+   "Marches • pierres et nez ado": 1
+  },
+  "etat": "planté"
+ },
+ {
+  "massif": "terrasses du sud-est",
+  "demandes": 10,
+  "poses": 10,
+  "essais": 46,
+  "refus": {
+   "Murets, terrasses et garde-c": 2,
+   "Pavés et marches • réseau pu": 4
+  },
+  "etat": "planté"
+ },
+ {
+  "massif": "rocher au-dessus de l’Avancée",
+  "demandes": 12,
+  "poses": 12,
+  "essais": 31,
+  "refus": {
+   "paroi": 4,
+   "Pavés et marches • réseau pu": 1
+  },
+  "etat": "planté"
+ }
+]

@@ -1,0 +1,74 @@
+[
+ {
+  "ouvrage": "souche de cheminée",
+  "pos": [
+   -62.51,
+   -82.07
+  ],
+  "pied": 25.77,
+  "tete": 28.29,
+  "etat": "construit",
+  "triangles": 144
+ },
+ {
+  "ouvrage": "souche de cheminée",
+  "pos": [
+   -64.07,
+   -80.51
+  ],
+  "pied": 25.66,
+  "tete": 28.16,
+  "etat": "construit",
+  "triangles": 144
+ },
+ {
+  "ouvrage": "souche de cheminée",
+  "pos": [
+   -74.93,
+   -94.49
+  ],
+  "pied": 25.85,
+  "tete": 28.37,
+  "etat": "construit",
+  "triangles": 144
+ },
+ {
+  "ouvrage": "souche de cheminée",
+  "pos": [
+   -76.49,
+   -92.93
+  ],
+  "pied": 25.47,
+  "tete": 27.98,
+  "etat": "construit",
+  "triangles": 144
+ },
+ {
+  "ouvrage": "épi et girouette",
+  "support": "Tours, échauguettes et clochetons",
+  "pied": 29.11,
+  "tete": 30.36,
+  "triangles": 164,
+  "etat": "construit"
+ },
+ {
+  "ouvrage": "vantail ouvert",
+  "cote": "g",
+  "s": 20.8,
+  "support": "107   Maison",
+  "sol": 7.98,
+  "etat": "construit",
+  "plafond": 14.55,
+  "triangles": 216
+ },
+ {
+  "ouvrage": "vantail ouvert",
+  "cote": "d",
+  "s": 20.8,
+  "support": "107   Maison",
+  "sol": 8.07,
+  "etat": "construit",
+  "plafond": 14.55,
+  "triangles": 216
+ }
+]
