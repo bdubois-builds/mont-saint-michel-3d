@@ -12,10 +12,14 @@ Depuis une copie de travail contenant `Traverse.blend` et ce dossier `Constructi
 R=Construction/Rue
 blender -b --disable-autoexec Traverse.blend --python-exit-code 1 -P $R/rue.py -- $R/rue.json \
   $R/zones/entree/rue-entree.json $R/zones/haut/rue-haut.json $R/zones/remparts/rue-remparts.json \
-  $R/zones/venelles/rue-venelles.json $R/zones/ouest/rue-ouest.json $R/zones/silhouette/rue-silhouette.json Traverse-rue.blend
+  $R/zones/venelles/rue-venelles.json $R/zones/ouest/rue-ouest.json $R/zones/silhouette/rue-silhouette.json \
+  $R/zones/maisons/rue-maisons.json $R/zones/avancee/rue-avancee.json $R/zones/fanils/rue-fanils.json \
+  $R/zones/abbaye/rue-abbaye.json $R/zones/poulain/rue-poulain.json \
+  $R/zones/interieurs-a/rue-interieurs-a.json $R/zones/interieurs-b/rue-interieurs-b.json \
+  $R/zones/interieurs-existants/rue-interieurs-existants.json Traverse-rue.blend
 ```
 
-La commande écrit `Traverse-rue.blend` (639 Mo, compressé) et un journal `*.journal.json` à côté de chaque configuration, qui indique pour chaque élément le mur ou l’objet sur lequel il s’est accroché. Chaque zone est indépendante : on peut n’en appliquer qu’une. Sans nom en `.blend`, rien n’est enregistré.
+La commande écrit `Traverse-rue.blend` (695 Mo, compressé) et un journal `*.journal.json` à côté de chaque configuration, qui indique pour chaque élément le mur ou l’objet sur lequel il s’est accroché. Chaque zone est indépendante : on peut n’en appliquer qu’une. Sans nom en `.blend`, rien n’est enregistré.
 
 Pour revoir une comparaison, `vues.py` rend la maquette aux positions d’un fichier de vues (`vues_panoramax.json` ici, `vues-<zone>.json` dans chaque zone). La variable `MSM_RUE` construit en mémoire, avant les prises de vue, les configurations qu’elle énumère.
 
@@ -91,3 +95,40 @@ Trois remplacements masquent des objets d’origine dans la copie, sans rien sup
 - **Photographies.** © les contributeurs de Panoramax, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.fr). Le [registre](../../References/rue/index.json) cite les 91 vues comparées, avec zone, auteur, date et adresse. Elles ont été consultées pour le dessin. Aucun pixel n’est reporté sur les maillages ni transmis au générateur d’objets. Les planches qui juxtaposent des photos de *thosam* et de *msm50170* aux rendus sont diffusées sous la même licence CC BY-SA 4.0. Les pages Wikimedia Commons et Wikipédia consultées sont citées dans les rapports des zones et dans le relevé, sans reproduction.
 - **Objets générés.** Tripo 3D, modèle HD v3.5, le 8 décembre 2026. Les droits sur ces sorties dépendent de l’abonnement du compte : à confirmer avant une diffusion commerciale ou une sous-licence ouverte, comme pour la musique générée du projet.
 - **Scripts.** GPL-3.0-or-later, comme les autres scripts Blender du projet. La géométrie produite suit les conditions des apports originaux du projet.
+
+## Deuxième vague, 8 et 9 décembre 2026 : état déposé
+
+La commande ci-dessus enchaîne maintenant quinze configurations. Cet état a été construit une fois de bout en bout (code 0, 524 lignes de journal, aucune erreur), enregistré (694 670 564 octets, sha256 `98d174f0ee14568d073f4249efba21c7be940e42685d33c34e3ea3f9515967d8`), rouvert (5 420 objets, contre 4 865 dans la maquette v1.0.0) et contrôlé sur 57 vues rendues depuis le fichier. `Traverse.blend` n’est pas réécrit. Les journaux de cette construction sont dans `Controle/Rue/journaux/`.
+
+| Zone | Ce qui est ajouté | Objets / faces |
+|---|---|---|
+| `maisons` | Pans de bois de la maison du Chapeau Blanc (attribution de confiance moyenne) et galerie vitrée des Terrasses, deux épis sur la maison de l’Artichaut. Relevé étendu à 22 maisons dans `zones/maisons/`. | 4 / 1 710 |
+| `avancee` | Coursive de bois de la cour de l’Avancée à la place des barreaux sombres, bannières masquées, deux bombardes sur cales de granit, fanions et bornes de propreté. | 7 / 1 380 |
+| `fanils` | Corps de garde bas devant le logis, arcade à trois arcs sous le logis, logis éclairci avec chaînes et encadrements. Corrige `zones/ouest/` (vantaux déplacés). | 6 / 4 495 |
+| `abbaye` | Mains courantes, panneaux sans texte, bancs, potelets, lanterne, gargouille, vantaux de la façade ouest. | 30 / 763 |
+| `poulain` | Rampe du monte-charge rendue continue du chemin de ronde à la porte de l’ossuaire, voie de bois. | 2 / 1 356 |
+| `interieurs-a` | Deux rez-de-chaussée ouverts : une crêperie dans la maison 042, une boutique dans la maison 083. | 74 / 1 112 |
+| `interieurs-b` | Un logis d’habitant dans la maison 067, un atelier d’enseignes de pèlerinage dans la maison 089. | 56 / 892 |
+| `interieurs-existants` | 39 objets et 2 lumières dans les six pièces déjà ouvertes, 18 caméras. | 41 / 1 792 |
+
+La relecture des façades de la première vague (`zones/revue/REVUE.md`) a réduit le nombre d’étages en bois de huit façades et ajouté des clés optionnelles à `rue.py`, documentées en tête du fichier. Les comptes du tableau de la première vague deviennent : bas de la Grande Rue 41 objets et 3 787 faces, haut de la rue 48 et 3 358, versant ouest 2 et 134. Le mobilier des intérieurs compte 63 objets générés, instanciés depuis `zones/<zone>/kit/`.
+
+Les intérieurs sont des propositions scénographiques. Leurs noms sont inventés. L’atelier d’enseignes évoque une activité attestée par les fouilles de 2005 près de l’entrée de l’abbaye (communiqué de l’Inrap du 17 janvier 2017), ailleurs que dans la maison 089. L’emplacement des bombardes dans la cour est interprété. Chaque rapport de zone sépare ce qui est mesuré, observé en photo et interprété.
+
+### Défauts connus de cet état
+
+- Les pans de bois et le logis des Fanils ont des bois droits, des teintes unies et un enduit propre. Une passe de matière et d’irrégularité a été commencée et n’est pas déposée.
+- La sablière du pan de bois de la maison 089 passe sur la tête de la baie du rez-de-chaussée. Deux jardinières d’origine traversent le pan de bois de la maison 042. Les pans de bois du Chapeau Blanc sont peu lisibles dans l’ombre de la ruelle. La galerie des Terrasses fait 4,2 m de haut, plus que sur la photo.
+- Le sable de l’estran recouvre le pavé de la courette des Fanils. Les arcs latéraux y sont aveugles alors qu’ils sont ouverts en réalité.
+- Deux écus restent seuls sur le mur de la cour de l’Avancée. Un poteau directionnel est dans le passage au pied du Grand Degré. Un vantail du lit clos du logis semble flotter.
+- La taille des sabots de la Maison des venelles a été ramenée de 0,30 à 0,13 m dans la configuration après la construction contrôlée. Cette valeur n’a pas été reconstruite.
+- La rampe du poulain a été jugée sur des vues rendues sans les collections intérieures de l’abbaye. Elle reste à revoir scène complète.
+- La grille de marche n’est pas recalculée et les films ne sont pas recalculés.
+
+### Vues de l’abbaye
+
+`vues.py` retire par défaut trois collections lourdes (« Salles basses », « Cloître et réfectoire », « Église haute ») pour alléger les vues de rue. Sans elles, le bas des murs de l’abbatiale manque. Toute vue de l’abbaye ou de ses abords se rend avec `MSM_COMPLET=1`.
+
+![Porte des Fanils, avant et après](../../Controle/Rue/fanils-avant-apres.jpg)
+![Intérieurs neufs du bas de la rue](../../Controle/Rue/interieurs-a-avant-apres.jpg)
+

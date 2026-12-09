@@ -6,7 +6,8 @@
 2. Épi de faîtage en fer et girouette sur le cône du moulin de la tour Gabriel : la tige est visible sur les photos
    Commons (2015, 2022) ; le dessin de la girouette est interprété.
 3. Vantaux de chêne ouverts contre les piédroits, à l'entrée sud du passage voûté du logis des Fanils
-   (Cours des Fanils) : interprétation, aucune photo consultée ne montre ce passage de l'intérieur.
+   (Cours des Fanils) : interprétation de la première vague. Construits seulement si la clé "vantaux" est présente :
+   la deuxième vague (zone fanils) les a reportés à la porte du corps de garde, d'après photos.
 
 Chaque ouvrage se cale par lancers de rayons sur la maquette d'origine. Rien n'est supprimé ni masqué.
 """
@@ -128,5 +129,6 @@ def construire(scene, cfg, coll, rue):
     dg = bpy.context.evaluated_depsgraph_get(); c = cfg["ouest"]; j = []
     j += cheminees(scene, dg, coll, c["cheminees"])
     j += girouette(scene, dg, coll, c["girouette"])
-    j += vantaux(scene, dg, coll, c["vantaux"], rue)
+    if "vantaux" in c:                                                         # retirés par la zone fanils (deuxième vague), voir note_vantaux
+        j += vantaux(scene, dg, coll, c["vantaux"], rue)
     return j

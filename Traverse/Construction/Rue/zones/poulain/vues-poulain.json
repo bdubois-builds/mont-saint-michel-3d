@@ -1,0 +1,87 @@
+[
+ {
+  "key": "p1",
+  "x": 10,
+  "y": -330,
+  "z": 6.0,
+  "az": 354.3,
+  "pitch": 7.6,
+  "fov": 20,
+  "h": 2.0,
+  "note": "digue, plein sud (distance 287 m)"
+ },
+ {
+  "key": "p2",
+  "x": -200,
+  "y": -250,
+  "z": 6.0,
+  "az": 41.4,
+  "pitch": 8.0,
+  "fov": 20,
+  "h": 2.0,
+  "note": "estran sud-ouest (distance 275 m)"
+ },
+ {
+  "key": "p3",
+  "x": 120,
+  "y": -260,
+  "z": 6.0,
+  "az": 327.3,
+  "pitch": 8.5,
+  "fov": 18,
+  "h": 2.0,
+  "note": "estran sud-est, près de la digue (distance 257 m)"
+ },
+ {
+  "key": "p4",
+  "x": -90,
+  "y": -200,
+  "z": 6.0,
+  "az": 24.6,
+  "pitch": 12.6,
+  "fov": 28,
+  "h": 2.0,
+  "note": "grève sud-sud-ouest, plus près (distance 172 m)"
+ },
+ {
+  "key": "c1",
+  "x": -18.3,
+  "y": -56.5,
+  "z": 34.7,
+  "az": 0,
+  "pitch": 38,
+  "fov": 75,
+  "note": "pied de la rampe, chemin de ronde abbatial, vers le haut (comme PSmichel4297)"
+ },
+ {
+  "key": "c2",
+  "x": -32.0,
+  "y": -56.0,
+  "z": 32.5,
+  "az": 32,
+  "pitch": 32,
+  "fov": 70,
+  "note": "chemin de ronde abbatial à l'ouest, rampe de trois quarts"
+ },
+ {
+  "key": "c3",
+  "x": -18.7,
+  "y": -32.5,
+  "z": 66.0,
+  "h": 1.6,
+  "az": 182,
+  "pitch": -42,
+  "fov": 80,
+  "note": "haut de la rampe, vers le bas (comme Monte-charge prison 2009)"
+ },
+ {
+  "key": "c4",
+  "x": -60.0,
+  "y": -75.0,
+  "z": 27.0,
+  "az": 40,
+  "pitch": 22,
+  "fov": 60,
+  "note": "montée aux Poulains, vers la rampe et l'abbaye"
+ }
+]

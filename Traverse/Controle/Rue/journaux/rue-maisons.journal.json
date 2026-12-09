@@ -1,0 +1,60 @@
+[
+ {
+  "facade": "060 • maison du Chapeau Blanc, ruelle des Pieds Rouges",
+  "mur": "Baies   ·   Maison.024",
+  "longueur": 9.0,
+  "sol": 31.56,
+  "egout": 38.6,
+  "a": [
+   76.28,
+   -34.51,
+   36.0
+  ],
+  "normale": [
+   0.704,
+   -0.711,
+   0.0
+  ],
+  "triangles": 2052,
+  "etat": "construit"
+ },
+ {
+  "facade": "084 • Les Terrasses, galerie vitrée sur le chemin de ronde",
+  "mur": "084   Les Terrasses Poulard",
+  "longueur": 10.65,
+  "sol": 18.12,
+  "egout": 28.36,
+  "a": [
+   132.8,
+   16.82,
+   25.36
+  ],
+  "normale": [
+   0.985,
+   0.175,
+   0.0
+  ],
+  "triangles": 1368,
+  "etat": "construit"
+ },
+ {
+  "epis": "Maison de l'Artichaut, faîtage de la galerie sur rue",
+  "faitage": [
+   [
+    78.8,
+    -100.5,
+    19.0
+   ],
+   [
+    80.0,
+    -103.35,
+    19.05
+   ]
+  ],
+  "longueur": 3.09,
+  "zmax": 19.05,
+  "impacts": 514,
+  "etat": "posés",
+  "nombre": 2
+ }
+]

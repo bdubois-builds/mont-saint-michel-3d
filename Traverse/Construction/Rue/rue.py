@@ -7,6 +7,44 @@ Sans nom en .blend, la scène est seulement construite (essai à blanc) et chaqu
 
 Les façades sont retrouvées par lancer de rayons sur la maquette. Les maisons traitées ont été choisies en
 comparant les rendus aux photos Panoramax du 14 juillet 2024 (voir LIRE.md). Aucun pixel de photo n'est utilisé.
+
+Clés d'une façade (liste "facades"). Les premières existaient déjà : nom, s + cote ("g"/"d") ou o + d (+ s_ref, z),
+bois, torchis, limite [amont, aval], rdc, ressaut, encorbellement, trame, vitrage, niveaux (partage toute la hauteur
+du mur en n étages), rehausse, type ("essentage"), graine, part_bois, part_torchis.
+
+Le nom de "collection" peut dépasser 63 octets : la propriété de scène « Habillage • … » qui marque la configuration
+appliquée est alors abrégée (cle_scene), ce qui faisait planter la version précédente.
+
+Clés ajoutées par la relecture de la deuxième vague. Toutes sont optionnelles : une configuration qui n'en porte
+aucune produit exactement la même géométrie et le même journal qu'avant.
+    etages        nombre d'étages en bois à partir du plancher du premier. Le pan de bois s'arrête alors à
+                  rdc + etages × h_etage au lieu de monter jusqu'à l'égout de la maquette (souvent plus haute que
+                  la maison réelle). Sans cette clé, rien ne change : "niveaux" et la hauteur du mur décident.
+    h_etage       hauteur d'un étage borné, en mètres (2,7 par défaut).
+    haut          ce qui finit le mur au-dessus des étages bornés : "mur" (défaut, le mur d'origine de la maquette
+                  reste visible au-dessus d'un petit toit d'ardoise), "ardoise" ou "essentes" (bardage jusqu'à
+                  l'égout, qui se lit comme un comble ; "essentes" reprend la teinte "bois" de la façade).
+    nu_haut       saillie de ce bardage haut par rapport au mur, en mètres (0,10 par défaut ; 0,40 s'il faut
+                  couvrir un ressaut du mur d'origine).
+    toit          montée du petit toit d'ardoise qui couvre la tête du pan de bois, en mètres (0,16 par défaut).
+    lucarnes      nombre de petites baies dans le bardage haut (0 par défaut).
+    eviter_baies  true : la tête des étages bornés glisse de ± 0,9 m au plus pour ne pas couper une fenêtre de la
+                  maquette (objets « Baies… » et « Vitrage… » lus par rayons). Le journal dit le glissement, ou
+                  "baie coupée" si aucune bande libre n'existe, et compte les rangs de baies sous la sablière basse.
+                  Coût : 30 à 60 s de rayons par façade sur la maquette complète.
+    potelets      nombre de potelets dans une travée pleine (1 par défaut ; 0 pour de grands panneaux, 2 ou 3 pour
+                  un colombage serré).
+    croix         part des allèges en croix de Saint-André (0,55 par défaut ; 0 aucune, 1 toutes).
+    echarpes      "angles" (défaut : décharges obliques aux deux travées de rive), "aucune", "toutes" (une décharge
+                  dans chaque travée pleine, en alternance).
+    appuis        true : appui de fenêtre saillant et mouluré sous chaque baie.
+    vitre         "sombre" ou une teinte "#rrggbb" : vitrage sombre et réfléchissant à la place de la grisaille
+                  claire, qui se lisait comme un vitrage aveugle posé sur l'enduit.
+    lambrequin    teinte "#rrggbb" : frise en dents de scie au pied d'un essentage (observée sur 011).
+    rangs         pas des rangs d'un essentage, en mètres (0,17 par exemple) : chaque rang avance de 9 mm et porte
+                  une ombre, sans quoi le bardage se lit comme un enduit taché. À employer avec "vitre".
+Avec "etages", le journal de la façade gagne : etages, tete (altitude de la tête du bois), reste (mur au-dessus), haut.
+Exemple, galerie d'un seul étage de 2,4 m : "etages": 1, "h_etage": 2.4, "haut": "mur".
 """
 import bpy, bmesh, json, math, os, random, sys
 from mathutils import Vector, Matrix
@@ -162,6 +200,16 @@ class Peau:
              (u0, z_bas - ep, d1), (u1, z_bas - ep, d1), (u1, z_bas, d1), (u0, z_bas, d1)]
         self._faces(c, mat, "v")
 
+    def dent(self, mat, u0, u1, z_haut, z_bas, d0, d1):
+        """Dent d'un lambrequin : petit prisme triangulaire, pointe en bas."""
+        i = self._mat(mat); um = (u0 + u1) / 2
+        vs = [self.bm.verts.new(self._p(*c)) for c in ((u0, z_haut, d0), (u1, z_haut, d0), (um, z_bas, d0),
+                                                      (u0, z_haut, d1), (u1, z_haut, d1), (um, z_bas, d1))]
+        for q in ((3, 4, 5), (1, 0, 2), (0, 3, 5, 2), (4, 1, 2, 5), (0, 1, 4, 3)):
+            f = self.bm.faces.new([vs[k] for k in q]); f.material_index = i
+            for lp in f.loops:
+                lp[self.uv].uv = (lp.vert.co.x + lp.vert.co.y, lp.vert.co.z)
+
     def objet(self, nom, coll):
         bmesh.ops.recalc_face_normals(self.bm, faces=self.bm.faces[:])
         me = bpy.data.meshes.new(nom); self.bm.to_mesh(me); self.bm.free()
@@ -210,17 +258,69 @@ def relever_facade(sonde, o, d, rdc, limite=(6., 6.)):
     return dict(a=a, n=n, L=u1 - u0, sol=pied, haut=haut, objet=ob.name if ob else None)
 
 
+def relever_baies(sonde, f, z_a, z_b, pas_u=.2, pas_z=.1):
+    """Rangées du mur d'origine occupées par une baie de la maquette entre deux altitudes : liste de (z, colonnes touchées).
+    Une baie est un impact sur un objet « Baies… » ou « Vitrage… » (menuiseries, encadrements et vitrages des maisons)."""
+    a, n, L = f["a"], f["n"], f["L"]; t = Vector((n.y, -n.x, 0)); rangs = []; z = z_a
+    while z <= z_b + 1e-6:
+        k = 0; u = .1
+        while u < L:
+            r = sonde.rayon(Vector((a.x, a.y, z)) + t * u + n * 1.2, -n, 2.2)
+            if r and r[2] and r[2].name.startswith(("Baies", "Vitrage")):
+                k += 1
+            u += pas_u
+        rangs.append((z, k)); z += pas_z
+    return rangs
+
+
+def borner_etages(sonde, f, spec):
+    """Altitude de la tête des étages en bois quand la clé "etages" les borne, et ce que le relevé des baies en dit."""
+    z0 = f["sol"] + spec.get("rdc", 3.15); z1 = f["haut"] + spec.get("rehausse", 0.)
+    zn = z0 + spec["etages"] * spec.get("h_etage", 2.7); toit = spec.get("toit", .16); note = {}
+    if zn > z1 - .45:                                     # il ne reste rien à finir : tout le mur est en bois
+        return z1, dict(etages=spec["etages"], tete="égout de la maquette")
+    zt = zn
+    if spec.get("eviter_baies"):
+        rangs = relever_baies(sonde, f, min(z0 - .5, zn - 1.0), zn + 1.0 + toit)
+        def libre(c):
+            return all(k == 0 for z, k in rangs if c - .1 <= z <= c + toit + .05)
+        essais = [zn] + [zn + sg * .1 * q for q in range(1, 10) for sg in (-1, 1)]
+        zt = next((c for c in essais if z0 + 1.9 <= c <= z1 - .45 and libre(c)), None)
+        note["glissement"] = round(zt - zn, 2) if zt is not None else "baie coupée"
+        note["baies_au_pied"] = sum(1 for z, k in rangs if z0 - .45 <= z <= z0 + .13 and k)
+        zt = zn if zt is None else zt
+    note.update(etages=spec["etages"], tete=round(zt, 2), reste=round(z1 - zt, 2), haut=spec.get("haut", "mur"))
+    return zt, note
+
+
+def vitre_sombre(couleur):
+    """Vitrage vu de la rue en plein jour : sombre et réfléchissant, sans transparence."""
+    couleur = "#0c1014" if couleur in (True, "sombre") else couleur
+    nom = "Rue • vitre " + couleur; m = bpy.data.materials.get(nom)
+    if not m:
+        m = bpy.data.materials.new(nom); m.use_nodes = True; b = m.node_tree.nodes["Principled BSDF"]
+        b.inputs["Base Color"].default_value = teinte(couleur); b.inputs["Roughness"].default_value = .07
+        m.diffuse_color = teinte(couleur)
+    return m
+
+
 def pan_de_bois(coll, nom, f, spec, mats):
-    """Étages à pans de bois posés devant le mur existant, du plancher du premier à l'égout."""
+    """Étages à pans de bois posés devant le mur existant, du plancher du premier à l'égout, ou sur le nombre
+    d'étages que borne la clé "etages". Sans clé nouvelle, la suite des appels est celle de la première vague."""
     rng = random.Random(spec.get("graine", nom))
     bois, torchis, verre, ardoise = mats
     L = f["L"]; z0 = f["sol"] + spec.get("rdc", 3.15); z1 = f["haut"] + spec.get("rehausse", 0.)
     if L < 1.6 or z1 - z0 < 1.9:
         return None
-    n = spec.get("niveaux") or max(1, round((z1 - z0) / 2.75)); h = (z1 - z0) / n
+    if spec.get("etages"):
+        zt = f.get("z_bois", z1); n = spec["etages"]
+    else:
+        zt = z1; n = spec.get("niveaux") or max(1, round((z1 - z0) / 2.75))
+    h = (zt - z0) / n
     g = Peau(f["a"], f["n"], L)
     enc0 = spec.get("encorbellement", .28); pas = spec.get("ressaut", .14); ep = .045
     essente = spec.get("type") == "essentage"                # bardage de bardeaux : ni poteaux ni décharges apparents
+    potelets = spec.get("potelets", 1); p_croix = spec.get("croix", .55); echarpes = spec.get("echarpes", "angles")
     trame = max(2, round(L / spec.get("trame", 1.15)))
     axes = [.09 + (L - .18) * i / trame for i in range(trame + 1)]
     for k in range(n):
@@ -230,6 +330,15 @@ def pan_de_bois(coll, nom, f, spec, mats):
         g.boite(bois, -.03, L + .03, zb - .17, zb - .11, -.02, d * .55, "h")       # moulure d'entretoise
         for u in axes:
             g.console(bois, u, zb - .11, .13, .34 if k == 0 else .22, -.02 if k == 0 else d - pas + ep - .01, d + ep)
+        if k == 0 and spec.get("lambrequin"):                                     # frise en dents de scie sous le bardage
+            frise = variante("Village  •  Bois ancien", "Rue • lambrequin " + spec["lambrequin"], spec["lambrequin"], .8)
+            nd = max(4, round(L / .21)); g.boite(frise, 0, L, zb - .2, zb - .13, d + ep + .02, d + ep + .045, "h")
+            for q in range(nd):
+                g.dent(frise, L * q / nd, L * (q + 1) / nd, zb - .2, zb - .37, d + ep + .02, d + ep + .045)
+        if spec.get("rangs"):                                                     # rangs de bardeaux ou de clins en léger relief
+            pr = spec["rangs"]; nr = max(1, int((zh - .15 - zb - .13) / pr))
+            for q in range(nr):
+                zr = zb + .13 + q * pr; g.boite(torchis, 0, L, zr, zr + pr * .45, d, d + .009)
         g.boite(bois, 0, L, zh - .15, zh, d, d + ep, "h")                         # sablière haute
         appui = zb + .13 + min(.92, (h - .28) * .36); linteau = min(zh - .15 - .32, appui + 1.22)
         if not essente:
@@ -250,27 +359,57 @@ def pan_de_bois(coll, nom, f, spec, mats):
                     g.boite(bois, A, B, zm - .014, zm + .014, d + .012, d + .028, "h")
                 g.boite(bois, A - .05, B + .05, appui - .05, appui + .05, d, d + ep, "h")
                 g.boite(bois, A - .05, B + .05, linteau - .05, linteau + .05, d, d + ep, "h")
+                if spec.get("appuis"):                                            # appui saillant et sa moulure
+                    g.boite(bois, A - .1, B + .1, appui - .02, appui + .05, d + ep, d + ep + .085, "h")
+                    g.boite(bois, A - .07, B + .07, appui - .075, appui - .02, d + ep, d + ep + .045, "h")
                 if essente:
                     for ub in (A - .03, B + .03):
                         g.boite(bois, ub - .03, ub + .03, appui - .05, linteau + .05, d, d + ep)
-                elif rng.random() < .55:                                          # croix de Saint-André en allège
+                elif rng.random() < p_croix:                                      # croix de Saint-André en allège
                     g.bande(bois, A, zb + .13, B, appui - .055, .07, d, d + ep - .012)
                     g.bande(bois, B, zb + .13, A, appui - .055, .07, d, d + ep - .012)
                 else:
                     um = (A + B) / 2; g.boite(bois, um - .04, um + .04, zb + .13, appui - .055, d, d + ep - .012)
             elif not essente:
-                if bout:                                                          # écharpe vers l'angle
-                    (ua, ub) = (A, B) if i == 0 else (B, A)
+                if (bout and echarpes == "angles") or echarpes == "toutes":       # décharge oblique
+                    (ua, ub) = (A, B) if (i == 0 if echarpes == "angles" else i % 2 == 0) else (B, A)
                     g.bande(bois, ub, zb + .13, ua, zh - .15, .085, d, d + ep - .01)
-                else:
+                elif potelets == 1:
                     um = (A + B) / 2; g.boite(bois, um - .04, um + .04, zb + .13, zh - .15, d, d + ep - .012)
+                else:
+                    for q in range(1, potelets + 1):
+                        um = A + (B - A) * q / (potelets + 1)
+                        g.boite(bois, um - .04, um + .04, zb + .13, zh - .15, d, d + ep - .012)
             um = (A + B) / 2
             if not essente:
                 g.boite(bois, um - .035, um + .035, linteau + .055, zh - .15, d, d + ep - .014)  # potelet d'imposte
         for u_bord, sens in ((0., -1), (L, 1)):                                   # poteaux corniers en retour
             g.boite(bois, min(u_bord, u_bord + sens * ep), max(u_bord, u_bord + sens * ep), zb - .11, zh, -.02, d + ep)
-    dh = enc0 + (n - 1) * pas
-    g.pente(ardoise, -.08, L + .08, z1 + .16, z1 - .04, -.06, dh + ep + .14)
+    dh = enc0 + (n - 1) * pas; toit = spec.get("toit", .16)
+    if zt < z1 and spec.get("haut") in ("ardoise", "essentes"):
+        # Le mur de la maquette dépasse les étages observés : un bardage le couvre jusqu'à l'égout et se lit comme un comble.
+        peau = torchis if spec["haut"] == "essentes" and essente else ardoise
+        if spec["haut"] == "essentes" and not essente:
+            peau = variante("Bardeaux gris • efflorescences et lichens", "Rue • essentes " + spec["bois"], spec["bois"], .45)
+        da = spec.get("nu_haut", .1)
+        g.pente(ardoise, -.08, L + .08, zt + toit, zt - .04, da - .02, dh + ep + .14)   # coyau au-dessus du pan de bois
+        g.boite(peau, 0, L, zt, z1, -.06, da)
+        g.boite(bois, -.02, L + .02, z1 - .12, z1, da, da + .05, "h")                   # planche de rive sous l'égout
+        nl = spec.get("lucarnes", 0); bas = zt + toit + .35
+        if nl and z1 - bas > 1.35:
+            hl = min(1.05, z1 - bas - .45); zl = bas + (z1 - .25 - bas - hl) / 2
+            for q in range(nl):
+                um = L * (q + .5) / nl
+                g.boite(verre, um - .32, um + .32, zl, zl + hl, da, da + .012)
+                g.boite(bois, um - .008, um + .008, zl, zl + hl, da + .012, da + .03)
+                g.boite(bois, um - .32, um + .32, zl + hl * .5 - .012, zl + hl * .5 + .012, da + .012, da + .028, "h")
+                for ub in (um - .36, um + .36):
+                    g.boite(bois, ub - .04, ub + .04, zl - .05, zl + hl + .05, da, da + .05)
+                g.boite(bois, um - .44, um + .44, zl - .07, zl, da, da + .09, "h")
+                g.boite(bois, um - .4, um + .4, zl + hl, zl + hl + .07, da, da + .06, "h")
+        g.pente(ardoise, -.08, L + .08, z1 + .16, z1 - .04, -.06, da + .14)
+    else:
+        g.pente(ardoise, -.08, L + .08, zt + toit, zt - .04, -.06, dh + ep + .14)
     ob = g.objet(("Essentage   ·   " if essente else "Pan de bois   ·   ") + nom, coll)
     ob["msm_source"] = "restitution d’après photos Panoramax 2024, structure dessinée pour la visite"
     return ob
@@ -363,12 +502,23 @@ def couleurs_mats(liste):
 
 
 # ---------------------------------------------------------------- assemblage
+def cle_scene(nom_coll):
+    """Nom de la propriété de scène qui marque une configuration appliquée. Blender limite ces noms à 63 octets UTF-8 :
+    au-delà, le nom est coupé sur un caractère entier et suivi d'une empreinte courte, pour rester unique."""
+    cle = "Habillage • " + nom_coll; octets = cle.encode("utf-8")
+    if len(octets) <= 63:
+        return cle
+    import hashlib
+    return octets[:54].decode("utf-8", "ignore").rstrip() + " " + hashlib.md5(octets).hexdigest()[:8]
+
+
 def appliquer(scene, chemin_config):
     cfg = json.load(open(chemin_config)); base = os.path.dirname(os.path.abspath(chemin_config))
     axe = charger_axe(os.path.join(base, cfg.get("axe", "axe_grande_rue.json")))
     DOSSIERS_KIT[:] = [os.path.join(base, "kit")]
     nom_coll = cfg.get("collection", COLLECTION)
-    if nom_coll in bpy.data.collections:
+    # Un nom de plus de 63 octets est tronqué par Blender : la collection ne se retrouve plus par son nom, la clé de scène si.
+    if nom_coll in bpy.data.collections or (len(nom_coll.encode("utf-8")) > 63 and scene.get(cle_scene(nom_coll))):
         print("RUE déjà appliquée :", nom_coll); return []
     coll = bpy.data.collections.new(nom_coll); scene.collection.children.link(coll)
     gabarits = bpy.data.collections.get("Habillage • gabarits du mobilier")
@@ -391,6 +541,8 @@ def appliquer(scene, chemin_config):
         if "o" in e and "z" not in e:
             o.z = station(axe, e.get("s_ref", 50))[0].z
         f = relever_facade(sonde, o, d, e.get("rdc", 3.15), tuple(e.get("limite", (6., 6.))))
+        if f and e.get("etages"):                                    # étages bornés : la tête se décide sur le mur d'origine
+            f["z_bois"], f["note"] = borner_etages(sonde, f, e)
         plans.append((e, f))
     for e, f in plans:
         if not f:
@@ -400,10 +552,12 @@ def appliquer(scene, chemin_config):
             torchis = variante("Bardeaux gris • efflorescences et lichens", "Rue • essentes " + e["bois"], e["bois"], e.get("part_torchis", .45))
         else:
             torchis = variante("Village  •  Enduit de chaux", "Rue • hourdis " + e["torchis"], e["torchis"], e.get("part_torchis", .8))
-        ob = pan_de_bois(coll, e["nom"], f, e, (bois, torchis, verre, ardoise))
+        ob = pan_de_bois(coll, e["nom"], f, e, (bois, torchis, vitre_sombre(e["vitre"]) if e.get("vitre") else verre, ardoise))
         journal.append(dict(facade=e["nom"], mur=f["objet"], longueur=round(f["L"], 2), sol=round(f["sol"], 2), egout=round(f["haut"], 2),
                             a=[round(c, 2) for c in f["a"]], normale=[round(c, 3) for c in f["n"]],
                             triangles=sum(len(p.vertices) - 2 for p in ob.data.polygons) if ob else 0, etat="construit" if ob else "trop petit"))
+        if f.get("note"):
+            journal[-1].update(f["note"])
     bpy.context.view_layer.update(); sonde = Sonde(scene)                 # le mobilier s'accroche aussi aux pans de bois neufs
     poses = []
     for e in cfg.get("objets", []):
@@ -448,7 +602,7 @@ def appliquer(scene, chemin_config):
         sp = importlib.util.spec_from_file_location(os.path.splitext(fichier)[0], os.path.join(base, fichier))
         mod = importlib.util.module_from_spec(sp); sp.loader.exec_module(mod)
         journal += mod.construire(scene, cfg, coll, sys.modules[__name__]) or []
-    scene["Habillage • " + nom_coll] = True
+    scene[cle_scene(nom_coll)] = True
     for j in journal:
         print("RUE", json.dumps(j, ensure_ascii=False), flush=True)
     return journal

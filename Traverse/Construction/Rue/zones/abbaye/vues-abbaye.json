@@ -1,0 +1,179 @@
+[
+ {
+  "key": "t165",
+  "x": 60.11,
+  "y": 55.97,
+  "z": 38.09,
+  "az": 356,
+  "pitch": -4,
+  "fish": 17.7,
+  "photo": "thosam 444bf716"
+ },
+ {
+  "key": "t166",
+  "x": 58.49,
+  "y": 60.99,
+  "z": 38.28,
+  "az": 341,
+  "pitch": -4,
+  "fish": 17.7,
+  "photo": "thosam c39179fb"
+ },
+ {
+  "key": "t167",
+  "x": 58.01,
+  "y": 62.47,
+  "z": 38.33,
+  "az": 13,
+  "pitch": -4,
+  "fish": 17.7,
+  "photo": "thosam e091749c"
+ },
+ {
+  "key": "pl",
+  "x": 61.6,
+  "y": 55.0,
+  "z": 38.0,
+  "az": 270,
+  "pitch": -4,
+  "fish": 17.7,
+  "note": "placette, vers le mur ouest"
+ },
+ {
+  "key": "e1",
+  "x": 50.2,
+  "y": 55.5,
+  "z": 42.0,
+  "az": 183,
+  "pitch": 8,
+  "fish": 17.7
+ },
+ {
+  "key": "e2",
+  "x": 49.9,
+  "y": 42.8,
+  "z": 47.4,
+  "az": 180,
+  "pitch": 8,
+  "fish": 17.7
+ },
+ {
+  "key": "e3",
+  "x": 49.7,
+  "y": 30.0,
+  "z": 51.7,
+  "az": 187,
+  "pitch": 16,
+  "fish": 17.7
+ },
+ {
+  "key": "e5",
+  "x": 48.0,
+  "y": 22.0,
+  "z": 52.6,
+  "az": 180,
+  "pitch": 12,
+  "fish": 17.7,
+  "expo": 1.4
+ },
+ {
+  "key": "i2",
+  "x": 32.87,
+  "y": -3.0,
+  "z": 64.85,
+  "az": 224,
+  "pitch": 6,
+  "fish": 17.7,
+  "note": "référence Machicoulis"
+ },
+ {
+  "key": "i6",
+  "x": -19.43,
+  "y": -26.71,
+  "z": 80.1,
+  "az": 5,
+  "pitch": 10,
+  "fish": 17.7,
+  "note": "référence Gaultier"
+ },
+ {
+  "key": "i8",
+  "x": -19.82,
+  "y": -26.19,
+  "z": 80.1,
+  "az": 102,
+  "pitch": -4,
+  "fish": 17.7,
+  "photo": "mapcomplete 4c55f9ad"
+ },
+ {
+  "key": "g1",
+  "x": -17.5,
+  "y": -24.5,
+  "z": 80.08,
+  "az": 290,
+  "pitch": -5,
+  "fish": 17.7,
+  "note": "Saut-Gaultier, banc et portail"
+ },
+ {
+  "key": "i9",
+  "x": -45.0,
+  "y": -9.5,
+  "z": 79.95,
+  "az": 82,
+  "pitch": 14,
+  "fish": 17.7,
+  "note": "référence Portail"
+ },
+ {
+  "key": "i12",
+  "x": -40.0,
+  "y": -5.0,
+  "z": 79.95,
+  "az": 150,
+  "pitch": 2,
+  "fish": 17.7
+ },
+ {
+  "key": "w1",
+  "x": -38.0,
+  "y": -1.5,
+  "z": 80.0,
+  "az": 75,
+  "pitch": 4,
+  "fish": 17.7,
+  "note": "façade occidentale, porte nord et descente"
+ },
+ {
+  "key": "p4",
+  "x": 2.8,
+  "y": -52.8,
+  "z": 41.9,
+  "az": 350,
+  "pitch": 35,
+  "fish": 17.7,
+  "note": "chemin de ronde abbatial, vers le poulain"
+ },
+ {
+  "key": "c1",
+  "x": -17.5,
+  "y": -19.5,
+  "z": 80.08,
+  "az": 331,
+  "pitch": 42,
+  "fov": 50,
+  "note": "contrôle : gargouille de l’épaule est du portail sud"
+ },
+ {
+  "key": "c2",
+  "x": 47.6,
+  "y": 19.0,
+  "z": 53.9,
+  "az": 176,
+  "pitch": 10,
+  "fish": 17.7,
+  "expo": 1.6,
+  "note": "contrôle : main courante de bois de l’escalier du Gouffre"
+ }
+]

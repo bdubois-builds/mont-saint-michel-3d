@@ -6,13 +6,25 @@
    "nom": "042 • rive ouest, face à la placette",
    "s": 54,
    "cote": "g",
-   "bois": "#6b5a4a",
+   "bois": "#9a8c74",
    "torchis": "#e9e6dc",
    "limite": [
     4.5,
     4.5
    ],
-   "ressaut": 0.09
+   "ressaut": 0.09,
+   "etages": 3,
+   "h_etage": 2.7,
+   "haut": "ardoise",
+   "lucarnes": 3,
+   "toit": 0.45,
+   "trame": 1.0,
+   "croix": 0,
+   "echarpes": "aucune",
+   "vitrage": 0.6,
+   "appuis": true,
+   "vitre": "sombre",
+   "revue": "t094 : trois rangs de fenêtres sous le toit (le relevé en compte deux), grille régulière de bois beige clair sans croix ; la première vague en posait quatre"
   },
   {
    "nom": "039 • rive est, maison rouge",
@@ -24,7 +36,15 @@
     3.0,
     1.6
    ],
-   "ressaut": 0.1
+   "ressaut": 0.1,
+   "etages": 2,
+   "h_etage": 2.75,
+   "haut": "ardoise",
+   "toit": 0.4,
+   "croix": 0,
+   "appuis": true,
+   "vitre": "sombre",
+   "revue": "t096 : deux étages de bois rouge à potelets droits, sans croix ; trois dans la première vague"
   },
   {
    "nom": "039 • rive est, maison gris-vert",
@@ -36,7 +56,17 @@
     1.6,
     3.0
    ],
-   "ressaut": 0.1
+   "ressaut": 0.1,
+   "etages": 2,
+   "h_etage": 2.75,
+   "haut": "ardoise",
+   "lucarnes": 2,
+   "toit": 0.4,
+   "potelets": 3,
+   "croix": 0,
+   "echarpes": "aucune",
+   "vitre": "sombre",
+   "revue": "t097 : colombage serré gris-vert, deux étages ; trois dans la première vague"
   },
   {
    "nom": "009 • au coude de la rue",
@@ -48,20 +78,72 @@
     3.0,
     3.0
    ],
-   "ressaut": 0.1
+   "ressaut": 0.1,
+   "etages": 1,
+   "h_etage": 2.6,
+   "haut": "mur",
+   "toit": 0.5,
+   "potelets": 2,
+   "croix": 0,
+   "echarpes": "aucune",
+   "vitrage": 0.4,
+   "appuis": true,
+   "vitre": "sombre",
+   "revue": "t093 à t095 : un étage de bois vert sous le toit, potelets droits et serrés ; la première vague montait deux étages jusqu'à la pointe du pignon et dépassait des rampants"
   },
   {
    "nom": "077 • adossée au rempart",
    "s": 47,
    "cote": "d",
    "bois": "#4a504c",
-   "torchis": "#e9dba6",
+   "torchis": "#e3d6a2",
    "limite": [
     3.5,
     3.5
    ],
    "rdc": 2.9,
-   "ressaut": 0.1
+   "ressaut": 0.1,
+   "etages": 1,
+   "h_etage": 2.6,
+   "haut": "ardoise",
+   "nu_haut": 0.4,
+   "toit": 0.35,
+   "trame": 1.6,
+   "potelets": 0,
+   "croix": 0,
+   "echarpes": "aucune",
+   "vitrage": 1.0,
+   "vitre": "sombre",
+   "revue": "t092 : un seul étage à grands panneaux crème sous le toit ; deux étages à croix dans la première vague"
+  },
+  {
+   "nom": "009 • façade sur le coude",
+   "o": [
+    87.6,
+    -95.8
+   ],
+   "d": [
+    0.92,
+    -0.39
+   ],
+   "s_ref": 50,
+   "bois": "#3f7a72",
+   "torchis": "#eee2bc",
+   "limite": [
+    4.5,
+    4.5
+   ],
+   "etages": 1,
+   "h_etage": 2.6,
+   "haut": "ardoise",
+   "toit": 0.5,
+   "potelets": 2,
+   "croix": 0,
+   "echarpes": "aucune",
+   "vitrage": 0.35,
+   "appuis": true,
+   "vitre": "sombre",
+   "revue": "t093, t094 : la grande façade verte des Lutins regarde le bas de la rue ; la première vague n'avait habillé que le petit côté (3,6 m) et laissait ce mur en pierre à volets verts"
   }
  ],
  "objets": [

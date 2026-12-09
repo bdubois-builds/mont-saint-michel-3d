@@ -28,7 +28,16 @@
    "ressaut": 0.06,
    "encorbellement": 0.24,
    "photos": "t105, t106",
-   "releve": "zones/releve/maisons.json, 011 partie basse"
+   "releve": "zones/releve/maisons.json, 011 partie basse",
+   "etages": 1,
+   "h_etage": 2.7,
+   "haut": "mur",
+   "eviter_baies": true,
+   "toit": 0.45,
+   "lambrequin": "#dcd9d0",
+   "rangs": 0.18,
+   "vitre": "sombre",
+   "revue": "t106 : un étage bardé sur un lambrequin en dents de scie ; trois étages dans la première vague"
   },
   {
    "nom": "011 • hôtel à pans de bois gris",
@@ -43,7 +52,16 @@
    "rdc": 3.0,
    "ressaut": 0.1,
    "photos": "t107",
-   "teinte_releve": "#6d6d68 / #ebe8df (relevé documentaire, plus sombre que la lecture des photos)"
+   "teinte_releve": "#6d6d68 / #ebe8df (relevé documentaire, plus sombre que la lecture des photos)",
+   "etages": 1,
+   "h_etage": 2.7,
+   "haut": "mur",
+   "eviter_baies": true,
+   "toit": 0.45,
+   "echarpes": "toutes",
+   "croix": 0,
+   "vitre": "sombre",
+   "revue": "t107 : un étage, décharges obliques, égout juste au-dessus ; trois étages dans la première vague"
   },
   {
    "nom": "088 • essentage sur rue",
@@ -60,7 +78,10 @@
    "ressaut": 0.05,
    "encorbellement": 0.2,
    "photos": "t117, t118",
-   "releve": "zones/releve/maisons.json, 088"
+   "releve": "zones/releve/maisons.json, 088",
+   "rangs": 0.17,
+   "vitre": "sombre",
+   "revue": "t118 : un étage de bardeaux gris-brun ; sans relief, le matériau se lisait comme un enduit sombre taché. Teinte laissée telle quelle, plus sombre que la photo"
   },
   {
    "nom": "088 • essentage du pignon sud",
@@ -85,7 +106,10 @@
    "encorbellement": 0.2,
    "photos": "t116, t117",
    "releve": "zones/releve/maisons.json, 088",
-   "rehausse": -3.0
+   "rehausse": -3.0,
+   "rangs": 0.17,
+   "vitre": "sombre",
+   "revue": "t116, t117 : pignon bardé jusqu'à la pointe ; la pointe reste posée par haut.py, sans rangs, et un essai de teinte plus claire la laissait sombre"
   },
   {
    "nom": "089 • étage sur boutique",
@@ -99,7 +123,16 @@
    ],
    "rdc": 3.0,
    "ressaut": 0.1,
-   "photos": "t120"
+   "photos": "t120",
+   "etages": 2,
+   "h_etage": 2.7,
+   "haut": "mur",
+   "eviter_baies": true,
+   "toit": 0.45,
+   "potelets": 2,
+   "croix": 0,
+   "vitre": "sombre",
+   "revue": "t120 : un étage visible au-dessus de la boutique, la suite hors cadre ; trois étages dans la première vague"
   },
   {
    "nom": "031 • en retrait de la 2e volée",
@@ -114,7 +147,11 @@
    "rdc": 3.55,
    "ressaut": 0.08,
    "photos": "t123 à t125",
-   "teinte_releve": "#5d5d58 / #eeeeea"
+   "teinte_releve": "#5d5d58 / #eeeeea",
+   "croix": 1.0,
+   "appuis": true,
+   "vitre": "sombre",
+   "revue": "t124 : un étage (déjà juste), croix de Saint-André sous les fenêtres"
   },
   {
    "nom": "013 • corps sur rue",
@@ -131,7 +168,15 @@
    "photos": "t124, t126, t127",
    "encorbellement": 0.4,
    "teinte_photo": "#45464a / #ecebe6",
-   "releve": "fort surplomb, bois sombre"
+   "releve": "fort surplomb, bois sombre",
+   "etages": 2,
+   "h_etage": 2.75,
+   "haut": "ardoise",
+   "toit": 0.3,
+   "potelets": 2,
+   "croix": 0,
+   "vitre": "sombre",
+   "revue": "t126, t127 : colombage serré sombre ; nombre d'étages incertain (on ne voit que le dessous)"
   }
  ],
  "auvents": [

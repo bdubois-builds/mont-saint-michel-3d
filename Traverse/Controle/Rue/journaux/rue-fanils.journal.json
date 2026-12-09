@@ -1,0 +1,212 @@
+[
+ {
+  "ouvrage": "murets de la maquette remplacés par les murs du corps de garde",
+  "objet": "Murets, terrasses et garde-corps",
+  "sommets_masques": 484,
+  "etat": "masqués par modificateur, non supprimés"
+ },
+ {
+  "ouvrage": "murets de la maquette remplacés par les murs du corps de garde",
+  "objet": "Moellons • Murets, terrasses et garde-corps",
+  "sommets_masques": 0,
+  "etat": "rien dans l'emprise"
+ },
+ {
+  "ouvrage": "porte charretière du corps de garde",
+  "pos": [
+   -47.92,
+   -102.67
+  ],
+  "sol": 6.81,
+  "largeur": 3.5,
+  "naissance": 3.0,
+  "clef": 4.1,
+  "tirant_d_air_mini": 3.0,
+  "longueur": 3.43,
+  "biais_degres": 7.2,
+  "etat": "construit"
+ },
+ {
+  "ouvrage": "corps de garde",
+  "trace": [
+   [
+    -43.07,
+    -97.64
+   ],
+   [
+    -54.01,
+    -108.97
+   ],
+   [
+    -71.39,
+    -99.49
+   ]
+  ],
+  "profondeur": 3.4,
+  "egout": 11.61,
+  "faite": 13.49,
+  "sol": 6.81,
+  "triangles": 1118,
+  "etat": "construit"
+ },
+ {
+  "ouvrage": "vantaux du corps de garde",
+  "largeur": 1.6,
+  "hauteur": 2.95,
+  "passage_libre": 3.3,
+  "triangles": 176,
+  "etat": "construit"
+ },
+ {
+  "ouvrage": "baie du rez-de-chaussée remplacée par un arc de l'arcade (sud-est)",
+  "objet": "Baies   ·   Maison.053",
+  "sommets_masques": 236,
+  "etat": "masqués par modificateur, non supprimés"
+ },
+ {
+  "ouvrage": "baie du rez-de-chaussée remplacée par un arc de l'arcade (sud-est)",
+  "objet": "Vitrage et détails · Baies   ·   Maison.053",
+  "sommets_masques": 4,
+  "etat": "masqués par modificateur, non supprimés"
+ },
+ {
+  "ouvrage": "baie du rez-de-chaussée remplacée par un arc de l'arcade (sud-est)",
+  "objet": "Couverture · Baies   ·   Maison.053",
+  "sommets_masques": 0,
+  "etat": "rien dans l'emprise"
+ },
+ {
+  "ouvrage": "baie du rez-de-chaussée remplacée par un arc de l'arcade (sud-est)",
+  "objet": "Baies   ·   Maison.053",
+  "sommets_masques": 144,
+  "etat": "masqués par modificateur, non supprimés"
+ },
+ {
+  "ouvrage": "baie du rez-de-chaussée remplacée par un arc de l'arcade (sud-est)",
+  "objet": "Vitrage et détails · Baies   ·   Maison.053",
+  "sommets_masques": 4,
+  "etat": "masqués par modificateur, non supprimés"
+ },
+ {
+  "ouvrage": "baie du rez-de-chaussée remplacée par un arc de l'arcade (sud-est)",
+  "objet": "Couverture · Baies   ·   Maison.053",
+  "sommets_masques": 0,
+  "etat": "rien dans l'emprise"
+ },
+ {
+  "ouvrage": "arcade du logis",
+  "face": "sud-est",
+  "sol": 7.94,
+  "plafond_maquette": 6.61,
+  "naissance": 2.65,
+  "clef": 4.4,
+  "lateraux": [
+   "arc aveugle à la place d'une baie de la maquette",
+   "arc aveugle à la place d'une baie de la maquette"
+  ],
+  "bandeau": [
+   [
+    -4.38,
+    2.82
+   ]
+  ],
+  "etat": "construit",
+  "support": "107   Maison",
+  "demi_largeur": 1.75
+ },
+ {
+  "ouvrage": "arcade du logis",
+  "face": "cour",
+  "sol": 10.02,
+  "plafond_maquette": 4.53,
+  "naissance": 2.65,
+  "clef": 4.4,
+  "lateraux": [
+   "arc aveugle",
+   "arc aveugle"
+  ],
+  "bandeau": [
+   [
+    -4.38,
+    2.42
+   ]
+  ],
+  "etat": "construit",
+  "support": "107   Maison",
+  "demi_largeur": 1.75
+ },
+ {
+  "ouvrage": "berceau du passage",
+  "s": [
+   20.8,
+   34.4
+  ],
+  "longueur": 13.6,
+  "largeur": 3.5,
+  "decalage_axe": 0.01,
+  "tirant_d_air_mini": 2.65,
+  "clef": [
+   4.4,
+   4.4
+  ],
+  "triangles": 992,
+  "etat": "construit"
+ },
+ {
+  "objet": "lanterne-suspendue",
+  "pos": [
+   -72.04,
+   -82.43,
+   14.19
+  ],
+  "sous_lanterne": 3.42,
+  "support": "berceau du passage",
+  "etat": "posé"
+ },
+ {
+  "ouvrage": "enduit clair du logis",
+  "objet": "107   Maison",
+  "materiau_origine": "Village  •  Moellons de granit",
+  "materiau_pose": "Fanils • enduit clair • Moellons de granit",
+  "etat": "matériau remplacé dans la copie"
+ },
+ {
+  "ouvrage": "enduit clair du logis",
+  "objet": "107   Maison",
+  "materiau_origine": "Village  •  Moellons et joints de sable",
+  "materiau_pose": "Fanils • enduit clair • Moellons et joints de sable",
+  "etat": "matériau remplacé dans la copie"
+ },
+ {
+  "ouvrage": "encadrements harpés",
+  "baies": 68,
+  "facades": 27,
+  "etat": "construit"
+ },
+ {
+  "ouvrage": "bandeaux d’appui et corniche",
+  "elements": 45,
+  "etat": "construit"
+ },
+ {
+  "ouvrage": "chaînes d’angle",
+  "aretes": 4,
+  "triangles": 6648,
+  "etat": "construit"
+ },
+ {
+  "ouvrage": "drapeau",
+  "pos": [
+   -59.7,
+   -87.19,
+   13.84
+  ],
+  "triangles": 74,
+  "etat": "construit"
+ },
+ {
+  "collection": "Porte des Fanils • compléments d’après photos",
+  "objets": 6,
+  "triangles_neufs": 9008
+ }
+]

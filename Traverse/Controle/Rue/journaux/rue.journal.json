@@ -15,8 +15,12 @@
    -0.607,
    0.0
   ],
-  "triangles": 3756,
-  "etat": "construit"
+  "triangles": 3156,
+  "etat": "construit",
+  "etages": 3,
+  "tete": 18.86,
+  "reste": 2.73,
+  "haut": "ardoise"
  },
  {
   "facade": "039 • rive est, maison rouge",
@@ -34,8 +38,12 @@
    0.494,
    0.0
   ],
-  "triangles": 1548,
-  "etat": "construit"
+  "triangles": 1152,
+  "etat": "construit",
+  "etages": 2,
+  "tete": 16.51,
+  "reste": 2.24,
+  "haut": "ardoise"
  },
  {
   "facade": "039 • rive est, maison gris-vert",
@@ -53,8 +61,12 @@
    0.494,
    0.0
   ],
-  "triangles": 1476,
-  "etat": "construit"
+  "triangles": 1248,
+  "etat": "construit",
+  "etages": 2,
+  "tete": 16.55,
+  "reste": 3.9,
+  "haut": "ardoise"
  },
  {
   "facade": "009 • au coude de la rue",
@@ -72,8 +84,12 @@
    0.603,
    0.0
   ],
-  "triangles": 852,
-  "etat": "construit"
+  "triangles": 312,
+  "etat": "construit",
+  "etages": 1,
+  "tete": 13.39,
+  "reste": 2.23,
+  "haut": "mur"
  },
  {
   "facade": "077 • adossée au rempart",
@@ -91,15 +107,42 @@
    0.917,
    0.0
   ],
-  "triangles": 1140,
-  "etat": "construit"
+  "triangles": 528,
+  "etat": "construit",
+  "etages": 1,
+  "tete": 13.11,
+  "reste": 1.84,
+  "haut": "ardoise"
+ },
+ {
+  "facade": "009 • façade sur le coude",
+  "mur": "Baies   ·   Maison.003",
+  "longueur": 7.5,
+  "sol": 7.56,
+  "egout": 13.79,
+  "a": [
+   94.15,
+   -100.85,
+   11.99
+  ],
+  "normale": [
+   -0.921,
+   -0.389,
+   0.0
+  ],
+  "triangles": 804,
+  "etat": "construit",
+  "etages": 1,
+  "tete": 13.31,
+  "reste": 0.47,
+  "haut": "ardoise"
  },
  {
   "objet": "enseigne-coquille",
   "s": 52,
   "pos": [
-   86.7,
-   -92.7,
+   86.73,
+   -92.71,
    11.18
   ],
   "support": "Pan de bois   ·   042 • rive ouest, face à la placette",
@@ -387,7 +430,7 @@
  },
  {
   "fanions": 56,
-  "portee": 4.13,
+  "portee": 4.15,
   "etat": "tendu"
  },
  {
@@ -397,7 +440,7 @@
  },
  {
   "fanions": 68,
-  "portee": 3.3,
+  "portee": 3.26,
   "etat": "tendu"
  },
  {

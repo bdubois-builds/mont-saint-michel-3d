@@ -1,0 +1,44 @@
+{
+ "axe": "axe-poulain.json",
+ "collection": "Poulain • versant sud",
+ "graine": 2024,
+ "facades": [],
+ "objets": [],
+ "fanions": [],
+ "kit": {},
+ "modules": [
+  "poulain.py"
+ ],
+ "poulain": {
+  "note": "rampe existante relevée par sonde_poulain.py : murets à x -19,1 et -17,4 de y -53 à -39 ; glacis haut (Tribunes) de y -38 (56,9 m) à -31 (70 m)",
+  "pied": [
+   -18.15,
+   -53.4
+  ],
+  "tete": [
+   -18.8,
+   -31.2
+  ],
+  "y_jonction": -37.9,
+  "pas": 0.5,
+  "demi_glacis": 0.65,
+  "epaisseur_rampant": 0.5,
+  "hauteur_rampant": 0.7,
+  "chaperon": 0.08,
+  "recouvrement": 0.15,
+  "ancrage": 0.5,
+  "ecart_rails": 0.32,
+  "pas_traverses": 0.55,
+  "mat_mur": "Village  •  Moellons de granit",
+  "mat_glacis": "Village  •  Pierre taillée",
+  "mat_chaperon": "Village  •  Pierre taillée",
+  "mat_bois": "Madriers de chêne fendu",
+  "teinte_mur": "#8f8576",
+  "teinte_glacis": "#a39a8a",
+  "teinte_chaperon": "#b0a796",
+  "teinte_bois": "#4a3a2a",
+  "part_teinte": 0.25,
+  "demi_degagement": 1.5,
+  "joue": 1.0
+ }
+}

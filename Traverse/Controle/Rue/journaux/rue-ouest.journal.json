@@ -50,25 +50,5 @@
   "tete": 30.36,
   "triangles": 164,
   "etat": "construit"
- },
- {
-  "ouvrage": "vantail ouvert",
-  "cote": "g",
-  "s": 20.8,
-  "support": "107   Maison",
-  "sol": 7.98,
-  "etat": "construit",
-  "plafond": 14.55,
-  "triangles": 216
- },
- {
-  "ouvrage": "vantail ouvert",
-  "cote": "d",
-  "s": 20.8,
-  "support": "107   Maison",
-  "sol": 8.07,
-  "etat": "construit",
-  "plafond": 14.55,
-  "triangles": 216
  }
 ]

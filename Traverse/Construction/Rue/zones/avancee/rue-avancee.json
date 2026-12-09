@@ -1,0 +1,194 @@
+{
+ "axe": "../../axe_grande_rue.json",
+ "graine": 1434,
+ "collection": "Avancée • compléments",
+ "facades": [],
+ "kit": {},
+ "objets": [],
+ "fanions": [
+  {
+   "s": 23.5,
+   "h": 5.2,
+   "fleche": 0.5
+  },
+  {
+   "s": 42.5,
+   "h": 5.0,
+   "fleche": 0.4
+  }
+ ],
+ "modules": [
+  "avancee.py"
+ ],
+ "avancee": {
+  "bannieres": {
+   "masques": [
+    {
+     "objet": "Le Boulevard • passages voûtés",
+     "boite": [
+      13.8,
+      -116.2,
+      9.9,
+      15.8,
+      -111.75,
+      13.6
+     ],
+     "raison": "bannières bleues (toile, écu, hampes) de la porte du Boulevard, absentes des photos (t077, t078, t079)",
+     "exclure": [
+      "Moellons",
+      "Pierre",
+      "Murailles",
+      "Maçonnerie",
+      "Estran",
+      "Enduit",
+      "Granit",
+      "granit"
+     ],
+     "taille_max": 3.6
+    },
+    {
+     "objet": "Le Boulevard • passages voûtés",
+     "boite": [
+      13.8,
+      -116.2,
+      10.2,
+      15.8,
+      -111.75,
+      12.4
+     ],
+     "taille_max": 0.7,
+     "raison": "écus de pierre des bannières (sans bannière, ils restent seuls sur le mur ; absents des photos t078, t079)",
+     "exclure": [
+      "Moellons",
+      "Murailles",
+      "Maçonnerie",
+      "Estran",
+      "Enduit"
+     ]
+    }
+   ]
+  },
+  "coursive": {
+   "masques": [
+    {
+     "objet": "L’Avancée • Porte et corps de garde",
+     "boite": [
+      -1.6,
+      -111.0,
+      6.3,
+      12.5,
+      -105.3,
+      9.95
+     ],
+     "materiaux": [
+      "Village  •  Bois ancien"
+     ],
+     "garder_portes": true,
+     "raison": "coursive : barreaux de 3 cm, lisses et pieds sombres lus comme une balustrade de métal noir"
+    }
+   ],
+   "bois": "#a59a89",
+   "part_bois": 0.75,
+   "pas_barreau": 0.13,
+   "lignes": [
+    {
+     "nom": "coursive",
+     "points": [
+      [
+       2.5,
+       -108.95,
+       8.82
+      ],
+      [
+       12.15,
+       -105.75,
+       8.54
+      ]
+     ],
+     "platelage": true,
+     "largeur": 1.0,
+     "interieur": [
+      -0.315,
+      0.949
+     ],
+     "hauteur": 1.0,
+     "pas": 1.4
+    },
+    {
+     "nom": "escalier",
+     "points": [
+      [
+       1.28,
+       -110.19,
+       7.02
+      ],
+      [
+       -1.3,
+       -110.45,
+       8.77
+      ]
+     ],
+     "hauteur": 0.95,
+     "pas": 1.3
+    }
+   ]
+  },
+  "michelettes": {
+   "glb": "tube-bombarde",
+   "fiche": {
+    "mesure": "y",
+    "taille": 3.55,
+    "ancre": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "tache": "tâche 01a25886-3eb5-70b3-9b7d-233a0a2d7cbb"
+   },
+   "z_ref": 7.4,
+   "hauteur_cales": 0.62,
+   "pieces": [
+    {
+     "c": [
+      9.15,
+      -115.5
+     ],
+     "cap": 169.75,
+     "longueur": 3.55,
+     "diametre": 0.67
+    },
+    {
+     "c": [
+      9.31,
+      -114.62
+     ],
+     "cap": 169.75,
+     "longueur": 3.55,
+     "diametre": 0.67
+    }
+   ],
+   "boulets": [
+    [
+     6.85,
+     -115.45,
+     0.22
+    ],
+    [
+     6.95,
+     -114.85,
+     0.2
+    ]
+   ]
+  },
+  "poubelles": {
+   "axe": "../../axe_grande_rue.json",
+   "poses": [
+    {
+     "s": 29.5,
+     "cote": "d"
+    }
+   ]
+  },
+  "nom_collection": "Cour de l’Avancée • compléments d’après photos"
+ }
+}

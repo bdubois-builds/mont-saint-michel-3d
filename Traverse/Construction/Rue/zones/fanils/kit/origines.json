@@ -1,0 +1,13 @@
+[
+ {
+  "fichier": "lanterne-suspendue.glb",
+  "invite": "A single antique wrought iron hanging lantern suspended from a short straight iron chain with a ceiling hook at the top, four tapered glass panes in a black forged iron frame, small pitched iron cap, warm amber glass, old French fortified town passage lamp, isolated single object, plain background, no text, no logo, no people.",
+  "task_id": "01a2588a-866c-7d0d-bee4-5800ef648e99",
+  "model_id": "01a2588b-75ae-7382-ab9c-f4d7f66521ea",
+  "date": "2026-12-09",
+  "outil": "Tripo 3D v3.5-20261108",
+  "droits": "à confirmer selon l'abonnement Tripo du propriétaire",
+  "conversion": "convertir.mjs, textures 512 px, 9 552 triangles",
+  "sha256": "7e1f3c9d565079b975083371a8cfd1566854f0397981e4cc06a3bcd493b1b3b2"
+ }
+]

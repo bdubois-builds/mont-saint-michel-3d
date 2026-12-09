@@ -1,0 +1,1234 @@
+{
+ "axe": "axe-interieurs-a.json",
+ "collection": "Maisons ouvertes • compléments (bas de la rue)",
+ "graine": 2026,
+ "modules": [
+  "interieurs_a.py"
+ ],
+ "pieces": [
+  {
+   "nom": "La Bolée du Guet",
+   "idx": "042",
+   "o": [
+    87.855,
+    -91.062,
+    7.611
+   ],
+   "v": [
+    -0.7949,
+    0.6067
+   ],
+   "y_coque": 0.2,
+   "x": [
+    -2.55,
+    2.75
+   ],
+   "y": [
+    0.45,
+    5.65
+   ],
+   "H": 2.78,
+   "vitrines": [
+    {
+     "x": [
+      -2.53,
+      1.23
+     ],
+     "z": [
+      0.56,
+      2.28
+     ],
+     "tablette": 0.07
+    }
+   ],
+   "porte": {
+    "x": [
+     1.46,
+     2.36
+    ],
+    "z": [
+     0.0,
+     2.38
+    ],
+    "gond": "d",
+    "angle": 97.0,
+    "materiau": "Bourg   ·   Brou de noix",
+    "y_vantail": 0.14
+   },
+   "sol_type": "tomettes",
+   "plafond": "solives",
+   "poutre_x": 0.1,
+   "mur_fond": "pierre",
+   "ton_bois": 1,
+   "conduits": [
+    {
+     "x": [
+      -0.92,
+      0.22
+     ],
+     "y": [
+      5.22,
+      5.65
+     ],
+     "z": 1.98
+    }
+   ],
+   "tringles": [
+    {
+     "x": [
+      -2.53,
+      1.23
+     ],
+     "y": 0.41,
+     "z": 2.14
+    }
+   ],
+   "rideaux": [
+    {
+     "x": [
+      -2.5,
+      -1.95
+     ],
+     "y": 0.41,
+     "z": [
+      0.5,
+      2.13
+     ],
+     "plis": 5,
+     "amp": 0.03,
+     "resserre": 0.45
+    },
+    {
+     "x": [
+      1.2,
+      0.65
+     ],
+     "y": 0.41,
+     "z": [
+      0.5,
+      2.13
+     ],
+     "plis": 5,
+     "amp": 0.03,
+     "resserre": 0.45
+    },
+    {
+     "x": [
+      -2.5,
+      1.2
+     ],
+     "y": 0.425,
+     "z": [
+      1.84,
+      2.13
+     ],
+     "plis": 22,
+     "amp": 0.018
+    }
+   ],
+   "mobilier": [
+    {
+     "glb": "cheminee-granit",
+     "x": -0.35,
+     "y": 5.65,
+     "vers": [
+      0,
+      -1
+     ],
+     "jeu": 0
+    },
+    {
+     "glb": "vaisselier",
+     "x": -2.55,
+     "y": 3.6,
+     "vers": [
+      1,
+      0
+     ],
+     "jeu": 0
+    },
+    {
+     "glb": "table-chene",
+     "x": 0.55,
+     "y": 2.45,
+     "vers": [
+      0,
+      -1
+     ]
+    },
+    {
+     "glb": "banc-bois",
+     "x": 1.52,
+     "y": 2.45,
+     "vers": [
+      -1,
+      0
+     ],
+     "jeu": 1.5
+    },
+    {
+     "glb": "chaise-paillee",
+     "x": -0.28,
+     "y": 2.0,
+     "vers": [
+      1,
+      0
+     ],
+     "jeu": 9
+    },
+    {
+     "glb": "chaise-paillee",
+     "x": -0.3,
+     "y": 2.95,
+     "vers": [
+      1,
+      0
+     ],
+     "jeu": 9
+    },
+    {
+     "glb": "table-chene",
+     "x": -1.35,
+     "y": 1.45,
+     "vers": [
+      1,
+      0
+     ]
+    },
+    {
+     "glb": "banc-bois",
+     "x": -1.35,
+     "y": 0.56,
+     "vers": [
+      0,
+      1
+     ],
+     "jeu": 1.0
+    },
+    {
+     "glb": "chaise-paillee",
+     "x": -1.9,
+     "y": 2.22,
+     "vers": [
+      0,
+      -1
+     ],
+     "jeu": 9
+    },
+    {
+     "glb": "chaise-paillee",
+     "x": -1.0,
+     "y": 2.2,
+     "vers": [
+      0,
+      -1
+     ],
+     "jeu": 9
+    },
+    {
+     "glb": "tonneau",
+     "x": 2.22,
+     "y": 5.12,
+     "vers": [
+      0,
+      -1
+     ]
+    },
+    {
+     "glb": "casseroles-cuivre",
+     "x": 1.5,
+     "y": 5.65,
+     "vers": [
+      0,
+      -1
+     ],
+     "z": 1.72,
+     "jeu": 0
+    },
+    {
+     "glb": "billig",
+     "x": -0.35,
+     "y": 4.55,
+     "vers": [
+      0,
+      -1
+     ],
+     "sur": 1,
+     "depuis": 0.55,
+     "angle": 25
+    },
+    {
+     "glb": "bolees-pichet",
+     "x": 0.55,
+     "y": 2.5,
+     "vers": [
+      0,
+      -1
+     ],
+     "sur": 1,
+     "angle": 30
+    },
+    {
+     "glb": "assiette-galette",
+     "x": 0.33,
+     "y": 2.02,
+     "vers": [
+      0,
+      -1
+     ],
+     "sur": 1
+    },
+    {
+     "glb": "assiette-galette",
+     "x": 0.78,
+     "y": 2.95,
+     "vers": [
+      0,
+      -1
+     ],
+     "sur": 1
+    },
+    {
+     "glb": "lampe-petrole",
+     "x": 0.55,
+     "y": 1.72,
+     "vers": [
+      0,
+      -1
+     ],
+     "sur": 1
+    },
+    {
+     "glb": "bolees-pichet",
+     "x": -1.25,
+     "y": 1.5,
+     "vers": [
+      0,
+      -1
+     ],
+     "sur": 1,
+     "angle": 200
+    },
+    {
+     "glb": "assiette-galette",
+     "x": -1.8,
+     "y": 1.25,
+     "vers": [
+      0,
+      -1
+     ],
+     "sur": 1
+    },
+    {
+     "glb": "assiette-galette",
+     "x": -0.85,
+     "y": 1.68,
+     "vers": [
+      0,
+      -1
+     ],
+     "sur": 1
+    },
+    {
+     "glb": "lampe-petrole",
+     "x": -2.1,
+     "y": 1.45,
+     "vers": [
+      0,
+      -1
+     ],
+     "sur": 1
+    },
+    {
+     "glb": "bolees-pichet",
+     "x": 2.22,
+     "y": 5.12,
+     "vers": [
+      0,
+      -1
+     ],
+     "sur": 1,
+     "depuis": 1.5,
+     "angle": 120
+    },
+    {
+     "glb": "lampe-petrole",
+     "x": 0.75,
+     "y": 0.33,
+     "vers": [
+      0,
+      -1
+     ],
+     "sur": 1,
+     "depuis": 1.4
+    },
+    {
+     "glb": "bolees-pichet",
+     "x": 0.15,
+     "y": 0.34,
+     "vers": [
+      0,
+      -1
+     ],
+     "sur": 1,
+     "depuis": 1.4,
+     "angle": 70
+    },
+    {
+     "glb": "pot-fleurs",
+     "x": -1.95,
+     "y": 0.31,
+     "vers": [
+      0,
+      -1
+     ],
+     "sur": 1,
+     "depuis": 1.4
+    }
+   ],
+   "lampes": [
+    {
+     "nom": "Lueur de l’âtre",
+     "pos": [
+      -0.35,
+      5.1,
+      0.5
+     ],
+     "w": 16.0,
+     "couleur": [
+      1.0,
+      0.42,
+      0.12
+     ],
+     "rayon": 0.2
+    },
+    {
+     "nom": "Lampe de la grande table",
+     "pos": [
+      0.55,
+      1.72,
+      1.24
+     ],
+     "w": 6.0,
+     "couleur": [
+      1.0,
+      0.62,
+      0.32
+     ],
+     "rayon": 0.03
+    },
+    {
+     "nom": "Lampe de la table des baies",
+     "pos": [
+      -2.1,
+      1.45,
+      1.24
+     ],
+     "w": 6.0,
+     "couleur": [
+      1.0,
+      0.62,
+      0.32
+     ],
+     "rayon": 0.03
+    },
+    {
+     "nom": "Lampe de l’étalage",
+     "pos": [
+      0.75,
+      0.33,
+      0.95
+     ],
+     "w": 4.0,
+     "couleur": [
+      1.0,
+      0.62,
+      0.32
+     ],
+     "rayon": 0.03
+    },
+    {
+     "nom": "Clarté des baies",
+     "type": "AREA",
+     "pos": [
+      -0.6,
+      0.62,
+      1.45
+     ],
+     "vers": [
+      0,
+      1,
+      -0.12
+     ],
+     "taille": [
+      3.3,
+      1.4
+     ],
+     "w": 55.0,
+     "couleur": [
+      1.0,
+      0.93,
+      0.82
+     ]
+    },
+    {
+     "nom": "Reflet des solives",
+     "type": "AREA",
+     "pos": [
+      0.1,
+      3.1,
+      2.4
+     ],
+     "vers": [
+      0,
+      0,
+      -1
+     ],
+     "taille": [
+      3.0,
+      2.8
+     ],
+     "w": 24.0,
+     "couleur": [
+      1.0,
+      0.8,
+      0.58
+     ]
+    }
+   ],
+   "cameras": [
+    {
+     "nom": "entrée",
+     "de": [
+      1.92,
+      0.85,
+      1.5
+     ],
+     "vers": [
+      -0.7,
+      4.9,
+      1.05
+     ],
+     "focale": 17.0
+    },
+    {
+     "nom": "âtre",
+     "de": [
+      1.75,
+      3.25,
+      1.42
+     ],
+     "vers": [
+      -0.55,
+      5.3,
+      0.85
+     ],
+     "focale": 20.0
+    },
+    {
+     "nom": "vers la rue",
+     "de": [
+      1.3,
+      4.75,
+      1.55
+     ],
+     "vers": [
+      -0.9,
+      0.4,
+      1.1
+     ],
+     "focale": 17.0
+    }
+   ]
+  },
+  {
+   "nom": "Aux Sablés de la Grève",
+   "idx": "083",
+   "o": [
+    108.76,
+    -57.261,
+    10.422
+   ],
+   "v": [
+    0.9259,
+    -0.3777
+   ],
+   "y_coque": 0.2,
+   "x": [
+    -2.25,
+    2.75
+   ],
+   "y": [
+    0.45,
+    5.55
+   ],
+   "H": 2.75,
+   "vitrines": [
+    {
+     "x": [
+      -0.8,
+      2.2
+     ],
+     "z": [
+      0.74,
+      2.46
+     ],
+     "tablette": 0.24
+    }
+   ],
+   "porte": {
+    "x": [
+     -1.92,
+     -1.06
+    ],
+    "z": [
+     0.0,
+     2.58
+    ],
+    "gond": "g",
+    "angle": 97.0,
+    "materiau": "Bourg   ·   Vert bouteille",
+    "y_vantail": 0.14
+   },
+   "sol_type": "dalles",
+   "plafond": "enduit",
+   "poutres_y": [
+    1.75,
+    3.45,
+    5.0
+   ],
+   "mur_droit": "pierre",
+   "ton_bois": 4,
+   "mobilier": [
+    {
+     "glb": "comptoir-banque",
+     "x": 1.15,
+     "y": 3.85,
+     "vers": [
+      0,
+      -1
+     ],
+     "jeu": 0
+    },
+    {
+     "glb": "etagere-boites",
+     "x": 0.3,
+     "y": 5.55,
+     "vers": [
+      0,
+      -1
+     ],
+     "jeu": 0
+    },
+    {
+     "glb": "etagere-bocaux",
+     "x": 1.78,
+     "y": 5.55,
+     "vers": [
+      0,
+      -1
+     ],
+     "jeu": 0
+    },
+    {
+     "glb": "etagere-boites",
+     "x": -2.25,
+     "y": 3.75,
+     "vers": [
+      1,
+      0
+     ],
+     "jeu": 0
+    },
+    {
+     "glb": "table-presentoir",
+     "x": 0.05,
+     "y": 2.0,
+     "vers": [
+      0,
+      -1
+     ],
+     "angle": 40
+    },
+    {
+     "glb": "presentoir-cartes",
+     "x": 2.2,
+     "y": 1.35,
+     "vers": [
+      0,
+      -1
+     ],
+     "angle": 20
+    },
+    {
+     "glb": "cageots-cidre",
+     "x": 2.75,
+     "y": 2.75,
+     "vers": [
+      -1,
+      0
+     ],
+     "jeu": 1
+    },
+    {
+     "glb": "caisse-ancienne",
+     "x": 2.02,
+     "y": 3.85,
+     "vers": [
+      0,
+      1
+     ],
+     "sur": 1
+    },
+    {
+     "glb": "balance",
+     "x": 1.38,
+     "y": 3.82,
+     "vers": [
+      0,
+      -1
+     ],
+     "sur": 1
+    },
+    {
+     "glb": "bocal-biscuits",
+     "x": 0.5,
+     "y": 3.8,
+     "vers": [
+      0,
+      -1
+     ],
+     "sur": 1,
+     "angle": 60
+    },
+    {
+     "glb": "pile-boites",
+     "x": 0.12,
+     "y": 3.92,
+     "vers": [
+      0,
+      -1
+     ],
+     "sur": 1,
+     "angle": 20
+    },
+    {
+     "glb": "panier-biscuits",
+     "x": 0.9,
+     "y": 3.76,
+     "vers": [
+      0,
+      -1
+     ],
+     "sur": 1
+    },
+    {
+     "glb": "pile-boites",
+     "x": -0.58,
+     "y": 0.4,
+     "vers": [
+      0,
+      -1
+     ],
+     "sur": 1,
+     "depuis": 1.4,
+     "angle": 15
+    },
+    {
+     "glb": "bocal-biscuits",
+     "x": -0.18,
+     "y": 0.44,
+     "vers": [
+      0,
+      -1
+     ],
+     "sur": 1,
+     "depuis": 1.4
+    },
+    {
+     "glb": "panier-biscuits",
+     "x": 0.22,
+     "y": 0.4,
+     "vers": [
+      0,
+      -1
+     ],
+     "sur": 1,
+     "depuis": 1.4
+    },
+    {
+     "glb": "bocal-biscuits",
+     "x": 0.95,
+     "y": 0.46,
+     "vers": [
+      0,
+      -1
+     ],
+     "sur": 1,
+     "depuis": 1.4,
+     "angle": 140
+    },
+    {
+     "glb": "pile-boites",
+     "x": 1.33,
+     "y": 0.42,
+     "vers": [
+      0,
+      -1
+     ],
+     "sur": 1,
+     "depuis": 1.4,
+     "angle": 100
+    },
+    {
+     "glb": "panier-biscuits",
+     "x": 1.72,
+     "y": 0.4,
+     "vers": [
+      0,
+      -1
+     ],
+     "sur": 1,
+     "depuis": 1.4,
+     "angle": 50
+    },
+    {
+     "glb": "bocal-biscuits",
+     "x": 2.05,
+     "y": 0.44,
+     "vers": [
+      0,
+      -1
+     ],
+     "sur": 1,
+     "depuis": 1.4,
+     "angle": 250
+    },
+    {
+     "glb": "suspension-emaillee",
+     "x": 0.05,
+     "y": 2.0,
+     "vers": [
+      0,
+      -1
+     ],
+     "z": 2.75,
+     "jeu": 0
+    },
+    {
+     "glb": "suspension-emaillee",
+     "x": 1.15,
+     "y": 3.85,
+     "vers": [
+      0,
+      -1
+     ],
+     "z": 2.75,
+     "jeu": 0
+    },
+    {
+     "glb": "suspension-emaillee",
+     "x": -1.3,
+     "y": 3.3,
+     "vers": [
+      0,
+      -1
+     ],
+     "z": 2.75,
+     "jeu": 0
+    }
+   ],
+   "lampes": [
+    {
+     "nom": "Suspension de l’étal",
+     "pos": [
+      0.05,
+      2.0,
+      1.88
+     ],
+     "w": 18.0,
+     "couleur": [
+      1.0,
+      0.84,
+      0.62
+     ],
+     "rayon": 0.06
+    },
+    {
+     "nom": "Suspension du comptoir",
+     "pos": [
+      1.15,
+      3.85,
+      1.88
+     ],
+     "w": 18.0,
+     "couleur": [
+      1.0,
+      0.84,
+      0.62
+     ],
+     "rayon": 0.06
+    },
+    {
+     "nom": "Suspension des rayons",
+     "pos": [
+      -1.3,
+      3.3,
+      1.88
+     ],
+     "w": 18.0,
+     "couleur": [
+      1.0,
+      0.84,
+      0.62
+     ],
+     "rayon": 0.06
+    },
+    {
+     "nom": "Clarté de la vitrine",
+     "type": "AREA",
+     "pos": [
+      0.7,
+      0.85,
+      1.55
+     ],
+     "vers": [
+      0,
+      1,
+      -0.12
+     ],
+     "taille": [
+      2.7,
+      1.3
+     ],
+     "w": 48.0,
+     "couleur": [
+      1.0,
+      0.93,
+      0.82
+     ]
+    },
+    {
+     "nom": "Reflet du plafond",
+     "type": "AREA",
+     "pos": [
+      0.3,
+      3.0,
+      2.45
+     ],
+     "vers": [
+      0,
+      0,
+      -1
+     ],
+     "taille": [
+      3.0,
+      3.0
+     ],
+     "w": 18.0,
+     "couleur": [
+      1.0,
+      0.86,
+      0.68
+     ]
+    }
+   ],
+   "cameras": [
+    {
+     "nom": "entrée",
+     "de": [
+      -1.5,
+      0.95,
+      1.5
+     ],
+     "vers": [
+      1.3,
+      4.7,
+      1.05
+     ],
+     "focale": 17.0
+    },
+    {
+     "nom": "comptoir",
+     "de": [
+      -1.15,
+      2.7,
+      1.45
+     ],
+     "vers": [
+      1.7,
+      4.6,
+      1.0
+     ],
+     "focale": 21.0
+    },
+    {
+     "nom": "vers la rue",
+     "de": [
+      -1.05,
+      4.75,
+      1.55
+     ],
+     "vers": [
+      0.9,
+      0.4,
+      1.05
+     ],
+     "focale": 17.0
+    }
+   ]
+  }
+ ],
+ "kit": {
+  "table-chene": {
+   "mesure": "z",
+   "taille": 0.75,
+   "ancre": [
+    0.5,
+    0.5,
+    0.0
+   ],
+   "tache": "tâche 01a25880-5c3b-7878-ab3e-68b4ab4e1827"
+  },
+  "chaise-paillee": {
+   "tourner": -90,
+   "mesure": "z",
+   "taille": 0.9,
+   "ancre": [
+    0.5,
+    0.5,
+    0.0
+   ],
+   "tache": "tâche 01a25880-5f2a-71a0-a6d5-8fffd23aea8d"
+  },
+  "cheminee-granit": {
+   "tourner": -90,
+   "mesure": "x",
+   "taille": 2.0,
+   "ancre": [
+    0.5,
+    1.0,
+    0.0
+   ],
+   "tache": "tâche 01a25880-61ff-7ef4-be26-fc01d202279c"
+  },
+  "billig": {
+   "mesure": "y",
+   "taille": 0.62,
+   "ancre": [
+    0.5,
+    0.5,
+    0.0
+   ],
+   "tache": "tâche 01a25880-64f4-7152-ac08-be7c48d74fb2"
+  },
+  "vaisselier": {
+   "tourner": -90,
+   "mesure": "z",
+   "taille": 2.0,
+   "ancre": [
+    0.5,
+    1.0,
+    0.0
+   ],
+   "tache": "tâche 01a25880-6943-7e3c-801e-a3b08871d02f"
+  },
+  "bolees-pichet": {
+   "mesure": "x",
+   "taille": 0.36,
+   "ancre": [
+    0.5,
+    0.5,
+    0.0
+   ],
+   "tache": "tâche 01a25882-9fdc-7b29-ae17-29de102ca27d"
+  },
+  "lampe-petrole": {
+   "mesure": "z",
+   "taille": 0.42,
+   "ancre": [
+    0.5,
+    0.5,
+    0.0
+   ],
+   "tache": "tâche 01a25882-a2e9-7b68-9b42-7a229adb5143"
+  },
+  "assiette-galette": {
+   "mesure": "x",
+   "taille": 0.27,
+   "ancre": [
+    0.5,
+    0.5,
+    0.0
+   ],
+   "tache": "tâche 01a25882-a595-785a-ae2d-44a96871f968"
+  },
+  "casseroles-cuivre": {
+   "tourner": -90,
+   "mesure": "x",
+   "taille": 0.9,
+   "ancre": [
+    0.5,
+    1.0,
+    0.5
+   ],
+   "tache": "tâche 01a25882-a851-7dd6-a5a6-367598117743"
+  },
+  "comptoir-banque": {
+   "tourner": -90,
+   "mesure": "z",
+   "taille": 0.9,
+   "ancre": [
+    0.5,
+    0.5,
+    0.0
+   ],
+   "tache": "tâche 01a25893-cf8d-7815-92d5-6d045da75e45"
+  },
+  "etagere-boites": {
+   "tourner": -90,
+   "mesure": "z",
+   "taille": 1.95,
+   "ancre": [
+    0.5,
+    1.0,
+    0.0
+   ],
+   "tache": "tâche 01a25884-a550-7814-9284-534d93ae5561"
+  },
+  "etagere-bocaux": {
+   "tourner": -90,
+   "mesure": "z",
+   "taille": 1.9,
+   "ancre": [
+    0.5,
+    1.0,
+    0.0
+   ],
+   "tache": "tâche 01a25884-a8a6-734a-9d45-fe6fdc6c4019"
+  },
+  "caisse-ancienne": {
+   "mesure": "x",
+   "taille": 0.46,
+   "ancre": [
+    0.5,
+    0.5,
+    0.0
+   ],
+   "tache": "tâche 01a25884-ab58-73d7-b958-b00731d623e2"
+  },
+  "balance": {
+   "tourner": -90,
+   "mesure": "x",
+   "taille": 0.55,
+   "ancre": [
+    0.5,
+    0.5,
+    0.0
+   ],
+   "tache": "tâche 01a25884-adf9-782d-ad2e-b876e833c6e7"
+  },
+  "panier-biscuits": {
+   "mesure": "x",
+   "taille": 0.34,
+   "ancre": [
+    0.5,
+    0.5,
+    0.0
+   ],
+   "tache": "tâche 01a25887-16f8-7d29-826a-bcfd2d2b846c"
+  },
+  "pile-boites": {
+   "mesure": "z",
+   "taille": 0.3,
+   "ancre": [
+    0.5,
+    0.5,
+    0.0
+   ],
+   "tache": "tâche 01a25887-19cd-7771-981c-606b9364752c"
+  },
+  "bocal-biscuits": {
+   "mesure": "z",
+   "taille": 0.3,
+   "ancre": [
+    0.5,
+    0.5,
+    0.0
+   ],
+   "tache": "tâche 01a25887-1c92-79a6-93af-dfba199f1741"
+  },
+  "suspension-emaillee": {
+   "mesure": "z",
+   "taille": 0.8,
+   "ancre": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "tache": "tâche 01a25887-1f58-7bc8-a730-2759c4588ddc"
+  },
+  "table-presentoir": {
+   "mesure": "z",
+   "taille": 1.15,
+   "ancre": [
+    0.5,
+    0.5,
+    0.0
+   ],
+   "tache": "tâche 01a25887-221f-759e-b992-e53690327fbc"
+  },
+  "banc-bois": {
+   "tourner": -90,
+   "mesure": "x",
+   "taille": 1.6,
+   "ancre": [
+    0.5,
+    1.0,
+    0.0
+   ],
+   "tache": "tâche 01a25841-b2e8-7c13-b3aa-38bdc35d3a66"
+  },
+  "tonneau": {
+   "mesure": "z",
+   "taille": 0.9,
+   "ancre": [
+    0.5,
+    0.5,
+    0.0
+   ],
+   "tache": "tâche 01a25815-2838-76d0-9aec-5efab127428f"
+  },
+  "cageots-cidre": {
+   "tourner": 90,
+   "mesure": "z",
+   "taille": 0.8,
+   "ancre": [
+    0.5,
+    1.0,
+    0.0
+   ],
+   "tache": "tâche 01a25841-b5d8-74d7-b66f-4c42104393e0"
+  },
+  "presentoir-cartes": {
+   "mesure": "z",
+   "taille": 1.75,
+   "ancre": [
+    0.5,
+    0.5,
+    0.0
+   ],
+   "tache": "tâche 01a25815-21bf-7557-b75c-7ebf388dd1dc"
+  },
+  "pot-fleurs": {
+   "mesure": "z",
+   "taille": 0.55,
+   "ancre": [
+    0.5,
+    0.5,
+    0.0
+   ],
+   "tache": "tâche 01a25815-1ece-7961-9180-2a019b9b241c"
+  }
+ }
+}

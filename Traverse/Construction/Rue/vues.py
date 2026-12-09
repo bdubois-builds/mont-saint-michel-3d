@@ -2,7 +2,8 @@
 blender -b --disable-autoexec Traverse.blend -P vues.py -- vues.json sortie largeur hauteur échantillons [clé ...]
 Chaque vue : key, x, y, z (sol, m NGF), az (degrés depuis le nord, sens horaire), et en option pitch, fov, h, expo,
 ou fish (focale équisolide en mm, 17.7 pour une caméra d'action). Avec la variable MSM_RUE=chemin/rue.json, l'habillage
-de rue.py est construit en mémoire avant les prises de vue. La scène ouverte n'est pas enregistrée."""
+de rue.py est construit en mémoire avant les prises de vue. MSM_COMPLET=1 garde les collections intérieures de l'abbaye
+(obligatoire pour toute vue de l'abbaye et de ses abords). La scène ouverte n'est pas enregistrée."""
 import bpy, json, sys, math, time, os
 from pathlib import Path
 from mathutils import Vector, Euler
@@ -19,8 +20,12 @@ s.frame_set(398)
 for ob in s.objects:
     if ob.animation_data: ob.animation_data_clear()
 s.animation_data_clear()
-for c in list(s.collection.children):
-    if c.name.startswith(("Salles basses", "Cloître et réfectoire", "Église haute")): s.collection.children.unlink(c)
+# Pour les vues de rue, trois collections lourdes de l'abbaye sont retirées de la scène (mémoire, temps de rendu).
+# ATTENTION : sans « Église haute », le bas des murs de l'abbatiale manque (trou au Saut-Gaultier, par exemple).
+# Toute vue de l'abbaye, de ses abords ou de la silhouette de près se rend avec MSM_COMPLET=1 : rien n'est retiré.
+if not os.environ.get("MSM_COMPLET"):
+    for c in list(s.collection.children):
+        if c.name.startswith(("Salles basses", "Cloître et réfectoire", "Église haute")): s.collection.children.unlink(c)
 sun = s.objects.get("Soleil du sud-ouest")
 if sun:
     sun.rotation_euler = Vector((.924, .337, -.334)).to_track_quat("-Z", "Y").to_euler()

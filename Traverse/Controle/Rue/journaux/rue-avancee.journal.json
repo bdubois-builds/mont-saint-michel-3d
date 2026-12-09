@@ -1,0 +1,295 @@
+[
+ {
+  "fanions": 23.5,
+  "portee": 5.93,
+  "etat": "tendu"
+ },
+ {
+  "fanions": 42.5,
+  "portee": 4.37,
+  "etat": "tendu"
+ },
+ {
+  "ouvrage": "bannières bleues (toile, écu, hampes) de la porte du Boulevard, absentes des photos (t077, t078, t079)",
+  "objet": "Le Boulevard • passages voûtés",
+  "ilots": 20,
+  "sommets_masques": 180,
+  "triangles_masques": 280,
+  "boites": [
+   [
+    15.05,
+    -113.06,
+    12.18,
+    15.4,
+    -112.08,
+    13.04
+   ],
+   [
+    14.15,
+    -115.52,
+    10.25,
+    14.58,
+    -114.38,
+    10.27
+   ],
+   [
+    14.15,
+    -115.52,
+    11.82,
+    14.58,
+    -114.38,
+    11.84
+   ],
+   [
+    14.15,
+    -115.52,
+    11.77,
+    14.58,
+    -114.38,
+    11.79
+   ],
+   [
+    15.43,
+    -112.0,
+    10.2,
+    15.44,
+    -111.99,
+    13.37
+   ],
+   [
+    14.19,
+    -115.44,
+    12.18,
+    14.54,
+    -114.46,
+    13.04
+   ],
+   [
+    14.07,
+    -115.74,
+    13.41,
+    14.67,
+    -114.16,
+    13.45
+   ],
+   [
+    14.15,
+    -115.57,
+    10.09,
+    14.6,
+    -114.34,
+    13.43
+   ],
+   [
+    14.07,
+    -115.8,
+    13.41,
+    14.36,
+    -115.67,
+    13.45
+   ],
+   [
+    14.93,
+    -113.36,
+    13.41,
+    15.53,
+    -111.78,
+    13.45
+   ],
+   [
+    15.47,
+    -111.93,
+    13.41,
+    15.76,
+    -111.81,
+    13.45
+   ],
+   [
+    14.57,
+    -114.38,
+    10.2,
+    14.58,
+    -114.37,
+    13.37
+   ]
+  ],
+  "etat": "îlots masqués par modificateur, non supprimés"
+ },
+ {
+  "ouvrage": "écus de pierre des bannières (sans bannière, ils restent seuls sur le mur ; absents des photos t078, t079)",
+  "objet": "Le Boulevard • passages voûtés",
+  "ilots": 0,
+  "sommets_masques": 0,
+  "triangles_masques": 0,
+  "boites": [],
+  "etat": "rien à masquer dans la boîte"
+ },
+ {
+  "ouvrage": "coursive : barreaux de 3 cm, lisses et pieds sombres lus comme une balustrade de métal noir",
+  "objet": "L’Avancée • Porte et corps de garde",
+  "ilots": 134,
+  "sommets_masques": 1072,
+  "triangles_masques": 1608,
+  "boites": [
+   [
+    7.46,
+    -107.23,
+    8.58,
+    7.94,
+    -106.24,
+    8.67
+   ],
+   [
+    8.7,
+    -106.9,
+    8.51,
+    8.73,
+    -106.87,
+    9.64
+   ],
+   [
+    9.87,
+    -106.43,
+    8.51,
+    10.35,
+    -105.44,
+    8.6
+   ],
+   [
+    5.22,
+    -107.97,
+    8.65,
+    5.7,
+    -106.99,
+    8.74
+   ],
+   [
+    0.24,
+    -110.29,
+    7.71,
+    0.26,
+    -110.26,
+    8.72
+   ],
+   [
+    5.91,
+    -107.74,
+    8.63,
+    6.39,
+    -106.76,
+    8.72
+   ],
+   [
+    5.76,
+    -107.87,
+    8.6,
+    5.79,
+    -107.85,
+    9.73
+   ],
+   [
+    2.12,
+    -109.0,
+    8.74,
+    2.6,
+    -108.01,
+    8.84
+   ],
+   [
+    8.05,
+    -107.11,
+    8.53,
+    8.08,
+    -107.09,
+    9.66
+   ],
+   [
+    3.84,
+    -108.53,
+    6.65,
+    3.93,
+    -108.44,
+    8.75
+   ],
+   [
+    6.6,
+    -107.51,
+    8.61,
+    7.08,
+    -106.53,
+    8.7
+   ],
+   [
+    8.15,
+    -107.0,
+    8.56,
+    8.63,
+    -106.01,
+    8.65
+   ]
+  ],
+  "etat": "îlots masqués par modificateur, non supprimés"
+ },
+ {
+  "ouvrage": "coursive",
+  "objet": "Coursive de l’Avancée   ·   charpente et garde-corps de boi",
+  "poteaux": 19,
+  "planchettes": 86,
+  "planches": 59,
+  "triangles": 2292,
+  "etat": "construit"
+ },
+ {
+  "ouvrage": "michelettes",
+  "piece": 1,
+  "centre": [
+   9.15,
+   -115.5,
+   8.07
+  ],
+  "cap": 169.75,
+  "longueur": 3.55,
+  "etat": "posé"
+ },
+ {
+  "ouvrage": "michelettes",
+  "piece": 2,
+  "centre": [
+   9.31,
+   -114.62,
+   8.1
+  ],
+  "cap": 169.75,
+  "longueur": 3.55,
+  "etat": "posé"
+ },
+ {
+  "ouvrage": "michelettes",
+  "objet": "Michelettes   ·   cales de granit et boulets",
+  "boulets": 2,
+  "triangles": 248,
+  "etat": "construit"
+ },
+ {
+  "ouvrage": "poubelles",
+  "s": 29.5,
+  "support": "Moellons • Murets, terrasses et garde-corps",
+  "pos": [
+   70.76,
+   -108.13,
+   8.69
+  ],
+  "etat": "posé"
+ },
+ {
+  "ouvrage": "poubelles",
+  "objet": "Grande Rue   ·   bornes de propreté du rempart",
+  "triangles": 72,
+  "etat": "construit"
+ },
+ {
+  "collection": "Cour de l’Avancée • compléments d’après photos",
+  "nom_court": "Avancée • compléments",
+  "etat": "renommée"
+ }
+]

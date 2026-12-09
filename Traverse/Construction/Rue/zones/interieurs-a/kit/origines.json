@@ -1,0 +1,419 @@
+[
+ {
+  "fichier": "table-chene.glb",
+  "invite": "A rustic Norman farmhouse dining table in dark aged oak, 19th century, long rectangular thick plank top, four sturdy square legs joined by a low H-shaped stretcher, worn waxed patina, bare top with nothing on it, single isolated object on a neutral background, no text, no logo, no people",
+  "task_id": "01a25880-5c3b-7878-ab3e-68b4ab4e1827",
+  "model_id": "01a25881-7dbf-7901-9243-2264a7881700",
+  "date": "2026-12-09 (UTC), soit le 8 décembre au soir à New York",
+  "outil": "Tripo 3D v3.5-20261108",
+  "droits": "à confirmer selon l'abonnement Tripo du propriétaire",
+  "reglages": {
+   "family": "hd",
+   "texture": true,
+   "pbr": true,
+   "texture_quality": "standard",
+   "face_limit": 14000,
+   "idempotency_key": "msm-interieurs-a-table-chene-v1"
+  },
+  "octets": 574572,
+  "sha256": "c2f212857eedf58b8891e899caf776493da87a40fec01d5fcc5e309aea38133d",
+  "pose": true,
+  "textures_px": 512
+ },
+ {
+  "fichier": "chaise-paillee.glb",
+  "invite": "A rustic Norman country chair in aged oak with a woven rush seat and a ladder back with three curved slats, 19th century, four legs with stretchers, single isolated object on a neutral background, no text, no logo, no people",
+  "task_id": "01a25880-5f2a-71a0-a6d5-8fffd23aea8d",
+  "model_id": "01a25881-a35f-79c2-9bbf-3158285c56bc",
+  "date": "2026-12-09 (UTC), soit le 8 décembre au soir à New York",
+  "outil": "Tripo 3D v3.5-20261108",
+  "droits": "à confirmer selon l'abonnement Tripo du propriétaire",
+  "reglages": {
+   "family": "hd",
+   "texture": true,
+   "pbr": true,
+   "texture_quality": "standard",
+   "face_limit": 12000,
+   "idempotency_key": "msm-interieurs-a-chaise-paillee-v1"
+  },
+  "octets": 691920,
+  "sha256": "9365234be5fb1dfdac001ce7dd97de42244e17a4c38ebc39f433363f07c7e2c5",
+  "pose": true,
+  "textures_px": 512
+ },
+ {
+  "fichier": "cheminee-granit.glb",
+  "invite": "A large rustic Breton granite fireplace, 17th century, two massive rough-hewn grey granite jambs with corbels carrying a heavy dark oak lintel beam and a plain tapered whitewashed hood above, deep open hearth with a soot-blackened back wall, a wrought iron trammel hook with a chain hanging in the middle of the hearth, a few logs and grey ash on the raised granite hearth stone, flat back to stand against a wall, single isolated object on a neutral background, no text, no logo, no people",
+  "task_id": "01a25880-61ff-7ef4-be26-fc01d202279c",
+  "model_id": "01a25882-0b01-7dfd-8947-323be2969846",
+  "date": "2026-12-09 (UTC), soit le 8 décembre au soir à New York",
+  "outil": "Tripo 3D v3.5-20261108",
+  "droits": "à confirmer selon l'abonnement Tripo du propriétaire",
+  "reglages": {
+   "family": "hd",
+   "texture": true,
+   "pbr": true,
+   "texture_quality": "standard",
+   "face_limit": 20000,
+   "idempotency_key": "msm-interieurs-a-cheminee-granit-v1"
+  },
+  "octets": 1291424,
+  "sha256": "d390089f9e113f93a57b050dd7df39f3b77679bad3adf51753d4ee3c4b5e0b9b",
+  "pose": true,
+  "textures_px": 1024
+ },
+ {
+  "fichier": "billig.glb",
+  "invite": "A traditional Breton crepe griddle: a round flat black cast iron plate resting on a low wrought iron tripod trivet with three short legs, one thin golden-brown buckwheat pancake lying on the plate, a small wooden T-shaped spreader resting on the edge, single isolated object on a neutral background, no text, no logo, no people",
+  "task_id": "01a25880-64f4-7152-ac08-be7c48d74fb2",
+  "model_id": "01a25881-9ee9-7172-b715-60d065dff2f1",
+  "date": "2026-12-09 (UTC), soit le 8 décembre au soir à New York",
+  "outil": "Tripo 3D v3.5-20261108",
+  "droits": "à confirmer selon l'abonnement Tripo du propriétaire",
+  "reglages": {
+   "family": "hd",
+   "texture": true,
+   "pbr": true,
+   "texture_quality": "standard",
+   "face_limit": 8000,
+   "idempotency_key": "msm-interieurs-a-billig-v1"
+  },
+  "octets": 450632,
+  "sha256": "3dbdfc2c4d73073bfd1a7f9c0ecb1e9059140c0f9255cd1fcaff43328a82b1d9",
+  "pose": true,
+  "textures_px": 512
+ },
+ {
+  "fichier": "vaisselier.glb",
+  "invite": "A rustic Breton oak dresser, 19th century, dark carved oak, lower cupboard with two panelled doors and two drawers with small iron pulls, upper open plate rack with three shelves holding plain white and blue glazed earthenware plates standing upright and a few stoneware jugs, flat back to stand against a wall, single isolated object on a neutral background, no text, no logo, no people",
+  "task_id": "01a25880-6943-7e3c-801e-a3b08871d02f",
+  "model_id": "01a25881-f082-73aa-97d6-51e5d90f5917",
+  "date": "2026-12-09 (UTC), soit le 8 décembre au soir à New York",
+  "outil": "Tripo 3D v3.5-20261108",
+  "droits": "à confirmer selon l'abonnement Tripo du propriétaire",
+  "reglages": {
+   "family": "hd",
+   "texture": true,
+   "pbr": true,
+   "texture_quality": "standard",
+   "face_limit": 20000,
+   "idempotency_key": "msm-interieurs-a-vaisselier-v1"
+  },
+  "octets": 1139588,
+  "sha256": "7a390669440ecc50ab6368ed26510c96261e92d155023d551c25782076641b9e",
+  "pose": true,
+  "textures_px": 1024
+ },
+ {
+  "fichier": "bolees-pichet.glb",
+  "invite": "A rustic cider set: one brown salt-glazed stoneware cider pitcher and three small handled cider bowls in cream glazed earthenware, grouped close together on a small round wooden tray, Normandy 19th century, single isolated object on a neutral background, no text, no logo, no people",
+  "task_id": "01a25882-9fdc-7b29-ae17-29de102ca27d",
+  "model_id": "01a25884-4c89-780d-a511-e56e661377f5",
+  "date": "2026-12-09 (UTC), soit le 8 décembre au soir à New York",
+  "outil": "Tripo 3D v3.5-20261108",
+  "droits": "à confirmer selon l'abonnement Tripo du propriétaire",
+  "reglages": {
+   "family": "hd",
+   "texture": true,
+   "pbr": true,
+   "texture_quality": "standard",
+   "face_limit": 8000,
+   "idempotency_key": "msm-interieurs-a-bolees-pichet-v1"
+  },
+  "octets": 422784,
+  "sha256": "53242308beecb65e2bdef0ef2a49c2a77fdd5071df992c72a4e8d04d501a16f8",
+  "pose": true,
+  "textures_px": 512
+ },
+ {
+  "fichier": "lampe-petrole.glb",
+  "invite": "An antique brass kerosene oil lamp, 19th century, round brass font on a small foot, tall clear glass chimney with a warm glowing flame inside, small wick knob, single isolated object on a neutral background, no text, no logo, no people",
+  "task_id": "01a25882-a2e9-7b68-9b42-7a229adb5143",
+  "model_id": "01a25883-e3c3-74f3-b158-592071771fcd",
+  "date": "2026-12-09 (UTC), soit le 8 décembre au soir à New York",
+  "outil": "Tripo 3D v3.5-20261108",
+  "droits": "à confirmer selon l'abonnement Tripo du propriétaire",
+  "reglages": {
+   "family": "hd",
+   "texture": true,
+   "pbr": true,
+   "texture_quality": "standard",
+   "face_limit": 6000,
+   "idempotency_key": "msm-interieurs-a-lampe-petrole-v1"
+  },
+  "octets": 423760,
+  "sha256": "d4f45fb9df687074d04370208fc85d01aae451d30a9ea6b830a50f7c2c1e1e10",
+  "pose": true,
+  "textures_px": 512
+ },
+ {
+  "fichier": "assiette-galette.glb",
+  "invite": "A round white glazed earthenware plate holding a folded square buckwheat galette with a fried egg in the middle, rustic Breton food, seen as a single isolated object on a neutral background, no text, no logo, no people",
+  "task_id": "01a25882-a595-785a-ae2d-44a96871f968",
+  "model_id": "01a25884-0a56-7ed6-b67d-db2e416419b4",
+  "date": "2026-12-09 (UTC), soit le 8 décembre au soir à New York",
+  "outil": "Tripo 3D v3.5-20261108",
+  "droits": "à confirmer selon l'abonnement Tripo du propriétaire",
+  "reglages": {
+   "family": "hd",
+   "texture": true,
+   "pbr": true,
+   "texture_quality": "standard",
+   "face_limit": 6000,
+   "idempotency_key": "msm-interieurs-a-assiette-galette-v1"
+  },
+  "octets": 354304,
+  "sha256": "fa87839b34d5539022eec674c6f4811cf944a57b57f4cf407e1b4da217c7c7fd",
+  "pose": true,
+  "textures_px": 512
+ },
+ {
+  "fichier": "casseroles-cuivre.glb",
+  "invite": "A wall-mounted wrought iron kitchen rack with five hammered copper saucepans of decreasing size and one copper ladle hanging from hooks, 19th century French country kitchen, flat back to hang against a wall, single isolated object on a neutral background, no text, no logo, no people",
+  "task_id": "01a25882-a851-7dd6-a5a6-367598117743",
+  "model_id": "01a25883-f93c-79ec-8526-c371e42a9d37",
+  "date": "2026-12-09 (UTC), soit le 8 décembre au soir à New York",
+  "outil": "Tripo 3D v3.5-20261108",
+  "droits": "à confirmer selon l'abonnement Tripo du propriétaire",
+  "reglages": {
+   "family": "hd",
+   "texture": true,
+   "pbr": true,
+   "texture_quality": "standard",
+   "face_limit": 10000,
+   "idempotency_key": "msm-interieurs-a-casseroles-cuivre-v1"
+  },
+  "octets": 588844,
+  "sha256": "a2d85e85f6b48c3f05df4f6020b598331da84191518890c062940bea024cfaff",
+  "pose": true,
+  "textures_px": 512
+ },
+ {
+  "fichier": "etagere-boites.glb",
+  "invite": "A tall wooden shop shelving unit painted sage green, late 19th century French grocery, five shelves filled with rows of plain undecorated tin biscuit boxes in solid colours cream, dark red, navy blue and mustard yellow, round and square tins without any label, flat back to stand against a wall, single isolated object on a neutral background, no text, no labels, no logo, no people",
+  "task_id": "01a25884-a550-7814-9284-534d93ae5561",
+  "model_id": "01a25886-1eac-7841-9fb9-05fae101bd30",
+  "date": "2026-12-09 (UTC), soit le 8 décembre au soir à New York",
+  "outil": "Tripo 3D v3.5-20261108",
+  "droits": "à confirmer selon l'abonnement Tripo du propriétaire",
+  "reglages": {
+   "family": "hd",
+   "texture": true,
+   "pbr": true,
+   "texture_quality": "standard",
+   "face_limit": 20000,
+   "idempotency_key": "msm-interieurs-a-etagere-boites-v1"
+  },
+  "octets": 1011056,
+  "sha256": "b416e3383021ad7cdb8dfb82b6994b9e1707a077c3246385c055f9cedec5232d",
+  "pose": true,
+  "textures_px": 1024
+ },
+ {
+  "fichier": "etagere-bocaux.glb",
+  "invite": "A tall wooden shop shelving unit in waxed oak, late 19th century French grocery, four shelves holding large glass jars with glass lids filled with round golden butter biscuits and a few small wicker baskets, flat back to stand against a wall, single isolated object on a neutral background, no text, no labels, no logo, no people",
+  "task_id": "01a25884-a8a6-734a-9d45-fe6fdc6c4019",
+  "model_id": "01a25886-05ef-796f-8736-ec686f2d2df8",
+  "date": "2026-12-09 (UTC), soit le 8 décembre au soir à New York",
+  "outil": "Tripo 3D v3.5-20261108",
+  "droits": "à confirmer selon l'abonnement Tripo du propriétaire",
+  "reglages": {
+   "family": "hd",
+   "texture": true,
+   "pbr": true,
+   "texture_quality": "standard",
+   "face_limit": 20000,
+   "idempotency_key": "msm-interieurs-a-etagere-bocaux-v1"
+  },
+  "octets": 1255912,
+  "sha256": "30116246bd5d0b7e432047d063aa933563703bcea2837b79c8dfa7ca371d860e",
+  "pose": true,
+  "textures_px": 1024
+ },
+ {
+  "fichier": "caisse-ancienne.glb",
+  "invite": "An antique ornate brass cash register, circa 1900, embossed floral brass body, rows of round keys with blank tops, small marble shelf, wooden cash drawer base, crank handle on the side, blank empty display window, single isolated object on a neutral background, no text, no numbers, no logo, no people",
+  "task_id": "01a25884-ab58-73d7-b958-b00731d623e2",
+  "model_id": "01a25886-56e5-79d5-bd40-b101d6a3aade",
+  "date": "2026-12-09 (UTC), soit le 8 décembre au soir à New York",
+  "outil": "Tripo 3D v3.5-20261108",
+  "droits": "à confirmer selon l'abonnement Tripo du propriétaire",
+  "reglages": {
+   "family": "hd",
+   "texture": true,
+   "pbr": true,
+   "texture_quality": "standard",
+   "face_limit": 12000,
+   "idempotency_key": "msm-interieurs-a-caisse-ancienne-v1"
+  },
+  "octets": 572524,
+  "sha256": "83a8d238ba19ad2581f487f60bb0ceacf0109eeb10691a94b2d8b384727a6804",
+  "pose": true,
+  "textures_px": 512
+ },
+ {
+  "fichier": "balance.glb",
+  "invite": "An antique shop counter balance scale with two round polished brass pans on a black cast iron base, a small row of brass weights standing beside it on a wooden board, late 19th century, single isolated object on a neutral background, no text, no logo, no people",
+  "task_id": "01a25884-adf9-782d-ad2e-b876e833c6e7",
+  "model_id": "01a25885-f7d0-7989-8d77-401faee00918",
+  "date": "2026-12-09 (UTC), soit le 8 décembre au soir à New York",
+  "outil": "Tripo 3D v3.5-20261108",
+  "droits": "à confirmer selon l'abonnement Tripo du propriétaire",
+  "reglages": {
+   "family": "hd",
+   "texture": true,
+   "pbr": true,
+   "texture_quality": "standard",
+   "face_limit": 8000,
+   "idempotency_key": "msm-interieurs-a-balance-v1"
+  },
+  "octets": 487636,
+  "sha256": "499c87d7b45e180f94e8bf57ee96c53f80c7ef48c13e6fbe56a856476f4bd161",
+  "pose": true,
+  "textures_px": 512
+ },
+ {
+  "fichier": "panier-biscuits.glb",
+  "invite": "A round woven wicker basket lined with a cream linen cloth and filled with round golden butter shortbread biscuits, rustic French shop display, single isolated object on a neutral background, no text, no logo, no people",
+  "task_id": "01a25887-16f8-7d29-826a-bcfd2d2b846c",
+  "model_id": "01a25888-c45a-7453-a43e-4e79b83f3280",
+  "date": "2026-12-09 (UTC), soit le 8 décembre au soir à New York",
+  "outil": "Tripo 3D v3.5-20261108",
+  "droits": "à confirmer selon l'abonnement Tripo du propriétaire",
+  "reglages": {
+   "family": "hd",
+   "texture": true,
+   "pbr": true,
+   "texture_quality": "standard",
+   "face_limit": 8000,
+   "idempotency_key": "msm-interieurs-a-panier-biscuits-v1"
+  },
+  "octets": 483856,
+  "sha256": "d9b26010fad0ea8918cce315e1e5d675b3164b2bf7454259733247d788a6a946",
+  "pose": true,
+  "textures_px": 512
+ },
+ {
+  "fichier": "pile-boites.glb",
+  "invite": "A neat stack of five plain undecorated tin biscuit boxes of decreasing size, round and rectangular tins in solid colours cream, dark red and navy blue with a thin gold line along the lid edge, no pictures and no labels on them, single isolated object on a neutral background, no text, no logo, no people",
+  "task_id": "01a25887-19cd-7771-981c-606b9364752c",
+  "model_id": "01a25888-9faa-770a-837c-48f2d2368a09",
+  "date": "2026-12-09 (UTC), soit le 8 décembre au soir à New York",
+  "outil": "Tripo 3D v3.5-20261108",
+  "droits": "à confirmer selon l'abonnement Tripo du propriétaire",
+  "reglages": {
+   "family": "hd",
+   "texture": true,
+   "pbr": true,
+   "texture_quality": "standard",
+   "face_limit": 6000,
+   "idempotency_key": "msm-interieurs-a-pile-boites-v1"
+  },
+  "octets": 337104,
+  "sha256": "d74714d181a3d503f60d887128b844035735023c86139b7d8da38a76cce09f33",
+  "pose": true,
+  "textures_px": 512
+ },
+ {
+  "fichier": "bocal-biscuits.glb",
+  "invite": "A large clear glass apothecary jar with a glass knob lid, filled to the top with round golden butter biscuits, old French grocery shop, single isolated object on a neutral background, no text, no label, no logo, no people",
+  "task_id": "01a25887-1c92-79a6-93af-dfba199f1741",
+  "model_id": "01a25888-b373-77f2-91ae-4e1ed3cc3082",
+  "date": "2026-12-09 (UTC), soit le 8 décembre au soir à New York",
+  "outil": "Tripo 3D v3.5-20261108",
+  "droits": "à confirmer selon l'abonnement Tripo du propriétaire",
+  "reglages": {
+   "family": "hd",
+   "texture": true,
+   "pbr": true,
+   "texture_quality": "standard",
+   "face_limit": 6000,
+   "idempotency_key": "msm-interieurs-a-bocal-biscuits-v1"
+  },
+  "octets": 412468,
+  "sha256": "2ab9106ff00daaa28116d97a742e9b6cc150273e2b072bad2b7075636843116d",
+  "pose": true,
+  "textures_px": 512
+ },
+ {
+  "fichier": "suspension-emaillee.glb",
+  "invite": "An antique pendant ceiling lamp, wide shallow white enamel shade with a dark green rim, brass fittings, hanging from a short straight brass rod with a small ceiling rose, round opal glass bulb glowing warm, circa 1900 French shop, single isolated object on a neutral background, no text, no logo, no people",
+  "task_id": "01a25887-1f58-7bc8-a730-2759c4588ddc",
+  "model_id": "01a25888-6d43-7609-8eb4-ab28ca2073fe",
+  "date": "2026-12-09 (UTC), soit le 8 décembre au soir à New York",
+  "outil": "Tripo 3D v3.5-20261108",
+  "droits": "à confirmer selon l'abonnement Tripo du propriétaire",
+  "reglages": {
+   "family": "hd",
+   "texture": true,
+   "pbr": true,
+   "texture_quality": "standard",
+   "face_limit": 6000,
+   "idempotency_key": "msm-interieurs-a-suspension-emaillee-v1"
+  },
+  "octets": 350012,
+  "sha256": "7513e90b850b12790ba87639e0bd1df0eee46233086b92e02bb7a3f02073f1a2",
+  "pose": true,
+  "textures_px": 512
+ },
+ {
+  "fichier": "table-presentoir.glb",
+  "invite": "A small round wooden pedestal shop display table in waxed oak, 19th century, covered with a cream linen cloth and carrying a pyramid of plain tin boxes in solid colours and paper-wrapped biscuit packets tied with string, single isolated object on a neutral background, no text, no labels, no logo, no people",
+  "task_id": "01a25887-221f-759e-b992-e53690327fbc",
+  "model_id": "01a25888-ab3f-7a99-8685-830ed6d57f94",
+  "date": "2026-12-09 (UTC), soit le 8 décembre au soir à New York",
+  "outil": "Tripo 3D v3.5-20261108",
+  "droits": "à confirmer selon l'abonnement Tripo du propriétaire",
+  "reglages": {
+   "family": "hd",
+   "texture": true,
+   "pbr": true,
+   "texture_quality": "standard",
+   "face_limit": 14000,
+   "idempotency_key": "msm-interieurs-a-table-presentoir-v1"
+  },
+  "octets": 610048,
+  "sha256": "b72bedaa3166cf0f679afcdc4cc73cf7247c4045ee329a9b25e744b5bc38c227",
+  "pose": true,
+  "textures_px": 512
+ },
+ {
+  "fichier": "comptoir-banque.glb",
+  "invite": "A single freestanding old French grocery shop counter, late 19th century, one long low rectangular block, front and both ends in dark waxed oak with moulded raised panels and a plinth, thick worn light oak top with nothing on it, plain closed back, one piece only with nothing behind it and nothing on it, single isolated object on a neutral background, no shelves, no text, no logo, no people",
+  "task_id": "01a25893-cf8d-7815-92d5-6d045da75e45",
+  "model_id": "01a25895-05d2-7be7-b516-f78d5d24287a",
+  "date": "2026-12-09 (UTC), soit le 8 décembre au soir à New York",
+  "outil": "Tripo 3D v3.5-20261108",
+  "droits": "à confirmer selon l'abonnement Tripo du propriétaire",
+  "reglages": {
+   "family": "hd",
+   "texture": true,
+   "pbr": true,
+   "texture_quality": "standard",
+   "face_limit": 14000,
+   "idempotency_key": "msm-interieurs-a-comptoir-banque-v1"
+  },
+  "octets": 1288604,
+  "sha256": "b191a5cc49b417ca924868fdbef1de3815331651f34571c6c0a2fee567dc82b1",
+  "pose": true,
+  "textures_px": 1024
+ },
+ {
+  "fichier": "comptoir-bois.glb",
+  "invite": "An old French grocery shop counter, late 19th century, long rectangular counter in waxed dark oak with a moulded panelled front, thick worn wooden top with nothing on it, plain back with open shelves, single isolated object on a neutral background, no text, no logo, no people",
+  "task_id": "01a25882-ae50-706d-bd64-2931edcd6dc6",
+  "model_id": "01a25884-52db-7c69-9a19-248e443c1ee0",
+  "date": "2026-12-09 (UTC), soit le 8 décembre au soir à New York",
+  "outil": "Tripo 3D v3.5-20261108",
+  "droits": "à confirmer selon l'abonnement Tripo du propriétaire",
+  "reglages": {
+   "family": "hd",
+   "texture": true,
+   "pbr": true,
+   "texture_quality": "standard",
+   "face_limit": 16000,
+   "idempotency_key": "msm-interieurs-a-comptoir-bois-v1"
+  },
+  "etat": "écarté, non livré : l'objet généré réunit un meuble à étagères et un comptoir séparés par 24 cm ; remplacé par comptoir-banque.glb"
+ }
+]

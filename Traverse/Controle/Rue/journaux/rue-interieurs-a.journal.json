@@ -1,0 +1,916 @@
+[
+ {
+  "piece": "La Bolée du Guet",
+  "maison": "042",
+  "plancher_ngf": 7.727,
+  "seuil": "Baies   ·   Maison.018",
+  "largeur": 5.3,
+  "profondeur": 5.2,
+  "hauteur": 2.78,
+  "etat": "repère"
+ },
+ {
+  "piece": "La Bolée du Guet",
+  "decoupe": "Versants et grève du Mont",
+  "faces_retirees": 100,
+  "motif": "volume de la pièce"
+ },
+ {
+  "piece": "La Bolée du Guet",
+  "decoupe": "008   Maison",
+  "faces_retirees": 1,
+  "motif": "volume de la pièce"
+ },
+ {
+  "piece": "La Bolée du Guet",
+  "decoupe": "042   Maison",
+  "faces_retirees": 2,
+  "motif": "volume de la pièce"
+ },
+ {
+  "piece": "La Bolée du Guet",
+  "decoupe": "Pavés taillés • Avancée et Grande Rue.003",
+  "faces_retirees": 24,
+  "motif": "volume de la pièce"
+ },
+ {
+  "piece": "La Bolée du Guet",
+  "decoupe": "Pavés des venelles et courtines • 4",
+  "faces_retirees": 3,
+  "motif": "volume de la pièce"
+ },
+ {
+  "piece": "La Bolée du Guet",
+  "decoupe": "Pavés des venelles et courtines • 5",
+  "faces_retirees": 12,
+  "motif": "volume de la pièce"
+ },
+ {
+  "piece": "La Bolée du Guet",
+  "decoupe": "Pavés des venelles et courtines • 6",
+  "faces_retirees": 3,
+  "motif": "volume de la pièce"
+ },
+ {
+  "piece": "La Bolée du Guet",
+  "decoupe": "042   Maison",
+  "faces_retirees": 1,
+  "motif": "baie ouverte dans le mur de façade"
+ },
+ {
+  "piece": "La Bolée du Guet",
+  "decoupe": "Baies   ·   Maison.018",
+  "faces_retirees": 3,
+  "motif": "fond peint retiré derrière le vitrage"
+ },
+ {
+  "piece": "La Bolée du Guet",
+  "decoupe": "Baies   ·   Maison.018",
+  "faces_retirees": 49,
+  "motif": "panneau de fond de la devanture retiré derrière le vitrage"
+ },
+ {
+  "piece": "La Bolée du Guet",
+  "decoupe": "042   Maison",
+  "faces_retirees": 1,
+  "motif": "baie ouverte dans le mur de façade"
+ },
+ {
+  "piece": "La Bolée du Guet",
+  "decoupe": "Baies   ·   Maison.018",
+  "faces_retirees": 1,
+  "motif": "fond peint retiré derrière le vitrage"
+ },
+ {
+  "piece": "La Bolée du Guet",
+  "decoupe": "Baies   ·   Maison.018",
+  "faces_retirees": 13,
+  "motif": "panneau de fond de la devanture retiré derrière le vitrage"
+ },
+ {
+  "piece": "La Bolée du Guet",
+  "decoupe": "Baies   ·   Maison.018",
+  "faces_retirees": 245,
+  "motif": "vantail fermé retiré (porte ouverte)"
+ },
+ {
+  "piece": "La Bolée du Guet",
+  "decoupe": "Vitrage et détails · Baies   ·   Maison.018",
+  "faces_retirees": 1,
+  "motif": "vantail fermé retiré (porte ouverte)"
+ },
+ {
+  "piece": "La Bolée du Guet",
+  "etat": "enveloppe construite",
+  "sol": "tomettes",
+  "plafond": "solives"
+ },
+ {
+  "piece": "La Bolée du Guet",
+  "etat": "vantail ouvert posé",
+  "angle": 97.0,
+  "gond": "d"
+ },
+ {
+  "piece": "La Bolée du Guet",
+  "etat": "ouvrages",
+  "liste": [
+   "conduit",
+   "rideau"
+  ],
+  "nombre": 4
+ },
+ {
+  "piece": "La Bolée du Guet",
+  "objet": "cheminee-granit",
+  "pos": [
+   -0.35,
+   5.65,
+   0.0
+  ],
+  "support": "Sol • La Bolée du Guet",
+  "etat": "posé"
+ },
+ {
+  "piece": "La Bolée du Guet",
+  "objet": "vaisselier",
+  "pos": [
+   -2.55,
+   3.6,
+   0.0
+  ],
+  "support": "Sol • La Bolée du Guet",
+  "etat": "posé"
+ },
+ {
+  "piece": "La Bolée du Guet",
+  "objet": "table-chene",
+  "pos": [
+   0.55,
+   2.45,
+   0.0
+  ],
+  "support": "Sol • La Bolée du Guet",
+  "etat": "posé"
+ },
+ {
+  "piece": "La Bolée du Guet",
+  "objet": "banc-bois",
+  "pos": [
+   1.52,
+   2.45,
+   0.0
+  ],
+  "support": "Sol • La Bolée du Guet",
+  "etat": "posé"
+ },
+ {
+  "piece": "La Bolée du Guet",
+  "objet": "chaise-paillee",
+  "pos": [
+   -0.28,
+   2.0,
+   0.0
+  ],
+  "support": "Sol • La Bolée du Guet",
+  "etat": "posé"
+ },
+ {
+  "piece": "La Bolée du Guet",
+  "objet": "chaise-paillee",
+  "pos": [
+   -0.3,
+   2.95,
+   0.0
+  ],
+  "support": "Sol • La Bolée du Guet",
+  "etat": "posé"
+ },
+ {
+  "piece": "La Bolée du Guet",
+  "objet": "table-chene",
+  "pos": [
+   -1.35,
+   1.45,
+   0.0
+  ],
+  "support": "Sol • La Bolée du Guet",
+  "etat": "posé"
+ },
+ {
+  "piece": "La Bolée du Guet",
+  "objet": "banc-bois",
+  "pos": [
+   -1.35,
+   0.56,
+   0.0
+  ],
+  "support": "Sol • La Bolée du Guet",
+  "etat": "posé"
+ },
+ {
+  "piece": "La Bolée du Guet",
+  "objet": "chaise-paillee",
+  "pos": [
+   -1.9,
+   2.22,
+   0.0
+  ],
+  "support": "Sol • La Bolée du Guet",
+  "etat": "posé"
+ },
+ {
+  "piece": "La Bolée du Guet",
+  "objet": "chaise-paillee",
+  "pos": [
+   -1.0,
+   2.2,
+   0.0
+  ],
+  "support": "Sol • La Bolée du Guet",
+  "etat": "posé"
+ },
+ {
+  "piece": "La Bolée du Guet",
+  "objet": "tonneau",
+  "pos": [
+   2.22,
+   5.12,
+   0.0
+  ],
+  "support": "Sol • La Bolée du Guet",
+  "etat": "posé"
+ },
+ {
+  "piece": "La Bolée du Guet",
+  "objet": "casseroles-cuivre",
+  "pos": [
+   1.5,
+   5.65,
+   1.72
+  ],
+  "support": "cote donnée",
+  "etat": "posé"
+ },
+ {
+  "piece": "La Bolée du Guet",
+  "objet": "billig",
+  "pos": [
+   -0.35,
+   4.55,
+   0.0
+  ],
+  "support": "Sol • La Bolée du Guet",
+  "etat": "posé"
+ },
+ {
+  "piece": "La Bolée du Guet",
+  "objet": "bolees-pichet",
+  "pos": [
+   0.55,
+   2.5,
+   0.741
+  ],
+  "support": "Gabarit • table-chene • interieurs-a • maille",
+  "etat": "posé"
+ },
+ {
+  "piece": "La Bolée du Guet",
+  "objet": "assiette-galette",
+  "pos": [
+   0.33,
+   2.02,
+   0.749
+  ],
+  "support": "Gabarit • table-chene • interieurs-a • maille",
+  "etat": "posé"
+ },
+ {
+  "piece": "La Bolée du Guet",
+  "objet": "assiette-galette",
+  "pos": [
+   0.78,
+   2.95,
+   0.739
+  ],
+  "support": "Gabarit • table-chene • interieurs-a • maille",
+  "etat": "posé"
+ },
+ {
+  "piece": "La Bolée du Guet",
+  "objet": "lampe-petrole",
+  "pos": [
+   0.55,
+   1.72,
+   0.746
+  ],
+  "support": "Gabarit • table-chene • interieurs-a • maille",
+  "etat": "posé"
+ },
+ {
+  "piece": "La Bolée du Guet",
+  "objet": "bolees-pichet",
+  "pos": [
+   -1.25,
+   1.5,
+   0.74
+  ],
+  "support": "Gabarit • table-chene • interieurs-a • maille",
+  "etat": "posé"
+ },
+ {
+  "piece": "La Bolée du Guet",
+  "objet": "assiette-galette",
+  "pos": [
+   -1.8,
+   1.25,
+   0.74
+  ],
+  "support": "Gabarit • table-chene • interieurs-a • maille",
+  "etat": "posé"
+ },
+ {
+  "piece": "La Bolée du Guet",
+  "objet": "assiette-galette",
+  "pos": [
+   -0.85,
+   1.68,
+   0.741
+  ],
+  "support": "Gabarit • table-chene • interieurs-a • maille",
+  "etat": "posé"
+ },
+ {
+  "piece": "La Bolée du Guet",
+  "objet": "lampe-petrole",
+  "pos": [
+   -2.1,
+   1.45,
+   0.737
+  ],
+  "support": "Gabarit • table-chene • interieurs-a • maille",
+  "etat": "posé"
+ },
+ {
+  "piece": "La Bolée du Guet",
+  "objet": "bolees-pichet",
+  "pos": [
+   2.22,
+   5.12,
+   0.85
+  ],
+  "support": "Gabarit • tonneau • maille",
+  "etat": "posé"
+ },
+ {
+  "piece": "La Bolée du Guet",
+  "objet": "lampe-petrole",
+  "pos": [
+   0.75,
+   0.33,
+   0.444
+  ],
+  "support": "Tablettes d’étalage • La Bolée du Guet",
+  "etat": "posé"
+ },
+ {
+  "piece": "La Bolée du Guet",
+  "objet": "bolees-pichet",
+  "pos": [
+   0.15,
+   0.34,
+   0.444
+  ],
+  "support": "Tablettes d’étalage • La Bolée du Guet",
+  "etat": "posé"
+ },
+ {
+  "piece": "La Bolée du Guet",
+  "objet": "pot-fleurs",
+  "pos": [
+   -1.95,
+   0.31,
+   0.444
+  ],
+  "support": "Tablettes d’étalage • La Bolée du Guet",
+  "etat": "posé"
+ },
+ {
+  "piece": "La Bolée du Guet",
+  "lampe": "Lueur de l’âtre",
+  "watts": 16.0,
+  "etat": "posée"
+ },
+ {
+  "piece": "La Bolée du Guet",
+  "lampe": "Lampe de la grande table",
+  "watts": 6.0,
+  "etat": "posée"
+ },
+ {
+  "piece": "La Bolée du Guet",
+  "lampe": "Lampe de la table des baies",
+  "watts": 6.0,
+  "etat": "posée"
+ },
+ {
+  "piece": "La Bolée du Guet",
+  "lampe": "Lampe de l’étalage",
+  "watts": 4.0,
+  "etat": "posée"
+ },
+ {
+  "piece": "La Bolée du Guet",
+  "lampe": "Clarté des baies",
+  "watts": 55.0,
+  "etat": "posée"
+ },
+ {
+  "piece": "La Bolée du Guet",
+  "lampe": "Reflet des solives",
+  "watts": 24.0,
+  "etat": "posée"
+ },
+ {
+  "piece": "La Bolée du Guet",
+  "camera": "entrée",
+  "pos": [
+   88.34,
+   -89.02,
+   9.23
+  ],
+  "focale": 17.0,
+  "etat": "posée"
+ },
+ {
+  "piece": "La Bolée du Guet",
+  "camera": "âtre",
+  "pos": [
+   86.33,
+   -87.7,
+   9.15
+  ],
+  "focale": 20.0,
+  "etat": "posée"
+ },
+ {
+  "piece": "La Bolée du Guet",
+  "camera": "vers la rue",
+  "pos": [
+   84.87,
+   -87.15,
+   9.28
+  ],
+  "focale": 17.0,
+  "etat": "posée"
+ },
+ {
+  "piece": "La Bolée du Guet",
+  "objets_poses": 25,
+  "lampes": 6,
+  "cameras": 3,
+  "etat": "pièce terminée"
+ },
+ {
+  "piece": "Aux Sablés de la Grève",
+  "maison": "083",
+  "plancher_ngf": 10.676,
+  "seuil": "Baies   ·   Maison.040",
+  "largeur": 5.0,
+  "profondeur": 5.1,
+  "hauteur": 2.75,
+  "etat": "repère"
+ },
+ {
+  "piece": "Aux Sablés de la Grève",
+  "decoupe": "Versants et grève du Mont",
+  "faces_retirees": 43,
+  "motif": "volume de la pièce"
+ },
+ {
+  "piece": "Aux Sablés de la Grève",
+  "decoupe": "043   Maison",
+  "faces_retirees": 1,
+  "motif": "volume de la pièce"
+ },
+ {
+  "piece": "Aux Sablés de la Grève",
+  "decoupe": "083   Maison",
+  "faces_retirees": 1,
+  "motif": "volume de la pièce"
+ },
+ {
+  "piece": "Aux Sablés de la Grève",
+  "decoupe": "Pavés et marches • réseau public",
+  "faces_retirees": 4,
+  "motif": "volume de la pièce"
+ },
+ {
+  "piece": "Aux Sablés de la Grève",
+  "decoupe": "Pavés taillés • Avancée et Grande Rue.001",
+  "faces_retirees": 348,
+  "motif": "volume de la pièce"
+ },
+ {
+  "piece": "Aux Sablés de la Grève",
+  "decoupe": "Pavés des venelles et courtines • 4",
+  "faces_retirees": 12,
+  "motif": "volume de la pièce"
+ },
+ {
+  "piece": "Aux Sablés de la Grève",
+  "decoupe": "Pavés des venelles et courtines • 5",
+  "faces_retirees": 15,
+  "motif": "volume de la pièce"
+ },
+ {
+  "piece": "Aux Sablés de la Grève",
+  "decoupe": "Pavés des venelles et courtines • 6",
+  "faces_retirees": 9,
+  "motif": "volume de la pièce"
+ },
+ {
+  "piece": "Aux Sablés de la Grève",
+  "decoupe": "083   Maison",
+  "faces_retirees": 1,
+  "motif": "baie ouverte dans le mur de façade"
+ },
+ {
+  "piece": "Aux Sablés de la Grève",
+  "decoupe": "Moellons • 083   Maison",
+  "faces_retirees": 836,
+  "motif": "baie ouverte dans le mur de façade"
+ },
+ {
+  "piece": "Aux Sablés de la Grève",
+  "decoupe": "Baies   ·   Maison.040",
+  "faces_retirees": 2,
+  "motif": "fond peint retiré derrière le vitrage"
+ },
+ {
+  "piece": "Aux Sablés de la Grève",
+  "decoupe": "Baies   ·   Maison.040",
+  "faces_retirees": 20,
+  "motif": "panneau de fond de la devanture retiré derrière le vitrage"
+ },
+ {
+  "piece": "Aux Sablés de la Grève",
+  "decoupe": "083   Maison",
+  "faces_retirees": 1,
+  "motif": "baie ouverte dans le mur de façade"
+ },
+ {
+  "piece": "Aux Sablés de la Grève",
+  "decoupe": "Moellons • 083   Maison",
+  "faces_retirees": 354,
+  "motif": "baie ouverte dans le mur de façade"
+ },
+ {
+  "piece": "Aux Sablés de la Grève",
+  "decoupe": "Baies   ·   Maison.040",
+  "faces_retirees": 1,
+  "motif": "fond peint retiré derrière le vitrage"
+ },
+ {
+  "piece": "Aux Sablés de la Grève",
+  "decoupe": "Baies   ·   Maison.040",
+  "faces_retirees": 13,
+  "motif": "panneau de fond de la devanture retiré derrière le vitrage"
+ },
+ {
+  "piece": "Aux Sablés de la Grève",
+  "decoupe": "Baies   ·   Maison.040",
+  "faces_retirees": 241,
+  "motif": "vantail fermé retiré (porte ouverte)"
+ },
+ {
+  "piece": "Aux Sablés de la Grève",
+  "decoupe": "Vitrage et détails · Baies   ·   Maison.040",
+  "faces_retirees": 1,
+  "motif": "vantail fermé retiré (porte ouverte)"
+ },
+ {
+  "piece": "Aux Sablés de la Grève",
+  "etat": "enveloppe construite",
+  "sol": "dalles",
+  "plafond": "enduit"
+ },
+ {
+  "piece": "Aux Sablés de la Grève",
+  "etat": "vantail ouvert posé",
+  "angle": 97.0,
+  "gond": "g"
+ },
+ {
+  "piece": "Aux Sablés de la Grève",
+  "objet": "comptoir-banque",
+  "pos": [
+   1.15,
+   3.85,
+   0.0
+  ],
+  "support": "Sol • Aux Sablés de la Grève",
+  "etat": "posé"
+ },
+ {
+  "piece": "Aux Sablés de la Grève",
+  "objet": "etagere-boites",
+  "pos": [
+   0.3,
+   5.55,
+   0.0
+  ],
+  "support": "Sol • Aux Sablés de la Grève",
+  "etat": "posé"
+ },
+ {
+  "piece": "Aux Sablés de la Grève",
+  "objet": "etagere-bocaux",
+  "pos": [
+   1.78,
+   5.55,
+   0.0
+  ],
+  "support": "Sol • Aux Sablés de la Grève",
+  "etat": "posé"
+ },
+ {
+  "piece": "Aux Sablés de la Grève",
+  "objet": "etagere-boites",
+  "pos": [
+   -2.25,
+   3.75,
+   0.0
+  ],
+  "support": "Sol • Aux Sablés de la Grève",
+  "etat": "posé"
+ },
+ {
+  "piece": "Aux Sablés de la Grève",
+  "objet": "table-presentoir",
+  "pos": [
+   0.05,
+   2.0,
+   0.0
+  ],
+  "support": "Sol • Aux Sablés de la Grève",
+  "etat": "posé"
+ },
+ {
+  "piece": "Aux Sablés de la Grève",
+  "objet": "presentoir-cartes",
+  "pos": [
+   2.2,
+   1.35,
+   0.0
+  ],
+  "support": "Sol • Aux Sablés de la Grève",
+  "etat": "posé"
+ },
+ {
+  "piece": "Aux Sablés de la Grève",
+  "objet": "cageots-cidre",
+  "pos": [
+   2.75,
+   2.75,
+   0.0
+  ],
+  "support": "Sol • Aux Sablés de la Grève",
+  "etat": "posé"
+ },
+ {
+  "piece": "Aux Sablés de la Grève",
+  "objet": "suspension-emaillee",
+  "pos": [
+   0.05,
+   2.0,
+   2.75
+  ],
+  "support": "cote donnée",
+  "etat": "posé"
+ },
+ {
+  "piece": "Aux Sablés de la Grève",
+  "objet": "suspension-emaillee",
+  "pos": [
+   1.15,
+   3.85,
+   2.75
+  ],
+  "support": "cote donnée",
+  "etat": "posé"
+ },
+ {
+  "piece": "Aux Sablés de la Grève",
+  "objet": "suspension-emaillee",
+  "pos": [
+   -1.3,
+   3.3,
+   2.75
+  ],
+  "support": "cote donnée",
+  "etat": "posé"
+ },
+ {
+  "piece": "Aux Sablés de la Grève",
+  "objet": "caisse-ancienne",
+  "pos": [
+   2.02,
+   3.85,
+   0.888
+  ],
+  "support": "Gabarit • comptoir-banque • interieurs-a • maille",
+  "etat": "posé"
+ },
+ {
+  "piece": "Aux Sablés de la Grève",
+  "objet": "balance",
+  "pos": [
+   1.38,
+   3.82,
+   0.885
+  ],
+  "support": "Gabarit • comptoir-banque • interieurs-a • maille",
+  "etat": "posé"
+ },
+ {
+  "piece": "Aux Sablés de la Grève",
+  "objet": "bocal-biscuits",
+  "pos": [
+   0.5,
+   3.8,
+   0.889
+  ],
+  "support": "Gabarit • comptoir-banque • interieurs-a • maille",
+  "etat": "posé"
+ },
+ {
+  "piece": "Aux Sablés de la Grève",
+  "objet": "pile-boites",
+  "pos": [
+   0.12,
+   3.92,
+   0.888
+  ],
+  "support": "Gabarit • comptoir-banque • interieurs-a • maille",
+  "etat": "posé"
+ },
+ {
+  "piece": "Aux Sablés de la Grève",
+  "objet": "panier-biscuits",
+  "pos": [
+   0.9,
+   3.76,
+   0.887
+  ],
+  "support": "Gabarit • comptoir-banque • interieurs-a • maille",
+  "etat": "posé"
+ },
+ {
+  "piece": "Aux Sablés de la Grève",
+  "objet": "pile-boites",
+  "pos": [
+   -0.58,
+   0.4,
+   0.486
+  ],
+  "support": "Tablettes d’étalage • Aux Sablés de la Grève",
+  "etat": "posé"
+ },
+ {
+  "piece": "Aux Sablés de la Grève",
+  "objet": "bocal-biscuits",
+  "pos": [
+   -0.18,
+   0.44,
+   0.486
+  ],
+  "support": "Tablettes d’étalage • Aux Sablés de la Grève",
+  "etat": "posé"
+ },
+ {
+  "piece": "Aux Sablés de la Grève",
+  "objet": "panier-biscuits",
+  "pos": [
+   0.22,
+   0.4,
+   0.486
+  ],
+  "support": "Tablettes d’étalage • Aux Sablés de la Grève",
+  "etat": "posé"
+ },
+ {
+  "piece": "Aux Sablés de la Grève",
+  "objet": "bocal-biscuits",
+  "pos": [
+   0.95,
+   0.46,
+   0.486
+  ],
+  "support": "Tablettes d’étalage • Aux Sablés de la Grève",
+  "etat": "posé"
+ },
+ {
+  "piece": "Aux Sablés de la Grève",
+  "objet": "pile-boites",
+  "pos": [
+   1.33,
+   0.42,
+   0.486
+  ],
+  "support": "Tablettes d’étalage • Aux Sablés de la Grève",
+  "etat": "posé"
+ },
+ {
+  "piece": "Aux Sablés de la Grève",
+  "objet": "panier-biscuits",
+  "pos": [
+   1.72,
+   0.4,
+   0.486
+  ],
+  "support": "Tablettes d’étalage • Aux Sablés de la Grève",
+  "etat": "posé"
+ },
+ {
+  "piece": "Aux Sablés de la Grève",
+  "objet": "bocal-biscuits",
+  "pos": [
+   2.05,
+   0.44,
+   0.486
+  ],
+  "support": "Tablettes d’étalage • Aux Sablés de la Grève",
+  "etat": "posé"
+ },
+ {
+  "piece": "Aux Sablés de la Grève",
+  "lampe": "Suspension de l’étal",
+  "watts": 18.0,
+  "etat": "posée"
+ },
+ {
+  "piece": "Aux Sablés de la Grève",
+  "lampe": "Suspension du comptoir",
+  "watts": 18.0,
+  "etat": "posée"
+ },
+ {
+  "piece": "Aux Sablés de la Grève",
+  "lampe": "Suspension des rayons",
+  "watts": 18.0,
+  "etat": "posée"
+ },
+ {
+  "piece": "Aux Sablés de la Grève",
+  "lampe": "Clarté de la vitrine",
+  "watts": 48.0,
+  "etat": "posée"
+ },
+ {
+  "piece": "Aux Sablés de la Grève",
+  "lampe": "Reflet du plafond",
+  "watts": 18.0,
+  "etat": "posée"
+ },
+ {
+  "piece": "Aux Sablés de la Grève",
+  "camera": "entrée",
+  "pos": [
+   110.21,
+   -56.23,
+   12.18
+  ],
+  "focale": 17.0,
+  "etat": "posée"
+ },
+ {
+  "piece": "Aux Sablés de la Grève",
+  "camera": "comptoir",
+  "pos": [
+   111.69,
+   -57.22,
+   12.13
+  ],
+  "focale": 21.0,
+  "etat": "posée"
+ },
+ {
+  "piece": "Aux Sablés de la Grève",
+  "camera": "vers la rue",
+  "pos": [
+   113.55,
+   -58.08,
+   12.23
+  ],
+  "focale": 17.0,
+  "etat": "posée"
+ },
+ {
+  "piece": "Aux Sablés de la Grève",
+  "objets_poses": 22,
+  "lampes": 5,
+  "cameras": 3,
+  "etat": "pièce terminée"
+ }
+]

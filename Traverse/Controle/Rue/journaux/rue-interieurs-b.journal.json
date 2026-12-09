@@ -1,0 +1,1122 @@
+[
+ {
+  "piece": "logis",
+  "decoupe": "Versants et grève du Mont",
+  "zone": "volume de la pièce",
+  "faces_retirees": 28,
+  "rendu_mono_utilisateur": false,
+  "boite": [
+   [
+    -2.27,
+    0.06,
+    -0.13
+   ],
+   [
+    2.27,
+    4.72,
+    2.71
+   ]
+  ],
+  "etat": "découpé en mémoire"
+ },
+ {
+  "piece": "logis",
+  "decoupe": "066   Maison",
+  "zone": "volume de la pièce",
+  "faces_retirees": 1,
+  "rendu_mono_utilisateur": false,
+  "boite": [
+   [
+    -2.27,
+    0.06,
+    -0.13
+   ],
+   [
+    2.27,
+    4.72,
+    2.71
+   ]
+  ],
+  "etat": "découpé en mémoire"
+ },
+ {
+  "piece": "logis",
+  "decoupe": "067   Maison",
+  "zone": "volume de la pièce",
+  "faces_retirees": 1,
+  "rendu_mono_utilisateur": false,
+  "boite": [
+   [
+    -2.27,
+    0.06,
+    -0.13
+   ],
+   [
+    2.27,
+    4.72,
+    2.71
+   ]
+  ],
+  "etat": "découpé en mémoire"
+ },
+ {
+  "piece": "logis",
+  "decoupe": "068   Maison",
+  "zone": "volume de la pièce",
+  "faces_retirees": 4,
+  "rendu_mono_utilisateur": false,
+  "boite": [
+   [
+    -2.27,
+    0.06,
+    -0.13
+   ],
+   [
+    2.27,
+    4.72,
+    2.71
+   ]
+  ],
+  "etat": "découpé en mémoire"
+ },
+ {
+  "piece": "logis",
+  "decoupe": "Pavés et marches • réseau public",
+  "zone": "volume de la pièce",
+  "faces_retirees": 7,
+  "rendu_mono_utilisateur": false,
+  "boite": [
+   [
+    -2.27,
+    0.06,
+    -0.13
+   ],
+   [
+    2.27,
+    4.72,
+    2.71
+   ]
+  ],
+  "etat": "découpé en mémoire"
+ },
+ {
+  "piece": "logis",
+  "decoupe": "Pavés des venelles et courtines • 4",
+  "zone": "volume de la pièce",
+  "faces_retirees": 42,
+  "rendu_mono_utilisateur": false,
+  "boite": [
+   [
+    -2.27,
+    0.06,
+    -0.13
+   ],
+   [
+    2.27,
+    4.72,
+    2.71
+   ]
+  ],
+  "etat": "découpé en mémoire"
+ },
+ {
+  "piece": "logis",
+  "decoupe": "Pavés des venelles et courtines • 5",
+  "zone": "volume de la pièce",
+  "faces_retirees": 12,
+  "rendu_mono_utilisateur": false,
+  "boite": [
+   [
+    -2.27,
+    0.06,
+    -0.13
+   ],
+   [
+    2.27,
+    4.72,
+    2.71
+   ]
+  ],
+  "etat": "découpé en mémoire"
+ },
+ {
+  "piece": "logis",
+  "decoupe": "067   Maison",
+  "zone": "fenetre sur rue",
+  "faces_retirees": 1,
+  "rendu_mono_utilisateur": false,
+  "boite": [
+   [
+    -0.57,
+    -0.5,
+    0.94
+   ],
+   [
+    0.56,
+    0.08,
+    2.48
+   ]
+  ],
+  "etat": "découpé en mémoire"
+ },
+ {
+  "piece": "logis",
+  "decoupe": "Baies   ·   Maison.028",
+  "zone": "fenetre sur rue",
+  "faces_retirees": 212,
+  "rendu_mono_utilisateur": false,
+  "boite": [
+   [
+    -0.57,
+    -0.5,
+    0.94
+   ],
+   [
+    0.56,
+    0.08,
+    2.48
+   ]
+  ],
+  "etat": "découpé en mémoire"
+ },
+ {
+  "piece": "logis",
+  "decoupe": "Vitrage et détails · Baies   ·   Maison.028",
+  "zone": "fenetre sur rue",
+  "faces_retirees": 1,
+  "rendu_mono_utilisateur": false,
+  "boite": [
+   [
+    -0.57,
+    -0.5,
+    0.94
+   ],
+   [
+    0.56,
+    0.08,
+    2.48
+   ]
+  ],
+  "etat": "découpé en mémoire"
+ },
+ {
+  "piece": "logis",
+  "decoupe": "Moellons • 067   Maison",
+  "zone": "fenetre sur rue",
+  "faces_retirees": 291,
+  "rendu_mono_utilisateur": false,
+  "boite": [
+   [
+    -0.57,
+    -0.5,
+    0.94
+   ],
+   [
+    0.56,
+    0.08,
+    2.48
+   ]
+  ],
+  "etat": "découpé en mémoire"
+ },
+ {
+  "piece": "logis",
+  "decoupe": "067   Maison",
+  "zone": "porte sur rue",
+  "faces_retirees": 2,
+  "rendu_mono_utilisateur": false,
+  "boite": [
+   [
+    0.99,
+    -0.5,
+    0.0
+   ],
+   [
+    2.04,
+    0.08,
+    2.08
+   ]
+  ],
+  "etat": "découpé en mémoire"
+ },
+ {
+  "piece": "logis",
+  "decoupe": "Moellons • 067   Maison",
+  "zone": "porte sur rue",
+  "faces_retirees": 330,
+  "rendu_mono_utilisateur": false,
+  "boite": [
+   [
+    0.99,
+    -0.5,
+    0.0
+   ],
+   [
+    2.04,
+    0.08,
+    2.08
+   ]
+  ],
+  "etat": "découpé en mémoire"
+ },
+ {
+  "piece": "logis",
+  "ouvrage": "doublage",
+  "objet": "Logis 067 • doublage des murs et plafond",
+  "triangles": 120,
+  "etat": "construit"
+ },
+ {
+  "piece": "logis",
+  "ouvrage": "sol",
+  "objet": "Logis 067 • dallage de granit",
+  "triangles": 632,
+  "etat": "construit"
+ },
+ {
+  "piece": "logis",
+  "ouvrage": "solives",
+  "objet": "Logis 067 • solives",
+  "nombre": 7,
+  "triangles": 90,
+  "etat": "construit"
+ },
+ {
+  "piece": "logis",
+  "ouvrage": "fenêtre",
+  "objets": [
+   "Logis 067 • croisée de la fenêtre",
+   "Logis 067 • rideau de dentelle (brise-bise)"
+  ],
+  "clair": [
+   1.13,
+   1.55
+  ],
+  "allege": 0.94,
+  "etat": "construit"
+ },
+ {
+  "piece": "logis",
+  "ouvrage": "porte",
+  "objets": [
+   "Logis 067 • bâti de la porte",
+   "Logis 067 • vantail de la porte"
+  ],
+  "clair": [
+   0.88,
+   2.0
+  ],
+  "neuve": true,
+  "etat": "construit"
+ },
+ {
+  "piece": "logis",
+  "ouvrage": "hotte",
+  "objet": "Logis 067 • hotte de la cheminée et braises",
+  "triangles": 14,
+  "etat": "construit (interprétation)"
+ },
+ {
+  "piece": "logis",
+  "objet": "cheminee-granit",
+  "pos": [
+   -0.55,
+   4.62,
+   -0.002
+  ],
+  "rot": 0.0,
+  "support": "Logis 067 • dallage de granit",
+  "etat": "posé"
+ },
+ {
+  "piece": "logis",
+  "objet": "vaisselier",
+  "pos": [
+   1.42,
+   4.62,
+   -0.0
+  ],
+  "rot": 0.0,
+  "support": "Logis 067 • dallage de granit",
+  "etat": "posé"
+ },
+ {
+  "piece": "logis",
+  "objet": "lit-clos",
+  "pos": [
+   -2.17,
+   2.02,
+   -0.002
+  ],
+  "rot": 90.0,
+  "support": "Logis 067 • dallage de granit",
+  "etat": "posé"
+ },
+ {
+  "piece": "logis",
+  "objet": "table-ferme",
+  "pos": [
+   0.62,
+   2.3,
+   -0.003
+  ],
+  "rot": -0.3,
+  "support": "Logis 067 • dallage de granit",
+  "etat": "posé"
+ },
+ {
+  "piece": "logis",
+  "objet": "banc-ferme",
+  "pos": [
+   0.6,
+   1.66,
+   -0.003
+  ],
+  "rot": 2.0,
+  "support": "Logis 067 • dallage de granit",
+  "etat": "posé"
+ },
+ {
+  "piece": "logis",
+  "objet": "banc-ferme",
+  "pos": [
+   0.66,
+   2.95,
+   -0.001
+  ],
+  "rot": -3.0,
+  "support": "Logis 067 • dallage de granit",
+  "etat": "posé"
+ },
+ {
+  "piece": "logis",
+  "objet": "coffre-chene",
+  "pos": [
+   -0.05,
+   0.32,
+   -0.003
+  ],
+  "rot": 180.0,
+  "support": "Logis 067 • dallage de granit",
+  "etat": "posé"
+ },
+ {
+  "piece": "logis",
+  "objet": "rouet",
+  "pos": [
+   -1.45,
+   0.7,
+   -0.002
+  ],
+  "rot": 195.2,
+  "support": "Logis 067 • dallage de granit",
+  "etat": "posé"
+ },
+ {
+  "piece": "logis",
+  "objet": "cire-bottes",
+  "pos": [
+   2.17,
+   2.62,
+   -0.003
+  ],
+  "rot": -90.0,
+  "support": "Logis 067 • dallage de granit",
+  "etat": "posé"
+ },
+ {
+  "piece": "logis",
+  "objet": "chaise-paillee",
+  "pos": [
+   1.02,
+   3.62,
+   -0.004
+  ],
+  "rot": 150.1,
+  "support": "Logis 067 • dallage de granit",
+  "etat": "posé"
+ },
+ {
+  "piece": "logis",
+  "objet": "panier-peche",
+  "pos": [
+   1.82,
+   3.45,
+   -0.001
+  ],
+  "rot": 41.2,
+  "support": "Logis 067 • dallage de granit",
+  "etat": "posé"
+ },
+ {
+  "piece": "logis",
+  "objet": "couvert-table",
+  "pos": [
+   0.4,
+   2.3,
+   0.744
+  ],
+  "rot": 25.0,
+  "support": "Gabarit • table-ferme • interieurs-b • maille",
+  "etat": "posé"
+ },
+ {
+  "piece": "logis",
+  "objet": "lampe-tempete",
+  "pos": [
+   1.18,
+   2.36,
+   0.738
+  ],
+  "rot": 70.0,
+  "support": "Gabarit • table-ferme • interieurs-b • maille",
+  "etat": "posé"
+ },
+ {
+  "piece": "logis",
+  "objet": "lampe-tempete",
+  "pos": [
+   -0.3,
+   0.7,
+   0.602
+  ],
+  "rot": -30.0,
+  "support": "Gabarit • coffre-chene • interieurs-b • maille",
+  "etat": "posé"
+ },
+ {
+  "piece": "logis",
+  "lampes": [
+   [
+    "feu de l’âtre",
+    120.0
+   ],
+   [
+    "lampe-tempête de la table",
+    14.0
+   ],
+   [
+    "jour de la fenêtre",
+    20.0
+   ],
+   [
+    "jour de la porte",
+    20.0
+   ]
+  ],
+  "etat": "posées (interprétation)"
+ },
+ {
+  "piece": "logis",
+  "cameras": [
+   "Logis 067 • entrée",
+   "Logis 067 • l’âtre et la table",
+   "Logis 067 • vers la ruelle"
+  ],
+  "collection": "Photographies • intérieurs (compléments)",
+  "etat": "posées"
+ },
+ {
+  "piece": "logis",
+  "nom": "067 • Logis d’un habitant du Mont",
+  "maison": "067   Maison",
+  "dimensions": [
+   4.35,
+   4.3,
+   2.6
+  ],
+  "meubles": 14,
+  "etat": "pièce construite"
+ },
+ {
+  "piece": "atelier",
+  "decoupe": "Versants et grève du Mont",
+  "zone": "volume de la pièce",
+  "faces_retirees": 71,
+  "rendu_mono_utilisateur": false,
+  "boite": [
+   [
+    -2.8,
+    0.06,
+    -0.13
+   ],
+   [
+    2.8,
+    4.82,
+    3.26
+   ]
+  ],
+  "etat": "découpé en mémoire"
+ },
+ {
+  "piece": "atelier",
+  "decoupe": "Pavés et marches • réseau public",
+  "zone": "volume de la pièce",
+  "faces_retirees": 28,
+  "rendu_mono_utilisateur": false,
+  "boite": [
+   [
+    -2.8,
+    0.06,
+    -0.13
+   ],
+   [
+    2.8,
+    4.82,
+    3.26
+   ]
+  ],
+  "etat": "découpé en mémoire"
+ },
+ {
+  "piece": "atelier",
+  "decoupe": "Pavés taillés • Avancée et Grande Rue.002",
+  "zone": "volume de la pièce",
+  "faces_retirees": 5781,
+  "rendu_mono_utilisateur": false,
+  "boite": [
+   [
+    -2.8,
+    0.06,
+    -0.13
+   ],
+   [
+    2.8,
+    4.82,
+    3.26
+   ]
+  ],
+  "etat": "découpé en mémoire"
+ },
+ {
+  "piece": "atelier",
+  "decoupe": "Pavés des venelles et courtines • 4",
+  "zone": "volume de la pièce",
+  "faces_retirees": 139,
+  "rendu_mono_utilisateur": false,
+  "boite": [
+   [
+    -2.8,
+    0.06,
+    -0.13
+   ],
+   [
+    2.8,
+    4.82,
+    3.26
+   ]
+  ],
+  "etat": "découpé en mémoire"
+ },
+ {
+  "piece": "atelier",
+  "decoupe": "Pavés des venelles et courtines • 5",
+  "zone": "volume de la pièce",
+  "faces_retirees": 272,
+  "rendu_mono_utilisateur": false,
+  "boite": [
+   [
+    -2.8,
+    0.06,
+    -0.13
+   ],
+   [
+    2.8,
+    4.82,
+    3.26
+   ]
+  ],
+  "etat": "découpé en mémoire"
+ },
+ {
+  "piece": "atelier",
+  "decoupe": "Pavés des venelles et courtines • 6",
+  "zone": "volume de la pièce",
+  "faces_retirees": 76,
+  "rendu_mono_utilisateur": false,
+  "boite": [
+   [
+    -2.8,
+    0.06,
+    -0.13
+   ],
+   [
+    2.8,
+    4.82,
+    3.26
+   ]
+  ],
+  "etat": "découpé en mémoire"
+ },
+ {
+  "piece": "atelier",
+  "decoupe": "Pavés des venelles et courtines • 7",
+  "zone": "volume de la pièce",
+  "faces_retirees": 66,
+  "rendu_mono_utilisateur": false,
+  "boite": [
+   [
+    -2.8,
+    0.06,
+    -0.13
+   ],
+   [
+    2.8,
+    4.82,
+    3.26
+   ]
+  ],
+  "etat": "découpé en mémoire"
+ },
+ {
+  "piece": "atelier",
+  "decoupe": "Pavés des venelles et courtines • 8",
+  "zone": "volume de la pièce",
+  "faces_retirees": 25,
+  "rendu_mono_utilisateur": false,
+  "boite": [
+   [
+    -2.8,
+    0.06,
+    -0.13
+   ],
+   [
+    2.8,
+    4.82,
+    3.26
+   ]
+  ],
+  "etat": "découpé en mémoire"
+ },
+ {
+  "piece": "atelier",
+  "decoupe": "089   Maison",
+  "zone": "fenetre sur rue",
+  "faces_retirees": 1,
+  "rendu_mono_utilisateur": false,
+  "boite": [
+   [
+    -2.24,
+    -0.5,
+    1.32
+   ],
+   [
+    -0.86,
+    0.08,
+    2.97
+   ]
+  ],
+  "etat": "découpé en mémoire"
+ },
+ {
+  "piece": "atelier",
+  "decoupe": "Baies   ·   Maison.045",
+  "zone": "fenetre sur rue",
+  "faces_retirees": 180,
+  "rendu_mono_utilisateur": false,
+  "boite": [
+   [
+    -2.24,
+    -0.5,
+    1.32
+   ],
+   [
+    -0.86,
+    0.08,
+    2.97
+   ]
+  ],
+  "etat": "découpé en mémoire"
+ },
+ {
+  "piece": "atelier",
+  "decoupe": "Vitrage et détails · Baies   ·   Maison.045",
+  "zone": "fenetre sur rue",
+  "faces_retirees": 1,
+  "rendu_mono_utilisateur": false,
+  "boite": [
+   [
+    -2.24,
+    -0.5,
+    1.32
+   ],
+   [
+    -0.86,
+    0.08,
+    2.97
+   ]
+  ],
+  "etat": "découpé en mémoire"
+ },
+ {
+  "piece": "atelier",
+  "decoupe": "089   Maison",
+  "zone": "porte sur rue",
+  "faces_retirees": 1,
+  "rendu_mono_utilisateur": false,
+  "boite": [
+   [
+    1.23,
+    -0.5,
+    0.0
+   ],
+   [
+    2.25,
+    0.08,
+    2.36
+   ]
+  ],
+  "etat": "découpé en mémoire"
+ },
+ {
+  "piece": "atelier",
+  "decoupe": "Baies   ·   Maison.045",
+  "zone": "porte sur rue",
+  "faces_retirees": 432,
+  "rendu_mono_utilisateur": false,
+  "boite": [
+   [
+    1.23,
+    -0.5,
+    0.0
+   ],
+   [
+    2.25,
+    0.08,
+    2.36
+   ]
+  ],
+  "etat": "découpé en mémoire"
+ },
+ {
+  "piece": "atelier",
+  "semis": "Broussailles 1",
+  "points_ecartes": 1,
+  "positions_dans_la_piece": [
+   [
+    -0.66,
+    4.36,
+    0.15
+   ]
+  ],
+  "rendu_mono_utilisateur": false,
+  "etat": "points descendus de 80 m sous le relief, indices conservés, rien de supprimé"
+ },
+ {
+  "piece": "atelier",
+  "semis": "Graminées",
+  "points_ecartes": 1,
+  "positions_dans_la_piece": [
+   [
+    1.89,
+    3.21,
+    -0.21
+   ]
+  ],
+  "rendu_mono_utilisateur": false,
+  "etat": "points descendus de 80 m sous le relief, indices conservés, rien de supprimé"
+ },
+ {
+  "piece": "atelier",
+  "ouvrage": "doublage",
+  "objet": "Atelier d’enseignes 089 • doublage des murs et plafond",
+  "triangles": 120,
+  "etat": "construit"
+ },
+ {
+  "piece": "atelier",
+  "ouvrage": "sol",
+  "objet": "Atelier d’enseignes 089 • sol de terre battue",
+  "triangles": 22,
+  "etat": "construit"
+ },
+ {
+  "piece": "atelier",
+  "ouvrage": "solives",
+  "objet": "Atelier d’enseignes 089 • solives",
+  "nombre": 9,
+  "triangles": 110,
+  "etat": "construit"
+ },
+ {
+  "piece": "atelier",
+  "ouvrage": "fenêtre",
+  "objets": [
+   "Atelier d’enseignes 089 • croisée de la fenêtre"
+  ],
+  "clair": [
+   1.38,
+   1.65
+  ],
+  "allege": 1.32,
+  "etat": "construit"
+ },
+ {
+  "piece": "atelier",
+  "ouvrage": "porte",
+  "objets": [
+   "Atelier d’enseignes 089 • bâti de la porte",
+   "Atelier d’enseignes 089 • vantail de la porte"
+  ],
+  "clair": [
+   1.02,
+   2.36
+  ],
+  "neuve": false,
+  "etat": "construit"
+ },
+ {
+  "piece": "atelier",
+  "ouvrage": "chandelle",
+  "objet": "Atelier d’enseignes 089 • chandelle 1",
+  "etat": "construit (interprétation)"
+ },
+ {
+  "piece": "atelier",
+  "objet": "etabli-fondeur",
+  "pos": [
+   -1.55,
+   0.34,
+   0.0
+  ],
+  "rot": 180.0,
+  "support": "Atelier d’enseignes 089 • sol de terre battue",
+  "etat": "posé"
+ },
+ {
+  "piece": "atelier",
+  "objet": "four-creuset",
+  "pos": [
+   -1.92,
+   4.72,
+   0.0
+  ],
+  "rot": 0.0,
+  "support": "Atelier d’enseignes 089 • sol de terre battue",
+  "etat": "posé"
+ },
+ {
+  "piece": "atelier",
+  "objet": "table-ferme",
+  "pos": [
+   0.0,
+   2.45,
+   0.0
+  ],
+  "rot": -1.9,
+  "support": "Atelier d’enseignes 089 • sol de terre battue",
+  "etat": "posé"
+ },
+ {
+  "piece": "atelier",
+  "objet": "coffre-chene",
+  "pos": [
+   1.2,
+   4.72,
+   0.0
+  ],
+  "rot": 0.0,
+  "support": "Atelier d’enseignes 089 • sol de terre battue",
+  "etat": "posé"
+ },
+ {
+  "piece": "atelier",
+  "objet": "baquet-eau",
+  "pos": [
+   -0.72,
+   4.22,
+   0.0
+  ],
+  "rot": 20.0,
+  "support": "Atelier d’enseignes 089 • sol de terre battue",
+  "etat": "posé"
+ },
+ {
+  "piece": "atelier",
+  "objet": "tabouret",
+  "pos": [
+   -1.48,
+   1.22,
+   0.0
+  ],
+  "rot": 15.0,
+  "support": "Atelier d’enseignes 089 • sol de terre battue",
+  "etat": "posé"
+ },
+ {
+  "piece": "atelier",
+  "objet": "tabouret",
+  "pos": [
+   0.25,
+   3.28,
+   0.0
+  ],
+  "rot": -40.0,
+  "support": "Atelier d’enseignes 089 • sol de terre battue",
+  "etat": "posé"
+ },
+ {
+  "piece": "atelier",
+  "objet": "tonneau",
+  "pos": [
+   2.26,
+   4.28,
+   0.0
+  ],
+  "rot": 0.0,
+  "support": "Atelier d’enseignes 089 • sol de terre battue",
+  "etat": "posé"
+ },
+ {
+  "piece": "atelier",
+  "objet": "banc-ferme",
+  "pos": [
+   2.46,
+   2.75,
+   0.0
+  ],
+  "rot": 90.0,
+  "support": "Atelier d’enseignes 089 • sol de terre battue",
+  "etat": "posé"
+ },
+ {
+  "piece": "atelier",
+  "objet": "lingots-louche",
+  "pos": [
+   -2.36,
+   3.1,
+   0.0
+  ],
+  "rot": 70.0,
+  "support": "Atelier d’enseignes 089 • sol de terre battue",
+  "etat": "posé"
+ },
+ {
+  "piece": "atelier",
+  "objet": "tableau-enseignes",
+  "pos": [
+   1.2,
+   4.72,
+   1.58
+  ],
+  "rot": 0.0,
+  "support": "mur",
+  "etat": "posé"
+ },
+ {
+  "piece": "atelier",
+  "objet": "tableau-enseignes",
+  "pos": [
+   2.7,
+   2.75,
+   1.62
+  ],
+  "rot": -90.0,
+  "support": "mur",
+  "etat": "posé"
+ },
+ {
+  "piece": "atelier",
+  "objet": "tableau-enseignes",
+  "pos": [
+   -2.7,
+   2.35,
+   1.55
+  ],
+  "rot": 90.0,
+  "support": "mur",
+  "etat": "posé"
+ },
+ {
+  "piece": "atelier",
+  "objet": "moules-schiste",
+  "pos": [
+   -0.48,
+   2.4,
+   0.748
+  ],
+  "rot": 12.0,
+  "support": "Gabarit • table-ferme • interieurs-b • maille",
+  "etat": "posé"
+ },
+ {
+  "piece": "atelier",
+  "objet": "moules-schiste",
+  "pos": [
+   0.05,
+   2.62,
+   0.742
+  ],
+  "rot": -70.0,
+  "support": "Gabarit • table-ferme • interieurs-b • maille",
+  "etat": "posé"
+ },
+ {
+  "piece": "atelier",
+  "objet": "balance",
+  "pos": [
+   0.52,
+   2.3,
+   0.741
+  ],
+  "rot": 20.0,
+  "support": "Gabarit • table-ferme • interieurs-b • maille",
+  "etat": "posé"
+ },
+ {
+  "piece": "atelier",
+  "objet": "lingots-louche",
+  "pos": [
+   1.02,
+   4.36,
+   0.602
+  ],
+  "rot": -15.0,
+  "support": "Gabarit • coffre-chene • interieurs-b • maille",
+  "etat": "posé"
+ },
+ {
+  "piece": "atelier",
+  "lampes": [
+   [
+    "lueur du four",
+    150.0
+   ],
+   [
+    "chandelle de la table",
+    16.0
+   ],
+   [
+    "jour de la baie",
+    30.0
+   ],
+   [
+    "jour de la porte",
+    30.0
+   ]
+  ],
+  "etat": "posées (interprétation)"
+ },
+ {
+  "piece": "atelier",
+  "cameras": [
+   "Atelier d’enseignes 089 • entrée",
+   "Atelier d’enseignes 089 • table des moules",
+   "Atelier d’enseignes 089 • vers la rue"
+  ],
+  "collection": "Photographies • intérieurs (compléments)",
+  "etat": "posées"
+ },
+ {
+  "piece": "atelier",
+  "nom": "089 • Atelier d’enseignes de pèlerinage (évocation)",
+  "maison": "089   Maison",
+  "dimensions": [
+   5.4,
+   4.4,
+   3.15
+  ],
+  "meubles": 17,
+  "etat": "pièce construite"
+ }
+]

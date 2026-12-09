@@ -15,8 +15,14 @@
    0.256,
    0.0
   ],
-  "triangles": 852,
-  "etat": "construit"
+  "triangles": 668,
+  "etat": "construit",
+  "glissement": 0.0,
+  "baies_au_pied": 2,
+  "etages": 1,
+  "tete": 17.59,
+  "reste": 5.56,
+  "haut": "mur"
  },
  {
   "facade": "011 • hôtel à pans de bois gris",
@@ -34,8 +40,14 @@
    0.256,
    0.0
   ],
-  "triangles": 1104,
-  "etat": "construit"
+  "triangles": 564,
+  "etat": "construit",
+  "glissement": -0.4,
+  "baies_au_pied": 1,
+  "etages": 1,
+  "tete": 17.55,
+  "reste": 4.71,
+  "haut": "mur"
  },
  {
   "facade": "088 • essentage sur rue",
@@ -53,7 +65,7 @@
    -0.268,
    0.0
   ],
-  "triangles": 420,
+  "triangles": 636,
   "etat": "construit"
  },
  {
@@ -72,7 +84,7 @@
    -0.963,
    0.0
   ],
-  "triangles": 540,
+  "triangles": 828,
   "etat": "construit"
  },
  {
@@ -91,8 +103,14 @@
    -0.307,
    0.0
   ],
-  "triangles": 2196,
-  "etat": "construit"
+  "triangles": 1344,
+  "etat": "construit",
+  "glissement": 0.0,
+  "baies_au_pied": 6,
+  "etages": 2,
+  "tete": 31.02,
+  "reste": 2.44,
+  "haut": "mur"
  },
  {
   "facade": "031 • en retrait de la 2e volée",
@@ -110,7 +128,7 @@
    -0.466,
    0.0
   ],
-  "triangles": 588,
+  "triangles": 636,
   "etat": "construit"
  },
  {
@@ -129,15 +147,19 @@
    -0.728,
    0.0
   ],
-  "triangles": 1128,
-  "etat": "construit"
+  "triangles": 1176,
+  "etat": "construit",
+  "etages": 2,
+  "tete": 36.57,
+  "reste": 1.13,
+  "haut": "ardoise"
  },
  {
   "objet": "enseigne-poisson",
   "s": 104.6,
   "pos": [
-   112.18,
-   -47.12,
+   112.17,
+   -47.11,
    15.59
   ],
   "support": "Essentage   ·   011 • essentage du restaurant",

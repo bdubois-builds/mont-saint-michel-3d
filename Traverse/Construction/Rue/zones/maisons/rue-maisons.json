@@ -1,0 +1,87 @@
+{
+ "collection": "Maisons du bourg • pans de bois retrouvés",
+ "axe": "../../axe_grande_rue.json",
+ "graine": 2026,
+ "modules": [
+  "maisons.py"
+ ],
+ "facades": [
+  {
+   "nom": "060 • maison du Chapeau Blanc, ruelle des Pieds Rouges",
+   "o": [
+    73.8,
+    -38.4
+   ],
+   "z": 31.6,
+   "d": [
+    -0.7,
+    0.71
+   ],
+   "bois": "#b9592c",
+   "torchis": "#f0ede6",
+   "part_bois": 0.85,
+   "rdc": 3.2,
+   "niveaux": 2,
+   "limite": [
+    4.5,
+    4.5
+   ],
+   "encorbellement": 0.22,
+   "ressaut": 0.12,
+   "graine": "chapeau-blanc"
+  },
+  {
+   "nom": "084 • Les Terrasses, galerie vitrée sur le chemin de ronde",
+   "o": [
+    135.4,
+    11.5
+   ],
+   "z": 18.1,
+   "d": [
+    -1.0,
+    0.0
+   ],
+   "bois": "#5a4a3c",
+   "torchis": "#cfc6b4",
+   "part_bois": 0.75,
+   "rdc": 6.0,
+   "niveaux": 1,
+   "vitrage": 0.95,
+   "trame": 0.95,
+   "limite": [
+    6,
+    6
+   ],
+   "encorbellement": 0.25,
+   "graine": "terrasses"
+  }
+ ],
+ "epis": [
+  {
+   "nom": "Maison de l'Artichaut, faîtage de la galerie sur rue",
+   "glb": "epi-artichaut",
+   "toit": "Couverture · Maison de l’Artichaut   ·   galerie sur rue",
+   "boite": [
+    77.0,
+    -105.0,
+    82.3,
+    -99.5,
+    19.3
+   ],
+   "retrait": 0.12
+  }
+ ],
+ "kit": {
+  "epi-artichaut": {
+   "mesure": "z",
+   "taille": 0.75,
+   "ancre": [
+    0.5,
+    0.5,
+    0.0
+   ],
+   "tourner": 0,
+   "tache": "01a25887-1357-73cd-a2bb-1d3dceef684b"
+  }
+ }
+}

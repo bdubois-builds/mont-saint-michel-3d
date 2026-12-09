@@ -1,0 +1,21 @@
+# Zone `maisons` — rapport (deuxième vague, 8 décembre 2026)
+
+**En tête : la maison de l'Artichaut existe déjà dans la maquette.** L'objet « Maison de l’Artichaut · galerie sur rue » enjambe la Grande Rue de s = 38,0 à 41,5 (plan drone-03). Aucun logis-pont n'a été construit : il aurait doublé l'existant. Hauteur libre mesurée par rayons verticaux sous son plancher : **3,34 à 3,78 m** (5 rayons par pas de 0,5 m), largeur de rue sous le passage 3,9 à 4,1 m (`mesure-artichaut.json`). Seul ajout au-dessus de la rue : deux épis de faîtage sur son toit, à z ≈ 19 m, soit 11 m au-dessus de la chaussée. Rien de neuf sous 2,6 m dans un passage de film.
+
+**Écarts constatés (photo contre maquette avec la première vague appliquée).**
+1. Artichaut : volume, essentage, lucarne à flèche et passage voûté concordent avec t090, t091 et la photo Commons de la face ouest. Manquaient les épis de faîtage en artichaut qui donnent son nom à la maison (Wikipédia, d'après Legros 2005).
+2. Les Terrasses (PA00110504), face est sur le chemin de ronde : un étage à pans de bois avec une bande de fenêtres sur la photo Commons. La maquette montre un mur de pierre aveugle (coque 084).
+3. Chapeau Blanc (PA00110490), ruelle des Pieds Rouges : pans de bois orangés sur la photo Commons, pierre nue sur la coque 060. La porte verte et la lanterne de la maquette reprennent la composition de la photo.
+4. Licorne, logis Tiphaine, Truie qui File : pierre sur photo, rien à poser. La maison 009 est la maison Piquerel. La « maison Lacorne » est La Vieille Auberge.
+
+**Construit** (`rue-maisons.json`, `maisons.py`, collection « Maisons du bourg • pans de bois retrouvés ») : 2 façades par `rue.py`, soit 060 (2 étages, 2 052 triangles) et 084 (1 étage vitré, 1 368 triangles), plus 2 instances d'épi (gabarit Tripo de 9 840 triangles, instancié). Au total 4 objets et 3 420 triangles propres, plus 1 gabarit. Rien n'est masqué ni supprimé.
+
+**Vérifié, et comment.** Chaque élément a été rendu avant et après, depuis les mêmes positions (`vues-maisons.json`), avec les sept configurations de la première vague appliquées, et regardé sur planche. Journal `rue-maisons.journal.json` : 060 accroché à « Baies · Maison.024 » (enfant de 060), 084 à « 084 Les Terrasses Poulard », faîtage de 3,09 m trouvé sur la couverture de l'Artichaut. Planche : `rendus/maisons-avant-apres.jpg` (4 lignes, Artichaut en tête). Les photos Commons ont été consultées, sans y être reproduites.
+
+**Mesuré / observé / interprété.** Mesuré : passage sous l'Artichaut et murs touchés. Observé sur photo : type, teintes (bois #b9592c sur hourdis #f0ede6 pour le Chapeau Blanc, bois #5a4a3c sur #cfc6b4 pour Les Terrasses) et nombre d'étages. Interprété : trame, place des baies, hauteur de la galerie de 084 (4,2 m, plus haute que sur la photo, car `rue.py` ne sépare pas la hauteur de sonde de celle du rez-de-chaussée), forme et place des épis aux bouts du faîtage.
+
+**Doutes.** La correspondance entre Chapeau Blanc et 060 est de confiance moyenne : les coordonnées MH tombent dans 059, à 10 m près, et seule la composition de la photo désigne 060. Les pans de bois du Chapeau Blanc, dans la ruelle à l'ombre, ressortent rouge sombre plutôt qu'orangés. La coque 060 fait 7,5 m à l'égout, donc deux étages de 1,9 m seulement au-dessus d'un rez-de-chaussée de 3,2 m.
+
+**Non traité.** La maison à pans de bois blancs juste après la porte du Roy (t087, t088) n'a aucun volume dans la maquette : à droite, de s = 8 à 14, on ne touche que l'escalier et les murets du rempart. Les deux photos ne donnent ni l'emprise ni la hauteur, donc aucun volume n'a été créé (confiance faible). L'Archéoscope (012) n'a qu'une vue (faible). Les étages entre s = 73 et 150 restent invisibles sur les photos Panoramax. Trois vignettes Commons ont été refusées (code 429). La Sirène (041) n'est toujours pas construite : c'est à l'agent `revue` de la reprendre. Aucune correction de la première vague n'a été faite.
+
+**Coûts.** Pod `MSM-maisons` (RTX PRO 4500 Blackwell, 0,72 $/h, EU-CZ-1), identifiant **1py9pnug8ptay8**, actif de 01:57 à 02:26 UTC, soit environ 29 min et 0,35 $. Terminé, `get-pod` répond 404. Tripo 3D : 1 génération sur 5, tâche 01a25887-1357-73cd-a2bb-1d3dceef684b (`kit/origines.json`, droits à confirmer selon l'abonnement).
