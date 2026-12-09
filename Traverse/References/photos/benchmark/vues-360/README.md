@@ -72,6 +72,38 @@ Correction du script de #2 : `tour_croisee.py` transformait les normales avec la
 
 Le meilleur triptyque est `mur-tour/02_bras-sud_vue-haute-sud-ouest_fleche-065.jpg` : le bloc beige du bras sud est remplacé par le toit d’ardoise et le pignon. On peut aussi voir `03_…_fleche-074.jpg` et `04_…_fleche-081.jpg`.
 
+## Reprise de la jonction des corniches (revue de la PR #3)
+
+**La remarque :** les balustrades des bras étaient génériques, posées à 94,3 m, environ 3 m sous celle de la nef, et la corniche de la nef s’arrêtait avant la tour. Il fallait prolonger les corniches existantes jusqu’à la tour et soigner la jonction. Les observations et mesures sont dans `mur-tour/NOTES.md`.
+
+**Ce que fait maintenant `bras_transept.py` :**
+
+* Il reprend le profil de la corniche de la nef relevé sur le scan : table de modillons (96,10 m), tablette moulurée (96,32–96,47 m), parapet de 0,86 m percé de jours en plein cintre de 0,30 m au pas de 0,50 m, chaperon à 97,45 m. Il fait de même pour le bas-côté (arase à 89,74 m).
+* Il prolonge ce profil, sans changer de hauteur, sur 7 tracés :
+  * nef sud, pan coupé de 1,20 m sur un cul-de-lampe à 5 ressauts, puis mur ouest du bras sud jusqu’à la tourelle (25,5 m, 47 jours, 47 modillons) ;
+  * bras sud, de la tourelle au pignon (6,25 m, 11 jours) ;
+  * bras nord ouest et nef nord (35,4 m, 68 jours) ;
+  * bas-côtés sud (20,9 m, jusqu’à la tourelle) et nord (21,3 m), 41 jours chacun ;
+  * murs est des bras : corniche d’égout seulement, sans parapet (13,3 m et 12,4 m), car les photos 081 et 082 n’y montrent pas de balustrade.
+* Les toits des bras passent derrière les parapets : pente de 31,4°, égout à 96,63 m, faîtage à 99,90 m. Il ajoute aussi la gargouille de l’angle sud-ouest de la tour et la petite lucarne du versant ouest du bras sud.
+* L’objet compte 10 024 faces et 36 811 sommets (4 658 et 11 628 dans la PR #3). Le script retire 33 297 faces du scan et des intérieurs, dont :
+  * 11 385 faces de l’ancienne corniche floue du scan, dans les bandes des nouvelles corniches ;
+  * 2 318 faces des intérieurs qui sortaient des murs, dans l’angle nef / bras : c’était le « mur beige » de la PR #3.
+* Ces comptes viennent d’un chargement réduit : 26 objets autour de la croisée, chargés objet par objet pour tenir en mémoire.
+
+**Triptyques (avant = PR #3, après, photo), dans `mur-tour/` :**
+
+* `triptyque_sud-ouest_rapproche_064.jpg` : le pan coupé, le cul-de-lampe et la lucarne. C’est la vue de la remarque.
+* `triptyque_sud-ouest_bas_074.jpg`, `triptyque_ouest_064.jpg` et `triptyque_sud_065.jpg`.
+* `triptyque_nord_cloitre_033.jpg` et `triptyque_nord-est_081.jpg`.
+
+**Écarts restants :**
+
+* La tourelle d’escalier est encore le scan gris, lisse, sans appareil.
+* Le pignon nord est trop bas : sur 081 et 033, son sommet masque tout le registre inférieur de la tour.
+* Le scan du côté nord (nef et Merveille) est lacunaire : les balustrades y sont justes, mais le mur dessous est troué.
+* Les teintes : le parapet est beige clair, alors que le granit des photos est gris-brun avec du lichen.
+
 ## Reproduire
 
 ```
