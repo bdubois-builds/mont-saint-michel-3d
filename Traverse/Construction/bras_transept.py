@@ -275,17 +275,21 @@ def modillons(B,path,Hz,mat,jrs,sauf=()):
             n_+=1
     return n_
 
-def corniche(B,path,Hz,ends=('mur','mur'),sauf=(),remonte=None):
-    """Corniche-balustrade complète sur un tracé (nu du mur = tracé, extérieur à droite)."""
+def corniche(B,path,Hz,ends=('mur','mur'),sauf=(),remonte=None,parapete=True):
+    """Corniche-balustrade complète sur un tracé (nu du mur = tracé, extérieur à droite).
+    parapete=False : corniche d’égout seule (modillons et tablette, sans parapet), pour les murs est des bras."""
     t0,t1,p1,c1,m0=Hz['tab0'],Hz['tab1'],Hz['par1'],Hz['cop1'],Hz['mod0']
     if remonte is not None:   # mur remonté sous la corniche, là où le scan s’arrête (bras)
         balayage(B,path,[(-.60,remonte),(.015,remonte),(.015,m0-.30),(-.60,m0-.30)],'pierre')
     balayage(B,path,[(-.45,m0-.35),(.01,m0-.35),(.01,t0),(-.45,t0)],'pierre')                         # fond de corniche
     balayage(B,path,[(-.95,t0),(.24,t0),(.30,t0+.04),(.34,t0+.09),(.34,t1),(-.95,t1)],'pierre')       # tablette moulurée
-    jr=parapet(B,path,Hz,'pierre',ends)
-    balayage(B,path,[(0.,p1),(.34,p1),(.34,p1+.05),(.32,c1),(.02,c1),(0.,p1+.05)],'pierre')          # chaperon
+    if parapete:
+        jr=parapet(B,path,Hz,'pierre',ends)
+        balayage(B,path,[(0.,p1),(.34,p1),(.34,p1+.05),(.32,c1),(.02,c1),(0.,p1+.05)],'pierre')          # chaperon
+    else:
+        jr=parapet(Bati(Maille(),B.W),path,Hz,'pierre',ends)   # même rythme des modillons, parapet jeté
     nm=modillons(B,path,Hz,'pierre',jr,sauf)
-    return dict(jours=sum(len(c) for _,_,c in jr),modillons=nm,longueur=round(sum(L for _,L,_ in jr),2))
+    return dict(jours=sum(len(c) for _,_,c in jr) if parapete else 0,modillons=nm,longueur=round(sum(L for _,L,_ in jr),2))
 
 def cul_de_lampe(B,K,A,Bp,Hz):
     """Cul-de-lampe à ressauts sous le pan coupé : cinq assises triangulaires qui rentrent vers l’angle."""
@@ -362,9 +366,9 @@ def toits_pignons(B,sg):
             B.face(hi,'pierre',dn(s*K,0,1)); B.face(lo,'pierre',dn(-s*K,0,-1))
             B.face([lo[2],lo[3],hi[3],hi[2]],'pierre',dn(0,1,0)); B.face([lo[0],lo[1],hi[1],hi[0]],'pierre',dn(0,-1,0))
         # sommier : la balustrade du bras vient buter contre lui
-        d0,d1=sorted((de,de-s*.80))
-        p=[(UC+d0,sg*(int_-.55)),(UC+d1,sg*(int_-.55)),(UC+d1,sg*(ext+.06)),(UC+d0,sg*(ext+.06))]
-        B.prisme(p,HAUT['mod0']-.30,HAUT['cop1']+.45,'pierre')
+        d0,d1=sorted((de,de-s*.60))
+        p=[(UC+d0,sg*(int_-.40)),(UC+d1,sg*(int_-.40)),(UC+d1,sg*(ext+.04)),(UC+d0,sg*(ext+.04))]
+        B.prisme(p,HAUT['mod0']-.30,(HAUT['cop1']+.20) if s<0 else (HAUT['tab1']+.30),'pierre')   # ouest : au-dessus du chaperon ; est : sous l’égout
     p=[(UC-.28,sg*(int_-.04)),(UC+.28,sg*(int_-.04)),(UC+.28,sg*(ext+.04)),(UC-.28,sg*(ext+.04))]
     B.prisme(p,zt(0)+.12,zt(0)+.62,'pierre')
 
@@ -382,9 +386,9 @@ def traces():
     T=[
      ('nef sud, haut, angle et bras sud jusqu’à la tourelle',HAUT,[(U_FACADE,v_nef_sud(U_FACADE)),A,Bc,(U_BRAS_OUEST_N,vN)],('mur','tourelle'),(1,),None),
      ('bras sud, ouest, de la tourelle au pignon',HAUT,[(U_BRAS_OUEST_S,vS),(U_BRAS_OUEST_S,gS)],('tourelle','mur'),(),93.90),
-     ('bras sud, est, du pignon au chœur',HAUT,[(U_BRAS_EST,gS),(U_BRAS_EST,-6.90)],('mur','mur'),(),None),
+     ('bras sud, est, corniche d’égout du pignon au chœur',HAUT,[(U_BRAS_EST,gS),(U_BRAS_EST,-6.90)],('mur','mur'),(),None),
      ('bras nord, ouest, et nef nord, haut',HAUT,[(U_BRAS_NORD_OUEST,gN),cN,(U_FACADE,v_nef_nord(U_FACADE))],('mur','mur'),(),None),
-     ('bras nord, est, du chœur au pignon',HAUT,[(U_BRAS_EST,6.90),(U_BRAS_EST,gN)],('mur','mur'),(),None),
+     ('bras nord, est, corniche d’égout du chœur au pignon',HAUT,[(U_BRAS_EST,6.90),(U_BRAS_EST,gN)],('mur','mur'),(),None),
      ('bas-côté sud, jusqu’à la tourelle',BAS,[(U_FACADE,v_bc_sud(U_FACADE)),(-7.00,v_bc_sud(-7.00))],('mur','tourelle'),(),None),
      ('bas-côté nord, depuis le bras nord',BAS,[(U_BRAS_NORD_OUEST-.02,v_bc_nord(U_BRAS_NORD_OUEST)),(U_FACADE,v_bc_nord(U_FACADE))],('mur','mur'),(),None),
     ]
@@ -484,7 +488,7 @@ def construire():
     soubassement(m,W,PL)
     T,(Kc,A,Bc)=traces(); stats={}
     for nom,Hz,path,ends,sauf,rem in T:
-        stats[nom]=corniche(B,path,Hz,ends,sauf,rem)
+        stats[nom]=corniche(B,path,Hz,ends,sauf,rem,parapete='égout' not in nom)
     stats['cul-de-lampe (assises)']=cul_de_lampe(B,Kc,A,Bc,HAUT)
     lucarne(B,-4.05-UC+.0,8.05,9.05,-1); stats['lucarne']=1
     gargouille(B,(PL['Ouest'],PL['Sud']),(-1,-1),98.85); stats['gargouille']=1
