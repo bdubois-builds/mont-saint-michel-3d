@@ -1,0 +1,273 @@
+{
+ "axe": "axe_grande_rue.json",
+ "graine": 2024,
+ "facades": [
+  {
+   "nom": "042 • rive ouest, face à la placette",
+   "s": 54,
+   "cote": "g",
+   "bois": "#6b5a4a",
+   "torchis": "#e9e6dc",
+   "limite": [
+    4.5,
+    4.5
+   ],
+   "ressaut": 0.09
+  },
+  {
+   "nom": "039 • rive est",
+   "s": 62,
+   "cote": "d",
+   "bois": "#6e2a2a",
+   "torchis": "#e6dcc6",
+   "limite": [
+    4.0,
+    4.0
+   ],
+   "ressaut": 0.1
+  },
+  {
+   "nom": "077 • au coude de la rue",
+   "s": 47,
+   "cote": "d",
+   "bois": "#4f7f78",
+   "torchis": "#e6d7a6",
+   "limite": [
+    3.5,
+    3.5
+   ],
+   "rdc": 2.9,
+   "ressaut": 0.1
+  }
+ ],
+ "objets": [
+  {
+   "glb": "enseigne-coquille",
+   "s": 52,
+   "cote": "g",
+   "h": 3.6
+  },
+  {
+   "glb": "enseigne-coquille",
+   "s": 70,
+   "cote": "d",
+   "h": 3.5
+  },
+  {
+   "glb": "enseigne-coquille",
+   "s": 88,
+   "cote": "g",
+   "h": 3.5
+  },
+  {
+   "glb": "enseigne-voilier",
+   "s": 60,
+   "cote": "d",
+   "h": 3.7
+  },
+  {
+   "glb": "enseigne-voilier",
+   "s": 78,
+   "cote": "g",
+   "h": 3.5
+  },
+  {
+   "glb": "enseigne-voilier",
+   "s": 96,
+   "cote": "d",
+   "h": 3.4
+  },
+  {
+   "glb": "lanterne",
+   "s": 48,
+   "cote": "g",
+   "h": 3.4
+  },
+  {
+   "glb": "lanterne",
+   "s": 64,
+   "cote": "g",
+   "h": 3.3
+  },
+  {
+   "glb": "lanterne",
+   "s": 74,
+   "cote": "d",
+   "h": 3.3
+  },
+  {
+   "glb": "lanterne",
+   "s": 84,
+   "cote": "d",
+   "h": 3.3
+  },
+  {
+   "glb": "lanterne",
+   "s": 94,
+   "cote": "g",
+   "h": 3.3
+  },
+  {
+   "glb": "porte-menu",
+   "s": 56,
+   "cote": "g",
+   "h": 1.5
+  },
+  {
+   "glb": "porte-menu",
+   "s": 67,
+   "cote": "d",
+   "h": 1.5
+  },
+  {
+   "glb": "porte-menu",
+   "s": 86,
+   "cote": "g",
+   "h": 1.5
+  },
+  {
+   "glb": "pot-fleurs",
+   "s": 57,
+   "cote": "d",
+   "sol": true,
+   "ecart": 0.3
+  },
+  {
+   "glb": "pot-fleurs",
+   "s": 58.2,
+   "cote": "d",
+   "sol": true,
+   "ecart": 0.3
+  },
+  {
+   "glb": "pot-fleurs",
+   "s": 69,
+   "cote": "g",
+   "sol": true,
+   "ecart": 0.3
+  },
+  {
+   "glb": "pot-fleurs",
+   "s": 80,
+   "cote": "d",
+   "sol": true,
+   "ecart": 0.3
+  },
+  {
+   "glb": "presentoir-cartes",
+   "s": 53,
+   "cote": "g",
+   "sol": true,
+   "ecart": 0.42
+  },
+  {
+   "glb": "presentoir-cartes",
+   "s": 76,
+   "cote": "d",
+   "sol": true,
+   "ecart": 0.42
+  }
+ ],
+ "fanions": [
+  {
+   "s": 50,
+   "h": 5.3,
+   "fleche": 0.6
+  },
+  {
+   "s": 56,
+   "h": 5.0
+  },
+  {
+   "s": 62,
+   "h": 4.9
+  },
+  {
+   "s": 68,
+   "h": 5.1
+  },
+  {
+   "s": 74,
+   "h": 4.8
+  },
+  {
+   "s": 80,
+   "h": 5.0
+  },
+  {
+   "s": 86,
+   "h": 4.8
+  },
+  {
+   "s": 92,
+   "h": 4.9
+  },
+  {
+   "s": 98,
+   "h": 4.8
+  }
+ ],
+ "kit": {
+  "enseigne-coquille": {
+   "mesure": "y",
+   "taille": 1.15,
+   "ancre": [
+    0.5,
+    1.0,
+    0.72
+   ],
+   "tache": "tâche 01a25814-ec50-700a-ae03-5cb1c4bedaf1"
+  },
+  "enseigne-voilier": {
+   "mesure": "y",
+   "taille": 1.05,
+   "ancre": [
+    0.5,
+    1.0,
+    0.72
+   ],
+   "tache": "tâche 01a25814-ef4b-7a3c-88f3-dc60896723b0"
+  },
+  "lanterne": {
+   "mesure": "z",
+   "taille": 0.95,
+   "ancre": [
+    0.5,
+    1.0,
+    0.22
+   ],
+   "tache": "tâche 01a25814-f24b-79dc-b656-f61ea0a28d9b"
+  },
+  "porte-menu": {
+   "tourner": -90,
+   "mesure": "x",
+   "taille": 0.8,
+   "ancre": [
+    0.5,
+    1.0,
+    0.5
+   ],
+   "tache": "tâche 01a25814-f549-7952-b925-b88d2ea96cb8"
+  },
+  "pot-fleurs": {
+   "mesure": "z",
+   "taille": 0.55,
+   "ancre": [
+    0.5,
+    0.5,
+    0.0
+   ],
+   "tache": "tâche 01a25815-1ece-7961-9180-2a019b9b241c"
+  },
+  "presentoir-cartes": {
+   "mesure": "z",
+   "taille": 1.75,
+   "ancre": [
+    0.5,
+    0.5,
+    0.0
+   ],
+   "tache": "tâche 01a25815-21bf-7557-b75c-7ebf388dd1dc"
+  }
+ }
+}

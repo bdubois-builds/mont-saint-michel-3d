@@ -1,0 +1,324 @@
+[
+ {
+  "facade": "042 • rive ouest, face à la placette",
+  "mur": "042   Maison",
+  "longueur": 9.0,
+  "sol": 7.61,
+  "egout": 21.6,
+  "a": [
+   90.42,
+   -87.37,
+   12.0
+  ],
+  "normale": [
+   0.795,
+   -0.607,
+   0.0
+  ],
+  "triangles": 3348,
+  "etat": "construit"
+ },
+ {
+  "facade": "039 • rive est",
+  "mur": "Baies   ·   Maison.015",
+  "longueur": 8.1,
+  "sol": 7.78,
+  "egout": 18.77,
+  "a": [
+   94.05,
+   -90.31,
+   12.17
+  ],
+  "normale": [
+   -0.869,
+   0.494,
+   0.0
+  ],
+  "triangles": 2220,
+  "etat": "construit"
+ },
+ {
+  "facade": "077 • au coude de la rue",
+  "mur": "Baies   ·   Maison.036",
+  "longueur": 6.0,
+  "sol": 7.61,
+  "egout": 14.96,
+  "a": [
+   84.87,
+   -102.18,
+   11.76
+  ],
+  "normale": [
+   -0.398,
+   0.917,
+   0.0
+  ],
+  "triangles": 1032,
+  "etat": "construit"
+ },
+ {
+  "objet": "enseigne-coquille",
+  "s": 52,
+  "pos": [
+   86.7,
+   -92.7,
+   11.18
+  ],
+  "support": "Pan de bois   ·   042 • rive ouest, face à la placette",
+  "etat": "posé"
+ },
+ {
+  "objet": "enseigne-coquille",
+  "s": 70,
+  "pos": [
+   99.95,
+   -79.8,
+   11.58
+  ],
+  "support": "010   Restaurant L'Auberge Saint-Pierre",
+  "etat": "posé"
+ },
+ {
+  "objet": "enseigne-coquille",
+  "s": 88,
+  "pos": [
+   104.52,
+   -61.99,
+   13.43
+  ],
+  "support": "Baies   ·   Maison.025",
+  "etat": "posé"
+ },
+ {
+  "objet": "enseigne-voilier",
+  "s": 60,
+  "pos": [
+   94.81,
+   -88.4,
+   11.53
+  ],
+  "support": "Pan de bois   ·   039 • rive est",
+  "etat": "posé"
+ },
+ {
+  "objet": "enseigne-voilier",
+  "s": 78,
+  "pos": [
+   100.44,
+   -71.04,
+   12.16
+  ],
+  "support": "Moellons • 040   Maison",
+  "etat": "posé"
+ },
+ {
+  "objet": "enseigne-voilier",
+  "s": 96,
+  "pos": [
+   109.72,
+   -55.44,
+   14.05
+  ],
+  "support": "Moellons • 083   Maison",
+  "etat": "posé"
+ },
+ {
+  "objet": "lanterne",
+  "s": 48,
+  "pos": [
+   84.37,
+   -95.26,
+   11.0
+  ],
+  "support": "008   Maison",
+  "etat": "posé"
+ },
+ {
+  "objet": "lanterne",
+  "s": 64,
+  "pos": [
+   93.35,
+   -83.02,
+   11.11
+  ],
+  "support": "041   Maison",
+  "etat": "posé"
+ },
+ {
+  "objet": "lanterne",
+  "s": 74,
+  "pos": [
+   101.73,
+   -76.17,
+   11.64
+  ],
+  "support": "010   Restaurant L'Auberge Saint-Pierre",
+  "etat": "posé"
+ },
+ {
+  "objet": "lanterne",
+  "s": 84,
+  "pos": [
+   105.0,
+   -66.46,
+   12.66
+  ],
+  "support": "Baies   ·   Maison.039",
+  "etat": "posé"
+ },
+ {
+  "objet": "lanterne",
+  "s": 94,
+  "pos": [
+   106.88,
+   -56.51,
+   13.72
+  ],
+  "support": "Baies   ·   Maison.026",
+  "etat": "posé"
+ },
+ {
+  "objet": "porte-menu",
+  "s": 56,
+  "pos": [
+   89.3,
+   -88.82,
+   9.22
+  ],
+  "support": "042   Maison",
+  "etat": "posé"
+ },
+ {
+  "objet": "porte-menu",
+  "s": 67,
+  "pos": [
+   98.94,
+   -81.87,
+   9.46
+  ],
+  "support": "010   Restaurant L'Auberge Saint-Pierre",
+  "etat": "posé"
+ },
+ {
+  "objet": "porte-menu",
+  "s": 86,
+  "pos": [
+   103.53,
+   -63.03,
+   11.27
+  ],
+  "support": "Baies   ·   Maison.020",
+  "etat": "posé"
+ },
+ {
+  "objet": "pot-fleurs",
+  "s": 57,
+  "pos": [
+   93.8,
+   -91.38,
+   8.26
+  ],
+  "support": "Pavés des venelles et courtines • 5",
+  "etat": "posé"
+ },
+ {
+  "objet": "pot-fleurs",
+  "s": 58.2,
+  "pos": [
+   93.82,
+   -90.06,
+   8.0
+  ],
+  "support": "Baies   ·   Maison.015",
+  "etat": "posé"
+ },
+ {
+  "objet": "pot-fleurs",
+  "s": 69,
+  "pos": [
+   96.56,
+   -79.11,
+   8.03
+  ],
+  "support": "Baies   ·   Maison.033",
+  "etat": "posé"
+ },
+ {
+  "objet": "pot-fleurs",
+  "s": 80,
+  "pos": [
+   103.72,
+   -70.29,
+   8.87
+  ],
+  "support": "080   Maison",
+  "etat": "posé"
+ },
+ {
+  "objet": "presentoir-cartes",
+  "s": 53,
+  "pos": [
+   87.54,
+   -92.08,
+   7.59
+  ],
+  "support": "Baies   ·   Maison.018",
+  "etat": "posé"
+ },
+ {
+  "objet": "presentoir-cartes",
+  "s": 76,
+  "pos": [
+   101.75,
+   -73.89,
+   8.5
+  ],
+  "support": "080   Maison",
+  "etat": "posé"
+ },
+ {
+  "fanions": 50,
+  "portee": 10.28,
+  "etat": "tendu"
+ },
+ {
+  "fanions": 56,
+  "portee": 4.32,
+  "etat": "tendu"
+ },
+ {
+  "fanions": 62,
+  "portee": 3.99,
+  "etat": "tendu"
+ },
+ {
+  "fanions": 68,
+  "portee": 3.51,
+  "etat": "tendu"
+ },
+ {
+  "fanions": 74,
+  "portee": 3.21,
+  "etat": "tendu"
+ },
+ {
+  "fanions": 80,
+  "portee": 2.92,
+  "etat": "tendu"
+ },
+ {
+  "fanions": 86,
+  "portee": 2.8,
+  "etat": "tendu"
+ },
+ {
+  "fanions": 92,
+  "portee": 2.45,
+  "etat": "tendu"
+ },
+ {
+  "fanions": 98,
+  "portee": 2.47,
+  "etat": "tendu"
+ }
+]
