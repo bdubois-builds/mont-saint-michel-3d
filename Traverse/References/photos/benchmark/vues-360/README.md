@@ -79,7 +79,7 @@ blender -b Traverse.blend --threads 2 -P Traverse/Construction/tour_croisee.py
 blender -b Traverse.blend --threads 2 -P Traverse/Construction/bras_transept.py
 ```
 
-Chaque script enregistre le fichier (`ENREGISTRER=0` pour un essai à blanc ; `CIBLE=…` pour un autre chemin) et affiche ses comptes (`TOUR_CROISEE`, `BRAS_TRANSEPT`). Les comptes ci-dessus viennent d’un chargement partiel des collections utiles (733 objets) ; sur le fichier complet, les faces retirées sont les mêmes, et seuls les totaux d’objets changent.
+Chaque script enregistre le fichier (`ENREGISTRER=0` pour un essai à blanc ; `CIBLE=…` pour un autre chemin) et affiche ses comptes (`TOUR_CROISEE`, `BRAS_TRANSEPT`). Les comptes ci-dessus viennent d’un chargement partiel des collections utiles (733 objets) ; sur le fichier complet, les objets touchés sont les mêmes ; les faces retirées devraient être identiques, mais cela n’a pas été vérifié (mémoire insuffisante pour un chargement complet avec rendu).
 
 ## Reste à faire
 
