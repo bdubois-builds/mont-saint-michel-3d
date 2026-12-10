@@ -1,0 +1,276 @@
+{
+ "bois-nord": {
+  "points": 1068125,
+  "pts_par_m2_emprise": 35.6,
+  "classes": {
+   "non classe": 49385,
+   "sol": 355652,
+   "veg. basse": 31841,
+   "veg. moyenne": 40724,
+   "veg. haute": 460617,
+   "bati": 80581,
+   "eau": 42060,
+   "virtuel": 7265
+  },
+  "cellules_non_vides_pct": 99.8,
+  "pts_par_m2_cellules_pleines": 35.7,
+  "bati_cellules": 13285,
+  "bati_cellules_a_etendue_verticale_>=1m_pct": 22.6,
+  "bati_pts_sous_le_toit_>1m_pct": 25.1,
+  "bati_z_max": 109.88,
+  "verticalite": {
+   "pts_surface_bati": 137231,
+   "pts_face_verticale": 20558,
+   "face_verticale_pct": 15.0,
+   "faces_par_axe": {
+    "N-S (faces N ou S)": 9921,
+    "NE-SO": 3899,
+    "E-O (faces E ou O)": 4453,
+    "SE-NO": 2285
+   }
+  },
+  "vues_elevation": [
+   {
+    "vue": "coupe N-S, tranche x=-8..8 (vue de l'OUEST) ; abscisse = y",
+    "remplissage_vertical_pct": 28.0,
+    "pts": 80658
+   }
+  ],
+  "bbox": [
+   -130,
+   110,
+   10,
+   135
+  ],
+  "figure": "site/bois-nord-rochers/lidar/lidar_bois-nord-rochers.png"
+ },
+ "tour-liberte": {
+  "points": 41397,
+  "pts_par_m2_emprise": 18.0,
+  "classes": {
+   "non classe": 6158,
+   "sol": 8560,
+   "veg. basse": 104,
+   "veg. moyenne": 236,
+   "veg. haute": 639,
+   "bati": 25700
+  },
+  "cellules_non_vides_pct": 97.0,
+  "pts_par_m2_cellules_pleines": 18.5,
+  "bati_cellules": 5262,
+  "bati_cellules_a_etendue_verticale_>=1m_pct": 22.0,
+  "bati_pts_sous_le_toit_>1m_pct": 19.6,
+  "bati_z_max": 31.99,
+  "verticalite": {
+   "pts_surface_bati": 31858,
+   "pts_face_verticale": 1938,
+   "face_verticale_pct": 6.1,
+   "faces_par_axe": {
+    "N-S (faces N ou S)": 282,
+    "NE-SO": 769,
+    "E-O (faces E ou O)": 262,
+    "SE-NO": 625
+   }
+  },
+  "vues_elevation": [
+   {
+    "vue": "elevation vue du SUD",
+    "remplissage_vertical_pct": 52.8,
+    "pts": 41397
+   },
+   {
+    "vue": "elevation vue de l'EST",
+    "remplissage_vertical_pct": 49.9,
+    "pts": 41397
+   }
+  ],
+  "bbox": [
+   66,
+   114,
+   -113,
+   -65
+  ],
+  "figure": "remparts/tour-de-la-liberte/lidar/lidar_tour-liberte.png"
+ },
+ "tour-basse": {
+  "points": 53662,
+  "pts_par_m2_emprise": 23.3,
+  "classes": {
+   "non classe": 4512,
+   "sol": 23499,
+   "bati": 25651
+  },
+  "cellules_non_vides_pct": 99.2,
+  "pts_par_m2_cellules_pleines": 23.5,
+  "bati_cellules": 4409,
+  "bati_cellules_a_etendue_verticale_>=1m_pct": 22.6,
+  "bati_pts_sous_le_toit_>1m_pct": 19.0,
+  "bati_z_max": 28.28,
+  "verticalite": {
+   "pts_surface_bati": 30163,
+   "pts_face_verticale": 2266,
+   "face_verticale_pct": 7.5,
+   "faces_par_axe": {
+    "N-S (faces N ou S)": 744,
+    "NE-SO": 228,
+    "E-O (faces E ou O)": 1149,
+    "SE-NO": 145
+   }
+  },
+  "vues_elevation": [
+   {
+    "vue": "elevation vue du SUD",
+    "remplissage_vertical_pct": 37.7,
+    "pts": 53662
+   },
+   {
+    "vue": "elevation vue de l'EST",
+    "remplissage_vertical_pct": 41.8,
+    "pts": 53662
+   }
+  ],
+  "bbox": [
+   111,
+   159,
+   -57,
+   -9
+  ],
+  "figure": "remparts/tour-basse/lidar/lidar_tour-basse.png"
+ },
+ "tour-roy": {
+  "points": 26866,
+  "pts_par_m2_emprise": 11.7,
+  "classes": {
+   "non classe": 3542,
+   "sol": 13833,
+   "veg. basse": 21,
+   "veg. moyenne": 64,
+   "veg. haute": 513,
+   "bati": 7719,
+   "virtuel": 1174
+  },
+  "cellules_non_vides_pct": 97.1,
+  "pts_par_m2_cellules_pleines": 12.0,
+  "bati_cellules": 2408,
+  "bati_cellules_a_etendue_verticale_>=1m_pct": 16.9,
+  "bati_pts_sous_le_toit_>1m_pct": 23.8,
+  "bati_z_max": 30.49,
+  "verticalite": {
+   "pts_surface_bati": 12435,
+   "pts_face_verticale": 446,
+   "face_verticale_pct": 3.6,
+   "faces_par_axe": {
+    "N-S (faces N ou S)": 245,
+    "NE-SO": 60,
+    "E-O (faces E ou O)": 96,
+    "SE-NO": 45
+   }
+  },
+  "vues_elevation": [
+   {
+    "vue": "elevation vue du SUD",
+    "remplissage_vertical_pct": 30.4,
+    "pts": 26866
+   },
+   {
+    "vue": "elevation vue de l'EST",
+    "remplissage_vertical_pct": 34.4,
+    "pts": 26866
+   }
+  ],
+  "bbox": [
+   18,
+   66,
+   -144,
+   -96
+  ],
+  "figure": "remparts/tour-du-roi/lidar/lidar_tour-roy.png"
+ },
+ "grande-rue": {
+  "points": 209532,
+  "pts_par_m2_emprise": 23.5,
+  "classes": {
+   "non classe": 19085,
+   "sol": 54257,
+   "veg. basse": 2451,
+   "veg. moyenne": 5834,
+   "veg. haute": 46847,
+   "bati": 81003,
+   "virtuel": 55
+  },
+  "cellules_non_vides_pct": 97.7,
+  "pts_par_m2_cellules_pleines": 24.0,
+  "bati_cellules": 15785,
+  "bati_cellules_a_etendue_verticale_>=1m_pct": 20.4,
+  "bati_pts_sous_le_toit_>1m_pct": 18.1,
+  "bati_z_max": 46.01,
+  "verticalite": {
+   "pts_surface_bati": 100143,
+   "pts_face_verticale": 6806,
+   "face_verticale_pct": 6.8,
+   "faces_par_axe": {
+    "N-S (faces N ou S)": 1521,
+    "NE-SO": 2412,
+    "E-O (faces E ou O)": 1421,
+    "SE-NO": 1452
+   }
+  },
+  "vues_elevation": [
+   {
+    "vue": "elevation vue de l'EST (couleur = profondeur x)",
+    "remplissage_vertical_pct": 71.5,
+    "pts": 209532
+   }
+  ],
+  "bbox": [
+   40,
+   125,
+   -120,
+   -15
+  ],
+  "figure": "village/grande-rue/lidar/lidar_grande-rue-haut-du-bourg.png"
+ },
+ "ruelles": {
+  "points": 98838,
+  "pts_par_m2_emprise": 22.0,
+  "classes": {
+   "non classe": 12732,
+   "sol": 21088,
+   "veg. basse": 692,
+   "veg. moyenne": 1995,
+   "veg. haute": 11754,
+   "bati": 50577
+  },
+  "cellules_non_vides_pct": 97.5,
+  "pts_par_m2_cellules_pleines": 22.5,
+  "bati_cellules": 9823,
+  "bati_cellules_a_etendue_verticale_>=1m_pct": 20.9,
+  "bati_pts_sous_le_toit_>1m_pct": 17.8,
+  "bati_z_max": 41.74,
+  "verticalite": {
+   "pts_surface_bati": 63309,
+   "pts_face_verticale": 4028,
+   "face_verticale_pct": 6.4,
+   "faces_par_axe": {
+    "N-S (faces N ou S)": 635,
+    "NE-SO": 1434,
+    "E-O (faces E ou O)": 819,
+    "SE-NO": 1140
+   }
+  },
+  "vues_elevation": [
+   {
+    "vue": "elevation vue du SUD",
+    "remplissage_vertical_pct": 76.9,
+    "pts": 98838
+   }
+  ],
+  "bbox": [
+   55,
+   115,
+   -110,
+   -35
+  ],
+  "figure": "village/ruelles-escaliers/lidar/lidar_ruelles-escaliers.png"
+ }
+}

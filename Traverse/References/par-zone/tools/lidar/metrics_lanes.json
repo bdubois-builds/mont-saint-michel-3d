@@ -1,0 +1,98 @@
+{
+ "Escaliers de la Truie qui File": {
+  "centres": 17,
+  "pct_avec_sol_classe": 94,
+  "pts_sol_median_dans_1_5m": 34.0,
+  "pts_tot_median": 165.0
+ },
+ "Chemin des Remparts": {
+  "centres": 26,
+  "pct_avec_sol_classe": 31,
+  "pts_sol_median_dans_1_5m": 0.0,
+  "pts_tot_median": 185.5
+ },
+ "Escalier des Monteux": {
+  "centres": 7,
+  "pct_avec_sol_classe": 57,
+  "pts_sol_median_dans_1_5m": 7.0,
+  "pts_tot_median": 128.0
+ },
+ "Ruelle des Pieds Rouges": {
+  "centres": 5,
+  "pct_avec_sol_classe": 80,
+  "pts_sol_median_dans_1_5m": 61.0,
+  "pts_tot_median": 217.0
+ },
+ "Ruelle de l’Église": {
+  "centres": 7,
+  "pct_avec_sol_classe": 29,
+  "pts_sol_median_dans_1_5m": 0.0,
+  "pts_tot_median": 153.0
+ },
+ "Escalier de la Tour de la Liberté": {
+  "centres": 5,
+  "pct_avec_sol_classe": 20,
+  "pts_sol_median_dans_1_5m": 2.0,
+  "pts_tot_median": 74.0
+ },
+ "Ruelle du Cimetière": {
+  "centres": 5,
+  "pct_avec_sol_classe": 40,
+  "pts_sol_median_dans_1_5m": 0.0,
+  "pts_tot_median": 164.0
+ },
+ "Ruelle des Cocus": {
+  "centres": 5,
+  "pct_avec_sol_classe": 80,
+  "pts_sol_median_dans_1_5m": 8.0,
+  "pts_tot_median": 176.0
+ },
+ "Escalier de la Poste": {
+  "centres": 9,
+  "pct_avec_sol_classe": 89,
+  "pts_sol_median_dans_1_5m": 40.0,
+  "pts_tot_median": 170.0
+ },
+ "Escalier du Grand Degré": {
+  "centres": 15,
+  "pct_avec_sol_classe": 80,
+  "pts_sol_median_dans_1_5m": 8.0,
+  "pts_tot_median": 159.0
+ },
+ "Chemin de Ronde Abbatial": {
+  "centres": 12,
+  "pct_avec_sol_classe": 25,
+  "pts_sol_median_dans_1_5m": 0.0,
+  "pts_tot_median": 267.5
+ },
+ "Chemin de Ronde de la Barbacane": {
+  "centres": 9,
+  "pct_avec_sol_classe": 100,
+  "pts_sol_median_dans_1_5m": 104.0,
+  "pts_tot_median": 140.0
+ },
+ "Escalier du Gué": {
+  "centres": 9,
+  "pct_avec_sol_classe": 78,
+  "pts_sol_median_dans_1_5m": 11.0,
+  "pts_tot_median": 179.0
+ },
+ "Impasse de la Tour Boucle": {
+  "centres": 9,
+  "pct_avec_sol_classe": 56,
+  "pts_sol_median_dans_1_5m": 17.0,
+  "pts_tot_median": 171.0
+ },
+ "Grande Rue": {
+  "centres": 18,
+  "pct_avec_sol_classe": 100,
+  "pts_sol_median_dans_1_5m": 87.0,
+  "pts_tot_median": 210.5
+ },
+ "Impasse de la Tour Basse": {
+  "centres": 5,
+  "pct_avec_sol_classe": 100,
+  "pts_sol_median_dans_1_5m": 24.0,
+  "pts_tot_median": 158.0
+ }
+}
