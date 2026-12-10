@@ -40,7 +40,7 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 <!-- PLANS-BEGIN -->
 ## Plans, coupes, élévations et autres sources (sources complémentaires)
 
-10 document(s), dont 0 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
+12 document(s), dont 0 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
 
 | Réf. | Type | Rôle | Source | Titre | Fichier | Licence |
 |---|---|---|---|---|---|---|
@@ -54,6 +54,8 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 | Corroyer fig. 26 | coupe | secondaire | corroyer-1877 | Corroyer 1877, fig. 26 : Nef, charpente apparente (restauration) | plans/corroyer1877_fig26_nef-charpente-apparente-restauration.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
 | Corroyer fig. 2 | vue | secondaire | corroyer-1877 | Corroyer 1877, fig. 2 : Vue générale de la face sud, état actuel (eau-forte) | plans/corroyer1877_fig2_vue-generale-de-la-face-sud-etat-actuel-eau-fort.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
 | Corroyer fig. 3 | élévation | secondaire | corroyer-1877 | Corroyer 1877, fig. 3 : Vue générale de la face sud, restauration | plans/corroyer1877_fig3_vue-generale-de-la-face-sud-restauration.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| IGN bdortho_20cm | orthophoto | secondaire | ign-ortho | BD ORTHO 20 cm (IGN) : le Mont et ses abords, 900 m x 900 m | plans/ign_bdortho_20cm_lambert93.jpg | Licence Ouverte 2.0 (Etalab) |
+| IGN hr_10cm | orthophoto | secondaire | ign-ortho | Ortho HR (IGN) : le rocher et l'abbaye, 400 m x 400 m | plans/ign_hr_10cm_lambert93.jpg | Licence Ouverte 2.0 (Etalab) |
 <!-- PLANS-END -->
 
 ## Fichiers

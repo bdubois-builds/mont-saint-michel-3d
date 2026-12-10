@@ -83,7 +83,7 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 <!-- PLANS-BEGIN -->
 ## Plans, coupes, élévations et autres sources (sources complémentaires)
 
-10 document(s), dont 8 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
+13 document(s), dont 8 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
 
 | Réf. | Type | Rôle | Source | Titre | Fichier | Licence |
 |---|---|---|---|---|---|---|
@@ -97,6 +97,9 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 | Corroyer fig. 26 | coupe | primaire | corroyer-1877 | Corroyer 1877, fig. 26 : Nef, charpente apparente (restauration) | plans/corroyer1877_fig26_nef-charpente-apparente-restauration.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
 | Commons : Plan du 1er étage de l'abbaye (Gautier et Sauvestr | plan | secondaire | commons-plans | Plan du 1er étage de l'abbaye (Gautier et Sauvestre, années 1870) | plans/wc_019_plan-du-1er-etage-de-l-abbaye-gautier-et-sau.jpg | Public domain |
 | Commons : Plan général des étages supérieurs (15 novembre 18 | plan | secondaire | commons-plans | Plan général des étages supérieurs (15 novembre 1833, Desquesmes) | plans/wc_054_plan-general-des-etages-superieurs-15-novemb.jpg | Public domain |
+| Gout t.2 Plan de l'abbaye au XIIIe sièc | plan | secondaire | gout-1910 | Plan de l'abbaye au XIIIe siècle, niveau de l'église (Gout, planche XXIV) | plans/gout1910_v02_p182-183_plan-de-l-abbaye-au-xiiie-siecle-niveau-de-l-e.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
+| Gout t.2 Plan de l'abbaye au XVe siècle | plan | secondaire | gout-1910 | Plan de l'abbaye au XVe siècle, niveau de l'église (Gout, planche XXVIII) | plans/gout1910_v02_p260-261_plan-de-l-abbaye-au-xve-siecle-niveau-de-l-egl.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
+| Gout t.2 Plan de l'abbaye dressé en 177 | plan | secondaire | gout-1910 | Plan de l'abbaye dressé en 1775 (reproduit par Gout) | plans/gout1910_v02_p308-309_plan-de-l-abbaye-dresse-en-1775-reproduit-par-.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
 <!-- PLANS-END -->
 
 ## Fichiers

@@ -60,7 +60,7 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 <!-- PLANS-BEGIN -->
 ## Plans, coupes, élévations et autres sources (sources complémentaires)
 
-8 document(s), dont 7 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
+11 document(s), dont 7 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
 
 | Réf. | Type | Rôle | Source | Titre | Fichier | Licence |
 |---|---|---|---|---|---|---|
@@ -72,6 +72,9 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 | Corroyer fig. 73 bis | élévation | primaire | corroyer-1877 | Corroyer 1877, fig. 73 bis : Mâchicoulis du pont fortifié de la cour de l'Église | plans/corroyer1877_fig73bis_machicoulis-du-pont-fortifie-de-la-cour-de-l-egl.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
 | Corroyer fig. 74 | vue | primaire | corroyer-1877 | Corroyer 1877, fig. 74 : Pont fortifié dans la cour de l'Église (restauration, eau-forte) | plans/corroyer1877_fig74_pont-fortifie-dans-la-cour-de-l-eglise-restaurat.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
 | Corroyer fig. 34 | plan | secondaire | corroyer-1877 | Corroyer 1877, fig. 34 : Constructions de Robert de Torigni, plan au niveau de la galerie de l'Aquilon | plans/corroyer1877_fig34_constructions-de-robert-de-torigni-plan-au-nivea.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Gout t.2 Plan de l'abbaye au XIIIe sièc | plan | secondaire | gout-1910 | Plan de l'abbaye au XIIIe siècle, niveau de l'Aquilon (Gout, planche XXII) | plans/gout1910_v02_p174-175_plan-de-l-abbaye-au-xiiie-siecle-niveau-de-l-a.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
+| Gout t.2 Plan de l'abbaye au XVe siècle | plan | secondaire | gout-1910 | Plan de l'abbaye au XVe siècle, niveau de l'Aquilon (Gout, planche XXVI) | plans/gout1910_v02_p252-253_plan-de-l-abbaye-au-xve-siecle-niveau-de-l-aqu.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
+| Gout t.2 Plan de l'abbaye après restaur | plan | secondaire | gout-1910 | Plan de l'abbaye après restauration, niveau de l'Aquilon (Gout, planche XXXIV) | plans/gout1910_v02_p388-389_plan-de-l-abbaye-apres-restauration-niveau-de-.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
 <!-- PLANS-END -->
 
 ## Fichiers

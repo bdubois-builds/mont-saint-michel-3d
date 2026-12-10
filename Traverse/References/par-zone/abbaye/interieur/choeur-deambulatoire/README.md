@@ -82,7 +82,7 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 <!-- PLANS-BEGIN -->
 ## Plans, coupes, élévations et autres sources (sources complémentaires)
 
-4 document(s), dont 4 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
+6 document(s), dont 4 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
 
 | Réf. | Type | Rôle | Source | Titre | Fichier | Licence |
 |---|---|---|---|---|---|---|
@@ -90,6 +90,8 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 | Corroyer fig. 28 | plan | primaire | corroyer-1877 | Corroyer 1877, fig. 28 : Chœur, plan au niveau de l'Église haute | plans/corroyer1877_fig28_chur-plan-au-niveau-de-l-eglise-haute.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
 | Corroyer fig. 29 | coupe | primaire | corroyer-1877 | Corroyer 1877, fig. 29 : Chœur, coupe sur l'axe longitudinal | plans/corroyer1877_fig29_chur-coupe-sur-l-axe-longitudinal.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
 | Corroyer fig. 30 | coupe | primaire | corroyer-1877 | Corroyer 1877, fig. 30 : Chœur, coupe longitudinale, détail d'une travée | plans/corroyer1877_fig30_chur-coupe-longitudinale-detail-d-une-travee.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Gout t.2 Plan de l'abbaye au XIIIe sièc | plan | secondaire | gout-1910 | Plan de l'abbaye au XIIIe siècle, niveau de l'église (Gout, planche XXIV) | plans/gout1910_v02_p182-183_plan-de-l-abbaye-au-xiiie-siecle-niveau-de-l-e.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
+| Gout t.2 Plan de l'abbaye au XVe siècle | plan | secondaire | gout-1910 | Plan de l'abbaye au XVe siècle, niveau de l'église (Gout, planche XXVIII) | plans/gout1910_v02_p260-261_plan-de-l-abbaye-au-xve-siecle-niveau-de-l-egl.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
 <!-- PLANS-END -->
 
 ## Fichiers

@@ -19,8 +19,8 @@
    "avant": "bon",
    "photos": "bon",
    "docs": "bon",
-   "new_photos": 2,
-   "docs_primaires": 0
+   "new_photos": 3,
+   "docs_primaires": 1
   },
   "abbaye/exterieur/fleche-tour-croisee": {
    "avant": "bon",
@@ -48,7 +48,7 @@
    "photos": "partiel",
    "docs": "partiel",
    "new_photos": 0,
-   "docs_primaires": 0
+   "docs_primaires": 1
   },
   "abbaye/exterieur/pignon-nord": {
    "avant": "partiel",
@@ -75,7 +75,7 @@
    "avant": "bon",
    "photos": "bon",
    "docs": "bon",
-   "new_photos": 0,
+   "new_photos": 1,
    "docs_primaires": 6
   },
   "abbaye/exterieur/toitures-vues-hautes": {
@@ -181,7 +181,7 @@
    "photos": "partiel",
    "docs": "partiel",
    "new_photos": 0,
-   "docs_primaires": 0
+   "docs_primaires": 1
   },
   "abbaye/interieur/grande-roue-poulain": {
    "avant": "partiel",
@@ -222,7 +222,7 @@
    "avant": "bon",
    "photos": "bon",
    "docs": "bon",
-   "new_photos": 0,
+   "new_photos": 1,
    "docs_primaires": 4
   },
   "portes-chatelet-grand-degre/belle-chaise-salle-des-gardes": {
@@ -236,49 +236,49 @@
    "avant": "bon",
    "photos": "bon",
    "docs": "bon",
-   "new_photos": 2,
+   "new_photos": 4,
    "docs_primaires": 0
   },
   "remparts/remparts-cote-mer": {
    "avant": "aucun",
    "photos": "aucun",
    "docs": "partiel",
-   "new_photos": 0,
+   "new_photos": 1,
    "docs_primaires": 5
   },
   "remparts/tour-du-roi": {
    "avant": "bon",
    "photos": "bon",
    "docs": "bon",
-   "new_photos": 0,
+   "new_photos": 1,
    "docs_primaires": 0
   },
   "remparts/tour-de-la-liberte": {
    "avant": "partiel",
    "photos": "partiel",
    "docs": "partiel",
-   "new_photos": 1,
+   "new_photos": 3,
    "docs_primaires": 0
   },
   "remparts/tour-basse": {
    "avant": "partiel",
    "photos": "partiel",
    "docs": "partiel",
-   "new_photos": 1,
+   "new_photos": 2,
    "docs_primaires": 0
   },
   "remparts/tour-boucle": {
    "avant": "bon",
    "photos": "bon",
    "docs": "bon",
-   "new_photos": 0,
+   "new_photos": 3,
    "docs_primaires": 1
   },
   "remparts/tour-gabriel": {
    "avant": "bon",
    "photos": "bon",
    "docs": "bon",
-   "new_photos": 3,
+   "new_photos": 4,
    "docs_primaires": 3
   },
   "remparts/tour-du-nord": {
@@ -299,7 +299,7 @@
    "avant": "partiel",
    "photos": "partiel",
    "docs": "partiel",
-   "new_photos": 0,
+   "new_photos": 2,
    "docs_primaires": 0
   },
   "remparts/tour-denis": {
@@ -320,14 +320,14 @@
    "avant": "bon",
    "photos": "bon",
    "docs": "bon",
-   "new_photos": 0,
-   "docs_primaires": 0
+   "new_photos": 2,
+   "docs_primaires": 1
   },
   "village/ruelles-escaliers": {
    "avant": "partiel",
    "photos": "partiel",
    "docs": "partiel",
-   "new_photos": 0,
+   "new_photos": 2,
    "docs_primaires": 2
   },
   "village/saint-pierre-cimetiere": {
@@ -341,7 +341,7 @@
    "avant": "bon",
    "photos": "bon",
    "docs": "bon",
-   "new_photos": 0,
+   "new_photos": 2,
    "docs_primaires": 0
   },
   "village/toits-du-bourg": {
@@ -384,7 +384,7 @@
    "photos": "partiel",
    "docs": "bon",
    "new_photos": 0,
-   "docs_primaires": 18
+   "docs_primaires": 21
   },
   "site/nuit": {
    "avant": "bon",
@@ -405,7 +405,7 @@
    "photos": "aucun",
    "docs": "partiel",
    "new_photos": 0,
-   "docs_primaires": 7
+   "docs_primaires": 16
   },
   "documents/details-decor": {
    "avant": "aucun",

@@ -44,14 +44,18 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 <!-- PLANS-BEGIN -->
 ## Plans, coupes, élévations et autres sources (sources complémentaires)
 
-4 document(s), dont 1 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
+8 document(s), dont 4 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
 
 | Réf. | Type | Rôle | Source | Titre | Fichier | Licence |
 |---|---|---|---|---|---|---|
 | Corroyer fig. 91 | coupe | primaire | corroyer-1877 | Corroyer 1877, fig. 91 : Remparts du XVe siècle, coupe des murailles, flanc nord de la Tour Boucle | plans/corroyer1877_fig91_remparts-du-xve-siecle-coupe-des-murailles-flanc.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Gout t.2 fig. 381 | photo | primaire | gout-1910 | Tour Boucle, vue prise au nord | plans/gout1910_v02_p242_tour-boucle-vue-prise-au-nord.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
+| Gout t.2 fig. 382 | photo | primaire | gout-1910 | Tour Boucle, vue intérieure | plans/gout1910_v02_p243_tour-boucle-vue-interieure.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
+| Gout t.2 fig. 467 | photo | primaire | gout-1910 | Tour Boucle (bastillon), vue extérieure | plans/gout1910_v02_p413_tour-boucle-bastillon-vue-exterieure.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
 | Commons : Tour denis Lune et tour Boucle, Mont St  | photo | secondaire | commons-nouveaux | Tour denis Lune et tour Boucle, Mont St Michel onz, RP-F-F09412.jpg | plans/wcn_029_tour-denis-lune-et-tour-boucle-mont-st-miche.jpg | CC0 |
 | Corroyer fig. 90 | plan | secondaire | corroyer-1877 | Corroyer 1877, fig. 90 : Remparts du XVe siècle, plan des poternes de l'Est | plans/corroyer1877_fig90_remparts-du-xve-siecle-plan-des-poternes-de-l-es.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
 | Corroyer fig. 92 | élévation | secondaire | corroyer-1877 | Corroyer 1877, fig. 92 : Remparts du XVe siècle, face des poternes de l'Est | plans/corroyer1877_fig92_remparts-du-xve-siecle-face-des-poternes-de-l-es.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Gout t.1 pl. X | photo | secondaire | gout-1910 | Planche X : le Mont-Saint-Michel au sud-est, en 1875 | plans/gout1910_v01_p316-317_planche-x-le-mont-saint-michel-au-sud-est-en-1.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
 <!-- PLANS-END -->
 
 ## Fichiers

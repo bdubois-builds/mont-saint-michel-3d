@@ -55,16 +55,19 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 <!-- PLANS-BEGIN -->
 ## Plans, coupes, élévations et autres sources (sources complémentaires)
 
-6 document(s), dont 2 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
+9 document(s), dont 4 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
 
 | Réf. | Type | Rôle | Source | Titre | Fichier | Licence |
 |---|---|---|---|---|---|---|
 | Commons : Album Corroyer / Delmaet et Durandelle : photograp | photo | primaire | commons-plans | Album Corroyer / Delmaet et Durandelle : photographie 1876, chevet et pinacles du chœur | plans/wc_042_album-corroyer-delmaet-et-durandelle-photogr.jpg | Public domain |
 | Commons : Album Corroyer / Delmaet et Durandelle : photograp | photo | primaire | commons-plans | Album Corroyer / Delmaet et Durandelle : photographie 1876, arcs-boutants | plans/wc_043_album-corroyer-delmaet-et-durandelle-photogr.jpg | Public domain |
+| Gout t.2 fig. 402 | photo | primaire | gout-1910 | Vue absidale du chœur, restauré de 1899 à 1902 (Neurdein) | plans/gout1910_v02_p273_vue-absidale-du-chur-restaure-de-1899-a-1902-n.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
+| Gout t.2 fig. 459 | plan | primaire | gout-1910 | Citerne de l'abside : plan et coupe | plans/gout1910_v02_p373_citerne-de-l-abside-plan-et-coupe.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
 | Corroyer fig. 27 | plan | secondaire | corroyer-1877 | Corroyer 1877, fig. 27 : Chœur, plan au niveau du triforium | plans/corroyer1877_fig27_chur-plan-au-niveau-du-triforium.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
 | Corroyer fig. 28 | plan | secondaire | corroyer-1877 | Corroyer 1877, fig. 28 : Chœur, plan au niveau de l'Église haute | plans/corroyer1877_fig28_chur-plan-au-niveau-de-l-eglise-haute.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
 | Corroyer fig. 29 | coupe | secondaire | corroyer-1877 | Corroyer 1877, fig. 29 : Chœur, coupe sur l'axe longitudinal | plans/corroyer1877_fig29_chur-coupe-sur-l-axe-longitudinal.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
 | Corroyer fig. 30 | coupe | secondaire | corroyer-1877 | Corroyer 1877, fig. 30 : Chœur, coupe longitudinale, détail d'une travée | plans/corroyer1877_fig30_chur-coupe-longitudinale-detail-d-une-travee.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Gout t.2 fig. 401 | photo | secondaire | gout-1910 | Les contreforts et l'escalier de dentelle | plans/gout1910_v02_p272_les-contreforts-et-l-escalier-de-dentelle.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
 <!-- PLANS-END -->
 
 ## Fichiers

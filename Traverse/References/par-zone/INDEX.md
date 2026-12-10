@@ -157,47 +157,52 @@ Ajouts : planches de Corroyer (1877, domaine public), album Corroyer / Delmaet e
 
 | Partie | Verdict avant | + photos ajoutées | Documents (primaires / total) | Verdict après photos | Verdict avec documents | Lacune |
 |---|---|---:|---:|---|---|---|
-| [abbaye/exterieur/chevet-arcs-boutants](abbaye/exterieur/chevet-arcs-boutants/README.md) | bon | 2 | 0 / 4 | bon | bon |  |
-| [abbaye/exterieur/transept-nord](abbaye/exterieur/transept-nord/README.md) | partiel | 0 | 0 / 1 | partiel | partiel |  |
+| [abbaye/exterieur/chevet-arcs-boutants](abbaye/exterieur/chevet-arcs-boutants/README.md) | bon | 3 | 1 / 5 | bon | bon |  |
+| [abbaye/exterieur/tourelle-escalier](abbaye/exterieur/tourelle-escalier/README.md) | partiel | 0 | 0 / 0 | partiel | partiel | oui |
+| [abbaye/exterieur/transept-sud](abbaye/exterieur/transept-sud/README.md) | aucun | 0 | 0 / 0 | aucun | aucun |  |
+| [abbaye/exterieur/transept-nord](abbaye/exterieur/transept-nord/README.md) | partiel | 0 | 1 / 2 | partiel | partiel |  |
 | [abbaye/exterieur/pignon-nord](abbaye/exterieur/pignon-nord/README.md) | partiel | 0 | 0 / 3 | partiel | partiel | oui |
 | [abbaye/exterieur/nef-flancs](abbaye/exterieur/nef-flancs/README.md) | partiel | 2 | 0 / 7 | partiel | partiel |  |
-| [abbaye/exterieur/facade-ouest-terrasse](abbaye/exterieur/facade-ouest-terrasse/README.md) | bon | 1 | 6 / 7 | bon | bon |  |
-| [abbaye/exterieur/merveille-faces](abbaye/exterieur/merveille-faces/README.md) | bon | 0 | 6 / 12 | bon | bon | oui |
-| [abbaye/exterieur/toitures-vues-hautes](abbaye/exterieur/toitures-vues-hautes/README.md) | aucun | 0 | 0 / 9 | aucun | aucun | oui |
+| [abbaye/exterieur/facade-ouest-terrasse](abbaye/exterieur/facade-ouest-terrasse/README.md) | bon | 1 | 6 / 10 | bon | bon |  |
+| [abbaye/exterieur/merveille-faces](abbaye/exterieur/merveille-faces/README.md) | bon | 1 | 6 / 13 | bon | bon | oui |
+| [abbaye/exterieur/toitures-vues-hautes](abbaye/exterieur/toitures-vues-hautes/README.md) | aucun | 0 | 0 / 11 | aucun | aucun | oui |
 | [abbaye/exterieur/vues-generales-abbaye](abbaye/exterieur/vues-generales-abbaye/README.md) | bon | 0 | 10 / 16 | bon | bon |  |
-| [abbaye/interieur/eglise-nef](abbaye/interieur/eglise-nef/README.md) | bon | 0 | 8 / 10 | bon | bon |  |
-| [abbaye/interieur/choeur-deambulatoire](abbaye/interieur/choeur-deambulatoire/README.md) | partiel | 0 | 4 / 4 | partiel | bon ↑ |  |
-| [abbaye/interieur/transept-croisee](abbaye/interieur/transept-croisee/README.md) | aucun | 0 | 0 / 3 | aucun | aucun |  |
+| [abbaye/interieur/eglise-nef](abbaye/interieur/eglise-nef/README.md) | bon | 0 | 8 / 13 | bon | bon |  |
+| [abbaye/interieur/choeur-deambulatoire](abbaye/interieur/choeur-deambulatoire/README.md) | partiel | 0 | 4 / 6 | partiel | bon ↑ |  |
+| [abbaye/interieur/transept-croisee](abbaye/interieur/transept-croisee/README.md) | aucun | 0 | 0 / 5 | aucun | aucun |  |
 | [abbaye/interieur/cloitre](abbaye/interieur/cloitre/README.md) | bon | 0 | 5 / 6 | bon | bon |  |
-| [abbaye/interieur/refectoire](abbaye/interieur/refectoire/README.md) | bon | 0 | 3 / 6 | bon | bon |  |
+| [abbaye/interieur/refectoire](abbaye/interieur/refectoire/README.md) | bon | 0 | 3 / 8 | bon | bon |  |
 | [abbaye/interieur/salle-des-chevaliers](abbaye/interieur/salle-des-chevaliers/README.md) | bon | 0 | 5 / 8 | bon | bon |  |
 | [abbaye/interieur/salle-des-hotes](abbaye/interieur/salle-des-hotes/README.md) | bon | 0 | 1 / 3 | bon | bon |  |
-| [abbaye/interieur/crypte-gros-piliers](abbaye/interieur/crypte-gros-piliers/README.md) | bon | 0 | 2 / 2 | bon | bon |  |
+| [abbaye/interieur/crypte-gros-piliers](abbaye/interieur/crypte-gros-piliers/README.md) | bon | 0 | 2 / 5 | bon | bon |  |
 | [abbaye/interieur/crypte-notre-dame-sous-terre](abbaye/interieur/crypte-notre-dame-sous-terre/README.md) | partiel | 0 | 1 / 1 | partiel | partiel |  |
-| [abbaye/interieur/promenoir-des-moines](abbaye/interieur/promenoir-des-moines/README.md) | partiel | 0 | 2 / 4 | partiel | partiel |  |
-| [abbaye/interieur/aumonerie-citerne](abbaye/interieur/aumonerie-citerne/README.md) | partiel | 0 | 0 / 2 | partiel | partiel |  |
-| [abbaye/interieur/salles-diverses](abbaye/interieur/salles-diverses/README.md) | bon | 0 | 2 / 9 | bon | bon | oui |
+| [abbaye/interieur/promenoir-des-moines](abbaye/interieur/promenoir-des-moines/README.md) | partiel | 0 | 2 / 7 | partiel | partiel |  |
+| [abbaye/interieur/aumonerie-citerne](abbaye/interieur/aumonerie-citerne/README.md) | partiel | 0 | 1 / 4 | partiel | partiel |  |
+| [abbaye/interieur/salles-diverses](abbaye/interieur/salles-diverses/README.md) | bon | 0 | 2 / 16 | bon | bon | oui |
 | [portes-chatelet-grand-degre/avancee-boulevard](portes-chatelet-grand-degre/avancee-boulevard/README.md) | bon | 0 | 1 / 6 | bon | bon |  |
 | [portes-chatelet-grand-degre/porte-du-roy](portes-chatelet-grand-degre/porte-du-roy/README.md) | bon | 5 | 5 / 6 | bon | bon |  |
 | [portes-chatelet-grand-degre/chatelet](portes-chatelet-grand-degre/chatelet/README.md) | bon | 1 | 4 / 6 | bon | bon |  |
-| [portes-chatelet-grand-degre/grand-degre](portes-chatelet-grand-degre/grand-degre/README.md) | bon | 0 | 4 / 5 | bon | bon |  |
+| [portes-chatelet-grand-degre/grand-degre](portes-chatelet-grand-degre/grand-degre/README.md) | bon | 1 | 4 / 5 | bon | bon |  |
 | [portes-chatelet-grand-degre/belle-chaise-salle-des-gardes](portes-chatelet-grand-degre/belle-chaise-salle-des-gardes/README.md) | partiel | 1 | 3 / 7 | partiel | bon ↑ |  |
-| [remparts/chemin-de-ronde](remparts/chemin-de-ronde/README.md) | bon | 2 | 0 / 4 | bon | bon |  |
-| [remparts/remparts-cote-mer](remparts/remparts-cote-mer/README.md) | aucun | 0 | 5 / 24 | aucun | partiel ↑ | oui |
-| [remparts/tour-de-la-liberte](remparts/tour-de-la-liberte/README.md) | partiel | 1 | 0 / 0 | partiel | partiel | oui |
-| [remparts/tour-basse](remparts/tour-basse/README.md) | partiel | 1 | 0 / 0 | partiel | partiel | oui |
-| [remparts/tour-boucle](remparts/tour-boucle/README.md) | bon | 0 | 1 / 3 | bon | bon |  |
-| [remparts/tour-gabriel](remparts/tour-gabriel/README.md) | bon | 3 | 3 / 3 | bon | bon |  |
+| [remparts/chemin-de-ronde](remparts/chemin-de-ronde/README.md) | bon | 4 | 0 / 5 | bon | bon |  |
+| [remparts/remparts-cote-mer](remparts/remparts-cote-mer/README.md) | aucun | 1 | 5 / 27 | aucun | partiel ↑ | oui |
+| [remparts/tour-du-roi](remparts/tour-du-roi/README.md) | bon | 1 | 0 / 0 | bon | bon | oui |
+| [remparts/tour-de-la-liberte](remparts/tour-de-la-liberte/README.md) | partiel | 3 | 0 / 0 | partiel | partiel | oui |
+| [remparts/tour-basse](remparts/tour-basse/README.md) | partiel | 2 | 0 / 1 | partiel | partiel | oui |
+| [remparts/tour-boucle](remparts/tour-boucle/README.md) | bon | 3 | 1 / 3 | bon | bon |  |
+| [remparts/tour-gabriel](remparts/tour-gabriel/README.md) | bon | 4 | 3 / 3 | bon | bon |  |
 | [remparts/tour-du-nord](remparts/tour-du-nord/README.md) | partiel | 4 | 0 / 0 | bon | bon ↑ |  |
-| [remparts/tour-denis](remparts/tour-denis/README.md) | aucun | 0 | 0 / 13 | aucun | aucun | oui |
-| [village/grande-rue](village/grande-rue/README.md) | bon | 0 | 0 / 5 | bon | bon |  |
-| [village/ruelles-escaliers](village/ruelles-escaliers/README.md) | partiel | 0 | 2 / 3 | partiel | partiel | oui |
-| [village/toits-du-bourg](village/toits-du-bourg/README.md) | bon | 0 | 1 / 2 | bon | bon |  |
+| [remparts/tour-de-l-arcade](remparts/tour-de-l-arcade/README.md) | partiel | 2 | 0 / 0 | partiel | partiel | oui |
+| [remparts/tour-denis](remparts/tour-denis/README.md) | aucun | 0 | 0 / 14 | aucun | aucun | oui |
+| [village/grande-rue](village/grande-rue/README.md) | bon | 2 | 1 / 6 | bon | bon |  |
+| [village/ruelles-escaliers](village/ruelles-escaliers/README.md) | partiel | 2 | 2 / 4 | partiel | partiel | oui |
+| [village/maisons-remarquables](village/maisons-remarquables/README.md) | bon | 2 | 0 / 0 | bon | bon |  |
+| [village/toits-du-bourg](village/toits-du-bourg/README.md) | bon | 0 | 1 / 4 | bon | bon |  |
 | [village/chapelle-saint-aubert](village/chapelle-saint-aubert/README.md) | bon | 0 | 1 / 1 | bon | bon |  |
 | [site/vues-lointaines-baie](site/vues-lointaines-baie/README.md) | bon | 0 | 1 / 2 | bon | bon |  |
-| [site/vues-aeriennes](site/vues-aeriennes/README.md) | partiel | 0 | 18 / 20 | partiel | bon ↑ |  |
-| [site/bois-nord-rochers](site/bois-nord-rochers/README.md) | aucun | 0 | 0 / 2 | aucun | aucun | oui |
-| [documents/plans-gravures](documents/plans-gravures/README.md) | aucun | 0 | 7 / 17 | aucun | partiel ↑ |  |
+| [site/vues-aeriennes](site/vues-aeriennes/README.md) | partiel | 0 | 21 / 23 | partiel | bon ↑ |  |
+| [site/bois-nord-rochers](site/bois-nord-rochers/README.md) | aucun | 0 | 0 / 4 | aucun | aucun | oui |
+| [documents/plans-gravures](documents/plans-gravures/README.md) | aucun | 0 | 16 / 27 | aucun | partiel ↑ |  |
 <!-- PLANS-INDEX-END -->
 
 ## Ce qui manque vraiment (en clair)

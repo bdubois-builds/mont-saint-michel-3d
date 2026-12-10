@@ -69,7 +69,7 @@ Source : LiDAR HD IGN, dalle 0367-6847 (mission 25LHDEE, 4 mars 2026, Licence Ou
 <!-- PLANS-BEGIN -->
 ## Plans, coupes, élévations et autres sources (sources complémentaires)
 
-24 document(s), dont 18 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
+30 document(s), dont 20 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
 
 | Réf. | Type | Rôle | Source | Titre | Fichier | Licence |
 |---|---|---|---|---|---|---|
@@ -91,12 +91,18 @@ Source : LiDAR HD IGN, dalle 0367-6847 (mission 25LHDEE, 4 mars 2026, Licence Ou
 | Corroyer fig. 59 | coupe | primaire | corroyer-1877 | Corroyer 1877, fig. 59 : Merveille, bâtiments de l'Ouest, coupe transversale du nord au sud (état actuel) | plans/corroyer1877_fig59_merveille-batiments-de-l-ouest-coupe-transversal.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
 | Corroyer fig. 72 | élévation | primaire | corroyer-1877 | Corroyer 1877, fig. 72 : Façades est de la Merveille et des bâtiments formant l'entrée de l'Abbaye (restauration) | plans/corroyer1877_fig72_facades-est-de-la-merveille-et-des-batiments-for.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
 | Corroyer fig. 73 | élévation | primaire | corroyer-1877 | Corroyer 1877, fig. 73 : Face nord de la Merveille (restauration) | plans/corroyer1877_fig73_face-nord-de-la-merveille-restauration.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Gout t.1 pl. XI | photo | primaire | gout-1910 | Planche XI : le Mont-Saint-Michel au nord-est, en 1875 | plans/gout1910_v01_p326-327_planche-xi-le-mont-saint-michel-au-nord-est-en.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
+| Gout t.1 pl. I | photo | primaire | gout-1910 | Planche I : vue générale du Mont-Saint-Michel au nord (Gout, 1910) | plans/gout1910_v01_p48-49_planche-i-vue-generale-du-mont-saint-michel-au.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
 | Commons : Plan-relief du Mont-Saint-Michel (avant 1691), vue | photo-maquette | secondaire | commons-plans | Plan-relief du Mont-Saint-Michel (avant 1691), vue 04 (abbatiale et bourg) | plans/wc_008_plan-relief-du-mont-saint-michel-avant-1691.jpg | CC BY-SA 4.0 |
 | Corroyer fig. 18 | coupe | secondaire | corroyer-1877 | Corroyer 1877, fig. 18 : Coupe transversale du Mont Saint-Michel | plans/corroyer1877_fig18_coupe-transversale-du-mont-saint-michel.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
 | Corroyer fig. 19 | coupe | secondaire | corroyer-1877 | Corroyer 1877, fig. 19 : Coupe longitudinale du Mont Saint-Michel | plans/corroyer1877_fig19_coupe-longitudinale-du-mont-saint-michel.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
 | Corroyer fig. 61 | plan | secondaire | corroyer-1877 | Corroyer 1877, fig. 61 : Réfectoire, latrines | plans/corroyer1877_fig61_refectoire-latrines.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
 | Corroyer fig. 62 | coupe | secondaire | corroyer-1877 | Corroyer 1877, fig. 62 : Réfectoire, coupe sur A-B (fig. 61) | plans/corroyer1877_fig62_refectoire-coupe-sur-a-b-fig-61.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
 | Corroyer fig. 63 | plan | secondaire | corroyer-1877 | Corroyer 1877, fig. 63 : Salle des Chevaliers, latrines | plans/corroyer1877_fig63_salle-des-chevaliers-latrines.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Gout t.1 p. 127 (Neurdein) | photo | secondaire | gout-1910 | Le Mont-Saint-Michel au nord-ouest (Neurdein, 1900) | plans/gout1910_v01_p127_le-mont-saint-michel-au-nord-ouest-neurdein-19.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
+| Gout t.1 pl. XII | photo | secondaire | gout-1910 | Planche XII : le Mont-Saint-Michel au nord-ouest, en 1875 | plans/gout1910_v01_p344-345_planche-xii-le-mont-saint-michel-au-nord-ouest.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
+| Gout t.2 pl. XXV | photo | secondaire | gout-1910 | Planche XXV : vue des murailles sur les escarpements de l'Ouest | plans/gout1910_v02_p209_planche-xxv-vue-des-murailles-sur-les-escarpem.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
+| Gout t.2 fig. 257 | vue | secondaire | gout-1910 | Entrée nord de l'abbaye au XIe siècle | plans/gout1910_v02_p64_entree-nord-de-l-abbaye-au-xie-siecle.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
 <!-- PLANS-END -->
 
 ## Fichiers

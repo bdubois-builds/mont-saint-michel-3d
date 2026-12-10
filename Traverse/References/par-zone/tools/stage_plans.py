@@ -14,6 +14,6 @@ for root,ds,fs in os.walk(R):
     parts=rel.split(os.sep)
     for f in fs:
         if f in('README.md','manifest_partie.csv') and parts[-1] not in('plans','sources-complementaires') and rel!='.': cp(root+'/'+f,W+'/'+rel+'/'+f)
-        if parts[-1] in('plans','sources-complementaires') and f.lower().endswith(('.jpg','.jpeg','.png','.csv','.md','.json','.txt')): cp(root+'/'+f,W+'/'+rel+'/'+f)
+        if parts[-1] in('plans','sources-complementaires') and f.lower().endswith(('.jpg','.jpeg','.png','.csv','.md','.json','.txt',  '.jgw','.prj')): cp(root+'/'+f,W+'/'+rel+'/'+f)
         if rel=='documents' and f.endswith('.md'): cp(root+'/'+f,W+'/'+rel+'/'+f)
 print('ok')

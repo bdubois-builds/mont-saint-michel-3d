@@ -48,7 +48,7 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 <!-- PLANS-BEGIN -->
 ## Plans, coupes, élévations et autres sources (sources complémentaires)
 
-6 document(s), dont 6 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
+7 document(s), dont 7 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
 
 | Réf. | Type | Rôle | Source | Titre | Fichier | Licence |
 |---|---|---|---|---|---|---|
@@ -58,6 +58,7 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 | Corroyer fig. 100 | coupe | primaire | corroyer-1877 | Corroyer 1877, fig. 100 : Coupe de la Tour Gabriel (sur C-D, fig. 99) | plans/corroyer1877_fig100_coupe-de-la-tour-gabriel-sur-c-d-fig-99.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
 | Corroyer fig. 100 bis | élévation | primaire | corroyer-1877 | Corroyer 1877, fig. 100 bis : Tour ou Bastillon Gabriel (restauration) | plans/corroyer1877_fig100bis_tour-ou-bastillon-gabriel-restauration.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
 | Corroyer fig. 99 | plan | primaire | corroyer-1877 | Corroyer 1877, fig. 99 : Plan de la Tour Gabriel (remparts du XVIe siècle) | plans/corroyer1877_fig99_plan-de-la-tour-gabriel-remparts-du-xvie-siecle.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Gout t.2 | photo | primaire | gout-1910 | Tour Gabriel, côté ouest (XVIe siècle) | plans/gout1910_v02_p299_tour-gabriel-cote-ouest-xvie-siecle.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
 <!-- PLANS-END -->
 
 ## Fichiers

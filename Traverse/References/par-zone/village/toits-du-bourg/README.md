@@ -47,12 +47,14 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 <!-- PLANS-BEGIN -->
 ## Plans, coupes, élévations et autres sources (sources complémentaires)
 
-2 document(s), dont 1 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
+4 document(s), dont 1 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
 
 | Réf. | Type | Rôle | Source | Titre | Fichier | Licence |
 |---|---|---|---|---|---|---|
 | Commons : Plan-relief du Mont-Saint-Michel (avant 1691), dét | photo-maquette | primaire | commons-plans | Plan-relief du Mont-Saint-Michel (avant 1691), détail des toits du bourg | plans/wc_009_plan-relief-du-mont-saint-michel-avant-1691.jpg | CC BY-SA 4.0 |
 | Commons : Plan-relief du Mont-Saint-Michel (avant 1691), dét | photo-maquette | secondaire | commons-plans | Plan-relief du Mont-Saint-Michel (avant 1691), détail du bourg et des ruelles | plans/wc_010_plan-relief-du-mont-saint-michel-avant-1691.jpg | CC BY-SA 4.0 |
+| IGN bdortho_20cm | orthophoto | secondaire | ign-ortho | BD ORTHO 20 cm (IGN) : le Mont et ses abords, 900 m x 900 m | plans/ign_bdortho_20cm_lambert93.jpg | Licence Ouverte 2.0 (Etalab) |
+| IGN hr_10cm | orthophoto | secondaire | ign-ortho | Ortho HR (IGN) : le rocher et l'abbaye, 400 m x 400 m | plans/ign_hr_10cm_lambert93.jpg | Licence Ouverte 2.0 (Etalab) |
 <!-- PLANS-END -->
 
 ## Fichiers

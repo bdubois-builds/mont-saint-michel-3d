@@ -41,11 +41,13 @@ Source : LiDAR HD IGN, dalle 0367-6847 (mission 25LHDEE, 4 mars 2026, Licence Ou
 <!-- PLANS-BEGIN -->
 ## Plans, coupes, élévations et autres sources (sources complémentaires)
 
-1 document(s), dont 1 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
+3 document(s), dont 2 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
 
 | Réf. | Type | Rôle | Source | Titre | Fichier | Licence |
 |---|---|---|---|---|---|---|
 | Commons : Turm Basse 02.jpg | photo | primaire | commons-nouveaux | Turm Basse 02.jpg | plans/wcn_007_turm-basse-02-jpg.jpg | CC BY-SA 4.0 |
+| Gout t.2 | photo | primaire | gout-1910 | Tour Basse (XVIIe siècle) | plans/gout1910_v02_p333_tour-basse-xviie-siecle.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
+| Gout t.2 Plan général du Mont-Saint-Mic | carte | secondaire | gout-1910 | Plan général du Mont-Saint-Michel par époques (Gout, planche XXXVI ; tour Basse = n°45) | plans/gout1910_v02_p396-397_plan-general-du-mont-saint-michel-par-epoques-.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
 <!-- PLANS-END -->
 
 ## Fichiers

@@ -58,7 +58,7 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 <!-- PLANS-BEGIN -->
 ## Plans, coupes, élévations et autres sources (sources complémentaires)
 
-17 document(s), dont 11 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
+20 document(s), dont 13 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
 
 | Réf. | Type | Rôle | Source | Titre | Fichier | Licence |
 |---|---|---|---|---|---|---|
@@ -73,12 +73,15 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 | Corroyer fig. 2 | vue | primaire | corroyer-1877 | Corroyer 1877, fig. 2 : Vue générale de la face sud, état actuel (eau-forte) | plans/corroyer1877_fig2_vue-generale-de-la-face-sud-etat-actuel-eau-fort.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
 | Corroyer fig. 3 | élévation | primaire | corroyer-1877 | Corroyer 1877, fig. 3 : Vue générale de la face sud, restauration | plans/corroyer1877_fig3_vue-generale-de-la-face-sud-restauration.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
 | Corroyer fig. 87 | élévation | primaire | corroyer-1877 | Corroyer 1877, fig. 87 : Vue générale de la face est (restauration) | plans/corroyer1877_fig87_vue-generale-de-la-face-est-restauration.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Gout t.1 pl. IX | photo | primaire | gout-1910 | Planche IX : le Mont-Saint-Michel au sud, en 1875 | plans/gout1910_v01_p296-297_planche-ix-le-mont-saint-michel-au-sud-en-1875.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
+| Gout t.1 pl. X | photo | primaire | gout-1910 | Planche X : le Mont-Saint-Michel au sud-est, en 1875 | plans/gout1910_v01_p316-317_planche-x-le-mont-saint-michel-au-sud-est-en-1.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
 | Commons : Plan-relief du Mont-Saint-Michel (avant 1691), vue | photo-maquette | secondaire | commons-plans | Plan-relief du Mont-Saint-Michel (avant 1691), vue 01 | plans/wc_005_plan-relief-du-mont-saint-michel-avant-1691.jpg | CC BY-SA 4.0 |
 | Commons : Plan-relief du Mont-Saint-Michel (avant 1691), vue | photo-maquette | secondaire | commons-plans | Plan-relief du Mont-Saint-Michel (avant 1691), vue 02 | plans/wc_006_plan-relief-du-mont-saint-michel-avant-1691.jpg | CC BY-SA 4.0 |
 | Commons : Plan-relief du Mont-Saint-Michel (avant 1691), vue | photo-maquette | secondaire | commons-plans | Plan-relief du Mont-Saint-Michel (avant 1691), vue 03 | plans/wc_007_plan-relief-du-mont-saint-michel-avant-1691.jpg | CC BY-SA 4.0 |
 | Commons : Plan-relief du Mont-Saint-Michel (avant 1691), vue | photo-maquette | secondaire | commons-plans | Plan-relief du Mont-Saint-Michel (avant 1691), vue 07 | plans/wc_011_plan-relief-du-mont-saint-michel-avant-1691.jpg | CC BY-SA 4.0 |
 | Commons : Abbaye du Mont-Saint-Michel dans le Monasticon Gal | vue | secondaire | commons-plans | Abbaye du Mont-Saint-Michel dans le Monasticon Gallicanum (XVIIe siècle) | plans/wc_018_abbaye-du-mont-saint-michel-dans-le-monastic.jpg | Public domain |
 | Corroyer fig. 38 | élévation | secondaire | corroyer-1877 | Corroyer 1877, fig. 38 : Vue générale de la face ouest, état actuel | plans/corroyer1877_fig38_vue-generale-de-la-face-ouest-etat-actuel.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Gout t.1 p. 127 (Neurdein) | photo | secondaire | gout-1910 | Le Mont-Saint-Michel au nord-ouest (Neurdein, 1900) | plans/gout1910_v01_p127_le-mont-saint-michel-au-nord-ouest-neurdein-19.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
 <!-- PLANS-END -->
 
 ## Fichiers

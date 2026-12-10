@@ -61,12 +61,19 @@ Source : LiDAR HD IGN, dalle 0367-6847 (mission 25LHDEE, 4 mars 2026, Licence Ou
 <!-- PLANS-BEGIN -->
 ## Plans, coupes, élévations et autres sources (sources complémentaires)
 
-2 document(s), dont 0 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
+9 document(s), dont 2 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
 
 | Réf. | Type | Rôle | Source | Titre | Fichier | Licence |
 |---|---|---|---|---|---|---|
+| Gout t.1 p. 127 (Neurdein) | photo | primaire | gout-1910 | Le Mont-Saint-Michel au nord-ouest (Neurdein, 1900) | plans/gout1910_v01_p127_le-mont-saint-michel-au-nord-ouest-neurdein-19.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
+| Gout t.1 pl. XII | photo | primaire | gout-1910 | Planche XII : le Mont-Saint-Michel au nord-ouest, en 1875 | plans/gout1910_v01_p344-345_planche-xii-le-mont-saint-michel-au-nord-ouest.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
 | Corroyer fig. 53 | élévation | secondaire | corroyer-1877 | Corroyer 1877, fig. 53 : Vue générale de la face nord, état actuel | plans/corroyer1877_fig53_vue-generale-de-la-face-nord-etat-actuel.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
 | Corroyer fig. 73 | élévation | secondaire | corroyer-1877 | Corroyer 1877, fig. 73 : Face nord de la Merveille (restauration) | plans/corroyer1877_fig73_face-nord-de-la-merveille-restauration.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Gout t.1 pl. XI | photo | secondaire | gout-1910 | Planche XI : le Mont-Saint-Michel au nord-est, en 1875 | plans/gout1910_v01_p326-327_planche-xi-le-mont-saint-michel-au-nord-est-en.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
+| Gout t.1 fig. 190 | photo | secondaire | gout-1910 | Crête des remparts du Nord, en 1875 | plans/gout1910_v01_p352_crete-des-remparts-du-nord-en-1875.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
+| Gout t.1 pl. I | photo | secondaire | gout-1910 | Planche I : vue générale du Mont-Saint-Michel au nord (Gout, 1910) | plans/gout1910_v01_p48-49_planche-i-vue-generale-du-mont-saint-michel-au.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
+| IGN bdortho_20cm | orthophoto | secondaire | ign-ortho | BD ORTHO 20 cm (IGN) : le Mont et ses abords, 900 m x 900 m | plans/ign_bdortho_20cm_lambert93.jpg | Licence Ouverte 2.0 (Etalab) |
+| IGN hr_10cm | orthophoto | secondaire | ign-ortho | Ortho HR (IGN) : le rocher et l'abbaye, 400 m x 400 m | plans/ign_hr_10cm_lambert93.jpg | Licence Ouverte 2.0 (Etalab) |
 <!-- PLANS-END -->
 
 ## Fichiers

@@ -76,7 +76,7 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 <!-- PLANS-BEGIN -->
 ## Plans, coupes, élévations et autres sources (sources complémentaires)
 
-5 document(s), dont 4 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
+6 document(s), dont 5 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
 
 | Réf. | Type | Rôle | Source | Titre | Fichier | Licence |
 |---|---|---|---|---|---|---|
@@ -84,6 +84,7 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 | Corroyer fig. 84 | coupe | primaire | corroyer-1877 | Corroyer 1877, fig. 84 : Grand Degré, coupe longitudinale (restauration) | plans/corroyer1877_fig84_grand-degre-coupe-longitudinale-restauration.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
 | Corroyer fig. 85 | élévation | primaire | corroyer-1877 | Corroyer 1877, fig. 85 : Grand Degré, façade de la première porte | plans/corroyer1877_fig85_grand-degre-facade-de-la-premiere-porte.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
 | Corroyer fig. 86 | coupe | primaire | corroyer-1877 | Corroyer 1877, fig. 86 : Grand Degré, coupe transversale de la première porte | plans/corroyer1877_fig86_grand-degre-coupe-transversale-de-la-premiere-po.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Gout t.2 fig. 338 | photo | primaire | gout-1910 | Face nord de la chapelle Sainte-Catherine sur le Grand Degré | plans/gout1910_v02_p187_face-nord-de-la-chapelle-sainte-catherine-sur-.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
 | Corroyer fig. 82 | plan | secondaire | corroyer-1877 | Corroyer 1877, fig. 82 : Défenses extérieures de l'entrée de l'Abbaye | plans/corroyer1877_fig82_defenses-exterieures-de-l-entree-de-l-abbaye.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
 <!-- PLANS-END -->
 

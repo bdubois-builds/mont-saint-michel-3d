@@ -1,0 +1,52 @@
+MF='abbaye/exterieur/merveille-faces'; PN='abbaye/exterieur/pignon-nord'; TN='abbaye/exterieur/transept-nord'; TS_='abbaye/exterieur/transept-sud'; TE='abbaye/exterieur/tourelle-escalier'
+NF='abbaye/exterieur/nef-flancs'; CH='abbaye/exterieur/chevet-arcs-boutants'; VG='abbaye/exterieur/vues-generales-abbaye'; GD='portes-chatelet-grand-degre/grand-degre'
+TL='remparts/tour-de-la-liberte'; TR='remparts/tour-du-roi'; TA='remparts/tour-de-l-arcade'; TB='remparts/tour-boucle'; TG='remparts/tour-gabriel'; TBA='remparts/tour-basse'; TNO='remparts/tour-du-nord'; CR='remparts/chemin-de-ronde'; RC='remparts/remparts-cote-mer'
+BN='site/bois-nord-rochers'; MR='village/maisons-remarquables'; RE='village/ruelles-escaliers'; GR='village/grande-rue'; AC='abbaye/interieur/aumonerie-citerne'
+# vol, [pages], titre, kind, parts, note, label
+G=[
+('01',[48,49],'Planche I : vue générale du Mont-Saint-Michel au nord (Gout, 1910)','photo',[MF,PN,TN,BN],'planche double page recomposée ; état avant restauration à examiner','Gout t.1 pl. I'),
+('01',[296,297],'Planche IX : le Mont-Saint-Michel au sud, en 1875','photo',[VG,RC],'état de 1875 avant restauration : à examiner (photo de Corroyer)','Gout t.1 pl. IX'),
+('01',[316,317],'Planche X : le Mont-Saint-Michel au sud-est, en 1875','photo',[VG,RC,TB],'état de 1875 : à examiner','Gout t.1 pl. X'),
+('01',[326,327],'Planche XI : le Mont-Saint-Michel au nord-est, en 1875','photo',[MF,PN,BN],'état de 1875 : à examiner ; face nord','Gout t.1 pl. XI'),
+('01',[344,345],'Planche XII : le Mont-Saint-Michel au nord-ouest, en 1875','photo',[BN,MF,PN],'état de 1875 : à examiner ; rochers et bois du nord','Gout t.1 pl. XII'),
+('01',[127],'Le Mont-Saint-Michel au nord-ouest (Neurdein, 1900)','photo',[BN,MF,VG],'état de 1900 : à examiner','Gout t.1 p. 127 (Neurdein)'),
+('01',[163],'Transept et tourelle sud de l\'église abbatiale, avant restauration','photo',[TS_,TE],'état ancien : à examiner','Gout t.1 fig. 66'),
+('01',[243],'Maison de l\'Arcade et tourelle du guet','photo',[TA,MR],'','Gout t.1 fig. 125'),
+('01',[275],'Échauguette de la Pillette, en 1898','photo',[CR],'','Gout t.1 fig. 155'),
+('01',[352],'Crête des remparts du Nord, en 1875','photo',[TNO,BN,CR],'état de 1875 : à examiner','Gout t.1 fig. 190'),
+('02',[64],'Entrée nord de l\'abbaye au XIe siècle','vue',[TN,MF],'légende OCR : à confirmer','Gout t.2 fig. 257'),
+('02',[72],'Pignon occidental du dortoir des moines, restauré en 1909','photo',[PN,NF],'rattachement à examiner','Gout t.2 fig. 265'),
+('02',[375],'Découverte en 1908 des pignons du dortoir des moines et du passage couvert','photo',[PN,NF],'rattachement à examiner','Gout t.2 fig. 460'),
+('02',[376],'Pignons du dortoir des moines et du passage couvert (fouilles)','photo',[PN,NF],'rattachement à examiner','Gout t.2 fig. 461'),
+('02',[187],'Face nord de la chapelle Sainte-Catherine sur le Grand Degré','photo',[GD],'','Gout t.2 fig. 338'),
+('02',[232],'La Tour de la Liberté (autrefois tour Béatrix)','photo',[TL],'','Gout t.2 fig. 372'),
+('02',[233],'Tour de la Liberté (Béatrix), vue intérieure','photo',[TL],'','Gout t.2 fig. 373'),
+('02',[235],'Tour du Roi et Tour Neuve','photo',[TR],'','Gout t.2 fig. 375'),
+('02',[240],'Tourelle dite du Guet','photo',[TA,MR],'','Gout t.2 fig. 379'),
+('02',[242],'Tour Boucle, vue prise au nord','photo',[TB],'','Gout t.2 fig. 381'),
+('02',[243],'Tour Boucle, vue intérieure','photo',[TB],'','Gout t.2 fig. 382'),
+('02',[413],'Tour Boucle (bastillon), vue extérieure','photo',[TB],'','Gout t.2 fig. 467'),
+('02',[246],'La rue en 1842, d\'après une lithographie de Séchan','vue',[GR,RE],'','Gout t.2 fig. 385'),
+('02',[247],'La rue en 1909','photo',[GR,RE],'','Gout t.2 fig. 386'),
+('02',[329],'La rue dite du Château en 1880','photo',[RE,GR],'','Gout t.2 fig. 435'),
+('02',[272],'Les contreforts et l\'escalier de dentelle','photo',[NF,CH],'rattachement à examiner','Gout t.2 fig. 401'),
+('02',[299],'Tour Gabriel, côté ouest (XVIe siècle)','photo',[TG],'','Gout t.2'),
+('02',[333],'Tour Basse (XVIIe siècle)','photo',[TBA],'','Gout t.2'),
+('02',[335],'Vue des remparts','photo',[CR,RC],'légende partielle : à examiner','Gout t.2 fig. 439'),
+('02',[209],'Planche XXV : vue des murailles sur les escarpements de l\'Ouest','photo',[CR,RC,MF],'','Gout t.2 pl. XXV'),
+('02',[273],'Vue absidale du chœur, restauré de 1899 à 1902 (Neurdein)','photo',[CH],'','Gout t.2 fig. 402'),
+('02',[217],'Plan et coupe de la citerne construite en 1417','plan',[AC],'','Gout t.2 fig. 361'),
+('02',[373],'Citerne de l\'abside : plan et coupe','plan',[CH,AC],'','Gout t.2 fig. 459'),
+]
+PLANS=[
+('02',[174,175],'Plan de l\'abbaye au XIIIe siècle, niveau de l\'Aquilon (Gout, planche XXII)','plan'),
+('02',[178,179],'Plan de l\'abbaye au XIIIe siècle, niveau du Promenoir (Gout, planche XXIII)','plan'),
+('02',[182,183],'Plan de l\'abbaye au XIIIe siècle, niveau de l\'église (Gout, planche XXIV)','plan'),
+('02',[252,253],'Plan de l\'abbaye au XVe siècle, niveau de l\'Aquilon (Gout, planche XXVI)','plan'),
+('02',[256,257],'Plan de l\'abbaye au XVe siècle, niveau du Promenoir (Gout, planche XXVII)','plan'),
+('02',[260,261],'Plan de l\'abbaye au XVe siècle, niveau de l\'église (Gout, planche XXVIII)','plan'),
+('02',[308,309],'Plan de l\'abbaye dressé en 1775 (reproduit par Gout)','plan'),
+('02',[388,389],'Plan de l\'abbaye après restauration, niveau de l\'Aquilon (Gout, planche XXXIV)','plan'),
+('02',[392,393],'Plan de l\'abbaye après restauration, niveau du Promenoir (Gout, planche XXXV)','plan'),
+('02',[396,397],'Plan général du Mont-Saint-Michel par époques (Gout, planche XXXVI ; tour Basse = n°45)','carte'),
+]

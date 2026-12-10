@@ -44,7 +44,7 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 <!-- PLANS-BEGIN -->
 ## Plans, coupes, élévations et autres sources (sources complémentaires)
 
-4 document(s), dont 4 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
+5 document(s), dont 5 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
 
 | Réf. | Type | Rôle | Source | Titre | Fichier | Licence |
 |---|---|---|---|---|---|---|
@@ -52,6 +52,7 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 | Commons : Le Mont Saint-Michel en 1971 (6).jpg | photo | primaire | commons-nouveaux | Le Mont Saint-Michel en 1971 (6).jpg | plans/wcn_004_le-mont-saint-michel-en-1971-6-jpg.jpg | CC BY-SA 3.0 |
 | Commons : Mont St Michel – ramparts (1).jpg | photo | primaire | commons-nouveaux | Mont St Michel – ramparts (1).jpg | plans/wcn_006_mont-st-michel-ramparts-1-jpg.jpg | CC BY-SA 4.0 |
 | Commons : Échauguette du Nord (Le Mont-Saint-Miche | photo | primaire | commons-nouveaux | Échauguette du Nord (Le Mont-Saint-Michel, Manche, France).jpg | plans/wcn_112_chauguette-du-nord-le-mont-saint-michel-ma.jpg | CC BY-SA 3.0 |
+| Gout t.1 fig. 190 | photo | primaire | gout-1910 | Crête des remparts du Nord, en 1875 | plans/gout1910_v01_p352_crete-des-remparts-du-nord-en-1875.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
 <!-- PLANS-END -->
 
 ## Fichiers

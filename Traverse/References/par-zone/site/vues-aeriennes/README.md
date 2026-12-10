@@ -48,7 +48,7 @@ Source : LiDAR HD IGN, dalle 0367-6847 (mission 25LHDEE, 4 mars 2026, Licence Ou
 <!-- PLANS-BEGIN -->
 ## Plans, coupes, élévations et autres sources (sources complémentaires)
 
-20 document(s), dont 18 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
+23 document(s), dont 21 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
 
 | Réf. | Type | Rôle | Source | Titre | Fichier | Licence |
 |---|---|---|---|---|---|---|
@@ -70,6 +70,9 @@ Source : LiDAR HD IGN, dalle 0367-6847 (mission 25LHDEE, 4 mars 2026, Licence Ou
 | Commons : Plan du Mont-Saint-Michel levé par P. Jaussaud dit | carte | primaire | commons-plans | Plan du Mont-Saint-Michel levé par P. Jaussaud dit Labé, 1757 (exemplaire 1) | plans/wc_056_plan-du-mont-saint-michel-leve-par-p-jaussau.jpg | Public domain |
 | Commons : Plan du Mont-Saint-Michel levé par P. Jaussaud dit | carte | primaire | commons-plans | Plan du Mont-Saint-Michel levé par P. Jaussaud dit Labé, 1757 (exemplaire 2) | plans/wc_057_plan-du-mont-saint-michel-leve-par-p-jaussau.jpg | Public domain |
 | Corroyer fig. 14 | plan | primaire | corroyer-1877 | Corroyer 1877, fig. 14 : Plan général (carte) du Mont Saint-Michel, coloré par époques | plans/corroyer1877_fig14_plan-general-carte-du-mont-saint-michel-colore-p.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Gout t.2 Plan général du Mont-Saint-Mic | carte | primaire | gout-1910 | Plan général du Mont-Saint-Michel par époques (Gout, planche XXXVI ; tour Basse = n°45) | plans/gout1910_v02_p396-397_plan-general-du-mont-saint-michel-par-epoques-.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
+| IGN bdortho_20cm | orthophoto | primaire | ign-ortho | BD ORTHO 20 cm (IGN) : le Mont et ses abords, 900 m x 900 m | plans/ign_bdortho_20cm_lambert93.jpg | Licence Ouverte 2.0 (Etalab) |
+| IGN hr_10cm | orthophoto | primaire | ign-ortho | Ortho HR (IGN) : le rocher et l'abbaye, 400 m x 400 m | plans/ign_hr_10cm_lambert93.jpg | Licence Ouverte 2.0 (Etalab) |
 | Commons : Plan-relief du Mont-Saint-Michel (avant 1691), vue | photo-maquette | secondaire | commons-plans | Plan-relief du Mont-Saint-Michel (avant 1691), vue 04 (abbatiale et bourg) | plans/wc_008_plan-relief-du-mont-saint-michel-avant-1691.jpg | CC BY-SA 4.0 |
 | Commons : Plan du Mont Saint-Michel (Nicolas de Fer, début X | carte | secondaire | commons-plans | Plan du Mont Saint-Michel (Nicolas de Fer, début XVIIe) | plans/wc_014_plan-du-mont-saint-michel-nicolas-de-fer-deb.jpg | Public domain |
 <!-- PLANS-END -->

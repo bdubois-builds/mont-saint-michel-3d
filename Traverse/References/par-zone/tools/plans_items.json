@@ -4239,5 +4239,1406 @@
   "sub": "Porte du Roy (Mont Saint-Michel)",
   "note": "",
   "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "ign_ortho_bdortho_20cm",
+  "ref": "IGN bdortho_20cm",
+  "source": "ign-ortho",
+  "kind": "orthophoto",
+  "title": "BD ORTHO 20 cm (IGN) : le Mont et ses abords, 900 m x 900 m",
+  "author": "© IGN",
+  "license": "Licence Ouverte 2.0 (Etalab)",
+  "license_url": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
+  "page_url": "https://geoservices.ign.fr/bdortho",
+  "image_url": "https://data.geopf.fr/wms-r/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS.BDORTHO&CRS=EPSG:2154&BBOX=367310,6846360,368210,6847260&FORMAT=image/jpeg",
+  "date": "millésime à confirmer (service Géoplateforme)",
+  "file": "ortho/ign_bdortho_20cm_lambert93.jpg",
+  "extra": [
+   "ortho/ign_bdortho_20cm_lambert93.jgw",
+   "ortho/ign_bdortho_20cm_lambert93.prj"
+  ],
+  "parts": [
+   [
+    "site/vues-aeriennes",
+    "primaire"
+   ],
+   [
+    "abbaye/exterieur/toitures-vues-hautes",
+    "secondaire"
+   ],
+   [
+    "site/bois-nord-rochers",
+    "secondaire"
+   ],
+   [
+    "remparts/remparts-cote-mer",
+    "secondaire"
+   ],
+   [
+    "village/toits-du-bourg",
+    "secondaire"
+   ]
+  ],
+  "width": 2500,
+  "height": 2500,
+  "sub": "EPSG:2154, emprise Lambert-93 (367310, 6846360, 368210, 6847260) ; pixel 0.360 m ; fichier .jgw associé (origine centre du pixel haut-gauche) ; original pleine résolution (4500 px) conservé hors dépôt",
+  "note": "georéférencé",
+  "confidence": "service WMS"
+ },
+ {
+  "id": "ign_ortho_hr_10cm",
+  "ref": "IGN hr_10cm",
+  "source": "ign-ortho",
+  "kind": "orthophoto",
+  "title": "Ortho HR (IGN) : le rocher et l'abbaye, 400 m x 400 m",
+  "author": "© IGN",
+  "license": "Licence Ouverte 2.0 (Etalab)",
+  "license_url": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
+  "page_url": "https://geoservices.ign.fr/bdortho",
+  "image_url": "https://data.geopf.fr/wms-r/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=HR.ORTHOIMAGERY.ORTHOPHOTOS&CRS=EPSG:2154&BBOX=367560,6846610,367960,6847010&FORMAT=image/jpeg",
+  "date": "millésime à confirmer (service Géoplateforme)",
+  "file": "ortho/ign_hr_10cm_lambert93.jpg",
+  "extra": [
+   "ortho/ign_hr_10cm_lambert93.jgw",
+   "ortho/ign_hr_10cm_lambert93.prj"
+  ],
+  "parts": [
+   [
+    "site/vues-aeriennes",
+    "primaire"
+   ],
+   [
+    "abbaye/exterieur/toitures-vues-hautes",
+    "secondaire"
+   ],
+   [
+    "site/bois-nord-rochers",
+    "secondaire"
+   ],
+   [
+    "remparts/remparts-cote-mer",
+    "secondaire"
+   ],
+   [
+    "village/toits-du-bourg",
+    "secondaire"
+   ]
+  ],
+  "width": 2500,
+  "height": 2500,
+  "sub": "EPSG:2154, emprise Lambert-93 (367560, 6846610, 367960, 6847010) ; pixel 0.160 m ; fichier .jgw associé (origine centre du pixel haut-gauche) ; original pleine résolution (4000 px) conservé hors dépôt",
+  "note": "georéférencé",
+  "confidence": "service WMS"
+ },
+ {
+  "id": "gout1910_v01_p48-49_planche-i-vue-generale-du-mont-saint-michel-au",
+  "ref": "Gout t.1 pl. I",
+  "source": "gout-1910",
+  "kind": "photo",
+  "title": "Planche I : vue générale du Mont-Saint-Michel au nord (Gout, 1910)",
+  "author": "Paul Gout (1852-1923) ; photographies : Neurdein frères, Corroyer (selon la planche)",
+  "license": "Domaine public (publié en 1910, auteur mort en 1923)",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "page_url": "https://archive.org/details/lemontsaintmiche01gout",
+  "image_url": "https://archive.org/download/lemontsaintmiche01gout/lemontsaintmiche01gout.pdf#page=48",
+  "date": "1910",
+  "file": "gout1910/gout1910_v01_p48-49_planche-i-vue-generale-du-mont-saint-michel-au.jpg",
+  "parts": [
+   [
+    "abbaye/exterieur/merveille-faces",
+    "primaire"
+   ],
+   [
+    "abbaye/exterieur/pignon-nord",
+    "secondaire"
+   ],
+   [
+    "abbaye/exterieur/transept-nord",
+    "secondaire"
+   ],
+   [
+    "site/bois-nord-rochers",
+    "secondaire"
+   ]
+  ],
+  "width": 2500,
+  "height": 1908,
+  "sub": "tome 1, pages PDF 48-49 (Internet Archive)",
+  "note": "planche double page recomposée ; état avant restauration à examiner",
+  "confidence": "légende OCR / examen visuel"
+ },
+ {
+  "id": "gout1910_v01_p296-297_planche-ix-le-mont-saint-michel-au-sud-en-1875",
+  "ref": "Gout t.1 pl. IX",
+  "source": "gout-1910",
+  "kind": "photo",
+  "title": "Planche IX : le Mont-Saint-Michel au sud, en 1875",
+  "author": "Paul Gout (1852-1923) ; photographies : Neurdein frères, Corroyer (selon la planche)",
+  "license": "Domaine public (publié en 1910, auteur mort en 1923)",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "page_url": "https://archive.org/details/lemontsaintmiche01gout",
+  "image_url": "https://archive.org/download/lemontsaintmiche01gout/lemontsaintmiche01gout.pdf#page=296",
+  "date": "1910",
+  "file": "gout1910/gout1910_v01_p296-297_planche-ix-le-mont-saint-michel-au-sud-en-1875.jpg",
+  "parts": [
+   [
+    "abbaye/exterieur/vues-generales-abbaye",
+    "primaire"
+   ],
+   [
+    "remparts/remparts-cote-mer",
+    "secondaire"
+   ]
+  ],
+  "width": 2500,
+  "height": 1905,
+  "sub": "tome 1, pages PDF 296-297 (Internet Archive)",
+  "note": "état de 1875 avant restauration : à examiner (photo de Corroyer)",
+  "confidence": "légende OCR / examen visuel"
+ },
+ {
+  "id": "gout1910_v01_p316-317_planche-x-le-mont-saint-michel-au-sud-est-en-1",
+  "ref": "Gout t.1 pl. X",
+  "source": "gout-1910",
+  "kind": "photo",
+  "title": "Planche X : le Mont-Saint-Michel au sud-est, en 1875",
+  "author": "Paul Gout (1852-1923) ; photographies : Neurdein frères, Corroyer (selon la planche)",
+  "license": "Domaine public (publié en 1910, auteur mort en 1923)",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "page_url": "https://archive.org/details/lemontsaintmiche01gout",
+  "image_url": "https://archive.org/download/lemontsaintmiche01gout/lemontsaintmiche01gout.pdf#page=316",
+  "date": "1910",
+  "file": "gout1910/gout1910_v01_p316-317_planche-x-le-mont-saint-michel-au-sud-est-en-1.jpg",
+  "parts": [
+   [
+    "abbaye/exterieur/vues-generales-abbaye",
+    "primaire"
+   ],
+   [
+    "remparts/remparts-cote-mer",
+    "secondaire"
+   ],
+   [
+    "remparts/tour-boucle",
+    "secondaire"
+   ]
+  ],
+  "width": 2500,
+  "height": 1905,
+  "sub": "tome 1, pages PDF 316-317 (Internet Archive)",
+  "note": "état de 1875 : à examiner",
+  "confidence": "légende OCR / examen visuel"
+ },
+ {
+  "id": "gout1910_v01_p326-327_planche-xi-le-mont-saint-michel-au-nord-est-en",
+  "ref": "Gout t.1 pl. XI",
+  "source": "gout-1910",
+  "kind": "photo",
+  "title": "Planche XI : le Mont-Saint-Michel au nord-est, en 1875",
+  "author": "Paul Gout (1852-1923) ; photographies : Neurdein frères, Corroyer (selon la planche)",
+  "license": "Domaine public (publié en 1910, auteur mort en 1923)",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "page_url": "https://archive.org/details/lemontsaintmiche01gout",
+  "image_url": "https://archive.org/download/lemontsaintmiche01gout/lemontsaintmiche01gout.pdf#page=326",
+  "date": "1910",
+  "file": "gout1910/gout1910_v01_p326-327_planche-xi-le-mont-saint-michel-au-nord-est-en.jpg",
+  "parts": [
+   [
+    "abbaye/exterieur/merveille-faces",
+    "primaire"
+   ],
+   [
+    "abbaye/exterieur/pignon-nord",
+    "secondaire"
+   ],
+   [
+    "site/bois-nord-rochers",
+    "secondaire"
+   ]
+  ],
+  "width": 2500,
+  "height": 1909,
+  "sub": "tome 1, pages PDF 326-327 (Internet Archive)",
+  "note": "état de 1875 : à examiner ; face nord",
+  "confidence": "légende OCR / examen visuel"
+ },
+ {
+  "id": "gout1910_v01_p344-345_planche-xii-le-mont-saint-michel-au-nord-ouest",
+  "ref": "Gout t.1 pl. XII",
+  "source": "gout-1910",
+  "kind": "photo",
+  "title": "Planche XII : le Mont-Saint-Michel au nord-ouest, en 1875",
+  "author": "Paul Gout (1852-1923) ; photographies : Neurdein frères, Corroyer (selon la planche)",
+  "license": "Domaine public (publié en 1910, auteur mort en 1923)",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "page_url": "https://archive.org/details/lemontsaintmiche01gout",
+  "image_url": "https://archive.org/download/lemontsaintmiche01gout/lemontsaintmiche01gout.pdf#page=344",
+  "date": "1910",
+  "file": "gout1910/gout1910_v01_p344-345_planche-xii-le-mont-saint-michel-au-nord-ouest.jpg",
+  "parts": [
+   [
+    "site/bois-nord-rochers",
+    "primaire"
+   ],
+   [
+    "abbaye/exterieur/merveille-faces",
+    "secondaire"
+   ],
+   [
+    "abbaye/exterieur/pignon-nord",
+    "secondaire"
+   ]
+  ],
+  "width": 2500,
+  "height": 1909,
+  "sub": "tome 1, pages PDF 344-345 (Internet Archive)",
+  "note": "état de 1875 : à examiner ; rochers et bois du nord",
+  "confidence": "légende OCR / examen visuel"
+ },
+ {
+  "id": "gout1910_v01_p127_le-mont-saint-michel-au-nord-ouest-neurdein-19",
+  "ref": "Gout t.1 p. 127 (Neurdein)",
+  "source": "gout-1910",
+  "kind": "photo",
+  "title": "Le Mont-Saint-Michel au nord-ouest (Neurdein, 1900)",
+  "author": "Paul Gout (1852-1923) ; photographies : Neurdein frères, Corroyer (selon la planche)",
+  "license": "Domaine public (publié en 1910, auteur mort en 1923)",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "page_url": "https://archive.org/details/lemontsaintmiche01gout",
+  "image_url": "https://archive.org/download/lemontsaintmiche01gout/lemontsaintmiche01gout.pdf#page=127",
+  "date": "1910",
+  "file": "gout1910/gout1910_v01_p127_le-mont-saint-michel-au-nord-ouest-neurdein-19.jpg",
+  "parts": [
+   [
+    "site/bois-nord-rochers",
+    "primaire"
+   ],
+   [
+    "abbaye/exterieur/merveille-faces",
+    "secondaire"
+   ],
+   [
+    "abbaye/exterieur/vues-generales-abbaye",
+    "secondaire"
+   ]
+  ],
+  "width": 1376,
+  "height": 2131,
+  "sub": "tome 1, pages PDF 127 (Internet Archive)",
+  "note": "état de 1900 : à examiner",
+  "confidence": "légende OCR / examen visuel"
+ },
+ {
+  "id": "gout1910_v01_p163_transept-et-tourelle-sud-de-l-eglise-abbatiale",
+  "ref": "Gout t.1 fig. 66",
+  "source": "gout-1910",
+  "kind": "photo",
+  "title": "Transept et tourelle sud de l'église abbatiale, avant restauration",
+  "author": "Paul Gout (1852-1923) ; photographies : Neurdein frères, Corroyer (selon la planche)",
+  "license": "Domaine public (publié en 1910, auteur mort en 1923)",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "page_url": "https://archive.org/details/lemontsaintmiche01gout",
+  "image_url": "https://archive.org/download/lemontsaintmiche01gout/lemontsaintmiche01gout.pdf#page=163",
+  "date": "1910",
+  "file": "gout1910/gout1910_v01_p163_transept-et-tourelle-sud-de-l-eglise-abbatiale.jpg",
+  "parts": [
+   [
+    "abbaye/exterieur/transept-sud",
+    "primaire"
+   ],
+   [
+    "abbaye/exterieur/tourelle-escalier",
+    "secondaire"
+   ]
+  ],
+  "width": 1376,
+  "height": 2131,
+  "sub": "tome 1, pages PDF 163 (Internet Archive)",
+  "note": "état ancien : à examiner",
+  "confidence": "légende OCR / examen visuel"
+ },
+ {
+  "id": "gout1910_v01_p243_maison-de-l-arcade-et-tourelle-du-guet",
+  "ref": "Gout t.1 fig. 125",
+  "source": "gout-1910",
+  "kind": "photo",
+  "title": "Maison de l'Arcade et tourelle du guet",
+  "author": "Paul Gout (1852-1923) ; photographies : Neurdein frères, Corroyer (selon la planche)",
+  "license": "Domaine public (publié en 1910, auteur mort en 1923)",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "page_url": "https://archive.org/details/lemontsaintmiche01gout",
+  "image_url": "https://archive.org/download/lemontsaintmiche01gout/lemontsaintmiche01gout.pdf#page=243",
+  "date": "1910",
+  "file": "gout1910/gout1910_v01_p243_maison-de-l-arcade-et-tourelle-du-guet.jpg",
+  "parts": [
+   [
+    "remparts/tour-de-l-arcade",
+    "primaire"
+   ],
+   [
+    "village/maisons-remarquables",
+    "secondaire"
+   ]
+  ],
+  "width": 1376,
+  "height": 2131,
+  "sub": "tome 1, pages PDF 243 (Internet Archive)",
+  "note": "",
+  "confidence": "légende OCR / examen visuel"
+ },
+ {
+  "id": "gout1910_v01_p275_echauguette-de-la-pillette-en-1898",
+  "ref": "Gout t.1 fig. 155",
+  "source": "gout-1910",
+  "kind": "photo",
+  "title": "Échauguette de la Pillette, en 1898",
+  "author": "Paul Gout (1852-1923) ; photographies : Neurdein frères, Corroyer (selon la planche)",
+  "license": "Domaine public (publié en 1910, auteur mort en 1923)",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "page_url": "https://archive.org/details/lemontsaintmiche01gout",
+  "image_url": "https://archive.org/download/lemontsaintmiche01gout/lemontsaintmiche01gout.pdf#page=275",
+  "date": "1910",
+  "file": "gout1910/gout1910_v01_p275_echauguette-de-la-pillette-en-1898.jpg",
+  "parts": [
+   [
+    "remparts/chemin-de-ronde",
+    "primaire"
+   ]
+  ],
+  "width": 1376,
+  "height": 2131,
+  "sub": "tome 1, pages PDF 275 (Internet Archive)",
+  "note": "",
+  "confidence": "légende OCR / examen visuel"
+ },
+ {
+  "id": "gout1910_v01_p352_crete-des-remparts-du-nord-en-1875",
+  "ref": "Gout t.1 fig. 190",
+  "source": "gout-1910",
+  "kind": "photo",
+  "title": "Crête des remparts du Nord, en 1875",
+  "author": "Paul Gout (1852-1923) ; photographies : Neurdein frères, Corroyer (selon la planche)",
+  "license": "Domaine public (publié en 1910, auteur mort en 1923)",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "page_url": "https://archive.org/details/lemontsaintmiche01gout",
+  "image_url": "https://archive.org/download/lemontsaintmiche01gout/lemontsaintmiche01gout.pdf#page=352",
+  "date": "1910",
+  "file": "gout1910/gout1910_v01_p352_crete-des-remparts-du-nord-en-1875.jpg",
+  "parts": [
+   [
+    "remparts/tour-du-nord",
+    "primaire"
+   ],
+   [
+    "site/bois-nord-rochers",
+    "secondaire"
+   ],
+   [
+    "remparts/chemin-de-ronde",
+    "secondaire"
+   ]
+  ],
+  "width": 1420,
+  "height": 2094,
+  "sub": "tome 1, pages PDF 352 (Internet Archive)",
+  "note": "état de 1875 : à examiner",
+  "confidence": "légende OCR / examen visuel"
+ },
+ {
+  "id": "gout1910_v02_p64_entree-nord-de-l-abbaye-au-xie-siecle",
+  "ref": "Gout t.2 fig. 257",
+  "source": "gout-1910",
+  "kind": "vue",
+  "title": "Entrée nord de l'abbaye au XIe siècle",
+  "author": "Paul Gout (1852-1923) ; photographies : Neurdein frères, Corroyer (selon la planche)",
+  "license": "Domaine public (publié en 1910, auteur mort en 1923)",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "page_url": "https://archive.org/details/lemontsaintmiche02gout",
+  "image_url": "https://archive.org/download/lemontsaintmiche02gout/lemontsaintmiche02gout.pdf#page=64",
+  "date": "1910",
+  "file": "gout1910/gout1910_v02_p64_entree-nord-de-l-abbaye-au-xie-siecle.jpg",
+  "parts": [
+   [
+    "abbaye/exterieur/transept-nord",
+    "primaire"
+   ],
+   [
+    "abbaye/exterieur/merveille-faces",
+    "secondaire"
+   ]
+  ],
+  "width": 1353,
+  "height": 2121,
+  "sub": "tome 2, pages PDF 64 (Internet Archive)",
+  "note": "légende OCR : à confirmer",
+  "confidence": "légende OCR / examen visuel"
+ },
+ {
+  "id": "gout1910_v02_p72_pignon-occidental-du-dortoir-des-moines-restau",
+  "ref": "Gout t.2 fig. 265",
+  "source": "gout-1910",
+  "kind": "photo",
+  "title": "Pignon occidental du dortoir des moines, restauré en 1909",
+  "author": "Paul Gout (1852-1923) ; photographies : Neurdein frères, Corroyer (selon la planche)",
+  "license": "Domaine public (publié en 1910, auteur mort en 1923)",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "page_url": "https://archive.org/details/lemontsaintmiche02gout",
+  "image_url": "https://archive.org/download/lemontsaintmiche02gout/lemontsaintmiche02gout.pdf#page=72",
+  "date": "1910",
+  "file": "gout1910/gout1910_v02_p72_pignon-occidental-du-dortoir-des-moines-restau.jpg",
+  "parts": [
+   [
+    "abbaye/exterieur/pignon-nord",
+    "primaire"
+   ],
+   [
+    "abbaye/exterieur/nef-flancs",
+    "secondaire"
+   ]
+  ],
+  "width": 1353,
+  "height": 2121,
+  "sub": "tome 2, pages PDF 72 (Internet Archive)",
+  "note": "rattachement à examiner",
+  "confidence": "légende OCR / examen visuel"
+ },
+ {
+  "id": "gout1910_v02_p375_decouverte-en-1908-des-pignons-du-dortoir-des-",
+  "ref": "Gout t.2 fig. 460",
+  "source": "gout-1910",
+  "kind": "photo",
+  "title": "Découverte en 1908 des pignons du dortoir des moines et du passage couvert",
+  "author": "Paul Gout (1852-1923) ; photographies : Neurdein frères, Corroyer (selon la planche)",
+  "license": "Domaine public (publié en 1910, auteur mort en 1923)",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "page_url": "https://archive.org/details/lemontsaintmiche02gout",
+  "image_url": "https://archive.org/download/lemontsaintmiche02gout/lemontsaintmiche02gout.pdf#page=375",
+  "date": "1910",
+  "file": "gout1910/gout1910_v02_p375_decouverte-en-1908-des-pignons-du-dortoir-des-.jpg",
+  "parts": [
+   [
+    "abbaye/exterieur/pignon-nord",
+    "primaire"
+   ],
+   [
+    "abbaye/exterieur/nef-flancs",
+    "secondaire"
+   ]
+  ],
+  "width": 1378,
+  "height": 2103,
+  "sub": "tome 2, pages PDF 375 (Internet Archive)",
+  "note": "rattachement à examiner",
+  "confidence": "légende OCR / examen visuel"
+ },
+ {
+  "id": "gout1910_v02_p376_pignons-du-dortoir-des-moines-et-du-passage-co",
+  "ref": "Gout t.2 fig. 461",
+  "source": "gout-1910",
+  "kind": "photo",
+  "title": "Pignons du dortoir des moines et du passage couvert (fouilles)",
+  "author": "Paul Gout (1852-1923) ; photographies : Neurdein frères, Corroyer (selon la planche)",
+  "license": "Domaine public (publié en 1910, auteur mort en 1923)",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "page_url": "https://archive.org/details/lemontsaintmiche02gout",
+  "image_url": "https://archive.org/download/lemontsaintmiche02gout/lemontsaintmiche02gout.pdf#page=376",
+  "date": "1910",
+  "file": "gout1910/gout1910_v02_p376_pignons-du-dortoir-des-moines-et-du-passage-co.jpg",
+  "parts": [
+   [
+    "abbaye/exterieur/pignon-nord",
+    "primaire"
+   ],
+   [
+    "abbaye/exterieur/nef-flancs",
+    "secondaire"
+   ]
+  ],
+  "width": 1368,
+  "height": 2120,
+  "sub": "tome 2, pages PDF 376 (Internet Archive)",
+  "note": "rattachement à examiner",
+  "confidence": "légende OCR / examen visuel"
+ },
+ {
+  "id": "gout1910_v02_p187_face-nord-de-la-chapelle-sainte-catherine-sur-",
+  "ref": "Gout t.2 fig. 338",
+  "source": "gout-1910",
+  "kind": "photo",
+  "title": "Face nord de la chapelle Sainte-Catherine sur le Grand Degré",
+  "author": "Paul Gout (1852-1923) ; photographies : Neurdein frères, Corroyer (selon la planche)",
+  "license": "Domaine public (publié en 1910, auteur mort en 1923)",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "page_url": "https://archive.org/details/lemontsaintmiche02gout",
+  "image_url": "https://archive.org/download/lemontsaintmiche02gout/lemontsaintmiche02gout.pdf#page=187",
+  "date": "1910",
+  "file": "gout1910/gout1910_v02_p187_face-nord-de-la-chapelle-sainte-catherine-sur-.jpg",
+  "parts": [
+   [
+    "portes-chatelet-grand-degre/grand-degre",
+    "primaire"
+   ]
+  ],
+  "width": 1378,
+  "height": 2103,
+  "sub": "tome 2, pages PDF 187 (Internet Archive)",
+  "note": "",
+  "confidence": "légende OCR / examen visuel"
+ },
+ {
+  "id": "gout1910_v02_p232_la-tour-de-la-liberte-autrefois-tour-beatrix",
+  "ref": "Gout t.2 fig. 372",
+  "source": "gout-1910",
+  "kind": "photo",
+  "title": "La Tour de la Liberté (autrefois tour Béatrix)",
+  "author": "Paul Gout (1852-1923) ; photographies : Neurdein frères, Corroyer (selon la planche)",
+  "license": "Domaine public (publié en 1910, auteur mort en 1923)",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "page_url": "https://archive.org/details/lemontsaintmiche02gout",
+  "image_url": "https://archive.org/download/lemontsaintmiche02gout/lemontsaintmiche02gout.pdf#page=232",
+  "date": "1910",
+  "file": "gout1910/gout1910_v02_p232_la-tour-de-la-liberte-autrefois-tour-beatrix.jpg",
+  "parts": [
+   [
+    "remparts/tour-de-la-liberte",
+    "primaire"
+   ]
+  ],
+  "width": 1328,
+  "height": 2120,
+  "sub": "tome 2, pages PDF 232 (Internet Archive)",
+  "note": "",
+  "confidence": "légende OCR / examen visuel"
+ },
+ {
+  "id": "gout1910_v02_p233_tour-de-la-liberte-beatrix-vue-interieure",
+  "ref": "Gout t.2 fig. 373",
+  "source": "gout-1910",
+  "kind": "photo",
+  "title": "Tour de la Liberté (Béatrix), vue intérieure",
+  "author": "Paul Gout (1852-1923) ; photographies : Neurdein frères, Corroyer (selon la planche)",
+  "license": "Domaine public (publié en 1910, auteur mort en 1923)",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "page_url": "https://archive.org/details/lemontsaintmiche02gout",
+  "image_url": "https://archive.org/download/lemontsaintmiche02gout/lemontsaintmiche02gout.pdf#page=233",
+  "date": "1910",
+  "file": "gout1910/gout1910_v02_p233_tour-de-la-liberte-beatrix-vue-interieure.jpg",
+  "parts": [
+   [
+    "remparts/tour-de-la-liberte",
+    "primaire"
+   ]
+  ],
+  "width": 1378,
+  "height": 2103,
+  "sub": "tome 2, pages PDF 233 (Internet Archive)",
+  "note": "",
+  "confidence": "légende OCR / examen visuel"
+ },
+ {
+  "id": "gout1910_v02_p235_tour-du-roi-et-tour-neuve",
+  "ref": "Gout t.2 fig. 375",
+  "source": "gout-1910",
+  "kind": "photo",
+  "title": "Tour du Roi et Tour Neuve",
+  "author": "Paul Gout (1852-1923) ; photographies : Neurdein frères, Corroyer (selon la planche)",
+  "license": "Domaine public (publié en 1910, auteur mort en 1923)",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "page_url": "https://archive.org/details/lemontsaintmiche02gout",
+  "image_url": "https://archive.org/download/lemontsaintmiche02gout/lemontsaintmiche02gout.pdf#page=235",
+  "date": "1910",
+  "file": "gout1910/gout1910_v02_p235_tour-du-roi-et-tour-neuve.jpg",
+  "parts": [
+   [
+    "remparts/tour-du-roi",
+    "primaire"
+   ]
+  ],
+  "width": 1378,
+  "height": 2103,
+  "sub": "tome 2, pages PDF 235 (Internet Archive)",
+  "note": "",
+  "confidence": "légende OCR / examen visuel"
+ },
+ {
+  "id": "gout1910_v02_p240_tourelle-dite-du-guet",
+  "ref": "Gout t.2 fig. 379",
+  "source": "gout-1910",
+  "kind": "photo",
+  "title": "Tourelle dite du Guet",
+  "author": "Paul Gout (1852-1923) ; photographies : Neurdein frères, Corroyer (selon la planche)",
+  "license": "Domaine public (publié en 1910, auteur mort en 1923)",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "page_url": "https://archive.org/details/lemontsaintmiche02gout",
+  "image_url": "https://archive.org/download/lemontsaintmiche02gout/lemontsaintmiche02gout.pdf#page=240",
+  "date": "1910",
+  "file": "gout1910/gout1910_v02_p240_tourelle-dite-du-guet.jpg",
+  "parts": [
+   [
+    "remparts/tour-de-l-arcade",
+    "primaire"
+   ],
+   [
+    "village/maisons-remarquables",
+    "secondaire"
+   ]
+  ],
+  "width": 1328,
+  "height": 2120,
+  "sub": "tome 2, pages PDF 240 (Internet Archive)",
+  "note": "",
+  "confidence": "légende OCR / examen visuel"
+ },
+ {
+  "id": "gout1910_v02_p242_tour-boucle-vue-prise-au-nord",
+  "ref": "Gout t.2 fig. 381",
+  "source": "gout-1910",
+  "kind": "photo",
+  "title": "Tour Boucle, vue prise au nord",
+  "author": "Paul Gout (1852-1923) ; photographies : Neurdein frères, Corroyer (selon la planche)",
+  "license": "Domaine public (publié en 1910, auteur mort en 1923)",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "page_url": "https://archive.org/details/lemontsaintmiche02gout",
+  "image_url": "https://archive.org/download/lemontsaintmiche02gout/lemontsaintmiche02gout.pdf#page=242",
+  "date": "1910",
+  "file": "gout1910/gout1910_v02_p242_tour-boucle-vue-prise-au-nord.jpg",
+  "parts": [
+   [
+    "remparts/tour-boucle",
+    "primaire"
+   ]
+  ],
+  "width": 1328,
+  "height": 2120,
+  "sub": "tome 2, pages PDF 242 (Internet Archive)",
+  "note": "",
+  "confidence": "légende OCR / examen visuel"
+ },
+ {
+  "id": "gout1910_v02_p243_tour-boucle-vue-interieure",
+  "ref": "Gout t.2 fig. 382",
+  "source": "gout-1910",
+  "kind": "photo",
+  "title": "Tour Boucle, vue intérieure",
+  "author": "Paul Gout (1852-1923) ; photographies : Neurdein frères, Corroyer (selon la planche)",
+  "license": "Domaine public (publié en 1910, auteur mort en 1923)",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "page_url": "https://archive.org/details/lemontsaintmiche02gout",
+  "image_url": "https://archive.org/download/lemontsaintmiche02gout/lemontsaintmiche02gout.pdf#page=243",
+  "date": "1910",
+  "file": "gout1910/gout1910_v02_p243_tour-boucle-vue-interieure.jpg",
+  "parts": [
+   [
+    "remparts/tour-boucle",
+    "primaire"
+   ]
+  ],
+  "width": 1378,
+  "height": 2103,
+  "sub": "tome 2, pages PDF 243 (Internet Archive)",
+  "note": "",
+  "confidence": "légende OCR / examen visuel"
+ },
+ {
+  "id": "gout1910_v02_p413_tour-boucle-bastillon-vue-exterieure",
+  "ref": "Gout t.2 fig. 467",
+  "source": "gout-1910",
+  "kind": "photo",
+  "title": "Tour Boucle (bastillon), vue extérieure",
+  "author": "Paul Gout (1852-1923) ; photographies : Neurdein frères, Corroyer (selon la planche)",
+  "license": "Domaine public (publié en 1910, auteur mort en 1923)",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "page_url": "https://archive.org/details/lemontsaintmiche02gout",
+  "image_url": "https://archive.org/download/lemontsaintmiche02gout/lemontsaintmiche02gout.pdf#page=413",
+  "date": "1910",
+  "file": "gout1910/gout1910_v02_p413_tour-boucle-bastillon-vue-exterieure.jpg",
+  "parts": [
+   [
+    "remparts/tour-boucle",
+    "primaire"
+   ]
+  ],
+  "width": 1412,
+  "height": 2163,
+  "sub": "tome 2, pages PDF 413 (Internet Archive)",
+  "note": "",
+  "confidence": "légende OCR / examen visuel"
+ },
+ {
+  "id": "gout1910_v02_p246_la-rue-en-1842-d-apres-une-lithographie-de-sec",
+  "ref": "Gout t.2 fig. 385",
+  "source": "gout-1910",
+  "kind": "vue",
+  "title": "La rue en 1842, d'après une lithographie de Séchan",
+  "author": "Paul Gout (1852-1923) ; photographies : Neurdein frères, Corroyer (selon la planche)",
+  "license": "Domaine public (publié en 1910, auteur mort en 1923)",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "page_url": "https://archive.org/details/lemontsaintmiche02gout",
+  "image_url": "https://archive.org/download/lemontsaintmiche02gout/lemontsaintmiche02gout.pdf#page=246",
+  "date": "1910",
+  "file": "gout1910/gout1910_v02_p246_la-rue-en-1842-d-apres-une-lithographie-de-sec.jpg",
+  "parts": [
+   [
+    "village/grande-rue",
+    "primaire"
+   ],
+   [
+    "village/ruelles-escaliers",
+    "secondaire"
+   ]
+  ],
+  "width": 1328,
+  "height": 2120,
+  "sub": "tome 2, pages PDF 246 (Internet Archive)",
+  "note": "",
+  "confidence": "légende OCR / examen visuel"
+ },
+ {
+  "id": "gout1910_v02_p247_la-rue-en-1909",
+  "ref": "Gout t.2 fig. 386",
+  "source": "gout-1910",
+  "kind": "photo",
+  "title": "La rue en 1909",
+  "author": "Paul Gout (1852-1923) ; photographies : Neurdein frères, Corroyer (selon la planche)",
+  "license": "Domaine public (publié en 1910, auteur mort en 1923)",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "page_url": "https://archive.org/details/lemontsaintmiche02gout",
+  "image_url": "https://archive.org/download/lemontsaintmiche02gout/lemontsaintmiche02gout.pdf#page=247",
+  "date": "1910",
+  "file": "gout1910/gout1910_v02_p247_la-rue-en-1909.jpg",
+  "parts": [
+   [
+    "village/grande-rue",
+    "primaire"
+   ],
+   [
+    "village/ruelles-escaliers",
+    "secondaire"
+   ]
+  ],
+  "width": 1378,
+  "height": 2103,
+  "sub": "tome 2, pages PDF 247 (Internet Archive)",
+  "note": "",
+  "confidence": "légende OCR / examen visuel"
+ },
+ {
+  "id": "gout1910_v02_p329_la-rue-dite-du-chateau-en-1880",
+  "ref": "Gout t.2 fig. 435",
+  "source": "gout-1910",
+  "kind": "photo",
+  "title": "La rue dite du Château en 1880",
+  "author": "Paul Gout (1852-1923) ; photographies : Neurdein frères, Corroyer (selon la planche)",
+  "license": "Domaine public (publié en 1910, auteur mort en 1923)",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "page_url": "https://archive.org/details/lemontsaintmiche02gout",
+  "image_url": "https://archive.org/download/lemontsaintmiche02gout/lemontsaintmiche02gout.pdf#page=329",
+  "date": "1910",
+  "file": "gout1910/gout1910_v02_p329_la-rue-dite-du-chateau-en-1880.jpg",
+  "parts": [
+   [
+    "village/ruelles-escaliers",
+    "primaire"
+   ],
+   [
+    "village/grande-rue",
+    "secondaire"
+   ]
+  ],
+  "width": 1378,
+  "height": 2103,
+  "sub": "tome 2, pages PDF 329 (Internet Archive)",
+  "note": "",
+  "confidence": "légende OCR / examen visuel"
+ },
+ {
+  "id": "gout1910_v02_p272_les-contreforts-et-l-escalier-de-dentelle",
+  "ref": "Gout t.2 fig. 401",
+  "source": "gout-1910",
+  "kind": "photo",
+  "title": "Les contreforts et l'escalier de dentelle",
+  "author": "Paul Gout (1852-1923) ; photographies : Neurdein frères, Corroyer (selon la planche)",
+  "license": "Domaine public (publié en 1910, auteur mort en 1923)",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "page_url": "https://archive.org/details/lemontsaintmiche02gout",
+  "image_url": "https://archive.org/download/lemontsaintmiche02gout/lemontsaintmiche02gout.pdf#page=272",
+  "date": "1910",
+  "file": "gout1910/gout1910_v02_p272_les-contreforts-et-l-escalier-de-dentelle.jpg",
+  "parts": [
+   [
+    "abbaye/exterieur/nef-flancs",
+    "primaire"
+   ],
+   [
+    "abbaye/exterieur/chevet-arcs-boutants",
+    "secondaire"
+   ]
+  ],
+  "width": 1328,
+  "height": 2120,
+  "sub": "tome 2, pages PDF 272 (Internet Archive)",
+  "note": "rattachement à examiner",
+  "confidence": "légende OCR / examen visuel"
+ },
+ {
+  "id": "gout1910_v02_p299_tour-gabriel-cote-ouest-xvie-siecle",
+  "ref": "Gout t.2",
+  "source": "gout-1910",
+  "kind": "photo",
+  "title": "Tour Gabriel, côté ouest (XVIe siècle)",
+  "author": "Paul Gout (1852-1923) ; photographies : Neurdein frères, Corroyer (selon la planche)",
+  "license": "Domaine public (publié en 1910, auteur mort en 1923)",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "page_url": "https://archive.org/details/lemontsaintmiche02gout",
+  "image_url": "https://archive.org/download/lemontsaintmiche02gout/lemontsaintmiche02gout.pdf#page=299",
+  "date": "1910",
+  "file": "gout1910/gout1910_v02_p299_tour-gabriel-cote-ouest-xvie-siecle.jpg",
+  "parts": [
+   [
+    "remparts/tour-gabriel",
+    "primaire"
+   ]
+  ],
+  "width": 1378,
+  "height": 2103,
+  "sub": "tome 2, pages PDF 299 (Internet Archive)",
+  "note": "",
+  "confidence": "légende OCR / examen visuel"
+ },
+ {
+  "id": "gout1910_v02_p333_tour-basse-xviie-siecle",
+  "ref": "Gout t.2",
+  "source": "gout-1910",
+  "kind": "photo",
+  "title": "Tour Basse (XVIIe siècle)",
+  "author": "Paul Gout (1852-1923) ; photographies : Neurdein frères, Corroyer (selon la planche)",
+  "license": "Domaine public (publié en 1910, auteur mort en 1923)",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "page_url": "https://archive.org/details/lemontsaintmiche02gout",
+  "image_url": "https://archive.org/download/lemontsaintmiche02gout/lemontsaintmiche02gout.pdf#page=333",
+  "date": "1910",
+  "file": "gout1910/gout1910_v02_p333_tour-basse-xviie-siecle.jpg",
+  "parts": [
+   [
+    "remparts/tour-basse",
+    "primaire"
+   ]
+  ],
+  "width": 1378,
+  "height": 2103,
+  "sub": "tome 2, pages PDF 333 (Internet Archive)",
+  "note": "",
+  "confidence": "légende OCR / examen visuel"
+ },
+ {
+  "id": "gout1910_v02_p335_vue-des-remparts",
+  "ref": "Gout t.2 fig. 439",
+  "source": "gout-1910",
+  "kind": "photo",
+  "title": "Vue des remparts",
+  "author": "Paul Gout (1852-1923) ; photographies : Neurdein frères, Corroyer (selon la planche)",
+  "license": "Domaine public (publié en 1910, auteur mort en 1923)",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "page_url": "https://archive.org/details/lemontsaintmiche02gout",
+  "image_url": "https://archive.org/download/lemontsaintmiche02gout/lemontsaintmiche02gout.pdf#page=335",
+  "date": "1910",
+  "file": "gout1910/gout1910_v02_p335_vue-des-remparts.jpg",
+  "parts": [
+   [
+    "remparts/chemin-de-ronde",
+    "primaire"
+   ],
+   [
+    "remparts/remparts-cote-mer",
+    "secondaire"
+   ]
+  ],
+  "width": 1378,
+  "height": 2103,
+  "sub": "tome 2, pages PDF 335 (Internet Archive)",
+  "note": "légende partielle : à examiner",
+  "confidence": "légende OCR / examen visuel"
+ },
+ {
+  "id": "gout1910_v02_p209_planche-xxv-vue-des-murailles-sur-les-escarpem",
+  "ref": "Gout t.2 pl. XXV",
+  "source": "gout-1910",
+  "kind": "photo",
+  "title": "Planche XXV : vue des murailles sur les escarpements de l'Ouest",
+  "author": "Paul Gout (1852-1923) ; photographies : Neurdein frères, Corroyer (selon la planche)",
+  "license": "Domaine public (publié en 1910, auteur mort en 1923)",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "page_url": "https://archive.org/details/lemontsaintmiche02gout",
+  "image_url": "https://archive.org/download/lemontsaintmiche02gout/lemontsaintmiche02gout.pdf#page=209",
+  "date": "1910",
+  "file": "gout1910/gout1910_v02_p209_planche-xxv-vue-des-murailles-sur-les-escarpem.jpg",
+  "parts": [
+   [
+    "remparts/chemin-de-ronde",
+    "primaire"
+   ],
+   [
+    "remparts/remparts-cote-mer",
+    "secondaire"
+   ],
+   [
+    "abbaye/exterieur/merveille-faces",
+    "secondaire"
+   ]
+  ],
+  "width": 1378,
+  "height": 2103,
+  "sub": "tome 2, pages PDF 209 (Internet Archive)",
+  "note": "",
+  "confidence": "légende OCR / examen visuel"
+ },
+ {
+  "id": "gout1910_v02_p273_vue-absidale-du-chur-restaure-de-1899-a-1902-n",
+  "ref": "Gout t.2 fig. 402",
+  "source": "gout-1910",
+  "kind": "photo",
+  "title": "Vue absidale du chœur, restauré de 1899 à 1902 (Neurdein)",
+  "author": "Paul Gout (1852-1923) ; photographies : Neurdein frères, Corroyer (selon la planche)",
+  "license": "Domaine public (publié en 1910, auteur mort en 1923)",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "page_url": "https://archive.org/details/lemontsaintmiche02gout",
+  "image_url": "https://archive.org/download/lemontsaintmiche02gout/lemontsaintmiche02gout.pdf#page=273",
+  "date": "1910",
+  "file": "gout1910/gout1910_v02_p273_vue-absidale-du-chur-restaure-de-1899-a-1902-n.jpg",
+  "parts": [
+   [
+    "abbaye/exterieur/chevet-arcs-boutants",
+    "primaire"
+   ]
+  ],
+  "width": 1378,
+  "height": 2103,
+  "sub": "tome 2, pages PDF 273 (Internet Archive)",
+  "note": "",
+  "confidence": "légende OCR / examen visuel"
+ },
+ {
+  "id": "gout1910_v02_p217_plan-et-coupe-de-la-citerne-construite-en-1417",
+  "ref": "Gout t.2 fig. 361",
+  "source": "gout-1910",
+  "kind": "plan",
+  "title": "Plan et coupe de la citerne construite en 1417",
+  "author": "Paul Gout (1852-1923) ; photographies : Neurdein frères, Corroyer (selon la planche)",
+  "license": "Domaine public (publié en 1910, auteur mort en 1923)",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "page_url": "https://archive.org/details/lemontsaintmiche02gout",
+  "image_url": "https://archive.org/download/lemontsaintmiche02gout/lemontsaintmiche02gout.pdf#page=217",
+  "date": "1910",
+  "file": "gout1910/gout1910_v02_p217_plan-et-coupe-de-la-citerne-construite-en-1417.jpg",
+  "parts": [
+   [
+    "abbaye/interieur/aumonerie-citerne",
+    "primaire"
+   ]
+  ],
+  "width": 1378,
+  "height": 2103,
+  "sub": "tome 2, pages PDF 217 (Internet Archive)",
+  "note": "",
+  "confidence": "légende OCR / examen visuel"
+ },
+ {
+  "id": "gout1910_v02_p373_citerne-de-l-abside-plan-et-coupe",
+  "ref": "Gout t.2 fig. 459",
+  "source": "gout-1910",
+  "kind": "plan",
+  "title": "Citerne de l'abside : plan et coupe",
+  "author": "Paul Gout (1852-1923) ; photographies : Neurdein frères, Corroyer (selon la planche)",
+  "license": "Domaine public (publié en 1910, auteur mort en 1923)",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "page_url": "https://archive.org/details/lemontsaintmiche02gout",
+  "image_url": "https://archive.org/download/lemontsaintmiche02gout/lemontsaintmiche02gout.pdf#page=373",
+  "date": "1910",
+  "file": "gout1910/gout1910_v02_p373_citerne-de-l-abside-plan-et-coupe.jpg",
+  "parts": [
+   [
+    "abbaye/exterieur/chevet-arcs-boutants",
+    "primaire"
+   ],
+   [
+    "abbaye/interieur/aumonerie-citerne",
+    "secondaire"
+   ]
+  ],
+  "width": 1378,
+  "height": 2103,
+  "sub": "tome 2, pages PDF 373 (Internet Archive)",
+  "note": "",
+  "confidence": "légende OCR / examen visuel"
+ },
+ {
+  "id": "gout1910_v02_p174-175_plan-de-l-abbaye-au-xiiie-siecle-niveau-de-l-a",
+  "ref": "Gout t.2 Plan de l'abbaye au XIIIe sièc",
+  "source": "gout-1910",
+  "kind": "plan",
+  "title": "Plan de l'abbaye au XIIIe siècle, niveau de l'Aquilon (Gout, planche XXII)",
+  "author": "Paul Gout (1852-1923) ; photographies : Neurdein frères, Corroyer (selon la planche)",
+  "license": "Domaine public (publié en 1910, auteur mort en 1923)",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "page_url": "https://archive.org/details/lemontsaintmiche02gout",
+  "image_url": "https://archive.org/download/lemontsaintmiche02gout/lemontsaintmiche02gout.pdf#page=174",
+  "date": "1910",
+  "file": "gout1910/gout1910_v02_p174-175_plan-de-l-abbaye-au-xiiie-siecle-niveau-de-l-a.jpg",
+  "parts": [
+   [
+    "documents/plans-gravures",
+    "primaire"
+   ],
+   [
+    "abbaye/interieur/crypte-gros-piliers",
+    "secondaire"
+   ],
+   [
+    "abbaye/interieur/salles-diverses",
+    "secondaire"
+   ],
+   [
+    "abbaye/exterieur/facade-ouest-terrasse",
+    "secondaire"
+   ]
+  ],
+  "width": 2324,
+  "height": 1802,
+  "sub": "tome 2, pages PDF 174-175 (Internet Archive)",
+  "note": "plan en double page recomposé (2 moitiés)",
+  "confidence": "légende OCR / examen visuel"
+ },
+ {
+  "id": "gout1910_v02_p178-179_plan-de-l-abbaye-au-xiiie-siecle-niveau-du-pro",
+  "ref": "Gout t.2 Plan de l'abbaye au XIIIe sièc",
+  "source": "gout-1910",
+  "kind": "plan",
+  "title": "Plan de l'abbaye au XIIIe siècle, niveau du Promenoir (Gout, planche XXIII)",
+  "author": "Paul Gout (1852-1923) ; photographies : Neurdein frères, Corroyer (selon la planche)",
+  "license": "Domaine public (publié en 1910, auteur mort en 1923)",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "page_url": "https://archive.org/details/lemontsaintmiche02gout",
+  "image_url": "https://archive.org/download/lemontsaintmiche02gout/lemontsaintmiche02gout.pdf#page=178",
+  "date": "1910",
+  "file": "gout1910/gout1910_v02_p178-179_plan-de-l-abbaye-au-xiiie-siecle-niveau-du-pro.jpg",
+  "parts": [
+   [
+    "documents/plans-gravures",
+    "primaire"
+   ],
+   [
+    "abbaye/interieur/promenoir-des-moines",
+    "secondaire"
+   ],
+   [
+    "abbaye/interieur/salles-diverses",
+    "secondaire"
+   ]
+  ],
+  "width": 2324,
+  "height": 1802,
+  "sub": "tome 2, pages PDF 178-179 (Internet Archive)",
+  "note": "plan en double page recomposé (2 moitiés)",
+  "confidence": "légende OCR / examen visuel"
+ },
+ {
+  "id": "gout1910_v02_p182-183_plan-de-l-abbaye-au-xiiie-siecle-niveau-de-l-e",
+  "ref": "Gout t.2 Plan de l'abbaye au XIIIe sièc",
+  "source": "gout-1910",
+  "kind": "plan",
+  "title": "Plan de l'abbaye au XIIIe siècle, niveau de l'église (Gout, planche XXIV)",
+  "author": "Paul Gout (1852-1923) ; photographies : Neurdein frères, Corroyer (selon la planche)",
+  "license": "Domaine public (publié en 1910, auteur mort en 1923)",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "page_url": "https://archive.org/details/lemontsaintmiche02gout",
+  "image_url": "https://archive.org/download/lemontsaintmiche02gout/lemontsaintmiche02gout.pdf#page=182",
+  "date": "1910",
+  "file": "gout1910/gout1910_v02_p182-183_plan-de-l-abbaye-au-xiiie-siecle-niveau-de-l-e.jpg",
+  "parts": [
+   [
+    "documents/plans-gravures",
+    "primaire"
+   ],
+   [
+    "abbaye/interieur/eglise-nef",
+    "secondaire"
+   ],
+   [
+    "abbaye/interieur/transept-croisee",
+    "secondaire"
+   ],
+   [
+    "abbaye/interieur/choeur-deambulatoire",
+    "secondaire"
+   ],
+   [
+    "abbaye/interieur/refectoire",
+    "secondaire"
+   ]
+  ],
+  "width": 2301,
+  "height": 1802,
+  "sub": "tome 2, pages PDF 182-183 (Internet Archive)",
+  "note": "plan en double page recomposé (2 moitiés)",
+  "confidence": "légende OCR / examen visuel"
+ },
+ {
+  "id": "gout1910_v02_p252-253_plan-de-l-abbaye-au-xve-siecle-niveau-de-l-aqu",
+  "ref": "Gout t.2 Plan de l'abbaye au XVe siècle",
+  "source": "gout-1910",
+  "kind": "plan",
+  "title": "Plan de l'abbaye au XVe siècle, niveau de l'Aquilon (Gout, planche XXVI)",
+  "author": "Paul Gout (1852-1923) ; photographies : Neurdein frères, Corroyer (selon la planche)",
+  "license": "Domaine public (publié en 1910, auteur mort en 1923)",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "page_url": "https://archive.org/details/lemontsaintmiche02gout",
+  "image_url": "https://archive.org/download/lemontsaintmiche02gout/lemontsaintmiche02gout.pdf#page=252",
+  "date": "1910",
+  "file": "gout1910/gout1910_v02_p252-253_plan-de-l-abbaye-au-xve-siecle-niveau-de-l-aqu.jpg",
+  "parts": [
+   [
+    "documents/plans-gravures",
+    "primaire"
+   ],
+   [
+    "abbaye/interieur/crypte-gros-piliers",
+    "secondaire"
+   ],
+   [
+    "abbaye/interieur/salles-diverses",
+    "secondaire"
+   ],
+   [
+    "abbaye/exterieur/facade-ouest-terrasse",
+    "secondaire"
+   ]
+  ],
+  "width": 2321,
+  "height": 1805,
+  "sub": "tome 2, pages PDF 252-253 (Internet Archive)",
+  "note": "plan en double page recomposé (2 moitiés)",
+  "confidence": "légende OCR / examen visuel"
+ },
+ {
+  "id": "gout1910_v02_p256-257_plan-de-l-abbaye-au-xve-siecle-niveau-du-prome",
+  "ref": "Gout t.2 Plan de l'abbaye au XVe siècle",
+  "source": "gout-1910",
+  "kind": "plan",
+  "title": "Plan de l'abbaye au XVe siècle, niveau du Promenoir (Gout, planche XXVII)",
+  "author": "Paul Gout (1852-1923) ; photographies : Neurdein frères, Corroyer (selon la planche)",
+  "license": "Domaine public (publié en 1910, auteur mort en 1923)",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "page_url": "https://archive.org/details/lemontsaintmiche02gout",
+  "image_url": "https://archive.org/download/lemontsaintmiche02gout/lemontsaintmiche02gout.pdf#page=256",
+  "date": "1910",
+  "file": "gout1910/gout1910_v02_p256-257_plan-de-l-abbaye-au-xve-siecle-niveau-du-prome.jpg",
+  "parts": [
+   [
+    "documents/plans-gravures",
+    "primaire"
+   ],
+   [
+    "abbaye/interieur/promenoir-des-moines",
+    "secondaire"
+   ],
+   [
+    "abbaye/interieur/salles-diverses",
+    "secondaire"
+   ]
+  ],
+  "width": 2301,
+  "height": 1802,
+  "sub": "tome 2, pages PDF 256-257 (Internet Archive)",
+  "note": "plan en double page recomposé (2 moitiés)",
+  "confidence": "légende OCR / examen visuel"
+ },
+ {
+  "id": "gout1910_v02_p260-261_plan-de-l-abbaye-au-xve-siecle-niveau-de-l-egl",
+  "ref": "Gout t.2 Plan de l'abbaye au XVe siècle",
+  "source": "gout-1910",
+  "kind": "plan",
+  "title": "Plan de l'abbaye au XVe siècle, niveau de l'église (Gout, planche XXVIII)",
+  "author": "Paul Gout (1852-1923) ; photographies : Neurdein frères, Corroyer (selon la planche)",
+  "license": "Domaine public (publié en 1910, auteur mort en 1923)",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "page_url": "https://archive.org/details/lemontsaintmiche02gout",
+  "image_url": "https://archive.org/download/lemontsaintmiche02gout/lemontsaintmiche02gout.pdf#page=260",
+  "date": "1910",
+  "file": "gout1910/gout1910_v02_p260-261_plan-de-l-abbaye-au-xve-siecle-niveau-de-l-egl.jpg",
+  "parts": [
+   [
+    "documents/plans-gravures",
+    "primaire"
+   ],
+   [
+    "abbaye/interieur/eglise-nef",
+    "secondaire"
+   ],
+   [
+    "abbaye/interieur/transept-croisee",
+    "secondaire"
+   ],
+   [
+    "abbaye/interieur/choeur-deambulatoire",
+    "secondaire"
+   ],
+   [
+    "abbaye/interieur/refectoire",
+    "secondaire"
+   ]
+  ],
+  "width": 2301,
+  "height": 1802,
+  "sub": "tome 2, pages PDF 260-261 (Internet Archive)",
+  "note": "plan en double page recomposé (2 moitiés)",
+  "confidence": "légende OCR / examen visuel"
+ },
+ {
+  "id": "gout1910_v02_p308-309_plan-de-l-abbaye-dresse-en-1775-reproduit-par-",
+  "ref": "Gout t.2 Plan de l'abbaye dressé en 177",
+  "source": "gout-1910",
+  "kind": "plan",
+  "title": "Plan de l'abbaye dressé en 1775 (reproduit par Gout)",
+  "author": "Paul Gout (1852-1923) ; photographies : Neurdein frères, Corroyer (selon la planche)",
+  "license": "Domaine public (publié en 1910, auteur mort en 1923)",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "page_url": "https://archive.org/details/lemontsaintmiche02gout",
+  "image_url": "https://archive.org/download/lemontsaintmiche02gout/lemontsaintmiche02gout.pdf#page=308",
+  "date": "1910",
+  "file": "gout1910/gout1910_v02_p308-309_plan-de-l-abbaye-dresse-en-1775-reproduit-par-.jpg",
+  "parts": [
+   [
+    "documents/plans-gravures",
+    "primaire"
+   ],
+   [
+    "abbaye/interieur/salles-diverses",
+    "secondaire"
+   ],
+   [
+    "abbaye/interieur/eglise-nef",
+    "secondaire"
+   ]
+  ],
+  "width": 2335,
+  "height": 1802,
+  "sub": "tome 2, pages PDF 308-309 (Internet Archive)",
+  "note": "plan en double page recomposé (2 moitiés)",
+  "confidence": "légende OCR / examen visuel"
+ },
+ {
+  "id": "gout1910_v02_p388-389_plan-de-l-abbaye-apres-restauration-niveau-de-",
+  "ref": "Gout t.2 Plan de l'abbaye après restaur",
+  "source": "gout-1910",
+  "kind": "plan",
+  "title": "Plan de l'abbaye après restauration, niveau de l'Aquilon (Gout, planche XXXIV)",
+  "author": "Paul Gout (1852-1923) ; photographies : Neurdein frères, Corroyer (selon la planche)",
+  "license": "Domaine public (publié en 1910, auteur mort en 1923)",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "page_url": "https://archive.org/details/lemontsaintmiche02gout",
+  "image_url": "https://archive.org/download/lemontsaintmiche02gout/lemontsaintmiche02gout.pdf#page=388",
+  "date": "1910",
+  "file": "gout1910/gout1910_v02_p388-389_plan-de-l-abbaye-apres-restauration-niveau-de-.jpg",
+  "parts": [
+   [
+    "documents/plans-gravures",
+    "primaire"
+   ],
+   [
+    "abbaye/interieur/crypte-gros-piliers",
+    "secondaire"
+   ],
+   [
+    "abbaye/interieur/salles-diverses",
+    "secondaire"
+   ],
+   [
+    "abbaye/exterieur/facade-ouest-terrasse",
+    "secondaire"
+   ]
+  ],
+  "width": 2335,
+  "height": 1802,
+  "sub": "tome 2, pages PDF 388-389 (Internet Archive)",
+  "note": "plan en double page recomposé (2 moitiés)",
+  "confidence": "légende OCR / examen visuel"
+ },
+ {
+  "id": "gout1910_v02_p392-393_plan-de-l-abbaye-apres-restauration-niveau-du-",
+  "ref": "Gout t.2 Plan de l'abbaye après restaur",
+  "source": "gout-1910",
+  "kind": "plan",
+  "title": "Plan de l'abbaye après restauration, niveau du Promenoir (Gout, planche XXXV)",
+  "author": "Paul Gout (1852-1923) ; photographies : Neurdein frères, Corroyer (selon la planche)",
+  "license": "Domaine public (publié en 1910, auteur mort en 1923)",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "page_url": "https://archive.org/details/lemontsaintmiche02gout",
+  "image_url": "https://archive.org/download/lemontsaintmiche02gout/lemontsaintmiche02gout.pdf#page=392",
+  "date": "1910",
+  "file": "gout1910/gout1910_v02_p392-393_plan-de-l-abbaye-apres-restauration-niveau-du-.jpg",
+  "parts": [
+   [
+    "documents/plans-gravures",
+    "primaire"
+   ],
+   [
+    "abbaye/interieur/promenoir-des-moines",
+    "secondaire"
+   ],
+   [
+    "abbaye/interieur/salles-diverses",
+    "secondaire"
+   ]
+  ],
+  "width": 2335,
+  "height": 1802,
+  "sub": "tome 2, pages PDF 392-393 (Internet Archive)",
+  "note": "plan en double page recomposé (2 moitiés)",
+  "confidence": "légende OCR / examen visuel"
+ },
+ {
+  "id": "gout1910_v02_p396-397_plan-general-du-mont-saint-michel-par-epoques-",
+  "ref": "Gout t.2 Plan général du Mont-Saint-Mic",
+  "source": "gout-1910",
+  "kind": "carte",
+  "title": "Plan général du Mont-Saint-Michel par époques (Gout, planche XXXVI ; tour Basse = n°45)",
+  "author": "Paul Gout (1852-1923) ; photographies : Neurdein frères, Corroyer (selon la planche)",
+  "license": "Domaine public (publié en 1910, auteur mort en 1923)",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "page_url": "https://archive.org/details/lemontsaintmiche02gout",
+  "image_url": "https://archive.org/download/lemontsaintmiche02gout/lemontsaintmiche02gout.pdf#page=396",
+  "date": "1910",
+  "file": "gout1910/gout1910_v02_p396-397_plan-general-du-mont-saint-michel-par-epoques-.jpg",
+  "parts": [
+   [
+    "site/vues-aeriennes",
+    "primaire"
+   ],
+   [
+    "documents/plans-gravures",
+    "secondaire"
+   ],
+   [
+    "remparts/chemin-de-ronde",
+    "secondaire"
+   ],
+   [
+    "remparts/remparts-cote-mer",
+    "secondaire"
+   ],
+   [
+    "remparts/tour-denis",
+    "secondaire"
+   ],
+   [
+    "remparts/tour-basse",
+    "secondaire"
+   ]
+  ],
+  "width": 2364,
+  "height": 1839,
+  "sub": "tome 2, pages PDF 396-397 (Internet Archive)",
+  "note": "plan en double page recomposé (2 moitiés)",
+  "confidence": "légende OCR / examen visuel"
  }
 ]

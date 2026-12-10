@@ -36,7 +36,7 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 <!-- PLANS-BEGIN -->
 ## Plans, coupes, élévations et autres sources (sources complémentaires)
 
-17 document(s), dont 7 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
+27 document(s), dont 16 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
 
 | Réf. | Type | Rôle | Source | Titre | Fichier | Licence |
 |---|---|---|---|---|---|---|
@@ -47,6 +47,15 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 | Corroyer fig. 101 | vue | primaire | corroyer-1877 | Corroyer 1877, fig. 101 : Vue du Mont Saint-Michel d'après la gravure de J. Peeters, Mérian, 1657 | plans/corroyer1877_fig101_vue-du-mont-saint-michel-d-apres-la-gravure-de-j.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
 | Corroyer fig. 102 | vue | primaire | corroyer-1877 | Corroyer 1877, fig. 102 : Vue du Mont Saint-Michel d'après la gravure de N. de Fer, 1705 | plans/corroyer1877_fig102_vue-du-mont-saint-michel-d-apres-la-gravure-de-n.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
 | Corroyer fig. 89 | vue | primaire | corroyer-1877 | Corroyer 1877, fig. 89 : Vue du Mont Saint-Michel au début du XVe siècle (BnF, Ms. latin) | plans/corroyer1877_fig89_vue-du-mont-saint-michel-au-debut-du-xve-siecle-.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Gout t.2 Plan de l'abbaye au XIIIe sièc | plan | primaire | gout-1910 | Plan de l'abbaye au XIIIe siècle, niveau de l'Aquilon (Gout, planche XXII) | plans/gout1910_v02_p174-175_plan-de-l-abbaye-au-xiiie-siecle-niveau-de-l-a.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
+| Gout t.2 Plan de l'abbaye au XIIIe sièc | plan | primaire | gout-1910 | Plan de l'abbaye au XIIIe siècle, niveau du Promenoir (Gout, planche XXIII) | plans/gout1910_v02_p178-179_plan-de-l-abbaye-au-xiiie-siecle-niveau-du-pro.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
+| Gout t.2 Plan de l'abbaye au XIIIe sièc | plan | primaire | gout-1910 | Plan de l'abbaye au XIIIe siècle, niveau de l'église (Gout, planche XXIV) | plans/gout1910_v02_p182-183_plan-de-l-abbaye-au-xiiie-siecle-niveau-de-l-e.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
+| Gout t.2 Plan de l'abbaye au XVe siècle | plan | primaire | gout-1910 | Plan de l'abbaye au XVe siècle, niveau de l'Aquilon (Gout, planche XXVI) | plans/gout1910_v02_p252-253_plan-de-l-abbaye-au-xve-siecle-niveau-de-l-aqu.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
+| Gout t.2 Plan de l'abbaye au XVe siècle | plan | primaire | gout-1910 | Plan de l'abbaye au XVe siècle, niveau du Promenoir (Gout, planche XXVII) | plans/gout1910_v02_p256-257_plan-de-l-abbaye-au-xve-siecle-niveau-du-prome.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
+| Gout t.2 Plan de l'abbaye au XVe siècle | plan | primaire | gout-1910 | Plan de l'abbaye au XVe siècle, niveau de l'église (Gout, planche XXVIII) | plans/gout1910_v02_p260-261_plan-de-l-abbaye-au-xve-siecle-niveau-de-l-egl.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
+| Gout t.2 Plan de l'abbaye dressé en 177 | plan | primaire | gout-1910 | Plan de l'abbaye dressé en 1775 (reproduit par Gout) | plans/gout1910_v02_p308-309_plan-de-l-abbaye-dresse-en-1775-reproduit-par-.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
+| Gout t.2 Plan de l'abbaye après restaur | plan | primaire | gout-1910 | Plan de l'abbaye après restauration, niveau de l'Aquilon (Gout, planche XXXIV) | plans/gout1910_v02_p388-389_plan-de-l-abbaye-apres-restauration-niveau-de-.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
+| Gout t.2 Plan de l'abbaye après restaur | plan | primaire | gout-1910 | Plan de l'abbaye après restauration, niveau du Promenoir (Gout, planche XXXV) | plans/gout1910_v02_p392-393_plan-de-l-abbaye-apres-restauration-niveau-du-.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
 | Commons : Plan général du Mont Saint-Michel, 1874 (Corroyer, | carte | secondaire | commons-plans | Plan général du Mont Saint-Michel, 1874 (Corroyer, Archives départementales de la Manche) | plans/wc_015_plan-general-du-mont-saint-michel-1874-corro.jpg | Public domain |
 | Commons : Plans des ports de France (1777) : Le Mont Saint-M | carte | secondaire | commons-plans | Plans des ports de France (1777) : Le Mont Saint-Michel | plans/wc_016_plans-des-ports-de-france-1777-le-mont-saint.jpg | Public domain |
 | Commons : Le Mont Saint-Michel, ville et château, d'après le | carte | secondaire | commons-plans | Le Mont Saint-Michel, ville et château, d'après les plans d'Émile Sagot | plans/wc_020_le-mont-saint-michel-ville-et-ch-teau-d-apre.jpg | Public domain |
@@ -57,6 +66,7 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 | Commons : Plan du Mont-Saint-Michel levé par P. Jaussaud dit | carte | secondaire | commons-plans | Plan du Mont-Saint-Michel levé par P. Jaussaud dit Labé, 1757 (exemplaire 1) | plans/wc_056_plan-du-mont-saint-michel-leve-par-p-jaussau.jpg | Public domain |
 | Commons : Plan du Mont-Saint-Michel levé par P. Jaussaud dit | carte | secondaire | commons-plans | Plan du Mont-Saint-Michel levé par P. Jaussaud dit Labé, 1757 (exemplaire 2) | plans/wc_057_plan-du-mont-saint-michel-leve-par-p-jaussau.jpg | Public domain |
 | Corroyer fig. 14 | plan | secondaire | corroyer-1877 | Corroyer 1877, fig. 14 : Plan général (carte) du Mont Saint-Michel, coloré par époques | plans/corroyer1877_fig14_plan-general-carte-du-mont-saint-michel-colore-p.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Gout t.2 Plan général du Mont-Saint-Mic | carte | secondaire | gout-1910 | Plan général du Mont-Saint-Michel par époques (Gout, planche XXXVI ; tour Basse = n°45) | plans/gout1910_v02_p396-397_plan-general-du-mont-saint-michel-par-epoques-.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
 <!-- PLANS-END -->
 
 ## Fichiers

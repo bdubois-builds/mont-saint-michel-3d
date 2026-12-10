@@ -55,10 +55,13 @@ Source : LiDAR HD IGN, dalle 0367-6847 (mission 25LHDEE, 4 mars 2026, Licence Ou
 <!-- PLANS-BEGIN -->
 ## Plans, coupes, élévations et autres sources (sources complémentaires)
 
-15 document(s), dont 0 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
+21 document(s), dont 3 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
 
 | Réf. | Type | Rôle | Source | Titre | Fichier | Licence |
 |---|---|---|---|---|---|---|
+| Gout t.2 fig. 460 | photo | primaire | gout-1910 | Découverte en 1908 des pignons du dortoir des moines et du passage couvert | plans/gout1910_v02_p375_decouverte-en-1908-des-pignons-du-dortoir-des-.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
+| Gout t.2 fig. 461 | photo | primaire | gout-1910 | Pignons du dortoir des moines et du passage couvert (fouilles) | plans/gout1910_v02_p376_pignons-du-dortoir-des-moines-et-du-passage-co.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
+| Gout t.2 fig. 265 | photo | primaire | gout-1910 | Pignon occidental du dortoir des moines, restauré en 1909 | plans/gout1910_v02_p72_pignon-occidental-du-dortoir-des-moines-restau.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
 | Commons : Mont Saint-Michel - Abbaye - Merveille F | photo | secondaire | commons-nouveaux | Mont Saint-Michel - Abbaye - Merveille Façade (01).jpg | plans/wcn_117_mont-saint-michel-abbaye-merveille-fa-ade.jpg | CC BY 4.0 |
 | Commons : Mont Saint-Michel - Abbaye - Merveille F | photo | secondaire | commons-nouveaux | Mont Saint-Michel - Abbaye - Merveille Façade (02).jpg | plans/wcn_118_mont-saint-michel-abbaye-merveille-fa-ade.jpg | CC BY 4.0 |
 | Commons : Mont Saint-Michel - Abbaye - Merveille F | photo | secondaire | commons-nouveaux | Mont Saint-Michel - Abbaye - Merveille Façade (03).jpg | plans/wcn_119_mont-saint-michel-abbaye-merveille-fa-ade.jpg | CC BY 4.0 |
@@ -74,6 +77,9 @@ Source : LiDAR HD IGN, dalle 0367-6847 (mission 25LHDEE, 4 mars 2026, Licence Ou
 | Commons : Corroyer, projet de restauration : façade nord (Me | élévation | secondaire | commons-plans | Corroyer, projet de restauration : façade nord (Merveille) et entrée de l'abbaye, 1874 | plans/wc_058_corroyer-projet-de-restauration-fa-ade-nord.jpg | Public domain |
 | Corroyer fig. 53 | élévation | secondaire | corroyer-1877 | Corroyer 1877, fig. 53 : Vue générale de la face nord, état actuel | plans/corroyer1877_fig53_vue-generale-de-la-face-nord-etat-actuel.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
 | Corroyer fig. 73 | élévation | secondaire | corroyer-1877 | Corroyer 1877, fig. 73 : Face nord de la Merveille (restauration) | plans/corroyer1877_fig73_face-nord-de-la-merveille-restauration.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Gout t.1 pl. XI | photo | secondaire | gout-1910 | Planche XI : le Mont-Saint-Michel au nord-est, en 1875 | plans/gout1910_v01_p326-327_planche-xi-le-mont-saint-michel-au-nord-est-en.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
+| Gout t.1 pl. XII | photo | secondaire | gout-1910 | Planche XII : le Mont-Saint-Michel au nord-ouest, en 1875 | plans/gout1910_v01_p344-345_planche-xii-le-mont-saint-michel-au-nord-ouest.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
+| Gout t.1 pl. I | photo | secondaire | gout-1910 | Planche I : vue générale du Mont-Saint-Michel au nord (Gout, 1910) | plans/gout1910_v01_p48-49_planche-i-vue-generale-du-mont-saint-michel-au.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
 <!-- PLANS-END -->
 
 ## Fichiers

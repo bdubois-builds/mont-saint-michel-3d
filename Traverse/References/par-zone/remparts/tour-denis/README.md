@@ -34,7 +34,7 @@ Aucun problème signalé pour cette partie ; vérifier quand même à l'œil.
 <!-- PLANS-BEGIN -->
 ## Plans, coupes, élévations et autres sources (sources complémentaires)
 
-15 document(s), dont 2 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
+16 document(s), dont 2 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
 
 | Réf. | Type | Rôle | Source | Titre | Fichier | Licence |
 |---|---|---|---|---|---|---|
@@ -53,7 +53,14 @@ Aucun problème signalé pour cette partie ; vérifier quand même à l'œil.
 | Corroyer fig. 101 | vue | secondaire | corroyer-1877 | Corroyer 1877, fig. 101 : Vue du Mont Saint-Michel d'après la gravure de J. Peeters, Mérian, 1657 | plans/corroyer1877_fig101_vue-du-mont-saint-michel-d-apres-la-gravure-de-j.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
 | Corroyer fig. 102 | vue | secondaire | corroyer-1877 | Corroyer 1877, fig. 102 : Vue du Mont Saint-Michel d'après la gravure de N. de Fer, 1705 | plans/corroyer1877_fig102_vue-du-mont-saint-michel-d-apres-la-gravure-de-n.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
 | Corroyer fig. 89 | vue | secondaire | corroyer-1877 | Corroyer 1877, fig. 89 : Vue du Mont Saint-Michel au début du XVe siècle (BnF, Ms. latin) | plans/corroyer1877_fig89_vue-du-mont-saint-michel-au-debut-du-xve-siecle-.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Gout t.2 Plan général du Mont-Saint-Mic | carte | secondaire | gout-1910 | Plan général du Mont-Saint-Michel par époques (Gout, planche XXXVI ; tour Basse = n°45) | plans/gout1910_v02_p396-397_plan-general-du-mont-saint-michel-par-epoques-.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
 <!-- PLANS-END -->
+
+<!-- NOTE-GOUT-BEGIN -->
+## Note d'identification (Gout, 1910, tome 2, p. 562-563)
+
+Gout écrit « Tour DENIS (tour Basse) » : la tour Basse actuelle (n° 45 du plan, planche XXXVI) date du XVIIe siècle ; une tour Denis plus ancienne s'y trouvait probablement et ses murs remaniés seraient entrés dans la tour Basse, mais il précise que c'est une hypothèse : la tour Denis pourrait être la tour rasée dont des fragments de fondations émergeaient de la grève entre la tour Béatrix (Liberté) et la tour Neuve (Arcade). Correspondance proposée : Basse = Denis, Liberté = Béatrix, Arcade = Neuve. À vérifier avant de modéliser (voir aussi les vues anciennes de plans/ : plan-relief, Mérian 1657, de Fer 1705, Labé 1757).
+<!-- NOTE-GOUT-END -->
 
 ## Fichiers
 

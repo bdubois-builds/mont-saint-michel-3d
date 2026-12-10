@@ -42,11 +42,13 @@ Source : LiDAR HD IGN, dalle 0367-6847 (mission 25LHDEE, 4 mars 2026, Licence Ou
 <!-- PLANS-BEGIN -->
 ## Plans, coupes, élévations et autres sources (sources complémentaires)
 
-1 document(s), dont 1 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
+3 document(s), dont 3 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
 
 | Réf. | Type | Rôle | Source | Titre | Fichier | Licence |
 |---|---|---|---|---|---|---|
 | Commons : Tour de la Liberté (Le Mont-Saint-Michel | photo | primaire | commons-nouveaux | Tour de la Liberté (Le Mont-Saint-Michel, Manche, France).jpg | plans/wcn_000_tour-de-la-libert-le-mont-saint-michel-man.jpg | CC BY-SA 3.0 |
+| Gout t.2 fig. 372 | photo | primaire | gout-1910 | La Tour de la Liberté (autrefois tour Béatrix) | plans/gout1910_v02_p232_la-tour-de-la-liberte-autrefois-tour-beatrix.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
+| Gout t.2 fig. 373 | photo | primaire | gout-1910 | Tour de la Liberté (Béatrix), vue intérieure | plans/gout1910_v02_p233_tour-de-la-liberte-beatrix-vue-interieure.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
 <!-- PLANS-END -->
 
 ## Fichiers

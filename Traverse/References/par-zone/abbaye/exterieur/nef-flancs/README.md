@@ -59,10 +59,11 @@ Source : LiDAR HD IGN, dalle 0367-6847 (mission 25LHDEE, 4 mars 2026, Licence Ou
 <!-- PLANS-BEGIN -->
 ## Plans, coupes, élévations et autres sources (sources complémentaires)
 
-9 document(s), dont 0 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
+13 document(s), dont 1 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
 
 | Réf. | Type | Rôle | Source | Titre | Fichier | Licence |
 |---|---|---|---|---|---|---|
+| Gout t.2 fig. 401 | photo | primaire | gout-1910 | Les contreforts et l'escalier de dentelle | plans/gout1910_v02_p272_les-contreforts-et-l-escalier-de-dentelle.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
 | Commons : Album Corroyer / Delmaet et Durandelle : photograp | photo | secondaire | commons-plans | Album Corroyer / Delmaet et Durandelle : photographie 1876, chevet et pinacles du chœur | plans/wc_042_album-corroyer-delmaet-et-durandelle-photogr.jpg | Public domain |
 | Commons : Album Corroyer / Delmaet et Durandelle : photograp | photo | secondaire | commons-plans | Album Corroyer / Delmaet et Durandelle : photographie 1876, arcs-boutants | plans/wc_043_album-corroyer-delmaet-et-durandelle-photogr.jpg | Public domain |
 | Corroyer fig. 20 | plan | secondaire | corroyer-1877 | Corroyer 1877, fig. 20 : Plan de l'Église et des bâtiments abbatiaux en 1135 | plans/corroyer1877_fig20_plan-de-l-eglise-et-des-batiments-abbatiaux-en-1.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
@@ -72,6 +73,9 @@ Source : LiDAR HD IGN, dalle 0367-6847 (mission 25LHDEE, 4 mars 2026, Licence Ou
 | Corroyer fig. 24 | coupe | secondaire | corroyer-1877 | Corroyer 1877, fig. 24 : Nef, coupe longitudinale sur C-D, état actuel (légende déduite de la table des gravures) | plans/corroyer1877_fig24_nef-coupe-longitudinale-sur-c-d-etat-actuel-lege.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
 | Corroyer fig. 25 | plan | secondaire | corroyer-1877 | Corroyer 1877, fig. 25 : Nef, plan du triforium | plans/corroyer1877_fig25_nef-plan-du-triforium.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
 | Corroyer fig. 26 | coupe | secondaire | corroyer-1877 | Corroyer 1877, fig. 26 : Nef, charpente apparente (restauration) | plans/corroyer1877_fig26_nef-charpente-apparente-restauration.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Gout t.2 fig. 460 | photo | secondaire | gout-1910 | Découverte en 1908 des pignons du dortoir des moines et du passage couvert | plans/gout1910_v02_p375_decouverte-en-1908-des-pignons-du-dortoir-des-.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
+| Gout t.2 fig. 461 | photo | secondaire | gout-1910 | Pignons du dortoir des moines et du passage couvert (fouilles) | plans/gout1910_v02_p376_pignons-du-dortoir-des-moines-et-du-passage-co.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
+| Gout t.2 fig. 265 | photo | secondaire | gout-1910 | Pignon occidental du dortoir des moines, restauré en 1909 | plans/gout1910_v02_p72_pignon-occidental-du-dortoir-des-moines-restau.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
 <!-- PLANS-END -->
 
 ## Fichiers

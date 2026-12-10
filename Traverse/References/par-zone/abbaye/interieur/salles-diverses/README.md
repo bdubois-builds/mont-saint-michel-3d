@@ -65,7 +65,7 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 <!-- PLANS-BEGIN -->
 ## Plans, coupes, élévations et autres sources (sources complémentaires)
 
-10 document(s), dont 3 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
+17 document(s), dont 3 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
 
 | Réf. | Type | Rôle | Source | Titre | Fichier | Licence |
 |---|---|---|---|---|---|---|
@@ -79,6 +79,13 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 | Corroyer fig. 33 | plan | secondaire | corroyer-1877 | Corroyer 1877, fig. 33 : Constructions de Robert de Torigni, plan des soubassements | plans/corroyer1877_fig33_constructions-de-robert-de-torigni-plan-des-soub.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
 | Corroyer fig. 35 | plan | secondaire | corroyer-1877 | Corroyer 1877, fig. 35 : Constructions de Robert de Torigni, plan au niveau du Promenoir | plans/corroyer1877_fig35_constructions-de-robert-de-torigni-plan-au-nivea.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
 | Corroyer fig. 59 | coupe | secondaire | corroyer-1877 | Corroyer 1877, fig. 59 : Merveille, bâtiments de l'Ouest, coupe transversale du nord au sud (état actuel) | plans/corroyer1877_fig59_merveille-batiments-de-l-ouest-coupe-transversal.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Gout t.2 Plan de l'abbaye au XIIIe sièc | plan | secondaire | gout-1910 | Plan de l'abbaye au XIIIe siècle, niveau de l'Aquilon (Gout, planche XXII) | plans/gout1910_v02_p174-175_plan-de-l-abbaye-au-xiiie-siecle-niveau-de-l-a.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
+| Gout t.2 Plan de l'abbaye au XIIIe sièc | plan | secondaire | gout-1910 | Plan de l'abbaye au XIIIe siècle, niveau du Promenoir (Gout, planche XXIII) | plans/gout1910_v02_p178-179_plan-de-l-abbaye-au-xiiie-siecle-niveau-du-pro.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
+| Gout t.2 Plan de l'abbaye au XVe siècle | plan | secondaire | gout-1910 | Plan de l'abbaye au XVe siècle, niveau de l'Aquilon (Gout, planche XXVI) | plans/gout1910_v02_p252-253_plan-de-l-abbaye-au-xve-siecle-niveau-de-l-aqu.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
+| Gout t.2 Plan de l'abbaye au XVe siècle | plan | secondaire | gout-1910 | Plan de l'abbaye au XVe siècle, niveau du Promenoir (Gout, planche XXVII) | plans/gout1910_v02_p256-257_plan-de-l-abbaye-au-xve-siecle-niveau-du-prome.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
+| Gout t.2 Plan de l'abbaye dressé en 177 | plan | secondaire | gout-1910 | Plan de l'abbaye dressé en 1775 (reproduit par Gout) | plans/gout1910_v02_p308-309_plan-de-l-abbaye-dresse-en-1775-reproduit-par-.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
+| Gout t.2 Plan de l'abbaye après restaur | plan | secondaire | gout-1910 | Plan de l'abbaye après restauration, niveau de l'Aquilon (Gout, planche XXXIV) | plans/gout1910_v02_p388-389_plan-de-l-abbaye-apres-restauration-niveau-de-.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
+| Gout t.2 Plan de l'abbaye après restaur | plan | secondaire | gout-1910 | Plan de l'abbaye après restauration, niveau du Promenoir (Gout, planche XXXV) | plans/gout1910_v02_p392-393_plan-de-l-abbaye-apres-restauration-niveau-du-.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
 <!-- PLANS-END -->
 
 ## Fichiers

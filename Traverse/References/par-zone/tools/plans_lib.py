@@ -27,6 +27,10 @@ def apply():
             dst=d+'/'+fname(it)
             if os.path.exists(dst): os.remove(dst)
             os.link(STORE+'/'+it['file'],dst)
+            for ex in it.get('extra',[]):
+                d2=d+'/'+os.path.basename(ex)
+                if os.path.exists(d2): os.remove(d2)
+                os.link(STORE+'/'+ex,d2)
     def rows_for(part,lst):
         out=[]
         for it,role in lst:

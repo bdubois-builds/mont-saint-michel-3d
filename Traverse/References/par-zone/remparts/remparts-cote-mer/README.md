@@ -39,7 +39,7 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 <!-- PLANS-BEGIN -->
 ## Plans, coupes, élévations et autres sources (sources complémentaires)
 
-24 document(s), dont 5 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
+31 document(s), dont 5 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
 
 | Réf. | Type | Rôle | Source | Titre | Fichier | Licence |
 |---|---|---|---|---|---|---|
@@ -67,6 +67,13 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 | Corroyer fig. 87 | élévation | secondaire | corroyer-1877 | Corroyer 1877, fig. 87 : Vue générale de la face est (restauration) | plans/corroyer1877_fig87_vue-generale-de-la-face-est-restauration.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
 | Corroyer fig. 89 | vue | secondaire | corroyer-1877 | Corroyer 1877, fig. 89 : Vue du Mont Saint-Michel au début du XVe siècle (BnF, Ms. latin) | plans/corroyer1877_fig89_vue-du-mont-saint-michel-au-debut-du-xve-siecle-.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
 | Corroyer fig. 91 | coupe | secondaire | corroyer-1877 | Corroyer 1877, fig. 91 : Remparts du XVe siècle, coupe des murailles, flanc nord de la Tour Boucle | plans/corroyer1877_fig91_remparts-du-xve-siecle-coupe-des-murailles-flanc.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Gout t.1 pl. IX | photo | secondaire | gout-1910 | Planche IX : le Mont-Saint-Michel au sud, en 1875 | plans/gout1910_v01_p296-297_planche-ix-le-mont-saint-michel-au-sud-en-1875.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
+| Gout t.1 pl. X | photo | secondaire | gout-1910 | Planche X : le Mont-Saint-Michel au sud-est, en 1875 | plans/gout1910_v01_p316-317_planche-x-le-mont-saint-michel-au-sud-est-en-1.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
+| Gout t.2 pl. XXV | photo | secondaire | gout-1910 | Planche XXV : vue des murailles sur les escarpements de l'Ouest | plans/gout1910_v02_p209_planche-xxv-vue-des-murailles-sur-les-escarpem.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
+| Gout t.2 fig. 439 | photo | secondaire | gout-1910 | Vue des remparts | plans/gout1910_v02_p335_vue-des-remparts.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
+| Gout t.2 Plan général du Mont-Saint-Mic | carte | secondaire | gout-1910 | Plan général du Mont-Saint-Michel par époques (Gout, planche XXXVI ; tour Basse = n°45) | plans/gout1910_v02_p396-397_plan-general-du-mont-saint-michel-par-epoques-.jpg | Domaine public (publié en 1910, auteur mort en 1923) |
+| IGN bdortho_20cm | orthophoto | secondaire | ign-ortho | BD ORTHO 20 cm (IGN) : le Mont et ses abords, 900 m x 900 m | plans/ign_bdortho_20cm_lambert93.jpg | Licence Ouverte 2.0 (Etalab) |
+| IGN hr_10cm | orthophoto | secondaire | ign-ortho | Ortho HR (IGN) : le rocher et l'abbaye, 400 m x 400 m | plans/ign_hr_10cm_lambert93.jpg | Licence Ouverte 2.0 (Etalab) |
 <!-- PLANS-END -->
 
 ## Fichiers
