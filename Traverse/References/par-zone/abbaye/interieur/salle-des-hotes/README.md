@@ -55,10 +55,12 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 <!-- PLANS-BEGIN -->
 ## Plans, coupes, élévations et autres sources (sources complémentaires)
 
-1 document(s), dont 0 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
+3 document(s), dont 1 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
 
 | Réf. | Type | Rôle | Source | Titre | Fichier | Licence |
 |---|---|---|---|---|---|---|
+| Commons : Album Corroyer / Delmaet et Durandelle : dessin d' | vue | primaire | commons-plans | Album Corroyer / Delmaet et Durandelle : dessin d'une salle voûtée (Merveille) 1 | plans/wc_045_album-corroyer-delmaet-et-durandelle-dessin.jpg | Public domain |
+| Commons : Album Corroyer / Delmaet et Durandelle : dessin d' | vue | secondaire | commons-plans | Album Corroyer / Delmaet et Durandelle : dessin d'une salle voûtée (Merveille) 2 | plans/wc_046_album-corroyer-delmaet-et-durandelle-dessin.jpg | Public domain |
 | Corroyer fig. 58 | coupe | secondaire | corroyer-1877 | Corroyer 1877, fig. 58 : Merveille, bâtiments de l'Est, coupe transversale du sud au nord | plans/corroyer1877_fig58_merveille-batiments-de-l-est-coupe-transversale-.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
 <!-- PLANS-END -->
 

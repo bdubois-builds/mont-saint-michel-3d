@@ -34,10 +34,20 @@ Aucun problème signalé pour cette partie ; vérifier quand même à l'œil.
 <!-- PLANS-BEGIN -->
 ## Plans, coupes, élévations et autres sources (sources complémentaires)
 
-3 document(s), dont 0 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
+13 document(s), dont 0 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
 
 | Réf. | Type | Rôle | Source | Titre | Fichier | Licence |
 |---|---|---|---|---|---|---|
+| Commons : Plan-relief (musée des Plans-Reliefs), vue d'ensem | photo-maquette | secondaire | commons-plans | Plan-relief (musée des Plans-Reliefs), vue d'ensemble | plans/wc_000_plan-relief-musee-des-plans-reliefs-vue-d-en.jpg | CC BY-SA 3.0 |
+| Commons : Plan-relief (musée des Plans-Reliefs), vue d'ensem | photo-maquette | secondaire | commons-plans | Plan-relief (musée des Plans-Reliefs), vue d'ensemble | plans/wc_001_plan-relief-musee-des-plans-reliefs-vue-d-en.jpg | CC BY-SA 3.0 |
+| Commons : Plan-relief du Mont-Saint-Michel, vue d'ensemble | photo-maquette | secondaire | commons-plans | Plan-relief du Mont-Saint-Michel, vue d'ensemble | plans/wc_004_plan-relief-du-mont-saint-michel-vue-d-ensem.jpg | CC BY-SA 2.0 |
+| Commons : Plan-relief du Mont-Saint-Michel (Flickr 2015) | photo-maquette | secondaire | commons-plans | Plan-relief du Mont-Saint-Michel (Flickr 2015) | plans/wc_012_plan-relief-du-mont-saint-michel-flickr-2015.jpg | CC BY 2.0 |
+| Commons : Plan-relief du Mont-Saint-Michel (Flickr 2015, 2) | photo-maquette | secondaire | commons-plans | Plan-relief du Mont-Saint-Michel (Flickr 2015, 2) | plans/wc_013_plan-relief-du-mont-saint-michel-flickr-2015.jpg | CC BY 2.0 |
+| Commons : Plan du Mont Saint-Michel (Nicolas de Fer, début X | carte | secondaire | commons-plans | Plan du Mont Saint-Michel (Nicolas de Fer, début XVIIe) | plans/wc_014_plan-du-mont-saint-michel-nicolas-de-fer-deb.jpg | Public domain |
+| Commons : Isle, rocher, ville, château et abbaye du Mont Sai | vue | secondaire | commons-plans | Isle, rocher, ville, château et abbaye du Mont Saint-Michel (N. de Fer, 1705, gravure aquarellée) | plans/wc_017_isle-rocher-ville-ch-teau-et-abbaye-du-mont.jpg | Public domain |
+| Commons : Abbaye du Mont-Saint-Michel dans le Monasticon Gal | vue | secondaire | commons-plans | Abbaye du Mont-Saint-Michel dans le Monasticon Gallicanum (XVIIe siècle) | plans/wc_018_abbaye-du-mont-saint-michel-dans-le-monastic.jpg | Public domain |
+| Commons : Plan du Mont-Saint-Michel levé par P. Jaussaud dit | carte | secondaire | commons-plans | Plan du Mont-Saint-Michel levé par P. Jaussaud dit Labé, 1757 (exemplaire 1) | plans/wc_056_plan-du-mont-saint-michel-leve-par-p-jaussau.jpg | Public domain |
+| Commons : Plan du Mont-Saint-Michel levé par P. Jaussaud dit | carte | secondaire | commons-plans | Plan du Mont-Saint-Michel levé par P. Jaussaud dit Labé, 1757 (exemplaire 2) | plans/wc_057_plan-du-mont-saint-michel-leve-par-p-jaussau.jpg | Public domain |
 | Corroyer fig. 101 | vue | secondaire | corroyer-1877 | Corroyer 1877, fig. 101 : Vue du Mont Saint-Michel d'après la gravure de J. Peeters, Mérian, 1657 | plans/corroyer1877_fig101_vue-du-mont-saint-michel-d-apres-la-gravure-de-j.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
 | Corroyer fig. 102 | vue | secondaire | corroyer-1877 | Corroyer 1877, fig. 102 : Vue du Mont Saint-Michel d'après la gravure de N. de Fer, 1705 | plans/corroyer1877_fig102_vue-du-mont-saint-michel-d-apres-la-gravure-de-n.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
 | Corroyer fig. 89 | vue | secondaire | corroyer-1877 | Corroyer 1877, fig. 89 : Vue du Mont Saint-Michel au début du XVe siècle (BnF, Ms. latin) | plans/corroyer1877_fig89_vue-du-mont-saint-michel-au-debut-du-xve-siecle-.jpg | Domaine public (publié en 1877, auteur mort en 1904) |

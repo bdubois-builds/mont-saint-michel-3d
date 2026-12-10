@@ -48,11 +48,30 @@ Source : LiDAR HD IGN, dalle 0367-6847 (mission 25LHDEE, 4 mars 2026, Licence Ou
 <!-- PLANS-BEGIN -->
 ## Plans, coupes, élévations et autres sources (sources complémentaires)
 
-1 document(s), dont 1 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
+20 document(s), dont 18 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
 
 | Réf. | Type | Rôle | Source | Titre | Fichier | Licence |
 |---|---|---|---|---|---|---|
+| Commons : Plan-relief (musée des Plans-Reliefs), vue d'ensem | photo-maquette | primaire | commons-plans | Plan-relief (musée des Plans-Reliefs), vue d'ensemble | plans/wc_000_plan-relief-musee-des-plans-reliefs-vue-d-en.jpg | CC BY-SA 3.0 |
+| Commons : Plan-relief (musée des Plans-Reliefs), vue d'ensem | photo-maquette | primaire | commons-plans | Plan-relief (musée des Plans-Reliefs), vue d'ensemble | plans/wc_001_plan-relief-musee-des-plans-reliefs-vue-d-en.jpg | CC BY-SA 3.0 |
+| Commons : Plan-relief du Mont-Saint-Michel, galerie des maqu | photo-maquette | primaire | commons-plans | Plan-relief du Mont-Saint-Michel, galerie des maquettes | plans/wc_002_plan-relief-du-mont-saint-michel-galerie-des.jpg | CC BY-SA 4.0 |
+| Commons : Plan-relief du Mont-Saint-Michel, galerie des maqu | photo-maquette | primaire | commons-plans | Plan-relief du Mont-Saint-Michel, galerie des maquettes (2) | plans/wc_003_plan-relief-du-mont-saint-michel-galerie-des.jpg | CC BY-SA 4.0 |
+| Commons : Plan-relief du Mont-Saint-Michel, vue d'ensemble | photo-maquette | primaire | commons-plans | Plan-relief du Mont-Saint-Michel, vue d'ensemble | plans/wc_004_plan-relief-du-mont-saint-michel-vue-d-ensem.jpg | CC BY-SA 2.0 |
+| Commons : Plan-relief du Mont-Saint-Michel (avant 1691), vue | photo-maquette | primaire | commons-plans | Plan-relief du Mont-Saint-Michel (avant 1691), vue 01 | plans/wc_005_plan-relief-du-mont-saint-michel-avant-1691.jpg | CC BY-SA 4.0 |
+| Commons : Plan-relief du Mont-Saint-Michel (avant 1691), vue | photo-maquette | primaire | commons-plans | Plan-relief du Mont-Saint-Michel (avant 1691), vue 02 | plans/wc_006_plan-relief-du-mont-saint-michel-avant-1691.jpg | CC BY-SA 4.0 |
+| Commons : Plan-relief du Mont-Saint-Michel (avant 1691), vue | photo-maquette | primaire | commons-plans | Plan-relief du Mont-Saint-Michel (avant 1691), vue 03 | plans/wc_007_plan-relief-du-mont-saint-michel-avant-1691.jpg | CC BY-SA 4.0 |
+| Commons : Plan-relief du Mont-Saint-Michel (avant 1691), vue | photo-maquette | primaire | commons-plans | Plan-relief du Mont-Saint-Michel (avant 1691), vue 07 | plans/wc_011_plan-relief-du-mont-saint-michel-avant-1691.jpg | CC BY-SA 4.0 |
+| Commons : Plan-relief du Mont-Saint-Michel (Flickr 2015) | photo-maquette | primaire | commons-plans | Plan-relief du Mont-Saint-Michel (Flickr 2015) | plans/wc_012_plan-relief-du-mont-saint-michel-flickr-2015.jpg | CC BY 2.0 |
+| Commons : Plan-relief du Mont-Saint-Michel (Flickr 2015, 2) | photo-maquette | primaire | commons-plans | Plan-relief du Mont-Saint-Michel (Flickr 2015, 2) | plans/wc_013_plan-relief-du-mont-saint-michel-flickr-2015.jpg | CC BY 2.0 |
+| Commons : Plan général du Mont Saint-Michel, 1874 (Corroyer, | carte | primaire | commons-plans | Plan général du Mont Saint-Michel, 1874 (Corroyer, Archives départementales de la Manche) | plans/wc_015_plan-general-du-mont-saint-michel-1874-corro.jpg | Public domain |
+| Commons : Le Mont Saint-Michel, ville et château, d'après le | carte | primaire | commons-plans | Le Mont Saint-Michel, ville et château, d'après les plans d'Émile Sagot | plans/wc_020_le-mont-saint-michel-ville-et-ch-teau-d-apre.jpg | Public domain |
+| Commons : Plan du Mont St-Michel gravé par E. Lebel, d'après | carte | primaire | commons-plans | Plan du Mont St-Michel gravé par E. Lebel, d'après les plans levés par Émile Sagot | plans/wc_026_plan-du-mont-st-michel-grave-par-e-lebel-d-a.jpg | Public domain |
+| Commons : Plan du Mont Saint-Michel (Viollet-le-Duc, Diction | carte | primaire | commons-plans | Plan du Mont Saint-Michel (Viollet-le-Duc, Dictionnaire raisonné, 1856) | plans/wc_055_plan-du-mont-saint-michel-viollet-le-duc-dic.jpg | Public domain |
+| Commons : Plan du Mont-Saint-Michel levé par P. Jaussaud dit | carte | primaire | commons-plans | Plan du Mont-Saint-Michel levé par P. Jaussaud dit Labé, 1757 (exemplaire 1) | plans/wc_056_plan-du-mont-saint-michel-leve-par-p-jaussau.jpg | Public domain |
+| Commons : Plan du Mont-Saint-Michel levé par P. Jaussaud dit | carte | primaire | commons-plans | Plan du Mont-Saint-Michel levé par P. Jaussaud dit Labé, 1757 (exemplaire 2) | plans/wc_057_plan-du-mont-saint-michel-leve-par-p-jaussau.jpg | Public domain |
 | Corroyer fig. 14 | plan | primaire | corroyer-1877 | Corroyer 1877, fig. 14 : Plan général (carte) du Mont Saint-Michel, coloré par époques | plans/corroyer1877_fig14_plan-general-carte-du-mont-saint-michel-colore-p.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Commons : Plan-relief du Mont-Saint-Michel (avant 1691), vue | photo-maquette | secondaire | commons-plans | Plan-relief du Mont-Saint-Michel (avant 1691), vue 04 (abbatiale et bourg) | plans/wc_008_plan-relief-du-mont-saint-michel-avant-1691.jpg | CC BY-SA 4.0 |
+| Commons : Plan du Mont Saint-Michel (Nicolas de Fer, début X | carte | secondaire | commons-plans | Plan du Mont Saint-Michel (Nicolas de Fer, début XVIIe) | plans/wc_014_plan-du-mont-saint-michel-nicolas-de-fer-deb.jpg | Public domain |
 <!-- PLANS-END -->
 
 ## Fichiers

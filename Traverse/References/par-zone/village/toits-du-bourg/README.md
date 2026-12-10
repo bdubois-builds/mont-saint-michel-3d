@@ -44,6 +44,17 @@ Souches (135) et arbres (82) ajoutés ; couvert d'arbres plus maigre que sur les
 
 Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'ensemble : `site/vues-aeriennes/lidar/lidar_overview_topdown.png`.
 
+<!-- PLANS-BEGIN -->
+## Plans, coupes, élévations et autres sources (sources complémentaires)
+
+2 document(s), dont 1 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
+
+| Réf. | Type | Rôle | Source | Titre | Fichier | Licence |
+|---|---|---|---|---|---|---|
+| Commons : Plan-relief du Mont-Saint-Michel (avant 1691), dét | photo-maquette | primaire | commons-plans | Plan-relief du Mont-Saint-Michel (avant 1691), détail des toits du bourg | plans/wc_009_plan-relief-du-mont-saint-michel-avant-1691.jpg | CC BY-SA 4.0 |
+| Commons : Plan-relief du Mont-Saint-Michel (avant 1691), dét | photo-maquette | secondaire | commons-plans | Plan-relief du Mont-Saint-Michel (avant 1691), détail du bourg et des ruelles | plans/wc_010_plan-relief-du-mont-saint-michel-avant-1691.jpg | CC BY-SA 4.0 |
+<!-- PLANS-END -->
+
 ## Fichiers
 
 - `contact_sheet.jpg` : 36 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.

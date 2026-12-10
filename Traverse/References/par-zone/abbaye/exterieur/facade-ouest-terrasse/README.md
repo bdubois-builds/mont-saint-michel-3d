@@ -60,10 +60,11 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 <!-- PLANS-BEGIN -->
 ## Plans, coupes, élévations et autres sources (sources complémentaires)
 
-7 document(s), dont 6 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
+8 document(s), dont 7 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
 
 | Réf. | Type | Rôle | Source | Titre | Fichier | Licence |
 |---|---|---|---|---|---|---|
+| Commons : Album Corroyer / Delmaet et Durandelle : photograp | photo | primaire | commons-plans | Album Corroyer / Delmaet et Durandelle : photographie 1876, pont fortifié de la cour de l'Église | plans/wc_041_album-corroyer-delmaet-et-durandelle-photogr.jpg | Public domain |
 | Corroyer fig. 33 | plan | primaire | corroyer-1877 | Corroyer 1877, fig. 33 : Constructions de Robert de Torigni, plan des soubassements | plans/corroyer1877_fig33_constructions-de-robert-de-torigni-plan-des-soub.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
 | Corroyer fig. 36 | coupe | primaire | corroyer-1877 | Corroyer 1877, fig. 36 : Constructions de Robert de Torigni, coupe longitudinale | plans/corroyer1877_fig36_constructions-de-robert-de-torigni-coupe-longitu.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
 | Corroyer fig. 37 | coupe | primaire | corroyer-1877 | Corroyer 1877, fig. 37 : Constructions de Robert de Torigni, coupe transversale | plans/corroyer1877_fig37_constructions-de-robert-de-torigni-coupe-transve.jpg | Domaine public (publié en 1877, auteur mort en 1904) |

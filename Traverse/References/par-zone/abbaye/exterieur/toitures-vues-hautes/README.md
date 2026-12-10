@@ -40,10 +40,15 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 <!-- PLANS-BEGIN -->
 ## Plans, coupes, élévations et autres sources (sources complémentaires)
 
-5 document(s), dont 0 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
+10 document(s), dont 0 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
 
 | Réf. | Type | Rôle | Source | Titre | Fichier | Licence |
 |---|---|---|---|---|---|---|
+| Commons : Album Corroyer / Delmaet et Durandelle : dessin de | vue | secondaire | commons-plans | Album Corroyer / Delmaet et Durandelle : dessin de vue générale 1 | plans/wc_035_album-corroyer-delmaet-et-durandelle-dessin.jpg | Public domain |
+| Commons : Album Corroyer / Delmaet et Durandelle : dessin de | vue | secondaire | commons-plans | Album Corroyer / Delmaet et Durandelle : dessin de vue générale 2 | plans/wc_036_album-corroyer-delmaet-et-durandelle-dessin.jpg | Public domain |
+| Commons : Album Corroyer / Delmaet et Durandelle : dessin de | vue | secondaire | commons-plans | Album Corroyer / Delmaet et Durandelle : dessin de vue générale 3 | plans/wc_037_album-corroyer-delmaet-et-durandelle-dessin.jpg | Public domain |
+| Commons : Album Corroyer / Delmaet et Durandelle : dessin de | vue | secondaire | commons-plans | Album Corroyer / Delmaet et Durandelle : dessin de vue générale 4 | plans/wc_038_album-corroyer-delmaet-et-durandelle-dessin.jpg | Public domain |
+| Commons : Album Corroyer / Delmaet et Durandelle : photograp | photo | secondaire | commons-plans | Album Corroyer / Delmaet et Durandelle : photographie 1876 (abbaye, vue haute) | plans/wc_039_album-corroyer-delmaet-et-durandelle-photogr.jpg | Public domain |
 | Corroyer fig. 18 | coupe | secondaire | corroyer-1877 | Corroyer 1877, fig. 18 : Coupe transversale du Mont Saint-Michel | plans/corroyer1877_fig18_coupe-transversale-du-mont-saint-michel.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
 | Corroyer fig. 19 | coupe | secondaire | corroyer-1877 | Corroyer 1877, fig. 19 : Coupe longitudinale du Mont Saint-Michel | plans/corroyer1877_fig19_coupe-longitudinale-du-mont-saint-michel.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
 | Corroyer fig. 26 | coupe | secondaire | corroyer-1877 | Corroyer 1877, fig. 26 : Nef, charpente apparente (restauration) | plans/corroyer1877_fig26_nef-charpente-apparente-restauration.jpg | Domaine public (publié en 1877, auteur mort en 1904) |

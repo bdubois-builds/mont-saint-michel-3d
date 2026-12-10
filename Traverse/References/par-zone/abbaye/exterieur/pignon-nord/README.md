@@ -55,10 +55,11 @@ Source : LiDAR HD IGN, dalle 0367-6847 (mission 25LHDEE, 4 mars 2026, Licence Ou
 <!-- PLANS-BEGIN -->
 ## Plans, coupes, élévations et autres sources (sources complémentaires)
 
-2 document(s), dont 0 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
+3 document(s), dont 0 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
 
 | Réf. | Type | Rôle | Source | Titre | Fichier | Licence |
 |---|---|---|---|---|---|---|
+| Commons : Corroyer, projet de restauration : façade nord (Me | élévation | secondaire | commons-plans | Corroyer, projet de restauration : façade nord (Merveille) et entrée de l'abbaye, 1874 | plans/wc_058_corroyer-projet-de-restauration-fa-ade-nord.jpg | Public domain |
 | Corroyer fig. 53 | élévation | secondaire | corroyer-1877 | Corroyer 1877, fig. 53 : Vue générale de la face nord, état actuel | plans/corroyer1877_fig53_vue-generale-de-la-face-nord-etat-actuel.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
 | Corroyer fig. 73 | élévation | secondaire | corroyer-1877 | Corroyer 1877, fig. 73 : Face nord de la Merveille (restauration) | plans/corroyer1877_fig73_face-nord-de-la-merveille-restauration.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
 <!-- PLANS-END -->

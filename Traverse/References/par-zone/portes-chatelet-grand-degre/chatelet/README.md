@@ -70,14 +70,16 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 <!-- PLANS-BEGIN -->
 ## Plans, coupes, élévations et autres sources (sources complémentaires)
 
-5 document(s), dont 4 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
+7 document(s), dont 5 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
 
 | Réf. | Type | Rôle | Source | Titre | Fichier | Licence |
 |---|---|---|---|---|---|---|
+| Commons : Album Corroyer / Delmaet et Durandelle : photograp | photo | primaire | commons-plans | Album Corroyer / Delmaet et Durandelle : photographie 1876, Châtelet (tours d'entrée) | plans/wc_040_album-corroyer-delmaet-et-durandelle-photogr.jpg | Public domain |
 | Corroyer fig. 78 | plan | primaire | corroyer-1877 | Corroyer 1877, fig. 78 : Entrée de l'Abbaye : Tour Perrine, Belle-Chaise, Châtelet (plan partiel) | plans/corroyer1877_fig78_entree-de-l-abbaye-tour-perrine-belle-chaise-cha.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
 | Corroyer fig. 79 | plan | primaire | corroyer-1877 | Corroyer 1877, fig. 79 : Entrée de l'Abbaye : Tour Perrine, Belle-Chaise, Châtelet (plan partiel, suite) | plans/corroyer1877_fig79_entree-de-l-abbaye-tour-perrine-belle-chaise-cha.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
 | Corroyer fig. 80 | élévation | primaire | corroyer-1877 | Corroyer 1877, fig. 80 : Tour Perrine, façade sud et coupe | plans/corroyer1877_fig80_tour-perrine-facade-sud-et-coupe.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
 | Corroyer fig. 82 | plan | primaire | corroyer-1877 | Corroyer 1877, fig. 82 : Défenses extérieures de l'entrée de l'Abbaye | plans/corroyer1877_fig82_defenses-exterieures-de-l-entree-de-l-abbaye.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Commons : Corroyer, projet de restauration : façade nord (Me | élévation | secondaire | commons-plans | Corroyer, projet de restauration : façade nord (Merveille) et entrée de l'abbaye, 1874 | plans/wc_058_corroyer-projet-de-restauration-fa-ade-nord.jpg | Public domain |
 | Corroyer fig. 72 | élévation | secondaire | corroyer-1877 | Corroyer 1877, fig. 72 : Façades est de la Merveille et des bâtiments formant l'entrée de l'Abbaye (restauration) | plans/corroyer1877_fig72_facades-est-de-la-merveille-et-des-batiments-for.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
 <!-- PLANS-END -->
 

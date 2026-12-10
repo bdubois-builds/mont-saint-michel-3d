@@ -79,11 +79,13 @@ Source : LiDAR HD IGN, dalle 0367-6847 (mission 25LHDEE, 4 mars 2026, Licence Ou
 <!-- PLANS-BEGIN -->
 ## Plans, coupes, élévations et autres sources (sources complémentaires)
 
-1 document(s), dont 1 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
+3 document(s), dont 2 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
 
 | Réf. | Type | Rôle | Source | Titre | Fichier | Licence |
 |---|---|---|---|---|---|---|
+| Commons : Plan-relief du Mont-Saint-Michel (avant 1691), dét | photo-maquette | primaire | commons-plans | Plan-relief du Mont-Saint-Michel (avant 1691), détail du bourg et des ruelles | plans/wc_010_plan-relief-du-mont-saint-michel-avant-1691.jpg | CC BY-SA 4.0 |
 | Corroyer fig. 106 | vue | primaire | corroyer-1877 | Corroyer 1877, fig. 106 : Rue de la Ville (gravure) | plans/corroyer1877_fig106_rue-de-la-ville-gravure.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Commons : Plan-relief du Mont-Saint-Michel (avant 1691), dét | photo-maquette | secondaire | commons-plans | Plan-relief du Mont-Saint-Michel (avant 1691), détail des toits du bourg | plans/wc_009_plan-relief-du-mont-saint-michel-avant-1691.jpg | CC BY-SA 4.0 |
 <!-- PLANS-END -->
 
 ## Fichiers

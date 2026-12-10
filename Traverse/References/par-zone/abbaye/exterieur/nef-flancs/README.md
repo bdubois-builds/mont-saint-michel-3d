@@ -59,10 +59,12 @@ Source : LiDAR HD IGN, dalle 0367-6847 (mission 25LHDEE, 4 mars 2026, Licence Ou
 <!-- PLANS-BEGIN -->
 ## Plans, coupes, élévations et autres sources (sources complémentaires)
 
-7 document(s), dont 0 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
+9 document(s), dont 0 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
 
 | Réf. | Type | Rôle | Source | Titre | Fichier | Licence |
 |---|---|---|---|---|---|---|
+| Commons : Album Corroyer / Delmaet et Durandelle : photograp | photo | secondaire | commons-plans | Album Corroyer / Delmaet et Durandelle : photographie 1876, chevet et pinacles du chœur | plans/wc_042_album-corroyer-delmaet-et-durandelle-photogr.jpg | Public domain |
+| Commons : Album Corroyer / Delmaet et Durandelle : photograp | photo | secondaire | commons-plans | Album Corroyer / Delmaet et Durandelle : photographie 1876, arcs-boutants | plans/wc_043_album-corroyer-delmaet-et-durandelle-photogr.jpg | Public domain |
 | Corroyer fig. 20 | plan | secondaire | corroyer-1877 | Corroyer 1877, fig. 20 : Plan de l'Église et des bâtiments abbatiaux en 1135 | plans/corroyer1877_fig20_plan-de-l-eglise-et-des-batiments-abbatiaux-en-1.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
 | Corroyer fig. 21 | plan | secondaire | corroyer-1877 | Corroyer 1877, fig. 21 : Plan de l'Église, nef actuelle, découvertes de 1875 | plans/corroyer1877_fig21_plan-de-l-eglise-nef-actuelle-decouvertes-de-187.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
 | Corroyer fig. 22 | plan | secondaire | corroyer-1877 | Corroyer 1877, fig. 22 : Plan d'une travée de la nef romane | plans/corroyer1877_fig22_plan-d-une-travee-de-la-nef-romane.jpg | Domaine public (publié en 1877, auteur mort en 1904) |

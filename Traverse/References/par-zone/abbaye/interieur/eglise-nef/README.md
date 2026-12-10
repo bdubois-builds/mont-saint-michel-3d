@@ -83,7 +83,7 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 <!-- PLANS-BEGIN -->
 ## Plans, coupes, élévations et autres sources (sources complémentaires)
 
-8 document(s), dont 8 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
+10 document(s), dont 8 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
 
 | Réf. | Type | Rôle | Source | Titre | Fichier | Licence |
 |---|---|---|---|---|---|---|
@@ -95,6 +95,8 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 | Corroyer fig. 24 | coupe | primaire | corroyer-1877 | Corroyer 1877, fig. 24 : Nef, coupe longitudinale sur C-D, état actuel (légende déduite de la table des gravures) | plans/corroyer1877_fig24_nef-coupe-longitudinale-sur-c-d-etat-actuel-lege.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
 | Corroyer fig. 25 | plan | primaire | corroyer-1877 | Corroyer 1877, fig. 25 : Nef, plan du triforium | plans/corroyer1877_fig25_nef-plan-du-triforium.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
 | Corroyer fig. 26 | coupe | primaire | corroyer-1877 | Corroyer 1877, fig. 26 : Nef, charpente apparente (restauration) | plans/corroyer1877_fig26_nef-charpente-apparente-restauration.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Commons : Plan du 1er étage de l'abbaye (Gautier et Sauvestr | plan | secondaire | commons-plans | Plan du 1er étage de l'abbaye (Gautier et Sauvestre, années 1870) | plans/wc_019_plan-du-1er-etage-de-l-abbaye-gautier-et-sau.jpg | Public domain |
+| Commons : Plan général des étages supérieurs (15 novembre 18 | plan | secondaire | commons-plans | Plan général des étages supérieurs (15 novembre 1833, Desquesmes) | plans/wc_054_plan-general-des-etages-superieurs-15-novemb.jpg | Public domain |
 <!-- PLANS-END -->
 
 ## Fichiers

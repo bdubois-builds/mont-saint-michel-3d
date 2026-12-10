@@ -65,11 +65,15 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 <!-- PLANS-BEGIN -->
 ## Plans, coupes, élévations et autres sources (sources complémentaires)
 
-6 document(s), dont 1 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
+10 document(s), dont 3 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
 
 | Réf. | Type | Rôle | Source | Titre | Fichier | Licence |
 |---|---|---|---|---|---|---|
+| Commons : Album Corroyer / Delmaet et Durandelle : photograp | photo | primaire | commons-plans | Album Corroyer / Delmaet et Durandelle : photographie 1876, galerie / charpente vue d'en haut | plans/wc_044_album-corroyer-delmaet-et-durandelle-photogr.jpg | Public domain |
+| Commons : Plan général des étages supérieurs (15 novembre 18 | plan | primaire | commons-plans | Plan général des étages supérieurs (15 novembre 1833, Desquesmes) | plans/wc_054_plan-general-des-etages-superieurs-15-novemb.jpg | Public domain |
 | Corroyer fig. 34 | plan | primaire | corroyer-1877 | Corroyer 1877, fig. 34 : Constructions de Robert de Torigni, plan au niveau de la galerie de l'Aquilon | plans/corroyer1877_fig34_constructions-de-robert-de-torigni-plan-au-nivea.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Commons : Plan du 1er étage de l'abbaye (Gautier et Sauvestr | plan | secondaire | commons-plans | Plan du 1er étage de l'abbaye (Gautier et Sauvestre, années 1870) | plans/wc_019_plan-du-1er-etage-de-l-abbaye-gautier-et-sau.jpg | Public domain |
+| Commons : Plan général des souterrains (25 octobre 1833, Des | plan | secondaire | commons-plans | Plan général des souterrains (25 octobre 1833, Desquesmes) | plans/wc_053_plan-general-des-souterrains-25-octobre-1833.jpg | Public domain |
 | Corroyer fig. 15 | plan | secondaire | corroyer-1877 | Corroyer 1877, fig. 15 : Plan au niveau de la Salle des Gardes, de l'Aumônerie et du Cellier | plans/corroyer1877_fig15_plan-au-niveau-de-la-salle-des-gardes-de-l-aumon.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
 | Corroyer fig. 31 | plan | secondaire | corroyer-1877 | Corroyer 1877, fig. 31 : Bâtiments de Roger II : Aquilon, Promenoir, Dortoir | plans/corroyer1877_fig31_batiments-de-roger-ii-aquilon-promenoir-dortoir.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
 | Corroyer fig. 33 | plan | secondaire | corroyer-1877 | Corroyer 1877, fig. 33 : Constructions de Robert de Torigni, plan des soubassements | plans/corroyer1877_fig33_constructions-de-robert-de-torigni-plan-des-soub.jpg | Domaine public (publié en 1877, auteur mort en 1904) |

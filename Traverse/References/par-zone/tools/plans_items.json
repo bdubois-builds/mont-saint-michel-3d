@@ -2169,5 +2169,1315 @@
   "sub": "page 371 du PDF Internet Archive ; figure 106 de la Table des gravures",
   "note": "",
   "confidence": "légende OCR + table des gravures"
+ },
+ {
+  "id": "wc_000_plan-relief-musee-des-plans-reliefs-vue-d-en",
+  "ref": "Commons : Plan-relief (musée des Plans-Reliefs), vue d'ensem",
+  "source": "commons-plans",
+  "kind": "photo-maquette",
+  "title": "Plan-relief (musée des Plans-Reliefs), vue d'ensemble",
+  "author": "G.Garitan",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Mont_st-Michel_05912.jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Mont_st-Michel_05912.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "2013-12-26",
+  "file": "commons/wc_000_plan-relief-musee-des-plans-reliefs-vue-d-en.jpg",
+  "parts": [
+   [
+    "site/vues-aeriennes",
+    "primaire"
+   ],
+   [
+    "remparts/remparts-cote-mer",
+    "secondaire"
+   ],
+   [
+    "remparts/tour-denis",
+    "secondaire"
+   ]
+  ],
+  "width": 2500,
+  "height": 2267,
+  "sub": "Plan-relief of Mont Saint-Michel",
+  "note": "maquette d'avant 1691 ; à comparer au LiDAR",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wc_001_plan-relief-musee-des-plans-reliefs-vue-d-en",
+  "ref": "Commons : Plan-relief (musée des Plans-Reliefs), vue d'ensem",
+  "source": "commons-plans",
+  "kind": "photo-maquette",
+  "title": "Plan-relief (musée des Plans-Reliefs), vue d'ensemble",
+  "author": "G.Garitan",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Mont_st-Michel_05914.jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Mont_st-Michel_05914.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "2013-12-26",
+  "file": "commons/wc_001_plan-relief-musee-des-plans-reliefs-vue-d-en.jpg",
+  "parts": [
+   [
+    "site/vues-aeriennes",
+    "primaire"
+   ],
+   [
+    "remparts/remparts-cote-mer",
+    "secondaire"
+   ],
+   [
+    "remparts/tour-denis",
+    "secondaire"
+   ]
+  ],
+  "width": 2194,
+  "height": 2500,
+  "sub": "Plan-relief of Mont Saint-Michel",
+  "note": "",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wc_002_plan-relief-du-mont-saint-michel-galerie-des",
+  "ref": "Commons : Plan-relief du Mont-Saint-Michel, galerie des maqu",
+  "source": "commons-plans",
+  "kind": "photo-maquette",
+  "title": "Plan-relief du Mont-Saint-Michel, galerie des maquettes",
+  "author": "Musée des Plans-Reliefs, G.Froger",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Musée_Plans_Reliefs_Mont_Saint_Michel.jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Mus%C3%A9e_Plans_Reliefs_Mont_Saint_Michel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "2017-01-12",
+  "file": "commons/wc_002_plan-relief-du-mont-saint-michel-galerie-des.jpg",
+  "parts": [
+   [
+    "site/vues-aeriennes",
+    "primaire"
+   ],
+   [
+    "remparts/remparts-cote-mer",
+    "secondaire"
+   ]
+  ],
+  "width": 2500,
+  "height": 1667,
+  "sub": "Plan-relief of Mont Saint-Michel",
+  "note": "",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wc_003_plan-relief-du-mont-saint-michel-galerie-des",
+  "ref": "Commons : Plan-relief du Mont-Saint-Michel, galerie des maqu",
+  "source": "commons-plans",
+  "kind": "photo-maquette",
+  "title": "Plan-relief du Mont-Saint-Michel, galerie des maquettes (2)",
+  "author": "Musée des Plans-Reliefs, G.Froger",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Musée_Plans_Reliefs_Mont_Saint_Michel_1.jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Mus%C3%A9e_Plans_Reliefs_Mont_Saint_Michel_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "2017-01-12",
+  "file": "commons/wc_003_plan-relief-du-mont-saint-michel-galerie-des.jpg",
+  "parts": [
+   [
+    "site/vues-aeriennes",
+    "primaire"
+   ],
+   [
+    "remparts/remparts-cote-mer",
+    "secondaire"
+   ]
+  ],
+  "width": 2500,
+  "height": 1630,
+  "sub": "Plan-relief of Mont Saint-Michel",
+  "note": "",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wc_004_plan-relief-du-mont-saint-michel-vue-d-ensem",
+  "ref": "Commons : Plan-relief du Mont-Saint-Michel, vue d'ensemble",
+  "source": "commons-plans",
+  "kind": "photo-maquette",
+  "title": "Plan-relief du Mont-Saint-Michel, vue d'ensemble",
+  "author": "Matt Casagrande from Somerville, MA",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Musée_des_Plans-Reliefs,_Paris_29_May_2014_001.jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Mus%C3%A9e_des_Plans-Reliefs%2C_Paris_29_May_2014_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "2014-05-29",
+  "file": "commons/wc_004_plan-relief-du-mont-saint-michel-vue-d-ensem.jpg",
+  "parts": [
+   [
+    "site/vues-aeriennes",
+    "primaire"
+   ],
+   [
+    "remparts/remparts-cote-mer",
+    "secondaire"
+   ],
+   [
+    "remparts/tour-denis",
+    "secondaire"
+   ]
+  ],
+  "width": 2500,
+  "height": 1667,
+  "sub": "Plan-relief of Mont Saint-Michel",
+  "note": "",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wc_005_plan-relief-du-mont-saint-michel-avant-1691",
+  "ref": "Commons : Plan-relief du Mont-Saint-Michel (avant 1691), vue",
+  "source": "commons-plans",
+  "kind": "photo-maquette",
+  "title": "Plan-relief du Mont-Saint-Michel (avant 1691), vue 01",
+  "author": "Peccadille",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Plan-relief_du_Mont_Saint-Michel_01.jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Plan-relief_du_Mont_Saint-Michel_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "2018-05-12",
+  "file": "commons/wc_005_plan-relief-du-mont-saint-michel-avant-1691.jpg",
+  "parts": [
+   [
+    "site/vues-aeriennes",
+    "primaire"
+   ],
+   [
+    "abbaye/exterieur/vues-generales-abbaye",
+    "secondaire"
+   ],
+   [
+    "remparts/remparts-cote-mer",
+    "secondaire"
+   ]
+  ],
+  "width": 1875,
+  "height": 2500,
+  "sub": "Plan-relief of Mont Saint-Michel",
+  "note": "",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wc_006_plan-relief-du-mont-saint-michel-avant-1691",
+  "ref": "Commons : Plan-relief du Mont-Saint-Michel (avant 1691), vue",
+  "source": "commons-plans",
+  "kind": "photo-maquette",
+  "title": "Plan-relief du Mont-Saint-Michel (avant 1691), vue 02",
+  "author": "Peccadille",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Plan-relief_du_Mont_Saint-Michel_02.jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Plan-relief_du_Mont_Saint-Michel_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "2018-05-12",
+  "file": "commons/wc_006_plan-relief-du-mont-saint-michel-avant-1691.jpg",
+  "parts": [
+   [
+    "site/vues-aeriennes",
+    "primaire"
+   ],
+   [
+    "abbaye/exterieur/vues-generales-abbaye",
+    "secondaire"
+   ],
+   [
+    "remparts/remparts-cote-mer",
+    "secondaire"
+   ]
+  ],
+  "width": 1875,
+  "height": 2500,
+  "sub": "Plan-relief of Mont Saint-Michel",
+  "note": "",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wc_007_plan-relief-du-mont-saint-michel-avant-1691",
+  "ref": "Commons : Plan-relief du Mont-Saint-Michel (avant 1691), vue",
+  "source": "commons-plans",
+  "kind": "photo-maquette",
+  "title": "Plan-relief du Mont-Saint-Michel (avant 1691), vue 03",
+  "author": "Peccadille",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Plan-relief_du_Mont_Saint-Michel_03.jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Plan-relief_du_Mont_Saint-Michel_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "2018-05-12",
+  "file": "commons/wc_007_plan-relief-du-mont-saint-michel-avant-1691.jpg",
+  "parts": [
+   [
+    "site/vues-aeriennes",
+    "primaire"
+   ],
+   [
+    "abbaye/exterieur/vues-generales-abbaye",
+    "secondaire"
+   ],
+   [
+    "remparts/remparts-cote-mer",
+    "secondaire"
+   ]
+  ],
+  "width": 2500,
+  "height": 1875,
+  "sub": "Plan-relief of Mont Saint-Michel",
+  "note": "",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wc_008_plan-relief-du-mont-saint-michel-avant-1691",
+  "ref": "Commons : Plan-relief du Mont-Saint-Michel (avant 1691), vue",
+  "source": "commons-plans",
+  "kind": "photo-maquette",
+  "title": "Plan-relief du Mont-Saint-Michel (avant 1691), vue 04 (abbatiale et bourg)",
+  "author": "Peccadille",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Plan-relief_du_Mont_Saint-Michel_04.jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Plan-relief_du_Mont_Saint-Michel_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "2018-05-12",
+  "file": "commons/wc_008_plan-relief-du-mont-saint-michel-avant-1691.jpg",
+  "parts": [
+   [
+    "abbaye/exterieur/vues-generales-abbaye",
+    "primaire"
+   ],
+   [
+    "site/vues-aeriennes",
+    "secondaire"
+   ],
+   [
+    "abbaye/exterieur/merveille-faces",
+    "secondaire"
+   ]
+  ],
+  "width": 1875,
+  "height": 2500,
+  "sub": "Plan-relief of Mont Saint-Michel",
+  "note": "",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wc_009_plan-relief-du-mont-saint-michel-avant-1691",
+  "ref": "Commons : Plan-relief du Mont-Saint-Michel (avant 1691), dét",
+  "source": "commons-plans",
+  "kind": "photo-maquette",
+  "title": "Plan-relief du Mont-Saint-Michel (avant 1691), détail des toits du bourg",
+  "author": "Peccadille",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Plan-relief_du_Mont_Saint-Michel_05.jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Plan-relief_du_Mont_Saint-Michel_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "2018-05-12",
+  "file": "commons/wc_009_plan-relief-du-mont-saint-michel-avant-1691.jpg",
+  "parts": [
+   [
+    "village/toits-du-bourg",
+    "primaire"
+   ],
+   [
+    "village/ruelles-escaliers",
+    "secondaire"
+   ],
+   [
+    "village/grande-rue",
+    "secondaire"
+   ]
+  ],
+  "width": 2500,
+  "height": 1875,
+  "sub": "Plan-relief of Mont Saint-Michel",
+  "note": "",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wc_010_plan-relief-du-mont-saint-michel-avant-1691",
+  "ref": "Commons : Plan-relief du Mont-Saint-Michel (avant 1691), dét",
+  "source": "commons-plans",
+  "kind": "photo-maquette",
+  "title": "Plan-relief du Mont-Saint-Michel (avant 1691), détail du bourg et des ruelles",
+  "author": "Peccadille",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Plan-relief_du_Mont_Saint-Michel_06.jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Plan-relief_du_Mont_Saint-Michel_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "2018-05-12",
+  "file": "commons/wc_010_plan-relief-du-mont-saint-michel-avant-1691.jpg",
+  "parts": [
+   [
+    "village/ruelles-escaliers",
+    "primaire"
+   ],
+   [
+    "village/toits-du-bourg",
+    "secondaire"
+   ],
+   [
+    "village/grande-rue",
+    "secondaire"
+   ]
+  ],
+  "width": 2500,
+  "height": 1875,
+  "sub": "Plan-relief of Mont Saint-Michel",
+  "note": "",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wc_011_plan-relief-du-mont-saint-michel-avant-1691",
+  "ref": "Commons : Plan-relief du Mont-Saint-Michel (avant 1691), vue",
+  "source": "commons-plans",
+  "kind": "photo-maquette",
+  "title": "Plan-relief du Mont-Saint-Michel (avant 1691), vue 07",
+  "author": "Peccadille",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Plan-relief_du_Mont_Saint-Michel_07.jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Plan-relief_du_Mont_Saint-Michel_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "2018-05-12",
+  "file": "commons/wc_011_plan-relief-du-mont-saint-michel-avant-1691.jpg",
+  "parts": [
+   [
+    "site/vues-aeriennes",
+    "primaire"
+   ],
+   [
+    "abbaye/exterieur/vues-generales-abbaye",
+    "secondaire"
+   ],
+   [
+    "remparts/remparts-cote-mer",
+    "secondaire"
+   ]
+  ],
+  "width": 2500,
+  "height": 1875,
+  "sub": "Plan-relief of Mont Saint-Michel",
+  "note": "",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wc_012_plan-relief-du-mont-saint-michel-flickr-2015",
+  "ref": "Commons : Plan-relief du Mont-Saint-Michel (Flickr 2015)",
+  "source": "commons-plans",
+  "kind": "photo-maquette",
+  "title": "Plan-relief du Mont-Saint-Michel (Flickr 2015)",
+  "author": "Tom Hilton",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Plan-relief_of_Mont_Saint-Michel_(20793493225).jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Plan-relief_of_Mont_Saint-Michel_%2820793493225%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "2015-05-31",
+  "file": "commons/wc_012_plan-relief-du-mont-saint-michel-flickr-2015.jpg",
+  "parts": [
+   [
+    "site/vues-aeriennes",
+    "primaire"
+   ],
+   [
+    "remparts/remparts-cote-mer",
+    "secondaire"
+   ],
+   [
+    "remparts/tour-denis",
+    "secondaire"
+   ]
+  ],
+  "width": 2500,
+  "height": 1786,
+  "sub": "Plan-relief of Mont Saint-Michel",
+  "note": "",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wc_013_plan-relief-du-mont-saint-michel-flickr-2015",
+  "ref": "Commons : Plan-relief du Mont-Saint-Michel (Flickr 2015, 2)",
+  "source": "commons-plans",
+  "kind": "photo-maquette",
+  "title": "Plan-relief du Mont-Saint-Michel (Flickr 2015, 2)",
+  "author": "Tom Hilton",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Plan-relief_of_Mont_Saint-Michel_(27653665616).jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Plan-relief_of_Mont_Saint-Michel_%2827653665616%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "2015-05-31",
+  "file": "commons/wc_013_plan-relief-du-mont-saint-michel-flickr-2015.jpg",
+  "parts": [
+   [
+    "site/vues-aeriennes",
+    "primaire"
+   ],
+   [
+    "remparts/remparts-cote-mer",
+    "secondaire"
+   ],
+   [
+    "remparts/tour-denis",
+    "secondaire"
+   ]
+  ],
+  "width": 2500,
+  "height": 1656,
+  "sub": "Plan-relief of Mont Saint-Michel",
+  "note": "",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wc_014_plan-du-mont-saint-michel-nicolas-de-fer-deb",
+  "ref": "Commons : Plan du Mont Saint-Michel (Nicolas de Fer, début X",
+  "source": "commons-plans",
+  "kind": "carte",
+  "title": "Plan du Mont Saint-Michel (Nicolas de Fer, début XVIIe)",
+  "author": "Auteur indiqué sur la page Commons",
+  "license": "Public domain",
+  "license_url": "",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Plan_du_Mont_Saint-Michel_XVIIe.jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Plan_du_Mont_Saint-Michel_XVIIe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "début XVII",
+  "file": "commons/wc_014_plan-du-mont-saint-michel-nicolas-de-fer-deb.jpg",
+  "parts": [
+   [
+    "documents/plans-gravures",
+    "primaire"
+   ],
+   [
+    "site/vues-aeriennes",
+    "secondaire"
+   ],
+   [
+    "remparts/remparts-cote-mer",
+    "secondaire"
+   ],
+   [
+    "remparts/tour-denis",
+    "secondaire"
+   ]
+  ],
+  "width": 1024,
+  "height": 729,
+  "sub": "Plans of Mont Saint-Michel",
+  "note": "",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wc_015_plan-general-du-mont-saint-michel-1874-corro",
+  "ref": "Commons : Plan général du Mont Saint-Michel, 1874 (Corroyer,",
+  "source": "commons-plans",
+  "kind": "carte",
+  "title": "Plan général du Mont Saint-Michel, 1874 (Corroyer, Archives départementales de la Manche)",
+  "author": "Édouard-Jules Corroyer",
+  "license": "Public domain",
+  "license_url": "",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Plan_général_du_Mont_Saint_Michel.jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Plan_g%C3%A9n%C3%A9ral_du_Mont_Saint_Michel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "2013-10-02",
+  "file": "commons/wc_015_plan-general-du-mont-saint-michel-1874-corro.jpg",
+  "parts": [
+   [
+    "site/vues-aeriennes",
+    "primaire"
+   ],
+   [
+    "documents/plans-gravures",
+    "secondaire"
+   ],
+   [
+    "remparts/chemin-de-ronde",
+    "secondaire"
+   ]
+  ],
+  "width": 1046,
+  "height": 1400,
+  "sub": "Plans of Mont Saint-Michel",
+  "note": "",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wc_016_plans-des-ports-de-france-1777-le-mont-saint",
+  "ref": "Commons : Plans des ports de France (1777) : Le Mont Saint-M",
+  "source": "commons-plans",
+  "kind": "carte",
+  "title": "Plans des ports de France (1777) : Le Mont Saint-Michel",
+  "author": "Unknown authorUnknown author",
+  "license": "Public domain",
+  "license_url": "",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Plans_des_ports_de_France_(1777)_-_Le_Mont_St_Michel.jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Plans_des_ports_de_France_%281777%29_-_Le_Mont_St_Michel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "1777",
+  "file": "commons/wc_016_plans-des-ports-de-france-1777-le-mont-saint.jpg",
+  "parts": [
+   [
+    "site/vues-lointaines-baie",
+    "primaire"
+   ],
+   [
+    "documents/plans-gravures",
+    "secondaire"
+   ]
+  ],
+  "width": 2500,
+  "height": 1828,
+  "sub": "Plans of Mont Saint-Michel",
+  "note": "",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wc_017_isle-rocher-ville-ch-teau-et-abbaye-du-mont",
+  "ref": "Commons : Isle, rocher, ville, château et abbaye du Mont Sai",
+  "source": "commons-plans",
+  "kind": "vue",
+  "title": "Isle, rocher, ville, château et abbaye du Mont Saint-Michel (N. de Fer, 1705, gravure aquarellée)",
+  "author": "Auteur indiqué sur la page Commons",
+  "license": "Public domain",
+  "license_url": "",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Situé_aux_confins_de_Normandie_et_de_Bretagne,_gravure_aquarellée,_1705.jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Situ%C3%A9_aux_confins_de_Normandie_et_de_Bretagne%2C_gravure_aquarell%C3%A9e%2C_1705.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "",
+  "file": "commons/wc_017_isle-rocher-ville-ch-teau-et-abbaye-du-mont.jpg",
+  "parts": [
+   [
+    "documents/plans-gravures",
+    "primaire"
+   ],
+   [
+    "site/vues-lointaines-baie",
+    "secondaire"
+   ],
+   [
+    "remparts/tour-denis",
+    "secondaire"
+   ]
+  ],
+  "width": 1024,
+  "height": 744,
+  "sub": "Plans of Mont Saint-Michel",
+  "note": "",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wc_018_abbaye-du-mont-saint-michel-dans-le-monastic",
+  "ref": "Commons : Abbaye du Mont-Saint-Michel dans le Monasticon Gal",
+  "source": "commons-plans",
+  "kind": "vue",
+  "title": "Abbaye du Mont-Saint-Michel dans le Monasticon Gallicanum (XVIIe siècle)",
+  "author": "Michel Germain / Achille Peigné-Delacourt",
+  "license": "Public domain",
+  "license_url": "",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Abbaye_du_Mont-Saint-Michel_dans_Monasticon_Gallicanum.jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Abbaye_du_Mont-Saint-Michel_dans_Monasticon_Gallicanum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "17th centu",
+  "file": "commons/wc_018_abbaye-du-mont-saint-michel-dans-le-monastic.jpg",
+  "parts": [
+   [
+    "documents/plans-gravures",
+    "primaire"
+   ],
+   [
+    "abbaye/exterieur/vues-generales-abbaye",
+    "secondaire"
+   ],
+   [
+    "remparts/tour-denis",
+    "secondaire"
+   ]
+  ],
+  "width": 2500,
+  "height": 1922,
+  "sub": "Plans of Mont Saint-Michel Abbey, Plans of Mont Saint-Michel Abbey",
+  "note": "",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wc_019_plan-du-1er-etage-de-l-abbaye-gautier-et-sau",
+  "ref": "Commons : Plan du 1er étage de l'abbaye (Gautier et Sauvestr",
+  "source": "commons-plans",
+  "kind": "plan",
+  "title": "Plan du 1er étage de l'abbaye (Gautier et Sauvestre, années 1870)",
+  "author": "Gautier (18..-19..? ; dessinateur). Dessinateur\nSauvestre, Stephen (1847-1919). Dessinateur\n\nDujardin (18..-19.. ; hélio",
+  "license": "Public domain",
+  "license_url": "",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Abbaye_du_Mont_St_Michel._Plan_du_1er_Etage_-_Dessiné_par_Gautier_et_Sauvestre_;_Photogravure_Dujardin,_pdé_Garnier_-_btv1b8444775j.jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Abbaye_du_Mont_St_Michel._Plan_du_1er_Etage_-_Dessin%C3%A9_par_Gautier_et_Sauvestre_%3B_Photogravure_Dujardin%2C_pd%C3%A9_Garnier_-_btv1b8444775j.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "1870sdate ",
+  "file": "commons/wc_019_plan-du-1er-etage-de-l-abbaye-gautier-et-sau.jpg",
+  "parts": [
+   [
+    "documents/plans-gravures",
+    "primaire"
+   ],
+   [
+    "abbaye/interieur/salles-diverses",
+    "secondaire"
+   ],
+   [
+    "abbaye/interieur/eglise-nef",
+    "secondaire"
+   ]
+  ],
+  "width": 2500,
+  "height": 1619,
+  "sub": "Plans of Mont Saint-Michel Abbey, Plans of Mont Saint-Michel Abbey",
+  "note": "",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wc_020_le-mont-saint-michel-ville-et-ch-teau-d-apre",
+  "ref": "Commons : Le Mont Saint-Michel, ville et château, d'après le",
+  "source": "commons-plans",
+  "kind": "carte",
+  "title": "Le Mont Saint-Michel, ville et château, d'après les plans d'Émile Sagot",
+  "author": "Sagot, Émile (1805-1888). Auteur du texte",
+  "license": "Public domain",
+  "license_url": "",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Le_Mont_St_Michel,_ville_et_château_-_d'après_les_plans_d'Emile_Sagot,_arche_-_btv1b8440971b.jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Le_Mont_St_Michel%2C_ville_et_ch%C3%A2teau_-_d%27apr%C3%A8s_les_plans_d%27Emile_Sagot%2C_arche_-_btv1b8440971b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "1850date Q",
+  "file": "commons/wc_020_le-mont-saint-michel-ville-et-ch-teau-d-apre.jpg",
+  "parts": [
+   [
+    "site/vues-aeriennes",
+    "primaire"
+   ],
+   [
+    "village/grande-rue",
+    "secondaire"
+   ],
+   [
+    "documents/plans-gravures",
+    "secondaire"
+   ]
+  ],
+  "width": 1648,
+  "height": 2500,
+  "sub": "Plans of Mont Saint-Michel Abbey, Plans of Mont Saint-Michel Abbey",
+  "note": "",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wc_021_plan-du-refectoire-et-de-la-salle-des-cheval",
+  "ref": "Commons : Plan du Réfectoire et de la Salle des Chevaliers (",
+  "source": "commons-plans",
+  "kind": "plan",
+  "title": "Plan du Réfectoire et de la Salle des Chevaliers (Gautier)",
+  "author": "Viollet-le-Duc, Eugène-Emmanuel (1814-1879). Auteur du texte\nGautier (18..-19..? ; dessinateur). Auteur du texte\nSauvest",
+  "license": "Public domain",
+  "license_url": "",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Mont_St-Michel._Normandie._Réfectoire_et_salle_des_Chevaliers_-_Dessiné_par_Gautier_;_et_Sauvestre_;_Photogravure_Dujardin,_pdé_Gautier_-_btv1b8444776z.jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Mont_St-Michel._Normandie._R%C3%A9fectoire_et_salle_des_Chevaliers_-_Dessin%C3%A9_par_Gautier_%3B_et_Sauvestre_%3B_Photogravure_Dujardin%2C_pd%C3%A9_Gautier_-_btv1b8444776z.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "19th centu",
+  "file": "commons/wc_021_plan-du-refectoire-et-de-la-salle-des-cheval.jpg",
+  "parts": [
+   [
+    "abbaye/interieur/salle-des-chevaliers",
+    "primaire"
+   ],
+   [
+    "abbaye/interieur/refectoire",
+    "secondaire"
+   ]
+  ],
+  "width": 2500,
+  "height": 1643,
+  "sub": "Plans of Mont Saint-Michel Abbey, Plans of Mont Saint-Michel Abbey",
+  "note": "",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wc_025_plan-des-etats-de-construction-de-notre-dame",
+  "ref": "Commons : Plan des états de construction de Notre-Dame-sous-",
+  "source": "commons-plans",
+  "kind": "plan",
+  "title": "Plan des états de construction de Notre-Dame-sous-Terre (dessin CEM, 2025)",
+  "author": "Wikipierremarc",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Plan_des_états_de_constructions_de_notre_dame_sous_terre.jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Plan_des_%C3%A9tats_de_constructions_de_notre_dame_sous_terre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "2025-01-07",
+  "file": "commons/wc_025_plan-des-etats-de-construction-de-notre-dame.jpg",
+  "parts": [
+   [
+    "abbaye/interieur/crypte-notre-dame-sous-terre",
+    "primaire"
+   ]
+  ],
+  "width": 1500,
+  "height": 1023,
+  "sub": "Plans of Mont Saint-Michel Abbey, Plans of Mont Saint-Michel Abbey",
+  "note": "",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wc_026_plan-du-mont-st-michel-grave-par-e-lebel-d-a",
+  "ref": "Commons : Plan du Mont St-Michel gravé par E. Lebel, d'après",
+  "source": "commons-plans",
+  "kind": "carte",
+  "title": "Plan du Mont St-Michel gravé par E. Lebel, d'après les plans levés par Émile Sagot",
+  "author": "Lebel, Edmond (1834-1908). Auteur du texte\n\nSagot, Émile (1805-1888). Auteur du texte",
+  "license": "Public domain",
+  "license_url": "",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Plan_du_Mont_St-Michel_-_gravé_par_E._Lebel_;_d'après_les_plans_levés_par_Emile_Sagot,_arche_-_btv1b84447744.jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Plan_du_Mont_St-Michel_-_grav%C3%A9_par_E._Lebel_%3B_d%27apr%C3%A8s_les_plans_lev%C3%A9s_par_Emile_Sagot%2C_arche_-_btv1b84447744.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "19th centu",
+  "file": "commons/wc_026_plan-du-mont-st-michel-grave-par-e-lebel-d-a.jpg",
+  "parts": [
+   [
+    "site/vues-aeriennes",
+    "primaire"
+   ],
+   [
+    "documents/plans-gravures",
+    "secondaire"
+   ]
+  ],
+  "width": 1634,
+  "height": 2500,
+  "sub": "Plans of Mont Saint-Michel Abbey, Plans of Mont Saint-Michel Abbey",
+  "note": "",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wc_035_album-corroyer-delmaet-et-durandelle-dessin",
+  "ref": "Commons : Album Corroyer / Delmaet et Durandelle : dessin de",
+  "source": "commons-plans",
+  "kind": "vue",
+  "title": "Album Corroyer / Delmaet et Durandelle : dessin de vue générale 1",
+  "author": "Durandelle, Louis-Émile (1839-1917). Photographe\n\nCorroyer, Édouard (1835-1904). Dessinateur de l'oeuvre reproduite. Don",
+  "license": "Public domain",
+  "license_url": "",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Le_Mont_Saint-Michel_-_Dessins_d'E._Corroyer,_photographies_Delmaet_et_Durandelle_-_btv1b8446983d_(09_of_26).jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Le_Mont_Saint-Michel_-_Dessins_d%27E._Corroyer%2C_photographies_Delmaet_et_Durandelle_-_btv1b8446983d_%2809_of_26%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "1876date Q",
+  "file": "commons/wc_035_album-corroyer-delmaet-et-durandelle-dessin.jpg",
+  "parts": [
+   [
+    "abbaye/exterieur/vues-generales-abbaye",
+    "primaire"
+   ],
+   [
+    "abbaye/exterieur/toitures-vues-hautes",
+    "secondaire"
+   ]
+  ],
+  "width": 2500,
+  "height": 1960,
+  "sub": "Le Mont Saint-Michel - Dessins d'E. Corroyer, photographies Delmaet et Durandell",
+  "note": "dessin pleine page tournée de 90°",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wc_036_album-corroyer-delmaet-et-durandelle-dessin",
+  "ref": "Commons : Album Corroyer / Delmaet et Durandelle : dessin de",
+  "source": "commons-plans",
+  "kind": "vue",
+  "title": "Album Corroyer / Delmaet et Durandelle : dessin de vue générale 2",
+  "author": "Durandelle, Louis-Émile (1839-1917). Photographe\n\nCorroyer, Édouard (1835-1904). Dessinateur de l'oeuvre reproduite. Don",
+  "license": "Public domain",
+  "license_url": "",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Le_Mont_Saint-Michel_-_Dessins_d'E._Corroyer,_photographies_Delmaet_et_Durandelle_-_btv1b8446983d_(10_of_26).jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Le_Mont_Saint-Michel_-_Dessins_d%27E._Corroyer%2C_photographies_Delmaet_et_Durandelle_-_btv1b8446983d_%2810_of_26%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "1876date Q",
+  "file": "commons/wc_036_album-corroyer-delmaet-et-durandelle-dessin.jpg",
+  "parts": [
+   [
+    "abbaye/exterieur/vues-generales-abbaye",
+    "primaire"
+   ],
+   [
+    "abbaye/exterieur/toitures-vues-hautes",
+    "secondaire"
+   ]
+  ],
+  "width": 2500,
+  "height": 1958,
+  "sub": "Le Mont Saint-Michel - Dessins d'E. Corroyer, photographies Delmaet et Durandell",
+  "note": "",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wc_037_album-corroyer-delmaet-et-durandelle-dessin",
+  "ref": "Commons : Album Corroyer / Delmaet et Durandelle : dessin de",
+  "source": "commons-plans",
+  "kind": "vue",
+  "title": "Album Corroyer / Delmaet et Durandelle : dessin de vue générale 3",
+  "author": "Durandelle, Louis-Émile (1839-1917). Photographe\n\nCorroyer, Édouard (1835-1904). Dessinateur de l'oeuvre reproduite. Don",
+  "license": "Public domain",
+  "license_url": "",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Le_Mont_Saint-Michel_-_Dessins_d'E._Corroyer,_photographies_Delmaet_et_Durandelle_-_btv1b8446983d_(11_of_26).jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Le_Mont_Saint-Michel_-_Dessins_d%27E._Corroyer%2C_photographies_Delmaet_et_Durandelle_-_btv1b8446983d_%2811_of_26%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "1876date Q",
+  "file": "commons/wc_037_album-corroyer-delmaet-et-durandelle-dessin.jpg",
+  "parts": [
+   [
+    "abbaye/exterieur/vues-generales-abbaye",
+    "primaire"
+   ],
+   [
+    "abbaye/exterieur/toitures-vues-hautes",
+    "secondaire"
+   ]
+  ],
+  "width": 2500,
+  "height": 1958,
+  "sub": "Le Mont Saint-Michel - Dessins d'E. Corroyer, photographies Delmaet et Durandell",
+  "note": "",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wc_038_album-corroyer-delmaet-et-durandelle-dessin",
+  "ref": "Commons : Album Corroyer / Delmaet et Durandelle : dessin de",
+  "source": "commons-plans",
+  "kind": "vue",
+  "title": "Album Corroyer / Delmaet et Durandelle : dessin de vue générale 4",
+  "author": "Durandelle, Louis-Émile (1839-1917). Photographe\n\nCorroyer, Édouard (1835-1904). Dessinateur de l'oeuvre reproduite. Don",
+  "license": "Public domain",
+  "license_url": "",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Le_Mont_Saint-Michel_-_Dessins_d'E._Corroyer,_photographies_Delmaet_et_Durandelle_-_btv1b8446983d_(12_of_26).jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Le_Mont_Saint-Michel_-_Dessins_d%27E._Corroyer%2C_photographies_Delmaet_et_Durandelle_-_btv1b8446983d_%2812_of_26%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "1876date Q",
+  "file": "commons/wc_038_album-corroyer-delmaet-et-durandelle-dessin.jpg",
+  "parts": [
+   [
+    "abbaye/exterieur/vues-generales-abbaye",
+    "primaire"
+   ],
+   [
+    "abbaye/exterieur/toitures-vues-hautes",
+    "secondaire"
+   ]
+  ],
+  "width": 2500,
+  "height": 1941,
+  "sub": "Le Mont Saint-Michel - Dessins d'E. Corroyer, photographies Delmaet et Durandell",
+  "note": "",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wc_039_album-corroyer-delmaet-et-durandelle-photogr",
+  "ref": "Commons : Album Corroyer / Delmaet et Durandelle : photograp",
+  "source": "commons-plans",
+  "kind": "photo",
+  "title": "Album Corroyer / Delmaet et Durandelle : photographie 1876 (abbaye, vue haute)",
+  "author": "Durandelle, Louis-Émile (1839-1917). Photographe\n\nCorroyer, Édouard (1835-1904). Dessinateur de l'oeuvre reproduite. Don",
+  "license": "Public domain",
+  "license_url": "",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Le_Mont_Saint-Michel_-_Dessins_d'E._Corroyer,_photographies_Delmaet_et_Durandelle_-_btv1b8446983d_(13_of_26).jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Le_Mont_Saint-Michel_-_Dessins_d%27E._Corroyer%2C_photographies_Delmaet_et_Durandelle_-_btv1b8446983d_%2813_of_26%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "1876date Q",
+  "file": "commons/wc_039_album-corroyer-delmaet-et-durandelle-photogr.jpg",
+  "parts": [
+   [
+    "abbaye/exterieur/vues-generales-abbaye",
+    "primaire"
+   ],
+   [
+    "abbaye/exterieur/toitures-vues-hautes",
+    "secondaire"
+   ]
+  ],
+  "width": 2500,
+  "height": 1941,
+  "sub": "Le Mont Saint-Michel - Dessins d'E. Corroyer, photographies Delmaet et Durandell",
+  "note": "tournée de 90° ; à identifier",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wc_040_album-corroyer-delmaet-et-durandelle-photogr",
+  "ref": "Commons : Album Corroyer / Delmaet et Durandelle : photograp",
+  "source": "commons-plans",
+  "kind": "photo",
+  "title": "Album Corroyer / Delmaet et Durandelle : photographie 1876, Châtelet (tours d'entrée)",
+  "author": "Durandelle, Louis-Émile (1839-1917). Photographe\n\nCorroyer, Édouard (1835-1904). Dessinateur de l'oeuvre reproduite. Don",
+  "license": "Public domain",
+  "license_url": "",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Le_Mont_Saint-Michel_-_Dessins_d'E._Corroyer,_photographies_Delmaet_et_Durandelle_-_btv1b8446983d_(14_of_26).jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Le_Mont_Saint-Michel_-_Dessins_d%27E._Corroyer%2C_photographies_Delmaet_et_Durandelle_-_btv1b8446983d_%2814_of_26%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "1876date Q",
+  "file": "commons/wc_040_album-corroyer-delmaet-et-durandelle-photogr.jpg",
+  "parts": [
+   [
+    "portes-chatelet-grand-degre/chatelet",
+    "primaire"
+   ],
+   [
+    "portes-chatelet-grand-degre/belle-chaise-salle-des-gardes",
+    "secondaire"
+   ]
+  ],
+  "width": 1941,
+  "height": 2500,
+  "sub": "Le Mont Saint-Michel - Dessins d'E. Corroyer, photographies Delmaet et Durandell",
+  "note": "",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wc_041_album-corroyer-delmaet-et-durandelle-photogr",
+  "ref": "Commons : Album Corroyer / Delmaet et Durandelle : photograp",
+  "source": "commons-plans",
+  "kind": "photo",
+  "title": "Album Corroyer / Delmaet et Durandelle : photographie 1876, pont fortifié de la cour de l'Église",
+  "author": "Durandelle, Louis-Émile (1839-1917). Photographe\n\nCorroyer, Édouard (1835-1904). Dessinateur de l'oeuvre reproduite. Don",
+  "license": "Public domain",
+  "license_url": "",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Le_Mont_Saint-Michel_-_Dessins_d'E._Corroyer,_photographies_Delmaet_et_Durandelle_-_btv1b8446983d_(15_of_26).jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Le_Mont_Saint-Michel_-_Dessins_d%27E._Corroyer%2C_photographies_Delmaet_et_Durandelle_-_btv1b8446983d_%2815_of_26%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "1876date Q",
+  "file": "commons/wc_041_album-corroyer-delmaet-et-durandelle-photogr.jpg",
+  "parts": [
+   [
+    "abbaye/exterieur/facade-ouest-terrasse",
+    "primaire"
+   ]
+  ],
+  "width": 1941,
+  "height": 2500,
+  "sub": "Le Mont Saint-Michel - Dessins d'E. Corroyer, photographies Delmaet et Durandell",
+  "note": "",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wc_042_album-corroyer-delmaet-et-durandelle-photogr",
+  "ref": "Commons : Album Corroyer / Delmaet et Durandelle : photograp",
+  "source": "commons-plans",
+  "kind": "photo",
+  "title": "Album Corroyer / Delmaet et Durandelle : photographie 1876, chevet et pinacles du chœur",
+  "author": "Durandelle, Louis-Émile (1839-1917). Photographe\n\nCorroyer, Édouard (1835-1904). Dessinateur de l'oeuvre reproduite. Don",
+  "license": "Public domain",
+  "license_url": "",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Le_Mont_Saint-Michel_-_Dessins_d'E._Corroyer,_photographies_Delmaet_et_Durandelle_-_btv1b8446983d_(16_of_26).jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Le_Mont_Saint-Michel_-_Dessins_d%27E._Corroyer%2C_photographies_Delmaet_et_Durandelle_-_btv1b8446983d_%2816_of_26%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "1876date Q",
+  "file": "commons/wc_042_album-corroyer-delmaet-et-durandelle-photogr.jpg",
+  "parts": [
+   [
+    "abbaye/exterieur/chevet-arcs-boutants",
+    "primaire"
+   ],
+   [
+    "abbaye/exterieur/nef-flancs",
+    "secondaire"
+   ]
+  ],
+  "width": 1946,
+  "height": 2500,
+  "sub": "Le Mont Saint-Michel - Dessins d'E. Corroyer, photographies Delmaet et Durandell",
+  "note": "",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wc_043_album-corroyer-delmaet-et-durandelle-photogr",
+  "ref": "Commons : Album Corroyer / Delmaet et Durandelle : photograp",
+  "source": "commons-plans",
+  "kind": "photo",
+  "title": "Album Corroyer / Delmaet et Durandelle : photographie 1876, arcs-boutants",
+  "author": "Durandelle, Louis-Émile (1839-1917). Photographe\n\nCorroyer, Édouard (1835-1904). Dessinateur de l'oeuvre reproduite. Don",
+  "license": "Public domain",
+  "license_url": "",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Le_Mont_Saint-Michel_-_Dessins_d'E._Corroyer,_photographies_Delmaet_et_Durandelle_-_btv1b8446983d_(17_of_26).jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Le_Mont_Saint-Michel_-_Dessins_d%27E._Corroyer%2C_photographies_Delmaet_et_Durandelle_-_btv1b8446983d_%2817_of_26%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "1876date Q",
+  "file": "commons/wc_043_album-corroyer-delmaet-et-durandelle-photogr.jpg",
+  "parts": [
+   [
+    "abbaye/exterieur/chevet-arcs-boutants",
+    "primaire"
+   ],
+   [
+    "abbaye/exterieur/nef-flancs",
+    "secondaire"
+   ]
+  ],
+  "width": 1946,
+  "height": 2500,
+  "sub": "Le Mont Saint-Michel - Dessins d'E. Corroyer, photographies Delmaet et Durandell",
+  "note": "",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wc_044_album-corroyer-delmaet-et-durandelle-photogr",
+  "ref": "Commons : Album Corroyer / Delmaet et Durandelle : photograp",
+  "source": "commons-plans",
+  "kind": "photo",
+  "title": "Album Corroyer / Delmaet et Durandelle : photographie 1876, galerie / charpente vue d'en haut",
+  "author": "Durandelle, Louis-Émile (1839-1917). Photographe\n\nCorroyer, Édouard (1835-1904). Dessinateur de l'oeuvre reproduite. Don",
+  "license": "Public domain",
+  "license_url": "",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Le_Mont_Saint-Michel_-_Dessins_d'E._Corroyer,_photographies_Delmaet_et_Durandelle_-_btv1b8446983d_(18_of_26).jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Le_Mont_Saint-Michel_-_Dessins_d%27E._Corroyer%2C_photographies_Delmaet_et_Durandelle_-_btv1b8446983d_%2818_of_26%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "1876date Q",
+  "file": "commons/wc_044_album-corroyer-delmaet-et-durandelle-photogr.jpg",
+  "parts": [
+   [
+    "abbaye/interieur/salles-diverses",
+    "primaire"
+   ]
+  ],
+  "width": 1946,
+  "height": 2500,
+  "sub": "Le Mont Saint-Michel - Dessins d'E. Corroyer, photographies Delmaet et Durandell",
+  "note": "à identifier",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wc_045_album-corroyer-delmaet-et-durandelle-dessin",
+  "ref": "Commons : Album Corroyer / Delmaet et Durandelle : dessin d'",
+  "source": "commons-plans",
+  "kind": "vue",
+  "title": "Album Corroyer / Delmaet et Durandelle : dessin d'une salle voûtée (Merveille) 1",
+  "author": "Durandelle, Louis-Émile (1839-1917). Photographe\n\nCorroyer, Édouard (1835-1904). Dessinateur de l'oeuvre reproduite. Don",
+  "license": "Public domain",
+  "license_url": "",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Le_Mont_Saint-Michel_-_Dessins_d'E._Corroyer,_photographies_Delmaet_et_Durandelle_-_btv1b8446983d_(19_of_26).jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Le_Mont_Saint-Michel_-_Dessins_d%27E._Corroyer%2C_photographies_Delmaet_et_Durandelle_-_btv1b8446983d_%2819_of_26%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "1876date Q",
+  "file": "commons/wc_045_album-corroyer-delmaet-et-durandelle-dessin.jpg",
+  "parts": [
+   [
+    "abbaye/interieur/salle-des-hotes",
+    "primaire"
+   ],
+   [
+    "abbaye/interieur/salle-des-chevaliers",
+    "secondaire"
+   ]
+  ],
+  "width": 1950,
+  "height": 2500,
+  "sub": "Le Mont Saint-Michel - Dessins d'E. Corroyer, photographies Delmaet et Durandell",
+  "note": "salle à identifier",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wc_046_album-corroyer-delmaet-et-durandelle-dessin",
+  "ref": "Commons : Album Corroyer / Delmaet et Durandelle : dessin d'",
+  "source": "commons-plans",
+  "kind": "vue",
+  "title": "Album Corroyer / Delmaet et Durandelle : dessin d'une salle voûtée (Merveille) 2",
+  "author": "Durandelle, Louis-Émile (1839-1917). Photographe\n\nCorroyer, Édouard (1835-1904). Dessinateur de l'oeuvre reproduite. Don",
+  "license": "Public domain",
+  "license_url": "",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Le_Mont_Saint-Michel_-_Dessins_d'E._Corroyer,_photographies_Delmaet_et_Durandelle_-_btv1b8446983d_(20_of_26).jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Le_Mont_Saint-Michel_-_Dessins_d%27E._Corroyer%2C_photographies_Delmaet_et_Durandelle_-_btv1b8446983d_%2820_of_26%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "1876date Q",
+  "file": "commons/wc_046_album-corroyer-delmaet-et-durandelle-dessin.jpg",
+  "parts": [
+   [
+    "abbaye/interieur/salle-des-chevaliers",
+    "primaire"
+   ],
+   [
+    "abbaye/interieur/salle-des-hotes",
+    "secondaire"
+   ]
+  ],
+  "width": 1950,
+  "height": 2500,
+  "sub": "Le Mont Saint-Michel - Dessins d'E. Corroyer, photographies Delmaet et Durandell",
+  "note": "salle à identifier",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wc_053_plan-general-des-souterrains-25-octobre-1833",
+  "ref": "Commons : Plan général des souterrains (25 octobre 1833, Des",
+  "source": "commons-plans",
+  "kind": "plan",
+  "title": "Plan général des souterrains (25 octobre 1833, Desquesmes)",
+  "author": "Desquesmes. (18..?-18..). Auteur du texte",
+  "license": "Public domain",
+  "license_url": "",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Mont-Saint-Michel._Plan_général_des_souterrains_(25_octobre_1833)._-_Plan_général_des_étages_supérieurs_(15_novembre_1833)_-_(Signés_Desquesmes.)_-_btv1b53027695g_(1_of_2).jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Mont-Saint-Michel._Plan_g%C3%A9n%C3%A9ral_des_souterrains_%2825_octobre_1833%29._-_Plan_g%C3%A9n%C3%A9ral_des_%C3%A9tages_sup%C3%A9rieurs_%2815_novembre_1833%29_-_%28Sign%C3%A9s_Desquesmes.%29_-_btv1b53027695g_%281_of_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "1833date Q",
+  "file": "commons/wc_053_plan-general-des-souterrains-25-octobre-1833.jpg",
+  "parts": [
+   [
+    "abbaye/interieur/crypte-gros-piliers",
+    "primaire"
+   ],
+   [
+    "abbaye/interieur/salles-diverses",
+    "secondaire"
+   ],
+   [
+    "documents/plans-gravures",
+    "secondaire"
+   ]
+  ],
+  "width": 2500,
+  "height": 1729,
+  "sub": "Mont-Saint-Michel. Plan général des souterrains (25 octobre 1833). - Plan généra",
+  "note": "",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wc_054_plan-general-des-etages-superieurs-15-novemb",
+  "ref": "Commons : Plan général des étages supérieurs (15 novembre 18",
+  "source": "commons-plans",
+  "kind": "plan",
+  "title": "Plan général des étages supérieurs (15 novembre 1833, Desquesmes)",
+  "author": "Desquesmes. (18..?-18..). Auteur du texte",
+  "license": "Public domain",
+  "license_url": "",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Mont-Saint-Michel._Plan_général_des_souterrains_(25_octobre_1833)._-_Plan_général_des_étages_supérieurs_(15_novembre_1833)_-_(Signés_Desquesmes.)_-_btv1b53027695g_(2_of_2).jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Mont-Saint-Michel._Plan_g%C3%A9n%C3%A9ral_des_souterrains_%2825_octobre_1833%29._-_Plan_g%C3%A9n%C3%A9ral_des_%C3%A9tages_sup%C3%A9rieurs_%2815_novembre_1833%29_-_%28Sign%C3%A9s_Desquesmes.%29_-_btv1b53027695g_%282_of_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "1833date Q",
+  "file": "commons/wc_054_plan-general-des-etages-superieurs-15-novemb.jpg",
+  "parts": [
+   [
+    "abbaye/interieur/salles-diverses",
+    "primaire"
+   ],
+   [
+    "abbaye/interieur/eglise-nef",
+    "secondaire"
+   ],
+   [
+    "documents/plans-gravures",
+    "secondaire"
+   ]
+  ],
+  "width": 2500,
+  "height": 1721,
+  "sub": "Mont-Saint-Michel. Plan général des souterrains (25 octobre 1833). - Plan généra",
+  "note": "",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wc_055_plan-du-mont-saint-michel-viollet-le-duc-dic",
+  "ref": "Commons : Plan du Mont Saint-Michel (Viollet-le-Duc, Diction",
+  "source": "commons-plans",
+  "kind": "carte",
+  "title": "Plan du Mont Saint-Michel (Viollet-le-Duc, Dictionnaire raisonné, 1856)",
+  "author": "Viollet-le-Duc, Eugène-Emmanuel (1814-1879)",
+  "license": "Public domain",
+  "license_url": "",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Plan.mont.Saint.Michel.png",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Plan.mont.Saint.Michel.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "1856",
+  "file": "commons/wc_055_plan-du-mont-saint-michel-viollet-le-duc-dic.jpg",
+  "parts": [
+   [
+    "site/vues-aeriennes",
+    "primaire"
+   ],
+   [
+    "documents/plans-gravures",
+    "secondaire"
+   ]
+  ],
+  "width": 2205,
+  "height": 2500,
+  "sub": "Plans of Mont Saint-Michel Abbey, Plans of Mont Saint-Michel Abbey",
+  "note": "",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wc_056_plan-du-mont-saint-michel-leve-par-p-jaussau",
+  "ref": "Commons : Plan du Mont-Saint-Michel levé par P. Jaussaud dit",
+  "source": "commons-plans",
+  "kind": "carte",
+  "title": "Plan du Mont-Saint-Michel levé par P. Jaussaud dit Labé, 1757 (exemplaire 1)",
+  "author": "Jaussaud, Pierre (17..-17.. ; auteur d'un plan manuscrit). Cartographe",
+  "license": "Public domain",
+  "license_url": "",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Plan_du_Mont-Saint-Michel,_levé_par_Pierre_Jaussaud,_dit_Labé,_soldat_de_la_Compag.e_du_comte_de_Marle_au_reg.t_royal_des_vaisseaux._1757_-_btv1b550041119_(1_of_2).jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Plan_du_Mont-Saint-Michel%2C_lev%C3%A9_par_Pierre_Jaussaud%2C_dit_Lab%C3%A9%2C_soldat_de_la_Compag.e_du_comte_de_Marle_au_reg.t_royal_des_vaisseaux._1757_-_btv1b550041119_%281_of_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "1757date Q",
+  "file": "commons/wc_056_plan-du-mont-saint-michel-leve-par-p-jaussau.jpg",
+  "parts": [
+   [
+    "site/vues-aeriennes",
+    "primaire"
+   ],
+   [
+    "remparts/remparts-cote-mer",
+    "secondaire"
+   ],
+   [
+    "remparts/tour-denis",
+    "secondaire"
+   ],
+   [
+    "documents/plans-gravures",
+    "secondaire"
+   ]
+  ],
+  "width": 1662,
+  "height": 2500,
+  "sub": "Plan du Mont-Saint-Michel, levé par Pierre Jaussaud, dit Labé, soldat de la Comp",
+  "note": "plan militaire : emprise des remparts",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wc_057_plan-du-mont-saint-michel-leve-par-p-jaussau",
+  "ref": "Commons : Plan du Mont-Saint-Michel levé par P. Jaussaud dit",
+  "source": "commons-plans",
+  "kind": "carte",
+  "title": "Plan du Mont-Saint-Michel levé par P. Jaussaud dit Labé, 1757 (exemplaire 2)",
+  "author": "Jaussaud, Pierre (17..-17.. ; auteur d'un plan manuscrit). Cartographe",
+  "license": "Public domain",
+  "license_url": "",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Plan_du_Mont-Saint-Michel,_levé_par_Pierre_Jaussaud,_dit_Labé,_soldat_de_la_Compag.e_du_comte_de_Marle_au_reg.t_royal_des_vaisseaux._1757_-_btv1b550041119_(2_of_2).jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Plan_du_Mont-Saint-Michel%2C_lev%C3%A9_par_Pierre_Jaussaud%2C_dit_Lab%C3%A9%2C_soldat_de_la_Compag.e_du_comte_de_Marle_au_reg.t_royal_des_vaisseaux._1757_-_btv1b550041119_%282_of_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "1757date Q",
+  "file": "commons/wc_057_plan-du-mont-saint-michel-leve-par-p-jaussau.jpg",
+  "parts": [
+   [
+    "site/vues-aeriennes",
+    "primaire"
+   ],
+   [
+    "remparts/remparts-cote-mer",
+    "secondaire"
+   ],
+   [
+    "remparts/tour-denis",
+    "secondaire"
+   ],
+   [
+    "documents/plans-gravures",
+    "secondaire"
+   ]
+  ],
+  "width": 1636,
+  "height": 2500,
+  "sub": "Plan du Mont-Saint-Michel, levé par Pierre Jaussaud, dit Labé, soldat de la Comp",
+  "note": "",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wc_058_corroyer-projet-de-restauration-fa-ade-nord",
+  "ref": "Commons : Corroyer, projet de restauration : façade nord (Me",
+  "source": "commons-plans",
+  "kind": "élévation",
+  "title": "Corroyer, projet de restauration : façade nord (Merveille) et entrée de l'abbaye, 1874",
+  "author": "Auteur indiqué sur la page Commons",
+  "license": "Public domain",
+  "license_url": "",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Édouard_Corroyer,_Projet_de_restauration,_la_façade_nord_et_l’entrée_de_l’abbaye,_photographie_d’un_plan,_1874.jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/%C3%89douard_Corroyer%2C_Projet_de_restauration%2C_la_fa%C3%A7ade_nord_et_l%E2%80%99entr%C3%A9e_de_l%E2%80%99abbaye%2C_photographie_d%E2%80%99un_plan%2C_1874.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "1874",
+  "file": "commons/wc_058_corroyer-projet-de-restauration-fa-ade-nord.jpg",
+  "parts": [
+   [
+    "abbaye/exterieur/merveille-faces",
+    "primaire"
+   ],
+   [
+    "abbaye/exterieur/pignon-nord",
+    "secondaire"
+   ],
+   [
+    "portes-chatelet-grand-degre/chatelet",
+    "secondaire"
+   ]
+  ],
+  "width": 1024,
+  "height": 676,
+  "sub": "Plans of Mont Saint-Michel Abbey, Plans of Mont Saint-Michel Abbey",
+  "note": "dessin lavis ; face nord",
+  "confidence": "catégorie Commons + examen visuel"
  }
 ]
