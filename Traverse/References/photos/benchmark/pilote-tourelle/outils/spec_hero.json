@@ -1,0 +1,1 @@
+{"out": "/workspace/msm-pilot/renders/hero", "fix": ["/workspace/msm-pilot/repo/Traverse/Construction/tourelle_escalier.py"], "cams": [{"id": "hero_tourelle", "loc": [-19.951, -32.756, 99], "look": [-2.472, -12.669, 96.8], "lens": 36, "res": [1280, 720], "ombres": true, "lumiere": [0.35, -0.75, 0.55]}], "ombre_int": 0.4}
