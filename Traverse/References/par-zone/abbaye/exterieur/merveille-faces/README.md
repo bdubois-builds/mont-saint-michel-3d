@@ -1,81 +1,73 @@
 # La Merveille : faces extérieures (nord surtout), contreforts, jardins
 
-Chemin : "abbaye/exterieur/merveille-faces"  ·  verdict de couverture : **bon**  ·  *lacune connue du modèle*
+`abbaye/exterieur/merveille-faces` — verdict de couverture : **BON** (lacune connue du modèle)
 
 Bâtiments de la Merveille (face nord sur la mer, faces est/ouest), contreforts, murs de soutènement, jardins de l'abbaye.
 
-## Contenu
+## Contenu par source
 
-| source | fichiers | licence |
-|---|---|---|
-| Wikimedia Commons (photos) | 44 | CC (voir manifest.csv) |
-| Commons : images extraites de vidéos CC | 0 | CC BY 3.0 (vidéo source) |
-| Panoramax (rue, 14/07/2024, thosam/msm50170/amcrepin) | 0 | CC BY-SA 4.0 |
-| Images extraites de vidéos YouTube | 4 | © auteurs, **ne pas redistribuer** |
+| Source | Images | Remarque |
+|---|---:|---|
+| Wikimedia Commons (CC) | 44 | dossier commons/ |
+| Commons : images extraites de vidéos CC | 0 | dossier commons/ ; usage interne, non versionné |
+| Panoramax (CC BY-SA) | 0 | dossier panoramax/ ; URL dans le manifest |
+| Images de vidéos YouTube | 4 | dossier video/ ; **jamais versionnées**, URL + horodatage dans le manifest |
 
-Photos primaires sûres (CC, non marquées à confirmer) : **34**. À confirmer : 14.
+Photos exploitables (Commons + Panoramax, hors « à confirmer ») : **34** sur 44 ; incertaines : 10.
 
-Dossiers : "commons/", "panoramax/", "video/" (liens en dur vers la bibliothèque ; un fichier peut apparaître dans plusieurs parties). Toutes les métadonnées de chaque fichier sont dans "manifest.csv".
+## 5 meilleures références
 
-## Les 5 meilleures références
+1. `commons/abbaye-exterieur-divers_002.jpg` — tag primaire, verifie a l'oeil, 70.6 Mpx
+2. `commons/abbaye-exterieur-divers_009.jpg` — tag primaire, verifie a l'oeil, 50.0 Mpx, note : contreforts moussus vus d'en bas
+3. `commons/abbaye-exterieur-divers_031.jpg` — tag primaire, verifie a l'oeil, 10.1 Mpx, prise de vue depuis le SO (GPS, 88 m)
+4. `commons/abbaye-exterieur-divers_037.jpg` — tag primaire, verifie a l'oeil, 6.1 Mpx, prise de vue depuis le NE (GPS, 63 m)
+5. `commons/abbaye-exterieur-divers_059.jpg` — tag primaire, verifie a l'oeil, 24.0 Mpx, prise de vue depuis le N (GPS, 284 m), note : tour jaune ; a confirmer
 
-| # | fichier | pourquoi |
-|---|---|---|
-| 1 | commons/abbaye-exterieur-divers_002.jpg | Commons CC BY 2.0, 70.6 Mpx, identifié à l'œil |
-| 2 | commons/abbaye-exterieur-divers_009.jpg | Commons CC BY 2.0, 50.0 Mpx, identifié à l'œil |
-| 3 | commons/abbaye-exterieur-divers_023.jpg | Commons CC BY 3.0, 12.0 Mpx, identifié à l'œil |
-| 4 | commons/abbaye-exterieur-divers_031.jpg | Commons CC BY 3.0, 10.1 Mpx, identifié à l'œil, prise depuis le secteur SO à 88 m |
-| 5 | commons/abbaye-exterieur-divers_017.jpg | Commons CC BY-SA 4.0, 18.0 Mpx, identifié à l'œil |
+_Sélection automatique (rôle, confiance du classement, résolution, cap/GPS, netteté) puis vérifiée sur la planche ; à revalider à l'œil avant de s'y fier._
 
-## Directions de vue
+## Directions couvertes / manquantes
 
-Secteur de prise de vue (position du photographe vue du Mont, CC seulement) : N 1, NE 1, E 0, SE 2, S 0, SO 2, O 0, NO 0. 
-Secteurs sans photo : E, S, O, NO. Cap connu : 0 photos sur 44. (secteur uniquement valable quand le photographe est à plus de 60 m de la croisée.)
+Secteur de la caméra par rapport au Mont (GPS Commons/Panoramax, caméra à plus de 60 m du centre ; indicatif, GPS à ±10–50 m) : N:1, NE:1, SE:2, SO:2
 
-Étiquettes de lieu les plus fréquentes : Abbaye - extérieur (vue non précisée) (22), La Merveille (18), La Merveille (extérieur) (4), sentier exterieur / remparts nord ? / base (2), drone FPV chevet, tourelle d'escalier, arcs-boutants (1), choeur de face haut (1).
+Images vidéo (4) : orientation inconnue, déduite à l'œil ; voir la colonne flag du manifest.
 
-## Problèmes connus du modèle
+**Secteurs sans photo GPS : E, S, O, NO**
+
+## Problèmes connus du modèle pour cette partie
 
 Murs trop plats et lisses en contre-plongée, maçonnerie trop claire (vues basse_sud_rocher, basse_nord_baie) ; bois de l'abbaye absent.
 
-Références déjà dans le dépôt :
-- dépôt : "Traverse/References/photos/benchmark/vues-360/basse_nord_baie.jpg" (comparaison modèle / photo existante)
-- dépôt : "Traverse/References/photos/benchmark/vues-360/basse_sud_rocher.jpg" (comparaison modèle / photo existante)
-- dépôt : "Traverse/References/photos/benchmark/vues-360/orbite_338.jpg" (comparaison modèle / photo existante)
+## Comparaisons déjà dans le dépôt
 
-## À confirmer (14)
+- branche `references/photo-benchmark` : `Traverse/References/photos/benchmark/pairs/21_merveille_ext-nord.jpg` (planche réf. / rendu)
+- branche `references/photo-benchmark` : `Traverse/References/photos/benchmark/renders/merveille_ext-nord_model10.jpg` (planche réf. / rendu)
+- branche `references/photo-benchmark` : `Traverse/References/photos/benchmark/renders/ext_nord_pleine-mer.jpg` (planche réf. / rendu)
 
-| fichier | note |
-|---|---|
-| abbaye-exterieur-divers_027.jpg | mur sur rocher + escalier ; a confirmer |
-| abbaye-exterieur-divers_059.jpg | tour jaune ; a confirmer |
-| abbaye-exterieur-divers_001.jpg | Dortoir (titre) - mur a porte cintree ; face a confirmer |
-| abbaye-exterieur-divers_010.jpg | a confirmer |
-| abbaye-exterieur-divers_011.jpg | passerelle entre contreforts, a confirmer |
-| abbaye-exterieur-divers_066.jpg | a confirmer |
-| abbaye-exterieur-divers_029.jpg | a confirmer |
-| abbaye-exterieur-divers_041.jpg | batiment a fenetres romanes ; logis/Aquilon ? a confirmer |
-| abbaye-exterieur-divers_038.jpg | a confirmer |
-| abbaye-exterieur-divers_021.jpg | rocher + mur ; secteur a confirmer |
-| gopro_00584.jpg | batiments/murs sous l'abbaye ; a confirmer |
-| ovri_21822.jpg | contreforts vus d'en bas ; a confirmer |
-| ovri_21884.jpg | contreforts vus d'en bas ; a confirmer |
-| gopro_00968.jpg | cour vue d'en haut ; a confirmer |
+## LiDAR / relevé
 
-## LiDAR
+Source : LiDAR HD IGN, dalle 0367-6847 (mission 25LHDEE, 4 mars 2026, Licence Ouverte 2.0), 14,8 M de points, reprojetée dans le repère Blender (origine L93 367 760 / 6 846 810 ; Z NGF-IGN69). Aérien : 12–40 pts/m² sur les toits, mais seulement ~0,5–2 pts/m² sur les murs verticaux. Zone la mieux couverte par le LiDAR : ≈40 pts/m² (plusieurs bandes de vol). Vue de dessus : emprise de la Merveille, cour et toits nets, sommet des toits 92,8 m NGF. Mur nord : 5 345 points verticaux pour ≈65×40 m (≈2,1 pts/m²) ; la coupe nord-sud montre le profil en gradins du mur et des contreforts de ≈92 m (toit) jusqu'à ≈50 m (rocher), puis le rocher qui plonge. Trous : la végétation haute (≈95 000 pts) masque le pied du mur et le rocher ; pas de détail de baies. Figure : lidar/lidar_merveille-face-nord.png
 
-**BON pour le gabarit, aucun pour le détail**
+![lidar_merveille-face-nord.png](lidar/lidar_merveille-face-nord.png)
 
-La mieux couverte des lacunes : ~40 pts/m² sur la zone, ~2,1 pts/m² sur le mur nord (5 345 points verticaux pour ~2 600 m²). La coupe nord-sud montre le profil exact du mur et des contreforts depuis le toit (~92,8 m NGF) jusqu'au rocher (~50 m) puis la pente du rocher. Fenêtres, arcs et textures non lisibles.
+## Images à confirmer (14)
 
-![LiDAR](lidar/lidar_merveille-face-nord.png)
+- `commons/abbaye-exterieur-divers_001.jpg` : Dortoir (titre) - mur a porte cintree ; face a confirmer
+- `commons/abbaye-exterieur-divers_010.jpg` : a confirmer
+- `commons/abbaye-exterieur-divers_011.jpg` : passerelle entre contreforts, a confirmer
+- `commons/abbaye-exterieur-divers_021.jpg` : rocher + mur ; secteur a confirmer
+- `commons/abbaye-exterieur-divers_027.jpg` : mur sur rocher + escalier ; a confirmer
+- `commons/abbaye-exterieur-divers_029.jpg` : a confirmer
+- `commons/abbaye-exterieur-divers_038.jpg` : a confirmer
+- `commons/abbaye-exterieur-divers_041.jpg` : batiment a fenetres romanes ; logis/Aquilon ? a confirmer
+- `commons/abbaye-exterieur-divers_059.jpg` : tour jaune ; a confirmer
+- `commons/abbaye-exterieur-divers_066.jpg` : a confirmer
+- `video/gopro_00584.jpg` : batiments/murs sous l'abbaye ; a confirmer
+- `video/gopro_00968.jpg` : cour vue d'en haut ; a confirmer
+- `video/ovri_21822.jpg` : contreforts vus d'en bas ; a confirmer
+- `video/ovri_21884.jpg` : contreforts vus d'en bas ; a confirmer
 
-Données : Tuile IGN LiDAR HD 0367_6847 (COPC LAZ, 14,79 M de points, fichier créé le 28/11/2026, mission 25LHDEE ; Licence Ouverte 2.0), classes sol / bâti / végétation / eau. Sur le Mont : ~25 à 40 pts/m² sur les toits, ~1 à 2 pts/m² sur les murs verticaux. Voir INDEX.md.
+## Fichiers
 
-## Planches-contact
-
-![CC](contact_sheet_cc.jpg)
-
-Photos CC (44 premières sur 44, par score). Numéros = ordre de la planche.
-
-Planche vidéo locale (non versionnée) : "contact_sheet_video.jpg".
+- `contact_sheet.jpg` : 36 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.
+- `manifest_partie.csv` : une ligne par image (licence, URL, horodatage).
+- Les fichiers de commons/, panoramax/, video/ sont des liens physiques vers les originaux (pas de copie).

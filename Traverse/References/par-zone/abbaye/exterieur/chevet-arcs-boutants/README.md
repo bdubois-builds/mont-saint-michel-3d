@@ -1,60 +1,59 @@
 # Chevet, chœur gothique et arcs-boutants
 
-Chemin : "abbaye/exterieur/chevet-arcs-boutants"  ·  verdict de couverture : **bon**
+`abbaye/exterieur/chevet-arcs-boutants` — verdict de couverture : **BON**
 
 Extrémité est de l'abbatiale : chevet flamboyant, déambulatoire, arcs-boutants, pinacles et verrières hautes.
 
-## Contenu
+## Contenu par source
 
-| source | fichiers | licence |
-|---|---|---|
-| Wikimedia Commons (photos) | 20 | CC (voir manifest.csv) |
-| Commons : images extraites de vidéos CC | 3 | CC BY 3.0 (vidéo source) |
-| Panoramax (rue, 14/07/2024, thosam/msm50170/amcrepin) | 0 | CC BY-SA 4.0 |
-| Images extraites de vidéos YouTube | 11 | © auteurs, **ne pas redistribuer** |
+| Source | Images | Remarque |
+|---|---:|---|
+| Wikimedia Commons (CC) | 20 | dossier commons/ |
+| Commons : images extraites de vidéos CC | 3 | dossier commons/ ; usage interne, non versionné |
+| Panoramax (CC BY-SA) | 0 | dossier panoramax/ ; URL dans le manifest |
+| Images de vidéos YouTube | 11 | dossier video/ ; **jamais versionnées**, URL + horodatage dans le manifest |
 
-Photos primaires sûres (CC, non marquées à confirmer) : **22**. À confirmer : 2.
+Photos exploitables (Commons + Panoramax, hors « à confirmer ») : **19** sur 20 ; incertaines : 1.
 
-Dossiers : "commons/", "panoramax/", "video/" (liens en dur vers la bibliothèque ; un fichier peut apparaître dans plusieurs parties). Toutes les métadonnées de chaque fichier sont dans "manifest.csv".
+## 5 meilleures références
 
-## Les 5 meilleures références
+1. `commons/abbatiale-exterieur-fleche_006.jpg` — tag primaire, tag du manifest, 43.5 Mpx, prise de vue depuis le SE (GPS, 133 m)
+2. `commons/abbaye-exterieur-divers_024.jpg` — tag primaire, verifie a l'oeil, 12.0 Mpx, note : details de pinacles/gargouilles
+3. `commons/abbatiale-exterieur-fleche_007.jpg` — tag primaire, tag du manifest, 36.2 Mpx
+4. `commons/abbatiale-exterieur-fleche_012.jpg` — tag primaire, tag du manifest, 5.9 Mpx, cap N
+5. `commons/abbatiale-exterieur-fleche_018.jpg` — tag primaire, tag du manifest, 5.9 Mpx, cap N
 
-| # | fichier | pourquoi |
-|---|---|---|
-| 1 | commons/abbaye-exterieur-divers_024.jpg | Commons CC BY-SA 4.0, 12.0 Mpx, identifié à l'œil |
-| 2 | commons/abbatiale-exterieur-fleche_006.jpg | Commons CC BY-SA 4.0, 43.5 Mpx, étiquette source, prise depuis le secteur SE à 133 m |
-| 3 | commons/abbatiale-exterieur-fleche_007.jpg | Commons CC BY 2.0, 36.2 Mpx, étiquette source |
-| 4 | commons/abbatiale-exterieur-fleche_008.jpg | Commons CC BY-SA 4.0, 24.1 Mpx, étiquette source |
-| 5 | commons/abbatiale-exterieur-fleche_012.jpg | Commons Public domain, 5.9 Mpx, étiquette source, cap N (cap EXIF/Commons) |
+_Sélection automatique (rôle, confiance du classement, résolution, cap/GPS, netteté) puis vérifiée sur la planche ; à revalider à l'œil avant de s'y fier._
 
-## Directions de vue
+## Directions couvertes / manquantes
 
-Secteur de prise de vue (position du photographe vue du Mont, CC seulement) : N 0, NE 1, E 0, SE 1, S 0, SO 0, O 0, NO 0. 
-Secteurs sans photo : N, E, S, SO, O, NO. Cap connu : 4 photos sur 23. (secteur uniquement valable quand le photographe est à plus de 60 m de la croisée.)
+Secteur de la caméra par rapport au Mont (GPS Commons/Panoramax, caméra à plus de 60 m du centre ; indicatif, GPS à ±10–50 m) : NE:1, SE:1
 
-Étiquettes de lieu les plus fréquentes : Abbatiale - extérieur (chevet, arcs-boutants) (18), drone chevet / tour (4), drone abbatiale flanc sud / ouest (4), Abbaye vue depuis le bourg (flèche, chevet) (3), drone FPV chevet, tourelle d'escalier, arcs-boutants (3), Abbaye - extérieur (vue non précisée) (2).
+Caps EXIF connus : N:4
 
-## Problèmes connus du modèle
+Images vidéo (11) : orientation inconnue, déduite à l'œil ; voir la colonne flag du manifest.
+
+**Secteurs sans photo GPS : N, E, S, SO, O, NO**
+
+## Problèmes connus du modèle pour cette partie
 
 Verrières du chœur rendues blanches et opaques au lieu de sombres ; maçonnerie trop claire et régulière ; pinacles corrects (vues orbite_068, 090).
 
-Références déjà dans le dépôt :
-- dépôt : "Traverse/References/photos/benchmark/vues-360/orbite_045.jpg" (comparaison modèle / photo existante)
-- dépôt : "Traverse/References/photos/benchmark/vues-360/orbite_068.jpg" (comparaison modèle / photo existante)
-- dépôt : "Traverse/References/photos/benchmark/vues-360/orbite_090.jpg" (comparaison modèle / photo existante)
-- dépôt : "Traverse/References/photos/benchmark/vues-360/orbite_113.jpg" (comparaison modèle / photo existante)
+## Comparaisons déjà dans le dépôt
 
-## À confirmer (2)
+- branche `references/photo-benchmark` : `Traverse/References/photos/benchmark/renders/abbatiale_chevet_model19.jpg` (planche réf. / rendu)
 
-| fichier | note |
-|---|---|
-| abbaye-exterieur-divers_049.jpg | noir et blanc, chevet/nef vus d'en bas ; a confirmer |
-| gopro_00612.jpg | tourelle conique visible ; a confirmer |
+## LiDAR / relevé
 
-## Planches-contact
+Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'ensemble : `site/vues-aeriennes/lidar/lidar_overview_topdown.png`.
 
-![CC](contact_sheet_cc.jpg)
+## Images à confirmer (2)
 
-Photos CC (23 premières sur 23, par score). Numéros = ordre de la planche.
+- `commons/abbaye-exterieur-divers_049.jpg` : noir et blanc, chevet/nef vus d'en bas ; a confirmer
+- `video/gopro_00612.jpg` : tourelle conique visible ; a confirmer
 
-Planche vidéo locale (non versionnée) : "contact_sheet_video.jpg".
+## Fichiers
+
+- `contact_sheet.jpg` : 34 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.
+- `manifest_partie.csv` : une ligne par image (licence, URL, horodatage).
+- Les fichiers de commons/, panoramax/, video/ sont des liens physiques vers les originaux (pas de copie).

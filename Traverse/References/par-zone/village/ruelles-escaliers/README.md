@@ -1,88 +1,83 @@
 # Ruelles, venelles et escaliers
 
-Chemin : "village/ruelles-escaliers"  ·  verdict de couverture : **partiel** (71% des photos CC à confirmer)  ·  *lacune connue du modèle*
+`village/ruelles-escaliers` — verdict de couverture : **PARTIEL** (lacune connue du modèle)
 
 Venelles, Chemin des Remparts, escaliers du bourg, murs de soutènement, ruelle des Cocus (aucune photo nommée).
 
-## Contenu
+## Contenu par source
 
-| source | fichiers | licence |
-|---|---|---|
-| Wikimedia Commons (photos) | 4 | CC (voir manifest.csv) |
-| Commons : images extraites de vidéos CC | 12 | CC BY 3.0 (vidéo source) |
-| Panoramax (rue, 14/07/2024, thosam/msm50170/amcrepin) | 1 | CC BY-SA 4.0 |
-| Images extraites de vidéos YouTube | 62 | © auteurs, **ne pas redistribuer** |
+| Source | Images | Remarque |
+|---|---:|---|
+| Wikimedia Commons (CC) | 4 | dossier commons/ |
+| Commons : images extraites de vidéos CC | 12 | dossier commons/ ; usage interne, non versionné |
+| Panoramax (CC BY-SA) | 1 | dossier panoramax/ ; URL dans le manifest |
+| Images de vidéos YouTube | 62 | dossier video/ ; **jamais versionnées**, URL + horodatage dans le manifest |
 
-Photos primaires sûres (CC, non marquées à confirmer) : **5**. À confirmer : 23.
+Photos exploitables (Commons + Panoramax, hors « à confirmer ») : **5** sur 5 ; incertaines : 0.
 
-Dossiers : "commons/", "panoramax/", "video/" (liens en dur vers la bibliothèque ; un fichier peut apparaître dans plusieurs parties). Toutes les métadonnées de chaque fichier sont dans "manifest.csv".
+## 5 meilleures références
 
-## Les 5 meilleures références
+1. `commons/village-grande-rue_057.jpg` — tag primaire, titre/description, 13.8 Mpx, cap NW, prise de vue depuis le SE (GPS, 127 m)
+2. `commons/village-grande-rue_094.jpg` — tag primaire, titre/description, 13.8 Mpx, cap NW, prise de vue depuis le SE (GPS, 123 m)
+3. `commons/village-grande-rue_027.jpg` — tag primaire, titre/description, 12.0 Mpx, prise de vue depuis le NE (GPS, 106 m)
+4. `commons/village-grande-rue_019.jpg` — tag primaire, titre/description, 24.0 Mpx
+5. `panoramax/panoramax_t1_b3eeeb10.jpg` — tag primaire, tag du manifest, vue de rue Panoramax CC BY-SA
 
-| # | fichier | pourquoi |
-|---|---|---|
-| 1 | commons/village-grande-rue_057.jpg | Commons CC BY-SA 4.0, 13.8 Mpx, titre/description, cap NW (cap EXIF/Commons) |
-| 2 | commons/village-grande-rue_094.jpg | Commons CC BY-SA 4.0, 13.8 Mpx, titre/description, cap NW (cap EXIF/Commons) |
-| 3 | commons/village-grande-rue_027.jpg | Commons CC BY 3.0, 12.0 Mpx, titre/description, prise depuis le secteur NE à 106 m |
-| 4 | commons/village-grande-rue_019.jpg | Commons CC0, 24.0 Mpx, titre/description |
-| 5 | panoramax/panoramax_t1_b3eeeb10.jpg | Panoramax CC BY-SA 4.0, 2.8 Mpx, étiquette source |
+_Sélection automatique (rôle, confiance du classement, résolution, cap/GPS, netteté) puis vérifiée sur la planche ; à revalider à l'œil avant de s'y fier._
 
-## Directions de vue
+## Directions couvertes / manquantes
 
-Secteur de prise de vue (position du photographe vue du Mont, CC seulement) : N 0, NE 1, E 0, SE 2, S 0, SO 0, O 0, NO 0. 
-Secteurs sans photo : N, E, S, SO, O, NO. Cap connu : 2 photos sur 17.
+Secteur de la caméra par rapport au Mont (GPS Commons/Panoramax, caméra à plus de 60 m du centre ; indicatif, GPS à ±10–50 m) : NE:1, SE:2
 
-Étiquettes de lieu les plus fréquentes : chemin des remparts / escaliers / murs de soutenement (24), Bourg : ruelles, escaliers et façades (emplacement exact à confirmer) (12), escaliers et remparts (10), Saint-Pierre / ruelles (9), ruelles hautes, murs, rocher (8), ruelles hautes / Saint-Pierre (5).
+Caps EXIF connus : NW:2
 
-## Problèmes connus du modèle
+Images vidéo (62) : orientation inconnue, déduite à l'œil ; voir la colonne flag du manifest.
+
+**Secteurs sans photo GPS : N, E, S, SO, O, NO**
+
+## Problèmes connus du modèle pour cette partie
 
 Venelles presque sans photos ; reliefs d'encadrements réduits dans la ruelle des Cocus ; mains courantes des venelles : une trop courte non construite.
 
-Références déjà dans le dépôt :
-- branche rue-fidelite-photos : "Traverse/Construction/Rue/zones/venelles/RAPPORT.md" et "Traverse/Controle/Rue/venelles-avant-apres.jpg"
+## Comparaisons déjà dans le dépôt
 
-## À confirmer (23)
+- branche `rue-fidelite-photos` : `Traverse/Controle/Rue/venelles-avant-apres.jpg`
+- branche `rue-fidelite-photos` : `Traverse/Construction/Rue/zones/venelles/RAPPORT.md`
 
-| fichier | note |
-|---|---|
-| village-grande-rue_029.jpg | emplacement exact a confirmer |
-| village-grande-rue_030.jpg | emplacement exact a confirmer |
-| village-grande-rue_031.jpg | emplacement exact a confirmer |
-| village-grande-rue_032.jpg | emplacement exact a confirmer |
-| village-grande-rue_033.jpg | emplacement exact a confirmer |
-| village-grande-rue_034.jpg | emplacement exact a confirmer |
-| village-grande-rue_035.jpg | emplacement exact a confirmer |
-| village-grande-rue_036.jpg | emplacement exact a confirmer |
-| village-grande-rue_037.jpg | emplacement exact a confirmer |
-| village-grande-rue_038.jpg | emplacement exact a confirmer |
-| village-grande-rue_039.jpg | emplacement exact a confirmer |
-| village-grande-rue_040.jpg | emplacement exact a confirmer |
-| mb10_05800.jpg | zone Saint-Pierre a confirmer |
-| mb10_05900.jpg | zone Saint-Pierre a confirmer |
-| mb10_06000.jpg | zone Saint-Pierre a confirmer |
-| mb10_06100.jpg | zone Saint-Pierre a confirmer |
-| mb10_06200.jpg | zone Saint-Pierre a confirmer |
-| mb10_06312.jpg | zone Saint-Pierre a confirmer |
-| mb10_06400.jpg | zone Saint-Pierre a confirmer |
-| mb10_06500.jpg | zone Saint-Pierre a confirmer |
-| mb10_06608.jpg | zone Saint-Pierre a confirmer |
-| ovri_05408.jpg | zone Saint-Pierre a confirmer |
-| ovri_05558.jpg | zone Saint-Pierre a confirmer |
+## LiDAR / relevé
 
-## LiDAR
+Source : LiDAR HD IGN, dalle 0367-6847 (mission 25LHDEE, 4 mars 2026, Licence Ouverte 2.0), 14,8 M de points, reprojetée dans le repère Blender (origine L93 367 760 / 6 846 810 ; Z NGF-IGN69). Aérien : 12–40 pts/m² sur les toits, mais seulement ~0,5–2 pts/m² sur les murs verticaux. Ruelles et escaliers : le sol n'est visible que là où la ruelle est découverte. Part des centres de voies avec au moins un point de sol classé : Escalier de la Poste 89 %, Ruelle des Cocus 80 % (médiane 8 pts de sol à moins de 1,5 m), Escalier du Gué 78 %, Grand Degré 80 %, Truie qui File 94 %, **mais Chemin des Remparts 31 %, Ruelle de l'Église 29 %, Ruelle du Cimetière 40 %, Escalier de la Tour de la Liberté 20 %** (voies sous porches, murs, arbres). Les marches individuelles ne sont pas résolues. Données : tools/lidar/metrics_lanes.json. Figure : lidar/lidar_ruelles-escaliers.png
 
-**PARTIEL — ruelles ouvertes oui, ruelles couvertes non**
+![lidar_ruelles-escaliers.png](lidar/lidar_ruelles-escaliers.png)
 
-Sol classé visible sur 80-100 % des points de contrôle de l'escalier de la Poste, de la ruelle des Cocus (80 %, mais ~8 pts), du Grand Degré (80 %) et de l'escalier du Gué (78 %) ; seulement 25-31 % le long du Chemin de Ronde abbatial et du Chemin des Remparts (passages couverts ou sous arbres). Altitude de la pente exploitable, marches individuelles non.
+## Images à confirmer (23)
 
-![LiDAR](lidar/lidar_ruelles-escaliers.png)
+- `commons/village-grande-rue_029.jpg` : emplacement exact a confirmer
+- `commons/village-grande-rue_030.jpg` : emplacement exact a confirmer
+- `commons/village-grande-rue_031.jpg` : emplacement exact a confirmer
+- `commons/village-grande-rue_032.jpg` : emplacement exact a confirmer
+- `commons/village-grande-rue_033.jpg` : emplacement exact a confirmer
+- `commons/village-grande-rue_034.jpg` : emplacement exact a confirmer
+- `commons/village-grande-rue_035.jpg` : emplacement exact a confirmer
+- `commons/village-grande-rue_036.jpg` : emplacement exact a confirmer
+- `commons/village-grande-rue_037.jpg` : emplacement exact a confirmer
+- `commons/village-grande-rue_038.jpg` : emplacement exact a confirmer
+- `commons/village-grande-rue_039.jpg` : emplacement exact a confirmer
+- `commons/village-grande-rue_040.jpg` : emplacement exact a confirmer
+- `video/mb10_05800.jpg` : zone Saint-Pierre a confirmer
+- `video/mb10_05900.jpg` : zone Saint-Pierre a confirmer
+- `video/mb10_06000.jpg` : zone Saint-Pierre a confirmer
+- `video/mb10_06100.jpg` : zone Saint-Pierre a confirmer
+- `video/mb10_06200.jpg` : zone Saint-Pierre a confirmer
+- `video/mb10_06312.jpg` : zone Saint-Pierre a confirmer
+- `video/mb10_06400.jpg` : zone Saint-Pierre a confirmer
+- `video/mb10_06500.jpg` : zone Saint-Pierre a confirmer
+- `video/mb10_06608.jpg` : zone Saint-Pierre a confirmer
+- `video/ovri_05408.jpg` : zone Saint-Pierre a confirmer
+- `video/ovri_05558.jpg` : zone Saint-Pierre a confirmer
 
-Données : Tuile IGN LiDAR HD 0367_6847 (COPC LAZ, 14,79 M de points, fichier créé le 28/11/2026, mission 25LHDEE ; Licence Ouverte 2.0), classes sol / bâti / végétation / eau. Sur le Mont : ~25 à 40 pts/m² sur les toits, ~1 à 2 pts/m² sur les murs verticaux. Voir INDEX.md.
+## Fichiers
 
-## Planches-contact
-
-![CC](contact_sheet_cc.jpg)
-
-Photos CC (17 premières sur 17, par score). Numéros = ordre de la planche.
-
-Planche vidéo locale (non versionnée) : "contact_sheet_video.jpg".
+- `contact_sheet.jpg` : 36 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.
+- `manifest_partie.csv` : une ligne par image (licence, URL, horodatage).
+- Les fichiers de commons/, panoramax/, video/ sont des liens physiques vers les originaux (pas de copie).

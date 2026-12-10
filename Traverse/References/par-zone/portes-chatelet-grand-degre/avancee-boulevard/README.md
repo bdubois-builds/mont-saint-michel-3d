@@ -1,63 +1,67 @@
 # Porte de l'Avancée, Boulevard, entrée du bourg, michelettes
 
-Chemin : "portes-chatelet-grand-degre/avancee-boulevard"  ·  verdict de couverture : **bon**
+`portes-chatelet-grand-degre/avancee-boulevard` — verdict de couverture : **BON**
 
 Entrée du bourg : cour de l'Avancée, corps de garde, porte du Boulevard / des Bourgeois, bombardes.
 
-## Contenu
+## Contenu par source
 
-| source | fichiers | licence |
-|---|---|---|
-| Wikimedia Commons (photos) | 34 | CC (voir manifest.csv) |
-| Commons : images extraites de vidéos CC | 0 | CC BY 3.0 (vidéo source) |
-| Panoramax (rue, 14/07/2024, thosam/msm50170/amcrepin) | 15 | CC BY-SA 4.0 |
-| Images extraites de vidéos YouTube | 7 | © auteurs, **ne pas redistribuer** |
+| Source | Images | Remarque |
+|---|---:|---|
+| Wikimedia Commons (CC) | 34 | dossier commons/ |
+| Commons : images extraites de vidéos CC | 0 | dossier commons/ ; usage interne, non versionné |
+| Panoramax (CC BY-SA) | 15 | dossier panoramax/ ; URL dans le manifest |
+| Images de vidéos YouTube | 7 | dossier video/ ; **jamais versionnées**, URL + horodatage dans le manifest |
 
-Photos primaires sûres (CC, non marquées à confirmer) : **49**. À confirmer : 7.
+Photos exploitables (Commons + Panoramax, hors « à confirmer ») : **49** sur 49 ; incertaines : 0.
 
-Dossiers : "commons/", "panoramax/", "video/" (liens en dur vers la bibliothèque ; un fichier peut apparaître dans plusieurs parties). Toutes les métadonnées de chaque fichier sont dans "manifest.csv".
+## 5 meilleures références
 
-## Les 5 meilleures références
+1. `commons/village-portes-entree_008.jpg` — tag primaire, tag du manifest, 12.2 Mpx, cap NE, prise de vue depuis le S (GPS, 129 m)
+2. `commons/village-portes-entree_014.jpg` — tag primaire, tag du manifest, 12.2 Mpx, cap N, prise de vue depuis le S (GPS, 190 m)
+3. `commons/village-portes-entree_001.jpg` — tag primaire, tag du manifest, 25.8 Mpx, prise de vue depuis le N (GPS, 284 m)
+4. `commons/village-portes-entree_004.jpg` — tag primaire, tag du manifest, 24.0 Mpx, prise de vue depuis le N (GPS, 284 m)
+5. `commons/village-portes-entree_023.jpg` — tag primaire, tag du manifest, 17.9 Mpx, prise de vue depuis le SE (GPS, 150 m)
 
-| # | fichier | pourquoi |
-|---|---|---|
-| 1 | commons/village-portes-entree_008.jpg | Commons CC BY-SA 4.0, 12.2 Mpx, étiquette source, cap NE (cap EXIF/Commons) |
-| 2 | commons/village-portes-entree_014.jpg | Commons CC BY-SA 4.0, 12.2 Mpx, étiquette source, cap N (cap EXIF/Commons) |
-| 3 | commons/village-portes-entree_001.jpg | Commons CC BY-SA 2.0, 25.8 Mpx, étiquette source, prise depuis le secteur N à 284 m |
-| 4 | commons/village-portes-entree_003.jpg | Commons CC BY 2.0, 36.2 Mpx, étiquette source |
-| 5 | commons/village-portes-entree_004.jpg | Commons CC BY-SA 2.0, 24.0 Mpx, étiquette source, prise depuis le secteur N à 284 m |
+_Sélection automatique (rôle, confiance du classement, résolution, cap/GPS, netteté) puis vérifiée sur la planche ; à revalider à l'œil avant de s'y fier._
 
-## Directions de vue
+## Directions couvertes / manquantes
 
-Secteur de prise de vue (position du photographe vue du Mont, CC seulement) : N 3, NE 0, E 0, SE 1, S 12, SO 3, O 0, NO 0. 
-Secteurs sans photo : NE, E, O, NO. Cap connu : 5 photos sur 49.
+Secteur de la caméra par rapport au Mont (GPS Commons/Panoramax, caméra à plus de 60 m du centre ; indicatif, GPS à ±10–50 m) : N:3, SE:1, S:12, SO:3
 
-Étiquettes de lieu les plus fréquentes : entree (15), Porte de l'Avancée (12), Entrée du bourg (10), Michelettes (bombardes) (8), portes d'entree (4), portes / entree du bourg (3).
+Caps EXIF connus : NE:1, N:1
 
-## Problèmes connus du modèle
+Images vidéo (7) : orientation inconnue, déduite à l'œil ; voir la colonne flag du manifest.
+
+**Secteurs sans photo GPS : NE, E, O, NO**
+
+## Problèmes connus du modèle pour cette partie
 
 Halle de l'entrée, pont-levis, coursive de l'Avancée refaits (branche rue-fidelite-photos).
 
-Références déjà dans le dépôt :
-- branche rue-fidelite-photos : "Traverse/Construction/Rue/zones/entree/RAPPORT.md" et "Traverse/Controle/Rue/entree-photo-avant-apres.jpg"
-- branche rue-fidelite-photos : "Traverse/Construction/Rue/zones/avancee/RAPPORT.md" et "Traverse/Controle/Rue/avancee-avant-apres.jpg"
+## Comparaisons déjà dans le dépôt
 
-## À confirmer (7)
+- branche `rue-fidelite-photos` : `Traverse/Controle/Rue/entree-photo-avant-apres.jpg`
+- branche `rue-fidelite-photos` : `Traverse/Controle/Rue/avancee-avant-apres.jpg`
+- branche `rue-fidelite-photos` : `Traverse/Construction/Rue/zones/entree/RAPPORT.md`
+- branche `rue-fidelite-photos` : `Traverse/Construction/Rue/zones/avancee/RAPPORT.md`
 
-| fichier | note |
-|---|---|
-| h6zp_09750.jpg | portes d'entree ; Roy/Boulevard a confirmer |
-| ovri_01162.jpg | portes d'entree ; Roy/Boulevard a confirmer |
-| h6zp_09950.jpg | portes d'entree ; Roy/Boulevard a confirmer |
-| h6zp_09858.jpg | portes d'entree ; Roy/Boulevard a confirmer |
-| h6zp_10050.jpg | portes d'entree ; Roy/Boulevard a confirmer |
-| ovri_01258.jpg | portes d'entree ; Roy/Boulevard a confirmer |
-| ovri_01062.jpg | portes d'entree ; Roy/Boulevard a confirmer |
+## LiDAR / relevé
 
-## Planches-contact
+Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'ensemble : `site/vues-aeriennes/lidar/lidar_overview_topdown.png`.
 
-![CC](contact_sheet_cc.jpg)
+## Images à confirmer (7)
 
-Photos CC (48 premières sur 49, par score). Numéros = ordre de la planche.
+- `video/h6zp_09750.jpg` : portes d'entree ; Roy/Boulevard a confirmer
+- `video/h6zp_09858.jpg` : portes d'entree ; Roy/Boulevard a confirmer
+- `video/h6zp_09950.jpg` : portes d'entree ; Roy/Boulevard a confirmer
+- `video/h6zp_10050.jpg` : portes d'entree ; Roy/Boulevard a confirmer
+- `video/ovri_01062.jpg` : portes d'entree ; Roy/Boulevard a confirmer
+- `video/ovri_01162.jpg` : portes d'entree ; Roy/Boulevard a confirmer
+- `video/ovri_01258.jpg` : portes d'entree ; Roy/Boulevard a confirmer
 
-Planche vidéo locale (non versionnée) : "contact_sheet_video.jpg".
+## Fichiers
+
+- `contact_sheet.jpg` : 36 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.
+- `manifest_partie.csv` : une ligne par image (licence, URL, horodatage).
+- Les fichiers de commons/, panoramax/, video/ sont des liens physiques vers les originaux (pas de copie).

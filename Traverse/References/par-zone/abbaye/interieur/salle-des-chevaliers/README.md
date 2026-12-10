@@ -1,58 +1,55 @@
 # Salle des Chevaliers
 
-Chemin : "abbaye/interieur/salle-des-chevaliers"  ·  verdict de couverture : **bon**
+`abbaye/interieur/salle-des-chevaliers` — verdict de couverture : **BON**
 
 Scriptorium : voûtes d'ogives, cheminées, quatre vaisseaux.
 
-## Contenu
+## Contenu par source
 
-| source | fichiers | licence |
-|---|---|---|
-| Wikimedia Commons (photos) | 35 | CC (voir manifest.csv) |
-| Commons : images extraites de vidéos CC | 0 | CC BY 3.0 (vidéo source) |
-| Panoramax (rue, 14/07/2024, thosam/msm50170/amcrepin) | 0 | CC BY-SA 4.0 |
-| Images extraites de vidéos YouTube | 9 | © auteurs, **ne pas redistribuer** |
+| Source | Images | Remarque |
+|---|---:|---|
+| Wikimedia Commons (CC) | 35 | dossier commons/ |
+| Commons : images extraites de vidéos CC | 0 | dossier commons/ ; usage interne, non versionné |
+| Panoramax (CC BY-SA) | 0 | dossier panoramax/ ; URL dans le manifest |
+| Images de vidéos YouTube | 9 | dossier video/ ; **jamais versionnées**, URL + horodatage dans le manifest |
 
-Photos primaires sûres (CC, non marquées à confirmer) : **35**. À confirmer : 9.
+Photos exploitables (Commons + Panoramax, hors « à confirmer ») : **35** sur 35 ; incertaines : 0.
 
-Dossiers : "commons/", "panoramax/", "video/" (liens en dur vers la bibliothèque ; un fichier peut apparaître dans plusieurs parties). Toutes les métadonnées de chaque fichier sont dans "manifest.csv".
+## 5 meilleures références
 
-## Les 5 meilleures références
+1. `commons/merveille-salle-des-chevaliers_003.jpg` — tag primaire, tag du manifest, 25.5 Mpx
+2. `commons/merveille-salle-des-chevaliers_001.jpg` — tag primaire, tag du manifest, 24.1 Mpx
+3. `video/qfp2_03420.jpg` — tag primaire, plage horaire de video, image video nette (lapvar 3236) a 0:05:42, note : a confirmer
+4. `video/qfp2_03360.jpg` — tag primaire, plage horaire de video, image video nette (lapvar 1286) a 0:05:36, note : a confirmer
 
-| # | fichier | pourquoi |
-|---|---|---|
-| 1 | commons/merveille-salle-des-chevaliers_009.jpg | Commons CC BY 3.0, 12.0 Mpx, étiquette source |
-| 2 | commons/merveille-salle-des-chevaliers_010.jpg | Commons CC BY 3.0, 12.2 Mpx, étiquette source |
-| 3 | commons/merveille-salle-des-chevaliers_013.jpg | Commons CC BY-SA 3.0, 10.1 Mpx, étiquette source |
-| 4 | commons/merveille-salle-des-chevaliers_001.jpg | Commons CC BY 4.0, 24.1 Mpx, étiquette source |
-| 5 | commons/merveille-salle-des-chevaliers_002.jpg | Commons CC BY-SA 4.0, 24.0 Mpx, étiquette source |
+_Sélection automatique (rôle, confiance du classement, résolution, cap/GPS, netteté) puis vérifiée sur la planche ; à revalider à l'œil avant de s'y fier._
 
-## Directions de vue
+## Directions couvertes / manquantes
 
-Intérieur : pas de cap. Sous-sujets étiquetés : Salle des Chevaliers (35), salle des chevaliers / hotes (5), cloitre / refectoire / salles (4)
+Intérieur : les directions de prise de vue ne sont pas géolocalisables (GPS Commons inutilisable en intérieur). Les vues sont rattachées à un sous-lieu (colonne sub_location du manifest).
 
-## Problèmes connus du modèle
+## Problèmes connus du modèle pour cette partie
 
-Rien de précis noté pour cette partie.
+Aucun problème signalé pour cette partie ; vérifier quand même à l'œil.
 
-## À confirmer (9)
+## LiDAR / relevé
 
-| fichier | note |
-|---|---|
-| qfp2_03420.jpg | a confirmer |
-| qfp2_03360.jpg | a confirmer |
-| qfp2_03192.jpg | a confirmer |
-| h6zp_24008.jpg | salle voutee d'ogives ; laquelle a confirmer |
-| qfp2_03308.jpg | a confirmer |
-| h6zp_24150.jpg | salle voutee d'ogives ; laquelle a confirmer |
-| qfp2_03252.jpg | a confirmer |
-| h6zp_23854.jpg | salle voutee d'ogives ; laquelle a confirmer |
-| h6zp_24312.jpg | salle voutee d'ogives ; laquelle a confirmer |
+Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'ensemble : `site/vues-aeriennes/lidar/lidar_overview_topdown.png`.
 
-## Planches-contact
+## Images à confirmer (9)
 
-![CC](contact_sheet_cc.jpg)
+- `video/h6zp_23854.jpg` : salle voutee d'ogives ; laquelle a confirmer
+- `video/h6zp_24008.jpg` : salle voutee d'ogives ; laquelle a confirmer
+- `video/h6zp_24150.jpg` : salle voutee d'ogives ; laquelle a confirmer
+- `video/h6zp_24312.jpg` : salle voutee d'ogives ; laquelle a confirmer
+- `video/qfp2_03192.jpg` : a confirmer
+- `video/qfp2_03252.jpg` : a confirmer
+- `video/qfp2_03308.jpg` : a confirmer
+- `video/qfp2_03360.jpg` : a confirmer
+- `video/qfp2_03420.jpg` : a confirmer
 
-Photos CC (35 premières sur 35, par score). Numéros = ordre de la planche.
+## Fichiers
 
-Planche vidéo locale (non versionnée) : "contact_sheet_video.jpg".
+- `contact_sheet.jpg` : 36 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.
+- `manifest_partie.csv` : une ligne par image (licence, URL, horodatage).
+- Les fichiers de commons/, panoramax/, video/ sont des liens physiques vers les originaux (pas de copie).

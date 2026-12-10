@@ -1,45 +1,48 @@
 # Tour Boucle (bastion)
 
-Chemin : "remparts/tour-boucle"  ·  verdict de couverture : **bon**
+`remparts/tour-boucle` — verdict de couverture : **BON**
 
 Tour Boucle, bastion.
 
-## Contenu
+## Contenu par source
 
-| source | fichiers | licence |
-|---|---|---|
-| Wikimedia Commons (photos) | 18 | CC (voir manifest.csv) |
-| Commons : images extraites de vidéos CC | 0 | CC BY 3.0 (vidéo source) |
-| Panoramax (rue, 14/07/2024, thosam/msm50170/amcrepin) | 0 | CC BY-SA 4.0 |
-| Images extraites de vidéos YouTube | 0 | © auteurs, **ne pas redistribuer** |
+| Source | Images | Remarque |
+|---|---:|---|
+| Wikimedia Commons (CC) | 18 | dossier commons/ |
+| Commons : images extraites de vidéos CC | 0 | dossier commons/ ; usage interne, non versionné |
+| Panoramax (CC BY-SA) | 0 | dossier panoramax/ ; URL dans le manifest |
+| Images de vidéos YouTube | 0 | dossier video/ ; **jamais versionnées**, URL + horodatage dans le manifest |
 
-Photos primaires sûres (CC, non marquées à confirmer) : **18**. À confirmer : 0.
+Photos exploitables (Commons + Panoramax, hors « à confirmer ») : **18** sur 18 ; incertaines : 0.
 
-Dossiers : "commons/", "panoramax/", "video/" (liens en dur vers la bibliothèque ; un fichier peut apparaître dans plusieurs parties). Toutes les métadonnées de chaque fichier sont dans "manifest.csv".
+## 5 meilleures références
 
-## Les 5 meilleures références
+1. `commons/remparts-tours_074.jpg` — tag primaire, tag du manifest, 18.0 Mpx, cap N, prise de vue depuis le E (GPS, 147 m)
+2. `commons/remparts-tours_073.jpg` — tag primaire, tag du manifest, 22.6 Mpx, prise de vue depuis le E (GPS, 138 m)
+3. `commons/remparts-tours_075.jpg` — tag primaire, tag du manifest, 17.9 Mpx, prise de vue depuis le SE (GPS, 150 m)
+4. `commons/remparts-tours_078.jpg` — tag primaire, tag du manifest, 12.0 Mpx, prise de vue depuis le NE (GPS, 109 m)
+5. `commons/remparts-tours_072.jpg` — tag primaire, tag du manifest, 24.0 Mpx
 
-| # | fichier | pourquoi |
-|---|---|---|
-| 1 | commons/remparts-tours_074.jpg | Commons CC BY-SA 4.0, 18.0 Mpx, étiquette source, cap N (cap EXIF/Commons) |
-| 2 | commons/remparts-tours_073.jpg | Commons CC BY-SA 4.0, 22.6 Mpx, étiquette source, prise depuis le secteur E à 138 m |
-| 3 | commons/remparts-tours_075.jpg | Commons CC BY-SA 3.0, 17.9 Mpx, étiquette source, prise depuis le secteur SE à 150 m |
-| 4 | commons/remparts-tours_076.jpg | Commons CC BY-SA 4.0, 12.8 Mpx, étiquette source, prise depuis le secteur E à 113 m |
-| 5 | commons/remparts-tours_077.jpg | Commons CC BY-SA 2.0, 14.8 Mpx, étiquette source, prise depuis le secteur E à 79 m |
+_Sélection automatique (rôle, confiance du classement, résolution, cap/GPS, netteté) puis vérifiée sur la planche ; à revalider à l'œil avant de s'y fier._
 
-## Directions de vue
+## Directions couvertes / manquantes
 
-Secteur de prise de vue (position du photographe vue du Mont, CC seulement) : N 0, NE 1, E 5, SE 3, S 0, SO 0, O 0, NO 0. 
-Secteurs sans photo : N, S, SO, O, NO. Cap connu : 1 photos sur 18.
+Secteur de la caméra par rapport au Mont (GPS Commons/Panoramax, caméra à plus de 60 m du centre ; indicatif, GPS à ±10–50 m) : NE:1, E:5, SE:3
 
-Étiquettes de lieu les plus fréquentes : Tour Boucle (bastion) (18).
+Caps EXIF connus : N:1
 
-## Problèmes connus du modèle
+**Secteurs sans photo GPS : N, S, SO, O, NO**
 
-Rien de précis noté pour cette partie.
+## Problèmes connus du modèle pour cette partie
 
-## Planches-contact
+Aucun problème signalé pour cette partie ; vérifier quand même à l'œil.
 
-![CC](contact_sheet_cc.jpg)
+## LiDAR / relevé
 
-Photos CC (18 premières sur 18, par score). Numéros = ordre de la planche.
+Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'ensemble : `site/vues-aeriennes/lidar/lidar_overview_topdown.png`.
+
+## Fichiers
+
+- `contact_sheet.jpg` : 18 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.
+- `manifest_partie.csv` : une ligne par image (licence, URL, horodatage).
+- Les fichiers de commons/, panoramax/, video/ sont des liens physiques vers les originaux (pas de copie).

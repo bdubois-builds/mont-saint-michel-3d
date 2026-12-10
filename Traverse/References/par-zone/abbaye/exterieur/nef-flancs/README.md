@@ -1,71 +1,63 @@
 # Nef romane : flancs nord et sud, portails
 
-Chemin : "abbaye/exterieur/nef-flancs"  ·  verdict de couverture : **bon**
+`abbaye/exterieur/nef-flancs` — verdict de couverture : **PARTIEL**
 
 Murs gouttereaux de la nef, contreforts, portes nord et sud de l'église, côté cloître et côté sud.
 
-## Contenu
+## Contenu par source
 
-| source | fichiers | licence |
-|---|---|---|
-| Wikimedia Commons (photos) | 11 | CC (voir manifest.csv) |
-| Commons : images extraites de vidéos CC | 0 | CC BY 3.0 (vidéo source) |
-| Panoramax (rue, 14/07/2024, thosam/msm50170/amcrepin) | 0 | CC BY-SA 4.0 |
-| Images extraites de vidéos YouTube | 12 | © auteurs, **ne pas redistribuer** |
+| Source | Images | Remarque |
+|---|---:|---|
+| Wikimedia Commons (CC) | 11 | dossier commons/ |
+| Commons : images extraites de vidéos CC | 0 | dossier commons/ ; usage interne, non versionné |
+| Panoramax (CC BY-SA) | 0 | dossier panoramax/ ; URL dans le manifest |
+| Images de vidéos YouTube | 12 | dossier video/ ; **jamais versionnées**, URL + horodatage dans le manifest |
 
-Photos primaires sûres (CC, non marquées à confirmer) : **10**. À confirmer : 4.
+Photos exploitables (Commons + Panoramax, hors « à confirmer ») : **7** sur 11 ; incertaines : 4.
 
-Dossiers : "commons/", "panoramax/", "video/" (liens en dur vers la bibliothèque ; un fichier peut apparaître dans plusieurs parties). Toutes les métadonnées de chaque fichier sont dans "manifest.csv".
+## 5 meilleures références
 
-## Les 5 meilleures références
+1. `commons/abbatiale-exterieur-fleche_025.jpg` — tag primaire, verifie a l'oeil, 24.1 Mpx, note : facade/porte sud
+2. `commons/abbatiale-exterieur-fleche_029.jpg` — tag primaire, verifie a l'oeil, 24.1 Mpx, note : porte nord
+3. `commons/abbatiale-exterieur-fleche_032.jpg` — tag primaire, verifie a l'oeil, 24.1 Mpx, note : porte nord
+4. `commons/abbatiale-exterieur-fleche_035.jpg` — tag primaire, verifie a l'oeil, 24.1 Mpx, note : facade/porte sud
+5. `commons/abbatiale-exterieur-fleche_038.jpg` — tag primaire, verifie a l'oeil, 24.1 Mpx, note : facade/porte sud
 
-| # | fichier | pourquoi |
-|---|---|---|
-| 1 | commons/abbatiale-exterieur-fleche_021.jpg | Commons CC BY-SA 4.0, 15.1 Mpx, identifié à l'œil |
-| 2 | commons/abbatiale-exterieur-fleche_025.jpg | Commons CC BY 4.0, 24.1 Mpx, identifié à l'œil |
-| 3 | commons/abbatiale-exterieur-fleche_029.jpg | Commons CC BY 4.0, 24.1 Mpx, identifié à l'œil |
-| 4 | commons/abbatiale-exterieur-fleche_032.jpg | Commons CC BY 4.0, 24.1 Mpx, identifié à l'œil |
-| 5 | commons/abbatiale-exterieur-fleche_035.jpg | Commons CC BY 4.0, 24.1 Mpx, identifié à l'œil |
+_Sélection automatique (rôle, confiance du classement, résolution, cap/GPS, netteté) puis vérifiée sur la planche ; à revalider à l'œil avant de s'y fier._
 
-## Directions de vue
+## Directions couvertes / manquantes
 
-Secteur de prise de vue (position du photographe vue du Mont, CC seulement) : N 0, NE 0, E 0, SE 0, S 0, SO 0, O 0, NO 0. 
-Secteurs sans photo : N, NE, E, SE, S, SO, O, NO. Cap connu : 0 photos sur 11. (secteur uniquement valable quand le photographe est à plus de 60 m de la croisée.)
+Images vidéo (12) : orientation inconnue, déduite à l'œil ; voir la colonne flag du manifest.
 
-Étiquettes de lieu les plus fréquentes : Abbatiale - extérieur (chevet, arcs-boutants) (10), drone tour+nef flanc sud, tourelle SO (5), drone abbatiale flanc sud / ouest (4), drone FPV choeur/transept/tour (3), Abbaye - extérieur (vue non précisée) (1).
+**Aucune donnée directionnelle (ni GPS ni cap).**
 
-## Problèmes connus du modèle
+## Problèmes connus du modèle pour cette partie
 
 Toiture de la nef bosselée avec la voûte en bois brune qui traverse (presque toutes les vues) ; bloc beige à l'angle nef / bras sud.
 
-Références déjà dans le dépôt :
-- dépôt : "Traverse/References/photos/benchmark/vues-360/orbite_135.jpg" (comparaison modèle / photo existante)
-- dépôt : "Traverse/References/photos/benchmark/vues-360/orbite_293.jpg" (comparaison modèle / photo existante)
-- dépôt : "Traverse/References/photos/benchmark/vues-360/orbite_023.jpg" (comparaison modèle / photo existante)
+## Comparaisons déjà dans le dépôt
 
-## À confirmer (4)
+- branche `references/photo-benchmark` : `Traverse/References/photos/benchmark/pairs/04_ext_nord-ouest.jpg` (planche réf. / rendu)
+- branche `references/photo-benchmark` : `Traverse/References/photos/benchmark/pairs/20_merveille_cloitre-pignon-transept.jpg` (planche réf. / rendu)
 
-| fichier | note |
-|---|---|
-| abbaye-exterieur-divers_052.jpg | portail roman ; porte nord/sud a confirmer |
-| gopro_00240.jpg | drone FPV fisheye ; flanc a confirmer |
-| gopro_00232.jpg | drone FPV fisheye ; flanc a confirmer |
-| gopro_00260.jpg | drone FPV fisheye ; flanc a confirmer |
+## LiDAR / relevé
 
-## LiDAR
+Source : LiDAR HD IGN, dalle 0367-6847 (mission 25LHDEE, 4 mars 2026, Licence Ouverte 2.0), 14,8 M de points, reprojetée dans le repère Blender (origine L93 367 760 / 6 846 810 ; Z NGF-IGN69). Aérien : 12–40 pts/m² sur les toits, mais seulement ~0,5–2 pts/m² sur les murs verticaux. Flanc nord de la nef (côté cloître) : ≈25 pts/m², seulement 7,8 % de points sur faces verticales (≈2 500 pts). Les contreforts et les égouts sont visibles dans l'élévation, les baies non. Faîtage de la nef ≈ 101,7–102,1 m NGF. Le flanc sud n'a pas été analysé (même limite attendue). Figure : lidar/lidar_flanc-nord-nef.png
 
-**PARTIEL — côté nord surtout**
+![lidar_flanc-nord-nef.png](lidar/lidar_flanc-nord-nef.png)
 
-Flanc nord de la nef (côté cloître) : 25 pts/m² sur les toits, 7,8 % de points de faces verticales seulement, murs en partie cachés par les toits du cloître. Utile pour les altitudes d'égout, la position des contreforts et la hauteur des murs ; pas pour les baies.
+## Images à confirmer (7)
 
-![LiDAR](lidar/lidar_flanc-nord-nef.png)
+- `commons/abbatiale-exterieur-fleche_010.jpg` : cote nord vu du cloitre ; a verifier
+- `commons/abbatiale-exterieur-fleche_011.jpg` : cote nord vu du cloitre ; a verifier
+- `commons/abbatiale-exterieur-fleche_016.jpg` : cote nord vu du cloitre ; a verifier
+- `commons/abbaye-exterieur-divers_052.jpg` : portail roman ; porte nord/sud a confirmer
+- `video/gopro_00232.jpg` : drone FPV fisheye ; flanc a confirmer
+- `video/gopro_00240.jpg` : drone FPV fisheye ; flanc a confirmer
+- `video/gopro_00260.jpg` : drone FPV fisheye ; flanc a confirmer
 
-Données : Tuile IGN LiDAR HD 0367_6847 (COPC LAZ, 14,79 M de points, fichier créé le 28/11/2026, mission 25LHDEE ; Licence Ouverte 2.0), classes sol / bâti / végétation / eau. Sur le Mont : ~25 à 40 pts/m² sur les toits, ~1 à 2 pts/m² sur les murs verticaux. Voir INDEX.md.
+## Fichiers
 
-## Planches-contact
-
-![CC](contact_sheet_cc.jpg)
-
-Photos CC (11 premières sur 11, par score). Numéros = ordre de la planche.
-
-Planche vidéo locale (non versionnée) : "contact_sheet_video.jpg".
+- `contact_sheet.jpg` : 23 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.
+- `manifest_partie.csv` : une ligne par image (licence, URL, horodatage).
+- Les fichiers de commons/, panoramax/, video/ sont des liens physiques vers les originaux (pas de copie).

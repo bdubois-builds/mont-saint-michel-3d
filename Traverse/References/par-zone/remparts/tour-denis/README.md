@@ -1,42 +1,38 @@
 # Tour Denis
 
-Chemin : "remparts/tour-denis"  ·  verdict de couverture : **aucun** (tour détruite en 1732, fondations enfouies)  ·  *lacune connue du modèle*
+`remparts/tour-denis` — verdict de couverture : **AUCUN** (lacune connue du modèle)
 
 Tour Denis : aucune photo dans le jeu.
 
-## Contenu
+## Contenu par source
 
-| source | fichiers | licence |
-|---|---|---|
-| Wikimedia Commons (photos) | 0 | CC (voir manifest.csv) |
-| Commons : images extraites de vidéos CC | 0 | CC BY 3.0 (vidéo source) |
-| Panoramax (rue, 14/07/2024, thosam/msm50170/amcrepin) | 0 | CC BY-SA 4.0 |
-| Images extraites de vidéos YouTube | 0 | © auteurs, **ne pas redistribuer** |
+| Source | Images | Remarque |
+|---|---:|---|
+| Wikimedia Commons (CC) | 0 | dossier commons/ |
+| Commons : images extraites de vidéos CC | 0 | dossier commons/ ; usage interne, non versionné |
+| Panoramax (CC BY-SA) | 0 | dossier panoramax/ ; URL dans le manifest |
+| Images de vidéos YouTube | 0 | dossier video/ ; **jamais versionnées**, URL + horodatage dans le manifest |
 
-Photos primaires sûres (CC, non marquées à confirmer) : **0**. À confirmer : 0.
+Photos exploitables (Commons + Panoramax, hors « à confirmer ») : **0** sur 0 ; incertaines : 0.
 
-Dossiers : "commons/", "panoramax/", "video/" (liens en dur vers la bibliothèque ; un fichier peut apparaître dans plusieurs parties). Toutes les métadonnées de chaque fichier sont dans "manifest.csv".
+## 5 meilleures références
 
-## Les 5 meilleures références
+_Aucune image._
 
-Aucune référence pour cette partie.
+## Directions couvertes / manquantes
 
-## Directions de vue
+**Aucune donnée directionnelle (ni GPS ni cap).**
 
-Aucune photo CC.
+## Problèmes connus du modèle pour cette partie
 
-## Problèmes connus du modèle
+Aucun problème signalé pour cette partie ; vérifier quand même à l'œil.
 
-Rien de précis noté pour cette partie.
+## LiDAR / relevé
 
-## LiDAR
+**La tour Denis n'existe plus** : édifiée vers 1479, démolie en 1732 ; ses fondations gisent ≈1,50 m sous la grève (fouille Inrap, 2011, entre la tour de l'Arcade et la tour de la Liberté). Il n'y a donc ni photo ni point LiDAR à attendre : ne pas la modéliser en élévation, sauf choix historique assumé (source : https://www.inrap.fr/l-inrap-degage-la-tour-denis-au-pied-des-remparts-du-mont-saint-michel-5107).
 
-**AUCUN — la tour n'existe plus**
+## Fichiers
 
-Tour Denis : édifiée vers 1479, démolie en 1732 ; ses fondations sont ~1,50 m sous la grève (Inrap, fouille 2011). Rien à voir au LiDAR ni sur les photos actuelles ; à ne pas modéliser sauf choix de restitution.
-
-Données : Tuile IGN LiDAR HD 0367_6847 (COPC LAZ, 14,79 M de points, fichier créé le 28/11/2026, mission 25LHDEE ; Licence Ouverte 2.0), classes sol / bâti / végétation / eau. Sur le Mont : ~25 à 40 pts/m² sur les toits, ~1 à 2 pts/m² sur les murs verticaux. Voir INDEX.md.
-
-## Planches-contact
-
-Aucune image.
+- `contact_sheet.jpg` : 0 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.
+- `manifest_partie.csv` : une ligne par image (licence, URL, horodatage).
+- Les fichiers de commons/, panoramax/, video/ sont des liens physiques vers les originaux (pas de copie).

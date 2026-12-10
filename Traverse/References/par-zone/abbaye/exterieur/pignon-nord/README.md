@@ -1,68 +1,59 @@
 # Pignon nord de l'abbatiale (rose)
 
-Chemin : "abbaye/exterieur/pignon-nord"  ·  verdict de couverture : **partiel**  ·  *lacune connue du modèle*
+`abbaye/exterieur/pignon-nord` — verdict de couverture : **PARTIEL** (lacune connue du modèle)
 
 Pignon du bras nord avec sa grande verrière/rose, rampants et pinacles. Photos : surtout depuis le cloître (côté sud) ; vues de drone à confirmer.
 
-## Contenu
+## Contenu par source
 
-| source | fichiers | licence |
-|---|---|---|
-| Wikimedia Commons (photos) | 4 | CC (voir manifest.csv) |
-| Commons : images extraites de vidéos CC | 0 | CC BY 3.0 (vidéo source) |
-| Panoramax (rue, 14/07/2024, thosam/msm50170/amcrepin) | 0 | CC BY-SA 4.0 |
-| Images extraites de vidéos YouTube | 2 | © auteurs, **ne pas redistribuer** |
+| Source | Images | Remarque |
+|---|---:|---|
+| Wikimedia Commons (CC) | 4 | dossier commons/ |
+| Commons : images extraites de vidéos CC | 0 | dossier commons/ ; usage interne, non versionné |
+| Panoramax (CC BY-SA) | 0 | dossier panoramax/ ; URL dans le manifest |
+| Images de vidéos YouTube | 2 | dossier video/ ; **jamais versionnées**, URL + horodatage dans le manifest |
 
-Photos primaires sûres (CC, non marquées à confirmer) : **3**. À confirmer : 1.
+Photos exploitables (Commons + Panoramax, hors « à confirmer ») : **3** sur 4 ; incertaines : 1.
 
-Dossiers : "commons/", "panoramax/", "video/" (liens en dur vers la bibliothèque ; un fichier peut apparaître dans plusieurs parties). Toutes les métadonnées de chaque fichier sont dans "manifest.csv".
+## 5 meilleures références
 
-## Les 5 meilleures références
+1. `commons/abbatiale-exterieur-fleche_026.jpg` — tag primaire, verifie a l'oeil, 15.0 Mpx, note : pignon nord a rose vu depuis le cloitre
+2. `commons/abbatiale-exterieur-fleche_030.jpg` — tag primaire, verifie a l'oeil, 14.9 Mpx, note : pignon nord a rose vu depuis le cloitre
+3. `commons/abbatiale-exterieur-fleche_033.jpg` — tag primaire, verifie a l'oeil, 14.5 Mpx, note : pignon nord a rose vu depuis le cloitre
+4. `commons/abbaye-exterieur-divers_043.jpg` — tag primaire, verifie a l'oeil, 5.0 Mpx, prise de vue depuis le SE (GPS, 84 m), note : pignon vu a travers les arbres ; candidat, a confirmer
+5. `video/wanaii_00904.jpg` — tag primaire, plage horaire de video, image video nette (lapvar 5398) a 0:01:30, note : pignon a rose ; nord ou sud A CONFIRMER
 
-| # | fichier | pourquoi |
-|---|---|---|
-| 1 | commons/abbatiale-exterieur-fleche_026.jpg | Commons CC BY-SA 4.0, 15.0 Mpx, identifié à l'œil |
-| 2 | commons/abbatiale-exterieur-fleche_030.jpg | Commons CC BY-SA 4.0, 14.9 Mpx, identifié à l'œil |
-| 3 | commons/abbatiale-exterieur-fleche_033.jpg | Commons CC BY-SA 4.0, 14.5 Mpx, identifié à l'œil |
-| 4 | video/wanaii_00904.jpg (local seulement) | vidéo YouTube (non redistribuable), 2.1 Mpx, plage temporelle — https://www.youtube.com/watch?v=-rhtVj0gJMU&t=90s à 0:01:30 |
-| 5 | video/wanaii_00934.jpg (local seulement) | vidéo YouTube (non redistribuable), 2.1 Mpx, plage temporelle — https://www.youtube.com/watch?v=-rhtVj0gJMU&t=93s à 0:01:33 |
+_Sélection automatique (rôle, confiance du classement, résolution, cap/GPS, netteté) puis vérifiée sur la planche ; à revalider à l'œil avant de s'y fier._
 
-## Directions de vue
+## Directions couvertes / manquantes
 
-Secteur de prise de vue (position du photographe vue du Mont, CC seulement) : N 0, NE 0, E 0, SE 1, S 0, SO 0, O 0, NO 0. 
-Secteurs sans photo : N, NE, E, S, SO, O, NO. Cap connu : 0 photos sur 4. (secteur uniquement valable quand le photographe est à plus de 60 m de la croisée.)
+Secteur de la caméra par rapport au Mont (GPS Commons/Panoramax, caméra à plus de 60 m du centre ; indicatif, GPS à ±10–50 m) : SE:1
 
-Étiquettes de lieu les plus fréquentes : Abbatiale - extérieur (chevet, arcs-boutants) (3), drone chevet / tour (2), Abbaye - extérieur (vue non précisée) (1).
+Images vidéo (2) : orientation inconnue, déduite à l'œil ; voir la colonne flag du manifest.
 
-## Problèmes connus du modèle
+**Secteurs sans photo GPS : N, NE, E, S, SO, O, NO**
+
+## Problèmes connus du modèle pour cette partie
 
 Pignon nord trop bas, trous côté nord (vue orbite_315, 000).
 
-Références déjà dans le dépôt :
-- dépôt : "Traverse/References/photos/benchmark/vues-360/orbite_000.jpg" (comparaison modèle / photo existante)
-- dépôt : "Traverse/References/photos/benchmark/vues-360/orbite_315.jpg" (comparaison modèle / photo existante)
-- dépôt : "Traverse/References/photos/benchmark/vues-360/orbite_338.jpg" (comparaison modèle / photo existante)
+## Comparaisons déjà dans le dépôt
 
-## À confirmer (1)
+- branche `references/photo-benchmark` : `Traverse/References/photos/benchmark/pairs/20_merveille_cloitre-pignon-transept.jpg` (planche réf. / rendu)
+- branche `references/photo-benchmark` : `Traverse/References/photos/benchmark/pairs/04_ext_nord-ouest.jpg` (planche réf. / rendu)
 
-| fichier | note |
-|---|---|
-| abbaye-exterieur-divers_043.jpg | pignon vu a travers les arbres ; candidat, a confirmer |
+## LiDAR / relevé
 
-## LiDAR
+Source : LiDAR HD IGN, dalle 0367-6847 (mission 25LHDEE, 4 mars 2026, Licence Ouverte 2.0), 14,8 M de points, reprojetée dans le repère Blender (origine L93 367 760 / 6 846 810 ; Z NGF-IGN69). Aérien : 12–40 pts/m² sur les toits, mais seulement ~0,5–2 pts/m² sur les murs verticaux. **Ici le LiDAR est utile pour le volume, pas pour le décor.** ≈27 pts/m² sur le bras nord ; le profil du pignon (rampants, pente) se lit dans l'élévation vue du nord. Faîtage du bras nord ≈ 99,1–99,9 m NGF (99,9e centile), sommet de la tour de la croisée 158,46 m. Mur du pignon : 310 points verticaux pour ≈280 m² (≈1,1 pt/m²) — pas de rose ni de baies. Trou : sous ≈80 m NGF le flanc nord est caché par les toits du cloître / de la Merveille. Utilisation : caler hauteur, largeur, pente des rampants ; comparer au modèle (« pignon trop bas »). Figure : lidar/lidar_pignon-nord.png
 
-**PARTIEL — la forme oui, le détail non**
+![lidar_pignon-nord.png](lidar/lidar_pignon-nord.png)
 
-Toits, rampants et sommet du pignon bien captés (27 pts/m²) : le profil du pignon et du bras nord se lit sur l'élévation vue du nord. Faces verticales : ~1,1 pt/m² sur le mur du pignon proprement dit (310 points pour ~280 m²) ; 13 % des points bâti de la zone sont des faces verticales : ni rose ni remplage. Sommet du bras nord ≈ 102,05 m NGF (points bâti), pointes jusqu'à 104,9 m ; le faîtage du modèle est à 99,90 m (README 360°) : à comparer avec la figure. La partie nord est cachée en partie derrière les toits de la Merveille (zones noires = pas de retour).
+## Images à confirmer (1)
 
-![LiDAR](lidar/lidar_pignon-nord.png)
+- `commons/abbaye-exterieur-divers_043.jpg` : pignon vu a travers les arbres ; candidat, a confirmer
 
-Données : Tuile IGN LiDAR HD 0367_6847 (COPC LAZ, 14,79 M de points, fichier créé le 28/11/2026, mission 25LHDEE ; Licence Ouverte 2.0), classes sol / bâti / végétation / eau. Sur le Mont : ~25 à 40 pts/m² sur les toits, ~1 à 2 pts/m² sur les murs verticaux. Voir INDEX.md.
+## Fichiers
 
-## Planches-contact
-
-![CC](contact_sheet_cc.jpg)
-
-Photos CC (4 premières sur 4, par score). Numéros = ordre de la planche.
-
-Planche vidéo locale (non versionnée) : "contact_sheet_video.jpg".
+- `contact_sheet.jpg` : 6 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.
+- `manifest_partie.csv` : une ligne par image (licence, URL, horodatage).
+- Les fichiers de commons/, panoramax/, video/ sont des liens physiques vers les originaux (pas de copie).

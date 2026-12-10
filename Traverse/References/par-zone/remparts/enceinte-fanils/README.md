@@ -1,49 +1,53 @@
 # Enceinte et porte des Fanils
 
-Chemin : "remparts/enceinte-fanils"  ·  verdict de couverture : **partiel**
+`remparts/enceinte-fanils` — verdict de couverture : **PARTIEL**
 
 Enceinte, logis et porte des Fanils (versant ouest).
 
-## Contenu
+## Contenu par source
 
-| source | fichiers | licence |
-|---|---|---|
-| Wikimedia Commons (photos) | 5 | CC (voir manifest.csv) |
-| Commons : images extraites de vidéos CC | 0 | CC BY 3.0 (vidéo source) |
-| Panoramax (rue, 14/07/2024, thosam/msm50170/amcrepin) | 0 | CC BY-SA 4.0 |
-| Images extraites de vidéos YouTube | 0 | © auteurs, **ne pas redistribuer** |
+| Source | Images | Remarque |
+|---|---:|---|
+| Wikimedia Commons (CC) | 5 | dossier commons/ |
+| Commons : images extraites de vidéos CC | 0 | dossier commons/ ; usage interne, non versionné |
+| Panoramax (CC BY-SA) | 0 | dossier panoramax/ ; URL dans le manifest |
+| Images de vidéos YouTube | 0 | dossier video/ ; **jamais versionnées**, URL + horodatage dans le manifest |
 
-Photos primaires sûres (CC, non marquées à confirmer) : **5**. À confirmer : 0.
+Photos exploitables (Commons + Panoramax, hors « à confirmer ») : **5** sur 5 ; incertaines : 0.
 
-Dossiers : "commons/", "panoramax/", "video/" (liens en dur vers la bibliothèque ; un fichier peut apparaître dans plusieurs parties). Toutes les métadonnées de chaque fichier sont dans "manifest.csv".
+## 5 meilleures références
 
-## Les 5 meilleures références
+1. `commons/remparts-tours_005.jpg` — tag primaire, tag du manifest, 12.8 Mpx, cap NW, prise de vue depuis le SE (GPS, 1473 m)
+2. `commons/remparts-tours_008.jpg` — tag primaire, tag du manifest, 12.8 Mpx, prise de vue depuis le S (GPS, 139 m)
+3. `commons/remparts-tours_004.jpg` — tag primaire, tag du manifest, 24.0 Mpx
+4. `commons/remparts-tours_006.jpg` — tag primaire, tag du manifest, 7.9 Mpx
+5. `commons/remparts-tours_007.jpg` — tag primaire, tag du manifest, 1.9 Mpx
 
-| # | fichier | pourquoi |
-|---|---|---|
-| 1 | commons/remparts-tours_005.jpg | Commons CC BY-SA 4.0, 12.8 Mpx, étiquette source, cap NW |
-| 2 | commons/remparts-tours_008.jpg | Commons CC BY-SA 4.0, 12.8 Mpx, étiquette source, prise depuis le secteur S à 139 m |
-| 3 | commons/remparts-tours_004.jpg | Commons CC BY-SA 4.0, 24.0 Mpx, étiquette source |
-| 4 | commons/remparts-tours_006.jpg | Commons CC BY-SA 3.0, 7.9 Mpx, étiquette source |
-| 5 | commons/remparts-tours_007.jpg | Commons CC BY-SA 3.0, 1.9 Mpx, étiquette source |
+_Sélection automatique (rôle, confiance du classement, résolution, cap/GPS, netteté) puis vérifiée sur la planche ; à revalider à l'œil avant de s'y fier._
 
-## Directions de vue
+## Directions couvertes / manquantes
 
-Secteur de prise de vue (position du photographe vue du Mont, CC seulement) : N 0, NE 0, E 0, SE 1, S 1, SO 0, O 0, NO 0. 
-Secteurs sans photo : N, NE, E, SO, O, NO. Cap connu : 1 photos sur 5.
+Secteur de la caméra par rapport au Mont (GPS Commons/Panoramax, caméra à plus de 60 m du centre ; indicatif, GPS à ±10–50 m) : SE:1, S:1
 
-Étiquettes de lieu les plus fréquentes : Enceinte des Fanils (5).
+Caps EXIF connus : NW:1
 
-## Problèmes connus du modèle
+**Secteurs sans photo GPS : N, NE, E, SO, O, NO**
+
+## Problèmes connus du modèle pour cette partie
 
 La porte des Fanils passe dans un tunnel alors que c'est un corps de garde bas.
 
-Références déjà dans le dépôt :
-- branche rue-fidelite-photos : "Traverse/Construction/Rue/zones/fanils/RAPPORT.md" et "Traverse/Controle/Rue/fanils-avant-apres.jpg"
-- branche rue-fidelite-photos : "Traverse/Construction/Rue/zones/ouest/RAPPORT.md" et "Traverse/Controle/Rue/ouest-avant-apres.jpg"
+## Comparaisons déjà dans le dépôt
 
-## Planches-contact
+- branche `rue-fidelite-photos` : `Traverse/Controle/Rue/fanils-avant-apres.jpg`
+- branche `rue-fidelite-photos` : `Traverse/Construction/Rue/zones/fanils/RAPPORT.md`
 
-![CC](contact_sheet_cc.jpg)
+## LiDAR / relevé
 
-Photos CC (5 premières sur 5, par score). Numéros = ordre de la planche.
+Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'ensemble : `site/vues-aeriennes/lidar/lidar_overview_topdown.png`.
+
+## Fichiers
+
+- `contact_sheet.jpg` : 5 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.
+- `manifest_partie.csv` : une ligne par image (licence, URL, horodatage).
+- Les fichiers de commons/, panoramax/, video/ sont des liens physiques vers les originaux (pas de copie).

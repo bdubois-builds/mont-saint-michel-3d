@@ -1,63 +1,63 @@
 # Flèche, statue de saint Michel et tour de la croisée (clocher)
 
-Chemin : "abbaye/exterieur/fleche-tour-croisee"  ·  verdict de couverture : **bon**
+`abbaye/exterieur/fleche-tour-croisee` — verdict de couverture : **BON**
 
 Tour de la croisée du transept, beffroi, flèche et archange doré (sommet à 158,72 m NGF).
 
-## Contenu
+## Contenu par source
 
-| source | fichiers | licence |
-|---|---|---|
-| Wikimedia Commons (photos) | 65 | CC (voir manifest.csv) |
-| Commons : images extraites de vidéos CC | 13 | CC BY 3.0 (vidéo source) |
-| Panoramax (rue, 14/07/2024, thosam/msm50170/amcrepin) | 0 | CC BY-SA 4.0 |
-| Images extraites de vidéos YouTube | 18 | © auteurs, **ne pas redistribuer** |
+| Source | Images | Remarque |
+|---|---:|---|
+| Wikimedia Commons (CC) | 65 | dossier commons/ |
+| Commons : images extraites de vidéos CC | 13 | dossier commons/ ; usage interne, non versionné |
+| Panoramax (CC BY-SA) | 0 | dossier panoramax/ ; URL dans le manifest |
+| Images de vidéos YouTube | 18 | dossier video/ ; **jamais versionnées**, URL + horodatage dans le manifest |
 
-Photos primaires sûres (CC, non marquées à confirmer) : **68**. À confirmer : 6.
+Photos exploitables (Commons + Panoramax, hors « à confirmer ») : **62** sur 65 ; incertaines : 3.
 
-Dossiers : "commons/", "panoramax/", "video/" (liens en dur vers la bibliothèque ; un fichier peut apparaître dans plusieurs parties). Toutes les métadonnées de chaque fichier sont dans "manifest.csv".
+## 5 meilleures références
 
-## Les 5 meilleures références
+1. `commons/abbaye-exterieur-divers_003.jpg` — tag primaire, verifie a l'oeil, 24.5 Mpx, prise de vue depuis le SE (GPS, 134 m)
+2. `commons/abbatiale-exterieur-fleche_044.jpg` — tag primaire, tag du manifest, 36.2 Mpx, prise de vue depuis le O (GPS, 96 m)
+3. `commons/abbatiale-exterieur-fleche_064.jpg` — tag primaire, tag du manifest, 26.8 Mpx, prise de vue depuis le O (GPS, 60 m)
+4. `commons/abbatiale-exterieur-fleche_045.jpg` — tag primaire, tag du manifest, 24.0 Mpx, prise de vue depuis le N (GPS, 284 m)
+5. `commons/abbaye-exterieur-divers_015.jpg` — tag primaire, verifie a l'oeil, 22.1 Mpx
 
-| # | fichier | pourquoi |
-|---|---|---|
-| 1 | commons/abbaye-exterieur-divers_003.jpg | Commons CC BY 2.0, 24.5 Mpx, identifié à l'œil, prise depuis le secteur SE à 134 m |
-| 2 | commons/abbaye-exterieur-divers_015.jpg | Commons CC BY-SA 3.0, 22.1 Mpx, identifié à l'œil |
-| 3 | commons/abbaye-exterieur-divers_022.jpg | Commons CC BY 2.0, 12.3 Mpx, identifié à l'œil |
-| 4 | commons/abbatiale-exterieur-fleche_046.jpg | Commons CC BY-SA 4.0, 18.0 Mpx, étiquette source, cap NE (cap EXIF/Commons) |
-| 5 | commons/abbatiale-exterieur-fleche_087.jpg | Commons CC BY-SA 4.0, 13.8 Mpx, étiquette source, cap N (cap EXIF/Commons) |
+_Sélection automatique (rôle, confiance du classement, résolution, cap/GPS, netteté) puis vérifiée sur la planche ; à revalider à l'œil avant de s'y fier._
 
-## Directions de vue
+## Directions couvertes / manquantes
 
-Secteur de prise de vue (position du photographe vue du Mont, CC seulement) : N 2, NE 0, E 0, SE 1, S 2, SO 1, O 4, NO 0. 
-Secteurs sans photo : NE, E, NO. Cap connu : 8 photos sur 78. (secteur uniquement valable quand le photographe est à plus de 60 m de la croisée.)
+Secteur de la caméra par rapport au Mont (GPS Commons/Panoramax, caméra à plus de 60 m du centre ; indicatif, GPS à ±10–50 m) : N:2, SE:1, S:2, SO:1, O:4
 
-Étiquettes de lieu les plus fréquentes : Flèche et clocher (35), Statue de saint Michel (flèche) (15), Abbaye - extérieur (vue non précisée) (9), drone tour+nef flanc sud, tourelle SO (5), Abbatiale - extérieur (4), drone abbatiale flanc sud / ouest (4).
+Caps EXIF connus : NE:4, N:2, E:1, SW:1
 
-## Problèmes connus du modèle
+Images vidéo (18) : orientation inconnue, déduite à l'œil ; voir la colonne flag du manifest.
+
+**Secteurs sans photo GPS : NE, E, NO**
+
+## Problèmes connus du modèle pour cette partie
 
 Hauteur de la flèche vérifiée correcte (relevé Dupont) ; baies du beffroi trop larges ; registre inférieur refait (PR #2) ; tour trop beige.
 
-Références déjà dans le dépôt :
-- dépôt : "Traverse/References/photos/benchmark/fixes/17_clocher_face-sud-rapprochee.jpg" (comparaison modèle / photo existante)
-- dépôt : "Traverse/References/photos/benchmark/fixes/17_clocher_elevation-ouest.jpg" (comparaison modèle / photo existante)
-- dépôt : "Traverse/References/photos/benchmark/fixes/17_clocher_registre-inferieur_depuis-sud-ouest.jpg" (comparaison modèle / photo existante)
+## Comparaisons déjà dans le dépôt
 
-## À confirmer (6)
+- branche `references/photo-benchmark` : `Traverse/References/photos/benchmark/pairs/17_abbatiale_clocher-fleche.jpg` (planche réf. / rendu)
 
-| fichier | note |
-|---|---|
-| abbaye-exterieur-divers_035.jpg | tour a tourelle ? a confirmer |
-| abbaye-exterieur-divers_056.jpg | tour + tourelle ; candidat a confirmer |
-| gopro_00240.jpg | drone FPV fisheye ; flanc a confirmer |
-| gopro_00232.jpg | drone FPV fisheye ; flanc a confirmer |
-| gopro_00260.jpg | drone FPV fisheye ; flanc a confirmer |
-| abbaye-exterieur-divers_044.jpg | tour + tourelle ; candidat a confirmer |
+## LiDAR / relevé
 
-## Planches-contact
+Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'ensemble : `site/vues-aeriennes/lidar/lidar_overview_topdown.png`.
 
-![CC](contact_sheet_cc.jpg)
+## Images à confirmer (6)
 
-Photos CC (48 premières sur 78, par score). Numéros = ordre de la planche.
+- `commons/abbaye-exterieur-divers_035.jpg` : tour a tourelle ? a confirmer
+- `commons/abbaye-exterieur-divers_044.jpg` : tour + tourelle ; candidat a confirmer
+- `commons/abbaye-exterieur-divers_056.jpg` : tour + tourelle ; candidat a confirmer
+- `video/gopro_00232.jpg` : drone FPV fisheye ; flanc a confirmer
+- `video/gopro_00240.jpg` : drone FPV fisheye ; flanc a confirmer
+- `video/gopro_00260.jpg` : drone FPV fisheye ; flanc a confirmer
 
-Planche vidéo locale (non versionnée) : "contact_sheet_video.jpg".
+## Fichiers
+
+- `contact_sheet.jpg` : 36 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.
+- `manifest_partie.csv` : une ligne par image (licence, URL, horodatage).
+- Les fichiers de commons/, panoramax/, video/ sont des liens physiques vers les originaux (pas de copie).

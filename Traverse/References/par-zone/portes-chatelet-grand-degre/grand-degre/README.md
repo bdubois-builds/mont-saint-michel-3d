@@ -1,77 +1,80 @@
 # Grand Degré et escaliers vers l'abbaye
 
-Chemin : "portes-chatelet-grand-degre/grand-degre"  ·  verdict de couverture : **bon**
+`portes-chatelet-grand-degre/grand-degre` — verdict de couverture : **BON**
 
 Grand Degré, cours et escaliers entre bâtiments.
 
-## Contenu
+## Contenu par source
 
-| source | fichiers | licence |
-|---|---|---|
-| Wikimedia Commons (photos) | 26 | CC (voir manifest.csv) |
-| Commons : images extraites de vidéos CC | 4 | CC BY 3.0 (vidéo source) |
-| Panoramax (rue, 14/07/2024, thosam/msm50170/amcrepin) | 0 | CC BY-SA 4.0 |
-| Images extraites de vidéos YouTube | 19 | © auteurs, **ne pas redistribuer** |
+| Source | Images | Remarque |
+|---|---:|---|
+| Wikimedia Commons (CC) | 26 | dossier commons/ |
+| Commons : images extraites de vidéos CC | 4 | dossier commons/ ; usage interne, non versionné |
+| Panoramax (CC BY-SA) | 0 | dossier panoramax/ ; URL dans le manifest |
+| Images de vidéos YouTube | 19 | dossier video/ ; **jamais versionnées**, URL + horodatage dans le manifest |
 
-Photos primaires sûres (CC, non marquées à confirmer) : **23**. À confirmer : 25.
+Photos exploitables (Commons + Panoramax, hors « à confirmer ») : **24** sur 26 ; incertaines : 2.
 
-Dossiers : "commons/", "panoramax/", "video/" (liens en dur vers la bibliothèque ; un fichier peut apparaître dans plusieurs parties). Toutes les métadonnées de chaque fichier sont dans "manifest.csv".
+## 5 meilleures références
 
-## Les 5 meilleures références
+1. `commons/montee-chatelet-grand-degre_042.jpg` — tag primaire, tag du manifest, 24.1 Mpx
+2. `commons/montee-chatelet-grand-degre_054.jpg` — tag primaire, tag du manifest, 24.1 Mpx
+3. `commons/abbaye-exterieur-divers_013.jpg` — tag primaire, verifie a l'oeil, 24.0 Mpx, prise de vue depuis le N (GPS, 284 m), note : escalier voute ; a confirmer
+4. `video/ovri_07508.jpg` — tag primaire, plage horaire de video, image video nette (lapvar 7803) a 0:12:30, note : montee Grand Degre ; Chatelet a confirmer
+5. `video/ovri_07632.jpg` — tag primaire, plage horaire de video, image video nette (lapvar 6609) a 0:12:43, note : montee Grand Degre ; Chatelet a confirmer
 
-| # | fichier | pourquoi |
-|---|---|---|
-| 1 | commons/montee-chatelet-grand-degre_043.jpg | Commons CC BY-SA 4.0, 22.6 Mpx, étiquette source |
-| 2 | commons/montee-chatelet-grand-degre_045.jpg | Commons CC BY-SA 4.0, 12.2 Mpx, étiquette source |
-| 3 | commons/montee-chatelet-grand-degre_056.jpg | Commons CC BY-SA 4.0, 12.0 Mpx, étiquette source |
-| 4 | commons/montee-chatelet-grand-degre_049.jpg | Commons CC BY-SA 3.0, 10.0 Mpx, étiquette source |
-| 5 | commons/montee-chatelet-grand-degre_042.jpg | Commons CC BY 4.0, 24.1 Mpx, étiquette source |
+_Sélection automatique (rôle, confiance du classement, résolution, cap/GPS, netteté) puis vérifiée sur la planche ; à revalider à l'œil avant de s'y fier._
 
-## Directions de vue
+## Directions couvertes / manquantes
 
-Secteur de prise de vue (position du photographe vue du Mont, CC seulement) : N 1, NE 0, E 0, SE 0, S 0, SO 0, O 0, NO 0. 
-Secteurs sans photo : NE, E, SE, S, SO, O, NO. Cap connu : 0 photos sur 30.
+Secteur de la caméra par rapport au Mont (GPS Commons/Panoramax, caméra à plus de 60 m du centre ; indicatif, GPS à ±10–50 m) : N:1
 
-Étiquettes de lieu les plus fréquentes : Grand Degré (23), Grand Degre / acces abbaye (9), Grand Degre / Chatelet (8), Cour / escaliers entre les bâtiments (probablement Grand Degré, à confirmer) (4), Abbaye - extérieur (vue non précisée) (2), escalier Grand Degre (2).
+Images vidéo (19) : orientation inconnue, déduite à l'œil ; voir la colonne flag du manifest.
 
-## Problèmes connus du modèle
+**Secteurs sans photo GPS : NE, E, SE, S, SO, O, NO**
 
-Rien de précis noté pour cette partie.
+## Problèmes connus du modèle pour cette partie
 
-## À confirmer (25)
+Aucun problème signalé pour cette partie ; vérifier quand même à l'œil.
 
-| fichier | note |
-|---|---|
-| abbaye-exterieur-divers_013.jpg | escalier voute ; a confirmer |
-| abbaye-exterieur-divers_045.jpg | escalier entre murs ; a confirmer |
-| h6zp_15308.jpg | montee Grand Degre ; Chatelet a confirmer |
-| h6zp_15424.jpg | montee Grand Degre ; Chatelet a confirmer |
-| h6zp_15552.jpg | montee Grand Degre ; Chatelet a confirmer |
-| h6zp_15668.jpg | montee Grand Degre ; Chatelet a confirmer |
-| h6zp_15780.jpg | montee Grand Degre ; Chatelet a confirmer |
-| ovri_07272.jpg | montee Grand Degre ; Chatelet a confirmer |
-| ovri_07380.jpg | montee Grand Degre ; Chatelet a confirmer |
-| ovri_07508.jpg | montee Grand Degre ; Chatelet a confirmer |
-| ovri_07632.jpg | montee Grand Degre ; Chatelet a confirmer |
-| ovri_07740.jpg | montee Grand Degre ; Chatelet a confirmer |
-| ovri_06908.jpg | montee Grand Degre ; Chatelet a confirmer |
-| montee-chatelet-grand-degre_038.jpg | Cour/escaliers a confirmer |
-| montee-chatelet-grand-degre_039.jpg | Cour/escaliers a confirmer |
-| montee-chatelet-grand-degre_040.jpg | Cour/escaliers a confirmer |
-| montee-chatelet-grand-degre_041.jpg | Cour/escaliers a confirmer |
-| ovri_07024.jpg | montee Grand Degre ; Chatelet a confirmer |
-| qfp2_03144.jpg | montee Grand Degre ; Chatelet a confirmer |
-| h6zp_16020.jpg | montee Grand Degre ; Chatelet a confirmer |
-| ovri_07152.jpg | montee Grand Degre ; Chatelet a confirmer |
-| h6zp_15912.jpg | montee Grand Degre ; Chatelet a confirmer |
-| qfp2_03070.jpg | montee Grand Degre ; Chatelet a confirmer |
-| h6zp_16512.jpg | montee Grand Degre ; Chatelet a confirmer |
-| h6zp_16152.jpg | montee Grand Degre ; Chatelet a confirmer |
+## Comparaisons déjà dans le dépôt
 
-## Planches-contact
+- branche `references/photo-benchmark` : `Traverse/References/photos/benchmark/pairs/24_montee_grand-degre-marches.jpg` (planche réf. / rendu)
 
-![CC](contact_sheet_cc.jpg)
+## LiDAR / relevé
 
-Photos CC (30 premières sur 30, par score). Numéros = ordre de la planche.
+Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'ensemble : `site/vues-aeriennes/lidar/lidar_overview_topdown.png`.
 
-Planche vidéo locale (non versionnée) : "contact_sheet_video.jpg".
+## Images à confirmer (25)
+
+- `commons/abbaye-exterieur-divers_013.jpg` : escalier voute ; a confirmer
+- `commons/abbaye-exterieur-divers_045.jpg` : escalier entre murs ; a confirmer
+- `commons/montee-chatelet-grand-degre_038.jpg` : Cour/escaliers a confirmer
+- `commons/montee-chatelet-grand-degre_039.jpg` : Cour/escaliers a confirmer
+- `commons/montee-chatelet-grand-degre_040.jpg` : Cour/escaliers a confirmer
+- `commons/montee-chatelet-grand-degre_041.jpg` : Cour/escaliers a confirmer
+- `video/h6zp_15308.jpg` : montee Grand Degre ; Chatelet a confirmer
+- `video/h6zp_15424.jpg` : montee Grand Degre ; Chatelet a confirmer
+- `video/h6zp_15552.jpg` : montee Grand Degre ; Chatelet a confirmer
+- `video/h6zp_15668.jpg` : montee Grand Degre ; Chatelet a confirmer
+- `video/h6zp_15780.jpg` : montee Grand Degre ; Chatelet a confirmer
+- `video/h6zp_15912.jpg` : montee Grand Degre ; Chatelet a confirmer
+- `video/h6zp_16020.jpg` : montee Grand Degre ; Chatelet a confirmer
+- `video/h6zp_16152.jpg` : montee Grand Degre ; Chatelet a confirmer
+- `video/h6zp_16512.jpg` : montee Grand Degre ; Chatelet a confirmer
+- `video/ovri_06908.jpg` : montee Grand Degre ; Chatelet a confirmer
+- `video/ovri_07024.jpg` : montee Grand Degre ; Chatelet a confirmer
+- `video/ovri_07152.jpg` : montee Grand Degre ; Chatelet a confirmer
+- `video/ovri_07272.jpg` : montee Grand Degre ; Chatelet a confirmer
+- `video/ovri_07380.jpg` : montee Grand Degre ; Chatelet a confirmer
+- `video/ovri_07508.jpg` : montee Grand Degre ; Chatelet a confirmer
+- `video/ovri_07632.jpg` : montee Grand Degre ; Chatelet a confirmer
+- `video/ovri_07740.jpg` : montee Grand Degre ; Chatelet a confirmer
+- `video/qfp2_03070.jpg` : montee Grand Degre ; Chatelet a confirmer
+- `video/qfp2_03144.jpg` : montee Grand Degre ; Chatelet a confirmer
+
+## Fichiers
+
+- `contact_sheet.jpg` : 36 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.
+- `manifest_partie.csv` : une ligne par image (licence, URL, horodatage).
+- Les fichiers de commons/, panoramax/, video/ sont des liens physiques vers les originaux (pas de copie).

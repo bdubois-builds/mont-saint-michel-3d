@@ -1,71 +1,55 @@
 # Tourelle d'escalier (angle sud-ouest de la tour de la croisée)
 
-Chemin : "abbaye/exterieur/tourelle-escalier"  ·  verdict de couverture : **partiel** (60% des photos CC à confirmer)  ·  *lacune connue du modèle*
+`abbaye/exterieur/tourelle-escalier` — verdict de couverture : **PARTIEL** (lacune connue du modèle)
 
 Tourelle ronde à toit conique accolée à la base de la tour, à l'angle nef / bras sud. Aucune photo du dossier ne la nomme : les références sont des clichés où elle apparaît (clocher sud-ouest, vues de drone).
 
-## Contenu
+## Contenu par source
 
-| source | fichiers | licence |
-|---|---|---|
-| Wikimedia Commons (photos) | 5 | CC (voir manifest.csv) |
-| Commons : images extraites de vidéos CC | 0 | CC BY 3.0 (vidéo source) |
-| Panoramax (rue, 14/07/2024, thosam/msm50170/amcrepin) | 0 | CC BY-SA 4.0 |
-| Images extraites de vidéos YouTube | 6 | © auteurs, **ne pas redistribuer** |
+| Source | Images | Remarque |
+|---|---:|---|
+| Wikimedia Commons (CC) | 5 | dossier commons/ |
+| Commons : images extraites de vidéos CC | 0 | dossier commons/ ; usage interne, non versionné |
+| Panoramax (CC BY-SA) | 0 | dossier panoramax/ ; URL dans le manifest |
+| Images de vidéos YouTube | 6 | dossier video/ ; **jamais versionnées**, URL + horodatage dans le manifest |
 
-Photos primaires sûres (CC, non marquées à confirmer) : **2**. À confirmer : 4.
+Photos exploitables (Commons + Panoramax, hors « à confirmer ») : **2** sur 5 ; incertaines : 3.
 
-Dossiers : "commons/", "panoramax/", "video/" (liens en dur vers la bibliothèque ; un fichier peut apparaître dans plusieurs parties). Toutes les métadonnées de chaque fichier sont dans "manifest.csv".
+## 5 meilleures références
 
-## Les 5 meilleures références
+1. `commons/abbaye-exterieur-divers_020.jpg` — tag primaire, verifie a l'oeil, 13.8 Mpx, note : tourelle ronde a toit conique visible a la base de la tour ; excellente
+2. `commons/abbatiale-exterieur-fleche_020.jpg` — tag primaire, verifie a l'oeil, 24.1 Mpx, note : tourelle ronde a toit conique a la base de la tour (clocher sud-ouest)
+3. `commons/abbaye-exterieur-divers_056.jpg` — tag primaire, verifie a l'oeil, 39.4 Mpx, note : tour + tourelle ; candidat a confirmer
+4. `video/dsnap_01050.jpg` — tag primaire, plage horaire de video, image video nette (lapvar 4800) a 0:01:45, note : flanc sud de la nef, petite tourelle a la base de la tour
+5. `video/dsnap_01100.jpg` — tag primaire, plage horaire de video, image video nette (lapvar 3944) a 0:01:50, note : flanc sud de la nef, petite tourelle a la base de la tour
 
-| # | fichier | pourquoi |
-|---|---|---|
-| 1 | commons/abbaye-exterieur-divers_020.jpg | Commons CC BY-SA 3.0, 13.8 Mpx, identifié à l'œil |
-| 2 | commons/abbatiale-exterieur-fleche_020.jpg | Commons CC BY 4.0, 24.1 Mpx, identifié à l'œil |
-| 3 | commons/abbaye-exterieur-divers_056.jpg | Commons CC BY 2.0, 39.4 Mpx, identifié à l'œil |
-| 4 | video/dsnap_01012.jpg (local seulement) | vidéo YouTube (non redistribuable), 2.1 Mpx, plage temporelle — https://www.youtube.com/watch?v=WWkf0dmyxYg&t=101s à 0:01:41 |
-| 5 | video/dsnap_01050.jpg (local seulement) | vidéo YouTube (non redistribuable), 2.1 Mpx, plage temporelle — https://www.youtube.com/watch?v=WWkf0dmyxYg&t=105s à 0:01:45 |
+_Sélection automatique (rôle, confiance du classement, résolution, cap/GPS, netteté) puis vérifiée sur la planche ; à revalider à l'œil avant de s'y fier._
 
-## Directions de vue
+## Directions couvertes / manquantes
 
-Secteur de prise de vue (position du photographe vue du Mont, CC seulement) : N 0, NE 0, E 0, SE 0, S 0, SO 0, O 0, NO 0. 
-Secteurs sans photo : N, NE, E, SE, S, SO, O, NO. Cap connu : 0 photos sur 5. (secteur uniquement valable quand le photographe est à plus de 60 m de la croisée.)
+Images vidéo (6) : orientation inconnue, déduite à l'œil ; voir la colonne flag du manifest.
 
-Étiquettes de lieu les plus fréquentes : drone tour+nef flanc sud, tourelle SO (5), Abbaye - extérieur (vue non précisée) (3), Abbatiale - extérieur (chevet, arcs-boutants) (2), drone FPV chevet, tourelle d'escalier, arcs-boutants (1).
+**Aucune donnée directionnelle (ni GPS ni cap).**
 
-## Problèmes connus du modèle
+## Problèmes connus du modèle pour cette partie
 
 Reste du scan lisse, jamais retravaillé ; gros bloc beige à l'angle nef / bras sud, près de cette tourelle (vues orbite_203, 225).
 
-Références déjà dans le dépôt :
-- dépôt : "Traverse/References/photos/benchmark/vues-360/orbite_203.jpg" (comparaison modèle / photo existante)
-- dépôt : "Traverse/References/photos/benchmark/vues-360/orbite_225.jpg" (comparaison modèle / photo existante)
-- dépôt : "Traverse/References/photos/benchmark/vues-360/mur-tour/01_bras-sud_depuis-sud-ouest_fleche-064.jpg" (comparaison modèle / photo existante)
+## LiDAR / relevé
 
-## À confirmer (4)
+Source : LiDAR HD IGN, dalle 0367-6847 (mission 25LHDEE, 4 mars 2026, Licence Ouverte 2.0), 14,8 M de points, reprojetée dans le repère Blender (origine L93 367 760 / 6 846 810 ; Z NGF-IGN69). Aérien : 12–40 pts/m² sur les toits, mais seulement ~0,5–2 pts/m² sur les murs verticaux. On voit une petite structure ronde (≈4 m de diamètre) à l'angle sud de la base de la tour, au sommet à ≈103,6 m NGF (pointe du cône) — c'est la tourelle. Le LiDAR donne emprise, hauteur et silhouette conique (≈25 pts/m² en toiture) mais seulement ≈0,5 pt/m² sur ses murs : ni l'escalier à vis ni les ouvertures. Les photos 020 (Commons) et les vues drone sont les seules sources de détail. Figure : lidar/lidar_tourelle-escalier.png
 
-| fichier | note |
-|---|---|
-| abbaye-exterieur-divers_056.jpg | tour + tourelle ; candidat a confirmer |
-| abbaye-exterieur-divers_044.jpg | tour + tourelle ; candidat a confirmer |
-| gopro_00612.jpg | tourelle conique visible ; a confirmer |
-| abbatiale-exterieur-fleche_015.jpg | tourelle a confirmer |
+![lidar_tourelle-escalier.png](lidar/lidar_tourelle-escalier.png)
 
-## LiDAR
+## Images à confirmer (4)
 
-**PARTIEL — empreinte et hauteur seulement**
+- `commons/abbatiale-exterieur-fleche_015.jpg` : tourelle a confirmer
+- `commons/abbaye-exterieur-divers_044.jpg` : tour + tourelle ; candidat a confirmer
+- `commons/abbaye-exterieur-divers_056.jpg` : tour + tourelle ; candidat a confirmer
+- `video/gopro_00612.jpg` : tourelle conique visible ; a confirmer
 
-Un cercle distinct (Ø ≈ 3-4 m) apparaît en vue de dessus vers (−2,5 ; −12) dans le repère Blender, sommet à 103,6 m NGF (cône). Candidat probable de la tourelle (à confirmer avec la photo clocher sud-ouest) : positions, diamètre et hauteur exploitables ; ~0,5 pt/m² sur le fût donc ni escalier ni fenêtres.
+## Fichiers
 
-![LiDAR](lidar/lidar_tourelle-escalier.png)
-
-Données : Tuile IGN LiDAR HD 0367_6847 (COPC LAZ, 14,79 M de points, fichier créé le 28/11/2026, mission 25LHDEE ; Licence Ouverte 2.0), classes sol / bâti / végétation / eau. Sur le Mont : ~25 à 40 pts/m² sur les toits, ~1 à 2 pts/m² sur les murs verticaux. Voir INDEX.md.
-
-## Planches-contact
-
-![CC](contact_sheet_cc.jpg)
-
-Photos CC (5 premières sur 5, par score). Numéros = ordre de la planche.
-
-Planche vidéo locale (non versionnée) : "contact_sheet_video.jpg".
+- `contact_sheet.jpg` : 11 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.
+- `manifest_partie.csv` : une ligne par image (licence, URL, horodatage).
+- Les fichiers de commons/, panoramax/, video/ sont des liens physiques vers les originaux (pas de copie).

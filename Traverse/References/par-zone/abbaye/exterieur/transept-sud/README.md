@@ -1,44 +1,43 @@
 # Bras sud du transept
 
-Chemin : "abbaye/exterieur/transept-sud"  ·  verdict de couverture : **aucun** (vidéo seulement)
+`abbaye/exterieur/transept-sud` — verdict de couverture : **AUCUN**
 
 Bras sud du transept et son pignon, vus de l'extérieur (côté Merveille / logis abbatial au sud).
 
-## Contenu
+## Contenu par source
 
-| source | fichiers | licence |
-|---|---|---|
-| Wikimedia Commons (photos) | 0 | CC (voir manifest.csv) |
-| Commons : images extraites de vidéos CC | 0 | CC BY 3.0 (vidéo source) |
-| Panoramax (rue, 14/07/2024, thosam/msm50170/amcrepin) | 0 | CC BY-SA 4.0 |
-| Images extraites de vidéos YouTube | 2 | © auteurs, **ne pas redistribuer** |
+| Source | Images | Remarque |
+|---|---:|---|
+| Wikimedia Commons (CC) | 0 | dossier commons/ |
+| Commons : images extraites de vidéos CC | 0 | dossier commons/ ; usage interne, non versionné |
+| Panoramax (CC BY-SA) | 0 | dossier panoramax/ ; URL dans le manifest |
+| Images de vidéos YouTube | 2 | dossier video/ ; **jamais versionnées**, URL + horodatage dans le manifest |
 
-Photos primaires sûres (CC, non marquées à confirmer) : **0**. À confirmer : 0.
+Photos exploitables (Commons + Panoramax, hors « à confirmer ») : **0** sur 0 ; incertaines : 0.
 
-Dossiers : "commons/", "panoramax/", "video/" (liens en dur vers la bibliothèque ; un fichier peut apparaître dans plusieurs parties). Toutes les métadonnées de chaque fichier sont dans "manifest.csv".
+## 5 meilleures références
 
-## Les 5 meilleures références
+1. `video/wanaii_00904.jpg` — tag secondaire, plage horaire de video, image video nette (lapvar 5398) a 0:01:30, note : pignon a rose ; nord ou sud A CONFIRMER
+2. `video/wanaii_00934.jpg` — tag secondaire, plage horaire de video, image video nette (lapvar 3181) a 0:01:33, note : pignon a rose ; nord ou sud A CONFIRMER
 
-| # | fichier | pourquoi |
-|---|---|---|
-| 1 | video/wanaii_00904.jpg (local seulement) | vidéo YouTube (non redistribuable), 2.1 Mpx, plage temporelle, vue secondaire — https://www.youtube.com/watch?v=-rhtVj0gJMU&t=90s à 0:01:30 |
-| 2 | video/wanaii_00934.jpg (local seulement) | vidéo YouTube (non redistribuable), 2.1 Mpx, plage temporelle, vue secondaire — https://www.youtube.com/watch?v=-rhtVj0gJMU&t=93s à 0:01:33 |
+_Sélection automatique (rôle, confiance du classement, résolution, cap/GPS, netteté) puis vérifiée sur la planche ; à revalider à l'œil avant de s'y fier._
 
-## Directions de vue
+## Directions couvertes / manquantes
 
-Aucune photo CC.
+Images vidéo (2) : orientation inconnue, déduite à l'œil ; voir la colonne flag du manifest.
 
-Étiquettes de lieu les plus fréquentes : drone chevet / tour (2).
+**Aucune donnée directionnelle (ni GPS ni cap).**
 
-## Problèmes connus du modèle
+## Problèmes connus du modèle pour cette partie
 
 Toit du bras sud refait (PR #3) ; raccord avec la tour corrigé ; maçonnerie trop claire.
 
-Références déjà dans le dépôt :
-- dépôt : "Traverse/References/photos/benchmark/vues-360/mur-tour/triptyque_sud_065.jpg" (comparaison modèle / photo existante)
-- dépôt : "Traverse/References/photos/benchmark/vues-360/mur-tour/triptyque_sud-ouest_rapproche_064.jpg" (comparaison modèle / photo existante)
-- dépôt : "Traverse/References/photos/benchmark/vues-360/mur-tour/03_bras-sud_vue-haute-sud-est_fleche-074.jpg" (comparaison modèle / photo existante)
+## LiDAR / relevé
 
-## Planches-contact
+Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'ensemble : `site/vues-aeriennes/lidar/lidar_overview_topdown.png`.
 
-Planche vidéo locale (non versionnée) : "contact_sheet_video.jpg".
+## Fichiers
+
+- `contact_sheet.jpg` : 2 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.
+- `manifest_partie.csv` : une ligne par image (licence, URL, horodatage).
+- Les fichiers de commons/, panoramax/, video/ sont des liens physiques vers les originaux (pas de copie).

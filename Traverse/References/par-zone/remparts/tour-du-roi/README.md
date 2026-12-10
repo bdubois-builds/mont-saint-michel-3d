@@ -1,55 +1,47 @@
 # Tour du Roy
 
-Chemin : "remparts/tour-du-roi"  ·  verdict de couverture : **partiel**  ·  *lacune connue du modèle*
+`remparts/tour-du-roi` — verdict de couverture : **BON** (lacune connue du modèle)
 
 Tour du Roy et pavillon (porte du Roy voisine).
 
-## Contenu
+## Contenu par source
 
-| source | fichiers | licence |
-|---|---|---|
-| Wikimedia Commons (photos) | 19 | CC (voir manifest.csv) |
-| Commons : images extraites de vidéos CC | 0 | CC BY 3.0 (vidéo source) |
-| Panoramax (rue, 14/07/2024, thosam/msm50170/amcrepin) | 0 | CC BY-SA 4.0 |
-| Images extraites de vidéos YouTube | 0 | © auteurs, **ne pas redistribuer** |
+| Source | Images | Remarque |
+|---|---:|---|
+| Wikimedia Commons (CC) | 19 | dossier commons/ |
+| Commons : images extraites de vidéos CC | 0 | dossier commons/ ; usage interne, non versionné |
+| Panoramax (CC BY-SA) | 0 | dossier panoramax/ ; URL dans le manifest |
+| Images de vidéos YouTube | 0 | dossier video/ ; **jamais versionnées**, URL + horodatage dans le manifest |
 
-Photos primaires sûres (CC, non marquées à confirmer) : **2**. À confirmer : 0.
+Photos exploitables (Commons + Panoramax, hors « à confirmer ») : **19** sur 19 ; incertaines : 0.
 
-Dossiers : "commons/", "panoramax/", "video/" (liens en dur vers la bibliothèque ; un fichier peut apparaître dans plusieurs parties). Toutes les métadonnées de chaque fichier sont dans "manifest.csv".
+## 5 meilleures références
 
-## Les 5 meilleures références
+1. `commons/remparts-tours_135.jpg` — tag primaire, tag du manifest, 17.9 Mpx, prise de vue depuis le SE (GPS, 150 m)
+2. `commons/remparts-tours_136.jpg` — tag primaire, tag du manifest, 6.4 Mpx
 
-| # | fichier | pourquoi |
-|---|---|---|
-| 1 | commons/remparts-tours_135.jpg | Commons CC BY-SA 3.0, 17.9 Mpx, étiquette source, prise depuis le secteur SE à 150 m |
-| 2 | commons/remparts-tours_136.jpg | Commons CC BY-SA 4.0, 6.4 Mpx, étiquette source |
-| 3 | commons/village-portes-entree_039.jpg | Commons CC BY-SA 4.0, 13.8 Mpx, étiquette source, vue secondaire, cap NE (cap EXIF/Commons) |
-| 4 | commons/village-portes-entree_035.jpg | Commons CC BY 2.0, 36.2 Mpx, étiquette source, vue secondaire |
-| 5 | commons/village-portes-entree_041.jpg | Commons CC BY-SA 4.0, 12.8 Mpx, étiquette source, vue secondaire, prise depuis le secteur S à 114 m |
+_Sélection automatique (rôle, confiance du classement, résolution, cap/GPS, netteté) puis vérifiée sur la planche ; à revalider à l'œil avant de s'y fier._
 
-## Directions de vue
+## Directions couvertes / manquantes
 
-Secteur de prise de vue (position du photographe vue du Mont, CC seulement) : N 0, NE 0, E 0, SE 3, S 2, SO 0, O 0, NO 0. 
-Secteurs sans photo : N, NE, E, SO, O, NO. Cap connu : 1 photos sur 19.
+Secteur de la caméra par rapport au Mont (GPS Commons/Panoramax, caméra à plus de 60 m du centre ; indicatif, GPS à ±10–50 m) : SE:3, S:2
 
-Étiquettes de lieu les plus fréquentes : Porte du Roy (17), Tour du Roy (2).
+Caps EXIF connus : NE:1
 
-## Problèmes connus du modèle
+**Secteurs sans photo GPS : N, NE, E, SO, O, NO**
 
-Rien de précis noté pour cette partie.
+## Problèmes connus du modèle pour cette partie
 
-## LiDAR
+Aucun problème signalé pour cette partie ; vérifier quand même à l'œil.
 
-**PARTIEL — le plus pauvre des trois**
+## LiDAR / relevé
 
-Sommet ~26,2 m NGF mais seulement ~12 pts/m² et seulement 3,6 % de faces verticales (peu de bâti dans l'emprise) ; forme générale seulement.
+Source : LiDAR HD IGN, dalle 0367-6847 (mission 25LHDEE, 4 mars 2026, Licence Ouverte 2.0), 14,8 M de points, reprojetée dans le repère Blender (origine L93 367 760 / 6 846 810 ; Z NGF-IGN69). Aérien : 12–40 pts/m² sur les toits, mais seulement ~0,5–2 pts/m² sur les murs verticaux. Tour du Roy (OSM : 42 ; −120). Densité la plus faible des tours (≈12 pts/m²) à cause de la végétation et de l'ombre ; faces verticales 3,6 %. Emprise et hauteur (≈26 m NGF) ok. Figure : lidar/lidar_tour-roy.png
 
-![LiDAR](lidar/lidar_tour-roy.png)
+![lidar_tour-roy.png](lidar/lidar_tour-roy.png)
 
-Données : Tuile IGN LiDAR HD 0367_6847 (COPC LAZ, 14,79 M de points, fichier créé le 28/11/2026, mission 25LHDEE ; Licence Ouverte 2.0), classes sol / bâti / végétation / eau. Sur le Mont : ~25 à 40 pts/m² sur les toits, ~1 à 2 pts/m² sur les murs verticaux. Voir INDEX.md.
+## Fichiers
 
-## Planches-contact
-
-![CC](contact_sheet_cc.jpg)
-
-Photos CC (19 premières sur 19, par score). Numéros = ordre de la planche.
+- `contact_sheet.jpg` : 19 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.
+- `manifest_partie.csv` : une ligne par image (licence, URL, horodatage).
+- Les fichiers de commons/, panoramax/, video/ sont des liens physiques vers les originaux (pas de copie).

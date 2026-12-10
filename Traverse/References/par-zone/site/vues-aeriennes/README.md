@@ -1,55 +1,52 @@
 # Vues aériennes et de drone
 
-Chemin : "site/vues-aeriennes"  ·  verdict de couverture : **bon**
+`site/vues-aeriennes` — verdict de couverture : **PARTIEL**
 
 Photos aériennes et images de drone : plan de masse, toits, flancs.
 
-## Contenu
+## Contenu par source
 
-| source | fichiers | licence |
-|---|---|---|
-| Wikimedia Commons (photos) | 11 | CC (voir manifest.csv) |
-| Commons : images extraites de vidéos CC | 7 | CC BY 3.0 (vidéo source) |
-| Panoramax (rue, 14/07/2024, thosam/msm50170/amcrepin) | 0 | CC BY-SA 4.0 |
-| Images extraites de vidéos YouTube | 25 | © auteurs, **ne pas redistribuer** |
+| Source | Images | Remarque |
+|---|---:|---|
+| Wikimedia Commons (CC) | 11 | dossier commons/ |
+| Commons : images extraites de vidéos CC | 7 | dossier commons/ ; usage interne, non versionné |
+| Panoramax (CC BY-SA) | 0 | dossier panoramax/ ; URL dans le manifest |
+| Images de vidéos YouTube | 25 | dossier video/ ; **jamais versionnées**, URL + horodatage dans le manifest |
 
-Photos primaires sûres (CC, non marquées à confirmer) : **18**. À confirmer : 0.
+Photos exploitables (Commons + Panoramax, hors « à confirmer ») : **11** sur 11 ; incertaines : 0.
 
-Dossiers : "commons/", "panoramax/", "video/" (liens en dur vers la bibliothèque ; un fichier peut apparaître dans plusieurs parties). Toutes les métadonnées de chaque fichier sont dans "manifest.csv".
+## 5 meilleures références
 
-## Les 5 meilleures références
+1. `commons/depuis-SE/aerien_010.jpg` — tag primaire, tag du manifest, 17.9 Mpx, cap NW, prise de vue depuis le SE (GPS, 553 m)
+2. `commons/depuis-E/aerien_001.jpg` — tag primaire, tag du manifest, 29.1 Mpx, prise de vue depuis le E (GPS, 339 m)
+3. `commons/depuis-SE/aerien_004.jpg` — tag primaire, tag du manifest, 9.0 Mpx, prise de vue depuis le SE (GPS, 328 m)
+4. `commons/secteur-inconnu/aerien_018.jpg` — tag primaire, tag du manifest, 22.4 Mpx
+5. `commons/secteur-inconnu/aerien_002.jpg` — tag primaire, tag du manifest, 17.0 Mpx
 
-| # | fichier | pourquoi |
-|---|---|---|
-| 1 | commons/depuis-SE/aerien_010.jpg | Commons CC BY-SA 4.0, 17.9 Mpx, étiquette source, cap NW |
-| 2 | commons/depuis-E/aerien_001.jpg | Commons CC BY-SA 4.0, 29.1 Mpx, étiquette source, prise depuis le secteur E à 339 m |
-| 3 | commons/secteur-inconnu/aerien_002.jpg | Commons Public domain, 17.0 Mpx, étiquette source |
-| 4 | commons/secteur-inconnu/aerien_018.jpg | Commons CC BY-SA 3.0 igo, 22.4 Mpx, étiquette source |
-| 5 | commons/depuis-SE/aerien_004.jpg | Commons CC BY-SA 4.0, 9.0 Mpx, étiquette source, prise depuis le secteur SE à 328 m |
+_Sélection automatique (rôle, confiance du classement, résolution, cap/GPS, netteté) puis vérifiée sur la planche ; à revalider à l'œil avant de s'y fier._
 
-## Directions de vue
+## Directions couvertes / manquantes
 
-Secteur de prise de vue (position du photographe vue du Mont, CC seulement) : N 0, NE 0, E 1, SE 2, S 1, SO 0, O 0, NO 0. 
-Secteurs sans photo : N, NE, SO, O, NO. Cap connu : 1 photos sur 18.
+Secteur de la caméra par rapport au Mont (GPS Commons/Panoramax, caméra à plus de 60 m du centre ; indicatif, GPS à ±10–50 m) : E:1, SE:2, S:1
 
-Étiquettes de lieu les plus fréquentes : Vue aérienne (10), Vue aérienne oblique (drone) (7), village + remparts aerien (5), drone approche chaussee / base sud (5), vue verticale toits (4), vue haute toitures abbaye (3).
+Caps EXIF connus : NW:1
 
-## Problèmes connus du modèle
+Images vidéo (25) : orientation inconnue, déduite à l'œil ; voir la colonne flag du manifest.
+
+**Secteurs sans photo GPS : N, NE, SO, O, NO**
+
+## Problèmes connus du modèle pour cette partie
 
 Plus de vues aériennes nécessaires (18 photos seulement).
 
-## LiDAR
+## LiDAR / relevé
 
-**—**
+Source : LiDAR HD IGN, dalle 0367-6847 (mission 25LHDEE, 4 mars 2026, Licence Ouverte 2.0), 14,8 M de points, reprojetée dans le repère Blender (origine L93 367 760 / 6 846 810 ; Z NGF-IGN69). Aérien : 12–40 pts/m² sur les toits, mais seulement ~0,5–2 pts/m² sur les murs verticaux. Vue d'ensemble au sommet maximal (0,5 m) : lidar/lidar_overview_topdown.png. La tuile couvre tout le Mont ; elle s'arrête à y≈190 m au nord et x≈240 m à l'est (repère Blender). Utile pour recaler emprises, tours (Gabriel à (−117 ; −49), Boucle (128 ; 36), Basse (135 ; −33), Liberté (112 ; −93), Roy (42 ; −120), Nord (77 ; 81)) et la silhouette du rocher.
 
-Vue d'ensemble du LiDAR : voir lidar/overview_topdown.png (surface max 0,5 m, 500 × 500 m autour du Mont).
+![lidar_overview_topdown.png](lidar/lidar_overview_topdown.png)
 
-Données : Tuile IGN LiDAR HD 0367_6847 (COPC LAZ, 14,79 M de points, fichier créé le 28/11/2026, mission 25LHDEE ; Licence Ouverte 2.0), classes sol / bâti / végétation / eau. Sur le Mont : ~25 à 40 pts/m² sur les toits, ~1 à 2 pts/m² sur les murs verticaux. Voir INDEX.md.
+## Fichiers
 
-## Planches-contact
-
-![CC](contact_sheet_cc.jpg)
-
-Photos CC (18 premières sur 18, par score). Numéros = ordre de la planche.
-
-Planche vidéo locale (non versionnée) : "contact_sheet_video.jpg".
+- `contact_sheet.jpg` : 36 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.
+- `manifest_partie.csv` : une ligne par image (licence, URL, horodatage).
+- Les fichiers de commons/, panoramax/, video/ sont des liens physiques vers les originaux (pas de copie).

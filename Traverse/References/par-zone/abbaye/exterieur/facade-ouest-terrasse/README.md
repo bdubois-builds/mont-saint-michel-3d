@@ -1,58 +1,64 @@
 # Façade occidentale et terrasse de l'Ouest (Saut-Gaultier)
 
-Chemin : "abbaye/exterieur/facade-ouest-terrasse"  ·  verdict de couverture : **bon**
+`abbaye/exterieur/facade-ouest-terrasse` — verdict de couverture : **BON**
 
 Façade ouest de l'abbatiale, parvis, terrasse de l'Ouest, vue depuis la terrasse.
 
-## Contenu
+## Contenu par source
 
-| source | fichiers | licence |
-|---|---|---|
-| Wikimedia Commons (photos) | 68 | CC (voir manifest.csv) |
-| Commons : images extraites de vidéos CC | 0 | CC BY 3.0 (vidéo source) |
-| Panoramax (rue, 14/07/2024, thosam/msm50170/amcrepin) | 0 | CC BY-SA 4.0 |
-| Images extraites de vidéos YouTube | 20 | © auteurs, **ne pas redistribuer** |
+| Source | Images | Remarque |
+|---|---:|---|
+| Wikimedia Commons (CC) | 68 | dossier commons/ |
+| Commons : images extraites de vidéos CC | 0 | dossier commons/ ; usage interne, non versionné |
+| Panoramax (CC BY-SA) | 0 | dossier panoramax/ ; URL dans le manifest |
+| Images de vidéos YouTube | 20 | dossier video/ ; **jamais versionnées**, URL + horodatage dans le manifest |
 
-Photos primaires sûres (CC, non marquées à confirmer) : **67**. À confirmer : 1.
+Photos exploitables (Commons + Panoramax, hors « à confirmer ») : **67** sur 68 ; incertaines : 1.
 
-Dossiers : "commons/", "panoramax/", "video/" (liens en dur vers la bibliothèque ; un fichier peut apparaître dans plusieurs parties). Toutes les métadonnées de chaque fichier sont dans "manifest.csv".
+## 5 meilleures références
 
-## Les 5 meilleures références
+1. `commons/terrasse-ouest-facade_010.jpg` — tag primaire, tag du manifest, 13.8 Mpx, cap E, prise de vue depuis le SO (GPS, 74 m)
+2. `commons/terrasse-ouest-facade_004.jpg` — tag primaire, tag du manifest, 25.2 Mpx, prise de vue depuis le N (GPS, 284 m)
+3. `commons/terrasse-ouest-facade_007.jpg` — tag primaire, tag du manifest, 18.0 Mpx, cap E
+4. `commons/terrasse-ouest-facade_040.jpg` — tag primaire, tag du manifest, 5.3 Mpx, cap NW, prise de vue depuis le SO (GPS, 64 m)
+5. `commons/terrasse-ouest-facade_002.jpg` — tag primaire, tag du manifest, 15.1 Mpx, prise de vue depuis le O (GPS, 61 m)
 
-| # | fichier | pourquoi |
-|---|---|---|
-| 1 | commons/terrasse-ouest-facade_007.jpg | Commons CC BY-SA 4.0, 18.0 Mpx, étiquette source, cap E (cap EXIF/Commons) |
-| 2 | commons/terrasse-ouest-facade_010.jpg | Commons CC BY-SA 4.0, 13.8 Mpx, étiquette source, cap E (cap EXIF/Commons) |
-| 3 | commons/terrasse-ouest-facade_002.jpg | Commons CC BY-SA 3.0, 15.1 Mpx, étiquette source, prise depuis le secteur O à 61 m |
-| 4 | commons/terrasse-ouest-facade_004.jpg | Commons CC BY-SA 2.0, 25.2 Mpx, étiquette source, prise depuis le secteur N à 284 m |
-| 5 | commons/terrasse-ouest-facade_009.jpg | Commons CC BY-SA 4.0, 16.0 Mpx, étiquette source |
+_Sélection automatique (rôle, confiance du classement, résolution, cap/GPS, netteté) puis vérifiée sur la planche ; à revalider à l'œil avant de s'y fier._
 
-## Directions de vue
+## Directions couvertes / manquantes
 
-Secteur de prise de vue (position du photographe vue du Mont, CC seulement) : N 1, NE 0, E 0, SE 0, S 0, SO 3, O 1, NO 0. 
-Secteurs sans photo : NE, E, SE, S, NO. Cap connu : 6 photos sur 68. (secteur uniquement valable quand le photographe est à plus de 60 m de la croisée.)
+Secteur de la caméra par rapport au Mont (GPS Commons/Panoramax, caméra à plus de 60 m du centre ; indicatif, GPS à ±10–50 m) : N:1, SO:3, O:1
 
-Étiquettes de lieu les plus fréquentes : Façade occidentale de l'abbatiale (29), Terrasse de l'Ouest (Saut-Gaultier / parvis) (23), Vue depuis la terrasse de l'Ouest (10), parvis / facade ouest / terrasse (8), terrasse ouest (6), facade ouest (6).
+Caps EXIF connus : E:3, NW:2, N:1
 
-## Problèmes connus du modèle
+Images vidéo (20) : orientation inconnue, déduite à l'œil ; voir la colonne flag du manifest.
+
+**Secteurs sans photo GPS : NE, E, SE, S, NO**
+
+## Problèmes connus du modèle pour cette partie
 
 Façade trop basse et sans relief ; fronton et tiers supérieur peu lisibles ; matériau trop uniforme (vues orbite_248, 270).
 
-Références déjà dans le dépôt :
-- dépôt : "Traverse/References/photos/benchmark/vues-360/orbite_248.jpg" (comparaison modèle / photo existante)
-- dépôt : "Traverse/References/photos/benchmark/vues-360/orbite_270.jpg" (comparaison modèle / photo existante)
-- branche rue-fidelite-photos : "Traverse/Construction/Rue/zones/abbaye/RAPPORT.md" et "Traverse/Controle/Rue/integration-controle.jpg"
+## Comparaisons déjà dans le dépôt
 
-## À confirmer (1)
+- branche `references/photo-benchmark` : `Traverse/References/photos/benchmark/pairs/03_ext_ouest.jpg` (planche réf. / rendu)
+- branche `references/photo-benchmark` : `Traverse/References/photos/benchmark/pairs/12_terrasse_facade-ouest.jpg` (planche réf. / rendu)
+- branche `references/photo-benchmark` : `Traverse/References/photos/benchmark/pairs/13_terrasse_parvis-escalier.jpg` (planche réf. / rendu)
+- branche `references/photo-benchmark` : `Traverse/References/photos/benchmark/pairs/14_terrasse_vers-la-baie.jpg` (planche réf. / rendu)
+- branche `references/photo-benchmark` : `Traverse/References/photos/benchmark/renders/ext_ouest_flanc-occidental.jpg` (planche réf. / rendu)
+- branche `rue-fidelite-photos` : `Traverse/Controle/Rue/ouest-avant-apres.jpg`
+- branche `rue-fidelite-photos` : `Traverse/Construction/Rue/zones/ouest/RAPPORT.md`
 
-| fichier | note |
-|---|---|
-| abbaye-exterieur-divers_062.jpg | portail gothique + tour ; a confirmer |
+## LiDAR / relevé
 
-## Planches-contact
+Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'ensemble : `site/vues-aeriennes/lidar/lidar_overview_topdown.png`.
 
-![CC](contact_sheet_cc.jpg)
+## Images à confirmer (1)
 
-Photos CC (48 premières sur 68, par score). Numéros = ordre de la planche.
+- `commons/abbaye-exterieur-divers_062.jpg` : portail gothique + tour ; a confirmer
 
-Planche vidéo locale (non versionnée) : "contact_sheet_video.jpg".
+## Fichiers
+
+- `contact_sheet.jpg` : 36 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.
+- `manifest_partie.csv` : une ligne par image (licence, URL, horodatage).
+- Les fichiers de commons/, panoramax/, video/ sont des liens physiques vers les originaux (pas de copie).

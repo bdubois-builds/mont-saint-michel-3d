@@ -1,61 +1,60 @@
 # Grande Rue
 
-Chemin : "village/grande-rue"  ·  verdict de couverture : **bon**
+`village/grande-rue` — verdict de couverture : **BON**
 
 Grande Rue de la porte du Roy au parvis de Saint-Pierre : façades, pans de bois, enseignes.
 
-## Contenu
+## Contenu par source
 
-| source | fichiers | licence |
-|---|---|---|
-| Wikimedia Commons (photos) | 134 | CC (voir manifest.csv) |
-| Commons : images extraites de vidéos CC | 0 | CC BY 3.0 (vidéo source) |
-| Panoramax (rue, 14/07/2024, thosam/msm50170/amcrepin) | 46 | CC BY-SA 4.0 |
-| Images extraites de vidéos YouTube | 41 | © auteurs, **ne pas redistribuer** |
+| Source | Images | Remarque |
+|---|---:|---|
+| Wikimedia Commons (CC) | 134 | dossier commons/ |
+| Commons : images extraites de vidéos CC | 0 | dossier commons/ ; usage interne, non versionné |
+| Panoramax (CC BY-SA) | 46 | dossier panoramax/ ; URL dans le manifest |
+| Images de vidéos YouTube | 41 | dossier video/ ; **jamais versionnées**, URL + horodatage dans le manifest |
 
-Photos primaires sûres (CC, non marquées à confirmer) : **136**. À confirmer : 0.
+Photos exploitables (Commons + Panoramax, hors « à confirmer ») : **180** sur 180 ; incertaines : 0.
 
-Dossiers : "commons/", "panoramax/", "video/" (liens en dur vers la bibliothèque ; un fichier peut apparaître dans plusieurs parties). Toutes les métadonnées de chaque fichier sont dans "manifest.csv".
+## 5 meilleures références
 
-## Les 5 meilleures références
+1. `commons/village-grande-rue_052.jpg` — tag primaire, tag du manifest, 18.0 Mpx, cap NE, prise de vue depuis le SE (GPS, 135 m)
+2. `commons/village-grande-rue_016.jpg` — tag primaire, tag du manifest, 49.8 Mpx, prise de vue depuis le SE (GPS, 208 m), note : rue ou facade non precisee
+3. `commons/village-grande-rue_064.jpg` — tag primaire, tag du manifest, 12.0 Mpx, cap NW, prise de vue depuis le E (GPS, 101 m)
+4. `commons/village-grande-rue_099.jpg` — tag primaire, tag du manifest, 11.1 Mpx, cap NW, prise de vue depuis le E (GPS, 101 m)
+5. `commons/village-grande-rue_018.jpg` — tag primaire, tag du manifest, 25.2 Mpx, prise de vue depuis le N (GPS, 284 m), note : rue ou facade non precisee
 
-| # | fichier | pourquoi |
-|---|---|---|
-| 1 | commons/village-grande-rue_052.jpg | Commons CC BY-SA 4.0, 18.0 Mpx, étiquette source, cap NE (cap EXIF/Commons) |
-| 2 | commons/village-grande-rue_064.jpg | Commons Public domain, 12.0 Mpx, étiquette source, cap NW (cap EXIF/Commons) |
-| 3 | commons/village-grande-rue_099.jpg | Commons Public domain, 11.1 Mpx, étiquette source, cap NW (cap EXIF/Commons) |
-| 4 | commons/village-grande-rue_008.jpg | Commons CC BY-SA 3.0, 8.0 Mpx, étiquette source, cap NE (cap EXIF/Commons) |
-| 5 | commons/village-grande-rue_009.jpg | Commons CC BY-SA 3.0, 8.0 Mpx, étiquette source, cap NE (cap EXIF/Commons) |
+_Sélection automatique (rôle, confiance du classement, résolution, cap/GPS, netteté) puis vérifiée sur la planche ; à revalider à l'œil avant de s'y fier._
 
-## Directions de vue
+## Directions couvertes / manquantes
 
-Secteur de prise de vue (position du photographe vue du Mont, CC seulement) : N 3, NE 10, E 31, SE 40, S 6, SO 0, O 0, NO 1. 
-Secteurs sans photo : SO, O. Cap connu : 41 photos sur 180.
+Secteur de la caméra par rapport au Mont (GPS Commons/Panoramax, caméra à plus de 60 m du centre ; indicatif, GPS à ±10–50 m) : N:3, NE:10, E:31, SE:40, S:6, NO:1
 
-Étiquettes de lieu les plus fréquentes : Grande Rue et venelles (70), Grande Rue (31), grande-rue-basse (26), haut (20), Bourg (rue ou façade non précisée) (19), Logis Tiphaine Raguenel (musée, intérieur) (9).
+Caps EXIF connus : NW:4, NE:3, E:2, S:1
 
-## Problèmes connus du modèle
+Images vidéo (41) : orientation inconnue, déduite à l'œil ; voir la colonne flag du manifest.
+
+**Secteurs sans photo GPS : SO, O**
+
+## Problèmes connus du modèle pour cette partie
 
 Pans de bois droits, teintes unies ; étages entre 73 et 150 m le long de la rue inconnus (invisibles du sol) ; pavés plus sombres que sur les photos (choix de mise en scène).
 
-Références déjà dans le dépôt :
-- branche rue-fidelite-photos : "Traverse/Construction/Rue/zones/haut/RAPPORT.md" et "Traverse/Controle/Rue/haut-photo-avant-apres.jpg"
-- branche rue-fidelite-photos : "Traverse/Construction/Rue/zones/maisons/RAPPORT.md" et "Traverse/Controle/Rue/maisons-avant-apres.jpg"
+## Comparaisons déjà dans le dépôt
 
-## LiDAR
+- branche `references/photo-benchmark` : `Traverse/References/photos/benchmark/pairs/05_village_grande-rue.jpg` (planche réf. / rendu)
+- branche `rue-fidelite-photos` : `Traverse/Controle/Rue/Grande-Rue-photo-avant-apres.jpg`
+- branche `rue-fidelite-photos` : `Traverse/Controle/Rue/haut-photo-avant-apres.jpg`
+- branche `rue-fidelite-photos` : `Traverse/Construction/Rue/zones/haut/RAPPORT.md`
+- branche `rue-fidelite-photos` : `Traverse/Construction/Rue/zones/maisons/RAPPORT.md`
 
-**PARTIEL — volumes et toits, pas les étages**
+## LiDAR / relevé
 
-Zone côté est de la Grande Rue : 23 pts/m², 81 k points bâti ; le sol de la rue est vu à 100 % des 18 points de contrôle (sol classé). Les toitures (lignes d'égout et de faîtage, emprises) donnent la hauteur totale de chaque maison ; faces verticales 6,8 % seulement et masquées par l'étroitesse de la rue : pas de niveaux ni de fenêtres. Les étages restent à déduire des photos.
+Source : LiDAR HD IGN, dalle 0367-6847 (mission 25LHDEE, 4 mars 2026, Licence Ouverte 2.0), 14,8 M de points, reprojetée dans le repère Blender (origine L93 367 760 / 6 846 810 ; Z NGF-IGN69). Aérien : 12–40 pts/m² sur les toits, mais seulement ~0,5–2 pts/m² sur les murs verticaux. Étages supérieurs de la Grande Rue (côté est, x 40–125, y −120…−15) : ≈23 pts/m² sur les toitures ; on récupère emprises, hauteurs d'égout et de faîtage, et la pente de la rue (sol classé à 100 % sur l'axe, ≈87 pts de sol à moins de 1,5 m). Les façades sont quasi absentes (6,8 % de points verticaux ≈ 1 500 pts de face N-S) : **le nombre et la hauteur des étages ne se lisent pas**, il faut les photos (Panoramax, Commons). Figure : lidar/lidar_grande-rue-haut-du-bourg.png
 
-![LiDAR](lidar/lidar_grande-rue-haut-du-bourg.png)
+![lidar_grande-rue-haut-du-bourg.png](lidar/lidar_grande-rue-haut-du-bourg.png)
 
-Données : Tuile IGN LiDAR HD 0367_6847 (COPC LAZ, 14,79 M de points, fichier créé le 28/11/2026, mission 25LHDEE ; Licence Ouverte 2.0), classes sol / bâti / végétation / eau. Sur le Mont : ~25 à 40 pts/m² sur les toits, ~1 à 2 pts/m² sur les murs verticaux. Voir INDEX.md.
+## Fichiers
 
-## Planches-contact
-
-![CC](contact_sheet_cc.jpg)
-
-Photos CC (48 premières sur 180, par score). Numéros = ordre de la planche.
-
-Planche vidéo locale (non versionnée) : "contact_sheet_video.jpg".
+- `contact_sheet.jpg` : 36 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.
+- `manifest_partie.csv` : une ligne par image (licence, URL, horodatage).
+- Les fichiers de commons/, panoramax/, video/ sont des liens physiques vers les originaux (pas de copie).

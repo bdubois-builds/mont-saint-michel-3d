@@ -1,75 +1,74 @@
 # -*- coding: utf-8 -*-
-import json,os,sys,collections,shutil,glob
-sys.path.insert(0,os.path.dirname(__file__))
-from registry import P
-from extras import LIDAR,LIDAR_GEN
+import json,collections,os,csv
 R='/workspace/msm-refs-par-zone'
 S=json.load(open(R+'/tools/summary.json'))
-# lidar overview + scripts
-os.makedirs(R+'/site/vues-aeriennes/lidar',exist_ok=True)
-shutil.copy('/workspace/msm-lidar/overview_topdown.png',R+'/site/vues-aeriennes/lidar/lidar_overview_topdown.png')
-os.makedirs(R+'/tools/lidar',exist_ok=True)
-for f in ['extract.py','common.py','zonelib.py','zones.py','zones2.py','metrics_abbaye.json','metrics_walls.json','metrics_site.json','metrics_lanes.json']:
-    shutil.copy('/workspace/msm-lidar/'+f,R+'/tools/lidar/'+f)
-IT=json.load(open(R+'/tools/items.json'))
-tot=collections.Counter(i['src_kind'] for i in IT)
-uniq=len(set((i['source'],i['key']) for i in IT))
+items=json.load(open(R+'/tools/items.json'))
+BT=chr(96)
+def c(s): return BT+s+BT
+uniq=collections.defaultdict(set)
+for it in items: uniq[it['src_kind']].add(it['origin'])
+tot_c=len(uniq['commons'])+len(uniq['commons-video']);
 L=[]
-A=L.append
-A('# Bibliothèque de références du Mont-Saint-Michel, classée par zone\n')
-A('Objectif : confier à un agent **une seule partie du Mont à la fois** et qu\'il y trouve exactement les photos, les vues et les données LiDAR qui la concernent. Aucune modélisation ici.\n')
-A('Générée le 9 décembre 2026 (heure de New York) à partir de : 1 560 photos Wikimedia Commons (/workspace/msm-references), 91 vues Panoramax (branche rue-fidelite-photos), 369 images extraites de vidéos YouTube, les références déjà dans le dépôt, et le LiDAR HD de l\'IGN.\n')
-A('- %d lignes de manifeste = %d fichiers uniques ; une image peut figurer dans plusieurs parties (liens en dur, pas de copie).'%(len(IT),uniq))
-A('- Par source : Commons %d (dont %d images tirées de vidéos CC), Panoramax %d, vidéos YouTube %d (lignes, avec doublons entre parties).\n'%(tot['commons']+tot['commons-video'],tot['commons-video'],tot['panoramax'],tot['video-youtube']))
-A('## Comment s\'en servir (agent qui reprend une partie)\n')
-A('1. Choisir la ligne dans le tableau ci-dessous, ouvrir le "README.md" de la partie.')
-A('2. Regarder d\'abord la planche "contact_sheet_cc.jpg", puis les 5 meilleures références, puis les directions de vue manquantes.')
-A('3. Les fichiers sont dans "<partie>/commons/", "<partie>/panoramax/" (versionnés, réduits à 900 px dans git) et "<partie>/video/" (**locaux seulement**, jamais dans git).')
-A('4. Les listes "à confirmer" signalent des photos dont le lieu n\'est pas sûr ; ne pas s\'appuyer dessus sans les regarder.')
-A('5. "manifest.csv" (à la racine et dans chaque partie) liste chaque fichier : chemin, source, licence, auteur, URL, horodatage vidéo, GPS, position Blender (bx, by), secteur, cap.')
-A('6. Repère : 1 unité = 1 m, origine Lambert-93 (367760, 6846810), Z en NGF, +Y au nord ; la croisée du transept est vers (0, 0). "Secteur" = direction de la position du photographe vue de la croisée (N, NE, E…), utilisée quand il est à plus de 60 m.')
-A('7. Le LiDAR de chaque lacune est dans "<partie>/lidar/" (figure PNG) ; les scripts et métriques sont dans "tools/lidar/". Le nuage lui-même (77 Mo) n\'est pas dans git (télécharger la tuile IGN LHD_FXX_0367_6847).')
-A('8. Respecter les licences : CC BY / BY-SA exigent l\'attribution (auteur + licence dans le manifeste). Les images de vidéos YouTube sont © leurs auteurs : usage interne seulement, jamais publiées ni versionnées.\n')
-A('## Verdicts\n')
-A('- **bon** : au moins 8 photos CC primaires sûres, et moins de la moitié des photos CC marquées à confirmer.')
-A('- **partiel** : 2 à 7 photos sûres, ou beaucoup de photos à confirmer, ou surtout des vues secondaires.')
-A('- **aucun** : pas de photo CC sûre (au mieux des images vidéo ou des indices à confirmer).\n')
-A('Colonnes : CC = photos Commons (dont images de vidéos CC), PX = Panoramax, VID = images de vidéos YouTube (locales), sûres = photos CC primaires non marquées à confirmer, ? = fichiers à confirmer (toutes sources). ⚠ = lacune connue du modèle.\n')
-groups=collections.OrderedDict()
-for s in S:
-    k='/'.join(s['part'].split('/')[:2]) if s['part'].startswith('abbaye') else s['part'].split('/')[0]
-    groups.setdefault(k,[]).append(s)
-names={'abbaye/exterieur':'Abbaye, extérieur','abbaye/interieur':'Abbaye, intérieur','portes-chatelet-grand-degre':'Portes, Châtelet, Grand Degré','remparts':'Remparts et tours','village':'Village','site':'Site (baie, grève, vues aériennes)','documents':'Documents'}
-for k,v in groups.items():
-    A('### %s\n'%names.get(k,k))
-    A('| partie | CC | PX | VID | sûres | ? | verdict | LiDAR |')
-    A('|---|--:|--:|--:|--:|--:|---|---|')
-    for s in v:
-        nm=s['part'].split('/',2)[-1] if s['part'].startswith('abbaye') else s['part'].split('/',1)[1]
-        A('| [%s](%s/README.md)%s | %d | %d | %d | %d | %d | **%s**%s | %s |'%(nm,s['part'],' ⚠' if s['gap'] else '',s['commons'],s['panoramax'],s['video'],s['ok'],s['flag'],s['verdict'],(' ('+s['note']+')') if s['note'] else '',s['lid']))
-    A('')
-c=collections.Counter(s['verdict'] for s in S)
-A('Total : %d parties, %d bon, %d partiel, %d aucun, %d documents.\n'%(len(S),c['bon'],c['partiel'],c['aucun'],c['n/a']))
-A('## Points d\'attention sur le classement\n')
-A('- Les 71 images « abbaye-exterieur-divers » et la série « abbatiale-exterieur-fleche » côté nord ont été classées en les regardant ; les autres d\'après les étiquettes de la source (tag), le titre ou la plage de temps pour la vidéo (confiance notée dans "conf" : tag, visuel, titre, plage-video).')
-A('- Aucune photo n\'est étiquetée « tourelle d\'escalier » : les références viennent de clichés où elle apparaît (clocher sud-ouest, vues de drone). Tour Denis : démolie en 1732, fondations à ~1,5 m sous la grève ; il n\'y a rien à photographier. Tour de la Reine : classée par les étiquettes, mais introuvable dans OpenStreetMap.')
-A('- Intérieur de l\'église : beaucoup de photos « nef ou chœur ? » restent à départager.')
-A('- Panoramax : l\'ensemble de la marche de thosam du 14/07/2024 compte ~203 vues (baie → Grand Degré) ; le dépôt n\'en a enregistré que 91, on a pris celles-là.\n')
-A('## LiDAR : ce que nous avons et ce qu\'il donne\n')
-A(LIDAR_GEN+'\n')
-A('Limite générale : c\'est un levé **aérien**. Les toits et les sommets sont très bien captés (25 à 40 pts/m²), mais les murs verticaux ne le sont que par des retours rasants (0,5 à 2 pts/m²) : on lit la silhouette, les hauteurs et l\'emprise ; on ne lit ni fenêtres, ni remplages, ni étages, et les parties sous un surplomb ou sous un toit sont des trous. Pas d\'intérieurs. Le maillage photogrammétrique « scan » du dépôt (Traverse.blend, 587 Mo) n\'a pas été ouvert ici.\n')
-A('Hauteurs mesurées (NGF, max. des points) : flèche de l\'Archange 158,08 m (la valeur du relevé est 158,72 m : le LiDAR sous-estime la pointe fine d\'environ 0,6 m) ; bras nord ≈ 102,05 m (bâti) et jusqu\'à 104,85 m (pointes) ; toit de la Merveille 92,76 m ; tour de la Liberté 25,88 m ; tour Basse 24,45 m ; tour du Roy 26,19 m ; tour de l\'Arcade 21,79 m.\n')
-A('Figure d\'ensemble : "site/vues-aeriennes/lidar/lidar_overview_topdown.png".\n')
-A('| zone lacune | verdict LiDAR | ce qu\'on peut en tirer / ce qui manque | figure |')
-A('|---|---|---|---|')
-order=['abbaye/exterieur/pignon-nord','abbaye/exterieur/nef-flancs','abbaye/exterieur/merveille-faces','site/bois-nord-rochers','abbaye/exterieur/tourelle-escalier','remparts/tour-de-la-liberte','remparts/tour-basse','remparts/tour-du-roi','remparts/tour-denis','remparts/tour-de-la-reine','village/grande-rue','village/ruelles-escaliers']
-for p in order:
-    v=LIDAR[p];fg=sorted(glob.glob(R+'/'+p+'/lidar/*.png'))
-    A('| %s | %s | %s | %s |'%(p,v[0],v[1],'; '.join('"%s"'%os.path.relpath(f,R) for f in fg) or '—'))
-A('')
-A('Pignon nord, flanc nord de la nef et face nord de la Merveille : même figure de zone (élévation vue du nord + coupe). Tour Boucle, tour Gabriel, tour du Nord : non traitées ; relancer "tools/lidar/zones2.py" en changeant la fenêtre.\n')
-A('## Contenu technique\n')
-A('- "tools/registry.py" : parties, descriptions, problèmes connus. "tools/classify.py" : règles de classement → "tools/assignments.csv". "tools/link.py" : crée les liens. "tools/build.py" et "tools/build_index.py" : README, planches, manifestes, INDEX. "tools/dl_panoramax.py" : télécharge les vues Panoramax.')
-A('- "_sources/" : index Panoramax et images téléchargées (local).')
-open(R+'/INDEX.md','w',encoding='utf8').write('\n'.join(L))
-print(len('\n'.join(L)))
+L.append('# Références Mont-Saint-Michel classées par partie\n')
+L.append("Bibliothèque de références pour les agents de modélisation : chaque dossier-feuille est **une partie du Mont** que l'on peut confier à un agent, avec ses photos, un README, un manifest (licences, URL) et, pour les lacunes, une analyse LiDAR. **Aucune modélisation n'a été faite ici.**\n")
+L.append('Généré le 9 déc. 2026 (heure de New York). Contenu : %d photos Commons classées (sur 1 560), %d vues de rue Panoramax, %d images de vidéos YouTube (non versionnées). Une même image peut figurer dans 2–3 parties (rôle primaire ou secondaire) : %d liens au total, un seul fichier sur le disque (lien physique).\n'%(tot_c,len(uniq['panoramax']),len(uniq['video-youtube']),len(items)))
+L.append('## Comment s\'en servir (agent qui reprend une partie)\n')
+L.append('1. Choisis une partie dans l\'arbre ci-dessous. Ouvre son '+c('README.md')+' : description, comptes par source, 5 meilleures références, directions couvertes / manquantes, problèmes connus du modèle, images à confirmer, LiDAR.')
+L.append('2. Regarde '+c('contact_sheet.jpg')+' (toutes sources, usage local) ou '+c('contact_sheet_cc.jpg')+' (sans YouTube) avant de choisir tes références. Légende : C=Commons, Cv=Commons tiré d\'une vidéo CC, P=Panoramax, V=YouTube, * rôle secondaire, ? classement incertain.')
+L.append('3. Les images sont dans '+c('commons/')+', '+c('panoramax/')+', '+c('video/')+' (liens physiques vers '+c('/workspace/msm-references')+', '+c('/workspace/msm-refs-par-zone/_sources/panoramax')+', '+c('/workspace/msm-video-refs')+' : ne pas supprimer ces dossiers sources). Pour les vues lointaines, des sous-dossiers '+c('depuis-S')+', '+c('depuis-NO')+'… indiquent le secteur de la caméra.')
+L.append('4. '+c('manifest_partie.csv')+' (par partie) et '+c('manifest.csv')+' (global) donnent pour chaque image : rôle, confiance du classement (visuel / tag / titre / plage-video), flag, source, licence, URL de la page et de l\'image, URL vidéo + horodatage, GPS, secteur de prise de vue, cap.')
+L.append('5. **Ne te fie pas à un classement marqué « à confirmer » / « ? » sans l\'avoir regardé.** « Verdict » = nombre de photos (Commons + Panoramax) classées sans doute : **bon** ≥ 12, **partiel** 2–11, **aucun** ≤ 1 (les images de vidéos sont comptées à part et ne suffisent pas pour un verdict « bon »).')
+L.append('6. Repère : Blender, 1 unité = 1 m, origine Lambert-93 (367 760 ; 6 846 810), Z NGF-IGN69, +Y = nord. Les images YouTube ne sont ni commitées ni redistribuables : cite l\'URL + horodatage.')
+L.append('7. Ne modélise pas depuis le LiDAR seul : il donne hauteurs, emprises, pentes et volumes (toitures, rochers), pas les murs ni le décor (voir la section LiDAR).\n')
+L.append('## Arbre des parties (verdict · photos sûres / photos · images de vidéo)\n')
+def line(p,s):
+    mark='[%s]'%s['verdict'].upper()
+    return '%s %s — %d/%d photos, %d vidéo%s%s'%(c(p.split('/')[-1]),mark,s['sure'],s['photos'],s['video'],' ; ⚠ %d à confirmer'%s['unc'] if s['unc'] else '',' ; LACUNE' if s['gap'] else '')
+tree=collections.OrderedDict()
+for p,s in S.items():
+    parts=p.split('/');tree.setdefault(parts[0],collections.OrderedDict())
+    sub='/'.join(parts[1:-1]);tree[parts[0]].setdefault(sub,[]).append((p,s))
+L.append('~~~')
+for top,subs in tree.items():
+    L.append(top+'/')
+    for sub,lst in subs.items():
+        ind='  '
+        if sub: L.append('  '+sub+'/');ind='    '
+        for p,s in lst:
+            L.append(ind+p.split('/')[-1]+'  '+'[%s]'%s['verdict'].upper()+'  %d/%d photos, %d vidéo%s%s'%(s['sure'],s['photos'],s['video'],', %d à confirmer'%s['unc'] if s['unc'] else '',', LACUNE' if s['gap'] else ''))
+L.append('~~~\n')
+L.append('## Tableau récapitulatif\n')
+L.append('| Partie | Verdict | Photos sûres | Photos (total) | Images vidéo | Incertaines | Lacune connue |\n|---|---|---:|---:|---:|---:|---|')
+for p,s in S.items():
+    L.append('| [%s](%s/README.md) | %s | %d | %d | %d | %d | %s |'%(p,p,s['verdict'],s['sure'],s['photos'],s['video'],s['unc'],'oui' if s['gap'] else ''))
+nb={v:sum(1 for s in S.values() if s['verdict']==v) for v in ('bon','partiel','aucun')}
+L.append('\nTotal : %d parties — bon %d, partiel %d, aucun %d.\n'%(len(S),nb['bon'],nb['partiel'],nb['aucun']))
+L.append('## Ce qui manque vraiment (en clair)\n')
+L.append('- **Aucune photo fiable** : transept sud, toitures / vues hautes (quelques images de drone seulement), côté mer des remparts (que des images vidéo), bois du nord et rochers, tour Denis (démolie en 1732, voir plus bas).')
+L.append('- **Très peu de photos** : tourelle d\'escalier (2 clichés sûrs + 3 candidats + images de drone), pignon nord (3 clichés depuis le cloître + 1 candidat + drone), tour Basse (2), tour de la Liberté (3), transept nord (8 dont 5 vues du cloître).')
+L.append('- **Ruelles et escaliers** : 5 photos sûres seulement ; le reste est de l\'image vidéo (plages horaires approximatives).\n')
+L.append('## LiDAR et relevés : ce qu\'on a et ce qu\'il permet\n')
+L.append('**Données trouvées.** (1) LiDAR HD IGN, dalle 0367-6847 (mission 25LHDEE, acquisition du 4 mars 2026, Licence Ouverte 2.0), citée dans le dépôt (Traverse/Documentation/Degre.md, Sources.md, Controle/Altitudes.txt) mais **absente du dépôt et de la boîte** : je l\'ai téléchargée (77 Mo, 14 791 744 points) dans '+c('/workspace/msm-lidar/')+' et extrait 6,7 M de points autour du Mont. (2) Les grilles de marche du modèle (eglise.npz, crypte.npz, bourg.npz, parvis.npz) sont dérivées du modèle, pas des relevés. (3) Le « scan » Drones-Center (photogrammétrie CC BY 4.0) n\'existe que **dans les .blend** (Traverse.blend 587 Mo, Mont-Saint-Michel-Merveille.blend 569 Mo) : je ne l\'ai pas ouvert (pas de Blender). Il porte les faces verticales que le LiDAR aérien n\'a pas. (4) Les nuages de points intérieurs d\'Art Graphique & Patrimoine n\'ont jamais été obtenus (Sources.md).\n')
+L.append('**Lecture générale.** 12–40 pts/m² sur les toits et les sols (plusieurs bandes de vol), classes IGN utilisables (sol 2, végétation 3–5, bâti 6) ; sol visible sous les arbres. Mais seulement ≈0,5–2 pts/m² sur les murs et 4–18 % de points « verticaux » : les façades sont sous-échantillonnées, les ruelles sous les toits ou les arbres n\'ont pas de sol. Ce que le LiDAR donne : **hauteurs d\'égout et de faîtage, emprises, pentes, profil du rocher, tracé des falaises**. Ce qu\'il ne donne pas : baies, rose, escalier à vis, étages, parements.\n')
+L.append('| Zone lacune | Ce que le LiDAR donne | Ce qu\'il ne donne pas | Figure |\n|---|---|---|---|')
+rows=[
+('Pignon nord / flanc nord de la nef','≈27 pts/m² ; profil du pignon et rampants ; faîtage du bras nord ≈ 99,1–99,9 m NGF ; nef ≈ 102 m ; contreforts du flanc nord visibles','mur du pignon ≈1,1 pt/m² (pas de rose) ; flanc nord caché sous ≈80 m NGF par les toits du cloître/Merveille','abbaye/exterieur/pignon-nord/lidar/lidar_pignon-nord.png ; abbaye/exterieur/nef-flancs/lidar/lidar_flanc-nord-nef.png'),
+('Merveille face nord','≈40 pts/m² ; profil en gradins du mur et du rocher (92 → 50 m NGF) ; toits 92,8 m ; mur ≈2,1 pts/m²','baies, parement ; pied du mur masqué par ≈95 000 pts de végétation','abbaye/exterieur/merveille-faces/lidar/lidar_merveille-face-nord.png'),
+('Bois du nord / rochers','sol sous canopée (356 000 pts), arbres (461 000 pts), pente du rocher, falaises et bâti','rochers verticaux sous-échantillonnés ; texture','site/bois-nord-rochers/lidar/lidar_bois-nord-rochers.png'),
+('Tourelle d\'escalier','petite structure ronde ≈4 m, sommet 103,6 m NGF, 25 pts/m² en toiture','murs ≈0,5 pt/m² : ni escalier ni ouvertures','abbaye/exterieur/tourelle-escalier/lidar/lidar_tourelle-escalier.png'),
+('Tours Liberté / Basse / Roy','emprise ronde, couronnement ≈25–28 m NGF, 12–23 pts/m²','faces sur la mer (3–7 % de points verticaux)','remparts/tour-de-la-liberte/lidar/lidar_tour-liberte.png ; tour-basse ; tour-du-roi'),
+('Tour Denis','rien : démolie en 1732, fondations ≈1,5 m sous la grève (Inrap 2011)','tout','remparts/tour-denis/README.md'),
+('Étages de la Grande Rue','toitures, égouts, faîtages, emprises, pente de la rue (sol à 100 % sur l\'axe)','façades (6,8 % de points verticaux) : étages et ouvertures invisibles','village/grande-rue/lidar/lidar_grande-rue-haut-du-bourg.png'),
+('Ruelles / escaliers latéraux','sol visible sur 78–94 % des axes pour Poste, Gué, Grand Degré, Truie qui File, Cocus ; pente approximative','Chemin des Remparts 31 %, Ruelle de l\'Église 29 %, Cimetière 40 %, Escalier de la Liberté 20 % ; marches non résolues','village/ruelles-escaliers/lidar/lidar_ruelles-escaliers.png'),
+]
+for r in rows: L.append('| '+' | '.join(r)+' |')
+L.append('\nVue d\'ensemble : site/vues-aeriennes/lidar/lidar_overview_topdown.png. Scripts et mesures : tools/lidar/ (metrics_*.json). Limite de méthode : points « verticaux » estimés par normales locales (10 voisins) ; densités murales par zone indicatives ; la tuile s\'arrête à y≈190 m (nord) et x≈240 m (est).\n')
+L.append('## Sources et licences\n')
+L.append('- Commons : 1 560 images (CC BY / CC BY-SA / CC0 / domaine public ; 89 sont des images extraites de vidéos CC, usage interne). Auteur, licence, URL dans le manifest.')
+L.append('- Panoramax : 91 vues (thosam, msm50170, amcrepin ; CC BY-SA 4.0), URL dans le manifest ; téléchargées en local (1920 px max).')
+L.append('- YouTube : 369 images. **Droits réservés** : jamais dans git ; seulement URL + horodatage dans manifest.csv.')
+L.append('- LiDAR : © IGN, Licence Ouverte 2.0. OSM (positions des tours) : ODbL.\n')
+L.append('## Reconstruire\n')
+L.append('Scripts dans tools/ : classify.py (règles + corrections visuelles), link.py (liens physiques), build_docs.py (README, planches, manifests), build_index.py (ce fichier). Les classements « visuel » ont été faits sur planches contact ; tous les autres viennent des tags du manifest Commons, du titre ou de plages horaires de vidéo.')
+open(R+'/INDEX.md','w').write('\n'.join(L)+'\n')
+print(len(L),'lignes')

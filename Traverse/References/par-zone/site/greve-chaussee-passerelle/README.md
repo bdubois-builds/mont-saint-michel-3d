@@ -1,47 +1,50 @@
 # Grève, chaussée, passerelle, barrage
 
-Chemin : "site/greve-chaussee-passerelle"  ·  verdict de couverture : **bon**
+`site/greve-chaussee-passerelle` — verdict de couverture : **BON**
 
 Approche : passerelle-pont, barrage du Couesnon, ancienne digue-route, grève et estran, base du rocher vue d'en bas.
 
-## Contenu
+## Contenu par source
 
-| source | fichiers | licence |
-|---|---|---|
-| Wikimedia Commons (photos) | 65 | CC (voir manifest.csv) |
-| Commons : images extraites de vidéos CC | 4 | CC BY 3.0 (vidéo source) |
-| Panoramax (rue, 14/07/2024, thosam/msm50170/amcrepin) | 0 | CC BY-SA 4.0 |
-| Images extraites de vidéos YouTube | 23 | © auteurs, **ne pas redistribuer** |
+| Source | Images | Remarque |
+|---|---:|---|
+| Wikimedia Commons (CC) | 65 | dossier commons/ |
+| Commons : images extraites de vidéos CC | 4 | dossier commons/ ; usage interne, non versionné |
+| Panoramax (CC BY-SA) | 0 | dossier panoramax/ ; URL dans le manifest |
+| Images de vidéos YouTube | 23 | dossier video/ ; **jamais versionnées**, URL + horodatage dans le manifest |
 
-Photos primaires sûres (CC, non marquées à confirmer) : **69**. À confirmer : 0.
+Photos exploitables (Commons + Panoramax, hors « à confirmer ») : **65** sur 65 ; incertaines : 0.
 
-Dossiers : "commons/", "panoramax/", "video/" (liens en dur vers la bibliothèque ; un fichier peut apparaître dans plusieurs parties). Toutes les métadonnées de chaque fichier sont dans "manifest.csv".
+## 5 meilleures références
 
-## Les 5 meilleures références
+1. `commons/passerelle-barrage_014.jpg` — tag primaire, tag du manifest, 91.7 Mpx, prise de vue depuis le O (GPS, 60 m)
+2. `commons/passerelle-barrage_019.jpg` — tag primaire, tag du manifest, 22.2 Mpx, cap S, prise de vue depuis le SE (GPS, 140 m)
+3. `commons/passerelle-barrage_020.jpg` — tag primaire, tag du manifest, 22.1 Mpx, cap N, prise de vue depuis le S (GPS, 1020 m)
+4. `commons/passerelle-barrage_012.jpg` — tag primaire, tag du manifest, 18.0 Mpx, cap SW, prise de vue depuis le S (GPS, 1947 m)
+5. `commons/passerelle-barrage_042.jpg` — tag primaire, tag du manifest, 45.9 Mpx, prise de vue depuis le SE (GPS, 140 m)
 
-| # | fichier | pourquoi |
-|---|---|---|
-| 1 | commons/passerelle-barrage_003.jpg | Commons CC BY-SA 4.0, 18.0 Mpx, étiquette source, cap S (cap EXIF/Commons) |
-| 2 | commons/passerelle-barrage_012.jpg | Commons CC BY-SA 4.0, 18.0 Mpx, étiquette source, cap SW (cap EXIF/Commons) |
-| 3 | commons/passerelle-barrage_019.jpg | Commons CC0, 22.2 Mpx, étiquette source, cap S (cap EXIF/Commons) |
-| 4 | commons/passerelle-barrage_020.jpg | Commons CC BY-SA 3.0, 22.1 Mpx, étiquette source, cap N |
-| 5 | commons/passerelle-barrage_022.jpg | Commons CC BY-SA 3.0, 18.0 Mpx, étiquette source, cap S (cap EXIF/Commons) |
+_Sélection automatique (rôle, confiance du classement, résolution, cap/GPS, netteté) puis vérifiée sur la planche ; à revalider à l'œil avant de s'y fier._
 
-## Directions de vue
+## Directions couvertes / manquantes
 
-Secteur de prise de vue (position du photographe vue du Mont, CC seulement) : N 1, NE 0, E 0, SE 3, S 10, SO 0, O 2, NO 0. 
-Secteurs sans photo : NE, E, SO, NO. Cap connu : 18 photos sur 69.
+Secteur de la caméra par rapport au Mont (GPS Commons/Panoramax, caméra à plus de 60 m du centre ; indicatif, GPS à ±10–50 m) : N:1, SE:3, S:10, O:2
 
-Étiquettes de lieu les plus fréquentes : Pont-passerelle (34), Grève / estran (14), Barrage du Couesnon (11), approche (11), approche par la chaussee / passerelle (7), Pont-passerelle / barrage (6).
+Caps EXIF connus : N:7, S:5, SW:2, SE:2, NW:1, W:1
 
-## Problèmes connus du modèle
+Images vidéo (23) : orientation inconnue, déduite à l'œil ; voir la colonne flag du manifest.
+
+**Secteurs sans photo GPS : NE, E, SO, NO**
+
+## Problèmes connus du modèle pour cette partie
 
 Chaussée, estran et plages hors du parcours continu.
 
-## Planches-contact
+## LiDAR / relevé
 
-![CC](contact_sheet_cc.jpg)
+Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'ensemble : `site/vues-aeriennes/lidar/lidar_overview_topdown.png`.
 
-Photos CC (48 premières sur 69, par score). Numéros = ordre de la planche.
+## Fichiers
 
-Planche vidéo locale (non versionnée) : "contact_sheet_video.jpg".
+- `contact_sheet.jpg` : 36 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.
+- `manifest_partie.csv` : une ligne par image (licence, URL, horodatage).
+- Les fichiers de commons/, panoramax/, video/ sont des liens physiques vers les originaux (pas de copie).

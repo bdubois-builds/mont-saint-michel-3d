@@ -1,56 +1,62 @@
 # Abbaye : vues d'ensemble et silhouette (à trier)
 
-Chemin : "abbaye/exterieur/vues-generales-abbaye"  ·  verdict de couverture : **bon**
+`abbaye/exterieur/vues-generales-abbaye` — verdict de couverture : **BON**
 
 Vues de l'abbaye entière ou de plusieurs faces, sans partie précise. Sert à recaler la silhouette ; à ne pas utiliser pour les détails.
 
-## Contenu
+## Contenu par source
 
-| source | fichiers | licence |
-|---|---|---|
-| Wikimedia Commons (photos) | 25 | CC (voir manifest.csv) |
-| Commons : images extraites de vidéos CC | 2 | CC BY 3.0 (vidéo source) |
-| Panoramax (rue, 14/07/2024, thosam/msm50170/amcrepin) | 0 | CC BY-SA 4.0 |
-| Images extraites de vidéos YouTube | 3 | © auteurs, **ne pas redistribuer** |
+| Source | Images | Remarque |
+|---|---:|---|
+| Wikimedia Commons (CC) | 25 | dossier commons/ |
+| Commons : images extraites de vidéos CC | 2 | dossier commons/ ; usage interne, non versionné |
+| Panoramax (CC BY-SA) | 0 | dossier panoramax/ ; URL dans le manifest |
+| Images de vidéos YouTube | 3 | dossier video/ ; **jamais versionnées**, URL + horodatage dans le manifest |
 
-Photos primaires sûres (CC, non marquées à confirmer) : **22**. À confirmer : 4.
+Photos exploitables (Commons + Panoramax, hors « à confirmer ») : **21** sur 25 ; incertaines : 4.
 
-Dossiers : "commons/", "panoramax/", "video/" (liens en dur vers la bibliothèque ; un fichier peut apparaître dans plusieurs parties). Toutes les métadonnées de chaque fichier sont dans "manifest.csv".
+## 5 meilleures références
 
-## Les 5 meilleures références
+1. `commons/abbaye-exterieur-divers_019.jpg` — tag primaire, verifie a l'oeil, 13.8 Mpx, cap N, prise de vue depuis le S (GPS, 118 m), note : cap NO
+2. `commons/abbaye-exterieur-divers_063.jpg` — tag primaire, verifie a l'oeil, 13.8 Mpx, cap NW, prise de vue depuis le S (GPS, 98 m)
+3. `commons/abbaye-exterieur-divers_065.jpg` — tag primaire, verifie a l'oeil, 36.2 Mpx, prise de vue depuis le SE (GPS, 141 m)
+4. `commons/abbaye-exterieur-divers_064.jpg` — tag primaire, verifie a l'oeil, 12.8 Mpx, cap W, note : cap O
+5. `commons/abbaye-exterieur-divers_068.jpg` — tag primaire, verifie a l'oeil, 9.9 Mpx, prise de vue depuis le SE (GPS, 201 m), note : avec tour de rempart
 
-| # | fichier | pourquoi |
-|---|---|---|
-| 1 | commons/abbaye-exterieur-divers_019.jpg | Commons CC BY-SA 4.0, 13.8 Mpx, identifié à l'œil, cap N (cap EXIF/Commons) |
-| 2 | commons/abbaye-exterieur-divers_063.jpg | Commons CC BY-SA 4.0, 13.8 Mpx, identifié à l'œil, cap NW (cap EXIF/Commons) |
-| 3 | commons/abbaye-exterieur-divers_064.jpg | Commons CC BY-SA 4.0, 12.8 Mpx, identifié à l'œil, cap W |
-| 4 | commons/abbaye-exterieur-divers_069.jpg | Commons Public domain, 12.2 Mpx, identifié à l'œil, cap NW (cap EXIF/Commons) |
-| 5 | commons/abbaye-exterieur-divers_016.jpg | Commons CC BY-SA 3.0, 21.4 Mpx, identifié à l'œil |
+_Sélection automatique (rôle, confiance du classement, résolution, cap/GPS, netteté) puis vérifiée sur la planche ; à revalider à l'œil avant de s'y fier._
 
-## Directions de vue
+## Directions couvertes / manquantes
 
-Secteur de prise de vue (position du photographe vue du Mont, CC seulement) : N 1, NE 0, E 0, SE 3, S 4, SO 0, O 1, NO 0. 
-Secteurs sans photo : NE, E, SO, NO. Cap connu : 4 photos sur 27. (secteur uniquement valable quand le photographe est à plus de 60 m de la croisée.)
+Secteur de la caméra par rapport au Mont (GPS Commons/Panoramax, caméra à plus de 60 m du centre ; indicatif, GPS à ±10–50 m) : N:1, SE:3, S:4, O:1
 
-Étiquettes de lieu les plus fréquentes : Abbaye - extérieur (vue non précisée) (24), exterieur fin de visite (3), Abbaye vue d'en bas depuis le sud (2), Abbatiale - extérieur (1).
+Caps EXIF connus : NW:2, N:1, W:1
 
-## Problèmes connus du modèle
+Images vidéo (3) : orientation inconnue, déduite à l'œil ; voir la colonne flag du manifest.
+
+**Secteurs sans photo GPS : NE, E, SO, NO**
+
+## Problèmes connus du modèle pour cette partie
 
 Teintes d'ensemble trop claires vues de la baie.
 
-## À confirmer (4)
+## Comparaisons déjà dans le dépôt
 
-| fichier | note |
-|---|---|
-| abbaye-exterieur-divers_071.jpg | a confirmer |
-| abbaye-exterieur-divers_012.jpg | tour romane + porte, bras de transept ? a confirmer |
-| abbaye-exterieur-divers_006.jpg | passage a tourelle/escalier, a identifier |
-| abbaye-exterieur-divers_050.jpg | batiment roman colore ; a identifier |
+- branche `references/photo-benchmark` : `Traverse/References/photos/benchmark/pairs/01_ext_baie-sud.jpg` (planche réf. / rendu)
+- branche `references/photo-benchmark` : `Traverse/References/photos/benchmark/pairs/02_ext_aerien-sud-est.jpg` (planche réf. / rendu)
 
-## Planches-contact
+## LiDAR / relevé
 
-![CC](contact_sheet_cc.jpg)
+Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'ensemble : `site/vues-aeriennes/lidar/lidar_overview_topdown.png`.
 
-Photos CC (27 premières sur 27, par score). Numéros = ordre de la planche.
+## Images à confirmer (4)
 
-Planche vidéo locale (non versionnée) : "contact_sheet_video.jpg".
+- `commons/abbaye-exterieur-divers_006.jpg` : passage a tourelle/escalier, a identifier
+- `commons/abbaye-exterieur-divers_012.jpg` : tour romane + porte, bras de transept ? a confirmer
+- `commons/abbaye-exterieur-divers_050.jpg` : batiment roman colore ; a identifier
+- `commons/abbaye-exterieur-divers_071.jpg` : a confirmer
+
+## Fichiers
+
+- `contact_sheet.jpg` : 30 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.
+- `manifest_partie.csv` : une ligne par image (licence, URL, horodatage).
+- Les fichiers de commons/, panoramax/, video/ sont des liens physiques vers les originaux (pas de copie).

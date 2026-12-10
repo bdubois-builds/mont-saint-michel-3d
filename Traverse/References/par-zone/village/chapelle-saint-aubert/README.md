@@ -1,45 +1,48 @@
 # Chapelle et fontaine Saint-Aubert
 
-Chemin : "village/chapelle-saint-aubert"  ·  verdict de couverture : **bon**
+`village/chapelle-saint-aubert` — verdict de couverture : **BON**
 
 Chapelle Saint-Aubert sur son promontoire (hors parcours continu).
 
-## Contenu
+## Contenu par source
 
-| source | fichiers | licence |
-|---|---|---|
-| Wikimedia Commons (photos) | 25 | CC (voir manifest.csv) |
-| Commons : images extraites de vidéos CC | 0 | CC BY 3.0 (vidéo source) |
-| Panoramax (rue, 14/07/2024, thosam/msm50170/amcrepin) | 0 | CC BY-SA 4.0 |
-| Images extraites de vidéos YouTube | 0 | © auteurs, **ne pas redistribuer** |
+| Source | Images | Remarque |
+|---|---:|---|
+| Wikimedia Commons (CC) | 25 | dossier commons/ |
+| Commons : images extraites de vidéos CC | 0 | dossier commons/ ; usage interne, non versionné |
+| Panoramax (CC BY-SA) | 0 | dossier panoramax/ ; URL dans le manifest |
+| Images de vidéos YouTube | 0 | dossier video/ ; **jamais versionnées**, URL + horodatage dans le manifest |
 
-Photos primaires sûres (CC, non marquées à confirmer) : **25**. À confirmer : 0.
+Photos exploitables (Commons + Panoramax, hors « à confirmer ») : **25** sur 25 ; incertaines : 0.
 
-Dossiers : "commons/", "panoramax/", "video/" (liens en dur vers la bibliothèque ; un fichier peut apparaître dans plusieurs parties). Toutes les métadonnées de chaque fichier sont dans "manifest.csv".
+## 5 meilleures références
 
-## Les 5 meilleures références
+1. `commons/chapelle-saint-aubert_003.jpg` — tag primaire, tag du manifest, 18.0 Mpx, cap NW, prise de vue depuis le O (GPS, 97 m)
+2. `commons/chapelle-saint-aubert_006.jpg` — tag primaire, tag du manifest, 11.4 Mpx, cap N, prise de vue depuis le NO (GPS, 116 m)
+3. `commons/chapelle-saint-aubert_012.jpg` — tag primaire, tag du manifest, 9.0 Mpx, cap NE, prise de vue depuis le O (GPS, 149 m)
+4. `commons/chapelle-saint-aubert_002.jpg` — tag primaire, tag du manifest, 23.7 Mpx, prise de vue depuis le NO (GPS, 123 m)
+5. `commons/chapelle-saint-aubert_001.jpg` — tag primaire, tag du manifest, 24.0 Mpx
 
-| # | fichier | pourquoi |
-|---|---|---|
-| 1 | commons/chapelle-saint-aubert_003.jpg | Commons CC BY-SA 4.0, 18.0 Mpx, étiquette source, cap NW (cap EXIF/Commons) |
-| 2 | commons/chapelle-saint-aubert_006.jpg | Commons Public domain, 11.4 Mpx, étiquette source, cap N (cap EXIF/Commons) |
-| 3 | commons/chapelle-saint-aubert_012.jpg | Commons CC BY-SA 3.0, 9.0 Mpx, étiquette source, cap NE (cap EXIF/Commons) |
-| 4 | commons/chapelle-saint-aubert_002.jpg | Commons CC BY-SA 2.0, 23.7 Mpx, étiquette source, prise depuis le secteur NO à 123 m |
-| 5 | commons/chapelle-saint-aubert_004.jpg | Commons CC BY-SA 3.0, 17.9 Mpx, étiquette source, prise depuis le secteur NO à 144 m |
+_Sélection automatique (rôle, confiance du classement, résolution, cap/GPS, netteté) puis vérifiée sur la planche ; à revalider à l'œil avant de s'y fier._
 
-## Directions de vue
+## Directions couvertes / manquantes
 
-Secteur de prise de vue (position du photographe vue du Mont, CC seulement) : N 0, NE 0, E 0, SE 0, S 1, SO 0, O 7, NO 8. 
-Secteurs sans photo : N, NE, E, SE, SO. Cap connu : 6 photos sur 25.
+Secteur de la caméra par rapport au Mont (GPS Commons/Panoramax, caméra à plus de 60 m du centre ; indicatif, GPS à ±10–50 m) : S:1, O:7, NO:8
 
-Étiquettes de lieu les plus fréquentes : Chapelle Saint-Aubert (21), Fontaine Saint-Aubert (4).
+Caps EXIF connus : N:2, NE:2, NW:1, E:1
 
-## Problèmes connus du modèle
+**Secteurs sans photo GPS : N, NE, E, SE, SO**
 
-Rien de précis noté pour cette partie.
+## Problèmes connus du modèle pour cette partie
 
-## Planches-contact
+Aucun problème signalé pour cette partie ; vérifier quand même à l'œil.
 
-![CC](contact_sheet_cc.jpg)
+## LiDAR / relevé
 
-Photos CC (25 premières sur 25, par score). Numéros = ordre de la planche.
+Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'ensemble : `site/vues-aeriennes/lidar/lidar_overview_topdown.png`.
+
+## Fichiers
+
+- `contact_sheet.jpg` : 25 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.
+- `manifest_partie.csv` : une ligne par image (licence, URL, horodatage).
+- Les fichiers de commons/, panoramax/, video/ sont des liens physiques vers les originaux (pas de copie).

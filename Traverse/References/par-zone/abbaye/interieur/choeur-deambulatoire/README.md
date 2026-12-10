@@ -1,75 +1,86 @@
 # Chœur gothique et déambulatoire
 
-Chemin : "abbaye/interieur/choeur-deambulatoire"  ·  verdict de couverture : **bon**
+`abbaye/interieur/choeur-deambulatoire` — verdict de couverture : **PARTIEL**
 
 Chœur flamboyant, déambulatoire, chapelles rayonnantes, vitraux.
 
-## Contenu
+## Contenu par source
 
-| source | fichiers | licence |
-|---|---|---|
-| Wikimedia Commons (photos) | 11 | CC (voir manifest.csv) |
-| Commons : images extraites de vidéos CC | 9 | CC BY 3.0 (vidéo source) |
-| Panoramax (rue, 14/07/2024, thosam/msm50170/amcrepin) | 0 | CC BY-SA 4.0 |
-| Images extraites de vidéos YouTube | 35 | © auteurs, **ne pas redistribuer** |
+| Source | Images | Remarque |
+|---|---:|---|
+| Wikimedia Commons (CC) | 11 | dossier commons/ |
+| Commons : images extraites de vidéos CC | 9 | dossier commons/ ; usage interne, non versionné |
+| Panoramax (CC BY-SA) | 0 | dossier panoramax/ ; URL dans le manifest |
+| Images de vidéos YouTube | 35 | dossier video/ ; **jamais versionnées**, URL + horodatage dans le manifest |
 
-Photos primaires sûres (CC, non marquées à confirmer) : **20**. À confirmer : 35.
+Photos exploitables (Commons + Panoramax, hors « à confirmer ») : **11** sur 11 ; incertaines : 0.
 
-Dossiers : "commons/", "panoramax/", "video/" (liens en dur vers la bibliothèque ; un fichier peut apparaître dans plusieurs parties). Toutes les métadonnées de chaque fichier sont dans "manifest.csv".
+## 5 meilleures références
 
-## Les 5 meilleures références
+1. `commons/abbatiale-interieur_069.jpg` — tag primaire, tag du manifest, 24.5 Mpx, prise de vue depuis le N (GPS, 284 m)
+2. `commons/abbatiale-interieur_068.jpg` — tag primaire, tag du manifest, 36.2 Mpx
+3. `commons/abbatiale-interieur_071.jpg` — tag primaire, tag du manifest, 36.2 Mpx
+4. `commons/abbatiale-interieur_058.jpg` — tag primaire, titre/description, 1.8 Mpx, note : intérieur non précisé -> choeur par mots-cles
+5. `commons/abbatiale-interieur_063.jpg` — tag primaire, titre/description, 1.8 Mpx, note : intérieur non précisé -> choeur par mots-cles
 
-| # | fichier | pourquoi |
-|---|---|---|
-| 1 | commons/abbatiale-interieur_068.jpg | Commons CC BY 2.0, 36.2 Mpx, étiquette source |
-| 2 | commons/abbatiale-interieur_069.jpg | Commons CC BY-SA 2.0, 24.5 Mpx, étiquette source, prise depuis le secteur N à 284 m |
-| 3 | commons/abbatiale-interieur_071.jpg | Commons CC BY 2.0, 36.2 Mpx, étiquette source |
-| 4 | commons/abbatiale-interieur_074.jpg | Commons CC BY 2.0, 36.2 Mpx, étiquette source |
-| 5 | commons/abbatiale-interieur_075.jpg | Commons CC BY 2.0, 36.2 Mpx, étiquette source |
+_Sélection automatique (rôle, confiance du classement, résolution, cap/GPS, netteté) puis vérifiée sur la planche ; à revalider à l'œil avant de s'y fier._
 
-## Directions de vue
+## Directions couvertes / manquantes
 
-Intérieur : pas de cap. Sous-sujets étiquetés : interieur eglise (35), Chœur gothique / déambulatoire (11), Abbatiale : chœur gothique et nef (9)
+Intérieur : les directions de prise de vue ne sont pas géolocalisables (GPS Commons inutilisable en intérieur). Les vues sont rattachées à un sous-lieu (colonne sub_location du manifest).
 
-## Problèmes connus du modèle
+## Problèmes connus du modèle pour cette partie
 
-Rien de précis noté pour cette partie.
+Aucun problème signalé pour cette partie ; vérifier quand même à l'œil.
 
-## À confirmer (35)
+## Comparaisons déjà dans le dépôt
 
-| fichier | note |
-|---|---|
-| h6zp_16650.jpg | interieur eglise, nef ou choeur a confirmer |
-| ovri_10412.jpg | interieur eglise, nef ou choeur a confirmer |
-| qfp2_01512.jpg | interieur eglise, nef ou choeur a confirmer |
-| h6zp_18912.jpg | interieur eglise, nef ou choeur a confirmer |
-| h6zp_17712.jpg | interieur eglise, nef ou choeur a confirmer |
-| ovri_09608.jpg | interieur eglise, nef ou choeur a confirmer |
-| h6zp_17412.jpg | interieur eglise, nef ou choeur a confirmer |
-| h6zp_17558.jpg | interieur eglise, nef ou choeur a confirmer |
-| ovri_11004.jpg | interieur eglise, nef ou choeur a confirmer |
-| qfp2_01440.jpg | interieur eglise, nef ou choeur a confirmer |
-| h6zp_16800.jpg | interieur eglise, nef ou choeur a confirmer |
-| h6zp_18304.jpg | interieur eglise, nef ou choeur a confirmer |
-| qfp2_01560.jpg | interieur eglise, nef ou choeur a confirmer |
-| h6zp_17862.jpg | interieur eglise, nef ou choeur a confirmer |
-| h6zp_16950.jpg | interieur eglise, nef ou choeur a confirmer |
-| ovri_11208.jpg | interieur eglise, nef ou choeur a confirmer |
-| ovri_09812.jpg | interieur eglise, nef ou choeur a confirmer |
-| h6zp_18750.jpg | interieur eglise, nef ou choeur a confirmer |
-| ovri_10204.jpg | interieur eglise, nef ou choeur a confirmer |
-| h6zp_17262.jpg | interieur eglise, nef ou choeur a confirmer |
-| qfp2_01740.jpg | interieur eglise, nef ou choeur a confirmer |
-| ovri_10008.jpg | interieur eglise, nef ou choeur a confirmer |
-| h6zp_17104.jpg | interieur eglise, nef ou choeur a confirmer |
-| qfp2_01620.jpg | interieur eglise, nef ou choeur a confirmer |
-| h6zp_18000.jpg | interieur eglise, nef ou choeur a confirmer |
-| … | 10 autres dans manifest.csv |
+- branche `references/photo-benchmark` : `Traverse/References/photos/benchmark/pairs/16_abbatiale_choeur-gothique.jpg` (planche réf. / rendu)
 
-## Planches-contact
+## LiDAR / relevé
 
-![CC](contact_sheet_cc.jpg)
+Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'ensemble : `site/vues-aeriennes/lidar/lidar_overview_topdown.png`.
 
-Photos CC (20 premières sur 20, par score). Numéros = ordre de la planche.
+## Images à confirmer (35)
 
-Planche vidéo locale (non versionnée) : "contact_sheet_video.jpg".
+- `video/h6zp_16650.jpg` : interieur eglise, nef ou choeur a confirmer
+- `video/h6zp_16800.jpg` : interieur eglise, nef ou choeur a confirmer
+- `video/h6zp_16950.jpg` : interieur eglise, nef ou choeur a confirmer
+- `video/h6zp_17104.jpg` : interieur eglise, nef ou choeur a confirmer
+- `video/h6zp_17262.jpg` : interieur eglise, nef ou choeur a confirmer
+- `video/h6zp_17412.jpg` : interieur eglise, nef ou choeur a confirmer
+- `video/h6zp_17558.jpg` : interieur eglise, nef ou choeur a confirmer
+- `video/h6zp_17712.jpg` : interieur eglise, nef ou choeur a confirmer
+- `video/h6zp_17862.jpg` : interieur eglise, nef ou choeur a confirmer
+- `video/h6zp_18000.jpg` : interieur eglise, nef ou choeur a confirmer
+- `video/h6zp_18150.jpg` : interieur eglise, nef ou choeur a confirmer
+- `video/h6zp_18304.jpg` : interieur eglise, nef ou choeur a confirmer
+- `video/h6zp_18462.jpg` : interieur eglise, nef ou choeur a confirmer
+- `video/h6zp_18600.jpg` : interieur eglise, nef ou choeur a confirmer
+- `video/h6zp_18750.jpg` : interieur eglise, nef ou choeur a confirmer
+- `video/h6zp_18912.jpg` : interieur eglise, nef ou choeur a confirmer
+- `video/ovri_09608.jpg` : interieur eglise, nef ou choeur a confirmer
+- `video/ovri_09812.jpg` : interieur eglise, nef ou choeur a confirmer
+- `video/ovri_10008.jpg` : interieur eglise, nef ou choeur a confirmer
+- `video/ovri_10204.jpg` : interieur eglise, nef ou choeur a confirmer
+- `video/ovri_10412.jpg` : interieur eglise, nef ou choeur a confirmer
+- `video/ovri_10600.jpg` : interieur eglise, nef ou choeur a confirmer
+- `video/ovri_10808.jpg` : interieur eglise, nef ou choeur a confirmer
+- `video/ovri_11004.jpg` : interieur eglise, nef ou choeur a confirmer
+- `video/ovri_11208.jpg` : interieur eglise, nef ou choeur a confirmer
+- `video/ovri_11404.jpg` : interieur eglise, nef ou choeur a confirmer
+- `video/ovri_11608.jpg` : interieur eglise, nef ou choeur a confirmer
+- `video/ovri_11812.jpg` : interieur eglise, nef ou choeur a confirmer
+- `video/ovri_12000.jpg` : interieur eglise, nef ou choeur a confirmer
+- `video/qfp2_01440.jpg` : interieur eglise, nef ou choeur a confirmer
+- `video/qfp2_01512.jpg` : interieur eglise, nef ou choeur a confirmer
+- `video/qfp2_01560.jpg` : interieur eglise, nef ou choeur a confirmer
+- `video/qfp2_01620.jpg` : interieur eglise, nef ou choeur a confirmer
+- `video/qfp2_01692.jpg` : interieur eglise, nef ou choeur a confirmer
+- `video/qfp2_01740.jpg` : interieur eglise, nef ou choeur a confirmer
+
+## Fichiers
+
+- `contact_sheet.jpg` : 36 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.
+- `manifest_partie.csv` : une ligne par image (licence, URL, horodatage).
+- Les fichiers de commons/, panoramax/, video/ sont des liens physiques vers les originaux (pas de copie).

@@ -1,74 +1,65 @@
 # Bois du nord, falaises et rochers
 
-Chemin : "site/bois-nord-rochers"  ·  verdict de couverture : **aucun** (vidéo seulement)  ·  *lacune connue du modèle*
+`site/bois-nord-rochers` — verdict de couverture : **AUCUN** (lacune connue du modèle)
 
 Versant nord : bois de l'abbaye, rochers, base de la Merveille vue du sentier extérieur. Aucune photo dédiée ; quelques images de vidéo à confirmer.
 
-## Contenu
+## Contenu par source
 
-| source | fichiers | licence |
-|---|---|---|
-| Wikimedia Commons (photos) | 3 | CC (voir manifest.csv) |
-| Commons : images extraites de vidéos CC | 0 | CC BY 3.0 (vidéo source) |
-| Panoramax (rue, 14/07/2024, thosam/msm50170/amcrepin) | 0 | CC BY-SA 4.0 |
-| Images extraites de vidéos YouTube | 9 | © auteurs, **ne pas redistribuer** |
+| Source | Images | Remarque |
+|---|---:|---|
+| Wikimedia Commons (CC) | 3 | dossier commons/ |
+| Commons : images extraites de vidéos CC | 0 | dossier commons/ ; usage interne, non versionné |
+| Panoramax (CC BY-SA) | 0 | dossier panoramax/ ; URL dans le manifest |
+| Images de vidéos YouTube | 9 | dossier video/ ; **jamais versionnées**, URL + horodatage dans le manifest |
 
-Photos primaires sûres (CC, non marquées à confirmer) : **0**. À confirmer : 12.
+Photos exploitables (Commons + Panoramax, hors « à confirmer ») : **0** sur 3 ; incertaines : 3.
 
-Dossiers : "commons/", "panoramax/", "video/" (liens en dur vers la bibliothèque ; un fichier peut apparaître dans plusieurs parties). Toutes les métadonnées de chaque fichier sont dans "manifest.csv".
+## 5 meilleures références
 
-## Les 5 meilleures références
+1. `commons/abbaye-exterieur-divers_018.jpg` — tag primaire, verifie a l'oeil, 15.9 Mpx, prise de vue depuis le E (GPS, 61 m), note : rocher sous les remparts ; secteur a confirmer
+2. `commons/abbaye-exterieur-divers_021.jpg` — tag primaire, verifie a l'oeil, 12.8 Mpx, prise de vue depuis le SE (GPS, 137 m), note : rocher + mur ; secteur a confirmer
+3. `video/ovri_21394.jpg` — tag primaire, plage horaire de video, image video nette (lapvar 10550) a 0:35:39, note : sentier au pied des remparts/Merveille ; secteur a confirmer
+4. `video/ovri_21468.jpg` — tag primaire, plage horaire de video, image video nette (lapvar 8876) a 0:35:46, note : sentier au pied des remparts/Merveille ; secteur a confirmer
+5. `video/ovri_21950.jpg` — tag primaire, plage horaire de video, image video nette (lapvar 6926) a 0:36:35, note : sentier au pied des remparts/Merveille ; secteur a confirmer
 
-| # | fichier | pourquoi |
-|---|---|---|
-| 1 | commons/abbaye-exterieur-divers_018.jpg | Commons CC BY 3.0, 15.9 Mpx, identifié à l'œil, prise depuis le secteur E à 61 m |
-| 2 | commons/abbaye-exterieur-divers_021.jpg | Commons CC BY-SA 4.0, 12.8 Mpx, identifié à l'œil, prise depuis le secteur SE à 137 m |
-| 3 | commons/abbaye-exterieur-divers_027.jpg | Commons CC BY 3.0, 15.1 Mpx, identifié à l'œil, vue secondaire, prise depuis le secteur SO à 79 m |
-| 4 | video/ovri_21394.jpg (local seulement) | vidéo YouTube (non redistribuable), 2.1 Mpx, plage temporelle — https://www.youtube.com/watch?v=OvRIb9HaPqo&t=2139s à 0:35:39 |
-| 5 | video/ovri_21468.jpg (local seulement) | vidéo YouTube (non redistribuable), 2.1 Mpx, plage temporelle — https://www.youtube.com/watch?v=OvRIb9HaPqo&t=2146s à 0:35:46 |
+_Sélection automatique (rôle, confiance du classement, résolution, cap/GPS, netteté) puis vérifiée sur la planche ; à revalider à l'œil avant de s'y fier._
 
-## Directions de vue
+## Directions couvertes / manquantes
 
-Secteur de prise de vue (position du photographe vue du Mont, CC seulement) : N 0, NE 0, E 1, SE 1, S 0, SO 1, O 0, NO 0. 
-Secteurs sans photo : N, NE, S, O, NO. Cap connu : 0 photos sur 3.
+Secteur de la caméra par rapport au Mont (GPS Commons/Panoramax, caméra à plus de 60 m du centre ; indicatif, GPS à ±10–50 m) : E:1, SE:1, SO:1
 
-Étiquettes de lieu les plus fréquentes : sentier exterieur / remparts nord ? / base (9), Abbaye - extérieur (vue non précisée) (3).
+Images vidéo (9) : orientation inconnue, déduite à l'œil ; voir la colonne flag du manifest.
 
-## Problèmes connus du modèle
+**Secteurs sans photo GPS : N, NE, S, O, NO**
+
+## Problèmes connus du modèle pour cette partie
 
 Le bois de l'abbaye (arbres) manque quand la collection n'est pas chargée.
 
-## À confirmer (12)
+## LiDAR / relevé
 
-| fichier | note |
-|---|---|
-| abbaye-exterieur-divers_018.jpg | rocher sous les remparts ; secteur a confirmer |
-| abbaye-exterieur-divers_021.jpg | rocher + mur ; secteur a confirmer |
-| ovri_21394.jpg | sentier au pied des remparts/Merveille ; secteur a confirmer |
-| ovri_21468.jpg | sentier au pied des remparts/Merveille ; secteur a confirmer |
-| ovri_21542.jpg | sentier au pied des remparts/Merveille ; secteur a confirmer |
-| ovri_21600.jpg | sentier au pied des remparts/Merveille ; secteur a confirmer |
-| ovri_21670.jpg | sentier au pied des remparts/Merveille ; secteur a confirmer |
-| ovri_21822.jpg | sentier au pied des remparts/Merveille ; secteur a confirmer |
-| ovri_21884.jpg | sentier au pied des remparts/Merveille ; secteur a confirmer |
-| ovri_21950.jpg | sentier au pied des remparts/Merveille ; secteur a confirmer |
-| ovri_21752.jpg | sentier au pied des remparts/Merveille ; secteur a confirmer |
-| abbaye-exterieur-divers_027.jpg | mur sur rocher + escalier ; a confirmer |
+Source : LiDAR HD IGN, dalle 0367-6847 (mission 25LHDEE, 4 mars 2026, Licence Ouverte 2.0), 14,8 M de points, reprojetée dans le repère Blender (origine L93 367 760 / 6 846 810 ; Z NGF-IGN69). Aérien : 12–40 pts/m² sur les toits, mais seulement ~0,5–2 pts/m² sur les murs verticaux. Le LiDAR **voit le sol sous les arbres** : 356 000 points de sol (classe 2) sous 461 000 points de végétation haute sur 240×125 m (35 pts/m²). Le profil nord-sud (x=0) montre le rocher : mur de la Merveille jusqu'à ≈50 m NGF, puis pente végétalisée jusqu'à la grève à ≈5–6 m ; cartographie utilisable des arbres (classe 5), des falaises (pente) et des bâtiments (classe 6). C'est la meilleure source pour cette zone, faute de photos. Limite : les falaises verticales sont sous-échantillonnées et la canopée cache les rochers. Figure : lidar/lidar_bois-nord-rochers.png
 
-## LiDAR
+![lidar_bois-nord-rochers.png](lidar/lidar_bois-nord-rochers.png)
 
-**BON — c'est la meilleure source du versant nord**
+## Images à confirmer (12)
 
-Versant nord (240 × 125 m) : 1,07 M de points dont 356 k de sol (le LiDAR traverse la canopée), 461 k de végétation haute, 81 k de bâti. On obtient un modèle de terrain fiable du rocher et la hauteur/position des arbres (canopée), donc de quoi poser le bois de l'abbaye et la falaise (pente moyenne ~45° de 70 m à 5 m NGF sur la coupe). Les falaises très raides sont mal échantillonnées.
+- `commons/abbaye-exterieur-divers_018.jpg` : rocher sous les remparts ; secteur a confirmer
+- `commons/abbaye-exterieur-divers_021.jpg` : rocher + mur ; secteur a confirmer
+- `commons/abbaye-exterieur-divers_027.jpg` : mur sur rocher + escalier ; a confirmer
+- `video/ovri_21394.jpg` : sentier au pied des remparts/Merveille ; secteur a confirmer
+- `video/ovri_21468.jpg` : sentier au pied des remparts/Merveille ; secteur a confirmer
+- `video/ovri_21542.jpg` : sentier au pied des remparts/Merveille ; secteur a confirmer
+- `video/ovri_21600.jpg` : sentier au pied des remparts/Merveille ; secteur a confirmer
+- `video/ovri_21670.jpg` : sentier au pied des remparts/Merveille ; secteur a confirmer
+- `video/ovri_21752.jpg` : sentier au pied des remparts/Merveille ; secteur a confirmer
+- `video/ovri_21822.jpg` : sentier au pied des remparts/Merveille ; secteur a confirmer
+- `video/ovri_21884.jpg` : sentier au pied des remparts/Merveille ; secteur a confirmer
+- `video/ovri_21950.jpg` : sentier au pied des remparts/Merveille ; secteur a confirmer
 
-![LiDAR](lidar/lidar_bois-nord-rochers.png)
+## Fichiers
 
-Données : Tuile IGN LiDAR HD 0367_6847 (COPC LAZ, 14,79 M de points, fichier créé le 28/11/2026, mission 25LHDEE ; Licence Ouverte 2.0), classes sol / bâti / végétation / eau. Sur le Mont : ~25 à 40 pts/m² sur les toits, ~1 à 2 pts/m² sur les murs verticaux. Voir INDEX.md.
-
-## Planches-contact
-
-![CC](contact_sheet_cc.jpg)
-
-Photos CC (3 premières sur 3, par score). Numéros = ordre de la planche.
-
-Planche vidéo locale (non versionnée) : "contact_sheet_video.jpg".
+- `contact_sheet.jpg` : 12 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.
+- `manifest_partie.csv` : une ligne par image (licence, URL, horodatage).
+- Les fichiers de commons/, panoramax/, video/ sont des liens physiques vers les originaux (pas de copie).

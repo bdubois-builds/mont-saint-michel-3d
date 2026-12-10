@@ -1,47 +1,49 @@
 # Cloître
 
-Chemin : "abbaye/interieur/cloitre"  ·  verdict de couverture : **bon**
+`abbaye/interieur/cloitre` — verdict de couverture : **BON**
 
 Galeries, colonnettes, écoinçons sculptés, jardin.
 
-## Contenu
+## Contenu par source
 
-| source | fichiers | licence |
-|---|---|---|
-| Wikimedia Commons (photos) | 80 | CC (voir manifest.csv) |
-| Commons : images extraites de vidéos CC | 11 | CC BY 3.0 (vidéo source) |
-| Panoramax (rue, 14/07/2024, thosam/msm50170/amcrepin) | 0 | CC BY-SA 4.0 |
-| Images extraites de vidéos YouTube | 18 | © auteurs, **ne pas redistribuer** |
+| Source | Images | Remarque |
+|---|---:|---|
+| Wikimedia Commons (CC) | 80 | dossier commons/ |
+| Commons : images extraites de vidéos CC | 11 | dossier commons/ ; usage interne, non versionné |
+| Panoramax (CC BY-SA) | 0 | dossier panoramax/ ; URL dans le manifest |
+| Images de vidéos YouTube | 18 | dossier video/ ; **jamais versionnées**, URL + horodatage dans le manifest |
 
-Photos primaires sûres (CC, non marquées à confirmer) : **91**. À confirmer : 0.
+Photos exploitables (Commons + Panoramax, hors « à confirmer ») : **80** sur 80 ; incertaines : 0.
 
-Dossiers : "commons/", "panoramax/", "video/" (liens en dur vers la bibliothèque ; un fichier peut apparaître dans plusieurs parties). Toutes les métadonnées de chaque fichier sont dans "manifest.csv".
+## 5 meilleures références
 
-## Les 5 meilleures références
+1. `commons/merveille-cloitre_004.jpg` — tag primaire, tag du manifest, 24.0 Mpx, prise de vue depuis le N (GPS, 284 m)
+2. `commons/abbaye-exterieur-divers_014.jpg` — tag primaire, verifie a l'oeil, 20.2 Mpx, note : galerie du cloitre
+3. `commons/merveille-cloitre_023.jpg` — tag primaire, tag du manifest, 15.9 Mpx, cap E
+4. `commons/merveille-cloitre_017.jpg` — tag primaire, tag du manifest, 13.8 Mpx, cap NE
+5. `commons/merveille-cloitre_065.jpg` — tag primaire, tag du manifest, 12.5 Mpx, cap SW
 
-| # | fichier | pourquoi |
-|---|---|---|
-| 1 | commons/abbaye-exterieur-divers_014.jpg | Commons CC BY-SA 4.0, 20.2 Mpx, identifié à l'œil |
-| 2 | commons/merveille-cloitre_017.jpg | Commons CC BY-SA 4.0, 13.8 Mpx, étiquette source, cap NE (cap EXIF/Commons) |
-| 3 | commons/merveille-cloitre_023.jpg | Commons CC BY-SA 4.0, 15.9 Mpx, étiquette source, cap E |
-| 4 | commons/merveille-cloitre_065.jpg | Commons CC BY-SA 4.0, 12.5 Mpx, étiquette source, cap SW |
-| 5 | commons/merveille-cloitre_001.jpg | Commons CC BY 2.0, 36.2 Mpx, étiquette source |
+_Sélection automatique (rôle, confiance du classement, résolution, cap/GPS, netteté) puis vérifiée sur la planche ; à revalider à l'œil avant de s'y fier._
 
-## Directions de vue
+## Directions couvertes / manquantes
 
-Intérieur : pas de cap. Sous-sujets étiquetés : Cloître (69), Cloître : galeries et jardin (11), Cloître - sculptures des écoinçons (10), cloitre / refectoire / salles (8), cloitre / refectoire (7), cloitre (3), Abbaye - extérieur (vue non précisée) (1)
+Intérieur : les directions de prise de vue ne sont pas géolocalisables (GPS Commons inutilisable en intérieur). Les vues sont rattachées à un sous-lieu (colonne sub_location du manifest).
 
-## Problèmes connus du modèle
+## Problèmes connus du modèle pour cette partie
 
 Vérifié sans modification : fûts de 10,9 cm, 137 colonnettes (fixes/README).
 
-Références déjà dans le dépôt :
-- dépôt : "Traverse/References/photos/benchmark/fixes/18-19_cloitre_verification-sans-modification.jpg" (comparaison modèle / photo existante)
+## Comparaisons déjà dans le dépôt
 
-## Planches-contact
+- branche `references/photo-benchmark` : `Traverse/References/photos/benchmark/pairs/18_merveille_cloitre-galerie.jpg` (planche réf. / rendu)
+- branche `references/photo-benchmark` : `Traverse/References/photos/benchmark/pairs/19_merveille_cloitre-quinconce.jpg` (planche réf. / rendu)
 
-![CC](contact_sheet_cc.jpg)
+## LiDAR / relevé
 
-Photos CC (48 premières sur 91, par score). Numéros = ordre de la planche.
+Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'ensemble : `site/vues-aeriennes/lidar/lidar_overview_topdown.png`.
 
-Planche vidéo locale (non versionnée) : "contact_sheet_video.jpg".
+## Fichiers
+
+- `contact_sheet.jpg` : 36 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.
+- `manifest_partie.csv` : une ligne par image (licence, URL, horodatage).
+- Les fichiers de commons/, panoramax/, video/ sont des liens physiques vers les originaux (pas de copie).

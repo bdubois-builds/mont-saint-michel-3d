@@ -1,42 +1,44 @@
 # Église : mobilier, sculptures, vitraux, orgue
 
-Chemin : "abbaye/interieur/eglise-mobilier-details"  ·  verdict de couverture : **partiel**
+`abbaye/interieur/eglise-mobilier-details` — verdict de couverture : **PARTIEL**
 
 Détails de décor et de mobilier de l'abbatiale.
 
-## Contenu
+## Contenu par source
 
-| source | fichiers | licence |
-|---|---|---|
-| Wikimedia Commons (photos) | 7 | CC (voir manifest.csv) |
-| Commons : images extraites de vidéos CC | 0 | CC BY 3.0 (vidéo source) |
-| Panoramax (rue, 14/07/2024, thosam/msm50170/amcrepin) | 0 | CC BY-SA 4.0 |
-| Images extraites de vidéos YouTube | 0 | © auteurs, **ne pas redistribuer** |
+| Source | Images | Remarque |
+|---|---:|---|
+| Wikimedia Commons (CC) | 7 | dossier commons/ |
+| Commons : images extraites de vidéos CC | 0 | dossier commons/ ; usage interne, non versionné |
+| Panoramax (CC BY-SA) | 0 | dossier panoramax/ ; URL dans le manifest |
+| Images de vidéos YouTube | 0 | dossier video/ ; **jamais versionnées**, URL + horodatage dans le manifest |
 
-Photos primaires sûres (CC, non marquées à confirmer) : **7**. À confirmer : 0.
+Photos exploitables (Commons + Panoramax, hors « à confirmer ») : **7** sur 7 ; incertaines : 0.
 
-Dossiers : "commons/", "panoramax/", "video/" (liens en dur vers la bibliothèque ; un fichier peut apparaître dans plusieurs parties). Toutes les métadonnées de chaque fichier sont dans "manifest.csv".
+## 5 meilleures références
 
-## Les 5 meilleures références
+1. `commons/abbatiale-interieur_078.jpg` — tag primaire, tag du manifest, 15.9 Mpx
+2. `commons/abbatiale-interieur_079.jpg` — tag primaire, tag du manifest, 12.2 Mpx
+3. `commons/abbatiale-interieur_080.jpg` — tag primaire, tag du manifest, 12.2 Mpx
+4. `commons/abbatiale-interieur_091.jpg` — tag primaire, tag du manifest, 12.2 Mpx
+5. `commons/abbatiale-interieur_081.jpg` — tag primaire, tag du manifest, 12.0 Mpx
 
-| # | fichier | pourquoi |
-|---|---|---|
-| 1 | commons/abbatiale-interieur_080.jpg | Commons CC BY-SA 4.0, 12.2 Mpx, étiquette source |
-| 2 | commons/abbatiale-interieur_091.jpg | Commons CC BY-SA 4.0, 12.2 Mpx, étiquette source |
-| 3 | commons/abbatiale-interieur_078.jpg | Commons CC BY-SA 4.0, 15.9 Mpx, étiquette source |
-| 4 | commons/abbatiale-interieur_079.jpg | Commons CC0, 12.2 Mpx, étiquette source |
-| 5 | commons/abbatiale-interieur_081.jpg | Commons CC BY-SA 4.0, 12.0 Mpx, étiquette source |
+_Sélection automatique (rôle, confiance du classement, résolution, cap/GPS, netteté) puis vérifiée sur la planche ; à revalider à l'œil avant de s'y fier._
 
-## Directions de vue
+## Directions couvertes / manquantes
 
-Intérieur : pas de cap. Sous-sujets étiquetés : Mobilier / sculptures / vitraux (5), Orgue (2)
+Intérieur : les directions de prise de vue ne sont pas géolocalisables (GPS Commons inutilisable en intérieur). Les vues sont rattachées à un sous-lieu (colonne sub_location du manifest).
 
-## Problèmes connus du modèle
+## Problèmes connus du modèle pour cette partie
 
-Rien de précis noté pour cette partie.
+Aucun problème signalé pour cette partie ; vérifier quand même à l'œil.
 
-## Planches-contact
+## LiDAR / relevé
 
-![CC](contact_sheet_cc.jpg)
+Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'ensemble : `site/vues-aeriennes/lidar/lidar_overview_topdown.png`.
 
-Photos CC (7 premières sur 7, par score). Numéros = ordre de la planche.
+## Fichiers
+
+- `contact_sheet.jpg` : 7 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.
+- `manifest_partie.csv` : une ligne par image (licence, URL, horodatage).
+- Les fichiers de commons/, panoramax/, video/ sont des liens physiques vers les originaux (pas de copie).

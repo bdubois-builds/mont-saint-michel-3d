@@ -1,52 +1,45 @@
 # Tour Basse
 
-Chemin : "remparts/tour-basse"  ·  verdict de couverture : **partiel**  ·  *lacune connue du modèle*
+`remparts/tour-basse` — verdict de couverture : **PARTIEL** (lacune connue du modèle)
 
 Tour Basse.
 
-## Contenu
+## Contenu par source
 
-| source | fichiers | licence |
-|---|---|---|
-| Wikimedia Commons (photos) | 2 | CC (voir manifest.csv) |
-| Commons : images extraites de vidéos CC | 0 | CC BY 3.0 (vidéo source) |
-| Panoramax (rue, 14/07/2024, thosam/msm50170/amcrepin) | 0 | CC BY-SA 4.0 |
-| Images extraites de vidéos YouTube | 0 | © auteurs, **ne pas redistribuer** |
+| Source | Images | Remarque |
+|---|---:|---|
+| Wikimedia Commons (CC) | 2 | dossier commons/ |
+| Commons : images extraites de vidéos CC | 0 | dossier commons/ ; usage interne, non versionné |
+| Panoramax (CC BY-SA) | 0 | dossier panoramax/ ; URL dans le manifest |
+| Images de vidéos YouTube | 0 | dossier video/ ; **jamais versionnées**, URL + horodatage dans le manifest |
 
-Photos primaires sûres (CC, non marquées à confirmer) : **2**. À confirmer : 0.
+Photos exploitables (Commons + Panoramax, hors « à confirmer ») : **2** sur 2 ; incertaines : 0.
 
-Dossiers : "commons/", "panoramax/", "video/" (liens en dur vers la bibliothèque ; un fichier peut apparaître dans plusieurs parties). Toutes les métadonnées de chaque fichier sont dans "manifest.csv".
+## 5 meilleures références
 
-## Les 5 meilleures références
+1. `commons/remparts-tours_070.jpg` — tag primaire, tag du manifest, 17.3 Mpx, prise de vue depuis le SE (GPS, 150 m)
+2. `commons/remparts-tours_071.jpg` — tag primaire, tag du manifest, 8.2 Mpx
 
-| # | fichier | pourquoi |
-|---|---|---|
-| 1 | commons/remparts-tours_070.jpg | Commons CC BY-SA 3.0, 17.3 Mpx, étiquette source, prise depuis le secteur SE à 150 m |
-| 2 | commons/remparts-tours_071.jpg | Commons CC BY-SA 4.0, 8.2 Mpx, étiquette source |
+_Sélection automatique (rôle, confiance du classement, résolution, cap/GPS, netteté) puis vérifiée sur la planche ; à revalider à l'œil avant de s'y fier._
 
-## Directions de vue
+## Directions couvertes / manquantes
 
-Secteur de prise de vue (position du photographe vue du Mont, CC seulement) : N 0, NE 0, E 0, SE 1, S 0, SO 0, O 0, NO 0. 
-Secteurs sans photo : N, NE, E, S, SO, O, NO. Cap connu : 0 photos sur 2.
+Secteur de la caméra par rapport au Mont (GPS Commons/Panoramax, caméra à plus de 60 m du centre ; indicatif, GPS à ±10–50 m) : SE:1
 
-Étiquettes de lieu les plus fréquentes : Tour Basse (2).
+**Secteurs sans photo GPS : N, NE, E, S, SO, O, NO**
 
-## Problèmes connus du modèle
+## Problèmes connus du modèle pour cette partie
 
-Rien de précis noté pour cette partie.
+Aucun problème signalé pour cette partie ; vérifier quand même à l'œil.
 
-## LiDAR
+## LiDAR / relevé
 
-**PARTIEL — plan et hauteur au sommet**
+Source : LiDAR HD IGN, dalle 0367-6847 (mission 25LHDEE, 4 mars 2026, Licence Ouverte 2.0), 14,8 M de points, reprojetée dans le repère Blender (origine L93 367 760 / 6 846 810 ; Z NGF-IGN69). Aérien : 12–40 pts/m² sur les toits, mais seulement ~0,5–2 pts/m² sur les murs verticaux. Tour Basse (OSM : 135 ; −33). ≈23 pts/m², faces verticales 7,5 % (surtout est/ouest). Emprise et hauteur de couronnement (≈24–28 m NGF) utilisables ; pas de détail de parement. Figure : lidar/lidar_tour-basse.png
 
-Sommet ~24,5 m NGF, 23 pts/m², 7,5 % de faces verticales.
+![lidar_tour-basse.png](lidar/lidar_tour-basse.png)
 
-![LiDAR](lidar/lidar_tour-basse.png)
+## Fichiers
 
-Données : Tuile IGN LiDAR HD 0367_6847 (COPC LAZ, 14,79 M de points, fichier créé le 28/11/2026, mission 25LHDEE ; Licence Ouverte 2.0), classes sol / bâti / végétation / eau. Sur le Mont : ~25 à 40 pts/m² sur les toits, ~1 à 2 pts/m² sur les murs verticaux. Voir INDEX.md.
-
-## Planches-contact
-
-![CC](contact_sheet_cc.jpg)
-
-Photos CC (2 premières sur 2, par score). Numéros = ordre de la planche.
+- `contact_sheet.jpg` : 2 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.
+- `manifest_partie.csv` : une ligne par image (licence, URL, horodatage).
+- Les fichiers de commons/, panoramax/, video/ sont des liens physiques vers les originaux (pas de copie).

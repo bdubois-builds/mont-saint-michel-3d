@@ -45,50 +45,47 @@
   "figure": "site/bois-nord-rochers/lidar/lidar_bois-nord-rochers.png"
  },
  "tour-liberte": {
-  "points": 41397,
-  "pts_par_m2_emprise": 18.0,
+  "points": 21601,
+  "pts_par_m2_emprise": 16.7,
   "classes": {
-   "non classe": 6158,
-   "sol": 8560,
-   "veg. basse": 104,
-   "veg. moyenne": 236,
-   "veg. haute": 639,
-   "bati": 25700
+   "non classe": 3511,
+   "sol": 9758,
+   "bati": 8332
   },
-  "cellules_non_vides_pct": 97.0,
-  "pts_par_m2_cellules_pleines": 18.5,
-  "bati_cellules": 5262,
-  "bati_cellules_a_etendue_verticale_>=1m_pct": 22.0,
-  "bati_pts_sous_le_toit_>1m_pct": 19.6,
-  "bati_z_max": 31.99,
+  "cellules_non_vides_pct": 95.4,
+  "pts_par_m2_cellules_pleines": 17.5,
+  "bati_cellules": 1728,
+  "bati_cellules_a_etendue_verticale_>=1m_pct": 24.0,
+  "bati_pts_sous_le_toit_>1m_pct": 22.0,
+  "bati_z_max": 25.01,
   "verticalite": {
-   "pts_surface_bati": 31858,
-   "pts_face_verticale": 1938,
-   "face_verticale_pct": 6.1,
+   "pts_surface_bati": 11843,
+   "pts_face_verticale": 774,
+   "face_verticale_pct": 6.5,
    "faces_par_axe": {
-    "N-S (faces N ou S)": 282,
-    "NE-SO": 769,
-    "E-O (faces E ou O)": 262,
-    "SE-NO": 625
+    "N-S (faces N ou S)": 95,
+    "NE-SO": 302,
+    "E-O (faces E ou O)": 108,
+    "SE-NO": 269
    }
   },
   "vues_elevation": [
    {
     "vue": "elevation vue du SUD",
-    "remplissage_vertical_pct": 52.8,
-    "pts": 41397
+    "remplissage_vertical_pct": 27.4,
+    "pts": 21601
    },
    {
     "vue": "elevation vue de l'EST",
-    "remplissage_vertical_pct": 49.9,
-    "pts": 41397
+    "remplissage_vertical_pct": 27.4,
+    "pts": 21601
    }
   ],
   "bbox": [
-   66,
-   114,
-   -113,
-   -65
+   94,
+   130,
+   -111,
+   -75
   ],
   "figure": "remparts/tour-de-la-liberte/lidar/lidar_tour-liberte.png"
  },

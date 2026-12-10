@@ -1,50 +1,51 @@
 # Toits, cheminées et silhouette du bourg
 
-Chemin : "village/toits-du-bourg"  ·  verdict de couverture : **bon**
+`village/toits-du-bourg` — verdict de couverture : **BON**
 
 Toitures, souches de cheminée, arbres, vues de dessus et depuis les remparts.
 
-## Contenu
+## Contenu par source
 
-| source | fichiers | licence |
-|---|---|---|
-| Wikimedia Commons (photos) | 2 | CC (voir manifest.csv) |
-| Commons : images extraites de vidéos CC | 3 | CC BY 3.0 (vidéo source) |
-| Panoramax (rue, 14/07/2024, thosam/msm50170/amcrepin) | 10 | CC BY-SA 4.0 |
-| Images extraites de vidéos YouTube | 27 | © auteurs, **ne pas redistribuer** |
+| Source | Images | Remarque |
+|---|---:|---|
+| Wikimedia Commons (CC) | 2 | dossier commons/ |
+| Commons : images extraites de vidéos CC | 3 | dossier commons/ ; usage interne, non versionné |
+| Panoramax (CC BY-SA) | 10 | dossier panoramax/ ; URL dans le manifest |
+| Images de vidéos YouTube | 27 | dossier video/ ; **jamais versionnées**, URL + horodatage dans le manifest |
 
-Photos primaires sûres (CC, non marquées à confirmer) : **15**. À confirmer : 0.
+Photos exploitables (Commons + Panoramax, hors « à confirmer ») : **12** sur 12 ; incertaines : 0.
 
-Dossiers : "commons/", "panoramax/", "video/" (liens en dur vers la bibliothèque ; un fichier peut apparaître dans plusieurs parties). Toutes les métadonnées de chaque fichier sont dans "manifest.csv".
+## 5 meilleures références
 
-## Les 5 meilleures références
+1. `commons/abbaye-exterieur-divers_051.jpg` — tag primaire, verifie a l'oeil, 2.5 Mpx, note : maisons du bourg et abbaye
+2. `panoramax/panoramax_m075_34c09eb7.jpg` — tag primaire, tag du manifest, vue de rue Panoramax CC BY-SA, note : vue depuis la baie
+3. `panoramax/panoramax_t002_064d0b37.jpg` — tag primaire, tag du manifest, vue de rue Panoramax CC BY-SA, note : vue depuis la baie
+4. `commons/village-grande-rue_015.jpg` — tag primaire, titre/description, 5.9 Mpx, note : vue de dessus/depuis remparts
+5. `video/dsnap_01608.jpg` — tag primaire, plage horaire de video, image video nette (lapvar 7127) a 0:02:40
 
-| # | fichier | pourquoi |
-|---|---|---|
-| 1 | commons/abbaye-exterieur-divers_051.jpg | Commons CC BY-SA 3.0, 2.5 Mpx, identifié à l'œil |
-| 2 | panoramax/panoramax_m075_34c09eb7.jpg | Panoramax CC BY-SA 4.0, 3.7 Mpx, étiquette source |
-| 3 | commons/village-grande-rue_015.jpg | Commons CC BY-SA 4.0, 5.9 Mpx, titre/description |
-| 4 | panoramax/panoramax_t002_064d0b37.jpg | Panoramax CC BY-SA 4.0, 2.8 Mpx, étiquette source |
-| 5 | panoramax/panoramax_t012_25f67b1f.jpg | Panoramax CC BY-SA 4.0, 2.8 Mpx, étiquette source |
+_Sélection automatique (rôle, confiance du classement, résolution, cap/GPS, netteté) puis vérifiée sur la planche ; à revalider à l'œil avant de s'y fier._
 
-## Directions de vue
+## Directions couvertes / manquantes
 
-Secteur de prise de vue (position du photographe vue du Mont, CC seulement) : N 0, NE 0, E 0, SE 0, S 0, SO 0, O 0, NO 0. 
-Secteurs sans photo : N, NE, E, SE, S, SO, O, NO. Cap connu : 0 photos sur 15.
+Images vidéo (27) : orientation inconnue, déduite à l'œil ; voir la colonne flag du manifest.
 
-Étiquettes de lieu les plus fréquentes : silhouette (10), remparts cote mer + maisons (7), toits du village (7), village + remparts aerien (5), remparts depuis la mer / toits (5), village aerien (3).
+**Aucune donnée directionnelle (ni GPS ni cap).**
 
-## Problèmes connus du modèle
+## Problèmes connus du modèle pour cette partie
 
 Souches (135) et arbres (82) ajoutés ; couvert d'arbres plus maigre que sur les photos.
 
-Références déjà dans le dépôt :
-- branche rue-fidelite-photos : "Traverse/Construction/Rue/zones/silhouette/RAPPORT.md" et "Traverse/Controle/Rue/silhouette-photo-avant-apres.jpg"
+## Comparaisons déjà dans le dépôt
 
-## Planches-contact
+- branche `rue-fidelite-photos` : `Traverse/Controle/Rue/silhouette-photo-avant-apres.jpg`
+- branche `rue-fidelite-photos` : `Traverse/Construction/Rue/zones/silhouette/RAPPORT.md`
 
-![CC](contact_sheet_cc.jpg)
+## LiDAR / relevé
 
-Photos CC (15 premières sur 15, par score). Numéros = ordre de la planche.
+Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'ensemble : `site/vues-aeriennes/lidar/lidar_overview_topdown.png`.
 
-Planche vidéo locale (non versionnée) : "contact_sheet_video.jpg".
+## Fichiers
+
+- `contact_sheet.jpg` : 36 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.
+- `manifest_partie.csv` : une ligne par image (licence, URL, horodatage).
+- Les fichiers de commons/, panoramax/, video/ sont des liens physiques vers les originaux (pas de copie).

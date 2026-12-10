@@ -1,800 +1,794 @@
-[
- {
-  "part": "abbaye/exterieur/chevet-arcs-boutants",
+{
+ "abbaye/exterieur/chevet-arcs-boutants": {
+  "verdict": "bon",
+  "photos": 20,
+  "sure": 19,
+  "video": 14,
+  "cnt": {
+   "commons": 20,
+   "commons-video": 3,
+   "video-youtube": 11
+  },
+  "total": 34,
+  "unc": 2,
   "titre": "Chevet, chœur gothique et arcs-boutants",
-  "gap": false,
-  "commons": 23,
-  "panoramax": 0,
-  "video": 11,
-  "ok": 22,
-  "flag": 2,
-  "verdict": "bon",
-  "note": "",
-  "lid": "",
-  "n": 34
+  "gap": false
  },
- {
-  "part": "abbaye/exterieur/fleche-tour-croisee",
+ "abbaye/exterieur/fleche-tour-croisee": {
+  "verdict": "bon",
+  "photos": 65,
+  "sure": 62,
+  "video": 31,
+  "cnt": {
+   "commons": 65,
+   "commons-video": 13,
+   "video-youtube": 18
+  },
+  "total": 96,
+  "unc": 6,
   "titre": "Flèche, statue de saint Michel et tour de la croisée (clocher)",
-  "gap": false,
-  "commons": 78,
-  "panoramax": 0,
-  "video": 18,
-  "ok": 68,
-  "flag": 6,
-  "verdict": "bon",
-  "note": "",
-  "lid": "",
-  "n": 96
+  "gap": false
  },
- {
-  "part": "abbaye/exterieur/tourelle-escalier",
+ "abbaye/exterieur/tourelle-escalier": {
+  "verdict": "partiel",
+  "photos": 5,
+  "sure": 2,
+  "video": 6,
+  "cnt": {
+   "commons": 5,
+   "video-youtube": 6
+  },
+  "total": 11,
+  "unc": 4,
   "titre": "Tourelle d'escalier (angle sud-ouest de la tour de la croisée)",
-  "gap": true,
-  "commons": 5,
-  "panoramax": 0,
-  "video": 6,
-  "ok": 2,
-  "flag": 4,
-  "verdict": "partiel",
-  "note": "60% des photos CC à confirmer",
-  "lid": "PARTIEL — empreinte et hauteur seulement",
-  "n": 11
+  "gap": true
  },
- {
-  "part": "abbaye/exterieur/transept-sud",
+ "abbaye/exterieur/transept-sud": {
+  "verdict": "aucun",
+  "photos": 0,
+  "sure": 0,
+  "video": 2,
+  "cnt": {
+   "video-youtube": 2
+  },
+  "total": 2,
+  "unc": 0,
   "titre": "Bras sud du transept",
-  "gap": false,
-  "commons": 0,
-  "panoramax": 0,
-  "video": 2,
-  "ok": 0,
-  "flag": 0,
-  "verdict": "aucun",
-  "note": "vidéo seulement",
-  "lid": "",
-  "n": 2
+  "gap": false
  },
- {
-  "part": "abbaye/exterieur/transept-nord",
-  "titre": "Bras nord du transept",
-  "gap": false,
-  "commons": 10,
-  "panoramax": 0,
-  "video": 2,
-  "ok": 2,
-  "flag": 0,
+ "abbaye/exterieur/transept-nord": {
   "verdict": "partiel",
-  "note": "",
-  "lid": "PARTIEL — mêmes données que le pignon nord",
-  "n": 12
- },
- {
-  "part": "abbaye/exterieur/pignon-nord",
-  "titre": "Pignon nord de l'abbatiale (rose)",
-  "gap": true,
-  "commons": 4,
-  "panoramax": 0,
-  "video": 2,
-  "ok": 3,
-  "flag": 1,
-  "verdict": "partiel",
-  "note": "",
-  "lid": "PARTIEL — la forme oui, le détail non",
-  "n": 6
- },
- {
-  "part": "abbaye/exterieur/nef-flancs",
-  "titre": "Nef romane : flancs nord et sud, portails",
-  "gap": false,
-  "commons": 11,
-  "panoramax": 0,
-  "video": 12,
-  "ok": 10,
-  "flag": 4,
-  "verdict": "bon",
-  "note": "",
-  "lid": "PARTIEL — côté nord surtout",
-  "n": 23
- },
- {
-  "part": "abbaye/exterieur/facade-ouest-terrasse",
-  "titre": "Façade occidentale et terrasse de l'Ouest (Saut-Gaultier)",
-  "gap": false,
-  "commons": 68,
-  "panoramax": 0,
-  "video": 20,
-  "ok": 67,
-  "flag": 1,
-  "verdict": "bon",
-  "note": "",
-  "lid": "",
-  "n": 88
- },
- {
-  "part": "abbaye/exterieur/merveille-faces",
-  "titre": "La Merveille : faces extérieures (nord surtout), contreforts, jardins",
-  "gap": true,
-  "commons": 44,
-  "panoramax": 0,
+  "photos": 8,
+  "sure": 8,
   "video": 4,
-  "ok": 34,
-  "flag": 14,
-  "verdict": "bon",
-  "note": "",
-  "lid": "BON pour le gabarit, aucun pour le détail",
-  "n": 48
+  "cnt": {
+   "commons": 8,
+   "commons-video": 2,
+   "video-youtube": 2
+  },
+  "total": 12,
+  "unc": 0,
+  "titre": "Bras nord du transept",
+  "gap": false
  },
- {
-  "part": "abbaye/exterieur/toitures-vues-hautes",
-  "titre": "Toitures et vues hautes de l'abbaye",
-  "gap": true,
-  "commons": 1,
-  "panoramax": 0,
+ "abbaye/exterieur/pignon-nord": {
+  "verdict": "partiel",
+  "photos": 4,
+  "sure": 3,
+  "video": 2,
+  "cnt": {
+   "commons": 4,
+   "video-youtube": 2
+  },
+  "total": 6,
+  "unc": 1,
+  "titre": "Pignon nord de l'abbatiale (rose)",
+  "gap": true
+ },
+ "abbaye/exterieur/nef-flancs": {
+  "verdict": "partiel",
+  "photos": 11,
+  "sure": 7,
   "video": 12,
-  "ok": 1,
-  "flag": 0,
-  "verdict": "aucun",
-  "note": "indices à confirmer seulement",
-  "lid": "",
-  "n": 13
+  "cnt": {
+   "commons": 11,
+   "video-youtube": 12
+  },
+  "total": 23,
+  "unc": 7,
+  "titre": "Nef romane : flancs nord et sud, portails",
+  "gap": false
  },
- {
-  "part": "abbaye/exterieur/vues-generales-abbaye",
+ "abbaye/exterieur/facade-ouest-terrasse": {
+  "verdict": "bon",
+  "photos": 68,
+  "sure": 67,
+  "video": 20,
+  "cnt": {
+   "commons": 68,
+   "video-youtube": 20
+  },
+  "total": 88,
+  "unc": 1,
+  "titre": "Façade occidentale et terrasse de l'Ouest (Saut-Gaultier)",
+  "gap": false
+ },
+ "abbaye/exterieur/merveille-faces": {
+  "verdict": "bon",
+  "photos": 44,
+  "sure": 34,
+  "video": 4,
+  "cnt": {
+   "commons": 44,
+   "video-youtube": 4
+  },
+  "total": 48,
+  "unc": 14,
+  "titre": "La Merveille : faces extérieures (nord surtout), contreforts, jardins",
+  "gap": true
+ },
+ "abbaye/exterieur/toitures-vues-hautes": {
+  "verdict": "aucun",
+  "photos": 1,
+  "sure": 1,
+  "video": 12,
+  "cnt": {
+   "commons": 1,
+   "video-youtube": 12
+  },
+  "total": 13,
+  "unc": 0,
+  "titre": "Toitures et vues hautes de l'abbaye",
+  "gap": true
+ },
+ "abbaye/exterieur/vues-generales-abbaye": {
+  "verdict": "bon",
+  "photos": 25,
+  "sure": 21,
+  "video": 5,
+  "cnt": {
+   "commons": 25,
+   "commons-video": 2,
+   "video-youtube": 3
+  },
+  "total": 30,
+  "unc": 4,
   "titre": "Abbaye : vues d'ensemble et silhouette (à trier)",
-  "gap": false,
-  "commons": 27,
-  "panoramax": 0,
-  "video": 3,
-  "ok": 22,
-  "flag": 4,
-  "verdict": "bon",
-  "note": "",
-  "lid": "",
-  "n": 30
+  "gap": false
  },
- {
-  "part": "abbaye/interieur/eglise-nef",
+ "abbaye/interieur/eglise-nef": {
+  "verdict": "bon",
+  "photos": 66,
+  "sure": 65,
+  "video": 35,
+  "cnt": {
+   "commons": 66,
+   "video-youtube": 35
+  },
+  "total": 101,
+  "unc": 36,
   "titre": "Église abbatiale : nef romane",
-  "gap": false,
-  "commons": 66,
-  "panoramax": 0,
-  "video": 35,
-  "ok": 8,
-  "flag": 93,
-  "verdict": "partiel",
-  "note": "88% des photos CC à confirmer",
-  "lid": "",
-  "n": 101
+  "gap": false
  },
- {
-  "part": "abbaye/interieur/choeur-deambulatoire",
+ "abbaye/interieur/choeur-deambulatoire": {
+  "verdict": "partiel",
+  "photos": 11,
+  "sure": 11,
+  "video": 44,
+  "cnt": {
+   "commons-video": 9,
+   "commons": 11,
+   "video-youtube": 35
+  },
+  "total": 55,
+  "unc": 35,
   "titre": "Chœur gothique et déambulatoire",
-  "gap": false,
-  "commons": 20,
-  "panoramax": 0,
-  "video": 35,
-  "ok": 20,
-  "flag": 35,
-  "verdict": "bon",
-  "note": "",
-  "lid": "",
-  "n": 55
+  "gap": false
  },
- {
-  "part": "abbaye/interieur/transept-croisee",
+ "abbaye/interieur/transept-croisee": {
+  "verdict": "aucun",
+  "photos": 1,
+  "sure": 1,
+  "video": 0,
+  "cnt": {
+   "commons": 1
+  },
+  "total": 1,
+  "unc": 0,
   "titre": "Transept et croisée",
-  "gap": false,
-  "commons": 1,
-  "panoramax": 0,
-  "video": 0,
-  "ok": 1,
-  "flag": 0,
-  "verdict": "aucun",
-  "note": "indices à confirmer seulement",
-  "lid": "",
-  "n": 1
+  "gap": false
  },
- {
-  "part": "abbaye/interieur/eglise-mobilier-details",
+ "abbaye/interieur/eglise-mobilier-details": {
+  "verdict": "partiel",
+  "photos": 7,
+  "sure": 7,
+  "video": 0,
+  "cnt": {
+   "commons": 7
+  },
+  "total": 7,
+  "unc": 0,
   "titre": "Église : mobilier, sculptures, vitraux, orgue",
-  "gap": false,
-  "commons": 7,
-  "panoramax": 0,
-  "video": 0,
-  "ok": 7,
-  "flag": 0,
-  "verdict": "partiel",
-  "note": "",
-  "lid": "",
-  "n": 7
+  "gap": false
  },
- {
-  "part": "abbaye/interieur/cloitre",
+ "abbaye/interieur/cloitre": {
+  "verdict": "bon",
+  "photos": 80,
+  "sure": 80,
+  "video": 29,
+  "cnt": {
+   "commons": 80,
+   "commons-video": 11,
+   "video-youtube": 18
+  },
+  "total": 109,
+  "unc": 0,
   "titre": "Cloître",
-  "gap": false,
-  "commons": 91,
-  "panoramax": 0,
-  "video": 18,
-  "ok": 91,
-  "flag": 0,
-  "verdict": "bon",
-  "note": "",
-  "lid": "",
-  "n": 109
+  "gap": false
  },
- {
-  "part": "abbaye/interieur/refectoire",
+ "abbaye/interieur/refectoire": {
+  "verdict": "bon",
+  "photos": 36,
+  "sure": 36,
+  "video": 9,
+  "cnt": {
+   "commons": 36,
+   "commons-video": 3,
+   "video-youtube": 6
+  },
+  "total": 45,
+  "unc": 0,
   "titre": "Réfectoire",
-  "gap": false,
-  "commons": 39,
-  "panoramax": 0,
-  "video": 6,
-  "ok": 39,
-  "flag": 0,
-  "verdict": "bon",
-  "note": "",
-  "lid": "",
-  "n": 45
+  "gap": false
  },
- {
-  "part": "abbaye/interieur/salle-des-chevaliers",
+ "abbaye/interieur/salle-des-chevaliers": {
+  "verdict": "bon",
+  "photos": 35,
+  "sure": 35,
+  "video": 9,
+  "cnt": {
+   "commons": 35,
+   "video-youtube": 9
+  },
+  "total": 44,
+  "unc": 9,
   "titre": "Salle des Chevaliers",
-  "gap": false,
-  "commons": 35,
-  "panoramax": 0,
-  "video": 9,
-  "ok": 35,
-  "flag": 9,
-  "verdict": "bon",
-  "note": "",
-  "lid": "",
-  "n": 44
+  "gap": false
  },
- {
-  "part": "abbaye/interieur/salle-des-hotes",
+ "abbaye/interieur/salle-des-hotes": {
+  "verdict": "bon",
+  "photos": 35,
+  "sure": 35,
+  "video": 9,
+  "cnt": {
+   "commons": 35,
+   "video-youtube": 9
+  },
+  "total": 44,
+  "unc": 9,
   "titre": "Salle des Hôtes",
-  "gap": false,
-  "commons": 35,
-  "panoramax": 0,
-  "video": 9,
-  "ok": 35,
-  "flag": 9,
-  "verdict": "bon",
-  "note": "",
-  "lid": "",
-  "n": 44
+  "gap": false
  },
- {
-  "part": "abbaye/interieur/crypte-gros-piliers",
+ "abbaye/interieur/crypte-gros-piliers": {
+  "verdict": "bon",
+  "photos": 31,
+  "sure": 31,
+  "video": 2,
+  "cnt": {
+   "commons": 31,
+   "commons-video": 2
+  },
+  "total": 33,
+  "unc": 0,
   "titre": "Crypte des Gros Piliers",
-  "gap": false,
-  "commons": 33,
-  "panoramax": 0,
-  "video": 0,
-  "ok": 33,
-  "flag": 0,
-  "verdict": "bon",
-  "note": "",
-  "lid": "",
-  "n": 33
+  "gap": false
  },
- {
-  "part": "abbaye/interieur/crypte-saint-martin",
+ "abbaye/interieur/crypte-saint-martin": {
+  "verdict": "bon",
+  "photos": 16,
+  "sure": 16,
+  "video": 0,
+  "cnt": {
+   "commons": 16
+  },
+  "total": 16,
+  "unc": 0,
   "titre": "Crypte Saint-Martin et chapelle Saint-Étienne",
-  "gap": false,
-  "commons": 16,
-  "panoramax": 0,
-  "video": 0,
-  "ok": 16,
-  "flag": 0,
-  "verdict": "bon",
-  "note": "",
-  "lid": "",
-  "n": 16
+  "gap": false
  },
- {
-  "part": "abbaye/interieur/crypte-notre-dame-sous-terre",
+ "abbaye/interieur/crypte-notre-dame-sous-terre": {
+  "verdict": "partiel",
+  "photos": 10,
+  "sure": 10,
+  "video": 0,
+  "cnt": {
+   "commons": 10
+  },
+  "total": 10,
+  "unc": 0,
   "titre": "Notre-Dame-sous-Terre",
-  "gap": false,
-  "commons": 10,
-  "panoramax": 0,
-  "video": 0,
-  "ok": 10,
-  "flag": 0,
-  "verdict": "bon",
-  "note": "",
-  "lid": "",
-  "n": 10
+  "gap": false
  },
- {
-  "part": "abbaye/interieur/promenoir-des-moines",
+ "abbaye/interieur/promenoir-des-moines": {
+  "verdict": "partiel",
+  "photos": 10,
+  "sure": 10,
+  "video": 0,
+  "cnt": {
+   "commons": 10
+  },
+  "total": 10,
+  "unc": 0,
   "titre": "Promenoir des moines",
-  "gap": false,
-  "commons": 10,
-  "panoramax": 0,
-  "video": 0,
-  "ok": 10,
-  "flag": 0,
-  "verdict": "bon",
-  "note": "",
-  "lid": "",
-  "n": 10
+  "gap": false
  },
- {
-  "part": "abbaye/interieur/aumonerie-citerne",
+ "abbaye/interieur/aumonerie-citerne": {
+  "verdict": "partiel",
+  "photos": 11,
+  "sure": 11,
+  "video": 0,
+  "cnt": {
+   "commons": 11
+  },
+  "total": 11,
+  "unc": 0,
   "titre": "Aumônerie et citerne",
-  "gap": false,
-  "commons": 11,
-  "panoramax": 0,
-  "video": 0,
-  "ok": 11,
-  "flag": 0,
-  "verdict": "bon",
-  "note": "",
-  "lid": "",
-  "n": 11
+  "gap": false
  },
- {
-  "part": "abbaye/interieur/grande-roue-poulain",
+ "abbaye/interieur/grande-roue-poulain": {
+  "verdict": "partiel",
+  "photos": 8,
+  "sure": 8,
+  "video": 10,
+  "cnt": {
+   "commons": 8,
+   "commons-video": 2,
+   "video-youtube": 8
+  },
+  "total": 18,
+  "unc": 0,
   "titre": "Grande roue (poulain) et rampe du monte-charge",
-  "gap": false,
-  "commons": 10,
-  "panoramax": 0,
-  "video": 8,
-  "ok": 10,
-  "flag": 0,
-  "verdict": "bon",
-  "note": "",
-  "lid": "",
-  "n": 18
+  "gap": false
  },
- {
-  "part": "abbaye/interieur/salles-diverses",
+ "abbaye/interieur/salles-diverses": {
+  "verdict": "bon",
+  "photos": 38,
+  "sure": 38,
+  "video": 32,
+  "cnt": {
+   "commons": 38,
+   "commons-video": 2,
+   "video-youtube": 30
+  },
+  "total": 70,
+  "unc": 22,
   "titre": "Autres salles de l'abbaye (cellier, dortoir, Aquilon, cachot, chapelles…)",
-  "gap": true,
-  "commons": 40,
-  "panoramax": 0,
-  "video": 30,
-  "ok": 40,
-  "flag": 22,
-  "verdict": "bon",
-  "note": "",
-  "lid": "",
-  "n": 70
+  "gap": true
  },
- {
-  "part": "portes-chatelet-grand-degre/avancee-boulevard",
-  "titre": "Porte de l'Avancée, Boulevard, entrée du bourg, michelettes",
-  "gap": false,
-  "commons": 34,
-  "panoramax": 15,
+ "portes-chatelet-grand-degre/avancee-boulevard": {
+  "verdict": "bon",
+  "photos": 49,
+  "sure": 49,
   "video": 7,
-  "ok": 49,
-  "flag": 7,
-  "verdict": "bon",
-  "note": "",
-  "lid": "",
-  "n": 56
+  "cnt": {
+   "commons": 34,
+   "panoramax": 15,
+   "video-youtube": 7
+  },
+  "total": 56,
+  "unc": 7,
+  "titre": "Porte de l'Avancée, Boulevard, entrée du bourg, michelettes",
+  "gap": false
  },
- {
-  "part": "portes-chatelet-grand-degre/porte-du-roy",
+ "portes-chatelet-grand-degre/porte-du-roy": {
+  "verdict": "bon",
+  "photos": 17,
+  "sure": 17,
+  "video": 0,
+  "cnt": {
+   "commons": 17
+  },
+  "total": 17,
+  "unc": 0,
   "titre": "Porte du Roy",
-  "gap": false,
-  "commons": 17,
-  "panoramax": 0,
-  "video": 0,
-  "ok": 17,
-  "flag": 0,
-  "verdict": "bon",
-  "note": "",
-  "lid": "",
-  "n": 17
+  "gap": false
  },
- {
-  "part": "portes-chatelet-grand-degre/chatelet",
+ "portes-chatelet-grand-degre/chatelet": {
+  "verdict": "bon",
+  "photos": 23,
+  "sure": 22,
+  "video": 19,
+  "cnt": {
+   "commons": 23,
+   "video-youtube": 19
+  },
+  "total": 42,
+  "unc": 20,
   "titre": "Châtelet de l'abbaye",
-  "gap": false,
-  "commons": 23,
-  "panoramax": 0,
-  "video": 19,
-  "ok": 22,
-  "flag": 20,
+  "gap": false
+ },
+ "portes-chatelet-grand-degre/grand-degre": {
   "verdict": "bon",
-  "note": "",
-  "lid": "",
-  "n": 42
- },
- {
-  "part": "portes-chatelet-grand-degre/grand-degre",
-  "titre": "Grand Degré et escaliers vers l'abbaye",
-  "gap": false,
-  "commons": 30,
-  "panoramax": 0,
-  "video": 19,
-  "ok": 23,
-  "flag": 25,
-  "verdict": "bon",
-  "note": "",
-  "lid": "",
-  "n": 49
- },
- {
-  "part": "portes-chatelet-grand-degre/belle-chaise-salle-des-gardes",
-  "titre": "Belle-Chaise et salle des Gardes",
-  "gap": false,
-  "commons": 10,
-  "panoramax": 0,
-  "video": 0,
-  "ok": 10,
-  "flag": 0,
-  "verdict": "bon",
-  "note": "",
-  "lid": "",
-  "n": 10
- },
- {
-  "part": "remparts/chemin-de-ronde",
-  "titre": "Remparts et chemin de ronde",
-  "gap": false,
-  "commons": 71,
-  "panoramax": 19,
-  "video": 66,
-  "ok": 89,
-  "flag": 1,
-  "verdict": "bon",
-  "note": "",
-  "lid": "",
-  "n": 156
- },
- {
-  "part": "remparts/remparts-cote-mer",
-  "titre": "Remparts vus de l'extérieur (côté mer / grève)",
-  "gap": true,
-  "commons": 0,
-  "panoramax": 0,
-  "video": 22,
-  "ok": 0,
-  "flag": 0,
-  "verdict": "aucun",
-  "note": "vidéo seulement",
-  "lid": "",
-  "n": 22
- },
- {
-  "part": "remparts/tour-du-roi",
-  "titre": "Tour du Roy",
-  "gap": true,
-  "commons": 19,
-  "panoramax": 0,
-  "video": 0,
-  "ok": 2,
-  "flag": 0,
-  "verdict": "partiel",
-  "note": "",
-  "lid": "PARTIEL — le plus pauvre des trois",
-  "n": 19
- },
- {
-  "part": "remparts/tour-de-la-liberte",
-  "titre": "Tour de la Liberté",
-  "gap": true,
-  "commons": 3,
-  "panoramax": 0,
-  "video": 0,
-  "ok": 3,
-  "flag": 0,
-  "verdict": "partiel",
-  "note": "",
-  "lid": "PARTIEL — plan et hauteur au sommet",
-  "n": 3
- },
- {
-  "part": "remparts/tour-basse",
-  "titre": "Tour Basse",
-  "gap": true,
-  "commons": 2,
-  "panoramax": 0,
-  "video": 0,
-  "ok": 2,
-  "flag": 0,
-  "verdict": "partiel",
-  "note": "",
-  "lid": "PARTIEL — plan et hauteur au sommet",
-  "n": 2
- },
- {
-  "part": "remparts/tour-boucle",
-  "titre": "Tour Boucle (bastion)",
-  "gap": false,
-  "commons": 18,
-  "panoramax": 0,
-  "video": 0,
-  "ok": 18,
-  "flag": 0,
-  "verdict": "bon",
-  "note": "",
-  "lid": "",
-  "n": 18
- },
- {
-  "part": "remparts/tour-gabriel",
-  "titre": "Tour Gabriel",
-  "gap": false,
-  "commons": 18,
-  "panoramax": 0,
-  "video": 0,
-  "ok": 18,
-  "flag": 0,
-  "verdict": "bon",
-  "note": "",
-  "lid": "",
-  "n": 18
- },
- {
-  "part": "remparts/tour-du-nord",
-  "titre": "Tour du Nord",
-  "gap": false,
-  "commons": 10,
-  "panoramax": 0,
-  "video": 0,
-  "ok": 10,
-  "flag": 0,
-  "verdict": "bon",
-  "note": "",
-  "lid": "",
-  "n": 10
- },
- {
-  "part": "remparts/tour-de-la-reine",
-  "titre": "Tour de la Reine",
-  "gap": false,
-  "commons": 10,
-  "panoramax": 0,
-  "video": 0,
-  "ok": 10,
-  "flag": 0,
-  "verdict": "bon",
-  "note": "",
-  "lid": "NON ÉVALUÉ",
-  "n": 10
- },
- {
-  "part": "remparts/tour-de-l-arcade",
-  "titre": "Tour de l'Arcade",
-  "gap": true,
-  "commons": 4,
-  "panoramax": 0,
-  "video": 0,
-  "ok": 4,
-  "flag": 0,
-  "verdict": "partiel",
-  "note": "",
-  "lid": "PARTIEL — hauteur seulement",
-  "n": 4
- },
- {
-  "part": "remparts/tour-denis",
-  "titre": "Tour Denis",
-  "gap": true,
-  "commons": 0,
-  "panoramax": 0,
-  "video": 0,
-  "ok": 0,
-  "flag": 0,
-  "verdict": "aucun",
-  "note": "tour détruite en 1732, fondations enfouies",
-  "lid": "AUCUN — la tour n'existe plus",
-  "n": 0
- },
- {
-  "part": "remparts/enceinte-fanils",
-  "titre": "Enceinte et porte des Fanils",
-  "gap": false,
-  "commons": 5,
-  "panoramax": 0,
-  "video": 0,
-  "ok": 5,
-  "flag": 0,
-  "verdict": "partiel",
-  "note": "",
-  "lid": "",
-  "n": 5
- },
- {
-  "part": "village/grande-rue",
-  "titre": "Grande Rue",
-  "gap": false,
-  "commons": 134,
-  "panoramax": 46,
-  "video": 41,
-  "ok": 136,
-  "flag": 0,
-  "verdict": "bon",
-  "note": "",
-  "lid": "PARTIEL — volumes et toits, pas les étages",
-  "n": 221
- },
- {
-  "part": "village/ruelles-escaliers",
-  "titre": "Ruelles, venelles et escaliers",
-  "gap": true,
-  "commons": 16,
-  "panoramax": 1,
-  "video": 62,
-  "ok": 5,
-  "flag": 23,
-  "verdict": "partiel",
-  "note": "71% des photos CC à confirmer",
-  "lid": "PARTIEL — ruelles ouvertes oui, ruelles couvertes non",
-  "n": 79
- },
- {
-  "part": "village/saint-pierre-cimetiere",
-  "titre": "Église Saint-Pierre, cimetière, parvis",
-  "gap": false,
-  "commons": 86,
-  "panoramax": 0,
-  "video": 11,
-  "ok": 86,
-  "flag": 11,
-  "verdict": "bon",
-  "note": "",
-  "lid": "",
-  "n": 97
- },
- {
-  "part": "village/maisons-remarquables",
-  "titre": "Maisons remarquables",
-  "gap": false,
-  "commons": 43,
-  "panoramax": 0,
-  "video": 0,
-  "ok": 43,
-  "flag": 0,
-  "verdict": "bon",
-  "note": "",
-  "lid": "",
-  "n": 43
- },
- {
-  "part": "village/toits-du-bourg",
-  "titre": "Toits, cheminées et silhouette du bourg",
-  "gap": false,
-  "commons": 5,
-  "panoramax": 10,
-  "video": 27,
-  "ok": 15,
-  "flag": 0,
-  "verdict": "bon",
-  "note": "",
-  "lid": "",
-  "n": 42
- },
- {
-  "part": "village/jardins",
-  "titre": "Jardins du bourg et de l'abbaye",
-  "gap": false,
-  "commons": 43,
-  "panoramax": 0,
-  "video": 0,
-  "ok": 38,
-  "flag": 0,
-  "verdict": "bon",
-  "note": "",
-  "lid": "",
-  "n": 43
- },
- {
-  "part": "village/chapelle-saint-aubert",
-  "titre": "Chapelle et fontaine Saint-Aubert",
-  "gap": false,
-  "commons": 25,
-  "panoramax": 0,
-  "video": 0,
-  "ok": 25,
-  "flag": 0,
-  "verdict": "bon",
-  "note": "",
-  "lid": "",
-  "n": 25
- },
- {
-  "part": "site/greve-chaussee-passerelle",
-  "titre": "Grève, chaussée, passerelle, barrage",
-  "gap": false,
-  "commons": 69,
-  "panoramax": 0,
+  "photos": 26,
+  "sure": 24,
   "video": 23,
-  "ok": 69,
-  "flag": 0,
-  "verdict": "bon",
-  "note": "",
-  "lid": "",
-  "n": 92
+  "cnt": {
+   "commons": 26,
+   "commons-video": 4,
+   "video-youtube": 19
+  },
+  "total": 49,
+  "unc": 25,
+  "titre": "Grand Degré et escaliers vers l'abbaye",
+  "gap": false
  },
- {
-  "part": "site/vues-lointaines-baie",
-  "titre": "Vues lointaines depuis la baie et la côte",
-  "gap": false,
-  "commons": 187,
-  "panoramax": 10,
+ "portes-chatelet-grand-degre/belle-chaise-salle-des-gardes": {
+  "verdict": "partiel",
+  "photos": 10,
+  "sure": 10,
   "video": 0,
-  "ok": 187,
-  "flag": 0,
-  "verdict": "bon",
-  "note": "",
-  "lid": "",
-  "n": 197
+  "cnt": {
+   "commons": 10
+  },
+  "total": 10,
+  "unc": 0,
+  "titre": "Belle-Chaise et salle des Gardes",
+  "gap": false
  },
- {
-  "part": "site/vues-aeriennes",
-  "titre": "Vues aériennes et de drone",
-  "gap": false,
-  "commons": 18,
-  "panoramax": 0,
-  "video": 25,
-  "ok": 18,
-  "flag": 0,
+ "remparts/chemin-de-ronde": {
   "verdict": "bon",
-  "note": "",
-  "lid": "—",
-  "n": 43
+  "photos": 81,
+  "sure": 80,
+  "video": 75,
+  "cnt": {
+   "commons": 62,
+   "commons-video": 9,
+   "panoramax": 19,
+   "video-youtube": 66
+  },
+  "total": 156,
+  "unc": 1,
+  "titre": "Remparts et chemin de ronde",
+  "gap": false
  },
- {
-  "part": "site/nuit",
-  "titre": "Le Mont de nuit et illuminations",
-  "gap": false,
-  "commons": 57,
-  "panoramax": 0,
-  "video": 0,
-  "ok": 48,
-  "flag": 0,
-  "verdict": "bon",
-  "note": "",
-  "lid": "",
-  "n": 57
- },
- {
-  "part": "site/bois-nord-rochers",
-  "titre": "Bois du nord, falaises et rochers",
-  "gap": true,
-  "commons": 3,
-  "panoramax": 0,
-  "video": 9,
-  "ok": 0,
-  "flag": 12,
+ "remparts/remparts-cote-mer": {
   "verdict": "aucun",
-  "note": "vidéo seulement",
-  "lid": "BON — c'est la meilleure source du versant nord",
-  "n": 12
+  "photos": 0,
+  "sure": 0,
+  "video": 22,
+  "cnt": {
+   "video-youtube": 22
+  },
+  "total": 22,
+  "unc": 0,
+  "titre": "Remparts vus de l'extérieur (côté mer / grève)",
+  "gap": true
  },
- {
-  "part": "documents/plans-gravures",
+ "remparts/tour-du-roi": {
+  "verdict": "bon",
+  "photos": 19,
+  "sure": 19,
+  "video": 0,
+  "cnt": {
+   "commons": 19
+  },
+  "total": 19,
+  "unc": 0,
+  "titre": "Tour du Roy",
+  "gap": true
+ },
+ "remparts/tour-de-la-liberte": {
+  "verdict": "partiel",
+  "photos": 3,
+  "sure": 3,
+  "video": 0,
+  "cnt": {
+   "commons": 3
+  },
+  "total": 3,
+  "unc": 0,
+  "titre": "Tour de la Liberté",
+  "gap": true
+ },
+ "remparts/tour-basse": {
+  "verdict": "partiel",
+  "photos": 2,
+  "sure": 2,
+  "video": 0,
+  "cnt": {
+   "commons": 2
+  },
+  "total": 2,
+  "unc": 0,
+  "titre": "Tour Basse",
+  "gap": true
+ },
+ "remparts/tour-boucle": {
+  "verdict": "bon",
+  "photos": 18,
+  "sure": 18,
+  "video": 0,
+  "cnt": {
+   "commons": 18
+  },
+  "total": 18,
+  "unc": 0,
+  "titre": "Tour Boucle (bastion)",
+  "gap": false
+ },
+ "remparts/tour-gabriel": {
+  "verdict": "bon",
+  "photos": 18,
+  "sure": 18,
+  "video": 0,
+  "cnt": {
+   "commons": 18
+  },
+  "total": 18,
+  "unc": 0,
+  "titre": "Tour Gabriel",
+  "gap": false
+ },
+ "remparts/tour-du-nord": {
+  "verdict": "partiel",
+  "photos": 10,
+  "sure": 10,
+  "video": 0,
+  "cnt": {
+   "commons": 10
+  },
+  "total": 10,
+  "unc": 0,
+  "titre": "Tour du Nord",
+  "gap": false
+ },
+ "remparts/tour-de-la-reine": {
+  "verdict": "partiel",
+  "photos": 10,
+  "sure": 10,
+  "video": 0,
+  "cnt": {
+   "commons": 10
+  },
+  "total": 10,
+  "unc": 0,
+  "titre": "Tour de la Reine",
+  "gap": false
+ },
+ "remparts/tour-de-l-arcade": {
+  "verdict": "partiel",
+  "photos": 4,
+  "sure": 4,
+  "video": 0,
+  "cnt": {
+   "commons": 4
+  },
+  "total": 4,
+  "unc": 0,
+  "titre": "Tour de l'Arcade",
+  "gap": true
+ },
+ "remparts/tour-denis": {
+  "verdict": "aucun",
+  "photos": 0,
+  "sure": 0,
+  "video": 0,
+  "cnt": {},
+  "total": 0,
+  "unc": 0,
+  "titre": "Tour Denis",
+  "gap": true
+ },
+ "remparts/enceinte-fanils": {
+  "verdict": "partiel",
+  "photos": 5,
+  "sure": 5,
+  "video": 0,
+  "cnt": {
+   "commons": 5
+  },
+  "total": 5,
+  "unc": 0,
+  "titre": "Enceinte et porte des Fanils",
+  "gap": false
+ },
+ "village/grande-rue": {
+  "verdict": "bon",
+  "photos": 180,
+  "sure": 180,
+  "video": 41,
+  "cnt": {
+   "commons": 134,
+   "panoramax": 46,
+   "video-youtube": 41
+  },
+  "total": 221,
+  "unc": 0,
+  "titre": "Grande Rue",
+  "gap": false
+ },
+ "village/ruelles-escaliers": {
+  "verdict": "partiel",
+  "photos": 5,
+  "sure": 5,
+  "video": 74,
+  "cnt": {
+   "commons": 4,
+   "commons-video": 12,
+   "panoramax": 1,
+   "video-youtube": 62
+  },
+  "total": 79,
+  "unc": 23,
+  "titre": "Ruelles, venelles et escaliers",
+  "gap": true
+ },
+ "village/saint-pierre-cimetiere": {
+  "verdict": "bon",
+  "photos": 86,
+  "sure": 86,
+  "video": 11,
+  "cnt": {
+   "commons": 86,
+   "video-youtube": 11
+  },
+  "total": 97,
+  "unc": 11,
+  "titre": "Église Saint-Pierre, cimetière, parvis",
+  "gap": false
+ },
+ "village/maisons-remarquables": {
+  "verdict": "bon",
+  "photos": 43,
+  "sure": 43,
+  "video": 0,
+  "cnt": {
+   "commons": 43
+  },
+  "total": 43,
+  "unc": 0,
+  "titre": "Maisons remarquables",
+  "gap": false
+ },
+ "village/toits-du-bourg": {
+  "verdict": "bon",
+  "photos": 12,
+  "sure": 12,
+  "video": 30,
+  "cnt": {
+   "commons": 2,
+   "commons-video": 3,
+   "panoramax": 10,
+   "video-youtube": 27
+  },
+  "total": 42,
+  "unc": 0,
+  "titre": "Toits, cheminées et silhouette du bourg",
+  "gap": false
+ },
+ "village/jardins": {
+  "verdict": "bon",
+  "photos": 41,
+  "sure": 41,
+  "video": 2,
+  "cnt": {
+   "commons": 41,
+   "commons-video": 2
+  },
+  "total": 43,
+  "unc": 0,
+  "titre": "Jardins du bourg et de l'abbaye",
+  "gap": false
+ },
+ "village/chapelle-saint-aubert": {
+  "verdict": "bon",
+  "photos": 25,
+  "sure": 25,
+  "video": 0,
+  "cnt": {
+   "commons": 25
+  },
+  "total": 25,
+  "unc": 0,
+  "titre": "Chapelle et fontaine Saint-Aubert",
+  "gap": false
+ },
+ "site/greve-chaussee-passerelle": {
+  "verdict": "bon",
+  "photos": 65,
+  "sure": 65,
+  "video": 27,
+  "cnt": {
+   "commons": 65,
+   "commons-video": 4,
+   "video-youtube": 23
+  },
+  "total": 92,
+  "unc": 0,
+  "titre": "Grève, chaussée, passerelle, barrage",
+  "gap": false
+ },
+ "site/vues-lointaines-baie": {
+  "verdict": "bon",
+  "photos": 193,
+  "sure": 193,
+  "video": 4,
+  "cnt": {
+   "commons": 183,
+   "commons-video": 4,
+   "panoramax": 10
+  },
+  "total": 197,
+  "unc": 0,
+  "titre": "Vues lointaines depuis la baie et la côte",
+  "gap": false
+ },
+ "site/vues-aeriennes": {
+  "verdict": "partiel",
+  "photos": 11,
+  "sure": 11,
+  "video": 32,
+  "cnt": {
+   "commons": 11,
+   "commons-video": 7,
+   "video-youtube": 25
+  },
+  "total": 43,
+  "unc": 0,
+  "titre": "Vues aériennes et de drone",
+  "gap": false
+ },
+ "site/nuit": {
+  "verdict": "bon",
+  "photos": 57,
+  "sure": 57,
+  "video": 0,
+  "cnt": {
+   "commons": 57
+  },
+  "total": 57,
+  "unc": 0,
+  "titre": "Le Mont de nuit et illuminations",
+  "gap": false
+ },
+ "site/bois-nord-rochers": {
+  "verdict": "aucun",
+  "photos": 3,
+  "sure": 0,
+  "video": 9,
+  "cnt": {
+   "commons": 3,
+   "video-youtube": 9
+  },
+  "total": 12,
+  "unc": 12,
+  "titre": "Bois du nord, falaises et rochers",
+  "gap": true
+ },
+ "documents/plans-gravures": {
+  "verdict": "aucun",
+  "photos": 1,
+  "sure": 1,
+  "video": 0,
+  "cnt": {
+   "commons": 1
+  },
+  "total": 1,
+  "unc": 0,
   "titre": "Plans, gravures, documents",
-  "gap": false,
-  "commons": 1,
-  "panoramax": 0,
-  "video": 0,
-  "ok": 1,
-  "flag": 0,
-  "verdict": "n/a",
-  "note": "documents, pas des photos",
-  "lid": "",
-  "n": 1
+  "gap": false
  },
- {
-  "part": "documents/details-decor",
-  "titre": "Détails de décor hors zone",
-  "gap": false,
-  "commons": 1,
-  "panoramax": 0,
+ "documents/details-decor": {
+  "verdict": "aucun",
+  "photos": 1,
+  "sure": 1,
   "video": 0,
-  "ok": 1,
-  "flag": 0,
-  "verdict": "n/a",
-  "note": "documents, pas des photos",
-  "lid": "",
-  "n": 1
+  "cnt": {
+   "commons": 1
+  },
+  "total": 1,
+  "unc": 0,
+  "titre": "Détails de décor hors zone",
+  "gap": false
  }
-]
+}

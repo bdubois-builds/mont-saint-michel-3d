@@ -1,56 +1,59 @@
 # Remparts et chemin de ronde
 
-Chemin : "remparts/chemin-de-ronde"  ·  verdict de couverture : **bon**
+`remparts/chemin-de-ronde` — verdict de couverture : **BON**
 
 Courtines, chemin de ronde, escaliers de rempart, vues depuis les remparts.
 
-## Contenu
+## Contenu par source
 
-| source | fichiers | licence |
-|---|---|---|
-| Wikimedia Commons (photos) | 62 | CC (voir manifest.csv) |
-| Commons : images extraites de vidéos CC | 9 | CC BY 3.0 (vidéo source) |
-| Panoramax (rue, 14/07/2024, thosam/msm50170/amcrepin) | 19 | CC BY-SA 4.0 |
-| Images extraites de vidéos YouTube | 66 | © auteurs, **ne pas redistribuer** |
+| Source | Images | Remarque |
+|---|---:|---|
+| Wikimedia Commons (CC) | 62 | dossier commons/ |
+| Commons : images extraites de vidéos CC | 9 | dossier commons/ ; usage interne, non versionné |
+| Panoramax (CC BY-SA) | 19 | dossier panoramax/ ; URL dans le manifest |
+| Images de vidéos YouTube | 66 | dossier video/ ; **jamais versionnées**, URL + horodatage dans le manifest |
 
-Photos primaires sûres (CC, non marquées à confirmer) : **89**. À confirmer : 1.
+Photos exploitables (Commons + Panoramax, hors « à confirmer ») : **80** sur 81 ; incertaines : 1.
 
-Dossiers : "commons/", "panoramax/", "video/" (liens en dur vers la bibliothèque ; un fichier peut apparaître dans plusieurs parties). Toutes les métadonnées de chaque fichier sont dans "manifest.csv".
+## 5 meilleures références
 
-## Les 5 meilleures références
+1. `commons/remparts-tours_013.jpg` — tag primaire, tag du manifest, 24.1 Mpx, cap N, prise de vue depuis le S (GPS, 353 m)
+2. `commons/remparts-tours_027.jpg` — tag primaire, tag du manifest, 12.2 Mpx, cap SW, prise de vue depuis le S (GPS, 106 m)
+3. `commons/remparts-tours_066.jpg` — tag primaire, tag du manifest, 12.2 Mpx, cap N, prise de vue depuis le SO (GPS, 143 m)
+4. `commons/remparts-tours_016.jpg` — tag primaire, tag du manifest, 22.1 Mpx, prise de vue depuis le NE (GPS, 97 m)
+5. `commons/remparts-tours_017.jpg` — tag primaire, tag du manifest, 21.8 Mpx, prise de vue depuis le E (GPS, 141 m)
 
-| # | fichier | pourquoi |
-|---|---|---|
-| 1 | commons/remparts-tours_013.jpg | Commons CC0, 24.1 Mpx, étiquette source, cap N (cap EXIF/Commons) |
-| 2 | commons/remparts-tours_027.jpg | Commons CC BY-SA 4.0, 12.2 Mpx, étiquette source, cap SW (cap EXIF/Commons) |
-| 3 | commons/remparts-tours_066.jpg | Commons CC BY-SA 4.0, 12.2 Mpx, étiquette source, cap N (cap EXIF/Commons) |
-| 4 | commons/remparts-tours_011.jpg | Commons CC BY 2.0, 36.2 Mpx, étiquette source |
-| 5 | commons/remparts-tours_015.jpg | Commons CC BY-SA 4.0, 20.2 Mpx, étiquette source |
+_Sélection automatique (rôle, confiance du classement, résolution, cap/GPS, netteté) puis vérifiée sur la planche ; à revalider à l'œil avant de s'y fier._
 
-## Directions de vue
+## Directions couvertes / manquantes
 
-Secteur de prise de vue (position du photographe vue du Mont, CC seulement) : N 0, NE 3, E 1, SE 4, S 5, SO 3, O 2, NO 0. 
-Secteurs sans photo : N, NO. Cap connu : 3 photos sur 90.
+Secteur de la caméra par rapport au Mont (GPS Commons/Panoramax, caméra à plus de 60 m du centre ; indicatif, GPS à ±10–50 m) : NE:3, E:1, SE:4, S:5, SO:3, O:2
 
-Étiquettes de lieu les plus fréquentes : Remparts / chemin de ronde (60), chemin des remparts / escaliers / murs de soutenement (24), remparts (19), chemin de ronde, tours, toits (11), escaliers et remparts (10), sentier exterieur / remparts nord ? / base (10).
+Caps EXIF connus : N:2, SW:1
 
-## Problèmes connus du modèle
+Images vidéo (66) : orientation inconnue, déduite à l'œil ; voir la colonne flag du manifest.
+
+**Secteurs sans photo GPS : N, NO**
+
+## Problèmes connus du modèle pour cette partie
 
 Garde-corps de la tour du Nord, parement de la Barbacane refaits (branche rue-fidelite-photos).
 
-Références déjà dans le dépôt :
-- branche rue-fidelite-photos : "Traverse/Construction/Rue/zones/remparts/RAPPORT.md" et "Traverse/Controle/Rue/remparts-photo-avant-apres.jpg"
+## Comparaisons déjà dans le dépôt
 
-## À confirmer (1)
+- branche `rue-fidelite-photos` : `Traverse/Controle/Rue/remparts-photo-avant-apres.jpg`
+- branche `rue-fidelite-photos` : `Traverse/Construction/Rue/zones/remparts/RAPPORT.md`
 
-| fichier | note |
-|---|---|
-| abbaye-exterieur-divers_054.jpg | tour ronde ; nom de la tour a identifier |
+## LiDAR / relevé
 
-## Planches-contact
+Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'ensemble : `site/vues-aeriennes/lidar/lidar_overview_topdown.png`.
 
-![CC](contact_sheet_cc.jpg)
+## Images à confirmer (1)
 
-Photos CC (48 premières sur 90, par score). Numéros = ordre de la planche.
+- `commons/abbaye-exterieur-divers_054.jpg` : tour ronde ; nom de la tour a identifier
 
-Planche vidéo locale (non versionnée) : "contact_sheet_video.jpg".
+## Fichiers
+
+- `contact_sheet.jpg` : 36 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.
+- `manifest_partie.csv` : une ligne par image (licence, URL, horodatage).
+- Les fichiers de commons/, panoramax/, video/ sont des liens physiques vers les originaux (pas de copie).
