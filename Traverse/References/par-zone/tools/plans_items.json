@@ -3479,5 +3479,765 @@
   "sub": "Plans of Mont Saint-Michel Abbey, Plans of Mont Saint-Michel Abbey",
   "note": "dessin lavis ; face nord",
   "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wcn_000_tour-de-la-libert-le-mont-saint-michel-man",
+  "ref": "Commons : Tour de la Liberté (Le Mont-Saint-Michel",
+  "source": "commons-nouveaux",
+  "kind": "photo",
+  "title": "Tour de la Liberté (Le Mont-Saint-Michel, Manche, France).jpg",
+  "author": "Edouard Hue (EdouardHue)",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Tour_de_la_Liberté_(Le_Mont-Saint-Michel,_Manche,_France).jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Tour_de_la_Libert%C3%A9_%28Le_Mont-Saint-Michel%2C_Manche%2C_France%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "2011-09-10",
+  "file": "commons-new/wcn_000_tour-de-la-libert-le-mont-saint-michel-man.jpg",
+  "parts": [
+   [
+    "remparts/tour-de-la-liberte",
+    "primaire"
+   ]
+  ],
+  "width": 1067,
+  "height": 1600,
+  "sub": "Tour de la Liberté (Mont Saint-Michel), Ramparts of Mont Saint-Michel",
+  "note": "",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wcn_001_courtines-et-tours-de-l-enceinte-jpg",
+  "ref": "Commons : Courtines et tours de l'enceinte.jpg",
+  "source": "commons-nouveaux",
+  "kind": "photo",
+  "title": "Courtines et tours de l'enceinte.jpg",
+  "author": "A455bcd9",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Courtines_et_tours_de_l'enceinte.jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Courtines_et_tours_de_l%27enceinte.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "2006-11-01",
+  "file": "commons-new/wcn_001_courtines-et-tours-de-l-enceinte-jpg.jpg",
+  "parts": [
+   [
+    "remparts/tour-gabriel",
+    "primaire"
+   ]
+  ],
+  "width": 1280,
+  "height": 960,
+  "sub": "Tour Gabrielle (Mont Saint-Michel)",
+  "note": "",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wcn_003_le-mont-saint-michel-en-1948-14-jpg",
+  "ref": "Commons : Le Mont Saint-Michel en 1948 (14).jpg",
+  "source": "commons-nouveaux",
+  "kind": "photo",
+  "title": "Le Mont Saint-Michel en 1948 (14).jpg",
+  "author": "Jean Bazard",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Le_Mont_Saint-Michel_en_1948_(14).jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Le_Mont_Saint-Michel_en_1948_%2814%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "1948-06",
+  "file": "commons-new/wcn_003_le-mont-saint-michel-en-1948-14-jpg.jpg",
+  "parts": [
+   [
+    "remparts/tour-du-nord",
+    "primaire"
+   ]
+  ],
+  "width": 1280,
+  "height": 845,
+  "sub": "Tour du Nord (Mont Saint-Michel)",
+  "note": "photo de 1948",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wcn_004_le-mont-saint-michel-en-1971-6-jpg",
+  "ref": "Commons : Le Mont Saint-Michel en 1971 (6).jpg",
+  "source": "commons-nouveaux",
+  "kind": "photo",
+  "title": "Le Mont Saint-Michel en 1971 (6).jpg",
+  "author": "Jean Bazard",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Le_Mont_Saint-Michel_en_1971_(6).jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Le_Mont_Saint-Michel_en_1971_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "1971-08-03",
+  "file": "commons-new/wcn_004_le-mont-saint-michel-en-1971-6-jpg.jpg",
+  "parts": [
+   [
+    "remparts/tour-du-nord",
+    "primaire"
+   ]
+  ],
+  "width": 1280,
+  "height": 856,
+  "sub": "Tour du Nord (Mont Saint-Michel)",
+  "note": "photo de 1971",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wcn_005_mont-saint-michel-panoramio-marek7400-2",
+  "ref": "Commons : Mont-Saint-Michel - panoramio - marek740",
+  "source": "commons-nouveaux",
+  "kind": "photo",
+  "title": "Mont-Saint-Michel - panoramio - marek7400 (2).jpg",
+  "author": "marek7400",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Mont-Saint-Michel_-_panoramio_-_marek7400_(2).jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Mont-Saint-Michel_-_panoramio_-_marek7400_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "Taken on 9",
+  "file": "commons-new/wcn_005_mont-saint-michel-panoramio-marek7400-2.jpg",
+  "parts": [
+   [
+    "remparts/tour-gabriel",
+    "primaire"
+   ]
+  ],
+  "width": 1024,
+  "height": 768,
+  "sub": "Tour Gabrielle (Mont Saint-Michel)",
+  "note": "",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wcn_006_mont-st-michel-ramparts-1-jpg",
+  "ref": "Commons : Mont St Michel – ramparts (1).jpg",
+  "source": "commons-nouveaux",
+  "kind": "photo",
+  "title": "Mont St Michel – ramparts (1).jpg",
+  "author": "Lynx1211",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Mont_St_Michel_–_ramparts_(1).jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Mont_St_Michel_%E2%80%93_ramparts_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "2024-08-11",
+  "file": "commons-new/wcn_006_mont-st-michel-ramparts-1-jpg.jpg",
+  "parts": [
+   [
+    "remparts/tour-du-nord",
+    "primaire"
+   ],
+   [
+    "remparts/chemin-de-ronde",
+    "secondaire"
+   ]
+  ],
+  "width": 1280,
+  "height": 853,
+  "sub": "Tour du Nord (Mont Saint-Michel), Ramparts of Mont Saint-Michel",
+  "note": "",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wcn_007_turm-basse-02-jpg",
+  "ref": "Commons : Turm Basse 02.jpg",
+  "source": "commons-nouveaux",
+  "kind": "photo",
+  "title": "Turm Basse 02.jpg",
+  "author": "Olaf Meister",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Turm_Basse_02.jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Turm_Basse_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "2022-07-28",
+  "file": "commons-new/wcn_007_turm-basse-02-jpg.jpg",
+  "parts": [
+   [
+    "remparts/tour-basse",
+    "primaire"
+   ]
+  ],
+  "width": 1078,
+  "height": 782,
+  "sub": "Tour Basse (Mont Saint-Michel)",
+  "note": "",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wcn_008_turm-denis-in-mont-saint-michel-jpg",
+  "ref": "Commons : Turm Denis in Mont-Saint-Michel.jpg",
+  "source": "commons-nouveaux",
+  "kind": "photo",
+  "title": "Turm Denis in Mont-Saint-Michel.jpg",
+  "author": "Olaf Meister",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Turm_Denis_in_Mont-Saint-Michel.jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Turm_Denis_in_Mont-Saint-Michel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "2022-07-28",
+  "file": "commons-new/wcn_008_turm-denis-in-mont-saint-michel-jpg.jpg",
+  "parts": [
+   [
+    "remparts/tour-denis",
+    "primaire"
+   ]
+  ],
+  "width": 844,
+  "height": 669,
+  "sub": "Tour Denis (Mont Saint-Michel)",
+  "note": "photo du site actuel : à confirmer",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wcn_009_jpg",
+  "ref": "Commons : Мон-сен-Мишель.Башня Габриель.jpg",
+  "source": "commons-nouveaux",
+  "kind": "photo",
+  "title": "Мон-сен-Мишель.Башня Габриель.jpg",
+  "author": "Витольд Муратов",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Мон-сен-Мишель.Башня_Габриель.jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/%D0%9C%D0%BE%D0%BD-%D1%81%D0%B5%D0%BD-%D0%9C%D0%B8%D1%88%D0%B5%D0%BB%D1%8C.%D0%91%D0%B0%D1%88%D0%BD%D1%8F_%D0%93%D0%B0%D0%B1%D1%80%D0%B8%D0%B5%D0%BB%D1%8C.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "11.04.09",
+  "file": "commons-new/wcn_009_jpg.jpg",
+  "parts": [
+   [
+    "remparts/tour-gabriel",
+    "primaire"
+   ]
+  ],
+  "width": 1280,
+  "height": 960,
+  "sub": "Tour Gabrielle (Mont Saint-Michel), Enceinte des Fanils (Mont-Saint-Michel)",
+  "note": "",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wcn_029_tour-denis-lune-et-tour-boucle-mont-st-miche",
+  "ref": "Commons : Tour denis Lune et tour Boucle, Mont St ",
+  "source": "commons-nouveaux",
+  "kind": "photo",
+  "title": "Tour denis Lune et tour Boucle, Mont St Michel onz, RP-F-F09412.jpg",
+  "author": "Rijksmuseum",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Tour_denis_Lune_et_tour_Boucle,_Mont_St_Michel_onz,_RP-F-F09412.jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Tour_denis_Lune_et_tour_Boucle%2C_Mont_St_Michel_onz%2C_RP-F-F09412.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "between 18",
+  "file": "commons-new/wcn_029_tour-denis-lune-et-tour-boucle-mont-st-miche.jpg",
+  "parts": [
+   [
+    "remparts/tour-denis",
+    "primaire"
+   ],
+   [
+    "remparts/tour-boucle",
+    "secondaire"
+   ]
+  ],
+  "width": 1280,
+  "height": 685,
+  "sub": "Tour Boucle",
+  "note": "stéréoscopie ancienne (Rijksmuseum) : à examiner, Tour Denis visible ?",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wcn_099_entr-e-le-mont-saint-michel-jpg",
+  "ref": "Commons : Entrée (Le Mont-Saint-Michel).jpg",
+  "source": "commons-nouveaux",
+  "kind": "photo",
+  "title": "Entrée (Le Mont-Saint-Michel).jpg",
+  "author": "Gzen92",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Entrée_(Le_Mont-Saint-Michel).jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Entr%C3%A9e_%28Le_Mont-Saint-Michel%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "2013-07-13",
+  "file": "commons-new/wcn_099_entr-e-le-mont-saint-michel-jpg.jpg",
+  "parts": [
+   [
+    "portes-chatelet-grand-degre/porte-du-roy",
+    "primaire"
+   ]
+  ],
+  "width": 1280,
+  "height": 960,
+  "sub": "Porte du Roy (Mont Saint-Michel)",
+  "note": "",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wcn_100_king-s-gate-and-court-boulevard-mont-st-mic",
+  "ref": "Commons : King's gate and court boulevard - Mont S",
+  "source": "commons-nouveaux",
+  "kind": "photo",
+  "title": "King's gate and court boulevard - Mont St Michel (32543022070).jpg",
+  "author": "Jorge Láscar from Melbourne, Australia",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:King's_gate_and_court_boulevard_-_Mont_St_Michel_(32543022070).jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/King%27s_gate_and_court_boulevard_-_Mont_St_Michel_%2832543022070%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "12 Decembe",
+  "file": "commons-new/wcn_100_king-s-gate-and-court-boulevard-mont-st-mic.jpg",
+  "parts": [
+   [
+    "portes-chatelet-grand-degre/porte-du-roy",
+    "primaire"
+   ]
+  ],
+  "width": 1280,
+  "height": 854,
+  "sub": "Porte du Roy (Mont Saint-Michel)",
+  "note": "",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wcn_101_k-nigstor-und-saint-mont-michel-jpg",
+  "ref": "Commons : Königstor und Saint Mont Michel.jpg",
+  "source": "commons-nouveaux",
+  "kind": "photo",
+  "title": "Königstor und Saint Mont Michel.jpg",
+  "author": "Olaf Meister",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Königstor_und_Saint_Mont_Michel.jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/45/K%C3%B6nigstor_und_Saint_Mont_Michel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "2022-07-28",
+  "file": "commons-new/wcn_101_k-nigstor-und-saint-mont-michel-jpg.jpg",
+  "parts": [
+   [
+    "portes-chatelet-grand-degre/porte-du-roy",
+    "primaire"
+   ]
+  ],
+  "width": 1280,
+  "height": 986,
+  "sub": "Porte du Roy (Mont Saint-Michel)",
+  "note": "",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wcn_102_mont-st-michel-entr-e-panoramio-jpg",
+  "ref": "Commons : Mont st michel, entrée - panoramio.jpg",
+  "source": "commons-nouveaux",
+  "kind": "photo",
+  "title": "Mont st michel, entrée - panoramio.jpg",
+  "author": "chisloup",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Mont_st_michel,_entrée_-_panoramio.jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Mont_st_michel%2C_entr%C3%A9e_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "Taken on 6",
+  "file": "commons-new/wcn_102_mont-st-michel-entr-e-panoramio-jpg.jpg",
+  "parts": [
+   [
+    "portes-chatelet-grand-degre/porte-du-roy",
+    "primaire"
+   ]
+  ],
+  "width": 1200,
+  "height": 1600,
+  "sub": "Porte du Roy (Mont Saint-Michel)",
+  "note": "",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wcn_112_chauguette-du-nord-le-mont-saint-michel-ma",
+  "ref": "Commons : Échauguette du Nord (Le Mont-Saint-Miche",
+  "source": "commons-nouveaux",
+  "kind": "photo",
+  "title": "Échauguette du Nord (Le Mont-Saint-Michel, Manche, France).jpg",
+  "author": "Edouard Hue (EdouardHue)",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Échauguette_du_Nord_(Le_Mont-Saint-Michel,_Manche,_France).jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/81/%C3%89chauguette_du_Nord_%28Le_Mont-Saint-Michel%2C_Manche%2C_France%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "2011-09-10",
+  "file": "commons-new/wcn_112_chauguette-du-nord-le-mont-saint-michel-ma.jpg",
+  "parts": [
+   [
+    "remparts/tour-du-nord",
+    "primaire"
+   ],
+   [
+    "remparts/chemin-de-ronde",
+    "secondaire"
+   ]
+  ],
+  "width": 1067,
+  "height": 1600,
+  "sub": "Ramparts of Mont Saint-Michel",
+  "note": "échauguette du Nord",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wcn_117_mont-saint-michel-abbaye-merveille-fa-ade",
+  "ref": "Commons : Mont Saint-Michel - Abbaye - Merveille F",
+  "source": "commons-nouveaux",
+  "kind": "photo",
+  "title": "Mont Saint-Michel - Abbaye - Merveille Façade (01).jpg",
+  "author": "AlSepPhoenix",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Mont_Saint-Michel_-_Abbaye_-_Merveille_Façade_(01).jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Mont_Saint-Michel_-_Abbaye_-_Merveille_Fa%C3%A7ade_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "2026-10-28",
+  "file": "commons-new/wcn_117_mont-saint-michel-abbaye-merveille-fa-ade.jpg",
+  "parts": [
+   [
+    "abbaye/exterieur/merveille-faces",
+    "primaire"
+   ],
+   [
+    "abbaye/exterieur/pignon-nord",
+    "secondaire"
+   ]
+  ],
+  "width": 1064,
+  "height": 1600,
+  "sub": "Merveille (Abbey of Mont Saint-Michel)",
+  "note": "face de la Merveille : orientation (nord ?) à confirmer",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wcn_118_mont-saint-michel-abbaye-merveille-fa-ade",
+  "ref": "Commons : Mont Saint-Michel - Abbaye - Merveille F",
+  "source": "commons-nouveaux",
+  "kind": "photo",
+  "title": "Mont Saint-Michel - Abbaye - Merveille Façade (02).jpg",
+  "author": "AlSepPhoenix",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Mont_Saint-Michel_-_Abbaye_-_Merveille_Façade_(02).jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Mont_Saint-Michel_-_Abbaye_-_Merveille_Fa%C3%A7ade_%2802%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "2026-10-28",
+  "file": "commons-new/wcn_118_mont-saint-michel-abbaye-merveille-fa-ade.jpg",
+  "parts": [
+   [
+    "abbaye/exterieur/merveille-faces",
+    "primaire"
+   ],
+   [
+    "abbaye/exterieur/pignon-nord",
+    "secondaire"
+   ]
+  ],
+  "width": 1064,
+  "height": 1600,
+  "sub": "Merveille (Abbey of Mont Saint-Michel)",
+  "note": "face de la Merveille : orientation (nord ?) à confirmer",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wcn_119_mont-saint-michel-abbaye-merveille-fa-ade",
+  "ref": "Commons : Mont Saint-Michel - Abbaye - Merveille F",
+  "source": "commons-nouveaux",
+  "kind": "photo",
+  "title": "Mont Saint-Michel - Abbaye - Merveille Façade (03).jpg",
+  "author": "AlSepPhoenix",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Mont_Saint-Michel_-_Abbaye_-_Merveille_Façade_(03).jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Mont_Saint-Michel_-_Abbaye_-_Merveille_Fa%C3%A7ade_%2803%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "2026-10-28",
+  "file": "commons-new/wcn_119_mont-saint-michel-abbaye-merveille-fa-ade.jpg",
+  "parts": [
+   [
+    "abbaye/exterieur/merveille-faces",
+    "primaire"
+   ],
+   [
+    "abbaye/exterieur/pignon-nord",
+    "secondaire"
+   ]
+  ],
+  "width": 1280,
+  "height": 851,
+  "sub": "Merveille (Abbey of Mont Saint-Michel)",
+  "note": "face de la Merveille : orientation (nord ?) à confirmer",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wcn_120_mont-saint-michel-abbaye-merveille-fa-ade",
+  "ref": "Commons : Mont Saint-Michel - Abbaye - Merveille F",
+  "source": "commons-nouveaux",
+  "kind": "photo",
+  "title": "Mont Saint-Michel - Abbaye - Merveille Façade (04).jpg",
+  "author": "AlSepPhoenix",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Mont_Saint-Michel_-_Abbaye_-_Merveille_Façade_(04).jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Mont_Saint-Michel_-_Abbaye_-_Merveille_Fa%C3%A7ade_%2804%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "2026-10-28",
+  "file": "commons-new/wcn_120_mont-saint-michel-abbaye-merveille-fa-ade.jpg",
+  "parts": [
+   [
+    "abbaye/exterieur/merveille-faces",
+    "primaire"
+   ],
+   [
+    "abbaye/exterieur/pignon-nord",
+    "secondaire"
+   ]
+  ],
+  "width": 1280,
+  "height": 851,
+  "sub": "Merveille (Abbey of Mont Saint-Michel)",
+  "note": "face de la Merveille : orientation (nord ?) à confirmer",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wcn_121_mont-saint-michel-abbaye-merveille-fa-ade",
+  "ref": "Commons : Mont Saint-Michel - Abbaye - Merveille F",
+  "source": "commons-nouveaux",
+  "kind": "photo",
+  "title": "Mont Saint-Michel - Abbaye - Merveille Façade (05).jpg",
+  "author": "AlSepPhoenix",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Mont_Saint-Michel_-_Abbaye_-_Merveille_Façade_(05).jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Mont_Saint-Michel_-_Abbaye_-_Merveille_Fa%C3%A7ade_%2805%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "2026-10-28",
+  "file": "commons-new/wcn_121_mont-saint-michel-abbaye-merveille-fa-ade.jpg",
+  "parts": [
+   [
+    "abbaye/exterieur/merveille-faces",
+    "primaire"
+   ],
+   [
+    "abbaye/exterieur/pignon-nord",
+    "secondaire"
+   ]
+  ],
+  "width": 1280,
+  "height": 851,
+  "sub": "Merveille (Abbey of Mont Saint-Michel)",
+  "note": "face de la Merveille : orientation (nord ?) à confirmer",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wcn_122_mont-saint-michel-abbaye-merveille-fa-ade",
+  "ref": "Commons : Mont Saint-Michel - Abbaye - Merveille F",
+  "source": "commons-nouveaux",
+  "kind": "photo",
+  "title": "Mont Saint-Michel - Abbaye - Merveille Façade (06).jpg",
+  "author": "AlSepPhoenix",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Mont_Saint-Michel_-_Abbaye_-_Merveille_Façade_(06).jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Mont_Saint-Michel_-_Abbaye_-_Merveille_Fa%C3%A7ade_%2806%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "2026-10-28",
+  "file": "commons-new/wcn_122_mont-saint-michel-abbaye-merveille-fa-ade.jpg",
+  "parts": [
+   [
+    "abbaye/exterieur/merveille-faces",
+    "primaire"
+   ],
+   [
+    "abbaye/exterieur/pignon-nord",
+    "secondaire"
+   ]
+  ],
+  "width": 1280,
+  "height": 851,
+  "sub": "Merveille (Abbey of Mont Saint-Michel)",
+  "note": "face de la Merveille : orientation (nord ?) à confirmer",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wcn_123_mont-saint-michel-abbaye-merveille-fa-ade",
+  "ref": "Commons : Mont Saint-Michel - Abbaye - Merveille F",
+  "source": "commons-nouveaux",
+  "kind": "photo",
+  "title": "Mont Saint-Michel - Abbaye - Merveille Façade (07).jpg",
+  "author": "AlSepPhoenix",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Mont_Saint-Michel_-_Abbaye_-_Merveille_Façade_(07).jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Mont_Saint-Michel_-_Abbaye_-_Merveille_Fa%C3%A7ade_%2807%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "2026-10-28",
+  "file": "commons-new/wcn_123_mont-saint-michel-abbaye-merveille-fa-ade.jpg",
+  "parts": [
+   [
+    "abbaye/exterieur/merveille-faces",
+    "primaire"
+   ],
+   [
+    "abbaye/exterieur/pignon-nord",
+    "secondaire"
+   ]
+  ],
+  "width": 1280,
+  "height": 851,
+  "sub": "Merveille (Abbey of Mont Saint-Michel)",
+  "note": "face de la Merveille : orientation (nord ?) à confirmer",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wcn_124_mont-saint-michel-abbaye-merveille-fa-ade",
+  "ref": "Commons : Mont Saint-Michel - Abbaye - Merveille F",
+  "source": "commons-nouveaux",
+  "kind": "photo",
+  "title": "Mont Saint-Michel - Abbaye - Merveille Façade (08).jpg",
+  "author": "AlSepPhoenix",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Mont_Saint-Michel_-_Abbaye_-_Merveille_Façade_(08).jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Mont_Saint-Michel_-_Abbaye_-_Merveille_Fa%C3%A7ade_%2808%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "2026-10-28",
+  "file": "commons-new/wcn_124_mont-saint-michel-abbaye-merveille-fa-ade.jpg",
+  "parts": [
+   [
+    "abbaye/exterieur/merveille-faces",
+    "primaire"
+   ],
+   [
+    "abbaye/exterieur/pignon-nord",
+    "secondaire"
+   ]
+  ],
+  "width": 1064,
+  "height": 1600,
+  "sub": "Merveille (Abbey of Mont Saint-Michel)",
+  "note": "face de la Merveille : orientation (nord ?) à confirmer",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wcn_125_mont-saint-michel-abbaye-merveille-fa-ade",
+  "ref": "Commons : Mont Saint-Michel - Abbaye - Merveille F",
+  "source": "commons-nouveaux",
+  "kind": "photo",
+  "title": "Mont Saint-Michel - Abbaye - Merveille Façade (09).jpg",
+  "author": "AlSepPhoenix",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Mont_Saint-Michel_-_Abbaye_-_Merveille_Façade_(09).jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Mont_Saint-Michel_-_Abbaye_-_Merveille_Fa%C3%A7ade_%2809%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "2026-10-28",
+  "file": "commons-new/wcn_125_mont-saint-michel-abbaye-merveille-fa-ade.jpg",
+  "parts": [
+   [
+    "abbaye/exterieur/merveille-faces",
+    "primaire"
+   ],
+   [
+    "abbaye/exterieur/pignon-nord",
+    "secondaire"
+   ]
+  ],
+  "width": 1280,
+  "height": 851,
+  "sub": "Merveille (Abbey of Mont Saint-Michel)",
+  "note": "face de la Merveille : orientation (nord ?) à confirmer",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wcn_126_mont-saint-michel-abbaye-merveille-fa-ade",
+  "ref": "Commons : Mont Saint-Michel - Abbaye - Merveille F",
+  "source": "commons-nouveaux",
+  "kind": "photo",
+  "title": "Mont Saint-Michel - Abbaye - Merveille Façade (10).jpg",
+  "author": "AlSepPhoenix",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Mont_Saint-Michel_-_Abbaye_-_Merveille_Façade_(10).jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Mont_Saint-Michel_-_Abbaye_-_Merveille_Fa%C3%A7ade_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "2026-10-28",
+  "file": "commons-new/wcn_126_mont-saint-michel-abbaye-merveille-fa-ade.jpg",
+  "parts": [
+   [
+    "abbaye/exterieur/merveille-faces",
+    "primaire"
+   ],
+   [
+    "abbaye/exterieur/pignon-nord",
+    "secondaire"
+   ]
+  ],
+  "width": 1064,
+  "height": 1600,
+  "sub": "Merveille (Abbey of Mont Saint-Michel)",
+  "note": "face de la Merveille : orientation (nord ?) à confirmer",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wcn_127_mont-saint-michel-abbaye-merveille-fa-ade",
+  "ref": "Commons : Mont Saint-Michel - Abbaye - Merveille F",
+  "source": "commons-nouveaux",
+  "kind": "photo",
+  "title": "Mont Saint-Michel - Abbaye - Merveille Façade (11).jpg",
+  "author": "AlSepPhoenix",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Mont_Saint-Michel_-_Abbaye_-_Merveille_Façade_(11).jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Mont_Saint-Michel_-_Abbaye_-_Merveille_Fa%C3%A7ade_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "2026-10-28",
+  "file": "commons-new/wcn_127_mont-saint-michel-abbaye-merveille-fa-ade.jpg",
+  "parts": [
+   [
+    "abbaye/exterieur/merveille-faces",
+    "primaire"
+   ],
+   [
+    "abbaye/exterieur/pignon-nord",
+    "secondaire"
+   ]
+  ],
+  "width": 1280,
+  "height": 851,
+  "sub": "Merveille (Abbey of Mont Saint-Michel)",
+  "note": "face de la Merveille : orientation (nord ?) à confirmer",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wcn_128_mont-saint-michel-abbaye-merveille-fa-ade",
+  "ref": "Commons : Mont Saint-Michel - Abbaye - Merveille F",
+  "source": "commons-nouveaux",
+  "kind": "photo",
+  "title": "Mont Saint-Michel - Abbaye - Merveille Façade (12).jpg",
+  "author": "AlSepPhoenix",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Mont_Saint-Michel_-_Abbaye_-_Merveille_Façade_(12).jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Mont_Saint-Michel_-_Abbaye_-_Merveille_Fa%C3%A7ade_%2812%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "2026-10-28",
+  "file": "commons-new/wcn_128_mont-saint-michel-abbaye-merveille-fa-ade.jpg",
+  "parts": [
+   [
+    "abbaye/exterieur/merveille-faces",
+    "primaire"
+   ],
+   [
+    "abbaye/exterieur/pignon-nord",
+    "secondaire"
+   ]
+  ],
+  "width": 1280,
+  "height": 851,
+  "sub": "Merveille (Abbey of Mont Saint-Michel)",
+  "note": "face de la Merveille : orientation (nord ?) à confirmer",
+  "confidence": "catégorie Commons + examen visuel"
+ },
+ {
+  "id": "wcn_129_panoramio-45-jpg",
+  "ref": "Commons : Ле Мон-Сен-Мишель - panoramio (45).jpg",
+  "source": "commons-nouveaux",
+  "kind": "photo",
+  "title": "Ле Мон-Сен-Мишель - panoramio (45).jpg",
+  "author": "Tanya Dedyukhina",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Ле_Мон-Сен-Мишель_-_panoramio_(45).jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/%D0%9B%D0%B5_%D0%9C%D0%BE%D0%BD-%D0%A1%D0%B5%D0%BD-%D0%9C%D0%B8%D1%88%D0%B5%D0%BB%D1%8C_-_panoramio_%2845%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "date": "Taken on 2",
+  "file": "commons-new/wcn_129_panoramio-45-jpg.jpg",
+  "parts": [
+   [
+    "portes-chatelet-grand-degre/porte-du-roy",
+    "primaire"
+   ]
+  ],
+  "width": 1200,
+  "height": 1600,
+  "sub": "Porte du Roy (Mont Saint-Michel)",
+  "note": "",
+  "confidence": "catégorie Commons + examen visuel"
  }
 ]

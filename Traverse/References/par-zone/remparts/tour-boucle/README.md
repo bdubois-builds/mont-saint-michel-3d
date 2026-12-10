@@ -44,11 +44,12 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 <!-- PLANS-BEGIN -->
 ## Plans, coupes, élévations et autres sources (sources complémentaires)
 
-3 document(s), dont 1 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
+4 document(s), dont 1 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
 
 | Réf. | Type | Rôle | Source | Titre | Fichier | Licence |
 |---|---|---|---|---|---|---|
 | Corroyer fig. 91 | coupe | primaire | corroyer-1877 | Corroyer 1877, fig. 91 : Remparts du XVe siècle, coupe des murailles, flanc nord de la Tour Boucle | plans/corroyer1877_fig91_remparts-du-xve-siecle-coupe-des-murailles-flanc.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Commons : Tour denis Lune et tour Boucle, Mont St  | photo | secondaire | commons-nouveaux | Tour denis Lune et tour Boucle, Mont St Michel onz, RP-F-F09412.jpg | plans/wcn_029_tour-denis-lune-et-tour-boucle-mont-st-miche.jpg | CC0 |
 | Corroyer fig. 90 | plan | secondaire | corroyer-1877 | Corroyer 1877, fig. 90 : Remparts du XVe siècle, plan des poternes de l'Est | plans/corroyer1877_fig90_remparts-du-xve-siecle-plan-des-poternes-de-l-es.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
 | Corroyer fig. 92 | élévation | secondaire | corroyer-1877 | Corroyer 1877, fig. 92 : Remparts du XVe siècle, face des poternes de l'Est | plans/corroyer1877_fig92_remparts-du-xve-siecle-face-des-poternes-de-l-es.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
 <!-- PLANS-END -->

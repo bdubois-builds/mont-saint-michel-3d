@@ -48,10 +48,13 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 <!-- PLANS-BEGIN -->
 ## Plans, coupes, élévations et autres sources (sources complémentaires)
 
-3 document(s), dont 3 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
+6 document(s), dont 6 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
 
 | Réf. | Type | Rôle | Source | Titre | Fichier | Licence |
 |---|---|---|---|---|---|---|
+| Commons : Courtines et tours de l'enceinte.jpg | photo | primaire | commons-nouveaux | Courtines et tours de l'enceinte.jpg | plans/wcn_001_courtines-et-tours-de-l-enceinte-jpg.jpg | CC BY-SA 3.0 |
+| Commons : Mont-Saint-Michel - panoramio - marek740 | photo | primaire | commons-nouveaux | Mont-Saint-Michel - panoramio - marek7400 (2).jpg | plans/wcn_005_mont-saint-michel-panoramio-marek7400-2.jpg | CC BY 3.0 |
+| Commons : Мон-сен-Мишель.Башня Габриель.jpg | photo | primaire | commons-nouveaux | Мон-сен-Мишель.Башня Габриель.jpg | plans/wcn_009_jpg.jpg | CC BY-SA 3.0 |
 | Corroyer fig. 100 | coupe | primaire | corroyer-1877 | Corroyer 1877, fig. 100 : Coupe de la Tour Gabriel (sur C-D, fig. 99) | plans/corroyer1877_fig100_coupe-de-la-tour-gabriel-sur-c-d-fig-99.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
 | Corroyer fig. 100 bis | élévation | primaire | corroyer-1877 | Corroyer 1877, fig. 100 bis : Tour ou Bastillon Gabriel (restauration) | plans/corroyer1877_fig100bis_tour-ou-bastillon-gabriel-restauration.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
 | Corroyer fig. 99 | plan | primaire | corroyer-1877 | Corroyer 1877, fig. 99 : Plan de la Tour Gabriel (remparts du XVIe siècle) | plans/corroyer1877_fig99_plan-de-la-tour-gabriel-remparts-du-xvie-siecle.jpg | Domaine public (publié en 1877, auteur mort en 1904) |

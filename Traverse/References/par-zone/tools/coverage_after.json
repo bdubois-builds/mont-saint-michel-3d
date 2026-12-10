@@ -1,0 +1,418 @@
+{
+ "avant": {
+  "bon": 30,
+  "partiel": 19,
+  "aucun": 8
+ },
+ "apres_photos": {
+  "bon": 31,
+  "partiel": 18,
+  "aucun": 8
+ },
+ "avec_documents": {
+  "bon": 34,
+  "partiel": 17,
+  "aucun": 6
+ },
+ "detail": {
+  "abbaye/exterieur/chevet-arcs-boutants": {
+   "avant": "bon",
+   "photos": "bon",
+   "docs": "bon",
+   "new_photos": 2,
+   "docs_primaires": 0
+  },
+  "abbaye/exterieur/fleche-tour-croisee": {
+   "avant": "bon",
+   "photos": "bon",
+   "docs": "bon",
+   "new_photos": 0,
+   "docs_primaires": 0
+  },
+  "abbaye/exterieur/tourelle-escalier": {
+   "avant": "partiel",
+   "photos": "partiel",
+   "docs": "partiel",
+   "new_photos": 0,
+   "docs_primaires": 0
+  },
+  "abbaye/exterieur/transept-sud": {
+   "avant": "aucun",
+   "photos": "aucun",
+   "docs": "aucun",
+   "new_photos": 0,
+   "docs_primaires": 0
+  },
+  "abbaye/exterieur/transept-nord": {
+   "avant": "partiel",
+   "photos": "partiel",
+   "docs": "partiel",
+   "new_photos": 0,
+   "docs_primaires": 0
+  },
+  "abbaye/exterieur/pignon-nord": {
+   "avant": "partiel",
+   "photos": "partiel",
+   "docs": "partiel",
+   "new_photos": 0,
+   "docs_primaires": 0
+  },
+  "abbaye/exterieur/nef-flancs": {
+   "avant": "partiel",
+   "photos": "partiel",
+   "docs": "partiel",
+   "new_photos": 2,
+   "docs_primaires": 0
+  },
+  "abbaye/exterieur/facade-ouest-terrasse": {
+   "avant": "bon",
+   "photos": "bon",
+   "docs": "bon",
+   "new_photos": 1,
+   "docs_primaires": 6
+  },
+  "abbaye/exterieur/merveille-faces": {
+   "avant": "bon",
+   "photos": "bon",
+   "docs": "bon",
+   "new_photos": 0,
+   "docs_primaires": 6
+  },
+  "abbaye/exterieur/toitures-vues-hautes": {
+   "avant": "aucun",
+   "photos": "aucun",
+   "docs": "aucun",
+   "new_photos": 0,
+   "docs_primaires": 0
+  },
+  "abbaye/exterieur/vues-generales-abbaye": {
+   "avant": "bon",
+   "photos": "bon",
+   "docs": "bon",
+   "new_photos": 0,
+   "docs_primaires": 10
+  },
+  "abbaye/interieur/eglise-nef": {
+   "avant": "bon",
+   "photos": "bon",
+   "docs": "bon",
+   "new_photos": 0,
+   "docs_primaires": 8
+  },
+  "abbaye/interieur/choeur-deambulatoire": {
+   "avant": "partiel",
+   "photos": "partiel",
+   "docs": "bon",
+   "new_photos": 0,
+   "docs_primaires": 4
+  },
+  "abbaye/interieur/transept-croisee": {
+   "avant": "aucun",
+   "photos": "aucun",
+   "docs": "aucun",
+   "new_photos": 0,
+   "docs_primaires": 0
+  },
+  "abbaye/interieur/eglise-mobilier-details": {
+   "avant": "partiel",
+   "photos": "partiel",
+   "docs": "partiel",
+   "new_photos": 0,
+   "docs_primaires": 0
+  },
+  "abbaye/interieur/cloitre": {
+   "avant": "bon",
+   "photos": "bon",
+   "docs": "bon",
+   "new_photos": 0,
+   "docs_primaires": 5
+  },
+  "abbaye/interieur/refectoire": {
+   "avant": "bon",
+   "photos": "bon",
+   "docs": "bon",
+   "new_photos": 0,
+   "docs_primaires": 3
+  },
+  "abbaye/interieur/salle-des-chevaliers": {
+   "avant": "bon",
+   "photos": "bon",
+   "docs": "bon",
+   "new_photos": 0,
+   "docs_primaires": 5
+  },
+  "abbaye/interieur/salle-des-hotes": {
+   "avant": "bon",
+   "photos": "bon",
+   "docs": "bon",
+   "new_photos": 0,
+   "docs_primaires": 1
+  },
+  "abbaye/interieur/crypte-gros-piliers": {
+   "avant": "bon",
+   "photos": "bon",
+   "docs": "bon",
+   "new_photos": 0,
+   "docs_primaires": 2
+  },
+  "abbaye/interieur/crypte-saint-martin": {
+   "avant": "bon",
+   "photos": "bon",
+   "docs": "bon",
+   "new_photos": 0,
+   "docs_primaires": 0
+  },
+  "abbaye/interieur/crypte-notre-dame-sous-terre": {
+   "avant": "partiel",
+   "photos": "partiel",
+   "docs": "partiel",
+   "new_photos": 0,
+   "docs_primaires": 1
+  },
+  "abbaye/interieur/promenoir-des-moines": {
+   "avant": "partiel",
+   "photos": "partiel",
+   "docs": "partiel",
+   "new_photos": 0,
+   "docs_primaires": 2
+  },
+  "abbaye/interieur/aumonerie-citerne": {
+   "avant": "partiel",
+   "photos": "partiel",
+   "docs": "partiel",
+   "new_photos": 0,
+   "docs_primaires": 0
+  },
+  "abbaye/interieur/grande-roue-poulain": {
+   "avant": "partiel",
+   "photos": "partiel",
+   "docs": "partiel",
+   "new_photos": 0,
+   "docs_primaires": 0
+  },
+  "abbaye/interieur/salles-diverses": {
+   "avant": "bon",
+   "photos": "bon",
+   "docs": "bon",
+   "new_photos": 0,
+   "docs_primaires": 2
+  },
+  "portes-chatelet-grand-degre/avancee-boulevard": {
+   "avant": "bon",
+   "photos": "bon",
+   "docs": "bon",
+   "new_photos": 0,
+   "docs_primaires": 1
+  },
+  "portes-chatelet-grand-degre/porte-du-roy": {
+   "avant": "bon",
+   "photos": "bon",
+   "docs": "bon",
+   "new_photos": 5,
+   "docs_primaires": 5
+  },
+  "portes-chatelet-grand-degre/chatelet": {
+   "avant": "bon",
+   "photos": "bon",
+   "docs": "bon",
+   "new_photos": 1,
+   "docs_primaires": 4
+  },
+  "portes-chatelet-grand-degre/grand-degre": {
+   "avant": "bon",
+   "photos": "bon",
+   "docs": "bon",
+   "new_photos": 0,
+   "docs_primaires": 4
+  },
+  "portes-chatelet-grand-degre/belle-chaise-salle-des-gardes": {
+   "avant": "partiel",
+   "photos": "partiel",
+   "docs": "bon",
+   "new_photos": 1,
+   "docs_primaires": 3
+  },
+  "remparts/chemin-de-ronde": {
+   "avant": "bon",
+   "photos": "bon",
+   "docs": "bon",
+   "new_photos": 2,
+   "docs_primaires": 0
+  },
+  "remparts/remparts-cote-mer": {
+   "avant": "aucun",
+   "photos": "aucun",
+   "docs": "partiel",
+   "new_photos": 0,
+   "docs_primaires": 5
+  },
+  "remparts/tour-du-roi": {
+   "avant": "bon",
+   "photos": "bon",
+   "docs": "bon",
+   "new_photos": 0,
+   "docs_primaires": 0
+  },
+  "remparts/tour-de-la-liberte": {
+   "avant": "partiel",
+   "photos": "partiel",
+   "docs": "partiel",
+   "new_photos": 1,
+   "docs_primaires": 0
+  },
+  "remparts/tour-basse": {
+   "avant": "partiel",
+   "photos": "partiel",
+   "docs": "partiel",
+   "new_photos": 1,
+   "docs_primaires": 0
+  },
+  "remparts/tour-boucle": {
+   "avant": "bon",
+   "photos": "bon",
+   "docs": "bon",
+   "new_photos": 0,
+   "docs_primaires": 1
+  },
+  "remparts/tour-gabriel": {
+   "avant": "bon",
+   "photos": "bon",
+   "docs": "bon",
+   "new_photos": 3,
+   "docs_primaires": 3
+  },
+  "remparts/tour-du-nord": {
+   "avant": "partiel",
+   "photos": "bon",
+   "docs": "bon",
+   "new_photos": 4,
+   "docs_primaires": 0
+  },
+  "remparts/tour-de-la-reine": {
+   "avant": "partiel",
+   "photos": "partiel",
+   "docs": "partiel",
+   "new_photos": 0,
+   "docs_primaires": 0
+  },
+  "remparts/tour-de-l-arcade": {
+   "avant": "partiel",
+   "photos": "partiel",
+   "docs": "partiel",
+   "new_photos": 0,
+   "docs_primaires": 0
+  },
+  "remparts/tour-denis": {
+   "avant": "aucun",
+   "photos": "aucun",
+   "docs": "aucun",
+   "new_photos": 0,
+   "docs_primaires": 0
+  },
+  "remparts/enceinte-fanils": {
+   "avant": "partiel",
+   "photos": "partiel",
+   "docs": "partiel",
+   "new_photos": 0,
+   "docs_primaires": 0
+  },
+  "village/grande-rue": {
+   "avant": "bon",
+   "photos": "bon",
+   "docs": "bon",
+   "new_photos": 0,
+   "docs_primaires": 0
+  },
+  "village/ruelles-escaliers": {
+   "avant": "partiel",
+   "photos": "partiel",
+   "docs": "partiel",
+   "new_photos": 0,
+   "docs_primaires": 2
+  },
+  "village/saint-pierre-cimetiere": {
+   "avant": "bon",
+   "photos": "bon",
+   "docs": "bon",
+   "new_photos": 0,
+   "docs_primaires": 0
+  },
+  "village/maisons-remarquables": {
+   "avant": "bon",
+   "photos": "bon",
+   "docs": "bon",
+   "new_photos": 0,
+   "docs_primaires": 0
+  },
+  "village/toits-du-bourg": {
+   "avant": "bon",
+   "photos": "bon",
+   "docs": "bon",
+   "new_photos": 0,
+   "docs_primaires": 1
+  },
+  "village/jardins": {
+   "avant": "bon",
+   "photos": "bon",
+   "docs": "bon",
+   "new_photos": 0,
+   "docs_primaires": 0
+  },
+  "village/chapelle-saint-aubert": {
+   "avant": "bon",
+   "photos": "bon",
+   "docs": "bon",
+   "new_photos": 0,
+   "docs_primaires": 1
+  },
+  "site/greve-chaussee-passerelle": {
+   "avant": "bon",
+   "photos": "bon",
+   "docs": "bon",
+   "new_photos": 0,
+   "docs_primaires": 0
+  },
+  "site/vues-lointaines-baie": {
+   "avant": "bon",
+   "photos": "bon",
+   "docs": "bon",
+   "new_photos": 0,
+   "docs_primaires": 1
+  },
+  "site/vues-aeriennes": {
+   "avant": "partiel",
+   "photos": "partiel",
+   "docs": "bon",
+   "new_photos": 0,
+   "docs_primaires": 18
+  },
+  "site/nuit": {
+   "avant": "bon",
+   "photos": "bon",
+   "docs": "bon",
+   "new_photos": 0,
+   "docs_primaires": 0
+  },
+  "site/bois-nord-rochers": {
+   "avant": "aucun",
+   "photos": "aucun",
+   "docs": "aucun",
+   "new_photos": 0,
+   "docs_primaires": 0
+  },
+  "documents/plans-gravures": {
+   "avant": "aucun",
+   "photos": "aucun",
+   "docs": "partiel",
+   "new_photos": 0,
+   "docs_primaires": 7
+  },
+  "documents/details-decor": {
+   "avant": "aucun",
+   "photos": "aucun",
+   "docs": "aucun",
+   "new_photos": 0,
+   "docs_primaires": 0
+  }
+ }
+}

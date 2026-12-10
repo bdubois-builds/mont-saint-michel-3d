@@ -34,10 +34,12 @@ Aucun problème signalé pour cette partie ; vérifier quand même à l'œil.
 <!-- PLANS-BEGIN -->
 ## Plans, coupes, élévations et autres sources (sources complémentaires)
 
-13 document(s), dont 0 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
+15 document(s), dont 2 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
 
 | Réf. | Type | Rôle | Source | Titre | Fichier | Licence |
 |---|---|---|---|---|---|---|
+| Commons : Turm Denis in Mont-Saint-Michel.jpg | photo | primaire | commons-nouveaux | Turm Denis in Mont-Saint-Michel.jpg | plans/wcn_008_turm-denis-in-mont-saint-michel-jpg.jpg | CC BY-SA 4.0 |
+| Commons : Tour denis Lune et tour Boucle, Mont St  | photo | primaire | commons-nouveaux | Tour denis Lune et tour Boucle, Mont St Michel onz, RP-F-F09412.jpg | plans/wcn_029_tour-denis-lune-et-tour-boucle-mont-st-miche.jpg | CC0 |
 | Commons : Plan-relief (musée des Plans-Reliefs), vue d'ensem | photo-maquette | secondaire | commons-plans | Plan-relief (musée des Plans-Reliefs), vue d'ensemble | plans/wc_000_plan-relief-musee-des-plans-reliefs-vue-d-en.jpg | CC BY-SA 3.0 |
 | Commons : Plan-relief (musée des Plans-Reliefs), vue d'ensem | photo-maquette | secondaire | commons-plans | Plan-relief (musée des Plans-Reliefs), vue d'ensemble | plans/wc_001_plan-relief-musee-des-plans-reliefs-vue-d-en.jpg | CC BY-SA 3.0 |
 | Commons : Plan-relief du Mont-Saint-Michel, vue d'ensemble | photo-maquette | secondaire | commons-plans | Plan-relief du Mont-Saint-Michel, vue d'ensemble | plans/wc_004_plan-relief-du-mont-saint-michel-vue-d-ensem.jpg | CC BY-SA 2.0 |

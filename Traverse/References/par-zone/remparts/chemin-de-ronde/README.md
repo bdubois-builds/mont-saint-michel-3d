@@ -55,10 +55,12 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 <!-- PLANS-BEGIN -->
 ## Plans, coupes, élévations et autres sources (sources complémentaires)
 
-4 document(s), dont 0 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
+6 document(s), dont 0 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
 
 | Réf. | Type | Rôle | Source | Titre | Fichier | Licence |
 |---|---|---|---|---|---|---|
+| Commons : Mont St Michel – ramparts (1).jpg | photo | secondaire | commons-nouveaux | Mont St Michel – ramparts (1).jpg | plans/wcn_006_mont-st-michel-ramparts-1-jpg.jpg | CC BY-SA 4.0 |
+| Commons : Échauguette du Nord (Le Mont-Saint-Miche | photo | secondaire | commons-nouveaux | Échauguette du Nord (Le Mont-Saint-Michel, Manche, France).jpg | plans/wcn_112_chauguette-du-nord-le-mont-saint-michel-ma.jpg | CC BY-SA 3.0 |
 | Commons : Plan général du Mont Saint-Michel, 1874 (Corroyer, | carte | secondaire | commons-plans | Plan général du Mont Saint-Michel, 1874 (Corroyer, Archives départementales de la Manche) | plans/wc_015_plan-general-du-mont-saint-michel-1874-corro.jpg | Public domain |
 | Corroyer fig. 14 | plan | secondaire | corroyer-1877 | Corroyer 1877, fig. 14 : Plan général (carte) du Mont Saint-Michel, coloré par époques | plans/corroyer1877_fig14_plan-general-carte-du-mont-saint-michel-colore-p.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
 | Corroyer fig. 87 | élévation | secondaire | corroyer-1877 | Corroyer 1877, fig. 87 : Vue générale de la face est (restauration) | plans/corroyer1877_fig87_vue-generale-de-la-face-est-restauration.jpg | Domaine public (publié en 1877, auteur mort en 1904) |

@@ -41,6 +41,19 @@ Garde-corps de la tour du Nord ajoutés.
 
 Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'ensemble : `site/vues-aeriennes/lidar/lidar_overview_topdown.png`.
 
+<!-- PLANS-BEGIN -->
+## Plans, coupes, élévations et autres sources (sources complémentaires)
+
+4 document(s), dont 4 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
+
+| Réf. | Type | Rôle | Source | Titre | Fichier | Licence |
+|---|---|---|---|---|---|---|
+| Commons : Le Mont Saint-Michel en 1948 (14).jpg | photo | primaire | commons-nouveaux | Le Mont Saint-Michel en 1948 (14).jpg | plans/wcn_003_le-mont-saint-michel-en-1948-14-jpg.jpg | CC BY-SA 3.0 |
+| Commons : Le Mont Saint-Michel en 1971 (6).jpg | photo | primaire | commons-nouveaux | Le Mont Saint-Michel en 1971 (6).jpg | plans/wcn_004_le-mont-saint-michel-en-1971-6-jpg.jpg | CC BY-SA 3.0 |
+| Commons : Mont St Michel – ramparts (1).jpg | photo | primaire | commons-nouveaux | Mont St Michel – ramparts (1).jpg | plans/wcn_006_mont-st-michel-ramparts-1-jpg.jpg | CC BY-SA 4.0 |
+| Commons : Échauguette du Nord (Le Mont-Saint-Miche | photo | primaire | commons-nouveaux | Échauguette du Nord (Le Mont-Saint-Michel, Manche, France).jpg | plans/wcn_112_chauguette-du-nord-le-mont-saint-michel-ma.jpg | CC BY-SA 3.0 |
+<!-- PLANS-END -->
+
 ## Fichiers
 
 - `contact_sheet.jpg` : 10 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.

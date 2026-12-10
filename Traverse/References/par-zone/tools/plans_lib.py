@@ -74,23 +74,29 @@ def apply():
         Sh.convert('RGB').save(R+'/'+part+'/plans/contact_sheet_plans.jpg',quality=75)
     idx=R+'/INDEX.md'; t=open(idx,encoding='utf-8').read()
     t=re.sub(r'<!-- PLANS-INDEX-BEGIN -->.*?<!-- PLANS-INDEX-END -->\n*','',t,flags=re.S)
-    prim={p:sum(1 for _,r in l if r=='primaire') for p,l in byp.items()}
-    tot={p:len(l) for p,l in byp.items()}
+    prim={p:sum(1 for it,r in l if r=='primaire' and it['kind']!='photo') for p,l in byp.items()}
+    tot={p:sum(1 for it,r in l if it['kind']!='photo') for p,l in byp.items()}
+    newph={p:sum(1 for it,r in l if it['kind']=='photo' and 'confirmer' not in it.get('note','') and 'examiner' not in it.get('note','') and 'identifier' not in it.get('note','')) for p,l in byp.items()}
+    def vph(n):
+        return 'bon' if n>=12 else ('partiel' if n>=2 else 'aucun')
+    def v1(p): return vph(S[p]['sure']+newph.get(p,0))
     def v2(p):
-        v=S[p]['verdict']; n=prim.get(p,0)
+        v=v1(p); n=prim.get(p,0)
         up={'aucun':'partiel','partiel':'bon','bon':'bon'}
         return up[v] if n>=3 else v
     nb0={v:sum(1 for s in S.values() if s['verdict']==v) for v in('bon','partiel','aucun')}
+    nbp={v:sum(1 for p in S if v1(p)==v) for v in('bon','partiel','aucun')}
     nb1={v:sum(1 for p in S if v2(p)==v) for v in('bon','partiel','aucun')}
-    L=['<!-- PLANS-INDEX-BEGIN -->','## Sources complémentaires : plans, coupes, élévations, cartes (9 déc. 2026)','',
-       'Ajouts hors photos : planches de Corroyer (1877, domaine public) et autres sources. Détail par partie dans %s<partie>/plans/%s et %s<partie>/README.md%s. Les documents sont dans %smanifest.csv%s (source différente de commons/panoramax/youtube ; colonne view_type = plan, coupe, élévation, vue, carte, orthophoto). Liste à demander : %sdocuments/A_DEMANDER.md%s. Chronométrage : %sdocuments/TIMING_sources.md%s.'%((BT,)*10),'',
-       '**Couverture.** Verdict photos (inchangé, les plans ne sont pas des photos) : bon %d, partiel %d, aucun %d. **Verdict avec documents** (règle : +1 niveau si la partie a au moins 3 documents en rôle primaire : plan, coupe, élévation, vue ou carte ; c est une aide à la modélisation, pas une couverture photographique) : bon %d, partiel %d, aucun %d.'%(nb0['bon'],nb0['partiel'],nb0['aucun'],nb1['bon'],nb1['partiel'],nb1['aucun']),'',
-       '| Partie | Verdict photos | Documents (primaires / total) | Verdict avec documents | Lacune |','|---|---|---:|---|---|']
+    L=['<!-- PLANS-INDEX-BEGIN -->','## Sources complémentaires : plans, coupes, élévations, cartes, photos (9 déc. 2026)','',
+       'Ajouts : planches de Corroyer (1877, domaine public), album Corroyer / Delmaet et Durandelle (1876), plans anciens, plan-relief, nouvelles photos Commons. Détail par partie dans %s<partie>/plans/%s et %s<partie>/README.md%s. Les documents sont dans %smanifest.csv%s (source différente de commons / panoramax / youtube ; colonne view_type : plan, coupe, élévation, vue, carte, photo, photo-maquette). À demander : %sdocuments/A_DEMANDER.md%s. Chronométrage : %sdocuments/TIMING_sources.md%s.'%((BT,)*10),'',
+       '**Couverture.** Avant : bon %d, partiel %d, aucun %d (photos seulement). **Après ajout des nouvelles photos Commons** (mêmes seuils) : bon %d, partiel %d, aucun %d. **Avec documents** (règle : +1 niveau si la partie a au moins 3 documents primaires non photographiques : plan, coupe, élévation, vue, carte ; aide à la modélisation, pas couverture photographique) : bon %d, partiel %d, aucun %d.'%(nb0['bon'],nb0['partiel'],nb0['aucun'],nbp['bon'],nbp['partiel'],nbp['aucun'],nb1['bon'],nb1['partiel'],nb1['aucun']),'',
+       '| Partie | Verdict avant | + photos ajoutées | Documents (primaires / total) | Verdict après photos | Verdict avec documents | Lacune |','|---|---|---:|---:|---|---|---|']
     for p in S:
-        if p in byp: L.append('| [%s](%s/README.md) | %s | %d / %d | %s%s | %s |'%(p,p,S[p]['verdict'],prim.get(p,0),tot.get(p,0),v2(p),' ↑' if v2(p)!=S[p]['verdict'] else '','oui' if S[p]['gap'] else ''))
+        if p in byp: L.append('| [%s](%s/README.md) | %s | %d | %d / %d | %s | %s%s | %s |'%(p,p,S[p]['verdict'],newph.get(p,0),prim.get(p,0),tot.get(p,0),v1(p),v2(p),' ↑' if v2(p)!=S[p]['verdict'] else '','oui' if S[p]['gap'] else ''))
     L.append('<!-- PLANS-INDEX-END -->'); L.append('')
     blk='\n'.join(L)
     t=t.replace('\n## Ce qui manque vraiment','\n'+blk+'\n## Ce qui manque vraiment',1)
+    json.dump(dict(avant=nb0,apres_photos=nbp,avec_documents=nb1,detail={p:dict(avant=S[p]['verdict'],photos=v1(p),docs=v2(p),new_photos=newph.get(p,0),docs_primaires=prim.get(p,0)) for p in S}),open(T+'/coverage_after.json','w'),ensure_ascii=False,indent=1)
     open(idx,'w',encoding='utf-8').write(t)
-    print('items',len(items),'parties',len(byp),'photos',nb0,'avec docs',nb1)
+    print('items',len(items),'parties',len(byp),'avant',nb0,'apres photos',nbp,'avec docs',nb1)
 if __name__=='__main__' and sys.argv[1:]==['apply']: apply()

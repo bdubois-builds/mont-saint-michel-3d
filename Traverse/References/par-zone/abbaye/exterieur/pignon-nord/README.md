@@ -55,10 +55,22 @@ Source : LiDAR HD IGN, dalle 0367-6847 (mission 25LHDEE, 4 mars 2026, Licence Ou
 <!-- PLANS-BEGIN -->
 ## Plans, coupes, élévations et autres sources (sources complémentaires)
 
-3 document(s), dont 0 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
+15 document(s), dont 0 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
 
 | Réf. | Type | Rôle | Source | Titre | Fichier | Licence |
 |---|---|---|---|---|---|---|
+| Commons : Mont Saint-Michel - Abbaye - Merveille F | photo | secondaire | commons-nouveaux | Mont Saint-Michel - Abbaye - Merveille Façade (01).jpg | plans/wcn_117_mont-saint-michel-abbaye-merveille-fa-ade.jpg | CC BY 4.0 |
+| Commons : Mont Saint-Michel - Abbaye - Merveille F | photo | secondaire | commons-nouveaux | Mont Saint-Michel - Abbaye - Merveille Façade (02).jpg | plans/wcn_118_mont-saint-michel-abbaye-merveille-fa-ade.jpg | CC BY 4.0 |
+| Commons : Mont Saint-Michel - Abbaye - Merveille F | photo | secondaire | commons-nouveaux | Mont Saint-Michel - Abbaye - Merveille Façade (03).jpg | plans/wcn_119_mont-saint-michel-abbaye-merveille-fa-ade.jpg | CC BY 4.0 |
+| Commons : Mont Saint-Michel - Abbaye - Merveille F | photo | secondaire | commons-nouveaux | Mont Saint-Michel - Abbaye - Merveille Façade (04).jpg | plans/wcn_120_mont-saint-michel-abbaye-merveille-fa-ade.jpg | CC BY 4.0 |
+| Commons : Mont Saint-Michel - Abbaye - Merveille F | photo | secondaire | commons-nouveaux | Mont Saint-Michel - Abbaye - Merveille Façade (05).jpg | plans/wcn_121_mont-saint-michel-abbaye-merveille-fa-ade.jpg | CC BY 4.0 |
+| Commons : Mont Saint-Michel - Abbaye - Merveille F | photo | secondaire | commons-nouveaux | Mont Saint-Michel - Abbaye - Merveille Façade (06).jpg | plans/wcn_122_mont-saint-michel-abbaye-merveille-fa-ade.jpg | CC BY 4.0 |
+| Commons : Mont Saint-Michel - Abbaye - Merveille F | photo | secondaire | commons-nouveaux | Mont Saint-Michel - Abbaye - Merveille Façade (07).jpg | plans/wcn_123_mont-saint-michel-abbaye-merveille-fa-ade.jpg | CC BY 4.0 |
+| Commons : Mont Saint-Michel - Abbaye - Merveille F | photo | secondaire | commons-nouveaux | Mont Saint-Michel - Abbaye - Merveille Façade (08).jpg | plans/wcn_124_mont-saint-michel-abbaye-merveille-fa-ade.jpg | CC BY 4.0 |
+| Commons : Mont Saint-Michel - Abbaye - Merveille F | photo | secondaire | commons-nouveaux | Mont Saint-Michel - Abbaye - Merveille Façade (09).jpg | plans/wcn_125_mont-saint-michel-abbaye-merveille-fa-ade.jpg | CC BY 4.0 |
+| Commons : Mont Saint-Michel - Abbaye - Merveille F | photo | secondaire | commons-nouveaux | Mont Saint-Michel - Abbaye - Merveille Façade (10).jpg | plans/wcn_126_mont-saint-michel-abbaye-merveille-fa-ade.jpg | CC BY 4.0 |
+| Commons : Mont Saint-Michel - Abbaye - Merveille F | photo | secondaire | commons-nouveaux | Mont Saint-Michel - Abbaye - Merveille Façade (11).jpg | plans/wcn_127_mont-saint-michel-abbaye-merveille-fa-ade.jpg | CC BY 4.0 |
+| Commons : Mont Saint-Michel - Abbaye - Merveille F | photo | secondaire | commons-nouveaux | Mont Saint-Michel - Abbaye - Merveille Façade (12).jpg | plans/wcn_128_mont-saint-michel-abbaye-merveille-fa-ade.jpg | CC BY 4.0 |
 | Commons : Corroyer, projet de restauration : façade nord (Me | élévation | secondaire | commons-plans | Corroyer, projet de restauration : façade nord (Merveille) et entrée de l'abbaye, 1874 | plans/wc_058_corroyer-projet-de-restauration-fa-ade-nord.jpg | Public domain |
 | Corroyer fig. 53 | élévation | secondaire | corroyer-1877 | Corroyer 1877, fig. 53 : Vue générale de la face nord, état actuel | plans/corroyer1877_fig53_vue-generale-de-la-face-nord-etat-actuel.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
 | Corroyer fig. 73 | élévation | secondaire | corroyer-1877 | Corroyer 1877, fig. 73 : Face nord de la Merveille (restauration) | plans/corroyer1877_fig73_face-nord-de-la-merveille-restauration.jpg | Domaine public (publié en 1877, auteur mort en 1904) |

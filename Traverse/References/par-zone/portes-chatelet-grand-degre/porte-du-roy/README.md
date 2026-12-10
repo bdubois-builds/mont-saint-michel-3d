@@ -50,10 +50,15 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 <!-- PLANS-BEGIN -->
 ## Plans, coupes, élévations et autres sources (sources complémentaires)
 
-6 document(s), dont 5 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
+11 document(s), dont 10 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
 
 | Réf. | Type | Rôle | Source | Titre | Fichier | Licence |
 |---|---|---|---|---|---|---|
+| Commons : Entrée (Le Mont-Saint-Michel).jpg | photo | primaire | commons-nouveaux | Entrée (Le Mont-Saint-Michel).jpg | plans/wcn_099_entr-e-le-mont-saint-michel-jpg.jpg | CC BY-SA 4.0 |
+| Commons : King's gate and court boulevard - Mont S | photo | primaire | commons-nouveaux | King's gate and court boulevard - Mont St Michel (32543022070).jpg | plans/wcn_100_king-s-gate-and-court-boulevard-mont-st-mic.jpg | CC BY 2.0 |
+| Commons : Königstor und Saint Mont Michel.jpg | photo | primaire | commons-nouveaux | Königstor und Saint Mont Michel.jpg | plans/wcn_101_k-nigstor-und-saint-mont-michel-jpg.jpg | CC BY-SA 4.0 |
+| Commons : Mont st michel, entrée - panoramio.jpg | photo | primaire | commons-nouveaux | Mont st michel, entrée - panoramio.jpg | plans/wcn_102_mont-st-michel-entr-e-panoramio-jpg.jpg | CC BY 3.0 |
+| Commons : Ле Мон-Сен-Мишель - panoramio (45).jpg | photo | primaire | commons-nouveaux | Ле Мон-Сен-Мишель - panoramio (45).jpg | plans/wcn_129_panoramio-45-jpg.jpg | CC BY 3.0 |
 | Corroyer fig. 93 | plan | primaire | corroyer-1877 | Corroyer 1877, fig. 93 : Remparts du XVe siècle, plan de l'entrée de la ville, Porte du Roi | plans/corroyer1877_fig93_remparts-du-xve-siecle-plan-de-l-entree-de-la-vi.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
 | Corroyer fig. 93 bis | élévation | primaire | corroyer-1877 | Corroyer 1877, fig. 93 bis : Porte du Roi, façade ouest (état actuel) | plans/corroyer1877_fig93bis_porte-du-roi-facade-ouest-etat-actuel.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
 | Corroyer fig. 93 ter | coupe | primaire | corroyer-1877 | Corroyer 1877, fig. 93 ter : Porte du Roi, coupe (restauration) | plans/corroyer1877_fig93ter_porte-du-roi-coupe-restauration.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
