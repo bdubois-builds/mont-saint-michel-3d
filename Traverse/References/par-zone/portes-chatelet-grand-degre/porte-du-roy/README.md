@@ -47,6 +47,21 @@ Pavillon de la tour du Roy ajouté (branche rue-fidelite-photos).
 
 Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'ensemble : `site/vues-aeriennes/lidar/lidar_overview_topdown.png`.
 
+<!-- PLANS-BEGIN -->
+## Plans, coupes, élévations et autres sources (sources complémentaires)
+
+6 document(s), dont 5 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
+
+| Réf. | Type | Rôle | Source | Titre | Fichier | Licence |
+|---|---|---|---|---|---|---|
+| Corroyer fig. 93 | plan | primaire | corroyer-1877 | Corroyer 1877, fig. 93 : Remparts du XVe siècle, plan de l'entrée de la ville, Porte du Roi | plans/corroyer1877_fig93_remparts-du-xve-siecle-plan-de-l-entree-de-la-vi.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 93 bis | élévation | primaire | corroyer-1877 | Corroyer 1877, fig. 93 bis : Porte du Roi, façade ouest (état actuel) | plans/corroyer1877_fig93bis_porte-du-roi-facade-ouest-etat-actuel.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 93 ter | coupe | primaire | corroyer-1877 | Corroyer 1877, fig. 93 ter : Porte du Roi, coupe (restauration) | plans/corroyer1877_fig93ter_porte-du-roi-coupe-restauration.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 96 | vue | primaire | corroyer-1877 | Corroyer 1877, fig. 96 : Intérieur de la ville, Porte du Roi et Tour du Guet (eau-forte) | plans/corroyer1877_fig96_interieur-de-la-ville-porte-du-roi-et-tour-du-gu.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 97 | plan | primaire | corroyer-1877 | Corroyer 1877, fig. 97 : Plan de la Barbacane de la Porte du Roi | plans/corroyer1877_fig97_plan-de-la-barbacane-de-la-porte-du-roi.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 98 | plan | secondaire | corroyer-1877 | Corroyer 1877, fig. 98 : Plan de l'Avancée de la Barbacane (première porte de la ville) | plans/corroyer1877_fig98_plan-de-l-avancee-de-la-barbacane-premiere-porte.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+<!-- PLANS-END -->
+
 ## Fichiers
 
 - `contact_sheet.jpg` : 17 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.

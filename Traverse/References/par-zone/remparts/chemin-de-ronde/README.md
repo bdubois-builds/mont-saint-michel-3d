@@ -52,6 +52,18 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 
 - `commons/abbaye-exterieur-divers_054.jpg` : tour ronde ; nom de la tour a identifier
 
+<!-- PLANS-BEGIN -->
+## Plans, coupes, élévations et autres sources (sources complémentaires)
+
+3 document(s), dont 0 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
+
+| Réf. | Type | Rôle | Source | Titre | Fichier | Licence |
+|---|---|---|---|---|---|---|
+| Corroyer fig. 14 | plan | secondaire | corroyer-1877 | Corroyer 1877, fig. 14 : Plan général (carte) du Mont Saint-Michel, coloré par époques | plans/corroyer1877_fig14_plan-general-carte-du-mont-saint-michel-colore-p.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 87 | élévation | secondaire | corroyer-1877 | Corroyer 1877, fig. 87 : Vue générale de la face est (restauration) | plans/corroyer1877_fig87_vue-generale-de-la-face-est-restauration.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 88 | vue | secondaire | corroyer-1877 | Corroyer 1877, fig. 88 : Ruines des murailles du XIVe siècle | plans/corroyer1877_fig88_ruines-des-murailles-du-xive-siecle.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+<!-- PLANS-END -->
+
 ## Fichiers
 
 - `contact_sheet.jpg` : 36 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.

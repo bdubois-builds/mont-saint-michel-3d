@@ -53,6 +53,17 @@ Source : LiDAR HD IGN, dalle 0367-6847 (mission 25LHDEE, 4 mars 2026, Licence Ou
 
 ![lidar_grande-rue-haut-du-bourg.png](lidar/lidar_grande-rue-haut-du-bourg.png)
 
+<!-- PLANS-BEGIN -->
+## Plans, coupes, élévations et autres sources (sources complémentaires)
+
+2 document(s), dont 0 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
+
+| Réf. | Type | Rôle | Source | Titre | Fichier | Licence |
+|---|---|---|---|---|---|---|
+| Corroyer fig. 106 | vue | secondaire | corroyer-1877 | Corroyer 1877, fig. 106 : Rue de la Ville (gravure) | plans/corroyer1877_fig106_rue-de-la-ville-gravure.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 96 | vue | secondaire | corroyer-1877 | Corroyer 1877, fig. 96 : Intérieur de la ville, Porte du Roi et Tour du Guet (eau-forte) | plans/corroyer1877_fig96_interieur-de-la-ville-porte-du-roi-et-tour-du-gu.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+<!-- PLANS-END -->
+
 ## Fichiers
 
 - `contact_sheet.jpg` : 36 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.

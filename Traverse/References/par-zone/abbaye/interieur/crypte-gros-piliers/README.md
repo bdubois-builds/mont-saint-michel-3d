@@ -41,6 +41,16 @@ Aucun problème signalé pour cette partie ; vérifier quand même à l'œil.
 
 Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'ensemble : `site/vues-aeriennes/lidar/lidar_overview_topdown.png`.
 
+<!-- PLANS-BEGIN -->
+## Plans, coupes, élévations et autres sources (sources complémentaires)
+
+1 document(s), dont 1 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
+
+| Réf. | Type | Rôle | Source | Titre | Fichier | Licence |
+|---|---|---|---|---|---|---|
+| Corroyer fig. 16 | plan | primaire | corroyer-1877 | Corroyer 1877, fig. 16 : Plan au niveau de l'Église basse, du Réfectoire et de la Salle des Chevaliers | plans/corroyer1877_fig16_plan-au-niveau-de-l-eglise-basse-du-refectoire-e.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+<!-- PLANS-END -->
+
 ## Fichiers
 
 - `contact_sheet.jpg` : 33 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.

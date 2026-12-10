@@ -36,6 +36,25 @@ Aucun problème signalé pour cette partie ; vérifier quand même à l'œil.
 
 Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'ensemble : `site/vues-aeriennes/lidar/lidar_overview_topdown.png`.
 
+<!-- PLANS-BEGIN -->
+## Plans, coupes, élévations et autres sources (sources complémentaires)
+
+10 document(s), dont 5 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
+
+| Réf. | Type | Rôle | Source | Titre | Fichier | Licence |
+|---|---|---|---|---|---|---|
+| Corroyer fig. 103 | plan | primaire | corroyer-1877 | Corroyer 1877, fig. 103 : Plan du Boulevard (Bastillon) de l'Est | plans/corroyer1877_fig103_plan-du-boulevard-bastillon-de-l-est.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 104 | élévation | primaire | corroyer-1877 | Corroyer 1877, fig. 104 : Boulevard (Bastillon) de l'Est, flanc nord | plans/corroyer1877_fig104_boulevard-bastillon-de-l-est-flanc-nord.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 88 | vue | primaire | corroyer-1877 | Corroyer 1877, fig. 88 : Ruines des murailles du XIVe siècle | plans/corroyer1877_fig88_ruines-des-murailles-du-xive-siecle.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 90 | plan | primaire | corroyer-1877 | Corroyer 1877, fig. 90 : Remparts du XVe siècle, plan des poternes de l'Est | plans/corroyer1877_fig90_remparts-du-xve-siecle-plan-des-poternes-de-l-es.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 92 | élévation | primaire | corroyer-1877 | Corroyer 1877, fig. 92 : Remparts du XVe siècle, face des poternes de l'Est | plans/corroyer1877_fig92_remparts-du-xve-siecle-face-des-poternes-de-l-es.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 101 | vue | secondaire | corroyer-1877 | Corroyer 1877, fig. 101 : Vue du Mont Saint-Michel d'après la gravure de J. Peeters, Mérian, 1657 | plans/corroyer1877_fig101_vue-du-mont-saint-michel-d-apres-la-gravure-de-j.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 102 | vue | secondaire | corroyer-1877 | Corroyer 1877, fig. 102 : Vue du Mont Saint-Michel d'après la gravure de N. de Fer, 1705 | plans/corroyer1877_fig102_vue-du-mont-saint-michel-d-apres-la-gravure-de-n.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 87 | élévation | secondaire | corroyer-1877 | Corroyer 1877, fig. 87 : Vue générale de la face est (restauration) | plans/corroyer1877_fig87_vue-generale-de-la-face-est-restauration.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 89 | vue | secondaire | corroyer-1877 | Corroyer 1877, fig. 89 : Vue du Mont Saint-Michel au début du XVe siècle (BnF, Ms. latin) | plans/corroyer1877_fig89_vue-du-mont-saint-michel-au-debut-du-xve-siecle-.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 91 | coupe | secondaire | corroyer-1877 | Corroyer 1877, fig. 91 : Remparts du XVe siècle, coupe des murailles, flanc nord de la Tour Boucle | plans/corroyer1877_fig91_remparts-du-xve-siecle-coupe-des-murailles-flanc.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+<!-- PLANS-END -->
+
 ## Fichiers
 
 - `contact_sheet.jpg` : 22 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.

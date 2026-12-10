@@ -67,6 +67,20 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 - `video/qfp2_03070.jpg` : montee Grand Degre ; Chatelet a confirmer
 - `video/qfp2_03144.jpg` : montee Grand Degre ; Chatelet a confirmer
 
+<!-- PLANS-BEGIN -->
+## Plans, coupes, élévations et autres sources (sources complémentaires)
+
+5 document(s), dont 4 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
+
+| Réf. | Type | Rôle | Source | Titre | Fichier | Licence |
+|---|---|---|---|---|---|---|
+| Corroyer fig. 78 | plan | primaire | corroyer-1877 | Corroyer 1877, fig. 78 : Entrée de l'Abbaye : Tour Perrine, Belle-Chaise, Châtelet (plan partiel) | plans/corroyer1877_fig78_entree-de-l-abbaye-tour-perrine-belle-chaise-cha.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 79 | plan | primaire | corroyer-1877 | Corroyer 1877, fig. 79 : Entrée de l'Abbaye : Tour Perrine, Belle-Chaise, Châtelet (plan partiel, suite) | plans/corroyer1877_fig79_entree-de-l-abbaye-tour-perrine-belle-chaise-cha.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 80 | élévation | primaire | corroyer-1877 | Corroyer 1877, fig. 80 : Tour Perrine, façade sud et coupe | plans/corroyer1877_fig80_tour-perrine-facade-sud-et-coupe.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 82 | plan | primaire | corroyer-1877 | Corroyer 1877, fig. 82 : Défenses extérieures de l'entrée de l'Abbaye | plans/corroyer1877_fig82_defenses-exterieures-de-l-entree-de-l-abbaye.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 72 | élévation | secondaire | corroyer-1877 | Corroyer 1877, fig. 72 : Façades est de la Merveille et des bâtiments formant l'entrée de l'Abbaye (restauration) | plans/corroyer1877_fig72_facades-est-de-la-merveille-et-des-batiments-for.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+<!-- PLANS-END -->
+
 ## Fichiers
 
 - `contact_sheet.jpg` : 36 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.

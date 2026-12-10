@@ -41,6 +41,20 @@ Aucun problème signalé pour cette partie ; vérifier quand même à l'œil.
 
 Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'ensemble : `site/vues-aeriennes/lidar/lidar_overview_topdown.png`.
 
+<!-- PLANS-BEGIN -->
+## Plans, coupes, élévations et autres sources (sources complémentaires)
+
+5 document(s), dont 3 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
+
+| Réf. | Type | Rôle | Source | Titre | Fichier | Licence |
+|---|---|---|---|---|---|---|
+| Corroyer fig. 60 | plan | primaire | corroyer-1877 | Corroyer 1877, fig. 60 : Réfectoire | plans/corroyer1877_fig60_refectoire.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 61 | plan | primaire | corroyer-1877 | Corroyer 1877, fig. 61 : Réfectoire, latrines | plans/corroyer1877_fig61_refectoire-latrines.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 62 | coupe | primaire | corroyer-1877 | Corroyer 1877, fig. 62 : Réfectoire, coupe sur A-B (fig. 61) | plans/corroyer1877_fig62_refectoire-coupe-sur-a-b-fig-61.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 16 | plan | secondaire | corroyer-1877 | Corroyer 1877, fig. 16 : Plan au niveau de l'Église basse, du Réfectoire et de la Salle des Chevaliers | plans/corroyer1877_fig16_plan-au-niveau-de-l-eglise-basse-du-refectoire-e.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 58 | coupe | secondaire | corroyer-1877 | Corroyer 1877, fig. 58 : Merveille, bâtiments de l'Est, coupe transversale du sud au nord | plans/corroyer1877_fig58_merveille-batiments-de-l-est-coupe-transversale-.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+<!-- PLANS-END -->
+
 ## Fichiers
 
 - `contact_sheet.jpg` : 36 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.

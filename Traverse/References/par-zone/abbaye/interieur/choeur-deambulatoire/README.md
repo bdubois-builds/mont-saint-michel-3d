@@ -79,6 +79,19 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 - `video/qfp2_01692.jpg` : interieur eglise, nef ou choeur a confirmer
 - `video/qfp2_01740.jpg` : interieur eglise, nef ou choeur a confirmer
 
+<!-- PLANS-BEGIN -->
+## Plans, coupes, élévations et autres sources (sources complémentaires)
+
+4 document(s), dont 4 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
+
+| Réf. | Type | Rôle | Source | Titre | Fichier | Licence |
+|---|---|---|---|---|---|---|
+| Corroyer fig. 27 | plan | primaire | corroyer-1877 | Corroyer 1877, fig. 27 : Chœur, plan au niveau du triforium | plans/corroyer1877_fig27_chur-plan-au-niveau-du-triforium.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 28 | plan | primaire | corroyer-1877 | Corroyer 1877, fig. 28 : Chœur, plan au niveau de l'Église haute | plans/corroyer1877_fig28_chur-plan-au-niveau-de-l-eglise-haute.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 29 | coupe | primaire | corroyer-1877 | Corroyer 1877, fig. 29 : Chœur, coupe sur l'axe longitudinal | plans/corroyer1877_fig29_chur-coupe-sur-l-axe-longitudinal.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 30 | coupe | primaire | corroyer-1877 | Corroyer 1877, fig. 30 : Chœur, coupe longitudinale, détail d'une travée | plans/corroyer1877_fig30_chur-coupe-longitudinale-detail-d-une-travee.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+<!-- PLANS-END -->
+
 ## Fichiers
 
 - `contact_sheet.jpg` : 36 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.

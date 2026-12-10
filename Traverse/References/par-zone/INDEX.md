@@ -148,6 +148,52 @@ documents/
 
 Total : 57 parties — bon 30, partiel 19, aucun 8.
 
+<!-- PLANS-INDEX-BEGIN -->
+## Sources complémentaires : plans, coupes, élévations, cartes (9 déc. 2026)
+
+Ajouts hors photos : planches de Corroyer (1877, domaine public) et autres sources. Détail par partie dans `<partie>/plans/` et `<partie>/README.md`. Les documents sont dans `manifest.csv` (source différente de commons/panoramax/youtube ; colonne view_type = plan, coupe, élévation, vue, carte, orthophoto). Liste à demander : `documents/A_DEMANDER.md`. Chronométrage : `documents/TIMING_sources.md`.
+
+**Couverture.** Verdict photos (inchangé, les plans ne sont pas des photos) : bon 30, partiel 19, aucun 8. **Verdict avec documents** (règle : +1 niveau si la partie a au moins 3 documents en rôle primaire : plan, coupe, élévation, vue ou carte ; c est une aide à la modélisation, pas une couverture photographique) : bon 32, partiel 19, aucun 6.
+
+| Partie | Verdict photos | Documents (primaires / total) | Verdict avec documents | Lacune |
+|---|---|---:|---|---|
+| [abbaye/exterieur/chevet-arcs-boutants](abbaye/exterieur/chevet-arcs-boutants/README.md) | bon | 0 / 4 | bon |  |
+| [abbaye/exterieur/transept-nord](abbaye/exterieur/transept-nord/README.md) | partiel | 0 / 1 | partiel |  |
+| [abbaye/exterieur/pignon-nord](abbaye/exterieur/pignon-nord/README.md) | partiel | 0 / 2 | partiel | oui |
+| [abbaye/exterieur/nef-flancs](abbaye/exterieur/nef-flancs/README.md) | partiel | 0 / 7 | partiel |  |
+| [abbaye/exterieur/facade-ouest-terrasse](abbaye/exterieur/facade-ouest-terrasse/README.md) | bon | 6 / 7 | bon |  |
+| [abbaye/exterieur/merveille-faces](abbaye/exterieur/merveille-faces/README.md) | bon | 5 / 10 | bon | oui |
+| [abbaye/exterieur/toitures-vues-hautes](abbaye/exterieur/toitures-vues-hautes/README.md) | aucun | 0 / 5 | aucun | oui |
+| [abbaye/exterieur/vues-generales-abbaye](abbaye/exterieur/vues-generales-abbaye/README.md) | bon | 5 / 6 | bon |  |
+| [abbaye/interieur/eglise-nef](abbaye/interieur/eglise-nef/README.md) | bon | 8 / 8 | bon |  |
+| [abbaye/interieur/choeur-deambulatoire](abbaye/interieur/choeur-deambulatoire/README.md) | partiel | 4 / 4 | bon ↑ |  |
+| [abbaye/interieur/transept-croisee](abbaye/interieur/transept-croisee/README.md) | aucun | 0 / 3 | aucun |  |
+| [abbaye/interieur/cloitre](abbaye/interieur/cloitre/README.md) | bon | 5 / 6 | bon |  |
+| [abbaye/interieur/refectoire](abbaye/interieur/refectoire/README.md) | bon | 3 / 5 | bon |  |
+| [abbaye/interieur/salle-des-chevaliers](abbaye/interieur/salle-des-chevaliers/README.md) | bon | 3 / 5 | bon |  |
+| [abbaye/interieur/salle-des-hotes](abbaye/interieur/salle-des-hotes/README.md) | bon | 0 / 1 | bon |  |
+| [abbaye/interieur/crypte-gros-piliers](abbaye/interieur/crypte-gros-piliers/README.md) | bon | 1 / 1 | bon |  |
+| [abbaye/interieur/promenoir-des-moines](abbaye/interieur/promenoir-des-moines/README.md) | partiel | 2 / 4 | partiel |  |
+| [abbaye/interieur/aumonerie-citerne](abbaye/interieur/aumonerie-citerne/README.md) | partiel | 0 / 2 | partiel |  |
+| [abbaye/interieur/salles-diverses](abbaye/interieur/salles-diverses/README.md) | bon | 1 / 6 | bon | oui |
+| [portes-chatelet-grand-degre/avancee-boulevard](portes-chatelet-grand-degre/avancee-boulevard/README.md) | bon | 1 / 6 | bon |  |
+| [portes-chatelet-grand-degre/porte-du-roy](portes-chatelet-grand-degre/porte-du-roy/README.md) | bon | 5 / 6 | bon |  |
+| [portes-chatelet-grand-degre/chatelet](portes-chatelet-grand-degre/chatelet/README.md) | bon | 4 / 5 | bon |  |
+| [portes-chatelet-grand-degre/grand-degre](portes-chatelet-grand-degre/grand-degre/README.md) | bon | 4 / 5 | bon |  |
+| [portes-chatelet-grand-degre/belle-chaise-salle-des-gardes](portes-chatelet-grand-degre/belle-chaise-salle-des-gardes/README.md) | partiel | 3 / 7 | bon ↑ |  |
+| [remparts/chemin-de-ronde](remparts/chemin-de-ronde/README.md) | bon | 0 / 3 | bon |  |
+| [remparts/remparts-cote-mer](remparts/remparts-cote-mer/README.md) | aucun | 5 / 10 | partiel ↑ | oui |
+| [remparts/tour-boucle](remparts/tour-boucle/README.md) | bon | 1 / 3 | bon |  |
+| [remparts/tour-gabriel](remparts/tour-gabriel/README.md) | bon | 3 / 3 | bon |  |
+| [remparts/tour-denis](remparts/tour-denis/README.md) | aucun | 0 / 3 | aucun | oui |
+| [village/grande-rue](village/grande-rue/README.md) | bon | 0 / 2 | bon |  |
+| [village/ruelles-escaliers](village/ruelles-escaliers/README.md) | partiel | 1 / 1 | partiel | oui |
+| [village/chapelle-saint-aubert](village/chapelle-saint-aubert/README.md) | bon | 1 / 1 | bon |  |
+| [site/vues-aeriennes](site/vues-aeriennes/README.md) | partiel | 1 / 1 | partiel |  |
+| [site/bois-nord-rochers](site/bois-nord-rochers/README.md) | aucun | 0 / 2 | aucun | oui |
+| [documents/plans-gravures](documents/plans-gravures/README.md) | aucun | 3 / 4 | partiel ↑ |  |
+<!-- PLANS-INDEX-END -->
+
 ## Ce qui manque vraiment (en clair)
 
 - **Aucune photo fiable** : transept sud, toitures / vues hautes (quelques images de drone seulement), côté mer des remparts (que des images vidéo), bois du nord et rochers, tour Denis (démolie en 1732, voir plus bas).

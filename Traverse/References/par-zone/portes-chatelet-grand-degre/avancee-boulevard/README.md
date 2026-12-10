@@ -60,6 +60,21 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 - `video/ovri_01162.jpg` : portes d'entree ; Roy/Boulevard a confirmer
 - `video/ovri_01258.jpg` : portes d'entree ; Roy/Boulevard a confirmer
 
+<!-- PLANS-BEGIN -->
+## Plans, coupes, élévations et autres sources (sources complémentaires)
+
+6 document(s), dont 1 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
+
+| Réf. | Type | Rôle | Source | Titre | Fichier | Licence |
+|---|---|---|---|---|---|---|
+| Corroyer fig. 98 | plan | primaire | corroyer-1877 | Corroyer 1877, fig. 98 : Plan de l'Avancée de la Barbacane (première porte de la ville) | plans/corroyer1877_fig98_plan-de-l-avancee-de-la-barbacane-premiere-porte.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 103 | plan | secondaire | corroyer-1877 | Corroyer 1877, fig. 103 : Plan du Boulevard (Bastillon) de l'Est | plans/corroyer1877_fig103_plan-du-boulevard-bastillon-de-l-est.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 104 | élévation | secondaire | corroyer-1877 | Corroyer 1877, fig. 104 : Boulevard (Bastillon) de l'Est, flanc nord | plans/corroyer1877_fig104_boulevard-bastillon-de-l-est-flanc-nord.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 82 | plan | secondaire | corroyer-1877 | Corroyer 1877, fig. 82 : Défenses extérieures de l'entrée de l'Abbaye | plans/corroyer1877_fig82_defenses-exterieures-de-l-entree-de-l-abbaye.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 93 | plan | secondaire | corroyer-1877 | Corroyer 1877, fig. 93 : Remparts du XVe siècle, plan de l'entrée de la ville, Porte du Roi | plans/corroyer1877_fig93_remparts-du-xve-siecle-plan-de-l-entree-de-la-vi.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 97 | plan | secondaire | corroyer-1877 | Corroyer 1877, fig. 97 : Plan de la Barbacane de la Porte du Roi | plans/corroyer1877_fig97_plan-de-la-barbacane-de-la-porte-du-roi.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+<!-- PLANS-END -->
+
 ## Fichiers
 
 - `contact_sheet.jpg` : 36 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.

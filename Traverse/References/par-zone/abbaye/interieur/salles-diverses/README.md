@@ -62,6 +62,21 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 - `video/qfp2_02948.jpg` : crypte ou salle basse a identifier
 - `video/qfp2_03012.jpg` : crypte ou salle basse a identifier
 
+<!-- PLANS-BEGIN -->
+## Plans, coupes, élévations et autres sources (sources complémentaires)
+
+6 document(s), dont 1 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
+
+| Réf. | Type | Rôle | Source | Titre | Fichier | Licence |
+|---|---|---|---|---|---|---|
+| Corroyer fig. 34 | plan | primaire | corroyer-1877 | Corroyer 1877, fig. 34 : Constructions de Robert de Torigni, plan au niveau de la galerie de l'Aquilon | plans/corroyer1877_fig34_constructions-de-robert-de-torigni-plan-au-nivea.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 15 | plan | secondaire | corroyer-1877 | Corroyer 1877, fig. 15 : Plan au niveau de la Salle des Gardes, de l'Aumônerie et du Cellier | plans/corroyer1877_fig15_plan-au-niveau-de-la-salle-des-gardes-de-l-aumon.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 31 | plan | secondaire | corroyer-1877 | Corroyer 1877, fig. 31 : Bâtiments de Roger II : Aquilon, Promenoir, Dortoir | plans/corroyer1877_fig31_batiments-de-roger-ii-aquilon-promenoir-dortoir.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 33 | plan | secondaire | corroyer-1877 | Corroyer 1877, fig. 33 : Constructions de Robert de Torigni, plan des soubassements | plans/corroyer1877_fig33_constructions-de-robert-de-torigni-plan-des-soub.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 35 | plan | secondaire | corroyer-1877 | Corroyer 1877, fig. 35 : Constructions de Robert de Torigni, plan au niveau du Promenoir | plans/corroyer1877_fig35_constructions-de-robert-de-torigni-plan-au-nivea.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 59 | coupe | secondaire | corroyer-1877 | Corroyer 1877, fig. 59 : Merveille, bâtiments de l'Ouest, coupe transversale du nord au sud (état actuel) | plans/corroyer1877_fig59_merveille-batiments-de-l-ouest-coupe-transversal.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+<!-- PLANS-END -->
+
 ## Fichiers
 
 - `contact_sheet.jpg` : 36 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.

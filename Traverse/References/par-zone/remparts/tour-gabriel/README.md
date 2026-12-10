@@ -45,6 +45,18 @@ Caps EXIF connus : NW:1, W:1
 
 Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'ensemble : `site/vues-aeriennes/lidar/lidar_overview_topdown.png`.
 
+<!-- PLANS-BEGIN -->
+## Plans, coupes, élévations et autres sources (sources complémentaires)
+
+3 document(s), dont 3 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
+
+| Réf. | Type | Rôle | Source | Titre | Fichier | Licence |
+|---|---|---|---|---|---|---|
+| Corroyer fig. 100 | coupe | primaire | corroyer-1877 | Corroyer 1877, fig. 100 : Coupe de la Tour Gabriel (sur C-D, fig. 99) | plans/corroyer1877_fig100_coupe-de-la-tour-gabriel-sur-c-d-fig-99.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 100 bis | élévation | primaire | corroyer-1877 | Corroyer 1877, fig. 100 bis : Tour ou Bastillon Gabriel (restauration) | plans/corroyer1877_fig100bis_tour-ou-bastillon-gabriel-restauration.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 99 | plan | primaire | corroyer-1877 | Corroyer 1877, fig. 99 : Plan de la Tour Gabriel (remparts du XVIe siècle) | plans/corroyer1877_fig99_plan-de-la-tour-gabriel-remparts-du-xvie-siecle.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+<!-- PLANS-END -->
+
 ## Fichiers
 
 - `contact_sheet.jpg` : 18 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.

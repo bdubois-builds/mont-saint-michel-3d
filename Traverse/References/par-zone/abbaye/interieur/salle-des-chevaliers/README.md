@@ -48,6 +48,20 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 - `video/qfp2_03360.jpg` : a confirmer
 - `video/qfp2_03420.jpg` : a confirmer
 
+<!-- PLANS-BEGIN -->
+## Plans, coupes, élévations et autres sources (sources complémentaires)
+
+5 document(s), dont 3 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
+
+| Réf. | Type | Rôle | Source | Titre | Fichier | Licence |
+|---|---|---|---|---|---|---|
+| Corroyer fig. 63 | plan | primaire | corroyer-1877 | Corroyer 1877, fig. 63 : Salle des Chevaliers, latrines | plans/corroyer1877_fig63_salle-des-chevaliers-latrines.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 64 | plan | primaire | corroyer-1877 | Corroyer 1877, fig. 64 : Plan du Chartrier | plans/corroyer1877_fig64_plan-du-chartrier.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 65 | coupe | primaire | corroyer-1877 | Corroyer 1877, fig. 65 : Chartrier, coupe sur A-B (fig. 64), et face d'une cheminée de la Salle des Chevaliers | plans/corroyer1877_fig65_chartrier-coupe-sur-a-b-fig-64-et-face-d-une-che.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 16 | plan | secondaire | corroyer-1877 | Corroyer 1877, fig. 16 : Plan au niveau de l'Église basse, du Réfectoire et de la Salle des Chevaliers | plans/corroyer1877_fig16_plan-au-niveau-de-l-eglise-basse-du-refectoire-e.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 59 | coupe | secondaire | corroyer-1877 | Corroyer 1877, fig. 59 : Merveille, bâtiments de l'Ouest, coupe transversale du nord au sud (état actuel) | plans/corroyer1877_fig59_merveille-batiments-de-l-ouest-coupe-transversal.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+<!-- PLANS-END -->
+
 ## Fichiers
 
 - `contact_sheet.jpg` : 36 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.

@@ -80,6 +80,23 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 - `video/qfp2_01692.jpg` : interieur eglise, nef ou choeur a confirmer
 - `video/qfp2_01740.jpg` : interieur eglise, nef ou choeur a confirmer
 
+<!-- PLANS-BEGIN -->
+## Plans, coupes, élévations et autres sources (sources complémentaires)
+
+8 document(s), dont 8 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
+
+| Réf. | Type | Rôle | Source | Titre | Fichier | Licence |
+|---|---|---|---|---|---|---|
+| Corroyer fig. 17 | plan | primaire | corroyer-1877 | Corroyer 1877, fig. 17 : Plan au niveau de l'Église haute, du Cloître et du Dortoir | plans/corroyer1877_fig17_plan-au-niveau-de-l-eglise-haute-du-cloitre-et-d.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 20 | plan | primaire | corroyer-1877 | Corroyer 1877, fig. 20 : Plan de l'Église et des bâtiments abbatiaux en 1135 | plans/corroyer1877_fig20_plan-de-l-eglise-et-des-batiments-abbatiaux-en-1.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 21 | plan | primaire | corroyer-1877 | Corroyer 1877, fig. 21 : Plan de l'Église, nef actuelle, découvertes de 1875 | plans/corroyer1877_fig21_plan-de-l-eglise-nef-actuelle-decouvertes-de-187.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 22 | plan | primaire | corroyer-1877 | Corroyer 1877, fig. 22 : Plan d'une travée de la nef romane | plans/corroyer1877_fig22_plan-d-une-travee-de-la-nef-romane.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 23 | coupe | primaire | corroyer-1877 | Corroyer 1877, fig. 23 : Nef, coupe transversale sur A-B, état actuel | plans/corroyer1877_fig23_nef-coupe-transversale-sur-a-b-etat-actuel.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 24 | coupe | primaire | corroyer-1877 | Corroyer 1877, fig. 24 : Nef, coupe longitudinale sur C-D, état actuel (légende déduite de la table des gravures) | plans/corroyer1877_fig24_nef-coupe-longitudinale-sur-c-d-etat-actuel-lege.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 25 | plan | primaire | corroyer-1877 | Corroyer 1877, fig. 25 : Nef, plan du triforium | plans/corroyer1877_fig25_nef-plan-du-triforium.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 26 | coupe | primaire | corroyer-1877 | Corroyer 1877, fig. 26 : Nef, charpente apparente (restauration) | plans/corroyer1877_fig26_nef-charpente-apparente-restauration.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+<!-- PLANS-END -->
+
 ## Fichiers
 
 - `contact_sheet.jpg` : 36 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.

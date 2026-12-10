@@ -37,6 +37,19 @@ Aucun problème signalé pour cette partie ; vérifier quand même à l'œil.
 
 Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'ensemble : `site/vues-aeriennes/lidar/lidar_overview_topdown.png`.
 
+<!-- PLANS-BEGIN -->
+## Plans, coupes, élévations et autres sources (sources complémentaires)
+
+4 document(s), dont 2 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
+
+| Réf. | Type | Rôle | Source | Titre | Fichier | Licence |
+|---|---|---|---|---|---|---|
+| Corroyer fig. 31 | plan | primaire | corroyer-1877 | Corroyer 1877, fig. 31 : Bâtiments de Roger II : Aquilon, Promenoir, Dortoir | plans/corroyer1877_fig31_batiments-de-roger-ii-aquilon-promenoir-dortoir.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 35 | plan | primaire | corroyer-1877 | Corroyer 1877, fig. 35 : Constructions de Robert de Torigni, plan au niveau du Promenoir | plans/corroyer1877_fig35_constructions-de-robert-de-torigni-plan-au-nivea.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 36 | coupe | secondaire | corroyer-1877 | Corroyer 1877, fig. 36 : Constructions de Robert de Torigni, coupe longitudinale | plans/corroyer1877_fig36_constructions-de-robert-de-torigni-coupe-longitu.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 37 | coupe | secondaire | corroyer-1877 | Corroyer 1877, fig. 37 : Constructions de Robert de Torigni, coupe transversale | plans/corroyer1877_fig37_constructions-de-robert-de-torigni-coupe-transve.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+<!-- PLANS-END -->
+
 ## Fichiers
 
 - `contact_sheet.jpg` : 10 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.

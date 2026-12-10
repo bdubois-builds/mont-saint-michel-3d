@@ -66,6 +66,25 @@ Source : LiDAR HD IGN, dalle 0367-6847 (mission 25LHDEE, 4 mars 2026, Licence Ou
 - `video/ovri_21822.jpg` : contreforts vus d'en bas ; a confirmer
 - `video/ovri_21884.jpg` : contreforts vus d'en bas ; a confirmer
 
+<!-- PLANS-BEGIN -->
+## Plans, coupes, élévations et autres sources (sources complémentaires)
+
+10 document(s), dont 5 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
+
+| Réf. | Type | Rôle | Source | Titre | Fichier | Licence |
+|---|---|---|---|---|---|---|
+| Corroyer fig. 53 | élévation | primaire | corroyer-1877 | Corroyer 1877, fig. 53 : Vue générale de la face nord, état actuel | plans/corroyer1877_fig53_vue-generale-de-la-face-nord-etat-actuel.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 58 | coupe | primaire | corroyer-1877 | Corroyer 1877, fig. 58 : Merveille, bâtiments de l'Est, coupe transversale du sud au nord | plans/corroyer1877_fig58_merveille-batiments-de-l-est-coupe-transversale-.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 59 | coupe | primaire | corroyer-1877 | Corroyer 1877, fig. 59 : Merveille, bâtiments de l'Ouest, coupe transversale du nord au sud (état actuel) | plans/corroyer1877_fig59_merveille-batiments-de-l-ouest-coupe-transversal.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 72 | élévation | primaire | corroyer-1877 | Corroyer 1877, fig. 72 : Façades est de la Merveille et des bâtiments formant l'entrée de l'Abbaye (restauration) | plans/corroyer1877_fig72_facades-est-de-la-merveille-et-des-batiments-for.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 73 | élévation | primaire | corroyer-1877 | Corroyer 1877, fig. 73 : Face nord de la Merveille (restauration) | plans/corroyer1877_fig73_face-nord-de-la-merveille-restauration.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 18 | coupe | secondaire | corroyer-1877 | Corroyer 1877, fig. 18 : Coupe transversale du Mont Saint-Michel | plans/corroyer1877_fig18_coupe-transversale-du-mont-saint-michel.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 19 | coupe | secondaire | corroyer-1877 | Corroyer 1877, fig. 19 : Coupe longitudinale du Mont Saint-Michel | plans/corroyer1877_fig19_coupe-longitudinale-du-mont-saint-michel.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 61 | plan | secondaire | corroyer-1877 | Corroyer 1877, fig. 61 : Réfectoire, latrines | plans/corroyer1877_fig61_refectoire-latrines.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 62 | coupe | secondaire | corroyer-1877 | Corroyer 1877, fig. 62 : Réfectoire, coupe sur A-B (fig. 61) | plans/corroyer1877_fig62_refectoire-coupe-sur-a-b-fig-61.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 63 | plan | secondaire | corroyer-1877 | Corroyer 1877, fig. 63 : Salle des Chevaliers, latrines | plans/corroyer1877_fig63_salle-des-chevaliers-latrines.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+<!-- PLANS-END -->
+
 ## Fichiers
 
 - `contact_sheet.jpg` : 36 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.

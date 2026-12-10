@@ -57,6 +57,22 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 
 - `commons/abbaye-exterieur-divers_062.jpg` : portail gothique + tour ; a confirmer
 
+<!-- PLANS-BEGIN -->
+## Plans, coupes, élévations et autres sources (sources complémentaires)
+
+7 document(s), dont 6 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
+
+| Réf. | Type | Rôle | Source | Titre | Fichier | Licence |
+|---|---|---|---|---|---|---|
+| Corroyer fig. 33 | plan | primaire | corroyer-1877 | Corroyer 1877, fig. 33 : Constructions de Robert de Torigni, plan des soubassements | plans/corroyer1877_fig33_constructions-de-robert-de-torigni-plan-des-soub.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 36 | coupe | primaire | corroyer-1877 | Corroyer 1877, fig. 36 : Constructions de Robert de Torigni, coupe longitudinale | plans/corroyer1877_fig36_constructions-de-robert-de-torigni-coupe-longitu.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 37 | coupe | primaire | corroyer-1877 | Corroyer 1877, fig. 37 : Constructions de Robert de Torigni, coupe transversale | plans/corroyer1877_fig37_constructions-de-robert-de-torigni-coupe-transve.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 38 | élévation | primaire | corroyer-1877 | Corroyer 1877, fig. 38 : Vue générale de la face ouest, état actuel | plans/corroyer1877_fig38_vue-generale-de-la-face-ouest-etat-actuel.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 73 bis | élévation | primaire | corroyer-1877 | Corroyer 1877, fig. 73 bis : Mâchicoulis du pont fortifié de la cour de l'Église | plans/corroyer1877_fig73bis_machicoulis-du-pont-fortifie-de-la-cour-de-l-egl.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 74 | vue | primaire | corroyer-1877 | Corroyer 1877, fig. 74 : Pont fortifié dans la cour de l'Église (restauration, eau-forte) | plans/corroyer1877_fig74_pont-fortifie-dans-la-cour-de-l-eglise-restaurat.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 34 | plan | secondaire | corroyer-1877 | Corroyer 1877, fig. 34 : Constructions de Robert de Torigni, plan au niveau de la galerie de l'Aquilon | plans/corroyer1877_fig34_constructions-de-robert-de-torigni-plan-au-nivea.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+<!-- PLANS-END -->
+
 ## Fichiers
 
 - `contact_sheet.jpg` : 36 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.

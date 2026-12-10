@@ -37,6 +37,20 @@ Toiture de la nef bosselée ; couvertures des bras de transept refaites (PR #3).
 
 Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'ensemble : `site/vues-aeriennes/lidar/lidar_overview_topdown.png`.
 
+<!-- PLANS-BEGIN -->
+## Plans, coupes, élévations et autres sources (sources complémentaires)
+
+5 document(s), dont 0 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
+
+| Réf. | Type | Rôle | Source | Titre | Fichier | Licence |
+|---|---|---|---|---|---|---|
+| Corroyer fig. 18 | coupe | secondaire | corroyer-1877 | Corroyer 1877, fig. 18 : Coupe transversale du Mont Saint-Michel | plans/corroyer1877_fig18_coupe-transversale-du-mont-saint-michel.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 19 | coupe | secondaire | corroyer-1877 | Corroyer 1877, fig. 19 : Coupe longitudinale du Mont Saint-Michel | plans/corroyer1877_fig19_coupe-longitudinale-du-mont-saint-michel.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 26 | coupe | secondaire | corroyer-1877 | Corroyer 1877, fig. 26 : Nef, charpente apparente (restauration) | plans/corroyer1877_fig26_nef-charpente-apparente-restauration.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 2 | vue | secondaire | corroyer-1877 | Corroyer 1877, fig. 2 : Vue générale de la face sud, état actuel (eau-forte) | plans/corroyer1877_fig2_vue-generale-de-la-face-sud-etat-actuel-eau-fort.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 3 | élévation | secondaire | corroyer-1877 | Corroyer 1877, fig. 3 : Vue générale de la face sud, restauration | plans/corroyer1877_fig3_vue-generale-de-la-face-sud-restauration.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+<!-- PLANS-END -->
+
 ## Fichiers
 
 - `contact_sheet.jpg` : 13 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.

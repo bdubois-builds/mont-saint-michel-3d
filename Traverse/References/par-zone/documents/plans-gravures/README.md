@@ -33,6 +33,19 @@ Aucun problème signalé pour cette partie ; vérifier quand même à l'œil.
 
 Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'ensemble : `site/vues-aeriennes/lidar/lidar_overview_topdown.png`.
 
+<!-- PLANS-BEGIN -->
+## Plans, coupes, élévations et autres sources (sources complémentaires)
+
+4 document(s), dont 3 en rôle primaire. Dossier `plans/` (liens physiques vers `_plans_store/`). Échelle : les planches de Corroyer portent une échelle graphique (barre en mètres) imprimée ; rien n est recalé ici, mesure sur la barre avant de t en servir et recoupe avec le LiDAR pour les hauteurs.
+
+| Réf. | Type | Rôle | Source | Titre | Fichier | Licence |
+|---|---|---|---|---|---|---|
+| Corroyer fig. 101 | vue | primaire | corroyer-1877 | Corroyer 1877, fig. 101 : Vue du Mont Saint-Michel d'après la gravure de J. Peeters, Mérian, 1657 | plans/corroyer1877_fig101_vue-du-mont-saint-michel-d-apres-la-gravure-de-j.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 102 | vue | primaire | corroyer-1877 | Corroyer 1877, fig. 102 : Vue du Mont Saint-Michel d'après la gravure de N. de Fer, 1705 | plans/corroyer1877_fig102_vue-du-mont-saint-michel-d-apres-la-gravure-de-n.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 89 | vue | primaire | corroyer-1877 | Corroyer 1877, fig. 89 : Vue du Mont Saint-Michel au début du XVe siècle (BnF, Ms. latin) | plans/corroyer1877_fig89_vue-du-mont-saint-michel-au-debut-du-xve-siecle-.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+| Corroyer fig. 14 | plan | secondaire | corroyer-1877 | Corroyer 1877, fig. 14 : Plan général (carte) du Mont Saint-Michel, coloré par époques | plans/corroyer1877_fig14_plan-general-carte-du-mont-saint-michel-colore-p.jpg | Domaine public (publié en 1877, auteur mort en 1904) |
+<!-- PLANS-END -->
+
 ## Fichiers
 
 - `contact_sheet.jpg` : 1 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.
