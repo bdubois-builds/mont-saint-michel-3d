@@ -1,5 +1,12 @@
 # Entre la pierre et la lumière
 
-Les 53 copies de montage sont dans [Proxies](Proxies). Le rythme, le nombre d’images et la présence du son reprennent les originaux. Le [triptyque](Proxies/Triptyque.otio) relie la salle des Chevaliers, le cloître et La Veille sur 36 secondes.
+[Catalogue des 53 originaux](Catalogue.md) · [Table pour Excel](Catalogue.csv) · [53 copies de montage](Proxies)
 
-L’index des originaux est disponible. Les blocs de restauration sont en cours de transfert. Les fichiers déjà présents pour les derniers plans permettent de contrôler la nouvelle prise avec `python3 restaurer.py index.json Films --video La-Veille-4K.mp4`.
+Les 53 vidéos d'origine sont conservées sans réencodage dans 190 blocs. Depuis ce dossier avec Python 3.9 ou plus récent, utiliser la première commande pour retrouver le master nocturne ou la seconde pour restaurer tous les fichiers.
+
+```sh
+python3 restaurer.py index.json Films --video La-Veille-4K.mp4
+python3 restaurer.py index.json Films
+```
+
+Les fichiers sont contrôlés par leur empreinte SHA-256. Conserver les sous-dossiers Plans et Blocs. Les deux montages du triptyque se trouvent dans Films, les versions avec son mixé et les pistes séparées portent respectivement les noms Triptyque.otio et Triptyque-Pistes.otio. Ouvrir la timeline après restauration de Sous-les-ogives.mp4, Le-Large.mp4 et La-Veille.mp4.
