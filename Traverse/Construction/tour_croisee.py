@@ -208,7 +208,7 @@ def degager_murs_interieurs(loc,U0,U1,V0,V1,ctr,ang,zmin=96.,marge=.05,pas=.5):
     for name in INTERIEURS:
         o=D.objects.get(name)
         if not o: continue
-        M=o.matrix_world; Mi=M.inverted(); Mn=Mi.transposed().to_3x3()
+        M=o.matrix_world; Mi=M.inverted(); Mn=M.to_3x3().transposed()   # normale monde -> objet : transposée de M (et non de M⁻¹)
         bm=bmesh.new(); bm.from_mesh(o.data)
         n0=len(bm.faces)
         for co,no in plans:
