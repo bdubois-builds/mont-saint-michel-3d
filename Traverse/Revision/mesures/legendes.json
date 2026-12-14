@@ -1,0 +1,1153 @@
+{
+  "Sud": {
+    "titre": "Depuis la baie",
+    "theme": "Mont et abbaye",
+    "texte": "La silhouette s’étage du rempart à la flèche. L’ardoise couvre désormais les lames de bois qui dépassaient sur le flanc de la nef. Les roches et la végétation restent simplifiées.",
+    "photo": {
+      "author": "Conxa Roda",
+      "license": "CC BY-SA 3.0",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Vue_du_Mont_Saint-Michel.jpg",
+      "title": "Vue du Mont Saint-Michel.jpg",
+      "note": "Depuis le sud de la baie. Comparer l’étagement des masses, sans se fier aux anciens stationnements.",
+      "path": "Traverse/References/par-zone/site/vues-lointaines-baie/commons/secteur-inconnu/exterieur-vue-baie_087.jpg",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sha256": "063ba94f5e247ad441f66986565f29769b4602ba8ac43c9f796ae115074fd9a2"
+    }
+  },
+  "Portail": {
+    "titre": "Le fronton occidental",
+    "theme": "Mont et abbaye",
+    "texte": "Les deux pans rectangulaires du mur arrière dépassaient de la toiture. Le nouveau profil suit le berceau et rend au fronton sa silhouette triangulaire. Les plombs des baies ont retrouvé leur relief.",
+    "photo": {
+      "author": "Dennis G. Jarvis",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "title": "France-000923_-_Abbey_Church_(15103879016).jpg",
+      "page_url": "https://commons.wikimedia.org/wiki/File:France-000923_-_Abbey_Church_(15103879016).jpg",
+      "note": "",
+      "path": "Traverse/References/Portail.jpg",
+      "sha256": "ff56fd033e071957ca64f00aa06adc2754b662abfdd0523ca6fb5eafa1b98e78"
+    }
+  },
+  "Tourelle": {
+    "titre": "La tourelle d’escalier",
+    "theme": "Mont et abbaye",
+    "texte": "Le pied de la tourelle est plus sombre sous le glacis. Le changement de ton du granite et les traces de lichen distinguent les deux registres. La différence de focale reste sensible.",
+    "photo": {
+      "author": "Zairon",
+      "license": "CC BY-SA 4.0",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Le_Mont-Saint-Michel_Abbaye_de_Mont-Saint-Michel_Abbatiale_Vierungsturm_1.jpg",
+      "title": "Le Mont-Saint-Michel Abbaye de Mont-Saint-Michel Abbatiale Vierungsturm 1.jpg",
+      "note": "Vue du Saut-Gaultier. Comparer la retraite du fût et la hauteur des deux balustrades.",
+      "path": "Traverse/References/par-zone/abbaye/exterieur/fleche-tour-croisee/commons/abbatiale-exterieur-fleche_065.jpg",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sha256": "ab2ff5d3bd45c610b447d9ba471cd857c2a80a6a2bc0b9ffd1243f3220935f00"
+    }
+  },
+  "Toits": {
+    "titre": "Nef et transept vus du ciel",
+    "theme": "Mont et abbaye",
+    "texte": "Les bras du transept ont retrouvé leurs deux hauteurs de toiture. L’ardoise recouvre le bois qui traversait le toit central et les deux bas-côtés. Les tribunes ont été ajustées sous les pentes relevées par l’IGN."
+  },
+  "Croisee": {
+    "titre": "Les baies de la tour",
+    "theme": "Mont et abbaye",
+    "texte": "Observer les deux niveaux de baies et le raccord des pignons. La texture du granite est partagée entre la tour et les maçonneries adjacentes. La luminosité dépend de l’orientation du soleil.",
+    "photo": {
+      "author": "Giorgio Galeotti",
+      "license": "CC BY 4.0",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Bell_Tower_-_Abbey_of_Mont_Saint-Michel,_Le_Mont-Saint-Michel,_France_-_August_14,_2018.jpg",
+      "title": "Bell Tower - Abbey of Mont Saint-Michel, Le Mont-Saint-Michel, France - August 14, 2018.jpg",
+      "note": "Tour de la croisée, triplets d’arcades et raccord à la tourelle au sud-ouest.",
+      "path": "Traverse/References/par-zone/abbaye/exterieur/fleche-tour-croisee/commons/abbatiale-exterieur-fleche_064.jpg",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "sha256": "566f62dd28204e17a6499fa35518f09e9ff3dd775f2f076efcda607f32cbb61d"
+    }
+  },
+  "Corniche": {
+    "titre": "La corniche et le cône",
+    "theme": "Mont et abbaye",
+    "texte": "Le relevé place le sommet à 103,58 m. Le cône conservé culmine à 103,62 m. Le dessin des ardoises et la couleur des lichens restent interprétés.",
+    "photo": {
+      "author": "AlSepPhoenix",
+      "license": "CC BY 4.0",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Mont_Saint-Michel_-_Abbaye_-_Eglise_-_Clocher_sud-ouest_01.jpg",
+      "title": "Mont Saint-Michel - Abbaye - Eglise - Clocher sud-ouest 01.jpg",
+      "note": "Corniche du fût, cône et balustrades. La photo prise du pied de la tour montre le dessous du débord.",
+      "path": "Traverse/References/par-zone/abbaye/exterieur/fleche-tour-croisee/commons/abbatiale-exterieur-fleche_020.jpg",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "sha256": "47769e5afb52e81f5fe499dcf6c749a5bea047b0996ff91c07f2c9f263bc691f"
+    }
+  },
+  "ChevetEst": {
+    "titre": "Le chevet gothique",
+    "theme": "Mont et abbaye",
+    "texte": "Les verrières et le revers des maçonneries paraissaient surexposés depuis la baie. Les verres reprennent un reflet gris et la compensation du soleil intérieur sur la pierre augmente entre 32 et 38 m du centre de l’église. Des zones claires subsistent entre les contreforts.",
+    "photo": {
+      "author": "John Samuel",
+      "license": "CC BY-SA 4.0",
+      "page_url": "https://commons.wikimedia.org/wiki/File:External_View_of_Buildings_in_Mont_Saint-Michel_27.jpg",
+      "title": "External View of Buildings in Mont Saint-Michel 27.jpg",
+      "note": "Chevet quasi de face, flèche dans l’axe et Merveille à droite. Photo prise en contre-plongée.",
+      "path": "Traverse/References/par-zone/abbaye/exterieur/vues-generales-abbaye/commons/abbaye-exterieur-divers_028.jpg",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sha256": "0c05f02144b625e3bb4325a307fabaccacca7df33699ed7f4606ad67abf30a31"
+    }
+  },
+  "Versant": {
+    "titre": "Le versant nord",
+    "theme": "Mont et abbaye",
+    "texte": "La Merveille, ses contreforts et les parties boisées structurent cette vue. Le versant conserve son tracé et ses groupes d’arbres. Les ardoises tirent moins vers le bleu.",
+    "photo": {
+      "author": "Nikater",
+      "license": "Public domain",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Mont_Saint-Michel,_Wattwanderung05.jpg",
+      "title": "Mont Saint-Michel, Wattwanderung05.jpg",
+      "note": "Même versant nord-nord-est, à grande distance. Contrôle du contour uniquement.",
+      "path": "Traverse/References/par-zone/site/greve-chaussee-passerelle/commons/exterieur-vue-baie_016.jpg",
+      "sha256": "0f8704b4eda8ccfcd92ad8e38943e2070fbda9eeb7ad7a77d80f7b2d24b8c44e"
+    }
+  },
+  "Survol": {
+    "titre": "Survol par le sud",
+    "theme": "Mont et abbaye",
+    "texte": "Vue de lecture de la pente, des remparts et de l’emplacement de l’abbaye. Les routes, la marée et l’état des jardins ne sont pas comparables à toutes les dates.",
+    "photo": {
+      "author": "marek7400",
+      "license": "CC BY 3.0",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Mont_Saint-Michel_11_-_postcard_-_panoramio.jpg",
+      "title": "Mont Saint-Michel 11 - postcard - panoramio.jpg",
+      "note": "Vue aérienne du côté sud, légèrement plus frontale. Ancienne carte postale, voirie différente.",
+      "path": "Traverse/References/par-zone/site/vues-aeriennes/commons/depuis-S/aerien_008.jpg",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "sha256": "bfdfc002583c65aa73deff7141bc447089bfe9863cf9afa9cd8d71e9d31386fb"
+    }
+  },
+  "Aubert": {
+    "titre": "Le rocher de Saint-Aubert",
+    "theme": "Mont et abbaye",
+    "texte": "Le rocher et les éclats de granite disposent maintenant de coordonnées de texture. La forme de la grève est conservée.",
+    "photo": {
+      "author": "Itto Ogami",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Una_chiesetta_sulla_spiaggia_-_panoramio.jpg",
+      "title": "Una chiesetta sulla spiaggia - panoramio.jpg",
+      "note": "Même flanc de la chapelle depuis la grève, à une autre marée.",
+      "path": "Traverse/References/par-zone/village/chapelle-saint-aubert/commons/chapelle-saint-aubert_005.jpg",
+      "sha256": "57a3a54b3c3d999b44f28a622d73b07d62a75f15b4d24519123154988a050e70"
+    }
+  },
+  "Jardins": {
+    "titre": "Les jardins du village",
+    "theme": "Mont et abbaye",
+    "texte": "Contrôle de l’étagement des toitures et du raccord des sentiers. Les flancs de talus ont été dépliés séparément des parties horizontales.",
+    "photo": {
+      "author": "Витольд Муратов",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page_url": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%BE%D0%BD-%D1%81%D0%B5%D0%BD-%D0%9C%D0%B8%D1%88%D0%B5%D0%BB%D1%8C.%D0%A0%D0%BE%D0%BC%D0%B0%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D1%87%D0%B0%D1%81%D1%82%D1%8C.jpg",
+      "title": "Мон-сен-Мишель.Романская часть.jpg",
+      "note": "Cliché pris plus bas au pied de la paroi. Observer les contreforts et le rapport entre la flèche et le mur.",
+      "path": "Traverse/References/par-zone/village/jardins/commons/jardins_034.jpg",
+      "sha256": "cddde1f136eb59daedb6e95202d180e84637c87588e50922b099dd045558782b"
+    }
+  },
+  "rue-t095": {
+    "titre": "L’angle vert",
+    "theme": "Grande Rue",
+    "texte": "La chaussée mouillée produisait des reflets très marqués. La surface de pluie est masquée et les pavés sont plus clairs. Les allèges des pans de bois ne sont plus traversées par les anciens bacs.",
+    "photo": {
+      "author": "thosam",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page_url": "https://panoramax.openstreetmap.fr/images/d9/d4/25/2c/83c4-4efe-b8cd-820d3c174aac.jpg",
+      "title": "Panoramax t095 (grande-rue-basse)",
+      "note": "Cliché de calage Panoramax. Façades à pans de bois, boutique à gauche et angle vert à droite.",
+      "path": "Traverse/References/par-zone/village/grande-rue/panoramax/panoramax_t095_d9d4252c.jpg",
+      "sha256": "b78b0d841e37b20af54006c3e6476d13cee512986a22226506e286f5d5ba7a95"
+    }
+  },
+  "rue-t096": {
+    "titre": "Les encorbellements",
+    "theme": "Grande Rue",
+    "texte": "Les bois peints prennent une patine longitudinale. L’enduit varie plus lentement que les bois. Les enseignes et les boutiques restent des évocations.",
+    "photo": {
+      "author": "thosam",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page_url": "https://panoramax.openstreetmap.fr/images/34/e6/f2/20/f31f-4dcb-af9d-d490926e7b79.jpg",
+      "title": "Panoramax t096 (grande-rue-basse)",
+      "note": "Cliché de calage Panoramax. Encorbellements brun et rouge de part et d’autre de la rue.",
+      "path": "Traverse/References/par-zone/village/grande-rue/panoramax/panoramax_t096_34e6f220.jpg",
+      "sha256": "a9cd5f62749c5f3dd010d8adbe83ad04f669f6846aab5d81f10b68ec2bd79767"
+    }
+  },
+  "revue-r042a": {
+    "titre": "Maison 042",
+    "theme": "Grande Rue",
+    "texte": "Deux jardinières et deux tablettes percutaient les potelets. Un masque réversible retire uniquement les pièces en conflit sur les anciennes baies.",
+    "photo": {
+      "author": "Jordiferrer",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Mont_Saint-Michel_(France)_-_2014_-_10.JPG",
+      "title": "Mont Saint-Michel (France) - 2014 - 10.JPG",
+      "note": "À gauche, les trois étages à pans de bois clairs du 042. Le photographe domine la rue, la caméra regarde depuis le sol.",
+      "path": "Traverse/References/par-zone/village/grande-rue/commons/village-grande-rue_052.jpg",
+      "sha256": "7d497e29a0e77f60d84903fdea67945bdfb17ec45cc16eabf92bef5d1a7b78fc"
+    }
+  },
+  "revue-r089a": {
+    "titre": "Atelier 089",
+    "theme": "Grande Rue",
+    "texte": "Les consoles traversaient les volets. Leur point bas a été relevé de 46 cm pour passer au-dessus du linteau. La lanterne suit le pan de bois. Les étages supérieurs gardent leurs cotes."
+  },
+  "Terrasses": {
+    "titre": "La maison des Terrasses",
+    "theme": "Grande Rue",
+    "texte": "La galerie de la façade est a été reconstruite avec dix baies à imposte et des allèges verticales. Le remplissage passe de 4,24 à 2,72 m de haut. Sa cote exacte reste estimée.",
+    "photo": {
+      "author": "Edouard Hue (EdouardHue)",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "title": "Façade est de la maison dite Les Terrasses (Le Mont-Saint-Michel, Manche, France).jpg",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Fa%C3%A7ade_est_de_la_maison_dite_Les_Terrasses_(Le_Mont-Saint-Michel,_Manche,_France).jpg",
+      "note": "Les Terrasses, étage vitré de la façade est",
+      "path": "externes/Terrasses.jpg",
+      "sha256": "efa368f261a5f4d949f812037b9eb7dce94522d84765e8cd65d89ee7920c7a42"
+    }
+  },
+  "maisons-terr-sud": {
+    "titre": "Les Terrasses depuis le sud",
+    "theme": "Grande Rue",
+    "texte": "Ce deuxième angle sert à contrôler la continuité du mur et du débord de toit. Le détail des consoles est interprété."
+  },
+  "maisons-cb-ruelle": {
+    "titre": "Le Chapeau Blanc",
+    "theme": "Grande Rue",
+    "texte": "Vérification de l’épaisseur des étages en encorbellement et du raccord avec la ruelle.",
+    "photo": {
+      "author": "EdouardHue",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Fa%C3%A7ade_de_la_maison_du_chapeau_blanc_(Le_Mont-Saint-Michel,_Manche,_France).jpg",
+      "title": "Façade de la maison du chapeau blanc (Le Mont-Saint-Michel, Manche, France).jpg",
+      "note": "Maison du Chapeau Blanc vue de la ruelle. Comparer les ouvertures, la saillie et les décharges de l’étage.",
+      "path": "Traverse/References/par-zone/village/jardins/commons/jardins_011.jpg",
+      "sha256": "6c580bab26414b5e8bdf08e2f8be72706135879b96b722ff32388b33e471a32a"
+    }
+  },
+  "revue-r039ra": {
+    "titre": "Maison 039",
+    "theme": "Grande Rue",
+    "texte": "La légère variation de l’enduit et des poutres atténue l’uniformité de la façade. Le rouge est celui de la restitution et ne fait pas l’objet d’un étalonnage colorimétrique.",
+    "photo": {
+      "author": "Zairon",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Le_Mont-Saint-Michel_Grande_Rue_3.jpg",
+      "title": "Le Mont-Saint-Michel Grande Rue 3.jpg",
+      "note": "Angle rouge du 039 au-dessus de l’enseigne, puis façade gris-vert. Vue prise d’un peu plus loin.",
+      "path": "Traverse/References/par-zone/village/grande-rue/commons/village-grande-rue_113.jpg",
+      "sha256": "021c910d76a13c5c563b1bd62b37fd9d0f59452ee5cecb455bff38171bed4e22"
+    }
+  },
+  "revue-r011ha": {
+    "titre": "Maison 011",
+    "theme": "Grande Rue",
+    "texte": "L’essentage disposait de faces dont les coordonnées de texture étaient écrasées. Les chants concernés sont reprojetés.",
+    "photo": {
+      "author": "thosam",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page_url": "https://panoramax.openstreetmap.fr/images/c3/f7/88/73/d3e3-4d83-a060-6d89384d366d.jpg",
+      "title": "Panoramax t107f (haut)",
+      "note": "Au bord droit du cliché, l’étage de l’hôtel et ses décharges obliques. La toiture sort du cadre.",
+      "path": "Traverse/References/par-zone/village/grande-rue/panoramax/panoramax_t107f_c3f78873.jpg",
+      "sha256": "d81da04b6de52ad3711dafc3f01005d782635de4fe5ebf6f25b0af9394805fe1"
+    }
+  },
+  "revue-r041b": {
+    "titre": "Maison 041",
+    "theme": "Grande Rue",
+    "texte": "Lecture du colombage en perspective et des allèges. Les irrégularités de vieillissement sont générées par le matériau.",
+    "photo": {
+      "author": "Gzen92",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Ruelle_(Le_Mont-Saint-Michel)_(1).jpg",
+      "title": "Ruelle (Le Mont-Saint-Michel) (1).jpg",
+      "note": "Colombage brun de La Sirène à gauche de la photo. La caméra regarde la même façade depuis l’autre bout de la rue.",
+      "path": "Traverse/References/par-zone/village/grande-rue/commons/village-grande-rue_057.jpg",
+      "sha256": "d506657ccdc00f5840df3cd298a2e3f9e303aa07af84ec51a2b93bc11529ba3c"
+    }
+  },
+  "rue-t083": {
+    "titre": "Grande Rue · 083",
+    "theme": "Grande Rue",
+    "texte": "Comparer les lignes des façades, les changements de pente et les avancées. La rue est représentée sans les visiteurs et le mobilier temporaire du cliché.",
+    "photo": {
+      "author": "thosam",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page_url": "https://panoramax.openstreetmap.fr/images/bb/1a/51/12/1e21-48fd-a60b-7544ffa3cb1a.jpg",
+      "title": "Panoramax t083 (grande-rue-basse)",
+      "note": "Cliché de calage Panoramax. Porte du Roy dans l’axe, façade rouge à gauche et auvent en bois à droite.",
+      "path": "Traverse/References/par-zone/village/grande-rue/panoramax/panoramax_t083_bb1a5112.jpg",
+      "sha256": "23bd3f59e7ba28368581a6137e0fd35f83b4accaeba88be2993f7da7eed6037e"
+    }
+  },
+  "rue-t090": {
+    "titre": "Grande Rue · 090",
+    "theme": "Grande Rue",
+    "texte": "Comparer les lignes des façades, les changements de pente et les avancées. La rue est représentée sans les visiteurs et le mobilier temporaire du cliché.",
+    "photo": {
+      "author": "thosam",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page_url": "https://panoramax.openstreetmap.fr/images/cd/b4/43/05/d4d0-49f1-bdff-5332b41aa511.jpg",
+      "title": "Panoramax t090 (grande-rue-basse)",
+      "note": "Cliché de calage Panoramax. Passage pavé entre les baies grillées et les niches du rempart.",
+      "path": "Traverse/References/par-zone/village/grande-rue/panoramax/panoramax_t090_cdb44305.jpg",
+      "sha256": "d435e019b837386ca54c430fa59cbac122f36517188886dfac7e458441411c8a"
+    }
+  },
+  "rue-t093": {
+    "titre": "Grande Rue · 093",
+    "theme": "Grande Rue",
+    "texte": "Comparer les lignes des façades, les changements de pente et les avancées. La rue est représentée sans les visiteurs et le mobilier temporaire du cliché.",
+    "photo": {
+      "author": "thosam",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page_url": "https://panoramax.openstreetmap.fr/images/74/b3/36/58/0e6a-4608-a2a4-88d15f59cf3e.jpg",
+      "title": "Panoramax t093 (grande-rue-basse)",
+      "note": "Cliché de calage Panoramax. Débouché de la place devant l’angle à pans de bois verts.",
+      "path": "Traverse/References/par-zone/village/grande-rue/panoramax/panoramax_t093_74b33658.jpg",
+      "sha256": "38ace4895f2491489f3934353368105d046bf60f73dc09359c1d5a8f09ee9141"
+    }
+  },
+  "rue-t098": {
+    "titre": "Grande Rue · 098",
+    "theme": "Grande Rue",
+    "texte": "Comparer les lignes des façades, les changements de pente et les avancées. La rue est représentée sans les visiteurs et le mobilier temporaire du cliché.",
+    "photo": {
+      "author": "thosam",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page_url": "https://panoramax.openstreetmap.fr/images/ac/20/8a/f3/3434-47d4-9f9d-fa222bb86ae0.jpg",
+      "title": "Panoramax t098 (grande-rue-basse)",
+      "note": "Cliché de calage Panoramax. Façade sombre à gauche face aux étages en surplomb de l’auberge.",
+      "path": "Traverse/References/par-zone/village/grande-rue/panoramax/panoramax_t098_ac208af3.jpg",
+      "sha256": "b00ffac374db3d687104dcbdc5935f636751bb1f4c9b66d0ccbb49258a3a2277"
+    }
+  },
+  "rue-t106": {
+    "titre": "Grande Rue · 106",
+    "theme": "Grande Rue",
+    "texte": "Comparer les lignes des façades, les changements de pente et les avancées. La rue est représentée sans les visiteurs et le mobilier temporaire du cliché.",
+    "photo": {
+      "author": "thosam",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page_url": "https://panoramax.openstreetmap.fr/images/5d/63/42/e2/b651-471a-b3e7-65e9027e944b.jpg",
+      "title": "Panoramax t106 (grande-rue-basse)",
+      "note": "Cliché de calage Panoramax. Baies cintrées à gauche et façade bardée d’ardoises à droite.",
+      "path": "Traverse/References/par-zone/village/grande-rue/panoramax/panoramax_t106_5d6342e2.jpg",
+      "sha256": "226033bb8a65d89759b7b1e3be29a6f4159da68b08b5208afed5f62fdbcdc91e"
+    }
+  },
+  "rue-t120": {
+    "titre": "Grande Rue · 120",
+    "theme": "Grande Rue",
+    "texte": "Comparer les lignes des façades, les changements de pente et les avancées. La rue est représentée sans les visiteurs et le mobilier temporaire du cliché.",
+    "photo": {
+      "author": "thosam",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page_url": "https://panoramax.openstreetmap.fr/images/de/9d/ce/c2/7799-4236-b687-3848df6e22f0.jpg",
+      "title": "Panoramax t120 (grande-rue-basse)",
+      "note": "Cliché de calage Panoramax. Mur de soutènement à gauche et devanture en bois à droite.",
+      "path": "Traverse/References/par-zone/village/grande-rue/panoramax/panoramax_t120_de9dcec2.jpg",
+      "sha256": "7a1afd74f882dd202c788eab35b53a5983796110264cf2089b8c9c3405579c1d"
+    }
+  },
+  "rue-t128": {
+    "titre": "Grande Rue · 128",
+    "theme": "Grande Rue",
+    "texte": "Comparer les lignes des façades, les changements de pente et les avancées. La rue est représentée sans les visiteurs et le mobilier temporaire du cliché.",
+    "photo": {
+      "author": "thosam",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page_url": "https://panoramax.openstreetmap.fr/images/07/7b/dc/d7/b773-428f-b172-b09f3329b3df.jpg",
+      "title": "Panoramax t128 (grande-rue-basse)",
+      "note": "Cliché de calage Panoramax. Montée par paliers entre le muret fleuri et la fenêtre grillée.",
+      "path": "Traverse/References/par-zone/village/grande-rue/panoramax/panoramax_t128_077bdcd7.jpg",
+      "sha256": "305e93628fd85205adad139b9b0124b8dc46fdd41fe9388016156938fdd068b6"
+    }
+  },
+  "rue-t134": {
+    "titre": "Grande Rue · 134",
+    "theme": "Grande Rue",
+    "texte": "Comparer les lignes des façades, les changements de pente et les avancées. La rue est représentée sans les visiteurs et le mobilier temporaire du cliché.",
+    "photo": {
+      "author": "thosam",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page_url": "https://panoramax.openstreetmap.fr/images/3d/8b/6e/e6/719c-4d35-9bbd-7346a5e07d71.jpg",
+      "title": "Panoramax t134 (grande-rue-basse)",
+      "note": "Cliché de calage Panoramax. Volée de marches avec un parapet incliné à gauche.",
+      "path": "Traverse/References/par-zone/village/grande-rue/panoramax/panoramax_t134_3d8b6ee6.jpg",
+      "sha256": "85bef87a180003f835a92060d636d011522b5ec19d8497cbf7524bffb433a114"
+    }
+  },
+  "avancee-t079f": {
+    "titre": "L’Avancée",
+    "theme": "Portes et remparts",
+    "texte": "Lecture du passage et de la cour. L’aspect du parement bas et le traitement des pavés ont été harmonisés.",
+    "photo": {
+      "author": "thosam",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page_url": "https://panoramax.openstreetmap.fr/images/b3/1e/de/73/ea8b-442b-8a3b-00b0ca5d289b.jpg",
+      "title": "Panoramax t079f (entree)",
+      "note": "Cliché de calage Panoramax. Porte du Boulevard vue de l’Avancée, bancs contre le mur gauche.",
+      "path": "Traverse/References/par-zone/portes-chatelet-grand-degre/avancee-boulevard/panoramax/panoramax_t079f_b31ede73.jpg",
+      "sha256": "7a2c923e3a81753d59979e6e3f360ae29291d1461dc411df7d813c9dbeefcd40"
+    }
+  },
+  "entree-c_pont": {
+    "titre": "Le pont de la porte du Roy",
+    "theme": "Portes et remparts",
+    "texte": "Contrôle des garde-corps et du seuil par rapport à la circulation. Les cellules occupées par le nouveau mobilier sont retirées de la grille de marche.",
+    "photo": {
+      "author": "thosam",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page_url": "https://panoramax.openstreetmap.fr/images/27/3c/76/b1/392e-40e2-ac28-77e774cf4622.jpg",
+      "title": "Panoramax t086f (entree)",
+      "note": "Pont de la porte du Roy, garde-corps et seuil. La caméra est décalée de 1,6 m et tournée davantage à droite.",
+      "path": "Traverse/References/par-zone/portes-chatelet-grand-degre/avancee-boulevard/panoramax/panoramax_t086f_273c76b1.jpg",
+      "sha256": "4f52906afd9aed44eeeb56af35c34e9a52edb8ea5bd445605538714a6260efaa"
+    }
+  },
+  "fanils-f03-cour-vers-logis": {
+    "titre": "Les Fanils vers le logis",
+    "theme": "Portes et remparts",
+    "texte": "Sur 8 023 paires de mesures le sable reste sous la chaussée centrale. Les bandes de sable latérales sont conservées."
+  },
+  "fanils-f04-entree-passage": {
+    "titre": "Le passage des Fanils",
+    "theme": "Portes et remparts",
+    "texte": "Les pierres des cheminées ont reçu des coordonnées de texture. Le chêne et le parement sont moins uniformes."
+  },
+  "fanils-f06-cour-interieure": {
+    "titre": "La cour des Fanils",
+    "theme": "Portes et remparts",
+    "texte": "Quatre baies ont été rétablies au-dessus des arcades gauche et centrale en reprenant les deux fenêtres de droite. Les arcs latéraux restent aveugles dans la maquette.",
+    "photo": {
+      "author": "Georges Seguin (Okki)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Le_Mont-Saint-Michel_20171015_87.jpg",
+      "title": "Le Mont-Saint-Michel 20171015 87.jpg",
+      "note": "Cour intérieure des Fanils vers les trois arcades du logis, aile basse à droite. Distance et focale approximatives.",
+      "path": "Traverse/References/par-zone/remparts/enceinte-fanils/commons/remparts-tours_005.jpg",
+      "sha256": "bb855373edd702a665f0db12472852fb1543398bc14d1266b7cf0cea3423bc37"
+    }
+  },
+  "poulain-p2": {
+    "titre": "Le monte-charge depuis l’estran",
+    "theme": "Portes et remparts",
+    "texte": "La texture des rampants a été redépliée sur les faces dégénérées. L’étagement du versant est conservé.",
+    "photo": {
+      "author": "msm50170",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page_url": "https://panoramax.ign.fr/api/pictures/34c09eb7-2c25-4047-bd12-c0f34de1d2a7/hd.jpg",
+      "title": "Panoramax m075 (silhouette)",
+      "note": "Vue plus frontale depuis le sud. La rampe du monte-charge est visible à gauche de la façade de l’abbaye, sur le rocher.",
+      "path": "Traverse/References/par-zone/village/toits-du-bourg/panoramax/panoramax_m075_34c09eb7.jpg",
+      "sha256": "4c408dbcd34d09b8f536533c52a151c896e7e489760ccef9bb64eafe112647ae"
+    }
+  },
+  "poulain-c2": {
+    "titre": "La rampe du monte-charge",
+    "theme": "Portes et remparts",
+    "texte": "Vérification oblique des rampants et de la pente. La photo de l’estran ne fournit pas les hauteurs des maçonneries."
+  },
+  "ouest-o05-pied-tour": {
+    "titre": "Le flanc ouest",
+    "theme": "Portes et remparts",
+    "texte": "Le tracé du parapet de la tour Gabriel a été reculé sur le coude sud-est. L’écart médian aux 91 retours laser passe de 71,5 à 11,4 cm. Le retour nord et le côté mer sont conservés.",
+    "photo": {
+      "author": "Georges Seguin (Okki)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Le_Mont-Saint-Michel_20171015_86.jpg",
+      "title": "Le Mont-Saint-Michel 20171015 86.jpg",
+      "note": "La poivrière et la couverture en dalles se voient sous un autre angle. Le cliché ne permet pas de mesurer le recul du mur. Celui-ci a été ajusté au LiDAR.",
+      "path": "Traverse/References/par-zone/remparts/tour-gabriel/commons/remparts-tours_094.jpg",
+      "sha256": "e4af4b9e4a5ea0307c456c4d81c71c23b51b6bd344437f1a822353002cf6b338"
+    }
+  },
+  "venelles-e1": {
+    "titre": "La venelle de Saint-Pierre",
+    "theme": "Portes et remparts",
+    "texte": "Lecture du mur du cimetière et du passage. Le passage est dégagé dans la grille selon le volume des nouveaux objets.",
+    "photo": {
+      "author": "chisloup",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Mont_st_michel_-_panoramio_-_chisloup_(14).jpg",
+      "title": "Mont st michel - panoramio - chisloup (14).jpg",
+      "note": "Abords de Saint-Pierre, entre le muret du cimetière et les maisons. Le cadrage oblique et la position plus avancée limitent la comparaison.",
+      "path": "Traverse/References/par-zone/village/saint-pierre-cimetiere/commons/village-saint-pierre-cimetiere_052.jpg",
+      "sha256": "bc2053562af7901d405ed57cc88da7b8bf97df9425925b56bb7ab6eca8789a36"
+    }
+  },
+  "remparts-t143": {
+    "titre": "Chemin de ronde · 143",
+    "theme": "Portes et remparts",
+    "texte": "La teinte des murs est légèrement relevée. La lumière directe et le ciel diffèrent de ceux du relevé mobile.",
+    "photo": {
+      "author": "thosam",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page_url": "https://panoramax.openstreetmap.fr/images/e3/c2/b5/1d/e15c-4be0-8cf2-1a055cf24c12.jpg",
+      "title": "Panoramax t143 (remparts)",
+      "note": "Cliché de calage Panoramax. Lanterne en surplomb et affleurement du rocher à droite.",
+      "path": "Traverse/References/par-zone/remparts/chemin-de-ronde/panoramax/panoramax_t143_e3c2b51d.jpg",
+      "sha256": "7b54cddb155007daa936c7e767f77510e432e929d5e53c9a393c356afc40c96a"
+    }
+  },
+  "remparts-t158": {
+    "titre": "Chemin de ronde · 158",
+    "theme": "Portes et remparts",
+    "texte": "Vérification du passage entre rocher et maçonnerie. Le sol et les proportions des marches restent ceux des branches.",
+    "photo": {
+      "author": "thosam",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page_url": "https://panoramax.openstreetmap.fr/images/8b/fa/ed/81/25f9-44d5-afa7-4dee13d0a557.jpg",
+      "title": "Panoramax t158 (remparts)",
+      "note": "Cliché de calage Panoramax. Baie cintrée grillée à droite du passage, rocher à gauche.",
+      "path": "Traverse/References/par-zone/remparts/chemin-de-ronde/panoramax/panoramax_t158_8bfaed81.jpg",
+      "sha256": "77420882bb8be7ac1cc6349808c5f1186adf03b05b6f62e4d52af6638ede0f74"
+    }
+  },
+  "remparts-t169": {
+    "titre": "Chemin de ronde · 169",
+    "theme": "Portes et remparts",
+    "texte": "Contrôle des vues sur le bourg et de la couleur des toits. Le couvert végétal est une restitution.",
+    "photo": {
+      "author": "thosam",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page_url": "https://panoramax.openstreetmap.fr/images/8f/e2/2d/ca/3b78-4d38-9c69-1a9e8ff1afa1.jpg",
+      "title": "Panoramax t169 (remparts)",
+      "note": "Vue oblique depuis le chemin bordé de parapets sous les arbres. La direction du regard et la végétation diffèrent.",
+      "path": "Traverse/References/par-zone/remparts/chemin-de-ronde/panoramax/panoramax_t169_8fe22dca.jpg",
+      "sha256": "1e8064111201810e090cc74a06e8040a2299db5a0a021954fb26e30c86ab0ce6"
+    }
+  },
+  "abbaye-pl": {
+    "titre": "La placette",
+    "theme": "Grand Degré",
+    "texte": "Le poteau directionnel a été décalé de 1,10 m vers le bord des marches. Sa nouvelle embase est à environ 19 cm du centre praticable le plus proche sur la grille d’origine.",
+    "photo": {
+      "author": "thosam",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page_url": "https://panoramax.openstreetmap.fr/images/c3/91/79/fb/98f4-4725-962a-960bf6daa21b.jpg",
+      "title": "Panoramax t166 (remparts)",
+      "note": "Vue décalée sur les abords de la placette. Le mobilier est peu lisible. La distance du poteau aux marches a été contrôlée dans la grille du modèle.",
+      "path": "Traverse/References/par-zone/remparts/chemin-de-ronde/panoramax/panoramax_t166_c39179fb.jpg",
+      "sha256": "44b0aa7736bdd0bdb50d594bb27a9fb96be46f2bbcf888bb3a39a39e2d648055"
+    }
+  },
+  "abbaye-e3": {
+    "titre": "Le Châtelet",
+    "theme": "Grand Degré",
+    "texte": "Comparaison des portes, de l’axe du perron et des murs de soutènement. Le nombre précis de marches reste à confirmer.",
+    "photo": {
+      "author": "Ptyx",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page_url": "https://commons.wikimedia.org/wiki/File:2026_Abbaye_du_Mont_Saint-Michel._Entr%C3%A9e_du_Ch%C3%A2telet.jpg",
+      "title": "2026 Abbaye du Mont Saint-Michel. Entrée du Châtelet.jpg",
+      "note": "Entrée du Châtelet dans l’axe du perron. La photo cadre les deux tours de plus près.",
+      "path": "Traverse/References/par-zone/portes-chatelet-grand-degre/chatelet/commons/montee-chatelet-grand-degre_014.jpg",
+      "sha256": "96a7f345ab4dbc845e8836a82ba958e1a47b58f4b71a2605c4f104c2ee5216d2"
+    }
+  },
+  "Gardes": {
+    "titre": "La salle des Gardes",
+    "theme": "Grand Degré",
+    "texte": "Contrôle de l’entrée et de la continuité de la montée. Les dispositions intérieures sont celles de la restitution."
+  },
+  "Machicoulis": {
+    "titre": "Sous les mâchicoulis",
+    "theme": "Grand Degré",
+    "texte": "Les joints du parapet forment quatre assises, les culées portent une patine verte. Le profil des contremarches est conservé.",
+    "photo": {
+      "author": "GoginkLobabi",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "title": "Escalier_du_Grand_Degr%C3%A9_-_abbaye_du_Mont-Saint-Michel.jpg",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Escalier_du_Grand_Degr%C3%A9_-_abbaye_du_Mont-Saint-Michel.jpg",
+      "note": "",
+      "path": "Traverse/References/Machicoulis.jpg",
+      "sha256": "51974916a22a2f514a54590ac7d6860933272389e376807a959f700bb150e221"
+    }
+  },
+  "Passerelle": {
+    "titre": "La passerelle couverte",
+    "theme": "Grand Degré",
+    "texte": "Trois poteaux et deux bandes d’essentes découpées rythment chaque face. Les bois sont grisés et les vitrages moins métalliques.",
+    "photo": {
+      "author": "John Samuel",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "title": "Escalier_du_Grand_Degr%C3%A9_%28Abbey_of_Mont_Saint-Michel%29_02.jpg",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Escalier_du_Grand_Degr%C3%A9_%28Abbey_of_Mont_Saint-Michel%29_02.jpg",
+      "note": "",
+      "path": "Traverse/References/Passerelle.jpg",
+      "sha256": "059b396172af1799b9db9970507a445ed4e51cca51e7e7b351670c21f0d36398"
+    }
+  },
+  "Gaultier": {
+    "titre": "Le portail du Saut-Gaultier",
+    "theme": "Grand Degré",
+    "texte": "Ajout de la croix, de l’arc de décharge, des joints et de huit socles. La porte reste ouverte pour la visite.",
+    "photo": {
+      "author": "AlSepPhoenix",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Mont_Saint-Michel_-_Abbaye_-_Eglise_-_Porte_sud_(01).jpg",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Mont_Saint-Michel_-_Abbaye_-_Eglise_-_Porte_sud_(01).jpg",
+      "note": "",
+      "path": "Traverse/References/Gaultier.jpg",
+      "sha256": "3d67bc9a0c41e7427168422c51d26223b10a28b7d1a4626184ed3a0533bbe7a4"
+    }
+  },
+  "abbaye-i6": {
+    "titre": "Le seuil du portail sud",
+    "theme": "Grand Degré",
+    "texte": "La corde qui coupait l’itinéraire a été masquée. Les potelets sont conservés, comme sur la photo.",
+    "photo": {
+      "author": "AlSepPhoenix",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Mont_Saint-Michel_-_Abbaye_-_Eglise_-_Porte_sud_(01).jpg",
+      "title": "Mont Saint-Michel - Abbaye - Eglise - Porte sud (01).jpg",
+      "note": "Photo de référence du portail sud de l’abbatiale au Saut-Gaultier. Cadrage vertical plus étroit.",
+      "path": "Traverse/References/Gaultier.jpg",
+      "sha256": "3d67bc9a0c41e7427168422c51d26223b10a28b7d1a4626184ed3a0533bbe7a4"
+    }
+  },
+  "Maquettes": {
+    "titre": "La salle des maquettes",
+    "theme": "Grand Degré",
+    "texte": "Contrôle du passage qui relie le haut du Grand Degré à la terrasse occidentale."
+  },
+  "Nef": {
+    "titre": "La nef romane",
+    "theme": "Église et Merveille",
+    "texte": "La charpente était orangée et les liens très sombres. Les lames sont assombries, les liens plus clairs et les bancs moins lumineux. La perspective s’appuie sur les marches et l’anneau du plafond.",
+    "photo": {
+      "author": "Ibex73",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "title": "Interior_of_Abbatiale_de_Mont_Saint-Michel_PA00110460_%284%29.jpg",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Interior_of_Abbatiale_de_Mont_Saint-Michel_PA00110460_%284%29.jpg",
+      "note": "",
+      "path": "Traverse/References/Nef.jpg",
+      "sha256": "a5a6023aa6e5132102022caa556ce309af63f9d31306b2c3555bfdb649e54a0c"
+    }
+  },
+  "Sanctuaire": {
+    "titre": "Le sanctuaire",
+    "theme": "Église et Merveille",
+    "texte": "Les trois tons du sol émaillé sont approfondis. Les voûtains perdent leur dominante rose et six lames ferment la trappe de l’oculus. Les motifs fins du triforium sont simplifiés.",
+    "photo": {
+      "author": "Antoine Lamielle",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "title": "2017-04_Abbey_of_Mont_Saint-Michel_07.jpg",
+      "page_url": "https://commons.wikimedia.org/wiki/File:2017-04_Abbey_of_Mont_Saint-Michel_07.jpg",
+      "note": "",
+      "path": "Traverse/References/Sanctuaire.jpg",
+      "sha256": "ef77dee01bcfaa8bc4bfbe2db74382dbd2bb20ac1cae389f632c836e10c34662"
+    }
+  },
+  "Cloitre": {
+    "titre": "Le préau du cloître",
+    "theme": "Église et Merveille",
+    "texte": "Le jardin conserve la pelouse et la rive minérale visibles sur les vues récentes. Les haies qui figurent sur les photos plus anciennes n’ont pas été réintroduites.",
+    "photo": {
+      "author": "Anjelayo",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "title": "Abbaye du Mont Saint Michel, le cloître 1.jpg",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Abbaye_du_Mont_Saint_Michel%2C_le_clo%C3%AEtre_1.jpg",
+      "note": "Cloître, colonnettes, arcades, galerie et jardin",
+      "path": "externes/Cloitre2.jpg",
+      "sha256": "cf389d7218ea9e246a4dbdcb6382fa483121ff94f09e8f7b874381426f3cfbf6"
+    }
+  },
+  "Galerie": {
+    "titre": "La galerie occidentale",
+    "theme": "Église et Merveille",
+    "texte": "La banquette et les appuis se superposaient sur 17,3 cm. Huit sommets encaissés de 2 mm suppriment la bande noire sans modifier la hauteur d’assise.",
+    "photo": {
+      "author": "AlSepPhoenix",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Mont Saint-Michel - Abbaye - Cloitre (05).jpg",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Mont_Saint-Michel_-_Abbaye_-_Cloitre_%2805%29.jpg",
+      "note": "Cloître, galerie aux trois baies",
+      "path": "externes/Galerie.jpg",
+      "sha256": "5095d990ada919e7a5c738ea6b06db95e1d6ec8078ed8d48027475f27d38d073"
+    }
+  },
+  "Refectoire": {
+    "titre": "Le réfectoire",
+    "theme": "Église et Merveille",
+    "texte": "Le revers du logis voisin occultait la croix et le bas des fenêtres. Six sommets ont été déplacés pour dégager la salle. Les tables sont plus sombres et cirées. Deux bancs en chêne ont été glissés sous les plateaux pour dégager la circulation. La couleur du lambris et des terres cuites est atténuée.",
+    "photo": {
+      "author": "AlSepPhoenix",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Mont_Saint-Michel_-_Abbaye_-_Refectoire_(02).jpg",
+      "title": "Mont Saint-Michel - Abbaye - Refectoire (02).jpg",
+      "path": "Traverse/References/par-zone/abbaye/interieur/refectoire/commons/merveille-refectoire_029.jpg",
+      "sha256": "1ff8a60d8856c50ee050400b424f74d5e4ad8ce698af3bd40436a4461757bb17"
+    }
+  },
+  "F01": {
+    "titre": "La salle des Hôtes",
+    "theme": "Salles basses",
+    "texte": "Les rives de 809 dalles reculent de 5 mm pour rendre les joints polis lisibles. La pierre du mur est moins contrastée.",
+    "photo": {
+      "author": "Jorge Láscar",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "title": "Salle_des_H%C3%B4tes_-_Mont_St_Michel_(32924270865).jpg",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Salle_des_H%C3%B4tes_-_Mont_St_Michel_(32924270865).jpg",
+      "note": "",
+      "path": "Traverse/References/F01.jpg",
+      "sha256": "9005eacefef20317a452bd7be772c88e82aaabfdc32e4eb942c83602eaf1683b"
+    }
+  },
+  "F02": {
+    "titre": "Les deux cheminées",
+    "theme": "Salles basses",
+    "texte": "Les six fûts libres ont un granite plus blond. Les traces de suie sont distinctes dans les foyers.",
+    "photo": {
+      "author": "AlSepPhoenix",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Mont_Saint-Michel_-_Abbaye_-_Salle_Hotes_(02).jpg",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Mont_Saint-Michel_-_Abbaye_-_Salle_Hotes_(02).jpg",
+      "note": "",
+      "path": "Traverse/References/F02.jpg",
+      "sha256": "4d6fc4df7756f4d9ff7cc6754d3f93971db8e64d1820e9d76f8864467e8967bd"
+    }
+  },
+  "F03": {
+    "titre": "Les trois passages",
+    "theme": "Salles basses",
+    "texte": "Les portes et le mur sud permettent de comparer l’implantation. Le battant de gauche est fermé dans le modèle.",
+    "photo": {
+      "author": "Jorge Láscar from Melbourne, Australia",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Columns_af_the_Salle_des_H%C3%B4tes_-_Mont_St_Michel_(32109417843).jpg",
+      "title": "Columns af the Salle des Hôtes - Mont St Michel (32109417843).jpg",
+      "path": "Traverse/References/par-zone/abbaye/interieur/salle-des-hotes/commons/fondations-salle-des-hotes_031.jpg",
+      "sha256": "f20ed21832e1969ffa393a3bb3fe8604aa50d0a1c2110f10d0c8184fab4f2d81"
+    }
+  },
+  "F04": {
+    "titre": "Les chapiteaux",
+    "theme": "Salles basses",
+    "texte": "Les six chapiteaux libres ont reçu chacun douze boutons. Le relief du plâtre a été réduit. La sculpture reste stylisée.",
+    "photo": {
+      "author": "AlSepPhoenix",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Mont_Saint-Michel_-_Abbaye_-_Salle_Hotes_(03).jpg",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Mont_Saint-Michel_-_Abbaye_-_Salle_Hotes_(03).jpg",
+      "note": "",
+      "path": "Traverse/References/F04.jpg",
+      "sha256": "6b72881ce0d4f73af616a3ae4c375c885e869479eb54ee22bc580528294c3c32"
+    }
+  },
+  "F05": {
+    "titre": "Le panneau aux quadrilobes",
+    "theme": "Salles basses",
+    "texte": "Les cercles répétitifs ont été remplacés par quatre quadrilobes et leur bordure à volutes.",
+    "photo": {
+      "author": "Parsifall",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "title": "Abbaye_du_Mont-Saint-Michel,_Crypte_des_Gros_Piliers.jpg",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Abbaye_du_Mont-Saint-Michel,_Crypte_des_Gros_Piliers.jpg",
+      "note": "",
+      "path": "Traverse/References/F05.jpg",
+      "sha256": "797f9d7bf634205b245d6f986f7590654ae514dbe40a86db98cbea2324697b08"
+    }
+  },
+  "F06": {
+    "titre": "La rosace",
+    "theme": "Salles basses",
+    "texte": "Cette caméra vise le second tapis. Le motif est bordé de deux rangées de feuilles et la lumière locale est renforcée.",
+    "photo": {
+      "author": "Thomas Doussau",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "title": "Crypte_des_gros_piliers,_abbaye_du_Mont-Saint-Michel.jpg",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Crypte_des_gros_piliers,_abbaye_du_Mont-Saint-Michel.jpg",
+      "note": "",
+      "path": "Traverse/References/F06.jpg",
+      "sha256": "c95fb24f5167c5db1030f28ad79d8d30e59e1fa57badf1caf55b5478461fb183"
+    }
+  },
+  "F07": {
+    "titre": "Le puits de lumière",
+    "theme": "Salles basses",
+    "texte": "Les quatorze barreaux sont épaissis. La lumière est plus froide et moins forte pour préserver la lecture de la paroi.",
+    "photo": {
+      "author": "Ptyx",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "title": "2019_09_mt_st_michel_crypte_des_gros_piliers_-_ouverture_vers_le_choeur_de_l_abbatiale_02.jpg",
+      "page_url": "https://commons.wikimedia.org/wiki/File:2019_09_mt_st_michel_crypte_des_gros_piliers_-_ouverture_vers_le_choeur_de_l_abbatiale_02.jpg",
+      "note": "",
+      "path": "Traverse/References/F07.jpg",
+      "sha256": "b0d9ee864446327c403e9ad45bed21ff1f7893dd63d9bfde2759d6d81ea2fd27"
+    }
+  },
+  "F08": {
+    "titre": "Les Gros Piliers",
+    "theme": "Salles basses",
+    "texte": "Les cylindres de mortier reculent de 5 mm sur vingt-deux supports pour éviter les traînées verticales à travers la pierre.",
+    "photo": {
+      "author": "Zairon",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "title": "Le_Mont-Saint-Michel_Abbaye_de_Mont-Saint-Michel_Krypta_der_dicken_Pfeiler_2.jpg",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Le_Mont-Saint-Michel_Abbaye_de_Mont-Saint-Michel_Krypta_der_dicken_Pfeiler_2.jpg",
+      "note": "",
+      "path": "Traverse/References/F08.jpg",
+      "sha256": "8543c9702445a9e4472e0594fd52526be7dc956d7d6787e0cbb17d0fcb841121"
+    }
+  },
+  "F09": {
+    "titre": "La statue de la crypte",
+    "theme": "Salles basses",
+    "texte": "Le manteau reçoit deux galons en relief ponctués de bleu. L’or est plus pâle et le globe éclairci. Visage et broderies restent stylisés.",
+    "photo": {
+      "author": "Ptyx",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "title": "2023_11_mt_st_michel_gros_piliers_vierge_noire_01.jpg",
+      "page_url": "https://commons.wikimedia.org/wiki/File:2023_11_mt_st_michel_gros_piliers_vierge_noire_01.jpg",
+      "note": "",
+      "path": "Traverse/References/F09.jpg",
+      "sha256": "50ca5f975aca8f00371d870ec7907b41996b35b908d9f7ba4c43840e429b3bf1"
+    }
+  },
+  "interieurs-a-c1": {
+    "titre": "Maison C",
+    "theme": "Intérieurs du bourg",
+    "texte": "Vérification des surfaces, des seuils et du mobilier. Cet intérieur est scénographique. Il ne constitue pas un relevé du local réel."
+  },
+  "interieurs-a-b1": {
+    "titre": "Maison B",
+    "theme": "Intérieurs du bourg",
+    "texte": "Vérification des surfaces, des seuils et du mobilier. Cet intérieur est scénographique. Il ne constitue pas un relevé du local réel."
+  },
+  "interieurs-b-logis-1": {
+    "titre": "Le logis 067",
+    "theme": "Intérieurs du bourg",
+    "texte": "Quatre socles et quatre gonds relient le lit clos au sol et ses battants au bâti. Cet intérieur est scénographique. Il ne constitue pas un relevé du local réel."
+  },
+  "interieurs-b-atelier-1": {
+    "titre": "L’atelier 089",
+    "theme": "Intérieurs du bourg",
+    "texte": "Les consoles du pan de bois extérieur dégagent la fenêtre. Cet intérieur est scénographique. Il ne constitue pas un relevé du local réel."
+  },
+  "interieurs-existants-auberge-1": {
+    "titre": "L’auberge",
+    "theme": "Intérieurs du bourg",
+    "texte": "Vérification des surfaces, des seuils et du mobilier. Cet intérieur est scénographique. Il ne constitue pas un relevé du local réel."
+  },
+  "interieurs-existants-gres-1": {
+    "titre": "Grès de la baie",
+    "theme": "Intérieurs du bourg",
+    "texte": "Vérification des surfaces, des seuils et du mobilier. Cet intérieur est scénographique. Il ne constitue pas un relevé du local réel."
+  },
+  "interieurs-existants-venelles-1": {
+    "titre": "La maison des venelles",
+    "theme": "Intérieurs du bourg",
+    "texte": "Vérification des surfaces, des seuils et du mobilier. Cet intérieur est scénographique. Il ne constitue pas un relevé du local réel."
+  },
+  "interieurs-existants-fournil-1": {
+    "titre": "Le fournil",
+    "theme": "Intérieurs du bourg",
+    "texte": "Vérification des surfaces, des seuils et du mobilier. Cet intérieur est scénographique. Il ne constitue pas un relevé du local réel."
+  },
+  "interieurs-existants-marees-1": {
+    "titre": "L’atelier des Marées",
+    "theme": "Intérieurs du bourg",
+    "texte": "Les feuilles imprimées de l’étendoir disposent désormais de coordonnées de texture. Cet intérieur est scénographique. Il ne constitue pas un relevé du local réel."
+  },
+  "interieurs-existants-marine-1": {
+    "titre": "Le cabinet de marine",
+    "theme": "Intérieurs du bourg",
+    "texte": "Vérification des surfaces, des seuils et du mobilier. Cet intérieur est scénographique. Il ne constitue pas un relevé du local réel."
+  },
+  "Orbite000": {
+    "titre": "Autour de la flèche · 000°",
+    "theme": "Tour sur 360°",
+    "texte": "Caméra à 150 m de l’axe, nord à 0°, rotation dans le sens horaire. Contrôle des lignes de toiture et des occultations. Seuls les détails communs sont rapprochés de la photo.",
+    "photo": {
+      "author": "Zairon",
+      "license": "CC BY-SA 4.0",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Le_Mont-Saint-Michel_Abbaye_de_Mont-Saint-Michel_Abbatiale_%26_Clo%C3%AEtre_5.jpg",
+      "title": "Le Mont-Saint-Michel Abbaye de Mont-Saint-Michel Abbatiale & Cloître 5.jpg",
+      "note": "Depuis le cloître, pignons superposés et pinacles à gauche. Seuls ces détails sont comparables.",
+      "path": "Traverse/References/par-zone/abbaye/exterieur/pignon-nord/commons/abbatiale-exterieur-fleche_026.jpg",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sha256": "c028e40c7658c6ab92f3bed041cfa5fe15814dd0b9d15107fd2a88e7ff2ef955"
+    }
+  },
+  "Orbite023": {
+    "titre": "Autour de la flèche · 023°",
+    "theme": "Tour sur 360°",
+    "texte": "Caméra à 150 m de l’axe, nord à 0°, rotation dans le sens horaire. Contrôle des lignes de toiture et des occultations. Seuls les détails communs sont rapprochés de la photo.",
+    "photo": {
+      "author": "Nikater",
+      "license": "Public domain",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Mont_Saint-Michel,_Wattwanderung05.jpg",
+      "title": "Mont Saint-Michel, Wattwanderung05.jpg",
+      "note": "Depuis le nord-nord-est, seule la silhouette lointaine de l’abbaye est lisible.",
+      "path": "Traverse/References/par-zone/site/greve-chaussee-passerelle/commons/exterieur-vue-baie_016.jpg",
+      "sha256": "0f8704b4eda8ccfcd92ad8e38943e2070fbda9eeb7ad7a77d80f7b2d24b8c44e"
+    }
+  },
+  "Orbite045": {
+    "titre": "Autour de la flèche · 045°",
+    "theme": "Tour sur 360°",
+    "texte": "Caméra à 150 m de l’axe, nord à 0°, rotation dans le sens horaire. Contrôle des lignes de toiture et des occultations. Seuls les détails communs sont rapprochés de la photo.",
+    "photo": {
+      "author": "HerrAdams",
+      "license": "CC BY-SA 4.0",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Mont_Saint-Michel_SW,_2008-06.jpg",
+      "title": "Mont Saint-Michel SW, 2008-06.jpg",
+      "note": "Angle nord-est. Le mur de la Merveille masque une partie du chevet vu du sol.",
+      "path": "Traverse/References/par-zone/abbaye/exterieur/chevet-arcs-boutants/commons/abbatiale-exterieur-fleche_014.jpg",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sha256": "8806e2c44ae163d7fdd7223440762079ce988e8fc04318ce195a253ddf30ec44"
+    }
+  },
+  "Orbite068": {
+    "titre": "Autour de la flèche · 068°",
+    "theme": "Tour sur 360°",
+    "texte": "Caméra à 150 m de l’axe, nord à 0°, rotation dans le sens horaire. Contrôle des lignes de toiture et des occultations. Seuls les détails communs sont rapprochés de la photo.",
+    "photo": {
+      "author": "Elliesram13",
+      "license": "CC BY-SA 3.0",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Abbaye_du_Mont_st_michel.JPG",
+      "title": "Abbaye du Mont st michel.JPG",
+      "note": "Face nord-est des contreforts et des pinacles. Le premier plan masque le bas des murs.",
+      "path": "Traverse/References/par-zone/abbaye/exterieur/vues-generales-abbaye/commons/abbaye-exterieur-divers_030.jpg",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sha256": "0bb4640525d5966a323ad60ab8652e8bad678a5da77e2fbb37ae6a3b36094068"
+    }
+  },
+  "Orbite090": {
+    "titre": "Autour de la flèche · 090°",
+    "theme": "Tour sur 360°",
+    "texte": "Caméra à 150 m de l’axe, nord à 0°, rotation dans le sens horaire. Contrôle des lignes de toiture et des occultations. Seuls les détails communs sont rapprochés de la photo.",
+    "photo": {
+      "author": "Selmoval",
+      "license": "CC BY-SA 4.0",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Mont_Saint_Michel_2019_13.jpg",
+      "title": "Mont Saint Michel 2019 13.jpg",
+      "note": "Contreforts et pinacles du chevet vus de l’est, en forte contre-plongée.",
+      "path": "Traverse/References/par-zone/abbaye/exterieur/vues-generales-abbaye/commons/abbaye-exterieur-divers_060.jpg",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sha256": "b67066af5ff43ee54a45b17693c7ffdcb57b274b372970e075ae7a6ed3c0ab80"
+    }
+  },
+  "Orbite113": {
+    "titre": "Autour de la flèche · 113°",
+    "theme": "Tour sur 360°",
+    "texte": "Caméra à 150 m de l’axe, nord à 0°, rotation dans le sens horaire. Contrôle des lignes de toiture et des occultations. Seuls les détails communs sont rapprochés de la photo.",
+    "photo": {
+      "author": "Giladtop",
+      "license": "CC BY-SA 4.0",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Mont-Saint-Michel_at_sunset.jpg",
+      "title": "Mont-Saint-Michel at sunset.jpg",
+      "note": "Vue aérienne est-sud-est. L’éclairage en contre-jour limite la comparaison des teintes.",
+      "path": "Traverse/References/par-zone/site/vues-aeriennes/commons/depuis-E/aerien_001.jpg",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sha256": "7f4fb69aa466cb861a954d9747a999159193b3b96de36fe0828837dd9ad365b1"
+    }
+  },
+  "Orbite135": {
+    "titre": "Autour de la flèche · 135°",
+    "theme": "Tour sur 360°",
+    "texte": "Caméra à 150 m de l’axe, nord à 0°, rotation dans le sens horaire. Contrôle des lignes de toiture et des occultations. Seuls les détails communs sont rapprochés de la photo.",
+    "photo": {
+      "author": "Amaustan",
+      "license": "CC BY-SA 4.0",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Mont-Saint-Michel_vu_du_ciel.jpg",
+      "title": "Mont-Saint-Michel vu du ciel.jpg",
+      "note": "Vue aérienne sud-est du chevet, du bras sud et des logis. La photo englobe tout le Mont.",
+      "path": "Traverse/References/par-zone/site/vues-aeriennes/commons/depuis-SE/aerien_004.jpg",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sha256": "d879af6c47fd526a14b4d0b026bcf7ec579e0fd4355d5a57c87166a0a0d4007d"
+    }
+  },
+  "Orbite158": {
+    "titre": "Autour de la flèche · 158°",
+    "theme": "Tour sur 360°",
+    "texte": "Caméra à 150 m de l’axe, nord à 0°, rotation dans le sens horaire. Contrôle des lignes de toiture et des occultations. Seuls les détails communs sont rapprochés de la photo.",
+    "photo": {
+      "author": "Accord14",
+      "license": "CC BY-SA 4.0",
+      "page_url": "https://commons.wikimedia.org/wiki/File:MONT._ST._MICHEL.jpg",
+      "title": "MONT. ST. MICHEL.jpg",
+      "note": "Depuis la passerelle au sud-sud-est. Comparer la silhouette et la position des logis.",
+      "path": "Traverse/References/par-zone/site/vues-lointaines-baie/commons/depuis-SE/exterieur-vue-baie_066.jpg",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sha256": "5d361cf27f04adbc6c04464d7dca0987ee27a5293957cdbece02b4b90f809ec5"
+    }
+  },
+  "Orbite180": {
+    "titre": "Autour de la flèche · 180°",
+    "theme": "Tour sur 360°",
+    "texte": "Caméra à 150 m de l’axe, nord à 0°, rotation dans le sens horaire. Contrôle des lignes de toiture et des occultations. Seuls les détails communs sont rapprochés de la photo.",
+    "photo": {
+      "author": "Liberaler Humanist",
+      "license": "CC BY-SA 3.0",
+      "page_url": "https://commons.wikimedia.org/wiki/File:LH-0920-38.jpg",
+      "title": "LH-0920-38.jpg",
+      "note": "Face sud vue depuis le sol. On distingue la tour, le chœur et les logis.",
+      "path": "Traverse/References/par-zone/site/vues-lointaines-baie/commons/depuis-S/exterieur-vue-baie_151.jpg",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sha256": "df048a76dd54101635f94edeb4b5bc2aacd71a9c76cfd999ac5426e512dc4a46"
+    }
+  },
+  "Orbite203": {
+    "titre": "Autour de la flèche · 203°",
+    "theme": "Tour sur 360°",
+    "texte": "Caméra à 150 m de l’axe, nord à 0°, rotation dans le sens horaire. Contrôle des lignes de toiture et des occultations. Seuls les détails communs sont rapprochés de la photo.",
+    "photo": {
+      "author": "David Brossard",
+      "license": "CC BY-SA 2.0",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Le_Mont-Saint-Michel_(33352789353).jpg",
+      "title": "Le Mont-Saint-Michel (33352789353).jpg",
+      "note": "Les Fanils et les logis se détachent sur le flanc sud-ouest. Le toit de la nef est caché.",
+      "path": "Traverse/References/par-zone/site/vues-lointaines-baie/commons/depuis-S/exterieur-vue-baie_153.jpg",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "sha256": "48c4fe50ad4952391c1acf5b9a91fe79a8e1abb3a4b86c3c468f489aa477bbd2"
+    }
+  },
+  "Orbite225": {
+    "titre": "Autour de la flèche · 225°",
+    "theme": "Tour sur 360°",
+    "texte": "Caméra à 150 m de l’axe, nord à 0°, rotation dans le sens horaire. Contrôle des lignes de toiture et des occultations. Seuls les détails communs sont rapprochés de la photo.",
+    "photo": {
+      "author": "Jordiferrer",
+      "license": "CC BY-SA 4.0",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Mont_Saint-Michel_-_Near_the_entrance_to_the_Abbey_03.JPG",
+      "title": "Mont Saint-Michel - Near the entrance to the Abbey 03.JPG",
+      "note": "Angle sud-ouest de la croisée, avec la tourelle et les galeries. Vue depuis la terrasse basse.",
+      "path": "Traverse/References/par-zone/abbaye/exterieur/fleche-tour-croisee/commons/abbatiale-exterieur-fleche_046.jpg",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sha256": "20f109489ffea0cb72e278c808c3810e9e9bbd14af61588d7d7a2957c3123086"
+    }
+  },
+  "Orbite248": {
+    "titre": "Autour de la flèche · 248°",
+    "theme": "Tour sur 360°",
+    "texte": "Caméra à 150 m de l’axe, nord à 0°, rotation dans le sens horaire. Contrôle des lignes de toiture et des occultations. Seuls les détails communs sont rapprochés de la photo.",
+    "photo": {
+      "author": "Antoine Lamielle",
+      "license": "CC BY-SA 4.0",
+      "page_url": "https://commons.wikimedia.org/wiki/File:2017-04_Abbey_of_Mont_Saint-Michel_04.jpg",
+      "title": "2017-04 Abbey of Mont Saint-Michel 04.jpg",
+      "note": "Sur la terrasse ouest, façade et dépendances de part et d’autre du portail.",
+      "path": "Traverse/References/par-zone/abbaye/exterieur/facade-ouest-terrasse/commons/terrasse-ouest-facade_005.jpg",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sha256": "baa73ea946fb9914718f0ea833367c8b2964b3835d9a43e6c9c4c287ac936955"
+    }
+  },
+  "Orbite270": {
+    "titre": "Autour de la flèche · 270°",
+    "theme": "Tour sur 360°",
+    "texte": "Caméra à 150 m de l’axe, nord à 0°, rotation dans le sens horaire. Contrôle des lignes de toiture et des occultations. Seuls les détails communs sont rapprochés de la photo.",
+    "photo": {
+      "author": "Tanya Dedyukhina",
+      "license": "CC BY 3.0",
+      "page_url": "https://commons.wikimedia.org/wiki/File:%D0%9B%D0%B5_%D0%9C%D0%BE%D0%BD-%D0%A1%D0%B5%D0%BD-%D0%9C%D0%B8%D1%88%D0%B5%D0%BB%D1%8C_-_panoramio_(21).jpg",
+      "title": "Ле Мон-Сен-Мишель - panoramio (21).jpg",
+      "note": "Vue rapprochée de la façade occidentale. Comparer la position du fronton et du clocher.",
+      "path": "Traverse/References/par-zone/abbaye/exterieur/facade-ouest-terrasse/commons/terrasse-ouest-facade_035.jpg",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "sha256": "67fcbc180ed8bc750c48b0b05bb10cd2187131cbf8a0c89f7489381ab985a8ba"
+    }
+  },
+  "Orbite293": {
+    "titre": "Autour de la flèche · 293°",
+    "theme": "Tour sur 360°",
+    "texte": "Caméra à 150 m de l’axe, nord à 0°, rotation dans le sens horaire. Contrôle des lignes de toiture et des occultations. Seuls les détails communs sont rapprochés de la photo.",
+    "photo": {
+      "author": "Giorgio Galeotti",
+      "license": "CC BY 4.0",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Bell_Tower_-_Abbey_of_Mont_Saint-Michel,_Le_Mont-Saint-Michel,_France_-_August_14,_2018_01.jpg",
+      "title": "Bell Tower - Abbey of Mont Saint-Michel, Le Mont-Saint-Michel, France - August 14, 2018 01.jpg",
+      "note": "Depuis l’ouest-nord-ouest. Seuls le flanc de la nef et la tour émergent des arbres.",
+      "path": "Traverse/References/par-zone/abbaye/exterieur/fleche-tour-croisee/commons/abbatiale-exterieur-fleche_044.jpg",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "sha256": "cad8b9a367f05bb44ef7a1a37845fe670d6e29abb532eda7caa78ae1018219b6"
+    }
+  },
+  "Orbite315": {
+    "titre": "Autour de la flèche · 315°",
+    "theme": "Tour sur 360°",
+    "texte": "Caméra à 150 m de l’axe, nord à 0°, rotation dans le sens horaire. Contrôle des lignes de toiture et des occultations. Seuls les détails communs sont rapprochés de la photo.",
+    "photo": {
+      "author": "Sergey Ashmarin",
+      "license": "CC BY-SA 3.0",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Mont_Saint-Michel_from_seaside_-_France_-_panoramio.jpg",
+      "title": "Mont Saint-Michel from seaside - France - panoramio.jpg",
+      "note": "Le bois, la Merveille et la chapelle Saint-Aubert vus de la baie au nord-ouest.",
+      "path": "Traverse/References/par-zone/site/vues-lointaines-baie/commons/depuis-NO/exterieur-vue-baie_108.jpg",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sha256": "becb8c5426bede63159f703df36b6579812013e11f1840afe9a490bdf5721b66"
+    }
+  },
+  "Orbite338": {
+    "titre": "Autour de la flèche · 338°",
+    "theme": "Tour sur 360°",
+    "texte": "Caméra à 150 m de l’axe, nord à 0°, rotation dans le sens horaire. Contrôle des lignes de toiture et des occultations. Seuls les détails communs sont rapprochés de la photo.",
+    "photo": {
+      "author": "Zairon",
+      "license": "CC BY-SA 4.0",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Le_Mont-Saint-Michel_Abbaye_de_Mont-Saint-Michel_Abbatiale_%26_Clo%C3%AEtre_3.jpg",
+      "title": "Le Mont-Saint-Michel Abbaye de Mont-Saint-Michel Abbatiale & Cloître 3.jpg",
+      "note": "Pignons et verrière du bras nord vus du cloître, dans l’axe du transept.",
+      "path": "Traverse/References/par-zone/abbaye/exterieur/pignon-nord/commons/abbatiale-exterieur-fleche_033.jpg",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sha256": "36c8cdbd846d9e62d8839257e4a7362fd54c1b1dc0a9bcc478413b26837202a0"
+    }
+  }
+}
