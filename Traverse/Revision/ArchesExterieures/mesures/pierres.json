@@ -1,0 +1,184 @@
+{
+  "fichier": "Traverse-Exterieurs.blend",
+  "sha256": "53a2a9df64ea8e85837e34b4b50b16d43d58150928d6438edecc06c9ec3bb642",
+  "version_bpy": [
+    4,
+    5,
+    17
+  ],
+  "methode": "Pièces connexes par les arêtes du maillage enregistré. Volume signé par triangulation de chaque pièce. Aire UV par polygone et par couche. Les contacts entre pièces et les auto-intersections ne sont pas évalués.",
+  "exclus": [
+    "Logis abbatiaux • front méridional",
+    "Tribunes et bâtiments monastiques"
+  ],
+  "seuils": {
+    "volume_m3": 1e-12,
+    "longueur_m": 1e-08,
+    "aire_m2": 1e-12,
+    "aire_uv": 1e-11
+  },
+  "objets": 8,
+  "totaux": {
+    "pieces": 4182,
+    "volumes_positifs": 4182,
+    "sommets": 191933,
+    "aretes": 333763,
+    "faces": 150194,
+    "triangles": 367138
+  },
+  "alertes": [],
+  "par_objet": {
+    "Beffroi • voussures et chapiteaux des triplets": {
+      "pieces": 2532,
+      "sommets": 108064,
+      "aretes": 183392,
+      "faces": 80392,
+      "triangles": 206000,
+      "volumes_positifs": 2532,
+      "volume_min_m3": 0.001172782511936029,
+      "volume_max_m3": 0.008616954898541451,
+      "aire_min_m2": 0.0003527965942571355,
+      "longueur_min_m": 0.011646089957440623,
+      "uv": {
+        "Granite en mètres": {
+          "faces": 80392,
+          "aire_uv_min": 0.0005162385541552794
+        }
+      },
+      "anomalies": {}
+    },
+    "Cloître • triple archivolte du bras nord": {
+      "pieces": 400,
+      "sommets": 26222,
+      "aretes": 45800,
+      "faces": 20378,
+      "triangles": 50844,
+      "volumes_positifs": 400,
+      "volume_min_m3": 0.0032292269793225458,
+      "volume_max_m3": 0.29215909758309566,
+      "aire_min_m2": 7.782544057721583e-05,
+      "longueur_min_m": 0.005970927572591501,
+      "uv": {
+        "Taille en mètres": {
+          "faces": 20378,
+          "aire_uv_min": 7.781848125887336e-05
+        }
+      },
+      "anomalies": {}
+    },
+    "Merveille occidentale • Assises du cloître": {
+      "pieces": 360,
+      "sommets": 4320,
+      "aretes": 7200,
+      "faces": 3600,
+      "triangles": 7200,
+      "volumes_positifs": 360,
+      "volume_min_m3": 0.002254805185840439,
+      "volume_max_m3": 0.028735902158104613,
+      "aire_min_m2": 0.0006522122613747653,
+      "longueur_min_m": 0.005655073834047767,
+      "uv": {
+        "Coupe du granit": {
+          "faces": 3600,
+          "aire_uv_min": 0.00046119759343810074
+        }
+      },
+      "anomalies": {}
+    },
+    "Merveille occidentale • Grande verrière des Chevaliers": {
+      "pieces": 36,
+      "sommets": 1824,
+      "aretes": 3264,
+      "faces": 1512,
+      "triangles": 3504,
+      "volumes_positifs": 36,
+      "volume_min_m3": 0.017053656215538948,
+      "volume_max_m3": 0.020176439522481077,
+      "aire_min_m2": 0.0001311160530735665,
+      "longueur_min_m": 0.0055075764335988445,
+      "uv": {
+        "Coupe du granit": {
+          "faces": 1512,
+          "aire_uv_min": 8.7728520611563e-05
+        }
+      },
+      "anomalies": {}
+    },
+    "Merveille occidentale • Triplet sur la baie": {
+      "pieces": 84,
+      "sommets": 13056,
+      "aretes": 24288,
+      "faces": 11400,
+      "triangles": 25776,
+      "volumes_positifs": 84,
+      "volume_min_m3": 0.002591185062260054,
+      "volume_max_m3": 0.014112980420447108,
+      "aire_min_m2": 7.29942496058757e-05,
+      "longueur_min_m": 0.003997802734375,
+      "uv": {
+        "Coupe du granit": {
+          "faces": 11400,
+          "aire_uv_min": 5.464265564114612e-05
+        }
+      },
+      "anomalies": {}
+    },
+    "Saut-Gaultier • arc rampant et deux arcs brisés": {
+      "pieces": 125,
+      "sommets": 3759,
+      "aretes": 6699,
+      "faces": 3190,
+      "triangles": 7018,
+      "volumes_positifs": 125,
+      "volume_min_m3": 0.03534149439783538,
+      "volume_max_m3": 0.3230796703065796,
+      "aire_min_m2": 0.0004032285184593566,
+      "longueur_min_m": 0.011425018310546875,
+      "uv": {
+        "Gaultier • pierre de taille": {
+          "faces": 3190,
+          "aire_uv_min": 0.00040313897625310346
+        }
+      },
+      "anomalies": {}
+    },
+    "Terrasse ouest • claveaux et retours des arcades étagées": {
+      "pieces": 210,
+      "sommets": 5820,
+      "aretes": 10392,
+      "faces": 4992,
+      "triangles": 10800,
+      "volumes_positifs": 210,
+      "volume_min_m3": 0.0037540066748651124,
+      "volume_max_m3": 1.1578984483666086,
+      "aire_min_m2": 0.0002979533637731309,
+      "longueur_min_m": 0.006749148218579755,
+      "uv": {
+        "Pierre en mètres": {
+          "faces": 4992,
+          "aire_uv_min": 0.00024152747937478125
+        }
+      },
+      "anomalies": {}
+    },
+    "Voussures • portail du Grand Degré": {
+      "pieces": 435,
+      "sommets": 28868,
+      "aretes": 52728,
+      "faces": 24730,
+      "triangles": 55996,
+      "volumes_positifs": 435,
+      "volume_min_m3": 0.0001364524348952967,
+      "volume_max_m3": 0.26864546726319083,
+      "aire_min_m2": 0.00010684352295388328,
+      "longueur_min_m": 0.0022716032262334023,
+      "uv": {
+        "Grand Degré": {
+          "faces": 24730,
+          "aire_uv_min": 8.890340983379883e-05
+        }
+      },
+      "anomalies": {}
+    }
+  }
+}
