@@ -4,6 +4,18 @@ Depuis la baie jusqu’à la crypte des Gros Piliers, cette reconstruction indé
 
 [Site de téléchargement](https://bdubois-builds.github.io/mont-saint-michel-3d/) · [Atelier de montage, plan par plan](https://bdubois-builds.github.io/mont-saint-michel-3d/atelier.html) · [Tous les fichiers de la version 1.0](https://github.com/bdubois-builds/mont-saint-michel-3d/releases/tag/v1.0.0) · [Guide pour Claude et prompt de réalisation](CLAUDE.md) · [Crédits et licences](Credits.md)
 
+## Film de référence · Entre la pierre et la lumière
+
+[**Voir la V18 · Le vol**](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/refs/heads/main/Films/Archives/V18/Projection-V18.mp4) · [Télécharger la copie originale](Films/Archives/V18/README.md) · [Crédits du film](Films/Archives/V18/Credits.md)
+
+Une traversée de 90 secondes, de la mer aux voûtes de l’abbatiale. Le film comprend 66 secondes de vol continu. La seconde piste audio permet de l’écouter sans narration.
+
+[![Douze images du film, de la baie au cloître et à l’abbatiale](Films/Archives/V18/Parcours-V18.jpg)](Films/Archives/V18/README.md)
+
+La branche `main` réunit le film, les [archives de montage](Films/Archives/README.md), les [références par zone](Traverse/References/par-zone/INDEX.md), les [comparaisons photographiques](Traverse/References/photos/README.md) et les [études du village](Traverse/Construction/Rue/LIRE.md).
+
+Les scripts de la tour et du transept sont disponibles pour les essais dans une copie de travail. [La tourelle d’escalier](Traverse/References/photos/benchmark/pilote-tourelle/README.md) reste une étude facultative. La balustrade sud voisine est encore trop haute. Ces scripts ne modifient ni le film déjà rendu ni la maquette distribuée dans l’édition 1.0.
+
 ## Ouvrir ou remonter le projet
 
 | Objectif | Téléchargement |
