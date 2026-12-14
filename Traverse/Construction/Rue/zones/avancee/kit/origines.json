@@ -1,0 +1,14 @@
+[
+ {
+  "fichier": "tube-bombarde.glb",
+  "invite": "The bare gun tube of a 15th-century wrought-iron bombard, alone, lying perfectly horizontal: a long thick cylinder of heavily corroded dark brown rusty iron, made of longitudinal iron staves bound by many slightly raised iron hoops along its whole length, uneven pitted surface, a wide open round muzzle at the front with a thick rim, a slightly narrower closed powder chamber at the rear with one small iron lifting ring on top, length about five times its outer diameter, no carriage, no wheels, no wooden bed, no stand, no base, no cannonballs, no text, single isolated object",
+  "invite_negative": "wheels, carriage, wooden bed, stand, base, cannonballs, smooth cast bronze barrel, decorations, text",
+  "task_id": "01a25886-3eb5-70b3-9b7d-233a0a2d7cbb",
+  "model_id": "01a25887-6076-7d13-be45-acde28ac14c6",
+  "date": "2026-12-09",
+  "outil": "Tripo 3D v3.5-20261108",
+  "droits": "à confirmer selon l'abonnement Tripo du propriétaire",
+  "triangles": 15964,
+  "conversion": "kit/convertir.mjs, textures 1024 px"
+ }
+]

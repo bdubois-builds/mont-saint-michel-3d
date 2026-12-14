@@ -1,0 +1,230 @@
+[
+ {
+  "ouvrage": "devanture : volets verts absents de la façade réelle",
+  "objet": "Baies   ·   Hôtel principal des Établissements Poulard",
+  "sommets_masques": 1416,
+  "triangles_masques": 2360,
+  "etat": "îlots masqués par modificateur, non supprimés"
+ },
+ {
+  "ouvrage": "devanture : volets verts absents de la façade réelle",
+  "objet": "Vitrage et détails · Baies   ·   Hôtel principal des Établ",
+  "sommets_masques": 4960,
+  "triangles_masques": 2480,
+  "etat": "îlots masqués par modificateur, non supprimés"
+ },
+ {
+  "ouvrage": "devanture",
+  "objet": "porte-menu",
+  "pos": [
+   34.76,
+   -110.74,
+   9.72
+  ],
+  "support": "trumeau de granit",
+  "etat": "posé"
+ },
+ {
+  "ouvrage": "devanture",
+  "objet": "Cour du Boulevard   ·   devanture rouge 01",
+  "type": "devanture",
+  "longueur": 8.68,
+  "sol": [
+   8.19,
+   8.31,
+   8.41
+  ],
+  "normale": [
+   -0.201,
+   -0.98,
+   -0.0
+  ],
+  "triangles": 1404,
+  "etat": "construit"
+ },
+ {
+  "ouvrage": "devanture",
+  "objet": "Cour du Boulevard   ·   galerie vitrée rouge 02",
+  "type": "galerie",
+  "longueur": 5.26,
+  "sol": [
+   8.29,
+   8.36,
+   8.41
+  ],
+  "normale": [
+   -0.201,
+   -0.98,
+   -0.0
+  ],
+  "triangles": 828,
+  "etat": "construit"
+ },
+ {
+  "ouvrage": "pont-levis : ancien platelage sombre posé en travers",
+  "objet": "Passages piétons • tablier, galerie, tour et coursive",
+  "sommets_masques": 120,
+  "triangles_masques": 180,
+  "etat": "îlots masqués par modificateur, non supprimés"
+ },
+ {
+  "ouvrage": "pont-levis : garde-corps de métal noir",
+  "objet": "Pont-levis • flèches, chaînes et herse",
+  "sommets_masques": 256,
+  "triangles_masques": 384,
+  "etat": "îlots masqués par modificateur, non supprimés"
+ },
+ {
+  "ouvrage": "pont-levis",
+  "objet": "Pont-levis   ·   platelage de chêne grisé",
+  "planches": 15,
+  "triangles": 204,
+  "etat": "construit"
+ },
+ {
+  "ouvrage": "pont-levis",
+  "objet": "Pont-levis   ·   garde-corps de bois à treillis",
+  "panneaux": 7,
+  "lignes": [
+   [
+    [
+     37.32,
+     -112.57,
+     8.35
+    ],
+    [
+     39.0,
+     -112.85,
+     8.44
+    ],
+    [
+     41.2,
+     -112.24,
+     8.44
+    ]
+   ],
+   [
+    [
+     37.52,
+     -117.68,
+     8.31
+    ],
+    [
+     39.8,
+     -115.72,
+     8.44
+    ],
+    [
+     42.0,
+     -115.11,
+     8.44
+    ]
+   ]
+  ],
+  "triangles": 956,
+  "etat": "construit"
+ },
+ {
+  "ouvrage": "halle",
+  "emprise": [
+   [
+    16.57,
+    -120.21
+   ],
+   [
+    33.34,
+    -117.82
+   ],
+   [
+    33.2,
+    -115.52
+   ],
+   [
+    19.83,
+    -110.97
+   ]
+  ],
+  "rive": [
+   [
+    19.83,
+    -110.96
+   ],
+   [
+    33.2,
+    -115.51
+   ]
+  ],
+  "longueur": 14.12,
+  "profondeur": [
+   12.34,
+   10.91,
+   9.48,
+   8.05,
+   6.62,
+   5.18
+  ],
+  "sols": [
+   7.83,
+   7.94,
+   8.03,
+   8.12,
+   8.19,
+   8.29
+  ],
+  "sol_halle": [
+   8.05,
+   8.51
+  ],
+  "sabliere": 11.14,
+  "pente_deg": 11.4
+ },
+ {
+  "ouvrage": "halle : bâtiment de pierre fermé remplacé par la halle ouverte",
+  "masques": [
+   "029   La Terrasse",
+   "Baies   ·   La Terrasse",
+   "Couverture · Baies   ·   La Terrasse",
+   "Joints debout • 029   La Terrasse",
+   "Moellons • 029   La Terrasse",
+   "Vitrage et détails · Baies   ·   La Terrasse"
+  ],
+  "etat": "masqués, non supprimés"
+ },
+ {
+  "ouvrage": "halle",
+  "objet": "Halle de la cour du Boulevard   ·   charpente et appentis",
+  "travees": 5,
+  "chevrons": 24,
+  "triangles": 1104,
+  "etat": "construit"
+ },
+ {
+  "ouvrage": "halle",
+  "objet": "Halle de la cour du Boulevard   ·   garde-corps en croix de Sa",
+  "croix": 8,
+  "triangles": 336,
+  "etat": "construit"
+ },
+ {
+  "ouvrage": "halle",
+  "lumieres": [
+   [
+    19.67,
+    -115.82,
+    11.6
+   ],
+   [
+    25.39,
+    -116.56,
+    11.37
+   ],
+   [
+    31.1,
+    -117.29,
+    11.13
+   ]
+  ],
+  "watts": 75.0,
+  "etat": "posées (interprétation)"
+ }
+]

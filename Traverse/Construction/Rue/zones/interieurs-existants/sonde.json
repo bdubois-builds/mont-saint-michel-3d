@@ -1,0 +1,10782 @@
+{
+ "pieces": [
+  {
+   "nom": "Auberge Saint-Pierre",
+   "idx": 10,
+   "o": [
+    100.68916095,
+    -78.29788920000001,
+    8.2944
+   ],
+   "u": [
+    -0.4404868834336152,
+    -0.8977590464723487
+   ],
+   "W": 6.5,
+   "D": 7.2,
+   "H": 2.75,
+   "sol": [
+    7.991,
+    "Pavés taillés • Avancée et Grande Rue.001"
+   ],
+   "plafond": null,
+   "murs": {
+    "fond": [
+     0.36,
+     "010   Restaurant L'Auberge Saint-Pierre"
+    ],
+    "gauche": [
+     0.0,
+     "010   Restaurant L'Auberge Saint-Pierre"
+    ],
+    "droite": [
+     3.9,
+     "Vitrage et détails · Baies   ·   Maison.033"
+    ]
+   },
+   "mobilier": [
+    {
+     "n": "Saint-Pierre • Lambris, poutres et miroir",
+     "t": "MESH",
+     "bb": [
+      99.502,
+      -84.52,
+      8.294,
+      108.855,
+      -75.5,
+      11.044
+     ],
+     "mats": [
+      "Auberge • Chêne fumé X",
+      "Auberge • Chêne fumé Y",
+      "Auberge • Chêne fumé Z",
+      "Auberge • Fonte ancienne"
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Cuivres et buffet",
+     "t": "MESH",
+     "bb": [
+      101.658,
+      -83.922,
+      8.294,
+      108.85,
+      -76.422,
+      10.487
+     ],
+     "mats": [
+      "Auberge • Chêne fumé X",
+      "Auberge • Chêne fumé Y",
+      "Auberge • Chêne fumé Z",
+      "Auberge • Lin miel"
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Âtre de granit et feu de bois",
+     "t": "MESH",
+     "bb": [
+      105.978,
+      -82.65,
+      8.294,
+      107.937,
+      -80.097,
+      11.051
+     ],
+     "mats": [
+      "Auberge • Chêne fumé Y",
+      "Auberge • Fonte ancienne",
+      "Auberge • Laiton",
+      "Auberge • Cristal"
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Flambée",
+     "t": "LIGHT",
+     "bb": null,
+     "mats": [],
+     "loc": [
+      106.7,
+      -81.25,
+      9.0
+     ],
+     "energie": 4.599999904632568,
+     "genre": "POINT",
+     "couleur": [
+      1.0,
+      0.25,
+      0.02
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Couronne",
+     "t": "LIGHT",
+     "bb": null,
+     "mats": [],
+     "loc": [
+      104.45,
+      -80.14,
+      10.68
+     ],
+     "energie": 38.0,
+     "genre": "POINT",
+     "couleur": [
+      1.0,
+      0.7,
+      0.42
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Applique",
+     "t": "LIGHT",
+     "bb": null,
+     "mats": [],
+     "loc": [
+      103.25,
+      -76.25,
+      10.2
+     ],
+     "energie": 8.199999809265137,
+     "genre": "POINT",
+     "couleur": [
+      1.0,
+      0.7,
+      0.42
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Applique.001",
+     "t": "LIGHT",
+     "bb": null,
+     "mats": [],
+     "loc": [
+      107.49,
+      -78.34,
+      10.2
+     ],
+     "energie": 8.199999809265137,
+     "genre": "POINT",
+     "couleur": [
+      1.0,
+      0.7,
+      0.42
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Poutre",
+     "t": "LIGHT",
+     "bb": null,
+     "mats": [],
+     "loc": [
+      102.82,
+      -77.54,
+      10.67
+     ],
+     "energie": 16.0,
+     "genre": "AREA",
+     "couleur": [
+      1.0,
+      0.78,
+      0.59
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Poutre.001",
+     "t": "LIGHT",
+     "bb": null,
+     "mats": [],
+     "loc": [
+      104.61,
+      -78.42,
+      10.67
+     ],
+     "energie": 16.0,
+     "genre": "AREA",
+     "couleur": [
+      1.0,
+      0.78,
+      0.59
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Poutre.002",
+     "t": "LIGHT",
+     "bb": null,
+     "mats": [],
+     "loc": [
+      106.33,
+      -79.26,
+      10.67
+     ],
+     "energie": 16.0,
+     "genre": "AREA",
+     "couleur": [
+      1.0,
+      0.78,
+      0.59
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Applique.002",
+     "t": "LIGHT",
+     "bb": null,
+     "mats": [],
+     "loc": [
+      100.64,
+      -81.57,
+      10.2
+     ],
+     "energie": 8.199999809265137,
+     "genre": "POINT",
+     "couleur": [
+      1.0,
+      0.7,
+      0.42
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Applique.003",
+     "t": "LIGHT",
+     "bb": null,
+     "mats": [],
+     "loc": [
+      104.88,
+      -83.66,
+      10.2
+     ],
+     "energie": 8.199999809265137,
+     "genre": "POINT",
+     "couleur": [
+      1.0,
+      0.7,
+      0.42
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Poutre.003",
+     "t": "LIGHT",
+     "bb": null,
+     "mats": [],
+     "loc": [
+      101.39,
+      -80.44,
+      10.67
+     ],
+     "energie": 16.0,
+     "genre": "AREA",
+     "couleur": [
+      1.0,
+      0.78,
+      0.59
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Poutre.004",
+     "t": "LIGHT",
+     "bb": null,
+     "mats": [],
+     "loc": [
+      103.19,
+      -81.33,
+      10.67
+     ],
+     "energie": 16.0,
+     "genre": "AREA",
+     "couleur": [
+      1.0,
+      0.78,
+      0.59
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Poutre.005",
+     "t": "LIGHT",
+     "bb": null,
+     "mats": [],
+     "loc": [
+      104.91,
+      -82.17,
+      10.67
+     ],
+     "energie": 16.0,
+     "genre": "AREA",
+     "couleur": [
+      1.0,
+      0.78,
+      0.59
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Lustre à huit feux et luminaires",
+     "t": "MESH",
+     "bb": [
+      100.323,
+      -84.0,
+      9.789,
+      107.806,
+      -75.908,
+      11.016
+     ],
+     "mats": [
+      "Auberge • Fonte ancienne",
+      "Auberge • Laiton",
+      "Auberge • Cire",
+      "Auberge • Ampoule opaline"
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Lumière des vitrages",
+     "t": "LIGHT",
+     "bb": null,
+     "mats": [],
+     "loc": [
+      101.03,
+      -78.46,
+      9.58
+     ],
+     "energie": 69.0,
+     "genre": "AREA",
+     "couleur": [
+      0.8,
+      0.86,
+      1.0
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Table et chemins de lin",
+     "t": "MESH",
+     "bb": [
+      102.41,
+      -77.978,
+      8.294,
+      103.658,
+      -76.702,
+      9.055
+     ],
+     "mats": [
+      "Auberge • Chêne fumé X",
+      "Auberge • Chêne fumé Y",
+      "Auberge • Chêne fumé Z",
+      "Auberge • Lin miel"
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Fleurs et service.001",
+     "t": "MESH",
+     "bb": [
+      102.867,
+      -77.598,
+      9.055,
+      103.124,
+      -77.248,
+      9.302
+     ],
+     "mats": [
+      "Auberge • Lin miel",
+      "Auberge • Laiton",
+      "Auberge • Faïence",
+      "Auberge • Cire"
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Chaise de velours",
+     "t": "MESH",
+     "bb": [
+      102.125,
+      -77.305,
+      8.294,
+      102.733,
+      -76.736,
+      9.273
+     ],
+     "mats": [
+      "Auberge • Chêne fumé X",
+      "Auberge • Chêne fumé Y",
+      "Auberge • Chêne fumé Z",
+      "Auberge • Velours à rinceaux"
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Couvert • éventail en lin et cristallerie",
+     "t": "MESH",
+     "bb": [
+      102.596,
+      -77.525,
+      9.053,
+      103.067,
+      -77.019,
+      9.233
+     ],
+     "mats": [
+      "Auberge • Lin safran",
+      "Auberge • Laiton",
+      "Auberge • Argenterie",
+      "Auberge • Faïence"
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Chaise de velours.001",
+     "t": "MESH",
+     "bb": [
+      103.246,
+      -77.86,
+      8.294,
+      103.869,
+      -77.268,
+      9.273
+     ],
+     "mats": [
+      "Auberge • Chêne fumé X",
+      "Auberge • Chêne fumé Y",
+      "Auberge • Chêne fumé Z",
+      "Auberge • Velours à rinceaux"
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Couvert • éventail en lin et cristalleri",
+     "t": "MESH",
+     "bb": [
+      102.999,
+      -77.661,
+      9.053,
+      103.472,
+      -77.154,
+      9.233
+     ],
+     "mats": [
+      "Auberge • Lin safran",
+      "Auberge • Laiton",
+      "Auberge • Argenterie",
+      "Auberge • Faïence"
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Table et chemins de lin.001",
+     "t": "MESH",
+     "bb": [
+      104.04,
+      -79.133,
+      8.294,
+      105.569,
+      -77.285,
+      9.055
+     ],
+     "mats": [
+      "Auberge • Chêne fumé X",
+      "Auberge • Chêne fumé Y",
+      "Auberge • Chêne fumé Z",
+      "Auberge • Lin miel"
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Fleurs et service.002",
+     "t": "MESH",
+     "bb": [
+      104.704,
+      -78.324,
+      9.054,
+      104.988,
+      -77.94,
+      9.353
+     ],
+     "mats": [
+      "Auberge • Lin miel",
+      "Auberge • Fonte ancienne",
+      "Auberge • Laiton",
+      "Auberge • Faïence"
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Chaise de velours.002",
+     "t": "MESH",
+     "bb": [
+      104.109,
+      -77.879,
+      8.294,
+      104.73,
+      -77.29,
+      9.273
+     ],
+     "mats": [
+      "Auberge • Chêne fumé X",
+      "Auberge • Chêne fumé Y",
+      "Auberge • Chêne fumé Z",
+      "Auberge • Velours à rinceaux"
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Couvert • éventail en lin et cristaller",
+     "t": "MESH",
+     "bb": [
+      104.526,
+      -78.057,
+      9.053,
+      105.01,
+      -77.543,
+      9.233
+     ],
+     "mats": [
+      "Auberge • Lin miel",
+      "Auberge • Lin safran",
+      "Auberge • Laiton",
+      "Auberge • Argenterie"
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Chaise de velours.003",
+     "t": "MESH",
+     "bb": [
+      105.203,
+      -78.453,
+      8.294,
+      105.821,
+      -77.868,
+      9.273
+     ],
+     "mats": [
+      "Auberge • Chêne fumé X",
+      "Auberge • Chêne fumé Y",
+      "Auberge • Chêne fumé Z",
+      "Auberge • Velours à rinceaux"
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Couvert • éventail en lin et cristaller.001",
+     "t": "MESH",
+     "bb": [
+      104.935,
+      -78.19,
+      9.053,
+      105.417,
+      -77.678,
+      9.233
+     ],
+     "mats": [
+      "Auberge • Lin miel",
+      "Auberge • Lin safran",
+      "Auberge • Laiton",
+      "Auberge • Argenterie"
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Chaise de velours.004",
+     "t": "MESH",
+     "bb": [
+      103.813,
+      -78.596,
+      8.294,
+      104.448,
+      -77.981,
+      9.273
+     ],
+     "mats": [
+      "Auberge • Chêne fumé X",
+      "Auberge • Chêne fumé Y",
+      "Auberge • Chêne fumé Z",
+      "Auberge • Velours à rinceaux"
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Service • omelette et salade",
+     "t": "MESH",
+     "bb": [
+      104.198,
+      -78.737,
+      9.053,
+      104.683,
+      -78.202,
+      9.233
+     ],
+     "mats": [
+      "Auberge • Lin safran",
+      "Auberge • Laiton",
+      "Auberge • Argenterie",
+      "Auberge • Faïence"
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Chaise de velours.005",
+     "t": "MESH",
+     "bb": [
+      104.913,
+      -79.148,
+      8.294,
+      105.536,
+      -78.556,
+      9.273
+     ],
+     "mats": [
+      "Auberge • Chêne fumé X",
+      "Auberge • Chêne fumé Y",
+      "Auberge • Chêne fumé Z",
+      "Auberge • Velours à rinceaux"
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Service • omelette et salade.001",
+     "t": "MESH",
+     "bb": [
+      104.589,
+      -78.9,
+      9.053,
+      105.076,
+      -78.365,
+      9.233
+     ],
+     "mats": [
+      "Auberge • Lin safran",
+      "Auberge • Laiton",
+      "Auberge • Argenterie",
+      "Auberge • Faïence"
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Table et chemins de lin.002",
+     "t": "MESH",
+     "bb": [
+      105.839,
+      -79.913,
+      8.294,
+      107.368,
+      -78.065,
+      9.055
+     ],
+     "mats": [
+      "Auberge • Chêne fumé X",
+      "Auberge • Chêne fumé Y",
+      "Auberge • Chêne fumé Z",
+      "Auberge • Lin miel"
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Fleurs et service",
+     "t": "MESH",
+     "bb": [
+      106.494,
+      -79.113,
+      9.055,
+      106.799,
+      -78.719,
+      9.29
+     ],
+     "mats": [
+      "Auberge • Lin miel",
+      "Auberge • Laiton",
+      "Auberge • Faïence",
+      "Auberge • Cire"
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Chaise de velours.006",
+     "t": "MESH",
+     "bb": [
+      105.883,
+      -78.669,
+      8.294,
+      106.506,
+      -78.077,
+      9.273
+     ],
+     "mats": [
+      "Auberge • Chêne fumé X",
+      "Auberge • Chêne fumé Y",
+      "Auberge • Chêne fumé Z",
+      "Auberge • Velours à rinceaux"
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Couvert • éventail en lin et cristaller.002",
+     "t": "MESH",
+     "bb": [
+      106.326,
+      -78.836,
+      9.053,
+      106.808,
+      -78.324,
+      9.233
+     ],
+     "mats": [
+      "Auberge • Lin safran",
+      "Auberge • Laiton",
+      "Auberge • Argenterie",
+      "Auberge • Faïence"
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Chaise de velours.007",
+     "t": "MESH",
+     "bb": [
+      107.0,
+      -79.171,
+      8.294,
+      107.618,
+      -78.587,
+      9.273
+     ],
+     "mats": [
+      "Auberge • Chêne fumé X",
+      "Auberge • Chêne fumé Y",
+      "Auberge • Chêne fumé Z",
+      "Auberge • Velours à rinceaux"
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Couvert • éventail en lin et cristaller.003",
+     "t": "MESH",
+     "bb": [
+      106.734,
+      -78.97,
+      9.053,
+      107.216,
+      -78.458,
+      9.233
+     ],
+     "mats": [
+      "Auberge • Lin safran",
+      "Auberge • Laiton",
+      "Auberge • Argenterie",
+      "Auberge • Faïence"
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Chaise de velours.008",
+     "t": "MESH",
+     "bb": [
+      105.521,
+      -79.321,
+      8.294,
+      106.152,
+      -78.715,
+      9.273
+     ],
+     "mats": [
+      "Auberge • Chêne fumé X",
+      "Auberge • Chêne fumé Y",
+      "Auberge • Chêne fumé Z",
+      "Auberge • Velours à rinceaux"
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Couvert • éventail en lin et cristaller.004",
+     "t": "MESH",
+     "bb": [
+      105.99,
+      -79.52,
+      9.053,
+      106.472,
+      -79.008,
+      9.233
+     ],
+     "mats": [
+      "Auberge • Lin safran",
+      "Auberge • Laiton",
+      "Auberge • Argenterie",
+      "Auberge • Faïence"
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Chaise de velours.009",
+     "t": "MESH",
+     "bb": [
+      106.645,
+      -79.865,
+      8.294,
+      107.245,
+      -79.306,
+      9.273
+     ],
+     "mats": [
+      "Auberge • Chêne fumé X",
+      "Auberge • Chêne fumé Y",
+      "Auberge • Chêne fumé Z",
+      "Auberge • Velours à rinceaux"
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Couvert • éventail en lin et cristaller.005",
+     "t": "MESH",
+     "bb": [
+      106.402,
+      -79.652,
+      9.053,
+      106.873,
+      -79.145,
+      9.233
+     ],
+     "mats": [
+      "Auberge • Lin safran",
+      "Auberge • Laiton",
+      "Auberge • Argenterie",
+      "Auberge • Faïence"
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Table et chemins de lin.003",
+     "t": "MESH",
+     "bb": [
+      100.602,
+      -81.662,
+      8.294,
+      102.131,
+      -79.814,
+      9.055
+     ],
+     "mats": [
+      "Auberge • Chêne fumé X",
+      "Auberge • Chêne fumé Y",
+      "Auberge • Chêne fumé Z",
+      "Auberge • Lin miel"
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Fleurs et service.003",
+     "t": "MESH",
+     "bb": [
+      101.257,
+      -80.862,
+      9.055,
+      101.562,
+      -80.468,
+      9.29
+     ],
+     "mats": [
+      "Auberge • Lin miel",
+      "Auberge • Laiton",
+      "Auberge • Faïence",
+      "Auberge • Cire"
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Chaise de velours.010",
+     "t": "MESH",
+     "bb": [
+      100.598,
+      -80.419,
+      8.294,
+      101.229,
+      -79.812,
+      9.273
+     ],
+     "mats": [
+      "Auberge • Chêne fumé X",
+      "Auberge • Chêne fumé Y",
+      "Auberge • Chêne fumé Z",
+      "Auberge • Velours à rinceaux"
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Couvert • éventail en lin et cristaller.006",
+     "t": "MESH",
+     "bb": [
+      101.088,
+      -80.586,
+      9.053,
+      101.571,
+      -80.073,
+      9.233
+     ],
+     "mats": [
+      "Auberge • Lin miel",
+      "Auberge • Lin safran",
+      "Auberge • Laiton",
+      "Auberge • Argenterie"
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Chaise de velours.011",
+     "t": "MESH",
+     "bb": [
+      101.725,
+      -80.969,
+      8.294,
+      102.344,
+      -80.383,
+      9.273
+     ],
+     "mats": [
+      "Auberge • Chêne fumé X",
+      "Auberge • Chêne fumé Y",
+      "Auberge • Chêne fumé Z",
+      "Auberge • Velours à rinceaux"
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Couvert • éventail en lin et cristaller.007",
+     "t": "MESH",
+     "bb": [
+      101.5,
+      -80.717,
+      9.053,
+      101.972,
+      -80.21,
+      9.233
+     ],
+     "mats": [
+      "Auberge • Lin miel",
+      "Auberge • Lin safran",
+      "Auberge • Laiton",
+      "Auberge • Argenterie"
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Chaise de velours.012",
+     "t": "MESH",
+     "bb": [
+      100.335,
+      -81.11,
+      8.294,
+      100.967,
+      -80.503,
+      9.273
+     ],
+     "mats": [
+      "Auberge • Chêne fumé X",
+      "Auberge • Chêne fumé Y",
+      "Auberge • Chêne fumé Z",
+      "Auberge • Velours à rinceaux"
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Couvert • éventail en lin et cristaller.008",
+     "t": "MESH",
+     "bb": [
+      100.759,
+      -81.266,
+      9.053,
+      101.232,
+      -80.759,
+      9.233
+     ],
+     "mats": [
+      "Auberge • Lin miel",
+      "Auberge • Lin safran",
+      "Auberge • Laiton",
+      "Auberge • Argenterie"
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Chaise de velours.013",
+     "t": "MESH",
+     "bb": [
+      101.448,
+      -81.68,
+      8.294,
+      102.082,
+      -81.068,
+      9.273
+     ],
+     "mats": [
+      "Auberge • Chêne fumé X",
+      "Auberge • Chêne fumé Y",
+      "Auberge • Chêne fumé Z",
+      "Auberge • Velours à rinceaux"
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Couvert • éventail en lin et cristaller.009",
+     "t": "MESH",
+     "bb": [
+      101.162,
+      -81.403,
+      9.053,
+      101.641,
+      -80.892,
+      9.233
+     ],
+     "mats": [
+      "Auberge • Lin miel",
+      "Auberge • Lin safran",
+      "Auberge • Laiton",
+      "Auberge • Argenterie"
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Table et chemins de lin.004",
+     "t": "MESH",
+     "bb": [
+      102.514,
+      -82.245,
+      8.294,
+      103.761,
+      -80.969,
+      9.055
+     ],
+     "mats": [
+      "Auberge • Chêne fumé X",
+      "Auberge • Chêne fumé Y",
+      "Auberge • Chêne fumé Z",
+      "Auberge • Lin miel"
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Fleurs et service.004",
+     "t": "MESH",
+     "bb": [
+      102.971,
+      -81.865,
+      9.055,
+      103.228,
+      -81.515,
+      9.302
+     ],
+     "mats": [
+      "Auberge • Lin miel",
+      "Auberge • Laiton",
+      "Auberge • Faïence",
+      "Auberge • Cire"
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Chaise de velours.014",
+     "t": "MESH",
+     "bb": [
+      102.285,
+      -81.605,
+      8.294,
+      102.896,
+      -81.031,
+      9.273
+     ],
+     "mats": [
+      "Auberge • Chêne fumé X",
+      "Auberge • Chêne fumé Y",
+      "Auberge • Chêne fumé Z",
+      "Auberge • Velours à rinceaux"
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Couvert • éventail en lin et cristaller.010",
+     "t": "MESH",
+     "bb": [
+      102.692,
+      -81.796,
+      9.053,
+      103.174,
+      -81.284,
+      9.233
+     ],
+     "mats": [
+      "Auberge • Lin safran",
+      "Auberge • Laiton",
+      "Auberge • Argenterie",
+      "Auberge • Faïence"
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Chaise de velours.015",
+     "t": "MESH",
+     "bb": [
+      103.361,
+      -82.165,
+      8.294,
+      103.964,
+      -81.603,
+      9.273
+     ],
+     "mats": [
+      "Auberge • Chêne fumé X",
+      "Auberge • Chêne fumé Y",
+      "Auberge • Chêne fumé Z",
+      "Auberge • Velours à rinceaux"
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Couvert • éventail en lin et cristaller.011",
+     "t": "MESH",
+     "bb": [
+      103.103,
+      -81.928,
+      9.053,
+      103.576,
+      -81.421,
+      9.233
+     ],
+     "mats": [
+      "Auberge • Lin safran",
+      "Auberge • Laiton",
+      "Auberge • Argenterie",
+      "Auberge • Faïence"
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Table et chemins de lin.005",
+     "t": "MESH",
+     "bb": [
+      104.091,
+      -83.477,
+      8.294,
+      105.62,
+      -81.628,
+      9.055
+     ],
+     "mats": [
+      "Auberge • Chêne fumé X",
+      "Auberge • Chêne fumé Y",
+      "Auberge • Chêne fumé Z",
+      "Auberge • Lin miel"
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Fleurs et service.005",
+     "t": "MESH",
+     "bb": [
+      104.754,
+      -82.667,
+      9.054,
+      105.038,
+      -82.283,
+      9.353
+     ],
+     "mats": [
+      "Auberge • Lin miel",
+      "Auberge • Fonte ancienne",
+      "Auberge • Laiton",
+      "Auberge • Faïence"
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Chaise de velours.016",
+     "t": "MESH",
+     "bb": [
+      104.095,
+      -82.231,
+      8.294,
+      104.727,
+      -81.625,
+      9.273
+     ],
+     "mats": [
+      "Auberge • Chêne fumé X",
+      "Auberge • Chêne fumé Y",
+      "Auberge • Chêne fumé Z",
+      "Auberge • Velours à rinceaux"
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Couvert • éventail en lin et cristaller.012",
+     "t": "MESH",
+     "bb": [
+      104.582,
+      -82.397,
+      9.053,
+      105.057,
+      -81.888,
+      9.233
+     ],
+     "mats": [
+      "Auberge • Lin miel",
+      "Auberge • Lin safran",
+      "Auberge • Laiton",
+      "Auberge • Argenterie"
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Chaise de velours.017",
+     "t": "MESH",
+     "bb": [
+      105.211,
+      -82.781,
+      8.294,
+      105.831,
+      -82.194,
+      9.273
+     ],
+     "mats": [
+      "Auberge • Chêne fumé X",
+      "Auberge • Chêne fumé Y",
+      "Auberge • Chêne fumé Z",
+      "Auberge • Velours à rinceaux"
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Couvert • éventail en lin et cristaller.013",
+     "t": "MESH",
+     "bb": [
+      104.985,
+      -82.533,
+      9.053,
+      105.468,
+      -82.021,
+      9.233
+     ],
+     "mats": [
+      "Auberge • Lin miel",
+      "Auberge • Lin safran",
+      "Auberge • Laiton",
+      "Auberge • Argenterie"
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Chaise de velours.018",
+     "t": "MESH",
+     "bb": [
+      103.818,
+      -82.942,
+      8.294,
+      104.44,
+      -82.352,
+      9.273
+     ],
+     "mats": [
+      "Auberge • Chêne fumé X",
+      "Auberge • Chêne fumé Y",
+      "Auberge • Chêne fumé Z",
+      "Auberge • Velours à rinceaux"
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Couvert • éventail en lin et cristaller.014",
+     "t": "MESH",
+     "bb": [
+      104.246,
+      -83.081,
+      9.053,
+      104.722,
+      -82.573,
+      9.233
+     ],
+     "mats": [
+      "Auberge • Lin miel",
+      "Auberge • Lin safran",
+      "Auberge • Laiton",
+      "Auberge • Argenterie"
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Chaise de velours.019",
+     "t": "MESH",
+     "bb": [
+      104.932,
+      -83.478,
+      8.294,
+      105.562,
+      -82.873,
+      9.273
+     ],
+     "mats": [
+      "Auberge • Chêne fumé X",
+      "Auberge • Chêne fumé Y",
+      "Auberge • Chêne fumé Z",
+      "Auberge • Velours à rinceaux"
+     ]
+    },
+    {
+     "n": "Saint-Pierre • Couvert • éventail en lin et cristaller.015",
+     "t": "MESH",
+     "bb": [
+      104.652,
+      -83.216,
+      9.053,
+      105.127,
+      -82.707,
+      9.233
+     ],
+     "mats": [
+      "Auberge • Lin miel",
+      "Auberge • Lin safran",
+      "Auberge • Laiton",
+      "Auberge • Argenterie"
+     ]
+    },
+    {
+     "n": "Mobilier • auberge",
+     "t": "EMPTY",
+     "bb": [
+      100.958,
+      -78.43,
+      8.294,
+      100.958,
+      -78.43,
+      8.294
+     ],
+     "mats": []
+    }
+   ],
+   "cameras": [
+    {
+     "n": "Auberge Saint-Pierre • entrée",
+     "x": 101.515,
+     "y": -78.185,
+     "zc": 9.904,
+     "az": 124.45,
+     "pitch": -2.63,
+     "lens": 19.4,
+     "sensor": 36.0,
+     "fit": "AUTO",
+     "fov": 85.71,
+     "dof": false,
+     "sous": [
+      8.279,
+      "Doublage • murs, plafond et plinthes"
+     ],
+     "expo": null
+    },
+    {
+     "n": "Auberge Saint-Pierre • détail",
+     "x": 102.448,
+     "y": -79.791,
+     "zc": 9.854,
+     "az": 82.77,
+     "pitch": -5.32,
+     "lens": 20.84,
+     "sensor": 36.0,
+     "fit": "AUTO",
+     "fov": 81.64,
+     "dof": false,
+     "sous": [
+      8.294,
+      "Dalles en pierre blonde"
+     ],
+     "expo": null
+    },
+    {
+     "n": "Auberge Saint-Pierre • vers la rue",
+     "x": 105.432,
+     "y": -81.004,
+     "zc": 9.864,
+     "az": 307.48,
+     "pitch": -1.64,
+     "lens": 20.0,
+     "sensor": 36.0,
+     "fit": "AUTO",
+     "fov": 83.97,
+     "dof": false,
+     "sous": [
+      8.292,
+      "Dalles en pierre blonde"
+     ],
+     "expo": null
+    },
+    {
+     "n": "Auberge Saint-Pierre • seuil",
+     "x": 97.407,
+     "y": -78.403,
+     "zc": 9.864,
+     "az": 91.55,
+     "pitch": -1.04,
+     "lens": 20.0,
+     "sensor": 36.0,
+     "fit": "AUTO",
+     "fov": 83.97,
+     "dof": false,
+     "sous": [
+      8.088,
+      "Pavés taillés • Avancée et Grande Rue.003"
+     ],
+     "expo": null
+    }
+   ]
+  },
+  {
+   "nom": "Grès de la baie",
+   "idx": 61,
+   "o": [
+    105.05344231202663,
+    -59.435899227248385,
+    10.202599999999999
+   ],
+   "u": [
+    0.42178309395013697,
+    0.9066967638951018
+   ],
+   "W": 4.85,
+   "D": 5.4,
+   "H": 2.67,
+   "sol": [
+    11.339,
+    "Moellons • 061   Maison"
+   ],
+   "plafond": [
+    11.606,
+    "Moellons • 061   Maison"
+   ],
+   "murs": {
+    "fond": [
+     0.14,
+     "Moellons • 061   Maison"
+    ],
+    "gauche": [
+     0.0,
+     "061   Maison"
+    ],
+    "droite": [
+     0.01,
+     "Moellons • 061   Maison"
+    ]
+   },
+   "mobilier": [
+    {
+     "n": "Atelier • Comptoir",
+     "t": "MESH",
+     "bb": [
+      100.117,
+      -58.771,
+      10.203,
+      101.766,
+      -56.275,
+      11.211
+     ],
+     "mats": [
+      "Baie • ardoise",
+      "Baie • chêne",
+      "Baie • noyer",
+      "Baie • or"
+     ]
+    },
+    {
+     "n": "Atelier • Vase",
+     "t": "MESH",
+     "bb": [
+      100.33,
+      -58.479,
+      11.211,
+      100.686,
+      -58.123,
+      11.59
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • vert"
+     ]
+    },
+    {
+     "n": "Atelier • Gerbe",
+     "t": "MESH",
+     "bb": [
+      100.029,
+      -58.775,
+      11.474,
+      100.965,
+      -57.863,
+      12.151
+     ],
+     "mats": [
+      "Baie • lin",
+      "Baie • paille",
+      "Baie • violet",
+      "Baie • épis"
+     ]
+    },
+    {
+     "n": "Atelier • Clochette",
+     "t": "MESH",
+     "bb": [
+      100.846,
+      -58.078,
+      11.211,
+      101.03,
+      -57.893,
+      11.312
+     ],
+     "mats": [
+      "Baie • noyer",
+      "Baie • or"
+     ]
+    },
+    {
+     "n": "Atelier • Paquet",
+     "t": "MESH",
+     "bb": [
+      101.131,
+      -56.855,
+      11.211,
+      101.501,
+      -56.477,
+      11.378
+     ],
+     "mats": [
+      "Baie • kraft",
+      "Baie • ruban"
+     ]
+    },
+    {
+     "n": "Atelier • Paquet.001",
+     "t": "MESH",
+     "bb": [
+      101.157,
+      -56.832,
+      11.348,
+      101.475,
+      -56.5,
+      11.495
+     ],
+     "mats": [
+      "Baie • kraft",
+      "Baie • ruban"
+     ]
+    },
+    {
+     "n": "Atelier • Paquet.002",
+     "t": "MESH",
+     "bb": [
+      100.85,
+      -57.175,
+      11.211,
+      101.23,
+      -56.784,
+      11.384
+     ],
+     "mats": [
+      "Baie • ardoise",
+      "Baie • kraft"
+     ]
+    },
+    {
+     "n": "Atelier • Carte",
+     "t": "MESH",
+     "bb": [
+      100.641,
+      -58.355,
+      11.211,
+      100.832,
+      -58.212,
+      11.228
+     ],
+     "mats": [
+      "Baie • cartes",
+      "Baie • papier"
+     ]
+    },
+    {
+     "n": "Atelier • Carte.001",
+     "t": "MESH",
+     "bb": [
+      100.671,
+      -58.283,
+      11.227,
+      100.874,
+      -58.118,
+      11.244
+     ],
+     "mats": [
+      "Baie • cartes",
+      "Baie • papier"
+     ]
+    },
+    {
+     "n": "Atelier • Carte.002",
+     "t": "MESH",
+     "bb": [
+      100.706,
+      -58.209,
+      11.243,
+      100.915,
+      -58.026,
+      11.26
+     ],
+     "mats": [
+      "Baie • cartes",
+      "Baie • papier"
+     ]
+    },
+    {
+     "n": "Atelier • Lutrin",
+     "t": "MESH",
+     "bb": [
+      101.189,
+      -57.272,
+      11.211,
+      101.388,
+      -57.065,
+      11.409
+     ],
+     "mats": [
+      "Baie • noyer",
+      "Baie • or"
+     ]
+    },
+    {
+     "n": "Atelier • Assiette",
+     "t": "MESH",
+     "bb": [
+      101.186,
+      -57.331,
+      11.234,
+      101.358,
+      -56.998,
+      11.554
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • marine",
+      "Baie • motif"
+     ]
+    },
+    {
+     "n": "Atelier • Lambris",
+     "t": "MESH",
+     "bb": [
+      98.87,
+      -59.278,
+      10.205,
+      101.03,
+      -54.846,
+      12.872
+     ],
+     "mats": [
+      "Baie • ardoise",
+      "Baie • chêne",
+      "Baie • fil",
+      "Baie • noyer"
+     ]
+    },
+    {
+     "n": "Atelier • Enseigne",
+     "t": "MESH",
+     "bb": [
+      99.555,
+      -57.963,
+      11.709,
+      100.426,
+      -56.199,
+      12.427
+     ],
+     "mats": [
+      "Baie • cartes",
+      "Baie • chêne",
+      "Baie • noyer",
+      "Baie • or"
+     ]
+    },
+    {
+     "n": "Atelier • Affiche",
+     "t": "MESH",
+     "bb": [
+      99.036,
+      -58.893,
+      11.573,
+      99.396,
+      -58.239,
+      12.552
+     ],
+     "mats": [
+      "Baie • cartes",
+      "Baie • chêne",
+      "Baie • noyer",
+      "Baie • or"
+     ]
+    },
+    {
+     "n": "Atelier • Suspension",
+     "t": "MESH",
+     "bb": [
+      100.298,
+      -58.981,
+      12.37,
+      100.819,
+      -58.46,
+      12.864
+     ],
+     "mats": [
+      "Baie • ardoise",
+      "Baie • opaline",
+      "Baie • or"
+     ]
+    },
+    {
+     "n": "Atelier • Suspension.001",
+     "t": "LIGHT",
+     "bb": null,
+     "mats": [],
+     "loc": [
+      100.56,
+      -58.72,
+      12.35
+     ],
+     "energie": 7.0,
+     "genre": "AREA",
+     "couleur": [
+      1.0,
+      0.72,
+      0.46
+     ]
+    },
+    {
+     "n": "Atelier • Affiche.001",
+     "t": "MESH",
+     "bb": [
+      100.448,
+      -55.859,
+      11.573,
+      100.808,
+      -55.205,
+      12.552
+     ],
+     "mats": [
+      "Baie • cartes",
+      "Baie • chêne",
+      "Baie • noyer",
+      "Baie • or"
+     ]
+    },
+    {
+     "n": "Atelier • Suspension.002",
+     "t": "MESH",
+     "bb": [
+      101.35,
+      -56.719,
+      12.37,
+      101.871,
+      -56.199,
+      12.864
+     ],
+     "mats": [
+      "Baie • ardoise",
+      "Baie • opaline",
+      "Baie • or"
+     ]
+    },
+    {
+     "n": "Atelier • Suspension.003",
+     "t": "LIGHT",
+     "bb": null,
+     "mats": [],
+     "loc": [
+      101.61,
+      -56.46,
+      12.35
+     ],
+     "energie": 7.0,
+     "genre": "AREA",
+     "couleur": [
+      1.0,
+      0.72,
+      0.46
+     ]
+    },
+    {
+     "n": "Atelier • Éclairage du fronton",
+     "t": "LIGHT",
+     "bb": null,
+     "mats": [],
+     "loc": [
+      100.89,
+      -57.5,
+      12.74
+     ],
+     "energie": 4.400000095367432,
+     "genre": "AREA",
+     "couleur": [
+      1.0,
+      0.88,
+      0.75
+     ]
+    },
+    {
+     "n": "Atelier • Éclairage de la vente",
+     "t": "LIGHT",
+     "bb": null,
+     "mats": [],
+     "loc": [
+      102.87,
+      -58.42,
+      12.79
+     ],
+     "energie": 34.0,
+     "genre": "AREA",
+     "couleur": [
+      1.0,
+      0.88,
+      0.75
+     ]
+    },
+    {
+     "n": "Atelier • Vitrine",
+     "t": "MESH",
+     "bb": [
+      103.311,
+      -61.27,
+      10.219,
+      104.212,
+      -60.037,
+      11.26
+     ],
+     "mats": [
+      "Baie • chêne",
+      "Baie • fil",
+      "Baie • or",
+      "Baie • teal"
+     ]
+    },
+    {
+     "n": "Atelier • Lutrin.001",
+     "t": "MESH",
+     "bb": [
+      103.673,
+      -60.414,
+      11.261,
+      103.898,
+      -60.183,
+      11.467
+     ],
+     "mats": [
+      "Baie • noyer",
+      "Baie • or"
+     ]
+    },
+    {
+     "n": "Atelier • Assiette.001",
+     "t": "MESH",
+     "bb": [
+      103.658,
+      -60.466,
+      11.285,
+      103.88,
+      -60.118,
+      11.618
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • motif",
+      "Baie • rouille"
+     ]
+    },
+    {
+     "n": "Atelier • Lutrin.002",
+     "t": "MESH",
+     "bb": [
+      103.531,
+      -60.728,
+      11.261,
+      103.746,
+      -60.51,
+      11.445
+     ],
+     "mats": [
+      "Baie • noyer",
+      "Baie • or"
+     ]
+    },
+    {
+     "n": "Atelier • Assiette.002",
+     "t": "MESH",
+     "bb": [
+      103.506,
+      -60.762,
+      11.283,
+      103.744,
+      -60.46,
+      11.581
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • marine",
+      "Baie • motif"
+     ]
+    },
+    {
+     "n": "Atelier • Vase.001",
+     "t": "MESH",
+     "bb": [
+      103.36,
+      -61.148,
+      11.053,
+      103.703,
+      -60.805,
+      11.419
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • marine"
+     ]
+    },
+    {
+     "n": "Atelier • Gerbe.001",
+     "t": "MESH",
+     "bb": [
+      103.21,
+      -61.294,
+      11.264,
+      103.846,
+      -60.693,
+      11.808
+     ],
+     "mats": [
+      "Baie • lin",
+      "Baie • paille",
+      "Baie • violet",
+      "Baie • épis"
+     ]
+    },
+    {
+     "n": "Atelier • Tasse",
+     "t": "MESH",
+     "bb": [
+      103.652,
+      -61.118,
+      11.053,
+      103.804,
+      -60.946,
+      11.153
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • motif",
+      "Baie • rouille"
+     ]
+    },
+    {
+     "n": "Atelier • Tasse.001",
+     "t": "MESH",
+     "bb": [
+      103.702,
+      -60.975,
+      11.053,
+      103.867,
+      -60.801,
+      11.153
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • motif",
+      "Baie • rouille"
+     ]
+    },
+    {
+     "n": "Atelier • Tasse.002",
+     "t": "MESH",
+     "bb": [
+      103.764,
+      -60.832,
+      11.053,
+      103.927,
+      -60.658,
+      11.153
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • motif",
+      "Baie • rouille"
+     ]
+    },
+    {
+     "n": "Atelier • Bol",
+     "t": "MESH",
+     "bb": [
+      103.883,
+      -60.476,
+      11.053,
+      104.12,
+      -60.239,
+      11.143
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • marine"
+     ]
+    },
+    {
+     "n": "Atelier • Bol.001",
+     "t": "MESH",
+     "bb": [
+      103.882,
+      -60.477,
+      11.077,
+      104.123,
+      -60.236,
+      11.168
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • marine"
+     ]
+    },
+    {
+     "n": "Atelier • Bol.002",
+     "t": "MESH",
+     "bb": [
+      103.887,
+      -60.472,
+      11.101,
+      104.116,
+      -60.243,
+      11.192
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • marine"
+     ]
+    },
+    {
+     "n": "Atelier • Étiquette",
+     "t": "MESH",
+     "bb": [
+      103.927,
+      -60.675,
+      11.053,
+      104.007,
+      -60.55,
+      11.129
+     ],
+     "mats": [
+      "Baie • cartes",
+      "Baie • chêne",
+      "Baie • papier"
+     ]
+    },
+    {
+     "n": "Atelier • Vitrine.001",
+     "t": "LIGHT",
+     "bb": null,
+     "mats": [],
+     "loc": [
+      103.64,
+      -60.6,
+      12.77
+     ],
+     "energie": 9.0,
+     "genre": "AREA",
+     "couleur": [
+      1.0,
+      0.72,
+      0.46
+     ]
+    },
+    {
+     "n": "Atelier • Vitrine.002",
+     "t": "MESH",
+     "bb": [
+      104.702,
+      -58.28,
+      10.219,
+      105.603,
+      -57.047,
+      11.26
+     ],
+     "mats": [
+      "Baie • chêne",
+      "Baie • fil",
+      "Baie • or",
+      "Baie • teal"
+     ]
+    },
+    {
+     "n": "Atelier • Lutrin.003",
+     "t": "MESH",
+     "bb": [
+      105.064,
+      -57.424,
+      11.261,
+      105.289,
+      -57.193,
+      11.467
+     ],
+     "mats": [
+      "Baie • noyer",
+      "Baie • or"
+     ]
+    },
+    {
+     "n": "Atelier • Assiette.003",
+     "t": "MESH",
+     "bb": [
+      105.049,
+      -57.475,
+      11.285,
+      105.271,
+      -57.128,
+      11.618
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • motif",
+      "Baie • vert"
+     ]
+    },
+    {
+     "n": "Atelier • Lutrin.004",
+     "t": "MESH",
+     "bb": [
+      104.922,
+      -57.738,
+      11.261,
+      105.137,
+      -57.52,
+      11.445
+     ],
+     "mats": [
+      "Baie • noyer",
+      "Baie • or"
+     ]
+    },
+    {
+     "n": "Atelier • Assiette.004",
+     "t": "MESH",
+     "bb": [
+      104.897,
+      -57.772,
+      11.283,
+      105.135,
+      -57.47,
+      11.581
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • marine",
+      "Baie • motif"
+     ]
+    },
+    {
+     "n": "Atelier • Vase.002",
+     "t": "MESH",
+     "bb": [
+      104.751,
+      -58.158,
+      11.053,
+      105.094,
+      -57.815,
+      11.419
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • sauge"
+     ]
+    },
+    {
+     "n": "Atelier • Tasse.003",
+     "t": "MESH",
+     "bb": [
+      105.024,
+      -58.123,
+      11.053,
+      105.188,
+      -57.949,
+      11.153
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • marine",
+      "Baie • motif"
+     ]
+    },
+    {
+     "n": "Atelier • Tasse.004",
+     "t": "MESH",
+     "bb": [
+      105.105,
+      -57.989,
+      11.053,
+      105.267,
+      -57.815,
+      11.153
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • marine",
+      "Baie • motif"
+     ]
+    },
+    {
+     "n": "Atelier • Tasse.005",
+     "t": "MESH",
+     "bb": [
+      105.165,
+      -57.845,
+      11.053,
+      105.324,
+      -57.671,
+      11.153
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • marine",
+      "Baie • motif"
+     ]
+    },
+    {
+     "n": "Atelier • Bol.003",
+     "t": "MESH",
+     "bb": [
+      105.275,
+      -57.485,
+      11.053,
+      105.511,
+      -57.248,
+      11.143
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • vert"
+     ]
+    },
+    {
+     "n": "Atelier • Bol.004",
+     "t": "MESH",
+     "bb": [
+      105.28,
+      -57.48,
+      11.077,
+      105.505,
+      -57.255,
+      11.168
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • vert"
+     ]
+    },
+    {
+     "n": "Atelier • Bol.005",
+     "t": "MESH",
+     "bb": [
+      105.281,
+      -57.478,
+      11.101,
+      105.505,
+      -57.254,
+      11.192
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • vert"
+     ]
+    },
+    {
+     "n": "Atelier • Étiquette.001",
+     "t": "MESH",
+     "bb": [
+      105.318,
+      -57.685,
+      11.053,
+      105.398,
+      -57.559,
+      11.129
+     ],
+     "mats": [
+      "Baie • cartes",
+      "Baie • chêne",
+      "Baie • papier"
+     ]
+    },
+    {
+     "n": "Atelier • Vitrine.003",
+     "t": "LIGHT",
+     "bb": null,
+     "mats": [],
+     "loc": [
+      105.03,
+      -57.61,
+      12.77
+     ],
+     "energie": 9.0,
+     "genre": "AREA",
+     "couleur": [
+      1.0,
+      0.72,
+      0.46
+     ]
+    },
+    {
+     "n": "Atelier • Étal",
+     "t": "LIGHT",
+     "bb": null,
+     "mats": [],
+     "loc": [
+      102.67,
+      -60.35,
+      12.48
+     ],
+     "energie": 5.829999923706055,
+     "genre": "AREA",
+     "couleur": [
+      1.0,
+      0.72,
+      0.46
+     ]
+    },
+    {
+     "n": "Atelier • Pichet",
+     "t": "MESH",
+     "bb": [
+      102.751,
+      -61.033,
+      11.38,
+      103.099,
+      -60.74,
+      11.676
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • marine"
+     ]
+    },
+    {
+     "n": "Atelier • Pichet.001",
+     "t": "MESH",
+     "bb": [
+      102.499,
+      -60.92,
+      11.38,
+      102.816,
+      -60.614,
+      11.642
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire"
+     ]
+    },
+    {
+     "n": "Atelier • Tasse.006",
+     "t": "MESH",
+     "bb": [
+      102.295,
+      -60.784,
+      11.38,
+      102.449,
+      -60.659,
+      11.472
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • marine"
+     ]
+    },
+    {
+     "n": "Atelier • Tasse.007",
+     "t": "MESH",
+     "bb": [
+      102.166,
+      -60.725,
+      11.38,
+      102.326,
+      -60.583,
+      11.472
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • marine"
+     ]
+    },
+    {
+     "n": "Atelier • Tasse.008",
+     "t": "MESH",
+     "bb": [
+      102.032,
+      -60.677,
+      11.38,
+      102.192,
+      -60.534,
+      11.472
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • marine"
+     ]
+    },
+    {
+     "n": "Atelier • Tasse.009",
+     "t": "MESH",
+     "bb": [
+      101.909,
+      -60.605,
+      11.38,
+      102.07,
+      -60.458,
+      11.472
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • marine"
+     ]
+    },
+    {
+     "n": "Atelier • Tasse.010",
+     "t": "MESH",
+     "bb": [
+      102.358,
+      -60.672,
+      11.38,
+      102.512,
+      -60.537,
+      11.469
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • marine",
+      "Baie • motif"
+     ]
+    },
+    {
+     "n": "Atelier • Tasse.011",
+     "t": "MESH",
+     "bb": [
+      102.234,
+      -60.614,
+      11.38,
+      102.389,
+      -60.478,
+      11.469
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • marine",
+      "Baie • motif"
+     ]
+    },
+    {
+     "n": "Atelier • Tasse.012",
+     "t": "MESH",
+     "bb": [
+      102.115,
+      -60.549,
+      11.38,
+      102.272,
+      -60.405,
+      11.469
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • marine",
+      "Baie • motif"
+     ]
+    },
+    {
+     "n": "Atelier • Tasse.013",
+     "t": "MESH",
+     "bb": [
+      101.994,
+      -60.485,
+      11.38,
+      102.15,
+      -60.343,
+      11.469
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • marine",
+      "Baie • motif"
+     ]
+    },
+    {
+     "n": "Atelier • Étiquette.002",
+     "t": "MESH",
+     "bb": [
+      102.558,
+      -60.631,
+      11.379,
+      102.684,
+      -60.551,
+      11.455
+     ],
+     "mats": [
+      "Baie • cartes",
+      "Baie • chêne",
+      "Baie • papier"
+     ]
+    },
+    {
+     "n": "Atelier • Lutrin.005",
+     "t": "MESH",
+     "bb": [
+      102.78,
+      -61.017,
+      11.779,
+      102.985,
+      -60.818,
+      11.96
+     ],
+     "mats": [
+      "Baie • noyer",
+      "Baie • or"
+     ]
+    },
+    {
+     "n": "Atelier • Assiette.005",
+     "t": "MESH",
+     "bb": [
+      102.724,
+      -61.031,
+      11.8,
+      103.03,
+      -60.833,
+      12.094
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • marine",
+      "Baie • motif"
+     ]
+    },
+    {
+     "n": "Atelier • Coquille",
+     "t": "MESH",
+     "bb": [
+      102.918,
+      -60.933,
+      11.779,
+      103.094,
+      -60.769,
+      11.802
+     ],
+     "mats": [
+      "Baie • marine",
+      "Baie • or"
+     ]
+    },
+    {
+     "n": "Atelier • Étiquette.003",
+     "t": "MESH",
+     "bb": [
+      102.798,
+      -60.792,
+      11.778,
+      102.923,
+      -60.712,
+      11.854
+     ],
+     "mats": [
+      "Baie • cartes",
+      "Baie • chêne",
+      "Baie • papier"
+     ]
+    },
+    {
+     "n": "Atelier • Lutrin.006",
+     "t": "MESH",
+     "bb": [
+      102.392,
+      -60.835,
+      11.779,
+      102.594,
+      -60.638,
+      11.955
+     ],
+     "mats": [
+      "Baie • noyer",
+      "Baie • or"
+     ]
+    },
+    {
+     "n": "Atelier • Assiette.006",
+     "t": "MESH",
+     "bb": [
+      102.339,
+      -60.851,
+      11.8,
+      102.634,
+      -60.649,
+      12.084
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • motif",
+      "Baie • rouille"
+     ]
+    },
+    {
+     "n": "Atelier • Coquille.001",
+     "t": "MESH",
+     "bb": [
+      102.528,
+      -60.752,
+      11.779,
+      102.705,
+      -60.588,
+      11.802
+     ],
+     "mats": [
+      "Baie • ivoire"
+     ]
+    },
+    {
+     "n": "Atelier • Coquille.002",
+     "t": "MESH",
+     "bb": [
+      102.38,
+      -60.671,
+      11.779,
+      102.548,
+      -60.527,
+      11.802
+     ],
+     "mats": [
+      "Baie • marine",
+      "Baie • or"
+     ]
+    },
+    {
+     "n": "Atelier • Lutrin.007",
+     "t": "MESH",
+     "bb": [
+      102.004,
+      -60.652,
+      11.779,
+      102.202,
+      -60.458,
+      11.949
+     ],
+     "mats": [
+      "Baie • noyer",
+      "Baie • or"
+     ]
+    },
+    {
+     "n": "Atelier • Assiette.007",
+     "t": "MESH",
+     "bb": [
+      101.954,
+      -60.67,
+      11.799,
+      102.238,
+      -60.466,
+      12.075
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • marine",
+      "Baie • motif"
+     ]
+    },
+    {
+     "n": "Atelier • Coquille.003",
+     "t": "MESH",
+     "bb": [
+      102.138,
+      -60.571,
+      11.779,
+      102.315,
+      -60.407,
+      11.802
+     ],
+     "mats": [
+      "Baie • ivoire"
+     ]
+    },
+    {
+     "n": "Atelier • Coquille.004",
+     "t": "MESH",
+     "bb": [
+      101.99,
+      -60.489,
+      11.779,
+      102.158,
+      -60.346,
+      11.802
+     ],
+     "mats": [
+      "Baie • ivoire"
+     ]
+    },
+    {
+     "n": "Atelier • Vase.003",
+     "t": "MESH",
+     "bb": [
+      102.871,
+      -61.051,
+      12.14,
+      103.139,
+      -60.783,
+      12.426
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • marine"
+     ]
+    },
+    {
+     "n": "Atelier • Vase.004",
+     "t": "MESH",
+     "bb": [
+      102.686,
+      -60.888,
+      12.14,
+      102.849,
+      -60.725,
+      12.341
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire"
+     ]
+    },
+    {
+     "n": "Atelier • Vase.005",
+     "t": "MESH",
+     "bb": [
+      102.407,
+      -60.819,
+      12.14,
+      102.653,
+      -60.573,
+      12.455
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire"
+     ]
+    },
+    {
+     "n": "Atelier • Pichet.002",
+     "t": "MESH",
+     "bb": [
+      102.128,
+      -60.713,
+      12.14,
+      102.394,
+      -60.484,
+      12.365
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • marine"
+     ]
+    },
+    {
+     "n": "Atelier • Vase.006",
+     "t": "MESH",
+     "bb": [
+      101.91,
+      -60.62,
+      12.14,
+      102.2,
+      -60.33,
+      12.432
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire"
+     ]
+    },
+    {
+     "n": "Atelier • Assiette.008",
+     "t": "MESH",
+     "bb": [
+      102.707,
+      -61.037,
+      11.003,
+      103.082,
+      -60.662,
+      11.036
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • marine",
+      "Baie • motif"
+     ]
+    },
+    {
+     "n": "Atelier • Assiette.009",
+     "t": "MESH",
+     "bb": [
+      102.696,
+      -61.048,
+      11.017,
+      103.094,
+      -60.651,
+      11.05
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • marine",
+      "Baie • motif"
+     ]
+    },
+    {
+     "n": "Atelier • Assiette.010",
+     "t": "MESH",
+     "bb": [
+      102.692,
+      -61.051,
+      11.031,
+      103.096,
+      -60.647,
+      11.064
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • marine",
+      "Baie • motif"
+     ]
+    },
+    {
+     "n": "Atelier • Assiette.011",
+     "t": "MESH",
+     "bb": [
+      102.694,
+      -61.051,
+      11.044,
+      103.097,
+      -60.648,
+      11.078
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • marine",
+      "Baie • motif"
+     ]
+    },
+    {
+     "n": "Atelier • Assiette.012",
+     "t": "MESH",
+     "bb": [
+      102.693,
+      -61.05,
+      11.058,
+      103.095,
+      -60.648,
+      11.091
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • marine",
+      "Baie • motif"
+     ]
+    },
+    {
+     "n": "Atelier • Assiette.013",
+     "t": "MESH",
+     "bb": [
+      102.689,
+      -61.054,
+      11.072,
+      103.098,
+      -60.644,
+      11.105
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • marine",
+      "Baie • motif"
+     ]
+    },
+    {
+     "n": "Atelier • Assiette.014",
+     "t": "MESH",
+     "bb": [
+      102.697,
+      -61.047,
+      11.086,
+      103.092,
+      -60.652,
+      11.119
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • marine",
+      "Baie • motif"
+     ]
+    },
+    {
+     "n": "Atelier • Assiette.015",
+     "t": "MESH",
+     "bb": [
+      101.954,
+      -60.697,
+      11.003,
+      102.343,
+      -60.307,
+      11.036
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • marine"
+     ]
+    },
+    {
+     "n": "Atelier • Assiette.016",
+     "t": "MESH",
+     "bb": [
+      101.956,
+      -60.694,
+      11.017,
+      102.341,
+      -60.309,
+      11.05
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • marine"
+     ]
+    },
+    {
+     "n": "Atelier • Assiette.017",
+     "t": "MESH",
+     "bb": [
+      101.95,
+      -60.7,
+      11.031,
+      102.346,
+      -60.304,
+      11.064
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • marine"
+     ]
+    },
+    {
+     "n": "Atelier • Assiette.018",
+     "t": "MESH",
+     "bb": [
+      101.948,
+      -60.702,
+      11.044,
+      102.348,
+      -60.302,
+      11.078
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • marine"
+     ]
+    },
+    {
+     "n": "Atelier • Assiette.019",
+     "t": "MESH",
+     "bb": [
+      101.942,
+      -60.706,
+      11.058,
+      102.351,
+      -60.297,
+      11.091
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • marine"
+     ]
+    },
+    {
+     "n": "Atelier • Assiette.020",
+     "t": "MESH",
+     "bb": [
+      101.943,
+      -60.707,
+      11.072,
+      102.352,
+      -60.297,
+      11.105
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • marine"
+     ]
+    },
+    {
+     "n": "Atelier • Assiette.021",
+     "t": "MESH",
+     "bb": [
+      101.95,
+      -60.699,
+      11.086,
+      102.345,
+      -60.304,
+      11.119
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • marine"
+     ]
+    },
+    {
+     "n": "Atelier • Théière",
+     "t": "MESH",
+     "bb": [
+      102.297,
+      -60.846,
+      11.003,
+      102.741,
+      -60.52,
+      11.246
+     ],
+     "mats": [
+      "Baie • ardoise",
+      "Baie • grès",
+      "Baie • marine"
+     ]
+    },
+    {
+     "n": "Atelier • Tasse.014",
+     "t": "MESH",
+     "bb": [
+      102.696,
+      -60.643,
+      11.003,
+      102.846,
+      -60.517,
+      11.092
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • marine",
+      "Baie • motif"
+     ]
+    },
+    {
+     "n": "Atelier • Tasse.015",
+     "t": "MESH",
+     "bb": [
+      102.573,
+      -60.58,
+      11.003,
+      102.721,
+      -60.461,
+      11.092
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • marine",
+      "Baie • motif"
+     ]
+    },
+    {
+     "n": "Atelier • Tasse.016",
+     "t": "MESH",
+     "bb": [
+      102.446,
+      -60.529,
+      11.003,
+      102.601,
+      -60.386,
+      11.092
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • marine",
+      "Baie • motif"
+     ]
+    },
+    {
+     "n": "Atelier • Tasse.017",
+     "t": "MESH",
+     "bb": [
+      102.315,
+      -60.481,
+      11.003,
+      102.464,
+      -60.358,
+      11.092
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • marine",
+      "Baie • motif"
+     ]
+    },
+    {
+     "n": "Atelier • Étiquette.004",
+     "t": "MESH",
+     "bb": [
+      102.15,
+      -60.319,
+      11.003,
+      102.275,
+      -60.239,
+      11.079
+     ],
+     "mats": [
+      "Baie • cartes",
+      "Baie • chêne",
+      "Baie • papier"
+     ]
+    },
+    {
+     "n": "Atelier • Étal.001",
+     "t": "LIGHT",
+     "bb": null,
+     "mats": [],
+     "loc": [
+      101.39,
+      -59.75,
+      12.48
+     ],
+     "energie": 5.829999923706055,
+     "genre": "AREA",
+     "couleur": [
+      1.0,
+      0.72,
+      0.46
+     ]
+    },
+    {
+     "n": "Atelier • Affiche.002",
+     "t": "MESH",
+     "bb": [
+      101.123,
+      -60.489,
+      11.503,
+      101.738,
+      -60.151,
+      12.424
+     ],
+     "mats": [
+      "Baie • cartes",
+      "Baie • chêne",
+      "Baie • noyer",
+      "Baie • or"
+     ]
+    },
+    {
+     "n": "Atelier • Affiche.003",
+     "t": "MESH",
+     "bb": [
+      100.629,
+      -60.189,
+      11.671,
+      101.105,
+      -59.928,
+      12.383
+     ],
+     "mats": [
+      "Baie • cartes",
+      "Baie • chêne",
+      "Baie • noyer",
+      "Baie • or"
+     ]
+    },
+    {
+     "n": "Atelier • Carte.003",
+     "t": "MESH",
+     "bb": [
+      101.712,
+      -60.202,
+      11.069,
+      101.835,
+      -60.114,
+      11.244
+     ],
+     "mats": [
+      "Baie • cartes",
+      "Baie • papier"
+     ]
+    },
+    {
+     "n": "Atelier • Carte.004",
+     "t": "MESH",
+     "bb": [
+      101.596,
+      -60.148,
+      11.069,
+      101.719,
+      -60.06,
+      11.244
+     ],
+     "mats": [
+      "Baie • cartes",
+      "Baie • papier"
+     ]
+    },
+    {
+     "n": "Atelier • Carte.005",
+     "t": "MESH",
+     "bb": [
+      101.479,
+      -60.094,
+      11.069,
+      101.603,
+      -60.006,
+      11.244
+     ],
+     "mats": [
+      "Baie • cartes",
+      "Baie • papier"
+     ]
+    },
+    {
+     "n": "Atelier • Carte.006",
+     "t": "MESH",
+     "bb": [
+      101.363,
+      -60.04,
+      11.069,
+      101.487,
+      -59.952,
+      11.244
+     ],
+     "mats": [
+      "Baie • cartes",
+      "Baie • papier"
+     ]
+    },
+    {
+     "n": "Atelier • Carte.007",
+     "t": "MESH",
+     "bb": [
+      101.667,
+      -60.297,
+      11.191,
+      101.791,
+      -60.209,
+      11.366
+     ],
+     "mats": [
+      "Baie • cartes",
+      "Baie • papier"
+     ]
+    },
+    {
+     "n": "Atelier • Carte.008",
+     "t": "MESH",
+     "bb": [
+      101.551,
+      -60.243,
+      11.191,
+      101.675,
+      -60.155,
+      11.366
+     ],
+     "mats": [
+      "Baie • cartes",
+      "Baie • papier"
+     ]
+    },
+    {
+     "n": "Atelier • Carte.009",
+     "t": "MESH",
+     "bb": [
+      101.435,
+      -60.189,
+      11.191,
+      101.559,
+      -60.101,
+      11.366
+     ],
+     "mats": [
+      "Baie • cartes",
+      "Baie • papier"
+     ]
+    },
+    {
+     "n": "Atelier • Carte.010",
+     "t": "MESH",
+     "bb": [
+      101.319,
+      -60.135,
+      11.191,
+      101.443,
+      -60.047,
+      11.366
+     ],
+     "mats": [
+      "Baie • cartes",
+      "Baie • papier"
+     ]
+    },
+    {
+     "n": "Atelier • Carte.011",
+     "t": "MESH",
+     "bb": [
+      101.623,
+      -60.392,
+      11.313,
+      101.747,
+      -60.305,
+      11.488
+     ],
+     "mats": [
+      "Baie • cartes",
+      "Baie • papier"
+     ]
+    },
+    {
+     "n": "Atelier • Carte.012",
+     "t": "MESH",
+     "bb": [
+      101.507,
+      -60.338,
+      11.313,
+      101.631,
+      -60.251,
+      11.488
+     ],
+     "mats": [
+      "Baie • cartes",
+      "Baie • papier"
+     ]
+    },
+    {
+     "n": "Atelier • Carte.013",
+     "t": "MESH",
+     "bb": [
+      101.391,
+      -60.284,
+      11.313,
+      101.515,
+      -60.197,
+      11.488
+     ],
+     "mats": [
+      "Baie • cartes",
+      "Baie • papier"
+     ]
+    },
+    {
+     "n": "Atelier • Carte.014",
+     "t": "MESH",
+     "bb": [
+      101.275,
+      -60.23,
+      11.313,
+      101.399,
+      -60.143,
+      11.488
+     ],
+     "mats": [
+      "Baie • cartes",
+      "Baie • papier"
+     ]
+    },
+    {
+     "n": "Atelier • Carte.015",
+     "t": "MESH",
+     "bb": [
+      101.115,
+      -59.924,
+      11.069,
+      101.239,
+      -59.837,
+      11.244
+     ],
+     "mats": [
+      "Baie • cartes",
+      "Baie • papier"
+     ]
+    },
+    {
+     "n": "Atelier • Carte.016",
+     "t": "MESH",
+     "bb": [
+      100.999,
+      -59.87,
+      11.069,
+      101.123,
+      -59.783,
+      11.244
+     ],
+     "mats": [
+      "Baie • cartes",
+      "Baie • papier"
+     ]
+    },
+    {
+     "n": "Atelier • Carte.017",
+     "t": "MESH",
+     "bb": [
+      100.883,
+      -59.816,
+      11.069,
+      101.007,
+      -59.729,
+      11.244
+     ],
+     "mats": [
+      "Baie • cartes",
+      "Baie • papier"
+     ]
+    },
+    {
+     "n": "Atelier • Carte.018",
+     "t": "MESH",
+     "bb": [
+      100.767,
+      -59.762,
+      11.069,
+      100.891,
+      -59.675,
+      11.244
+     ],
+     "mats": [
+      "Baie • cartes",
+      "Baie • papier"
+     ]
+    },
+    {
+     "n": "Atelier • Carte.019",
+     "t": "MESH",
+     "bb": [
+      101.071,
+      -60.02,
+      11.191,
+      101.194,
+      -59.932,
+      11.366
+     ],
+     "mats": [
+      "Baie • cartes",
+      "Baie • papier"
+     ]
+    },
+    {
+     "n": "Atelier • Carte.020",
+     "t": "MESH",
+     "bb": [
+      100.955,
+      -59.966,
+      11.191,
+      101.078,
+      -59.878,
+      11.366
+     ],
+     "mats": [
+      "Baie • cartes",
+      "Baie • papier"
+     ]
+    },
+    {
+     "n": "Atelier • Carte.021",
+     "t": "MESH",
+     "bb": [
+      100.839,
+      -59.912,
+      11.191,
+      100.962,
+      -59.824,
+      11.366
+     ],
+     "mats": [
+      "Baie • cartes",
+      "Baie • papier"
+     ]
+    },
+    {
+     "n": "Atelier • Carte.022",
+     "t": "MESH",
+     "bb": [
+      100.723,
+      -59.858,
+      11.191,
+      100.846,
+      -59.77,
+      11.366
+     ],
+     "mats": [
+      "Baie • cartes",
+      "Baie • papier"
+     ]
+    },
+    {
+     "n": "Atelier • Carte.023",
+     "t": "MESH",
+     "bb": [
+      101.026,
+      -60.115,
+      11.313,
+      101.15,
+      -60.027,
+      11.488
+     ],
+     "mats": [
+      "Baie • cartes",
+      "Baie • papier"
+     ]
+    },
+    {
+     "n": "Atelier • Carte.024",
+     "t": "MESH",
+     "bb": [
+      100.91,
+      -60.061,
+      11.313,
+      101.034,
+      -59.973,
+      11.488
+     ],
+     "mats": [
+      "Baie • cartes",
+      "Baie • papier"
+     ]
+    },
+    {
+     "n": "Atelier • Carte.025",
+     "t": "MESH",
+     "bb": [
+      100.794,
+      -60.007,
+      11.313,
+      100.918,
+      -59.919,
+      11.488
+     ],
+     "mats": [
+      "Baie • cartes",
+      "Baie • papier"
+     ]
+    },
+    {
+     "n": "Atelier • Carte.026",
+     "t": "MESH",
+     "bb": [
+      100.678,
+      -59.953,
+      11.313,
+      100.802,
+      -59.865,
+      11.488
+     ],
+     "mats": [
+      "Baie • cartes",
+      "Baie • papier"
+     ]
+    },
+    {
+     "n": "Atelier • Étiquette.005",
+     "t": "MESH",
+     "bb": [
+      101.719,
+      -60.12,
+      11.004,
+      101.844,
+      -60.04,
+      11.08
+     ],
+     "mats": [
+      "Baie • cartes",
+      "Baie • chêne",
+      "Baie • papier"
+     ]
+    },
+    {
+     "n": "Atelier • Étal.002",
+     "t": "LIGHT",
+     "bb": null,
+     "mats": [],
+     "loc": [
+      100.1,
+      -59.15,
+      12.48
+     ],
+     "energie": 5.829999923706055,
+     "genre": "AREA",
+     "couleur": [
+      1.0,
+      0.72,
+      0.46
+     ]
+    },
+    {
+     "n": "Atelier • Pichet.003",
+     "t": "MESH",
+     "bb": [
+      100.182,
+      -59.838,
+      11.779,
+      100.53,
+      -59.545,
+      12.075
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • rouille"
+     ]
+    },
+    {
+     "n": "Atelier • Pichet.004",
+     "t": "MESH",
+     "bb": [
+      99.93,
+      -59.725,
+      11.779,
+      100.248,
+      -59.419,
+      12.041
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • ocre"
+     ]
+    },
+    {
+     "n": "Atelier • Tasse.018",
+     "t": "MESH",
+     "bb": [
+      99.723,
+      -59.598,
+      11.779,
+      99.882,
+      -59.457,
+      11.871
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • rouille"
+     ]
+    },
+    {
+     "n": "Atelier • Tasse.019",
+     "t": "MESH",
+     "bb": [
+      99.6,
+      -59.525,
+      11.779,
+      99.75,
+      -59.406,
+      11.871
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • rouille"
+     ]
+    },
+    {
+     "n": "Atelier • Tasse.020",
+     "t": "MESH",
+     "bb": [
+      99.471,
+      -59.47,
+      11.779,
+      99.632,
+      -59.318,
+      11.871
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • rouille"
+     ]
+    },
+    {
+     "n": "Atelier • Tasse.021",
+     "t": "MESH",
+     "bb": [
+      99.334,
+      -59.421,
+      11.779,
+      99.494,
+      -59.278,
+      11.871
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • rouille"
+     ]
+    },
+    {
+     "n": "Atelier • Tasse.022",
+     "t": "MESH",
+     "bb": [
+      99.789,
+      -59.477,
+      11.779,
+      99.938,
+      -59.354,
+      11.868
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • motif",
+      "Baie • rouille"
+     ]
+    },
+    {
+     "n": "Atelier • Tasse.023",
+     "t": "MESH",
+     "bb": [
+      99.67,
+      -59.411,
+      11.779,
+      99.827,
+      -59.267,
+      11.868
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • motif",
+      "Baie • rouille"
+     ]
+    },
+    {
+     "n": "Atelier • Tasse.024",
+     "t": "MESH",
+     "bb": [
+      99.542,
+      -59.363,
+      11.779,
+      99.698,
+      -59.221,
+      11.868
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • motif",
+      "Baie • rouille"
+     ]
+    },
+    {
+     "n": "Atelier • Tasse.025",
+     "t": "MESH",
+     "bb": [
+      99.426,
+      -59.285,
+      11.779,
+      99.577,
+      -59.161,
+      11.868
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • motif",
+      "Baie • rouille"
+     ]
+    },
+    {
+     "n": "Atelier • Étiquette.006",
+     "t": "MESH",
+     "bb": [
+      99.989,
+      -59.436,
+      11.778,
+      100.115,
+      -59.355,
+      11.854
+     ],
+     "mats": [
+      "Baie • cartes",
+      "Baie • chêne",
+      "Baie • papier"
+     ]
+    },
+    {
+     "n": "Atelier • Lutrin.008",
+     "t": "MESH",
+     "bb": [
+      100.211,
+      -59.822,
+      11.38,
+      100.416,
+      -59.623,
+      11.561
+     ],
+     "mats": [
+      "Baie • noyer",
+      "Baie • or"
+     ]
+    },
+    {
+     "n": "Atelier • Assiette.022",
+     "t": "MESH",
+     "bb": [
+      100.155,
+      -59.836,
+      11.401,
+      100.461,
+      -59.638,
+      11.695
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • motif",
+      "Baie • rouille"
+     ]
+    },
+    {
+     "n": "Atelier • Coquille.005",
+     "t": "MESH",
+     "bb": [
+      100.349,
+      -59.738,
+      11.38,
+      100.525,
+      -59.574,
+      11.403
+     ],
+     "mats": [
+      "Baie • rouille"
+     ]
+    },
+    {
+     "n": "Atelier • Coquille.006",
+     "t": "MESH",
+     "bb": [
+      100.201,
+      -59.657,
+      11.38,
+      100.369,
+      -59.514,
+      11.403
+     ],
+     "mats": [
+      "Baie • ivoire"
+     ]
+    },
+    {
+     "n": "Atelier • Lutrin.009",
+     "t": "MESH",
+     "bb": [
+      99.823,
+      -59.64,
+      11.38,
+      100.025,
+      -59.443,
+      11.556
+     ],
+     "mats": [
+      "Baie • noyer",
+      "Baie • or"
+     ]
+    },
+    {
+     "n": "Atelier • Assiette.023",
+     "t": "MESH",
+     "bb": [
+      99.77,
+      -59.656,
+      11.401,
+      100.065,
+      -59.454,
+      11.685
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • marine",
+      "Baie • motif"
+     ]
+    },
+    {
+     "n": "Atelier • Coquille.007",
+     "t": "MESH",
+     "bb": [
+      99.959,
+      -59.557,
+      11.38,
+      100.136,
+      -59.393,
+      11.403
+     ],
+     "mats": [
+      "Baie • ocre"
+     ]
+    },
+    {
+     "n": "Atelier • Coquille.008",
+     "t": "MESH",
+     "bb": [
+      99.811,
+      -59.476,
+      11.38,
+      99.979,
+      -59.332,
+      11.403
+     ],
+     "mats": [
+      "Baie • rouille"
+     ]
+    },
+    {
+     "n": "Atelier • Lutrin.010",
+     "t": "MESH",
+     "bb": [
+      99.435,
+      -59.457,
+      11.38,
+      99.633,
+      -59.263,
+      11.55
+     ],
+     "mats": [
+      "Baie • noyer",
+      "Baie • or"
+     ]
+    },
+    {
+     "n": "Atelier • Assiette.024",
+     "t": "MESH",
+     "bb": [
+      99.385,
+      -59.475,
+      11.4,
+      99.669,
+      -59.271,
+      11.676
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • motif",
+      "Baie • rouille"
+     ]
+    },
+    {
+     "n": "Atelier • Coquille.009",
+     "t": "MESH",
+     "bb": [
+      99.569,
+      -59.376,
+      11.38,
+      99.746,
+      -59.212,
+      11.403
+     ],
+     "mats": [
+      "Baie • ivoire"
+     ]
+    },
+    {
+     "n": "Atelier • Coquille.010",
+     "t": "MESH",
+     "bb": [
+      99.421,
+      -59.294,
+      11.38,
+      99.589,
+      -59.151,
+      11.403
+     ],
+     "mats": [
+      "Baie • ocre"
+     ]
+    },
+    {
+     "n": "Atelier • Vase.007",
+     "t": "MESH",
+     "bb": [
+      100.302,
+      -59.856,
+      12.14,
+      100.57,
+      -59.588,
+      12.426
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • rouille"
+     ]
+    },
+    {
+     "n": "Atelier • Vase.008",
+     "t": "MESH",
+     "bb": [
+      100.117,
+      -59.693,
+      12.14,
+      100.28,
+      -59.53,
+      12.341
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ocre"
+     ]
+    },
+    {
+     "n": "Atelier • Vase.009",
+     "t": "MESH",
+     "bb": [
+      99.838,
+      -59.624,
+      12.14,
+      100.084,
+      -59.378,
+      12.455
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire"
+     ]
+    },
+    {
+     "n": "Atelier • Pichet.005",
+     "t": "MESH",
+     "bb": [
+      99.559,
+      -59.518,
+      12.14,
+      99.825,
+      -59.289,
+      12.365
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • rouille"
+     ]
+    },
+    {
+     "n": "Atelier • Vase.010",
+     "t": "MESH",
+     "bb": [
+      99.341,
+      -59.425,
+      12.14,
+      99.631,
+      -59.135,
+      12.432
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ocre"
+     ]
+    },
+    {
+     "n": "Atelier • Bol.006",
+     "t": "MESH",
+     "bb": [
+      100.184,
+      -59.809,
+      11.003,
+      100.413,
+      -59.58,
+      11.097
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • rouille"
+     ]
+    },
+    {
+     "n": "Atelier • Bol.007",
+     "t": "MESH",
+     "bb": [
+      100.18,
+      -59.813,
+      11.028,
+      100.417,
+      -59.576,
+      11.122
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • rouille"
+     ]
+    },
+    {
+     "n": "Atelier • Bol.008",
+     "t": "MESH",
+     "bb": [
+      100.182,
+      -59.812,
+      11.053,
+      100.416,
+      -59.577,
+      11.147
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • rouille"
+     ]
+    },
+    {
+     "n": "Atelier • Bol.009",
+     "t": "MESH",
+     "bb": [
+      100.177,
+      -59.816,
+      11.078,
+      100.419,
+      -59.573,
+      11.172
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • rouille"
+     ]
+    },
+    {
+     "n": "Atelier • Bol.010",
+     "t": "MESH",
+     "bb": [
+      100.272,
+      -59.603,
+      11.003,
+      100.453,
+      -59.422,
+      11.073
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • ocre"
+     ]
+    },
+    {
+     "n": "Atelier • Bol.011",
+     "t": "MESH",
+     "bb": [
+      100.271,
+      -59.605,
+      11.022,
+      100.456,
+      -59.421,
+      11.091
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • ocre"
+     ]
+    },
+    {
+     "n": "Atelier • Bol.012",
+     "t": "MESH",
+     "bb": [
+      100.278,
+      -59.598,
+      11.04,
+      100.449,
+      -59.427,
+      11.11
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • ocre"
+     ]
+    },
+    {
+     "n": "Atelier • Bol.013",
+     "t": "MESH",
+     "bb": [
+      100.278,
+      -59.598,
+      11.059,
+      100.449,
+      -59.428,
+      11.129
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • ocre"
+     ]
+    },
+    {
+     "n": "Atelier • Bol.014",
+     "t": "MESH",
+     "bb": [
+      99.952,
+      -59.706,
+      11.003,
+      100.188,
+      -59.47,
+      11.097
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • ocre"
+     ]
+    },
+    {
+     "n": "Atelier • Bol.015",
+     "t": "MESH",
+     "bb": [
+      99.953,
+      -59.702,
+      11.028,
+      100.183,
+      -59.473,
+      11.122
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • ocre"
+     ]
+    },
+    {
+     "n": "Atelier • Bol.016",
+     "t": "MESH",
+     "bb": [
+      99.948,
+      -59.709,
+      11.053,
+      100.19,
+      -59.466,
+      11.147
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • ocre"
+     ]
+    },
+    {
+     "n": "Atelier • Bol.017",
+     "t": "MESH",
+     "bb": [
+      99.949,
+      -59.708,
+      11.078,
+      100.19,
+      -59.467,
+      11.172
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • ocre"
+     ]
+    },
+    {
+     "n": "Atelier • Bol.018",
+     "t": "MESH",
+     "bb": [
+      99.948,
+      -59.707,
+      11.104,
+      100.188,
+      -59.467,
+      11.197
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • ocre"
+     ]
+    },
+    {
+     "n": "Atelier • Bol.019",
+     "t": "MESH",
+     "bb": [
+      100.075,
+      -59.513,
+      11.003,
+      100.259,
+      -59.33,
+      11.073
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire"
+     ]
+    },
+    {
+     "n": "Atelier • Bol.020",
+     "t": "MESH",
+     "bb": [
+      100.076,
+      -59.512,
+      11.022,
+      100.257,
+      -59.331,
+      11.091
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire"
+     ]
+    },
+    {
+     "n": "Atelier • Bol.021",
+     "t": "MESH",
+     "bb": [
+      100.08,
+      -59.506,
+      11.04,
+      100.25,
+      -59.335,
+      11.11
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire"
+     ]
+    },
+    {
+     "n": "Atelier • Bol.022",
+     "t": "MESH",
+     "bb": [
+      99.716,
+      -59.605,
+      11.003,
+      99.963,
+      -59.358,
+      11.097
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • rouille"
+     ]
+    },
+    {
+     "n": "Atelier • Bol.023",
+     "t": "MESH",
+     "bb": [
+      99.718,
+      -59.601,
+      11.028,
+      99.959,
+      -59.36,
+      11.122
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • rouille"
+     ]
+    },
+    {
+     "n": "Atelier • Bol.024",
+     "t": "MESH",
+     "bb": [
+      99.719,
+      -59.6,
+      11.053,
+      99.959,
+      -59.361,
+      11.147
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • rouille"
+     ]
+    },
+    {
+     "n": "Atelier • Bol.025",
+     "t": "MESH",
+     "bb": [
+      99.722,
+      -59.598,
+      11.078,
+      99.957,
+      -59.364,
+      11.172
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • rouille"
+     ]
+    },
+    {
+     "n": "Atelier • Bol.026",
+     "t": "MESH",
+     "bb": [
+      99.721,
+      -59.599,
+      11.104,
+      99.958,
+      -59.363,
+      11.197
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • rouille"
+     ]
+    },
+    {
+     "n": "Atelier • Bol.027",
+     "t": "MESH",
+     "bb": [
+      99.72,
+      -59.6,
+      11.129,
+      99.958,
+      -59.361,
+      11.222
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • rouille"
+     ]
+    },
+    {
+     "n": "Atelier • Bol.028",
+     "t": "MESH",
+     "bb": [
+      99.882,
+      -59.417,
+      11.003,
+      100.056,
+      -59.242,
+      11.073
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • ocre"
+     ]
+    },
+    {
+     "n": "Atelier • Bol.029",
+     "t": "MESH",
+     "bb": [
+      99.88,
+      -59.419,
+      11.022,
+      100.058,
+      -59.24,
+      11.091
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • ocre"
+     ]
+    },
+    {
+     "n": "Atelier • Paquet.003",
+     "t": "MESH",
+     "bb": [
+      99.359,
+      -59.481,
+      11.003,
+      99.782,
+      -59.085,
+      11.196
+     ],
+     "mats": [
+      "Baie • kraft",
+      "Baie • ruban"
+     ]
+    },
+    {
+     "n": "Atelier • Étiquette.007",
+     "t": "MESH",
+     "bb": [
+      99.766,
+      -59.244,
+      11.003,
+      99.891,
+      -59.163,
+      11.079
+     ],
+     "mats": [
+      "Baie • cartes",
+      "Baie • chêne",
+      "Baie • papier"
+     ]
+    },
+    {
+     "n": "Atelier • Dressoir",
+     "t": "MESH",
+     "bb": [
+      99.191,
+      -61.178,
+      10.203,
+      103.31,
+      -58.917,
+      12.598
+     ],
+     "mats": [
+      "Baie • ardoise",
+      "Baie • chêne",
+      "Baie • fil",
+      "Baie • noyer"
+     ]
+    },
+    {
+     "n": "Atelier • Étal.003",
+     "t": "LIGHT",
+     "bb": null,
+     "mats": [],
+     "loc": [
+      101.65,
+      -55.83,
+      12.48
+     ],
+     "energie": 5.829999923706055,
+     "genre": "AREA",
+     "couleur": [
+      1.0,
+      0.72,
+      0.46
+     ]
+    },
+    {
+     "n": "Atelier • Pichet.006",
+     "t": "MESH",
+     "bb": [
+      101.223,
+      -55.441,
+      11.38,
+      101.571,
+      -55.148,
+      11.676
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • vert"
+     ]
+    },
+    {
+     "n": "Atelier • Pichet.007",
+     "t": "MESH",
+     "bb": [
+      101.506,
+      -55.567,
+      11.38,
+      101.823,
+      -55.261,
+      11.642
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • sauge"
+     ]
+    },
+    {
+     "n": "Atelier • Tasse.026",
+     "t": "MESH",
+     "bb": [
+      101.866,
+      -55.541,
+      11.38,
+      102.027,
+      -55.393,
+      11.472
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • motif",
+      "Baie • vert"
+     ]
+    },
+    {
+     "n": "Atelier • Tasse.027",
+     "t": "MESH",
+     "bb": [
+      102.001,
+      -55.587,
+      11.38,
+      102.161,
+      -55.444,
+      11.472
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • motif",
+      "Baie • vert"
+     ]
+    },
+    {
+     "n": "Atelier • Tasse.028",
+     "t": "MESH",
+     "bb": [
+      102.129,
+      -55.647,
+      11.38,
+      102.284,
+      -55.519,
+      11.472
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • motif",
+      "Baie • vert"
+     ]
+    },
+    {
+     "n": "Atelier • Tasse.029",
+     "t": "MESH",
+     "bb": [
+      102.257,
+      -55.71,
+      11.38,
+      102.408,
+      -55.59,
+      11.472
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • motif",
+      "Baie • vert"
+     ]
+    },
+    {
+     "n": "Atelier • Tasse.030",
+     "t": "MESH",
+     "bb": [
+      101.809,
+      -55.647,
+      11.38,
+      101.965,
+      -55.506,
+      11.469
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • vert"
+     ]
+    },
+    {
+     "n": "Atelier • Tasse.031",
+     "t": "MESH",
+     "bb": [
+      101.933,
+      -55.702,
+      11.38,
+      102.083,
+      -55.577,
+      11.469
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • vert"
+     ]
+    },
+    {
+     "n": "Atelier • Tasse.032",
+     "t": "MESH",
+     "bb": [
+      102.059,
+      -55.753,
+      11.38,
+      102.206,
+      -55.637,
+      11.469
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • vert"
+     ]
+    },
+    {
+     "n": "Atelier • Tasse.033",
+     "t": "MESH",
+     "bb": [
+      102.174,
+      -55.834,
+      11.38,
+      102.331,
+      -55.688,
+      11.469
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • vert"
+     ]
+    },
+    {
+     "n": "Atelier • Étiquette.008",
+     "t": "MESH",
+     "bb": [
+      101.638,
+      -55.63,
+      11.379,
+      101.764,
+      -55.55,
+      11.455
+     ],
+     "mats": [
+      "Baie • cartes",
+      "Baie • chêne",
+      "Baie • papier"
+     ]
+    },
+    {
+     "n": "Atelier • Lutrin.011",
+     "t": "MESH",
+     "bb": [
+      101.337,
+      -55.363,
+      11.779,
+      101.542,
+      -55.164,
+      11.96
+     ],
+     "mats": [
+      "Baie • noyer",
+      "Baie • or"
+     ]
+    },
+    {
+     "n": "Atelier • Assiette.025",
+     "t": "MESH",
+     "bb": [
+      101.292,
+      -55.348,
+      11.8,
+      101.599,
+      -55.15,
+      12.094
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • motif",
+      "Baie • vert"
+     ]
+    },
+    {
+     "n": "Atelier • Coquille.011",
+     "t": "MESH",
+     "bb": [
+      101.228,
+      -55.411,
+      11.779,
+      101.404,
+      -55.247,
+      11.802
+     ],
+     "mats": [
+      "Baie • vert"
+     ]
+    },
+    {
+     "n": "Atelier • Coquille.012",
+     "t": "MESH",
+     "bb": [
+      101.384,
+      -55.472,
+      11.779,
+      101.553,
+      -55.329,
+      11.802
+     ],
+     "mats": [
+      "Baie • ivoire"
+     ]
+    },
+    {
+     "n": "Atelier • Lutrin.012",
+     "t": "MESH",
+     "bb": [
+      101.729,
+      -55.543,
+      11.779,
+      101.93,
+      -55.346,
+      11.955
+     ],
+     "mats": [
+      "Baie • noyer",
+      "Baie • or"
+     ]
+    },
+    {
+     "n": "Atelier • Assiette.026",
+     "t": "MESH",
+     "bb": [
+      101.688,
+      -55.532,
+      11.8,
+      101.984,
+      -55.33,
+      12.084
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • marine",
+      "Baie • motif"
+     ]
+    },
+    {
+     "n": "Atelier • Coquille.013",
+     "t": "MESH",
+     "bb": [
+      101.618,
+      -55.593,
+      11.779,
+      101.794,
+      -55.429,
+      11.802
+     ],
+     "mats": [
+      "Baie • sauge"
+     ]
+    },
+    {
+     "n": "Atelier • Coquille.014",
+     "t": "MESH",
+     "bb": [
+      101.774,
+      -55.653,
+      11.779,
+      101.943,
+      -55.51,
+      11.802
+     ],
+     "mats": [
+      "Baie • vert"
+     ]
+    },
+    {
+     "n": "Atelier • Lutrin.013",
+     "t": "MESH",
+     "bb": [
+      102.12,
+      -55.723,
+      11.779,
+      102.318,
+      -55.529,
+      11.949
+     ],
+     "mats": [
+      "Baie • noyer",
+      "Baie • or"
+     ]
+    },
+    {
+     "n": "Atelier • Assiette.027",
+     "t": "MESH",
+     "bb": [
+      102.084,
+      -55.715,
+      11.799,
+      102.368,
+      -55.511,
+      12.075
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • motif",
+      "Baie • vert"
+     ]
+    },
+    {
+     "n": "Atelier • Coquille.015",
+     "t": "MESH",
+     "bb": [
+      102.008,
+      -55.774,
+      11.779,
+      102.184,
+      -55.61,
+      11.802
+     ],
+     "mats": [
+      "Baie • ivoire"
+     ]
+    },
+    {
+     "n": "Atelier • Coquille.016",
+     "t": "MESH",
+     "bb": [
+      102.164,
+      -55.835,
+      11.779,
+      102.332,
+      -55.691,
+      11.802
+     ],
+     "mats": [
+      "Baie • sauge"
+     ]
+    },
+    {
+     "n": "Atelier • Théière.001",
+     "t": "MESH",
+     "bb": [
+      101.163,
+      -55.538,
+      12.14,
+      101.634,
+      -55.102,
+      12.392
+     ],
+     "mats": [
+      "Baie • ardoise",
+      "Baie • grès",
+      "Baie • ocre"
+     ]
+    },
+    {
+     "n": "Atelier • Théière.002",
+     "t": "MESH",
+     "bb": [
+      101.562,
+      -55.7,
+      12.14,
+      102.036,
+      -55.313,
+      12.392
+     ],
+     "mats": [
+      "Baie • ardoise",
+      "Baie • grès",
+      "Baie • vert"
+     ]
+    },
+    {
+     "n": "Atelier • Théière.003",
+     "t": "MESH",
+     "bb": [
+      101.972,
+      -55.854,
+      12.14,
+      102.427,
+      -55.532,
+      12.392
+     ],
+     "mats": [
+      "Baie • ardoise",
+      "Baie • grès",
+      "Baie • sauge"
+     ]
+    },
+    {
+     "n": "Atelier • Bol.030",
+     "t": "MESH",
+     "bb": [
+      101.335,
+      -55.411,
+      11.003,
+      101.574,
+      -55.171,
+      11.097
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • vert"
+     ]
+    },
+    {
+     "n": "Atelier • Bol.031",
+     "t": "MESH",
+     "bb": [
+      101.342,
+      -55.405,
+      11.028,
+      101.569,
+      -55.178,
+      11.122
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • vert"
+     ]
+    },
+    {
+     "n": "Atelier • Bol.032",
+     "t": "MESH",
+     "bb": [
+      101.337,
+      -55.409,
+      11.053,
+      101.573,
+      -55.174,
+      11.147
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • vert"
+     ]
+    },
+    {
+     "n": "Atelier • Bol.033",
+     "t": "MESH",
+     "bb": [
+      101.337,
+      -55.411,
+      11.078,
+      101.575,
+      -55.173,
+      11.172
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • vert"
+     ]
+    },
+    {
+     "n": "Atelier • Bol.034",
+     "t": "MESH",
+     "bb": [
+      101.304,
+      -55.559,
+      11.003,
+      101.476,
+      -55.387,
+      11.073
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • sauge"
+     ]
+    },
+    {
+     "n": "Atelier • Bol.035",
+     "t": "MESH",
+     "bb": [
+      101.301,
+      -55.564,
+      11.022,
+      101.482,
+      -55.383,
+      11.091
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • sauge"
+     ]
+    },
+    {
+     "n": "Atelier • Bol.036",
+     "t": "MESH",
+     "bb": [
+      101.3,
+      -55.564,
+      11.04,
+      101.481,
+      -55.383,
+      11.11
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • sauge"
+     ]
+    },
+    {
+     "n": "Atelier • Bol.037",
+     "t": "MESH",
+     "bb": [
+      101.303,
+      -55.562,
+      11.059,
+      101.479,
+      -55.385,
+      11.129
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • sauge"
+     ]
+    },
+    {
+     "n": "Atelier • Bol.038",
+     "t": "MESH",
+     "bb": [
+      101.568,
+      -55.514,
+      11.003,
+      101.8,
+      -55.282,
+      11.097
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • sauge"
+     ]
+    },
+    {
+     "n": "Atelier • Bol.039",
+     "t": "MESH",
+     "bb": [
+      101.565,
+      -55.518,
+      11.028,
+      101.805,
+      -55.278,
+      11.122
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • sauge"
+     ]
+    },
+    {
+     "n": "Atelier • Bol.040",
+     "t": "MESH",
+     "bb": [
+      101.562,
+      -55.519,
+      11.053,
+      101.805,
+      -55.277,
+      11.147
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • sauge"
+     ]
+    },
+    {
+     "n": "Atelier • Bol.041",
+     "t": "MESH",
+     "bb": [
+      101.571,
+      -55.513,
+      11.078,
+      101.799,
+      -55.284,
+      11.172
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • sauge"
+     ]
+    },
+    {
+     "n": "Atelier • Bol.042",
+     "t": "MESH",
+     "bb": [
+      101.56,
+      -55.522,
+      11.104,
+      101.808,
+      -55.274,
+      11.197
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • sauge"
+     ]
+    },
+    {
+     "n": "Atelier • Bol.043",
+     "t": "MESH",
+     "bb": [
+      101.499,
+      -55.654,
+      11.003,
+      101.676,
+      -55.476,
+      11.073
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire"
+     ]
+    },
+    {
+     "n": "Atelier • Bol.044",
+     "t": "MESH",
+     "bb": [
+      101.502,
+      -55.651,
+      11.022,
+      101.674,
+      -55.479,
+      11.091
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire"
+     ]
+    },
+    {
+     "n": "Atelier • Bol.045",
+     "t": "MESH",
+     "bb": [
+      101.501,
+      -55.651,
+      11.04,
+      101.673,
+      -55.479,
+      11.11
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire"
+     ]
+    },
+    {
+     "n": "Atelier • Bol.046",
+     "t": "MESH",
+     "bb": [
+      101.794,
+      -55.626,
+      11.003,
+      102.035,
+      -55.385,
+      11.097
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • vert"
+     ]
+    },
+    {
+     "n": "Atelier • Bol.047",
+     "t": "MESH",
+     "bb": [
+      101.789,
+      -55.629,
+      11.028,
+      102.037,
+      -55.38,
+      11.122
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • vert"
+     ]
+    },
+    {
+     "n": "Atelier • Bol.048",
+     "t": "MESH",
+     "bb": [
+      101.793,
+      -55.625,
+      11.053,
+      102.034,
+      -55.384,
+      11.147
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • vert"
+     ]
+    },
+    {
+     "n": "Atelier • Bol.049",
+     "t": "MESH",
+     "bb": [
+      101.79,
+      -55.627,
+      11.078,
+      102.036,
+      -55.382,
+      11.172
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • vert"
+     ]
+    },
+    {
+     "n": "Atelier • Bol.050",
+     "t": "MESH",
+     "bb": [
+      101.794,
+      -55.624,
+      11.104,
+      102.033,
+      -55.386,
+      11.197
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • vert"
+     ]
+    },
+    {
+     "n": "Atelier • Bol.051",
+     "t": "MESH",
+     "bb": [
+      101.795,
+      -55.624,
+      11.129,
+      102.034,
+      -55.386,
+      11.222
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • vert"
+     ]
+    },
+    {
+     "n": "Atelier • Bol.052",
+     "t": "MESH",
+     "bb": [
+      101.698,
+      -55.741,
+      11.003,
+      101.868,
+      -55.57,
+      11.073
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • sauge"
+     ]
+    },
+    {
+     "n": "Atelier • Bol.053",
+     "t": "MESH",
+     "bb": [
+      101.698,
+      -55.741,
+      11.022,
+      101.868,
+      -55.571,
+      11.091
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • sauge"
+     ]
+    },
+    {
+     "n": "Atelier • Paquet.004",
+     "t": "MESH",
+     "bb": [
+      101.971,
+      -55.901,
+      11.003,
+      102.394,
+      -55.505,
+      11.196
+     ],
+     "mats": [
+      "Baie • kraft",
+      "Baie • ruban"
+     ]
+    },
+    {
+     "n": "Atelier • Étiquette.009",
+     "t": "MESH",
+     "bb": [
+      101.862,
+      -55.823,
+      11.003,
+      101.988,
+      -55.742,
+      11.079
+     ],
+     "mats": [
+      "Baie • cartes",
+      "Baie • chêne",
+      "Baie • papier"
+     ]
+    },
+    {
+     "n": "Atelier • Étal.004",
+     "t": "LIGHT",
+     "bb": null,
+     "mats": [],
+     "loc": [
+      102.93,
+      -56.43,
+      12.48
+     ],
+     "energie": 5.829999923706055,
+     "genre": "AREA",
+     "couleur": [
+      1.0,
+      0.72,
+      0.46
+     ]
+    },
+    {
+     "n": "Atelier • Affiche.004",
+     "t": "MESH",
+     "bb": [
+      102.862,
+      -56.133,
+      11.573,
+      103.426,
+      -55.822,
+      12.417
+     ],
+     "mats": [
+      "Baie • cartes",
+      "Baie • chêne",
+      "Baie • noyer",
+      "Baie • or"
+     ]
+    },
+    {
+     "n": "Atelier • Assiette.028",
+     "t": "MESH",
+     "bb": [
+      102.563,
+      -55.853,
+      11.805,
+      102.846,
+      -55.698,
+      12.101
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • motif",
+      "Baie • rouille"
+     ]
+    },
+    {
+     "n": "Atelier • Assiette.029",
+     "t": "MESH",
+     "bb": [
+      103.441,
+      -56.261,
+      11.805,
+      103.723,
+      -56.106,
+      12.101
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • marine",
+      "Baie • motif"
+     ]
+    },
+    {
+     "n": "Atelier • Vase.011",
+     "t": "MESH",
+     "bb": [
+      102.502,
+      -56.091,
+      11.003,
+      102.826,
+      -55.767,
+      11.349
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • vert"
+     ]
+    },
+    {
+     "n": "Atelier • Vase.012",
+     "t": "MESH",
+     "bb": [
+      103.329,
+      -56.475,
+      11.003,
+      103.653,
+      -56.151,
+      11.349
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • marine"
+     ]
+    },
+    {
+     "n": "Atelier • Gerbe.002",
+     "t": "MESH",
+     "bb": [
+      103.205,
+      -56.609,
+      11.177,
+      103.731,
+      -56.057,
+      11.624
+     ],
+     "mats": [
+      "Baie • lin",
+      "Baie • paille",
+      "Baie • violet",
+      "Baie • épis"
+     ]
+    },
+    {
+     "n": "Atelier • Lutrin.014",
+     "t": "MESH",
+     "bb": [
+      102.985,
+      -56.171,
+      11.126,
+      103.237,
+      -55.925,
+      11.345
+     ],
+     "mats": [
+      "Baie • noyer",
+      "Baie • or"
+     ]
+    },
+    {
+     "n": "Atelier • Assiette.030",
+     "t": "MESH",
+     "bb": [
+      102.935,
+      -56.156,
+      11.151,
+      103.304,
+      -55.904,
+      11.507
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • marine",
+      "Baie • motif"
+     ]
+    },
+    {
+     "n": "Atelier • Coquille.017",
+     "t": "MESH",
+     "bb": [
+      102.834,
+      -56.184,
+      11.126,
+      102.996,
+      -56.024,
+      11.148
+     ],
+     "mats": [
+      "Baie • marine",
+      "Baie • or"
+     ]
+    },
+    {
+     "n": "Atelier • Coquille.018",
+     "t": "MESH",
+     "bb": [
+      103.123,
+      -56.29,
+      11.126,
+      103.266,
+      -56.178,
+      11.148
+     ],
+     "mats": [
+      "Baie • marine",
+      "Baie • or"
+     ]
+    },
+    {
+     "n": "Atelier • Tasse.034",
+     "t": "MESH",
+     "bb": [
+      102.761,
+      -56.247,
+      11.003,
+      102.91,
+      -56.129,
+      11.094
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • marine",
+      "Baie • motif"
+     ]
+    },
+    {
+     "n": "Atelier • Tasse.035",
+     "t": "MESH",
+     "bb": [
+      102.882,
+      -56.322,
+      11.003,
+      103.034,
+      -56.196,
+      11.094
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • marine",
+      "Baie • motif"
+     ]
+    },
+    {
+     "n": "Atelier • Tasse.036",
+     "t": "MESH",
+     "bb": [
+      103.005,
+      -56.393,
+      11.003,
+      103.163,
+      -56.252,
+      11.094
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • marine",
+      "Baie • motif"
+     ]
+    },
+    {
+     "n": "Atelier • Tasse.037",
+     "t": "MESH",
+     "bb": [
+      103.135,
+      -56.447,
+      11.003,
+      103.291,
+      -56.313,
+      11.094
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • marine",
+      "Baie • motif"
+     ]
+    },
+    {
+     "n": "Atelier • Étiquette.010",
+     "t": "MESH",
+     "bb": [
+      102.478,
+      -56.141,
+      11.004,
+      102.603,
+      -56.061,
+      11.08
+     ],
+     "mats": [
+      "Baie • cartes",
+      "Baie • chêne",
+      "Baie • papier"
+     ]
+    },
+    {
+     "n": "Atelier • Étal.005",
+     "t": "LIGHT",
+     "bb": null,
+     "mats": [],
+     "loc": [
+      104.22,
+      -57.03,
+      12.48
+     ],
+     "energie": 5.829999923706055,
+     "genre": "AREA",
+     "couleur": [
+      1.0,
+      0.72,
+      0.46
+     ]
+    },
+    {
+     "n": "Atelier • Pichet.008",
+     "t": "MESH",
+     "bb": [
+      103.792,
+      -56.636,
+      11.779,
+      104.14,
+      -56.343,
+      12.075
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • marine"
+     ]
+    },
+    {
+     "n": "Atelier • Pichet.009",
+     "t": "MESH",
+     "bb": [
+      104.075,
+      -56.762,
+      11.779,
+      104.392,
+      -56.456,
+      12.041
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • vert"
+     ]
+    },
+    {
+     "n": "Atelier • Tasse.038",
+     "t": "MESH",
+     "bb": [
+      104.439,
+      -56.724,
+      11.779,
+      104.592,
+      -56.6,
+      11.871
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • marine",
+      "Baie • motif"
+     ]
+    },
+    {
+     "n": "Atelier • Tasse.039",
+     "t": "MESH",
+     "bb": [
+      104.571,
+      -56.778,
+      11.779,
+      104.73,
+      -56.64,
+      11.871
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • marine",
+      "Baie • motif"
+     ]
+    },
+    {
+     "n": "Atelier • Tasse.040",
+     "t": "MESH",
+     "bb": [
+      104.69,
+      -56.864,
+      11.779,
+      104.851,
+      -56.711,
+      11.871
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • marine",
+      "Baie • motif"
+     ]
+    },
+    {
+     "n": "Atelier • Tasse.041",
+     "t": "MESH",
+     "bb": [
+      104.822,
+      -56.913,
+      11.779,
+      104.98,
+      -56.779,
+      11.871
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • marine",
+      "Baie • motif"
+     ]
+    },
+    {
+     "n": "Atelier • Tasse.042",
+     "t": "MESH",
+     "bb": [
+      104.372,
+      -56.853,
+      11.779,
+      104.525,
+      -56.723,
+      11.868
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • marine"
+     ]
+    },
+    {
+     "n": "Atelier • Tasse.043",
+     "t": "MESH",
+     "bb": [
+      104.496,
+      -56.911,
+      11.779,
+      104.652,
+      -56.771,
+      11.868
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • marine"
+     ]
+    },
+    {
+     "n": "Atelier • Tasse.044",
+     "t": "MESH",
+     "bb": [
+      104.619,
+      -56.971,
+      11.779,
+      104.774,
+      -56.832,
+      11.868
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • marine"
+     ]
+    },
+    {
+     "n": "Atelier • Tasse.045",
+     "t": "MESH",
+     "bb": [
+      104.744,
+      -57.025,
+      11.779,
+      104.899,
+      -56.888,
+      11.868
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • marine"
+     ]
+    },
+    {
+     "n": "Atelier • Étiquette.011",
+     "t": "MESH",
+     "bb": [
+      104.207,
+      -56.825,
+      11.778,
+      104.333,
+      -56.745,
+      11.854
+     ],
+     "mats": [
+      "Baie • cartes",
+      "Baie • chêne",
+      "Baie • papier"
+     ]
+    },
+    {
+     "n": "Atelier • Lutrin.015",
+     "t": "MESH",
+     "bb": [
+      103.906,
+      -56.558,
+      11.38,
+      104.111,
+      -56.359,
+      11.561
+     ],
+     "mats": [
+      "Baie • noyer",
+      "Baie • or"
+     ]
+    },
+    {
+     "n": "Atelier • Assiette.031",
+     "t": "MESH",
+     "bb": [
+      103.861,
+      -56.543,
+      11.401,
+      104.168,
+      -56.345,
+      11.695
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • marine",
+      "Baie • motif"
+     ]
+    },
+    {
+     "n": "Atelier • Coquille.019",
+     "t": "MESH",
+     "bb": [
+      103.797,
+      -56.607,
+      11.38,
+      103.973,
+      -56.443,
+      11.403
+     ],
+     "mats": [
+      "Baie • marine",
+      "Baie • or"
+     ]
+    },
+    {
+     "n": "Atelier • Coquille.020",
+     "t": "MESH",
+     "bb": [
+      103.953,
+      -56.667,
+      11.38,
+      104.122,
+      -56.524,
+      11.403
+     ],
+     "mats": [
+      "Baie • ivoire"
+     ]
+    },
+    {
+     "n": "Atelier • Lutrin.016",
+     "t": "MESH",
+     "bb": [
+      104.298,
+      -56.738,
+      11.38,
+      104.499,
+      -56.541,
+      11.556
+     ],
+     "mats": [
+      "Baie • noyer",
+      "Baie • or"
+     ]
+    },
+    {
+     "n": "Atelier • Assiette.032",
+     "t": "MESH",
+     "bb": [
+      104.257,
+      -56.727,
+      11.401,
+      104.553,
+      -56.525,
+      11.685
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • motif",
+      "Baie • rouille"
+     ]
+    },
+    {
+     "n": "Atelier • Coquille.021",
+     "t": "MESH",
+     "bb": [
+      104.187,
+      -56.788,
+      11.38,
+      104.363,
+      -56.624,
+      11.403
+     ],
+     "mats": [
+      "Baie • vert"
+     ]
+    },
+    {
+     "n": "Atelier • Coquille.022",
+     "t": "MESH",
+     "bb": [
+      104.343,
+      -56.848,
+      11.38,
+      104.512,
+      -56.705,
+      11.403
+     ],
+     "mats": [
+      "Baie • marine",
+      "Baie • or"
+     ]
+    },
+    {
+     "n": "Atelier • Lutrin.017",
+     "t": "MESH",
+     "bb": [
+      104.689,
+      -56.918,
+      11.38,
+      104.887,
+      -56.724,
+      11.55
+     ],
+     "mats": [
+      "Baie • noyer",
+      "Baie • or"
+     ]
+    },
+    {
+     "n": "Atelier • Assiette.033",
+     "t": "MESH",
+     "bb": [
+      104.653,
+      -56.91,
+      11.4,
+      104.937,
+      -56.706,
+      11.676
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • marine",
+      "Baie • motif"
+     ]
+    },
+    {
+     "n": "Atelier • Coquille.023",
+     "t": "MESH",
+     "bb": [
+      104.576,
+      -56.969,
+      11.38,
+      104.753,
+      -56.805,
+      11.403
+     ],
+     "mats": [
+      "Baie • ivoire"
+     ]
+    },
+    {
+     "n": "Atelier • Coquille.024",
+     "t": "MESH",
+     "bb": [
+      104.733,
+      -57.03,
+      11.38,
+      104.901,
+      -56.886,
+      11.403
+     ],
+     "mats": [
+      "Baie • vert"
+     ]
+    },
+    {
+     "n": "Atelier • Théière.004",
+     "t": "MESH",
+     "bb": [
+      103.732,
+      -56.733,
+      12.14,
+      104.203,
+      -56.297,
+      12.392
+     ],
+     "mats": [
+      "Baie • ardoise",
+      "Baie • grès",
+      "Baie • ocre"
+     ]
+    },
+    {
+     "n": "Atelier • Théière.005",
+     "t": "MESH",
+     "bb": [
+      104.131,
+      -56.895,
+      12.14,
+      104.605,
+      -56.508,
+      12.392
+     ],
+     "mats": [
+      "Baie • ardoise",
+      "Baie • grès",
+      "Baie • marine"
+     ]
+    },
+    {
+     "n": "Atelier • Théière.006",
+     "t": "MESH",
+     "bb": [
+      104.541,
+      -57.049,
+      12.14,
+      104.996,
+      -56.727,
+      12.392
+     ],
+     "mats": [
+      "Baie • ardoise",
+      "Baie • grès",
+      "Baie • vert"
+     ]
+    },
+    {
+     "n": "Atelier • Assiette.034",
+     "t": "MESH",
+     "bb": [
+      103.809,
+      -56.714,
+      11.003,
+      104.184,
+      -56.339,
+      11.036
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • marine",
+      "Baie • motif"
+     ]
+    },
+    {
+     "n": "Atelier • Assiette.035",
+     "t": "MESH",
+     "bb": [
+      103.798,
+      -56.726,
+      11.017,
+      104.196,
+      -56.328,
+      11.05
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • marine",
+      "Baie • motif"
+     ]
+    },
+    {
+     "n": "Atelier • Assiette.036",
+     "t": "MESH",
+     "bb": [
+      103.795,
+      -56.728,
+      11.031,
+      104.198,
+      -56.325,
+      11.064
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • marine",
+      "Baie • motif"
+     ]
+    },
+    {
+     "n": "Atelier • Assiette.037",
+     "t": "MESH",
+     "bb": [
+      103.796,
+      -56.729,
+      11.044,
+      104.199,
+      -56.325,
+      11.078
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • marine",
+      "Baie • motif"
+     ]
+    },
+    {
+     "n": "Atelier • Assiette.038",
+     "t": "MESH",
+     "bb": [
+      103.801,
+      -56.722,
+      11.058,
+      104.192,
+      -56.331,
+      11.091
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • marine",
+      "Baie • motif"
+     ]
+    },
+    {
+     "n": "Atelier • Assiette.039",
+     "t": "MESH",
+     "bb": [
+      103.795,
+      -56.727,
+      11.072,
+      104.196,
+      -56.326,
+      11.105
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • marine",
+      "Baie • motif"
+     ]
+    },
+    {
+     "n": "Atelier • Assiette.040",
+     "t": "MESH",
+     "bb": [
+      103.808,
+      -56.715,
+      11.086,
+      104.185,
+      -56.338,
+      11.119
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • marine",
+      "Baie • motif"
+     ]
+    },
+    {
+     "n": "Atelier • Assiette.041",
+     "t": "MESH",
+     "bb": [
+      104.54,
+      -57.079,
+      11.003,
+      104.949,
+      -56.67,
+      11.036
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • marine"
+     ]
+    },
+    {
+     "n": "Atelier • Assiette.042",
+     "t": "MESH",
+     "bb": [
+      104.54,
+      -57.079,
+      11.017,
+      104.949,
+      -56.67,
+      11.05
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • marine"
+     ]
+    },
+    {
+     "n": "Atelier • Assiette.043",
+     "t": "MESH",
+     "bb": [
+      104.539,
+      -57.079,
+      11.031,
+      104.949,
+      -56.67,
+      11.064
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • marine"
+     ]
+    },
+    {
+     "n": "Atelier • Assiette.044",
+     "t": "MESH",
+     "bb": [
+      104.54,
+      -57.079,
+      11.044,
+      104.948,
+      -56.67,
+      11.078
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • marine"
+     ]
+    },
+    {
+     "n": "Atelier • Assiette.045",
+     "t": "MESH",
+     "bb": [
+      104.543,
+      -57.076,
+      11.058,
+      104.946,
+      -56.673,
+      11.091
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • marine"
+     ]
+    },
+    {
+     "n": "Atelier • Assiette.046",
+     "t": "MESH",
+     "bb": [
+      104.546,
+      -57.071,
+      11.072,
+      104.94,
+      -56.677,
+      11.105
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • marine"
+     ]
+    },
+    {
+     "n": "Atelier • Assiette.047",
+     "t": "MESH",
+     "bb": [
+      104.551,
+      -57.067,
+      11.086,
+      104.937,
+      -56.682,
+      11.119
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • marine"
+     ]
+    },
+    {
+     "n": "Atelier • Théière.007",
+     "t": "MESH",
+     "bb": [
+      104.15,
+      -56.856,
+      11.003,
+      104.594,
+      -56.53,
+      11.246
+     ],
+     "mats": [
+      "Baie • ardoise",
+      "Baie • grès",
+      "Baie • marine"
+     ]
+    },
+    {
+     "n": "Atelier • Tasse.046",
+     "t": "MESH",
+     "bb": [
+      104.046,
+      -56.857,
+      11.003,
+      104.2,
+      -56.721,
+      11.092
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • marine",
+      "Baie • motif"
+     ]
+    },
+    {
+     "n": "Atelier • Tasse.047",
+     "t": "MESH",
+     "bb": [
+      104.173,
+      -56.91,
+      11.003,
+      104.322,
+      -56.788,
+      11.092
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • marine",
+      "Baie • motif"
+     ]
+    },
+    {
+     "n": "Atelier • Tasse.048",
+     "t": "MESH",
+     "bb": [
+      104.29,
+      -56.989,
+      11.003,
+      104.444,
+      -56.849,
+      11.092
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • marine",
+      "Baie • motif"
+     ]
+    },
+    {
+     "n": "Atelier • Tasse.049",
+     "t": "MESH",
+     "bb": [
+      104.429,
+      -57.015,
+      11.003,
+      104.579,
+      -56.89,
+      11.092
+     ],
+     "mats": [
+      "Baie • grès",
+      "Baie • ivoire",
+      "Baie • marine",
+      "Baie • motif"
+     ]
+    },
+    {
+     "n": "Atelier • Étiquette.012",
+     "t": "MESH",
+     "bb": [
+      104.616,
+      -57.137,
+      11.003,
+      104.742,
+      -57.056,
+      11.079
+     ],
+     "mats": [
+      "Baie • cartes",
+      "Baie • chêne",
+      "Baie • papier"
+     ]
+    },
+    {
+     "n": "Atelier • Dressoir.001",
+     "t": "MESH",
+     "bb": [
+      101.012,
+      -57.264,
+      10.203,
+      105.131,
+      -55.003,
+      12.598
+     ],
+     "mats": [
+      "Baie • ardoise",
+      "Baie • chêne",
+      "Baie • fil",
+      "Baie • noyer"
+     ]
+    },
+    {
+     "n": "Mobilier • boutique",
+     "t": "EMPTY",
+     "bb": [
+      104.781,
+      -59.309,
+      10.203,
+      104.781,
+      -59.309,
+      10.203
+     ],
+     "mats": []
+    }
+   ],
+   "cameras": [
+    {
+     "n": "Grès de la baie • entrée",
+     "x": 104.613,
+     "y": -59.269,
+     "zc": 11.573,
+     "az": 295.37,
+     "pitch": -0.84,
+     "lens": 20.1,
+     "sensor": 36.0,
+     "fit": "AUTO",
+     "fov": 83.69,
+     "dof": false,
+     "sous": [
+      10.202,
+      "Plancher • chêne posé à joints perdus"
+     ],
+     "expo": null
+    },
+    {
+     "n": "Grès de la baie • détail",
+     "x": 103.195,
+     "y": -57.995,
+     "zc": 11.612,
+     "az": 355.01,
+     "pitch": 0.73,
+     "lens": 27.4,
+     "sensor": 36.0,
+     "fit": "AUTO",
+     "fov": 66.6,
+     "dof": false,
+     "sous": [
+      10.202,
+      "Plancher • chêne posé à joints perdus"
+     ],
+     "expo": null
+    },
+    {
+     "n": "Grès de la baie • vers la rue",
+     "x": 102.039,
+     "y": -57.262,
+     "zc": 11.693,
+     "az": 137.62,
+     "pitch": -3.21,
+     "lens": 21.0,
+     "sensor": 36.0,
+     "fit": "AUTO",
+     "fov": 81.2,
+     "dof": false,
+     "sous": [
+      10.202,
+      "Plancher • chêne posé à joints perdus"
+     ],
+     "expo": null
+    },
+    {
+     "n": "Grès de la baie • seuil",
+     "x": 106.334,
+     "y": -61.851,
+     "zc": 11.623,
+     "az": 332.8,
+     "pitch": 0.46,
+     "lens": 17.0,
+     "sensor": 36.0,
+     "fit": "AUTO",
+     "fov": 93.27,
+     "dof": false,
+     "sous": [
+      9.955,
+      "Pavés taillés • Avancée et Grande Rue.001"
+     ],
+     "expo": null
+    }
+   ]
+  },
+  {
+   "nom": "Maison des venelles",
+   "idx": 19,
+   "o": [
+    81.70049900000001,
+    -31.7039392,
+    29.165200000000002
+   ],
+   "u": [
+    -0.5020021367598347,
+    -0.8648663796729297
+   ],
+   "W": 5.05,
+   "D": 5.35,
+   "H": 2.68,
+   "sol": [
+    29.278,
+    "Versants et grève du Mont"
+   ],
+   "plafond": [
+    31.938,
+    "Devanture et vitrages • maison"
+   ],
+   "murs": {
+    "fond": [
+     0.12,
+     "Devanture et vitrages • maison"
+    ],
+    "gauche": [
+     0.3,
+     "Devanture et vitrages • maison"
+    ],
+    "droite": [
+     0.04,
+     "Blocs dressés et assises du soubassement"
+    ]
+   },
+   "mobilier": [
+    {
+     "n": "Maison · Réfrigérateur et croquis aimanté",
+     "t": "MESH",
+     "bb": [
+      86.72,
+      -33.087,
+      29.165,
+      87.714,
+      -32.146,
+      31.128
+     ],
+     "mats": [
+      "Habitat · Émail",
+      "Habitat · Fonte",
+      "Habitat · Inox",
+      "Habitat · Livre 1"
+     ]
+    },
+    {
+     "n": "Maison · Meubles peints, évier et crédence",
+     "t": "MESH",
+     "bb": [
+      84.837,
+      -36.563,
+      29.166,
+      87.411,
+      -32.783,
+      30.763
+     ],
+     "mats": [
+      "Habitat · Panneau",
+      "Habitat · Mousse",
+      "Habitat · Chêne",
+      "Habitat · Laiton"
+     ]
+    },
+    {
+     "n": "Maison · Torchon",
+     "t": "MESH",
+     "bb": [
+      86.251,
+      -33.761,
+      29.541,
+      86.418,
+      -33.518,
+      30.005
+     ],
+     "mats": [
+      "Habitat · Lin",
+      "Habitat · Bleu"
+     ]
+    },
+    {
+     "n": "Maison · Four, hotte et cocotte",
+     "t": "MESH",
+     "bb": [
+      85.455,
+      -35.433,
+      29.32,
+      86.437,
+      -34.429,
+      31.845
+     ],
+     "mats": [
+      "Habitat · Fonte",
+      "Habitat · Verre noir",
+      "Habitat · Inox",
+      "Habitat · Brique"
+     ]
+    },
+    {
+     "n": "Maison · Vaisselle, herbes fraîches et ustensiles",
+     "t": "MESH",
+     "bb": [
+      85.101,
+      -36.531,
+      30.075,
+      87.376,
+      -32.986,
+      31.253
+     ],
+     "mats": [
+      "Habitat · Chêne",
+      "Habitat · Lumière chaude",
+      "Habitat · Laiton",
+      "Habitat · Terre"
+     ]
+    },
+    {
+     "n": "Maison · Banquette et coussins",
+     "t": "MESH",
+     "bb": [
+      81.72,
+      -35.598,
+      29.167,
+      83.646,
+      -34.185,
+      30.091
+     ],
+     "mats": [
+      "Habitat · Mousse",
+      "Habitat · Panneau",
+      "Habitat · Lin",
+      "Habitat · Ocre"
+     ]
+    },
+    {
+     "n": "Maison · Table de ferme",
+     "t": "MESH",
+     "bb": [
+      82.096,
+      -35.103,
+      29.166,
+      83.939,
+      -33.529,
+      29.929
+     ],
+     "mats": [
+      "Habitat · Chêne",
+      "Habitat · Noyer",
+      "Habitat · Miel"
+     ]
+    },
+    {
+     "n": "Maison · Chaise de cuisine",
+     "t": "MESH",
+     "bb": [
+      82.567,
+      -33.93,
+      29.166,
+      83.273,
+      -33.225,
+      30.081
+     ],
+     "mats": [
+      "Habitat · Chêne",
+      "Habitat · Noyer",
+      "Habitat · Miel",
+      "Habitat · Lin"
+     ]
+    },
+    {
+     "n": "Maison · Chaise de cuisine.001",
+     "t": "MESH",
+     "bb": [
+      83.298,
+      -34.35,
+      29.166,
+      83.983,
+      -33.668,
+      30.081
+     ],
+     "mats": [
+      "Habitat · Chêne",
+      "Habitat · Noyer",
+      "Habitat · Miel",
+      "Habitat · Lin"
+     ]
+    },
+    {
+     "n": "Maison · Marguerites, goûter et livres",
+     "t": "MESH",
+     "bb": [
+      82.125,
+      -35.046,
+      29.853,
+      83.906,
+      -33.593,
+      30.382
+     ],
+     "mats": [
+      "Habitat · Lin",
+      "Habitat · Bleu",
+      "Habitat · Grès",
+      "Habitat · Feuille"
+     ]
+    },
+    {
+     "n": "Maison · Suspension en opaline",
+     "t": "MESH",
+     "bb": [
+      82.659,
+      -34.674,
+      30.855,
+      83.375,
+      -33.958,
+      31.844
+     ],
+     "mats": [
+      "Habitat · Laiton",
+      "Habitat · Fonte",
+      "Habitat · Toile opaline allumée"
+     ]
+    },
+    {
+     "n": "Maison · Lampadaire",
+     "t": "MESH",
+     "bb": [
+      83.291,
+      -30.735,
+      29.166,
+      84.026,
+      -29.911,
+      30.748
+     ],
+     "mats": [
+      "Habitat · Laiton",
+      "Habitat · Toile opaline allumée",
+      "Habitat · Lin",
+      "Habitat · Lumière chaude"
+     ]
+    },
+    {
+     "n": "Maison · Tapis tissé",
+     "t": "MESH",
+     "bb": [
+      83.042,
+      -32.999,
+      29.166,
+      85.784,
+      -30.576,
+      29.177
+     ],
+     "mats": [
+      "Habitat · Jute",
+      "Habitat · Lin",
+      "Habitat · Bleu"
+     ]
+    },
+    {
+     "n": "Maison · Canapé en lin",
+     "t": "MESH",
+     "bb": [
+      83.721,
+      -32.023,
+      29.166,
+      85.919,
+      -30.261,
+      30.111
+     ],
+     "mats": [
+      "Habitat · Noyer",
+      "Habitat · Lin",
+      "Habitat · Ocre",
+      "Habitat · Bleu"
+     ]
+    },
+    {
+     "n": "Maison · Guéridon, romans et lunettes",
+     "t": "MESH",
+     "bb": [
+      83.799,
+      -32.431,
+      29.175,
+      84.77,
+      -31.46,
+      29.729
+     ],
+     "mats": [
+      "Habitat · Noyer",
+      "Habitat · Miel",
+      "Habitat · Papier",
+      "Habitat · Livre 5"
+     ]
+    },
+    {
+     "n": "Maison · Bibliothèque",
+     "t": "MESH",
+     "bb": [
+      86.008,
+      -32.129,
+      29.166,
+      86.976,
+      -31.389,
+      31.458
+     ],
+     "mats": [
+      "Habitat · Noyer",
+      "Habitat · Miel",
+      "Habitat · Livre 7",
+      "Habitat · Livre 1"
+     ]
+    },
+    {
+     "n": "Maison · Passe-partout",
+     "t": "MESH",
+     "bb": [
+      84.524,
+      -31.063,
+      30.398,
+      85.548,
+      -30.442,
+      31.275
+     ],
+     "mats": [
+      "Habitat · Noyer",
+      "Habitat · Livre 1",
+      "Habitat · Miel"
+     ]
+    },
+    {
+     "n": "Maison · Voile sur les grèves",
+     "t": "MESH",
+     "bb": [
+      84.642,
+      -30.989,
+      30.52,
+      85.417,
+      -30.539,
+      31.152
+     ],
+     "mats": [
+      "Habitat · Voile sur les grèves"
+     ]
+    },
+    {
+     "n": "Maison · Passe-partout.001",
+     "t": "MESH",
+     "bb": [
+      82.175,
+      -35.474,
+      30.398,
+      83.199,
+      -34.853,
+      31.275
+     ],
+     "mats": [
+      "Habitat · Noyer",
+      "Habitat · Livre 1",
+      "Habitat · Miel"
+     ]
+    },
+    {
+     "n": "Maison · Le phare",
+     "t": "MESH",
+     "bb": [
+      82.306,
+      -35.377,
+      30.52,
+      83.081,
+      -34.928,
+      31.152
+     ],
+     "mats": [
+      "Habitat · Le phare"
+     ]
+    },
+    {
+     "n": "Maison · Pendule",
+     "t": "MESH",
+     "bb": [
+      86.748,
+      -34.124,
+      31.099,
+      86.994,
+      -33.76,
+      31.485
+     ],
+     "mats": [
+      "Habitat · Laiton",
+      "Habitat · Émail",
+      "Habitat · Encre"
+     ]
+    },
+    {
+     "n": "Maison · Rideaux de lin",
+     "t": "MESH",
+     "bb": [
+      82.359,
+      -31.273,
+      29.223,
+      83.344,
+      -29.776,
+      31.683
+     ],
+     "mats": [
+      "Habitat · Laiton",
+      "Habitat · Lin",
+      "Habitat · Jute"
+     ]
+    },
+    {
+     "n": "Maison · Rideaux de lin.001",
+     "t": "MESH",
+     "bb": [
+      80.755,
+      -34.037,
+      29.223,
+      81.739,
+      -32.54,
+      31.683
+     ],
+     "mats": [
+      "Habitat · Laiton",
+      "Habitat · Lin",
+      "Habitat · Jute"
+     ]
+    },
+    {
+     "n": "Maison · Sous la suspension",
+     "t": "LIGHT",
+     "bb": null,
+     "mats": [],
+     "loc": [
+      83.02,
+      -34.32,
+      30.84
+     ],
+     "energie": 6.0,
+     "genre": "AREA",
+     "couleur": [
+      1.0,
+      0.61,
+      0.32
+     ]
+    },
+    {
+     "n": "Maison · Sous les tablettes",
+     "t": "LIGHT",
+     "bb": null,
+     "mats": [],
+     "loc": [
+      86.22,
+      -34.7,
+      30.75
+     ],
+     "energie": 9.0,
+     "genre": "AREA",
+     "couleur": [
+      1.0,
+      0.72,
+      0.41
+     ]
+    },
+    {
+     "n": "Maison · Lampe à pied",
+     "t": "LIGHT",
+     "bb": null,
+     "mats": [],
+     "loc": [
+      83.6,
+      -30.43,
+      30.77
+     ],
+     "energie": 7.0,
+     "genre": "AREA",
+     "couleur": [
+      1.0,
+      0.61,
+      0.32
+     ]
+    },
+    {
+     "n": "Maison · Lumière diffuse du plafond",
+     "t": "LIGHT",
+     "bb": null,
+     "mats": [],
+     "loc": [
+      84.79,
+      -33.31,
+      31.77
+     ],
+     "energie": 38.0,
+     "genre": "AREA",
+     "couleur": [
+      1.0,
+      0.81,
+      0.63
+     ]
+    },
+    {
+     "n": "Maison · Côté rue",
+     "t": "LIGHT",
+     "bb": null,
+     "mats": [],
+     "loc": [
+      82.65,
+      -31.13,
+      30.72
+     ],
+     "energie": 81.0,
+     "genre": "AREA",
+     "couleur": [
+      0.75,
+      0.87,
+      1.0
+     ]
+    },
+    {
+     "n": "Mobilier • maison",
+     "t": "EMPTY",
+     "bb": [
+      81.96,
+      -31.855,
+      29.165,
+      81.96,
+      -31.855,
+      29.165
+     ],
+     "mats": []
+    }
+   ],
+   "cameras": [
+    {
+     "n": "Maison des venelles • entrée",
+     "x": 82.65,
+     "y": -32.399,
+     "zc": 30.615,
+     "az": 115.33,
+     "pitch": -3.73,
+     "lens": 16.8,
+     "sensor": 36.0,
+     "fit": "AUTO",
+     "fov": 93.95,
+     "dof": false,
+     "sous": [
+      29.165,
+      "Plancher • chêne posé à joints perdus.001"
+     ],
+     "expo": null
+    },
+    {
+     "n": "Maison des venelles • détail",
+     "x": 84.651,
+     "y": -35.067,
+     "zc": 30.572,
+     "az": 1.25,
+     "pitch": -5.03,
+     "lens": 27.0,
+     "sensor": 36.0,
+     "fit": "AUTO",
+     "fov": 67.38,
+     "dof": false,
+     "sous": [
+      29.165,
+      "Plancher • chêne posé à joints perdus.001"
+     ],
+     "expo": null
+    },
+    {
+     "n": "Maison des venelles • vers la rue",
+     "x": 86.143,
+     "y": -32.756,
+     "zc": 30.555,
+     "az": 267.14,
+     "pitch": -4.37,
+     "lens": 21.4,
+     "sensor": 36.0,
+     "fit": "AUTO",
+     "fov": 80.14,
+     "dof": false,
+     "sous": [
+      29.165,
+      "Plancher • chêne posé à joints perdus.001"
+     ],
+     "expo": null
+    },
+    {
+     "n": "Maison des venelles • seuil",
+     "x": 79.724,
+     "y": -30.926,
+     "zc": 30.635,
+     "az": 115.05,
+     "pitch": 0.63,
+     "lens": 15.5,
+     "sensor": 36.0,
+     "fit": "AUTO",
+     "fov": 98.54,
+     "dof": false,
+     "sous": [
+      29.152,
+      "Pavés des venelles et courtines • 4"
+     ],
+     "expo": null
+    }
+   ]
+  },
+  {
+   "nom": "Le Fournil du Mont",
+   "idx": 66,
+   "o": [
+    112.02165068425458,
+    -30.13885860760474,
+    14.782
+   ],
+   "u": [
+    -0.04328988026683176,
+    0.9990625537304875
+   ],
+   "W": 4.42,
+   "D": 5.4,
+   "H": 2.67,
+   "sol": [
+    15.087,
+    "Pavés taillés • Avancée et Grande Rue.004"
+   ],
+   "plafond": null,
+   "murs": {
+    "fond": [
+     1.28,
+     "Baies   ·   Maison.028"
+    ],
+    "gauche": [
+     0.01,
+     "067   Maison"
+    ],
+    "droite": [
+     2.51,
+     "Vitrage et détails · Baies   ·   La Nouvelle Terrasse"
+    ]
+   },
+   "mobilier": [
+    {
+     "n": "Fournil • Comptoirs, étagères, poutres et tapis de carreaux",
+     "t": "MESH",
+     "bb": [
+      106.231,
+      -32.594,
+      14.781,
+      111.818,
+      -27.943,
+      17.457
+     ],
+     "mats": [
+      "Fournil • Chêne fumé X",
+      "Fournil • Chêne fumé Y",
+      "Fournil • Fonte ancienne",
+      "Fournil • Cuivre battu"
+     ]
+    },
+    {
+     "n": "Fournil • °C",
+     "t": "FONT",
+     "bb": null,
+     "mats": []
+    },
+    {
+     "n": "Fournil • 0",
+     "t": "FONT",
+     "bb": null,
+     "mats": []
+    },
+    {
+     "n": "Fournil • 100",
+     "t": "FONT",
+     "bb": null,
+     "mats": []
+    },
+    {
+     "n": "Fournil • 200",
+     "t": "FONT",
+     "bb": null,
+     "mats": []
+    },
+    {
+     "n": "Fournil • 300",
+     "t": "FONT",
+     "bb": null,
+     "mats": []
+    },
+    {
+     "n": "Fournil • 400",
+     "t": "FONT",
+     "bb": null,
+     "mats": []
+    },
+    {
+     "n": "Fournil • Campagne",
+     "t": "MESH",
+     "bb": [
+      106.62,
+      -30.259,
+      15.737,
+      107.039,
+      -29.932,
+      15.866
+     ],
+     "mats": [
+      "Fournil • Croûte au levain"
+     ]
+    },
+    {
+     "n": "Fournil • Four à bois et outils",
+     "t": "MESH",
+     "bb": [
+      106.234,
+      -31.565,
+      14.778,
+      107.355,
+      -28.192,
+      17.457
+     ],
+     "mats": [
+      "Fournil • Chêne fumé X",
+      "Fournil • Chêne fumé Y",
+      "Fournil • Chêne fumé Z",
+      "Fournil • Fonte ancienne"
+     ]
+    },
+    {
+     "n": "Fournil • Levain.001",
+     "t": "MESH",
+     "bb": [
+      109.869,
+      -28.698,
+      15.783,
+      110.146,
+      -28.4,
+      15.919
+     ],
+     "mats": [
+      "Fournil • Croûte au levain",
+      "Fournil • Mie alvéolée"
+     ]
+    },
+    {
+     "n": "Fournil • Levain.002",
+     "t": "MESH",
+     "bb": [
+      110.044,
+      -28.719,
+      15.783,
+      110.206,
+      -28.478,
+      15.913
+     ],
+     "mats": [
+      "Fournil • Croûte au levain",
+      "Fournil • Mie alvéolée"
+     ]
+    },
+    {
+     "n": "Fournil • Levain.003",
+     "t": "MESH",
+     "bb": [
+      110.085,
+      -28.748,
+      15.783,
+      110.271,
+      -28.492,
+      15.898
+     ],
+     "mats": [
+      "Fournil • Croûte au levain",
+      "Fournil • Mie alvéolée"
+     ]
+    },
+    {
+     "n": "Fournil • Levain.004",
+     "t": "MESH",
+     "bb": [
+      110.125,
+      -28.772,
+      15.783,
+      110.332,
+      -28.506,
+      15.867
+     ],
+     "mats": [
+      "Fournil • Croûte au levain",
+      "Fournil • Mie alvéolée"
+     ]
+    },
+    {
+     "n": "Fournil • Levain.005",
+     "t": "MESH",
+     "bb": [
+      110.165,
+      -28.786,
+      15.782,
+      110.374,
+      -28.525,
+      15.8
+     ],
+     "mats": [
+      "Fournil • Croûte au levain",
+      "Fournil • Mie alvéolée"
+     ]
+    },
+    {
+     "n": "Fournil • FARINE",
+     "t": "FONT",
+     "bb": null,
+     "mats": []
+    },
+    {
+     "n": "Fournil • Planche, ingrédients, ustensiles et balance",
+     "t": "MESH",
+     "bb": [
+      107.48,
+      -29.194,
+      15.451,
+      111.255,
+      -27.958,
+      16.786
+     ],
+     "mats": [
+      "Fournil • Chêne fumé Z",
+      "Fournil • Fonte ancienne",
+      "Fournil • Cuivre battu",
+      "Fournil • Laiton"
+     ]
+    },
+    {
+     "n": "Fournil • Panière tressée",
+     "t": "MESH",
+     "bb": [
+      110.792,
+      -32.08,
+      15.747,
+      111.267,
+      -31.605,
+      16.082
+     ],
+     "mats": [
+      "Fournil • Lin écru",
+      "Fournil • Osier 0",
+      "Fournil • Osier 1",
+      "Fournil • Osier 2"
+     ]
+    },
+    {
+     "n": "Fournil • Baguette",
+     "t": "MESH",
+     "bb": [
+      110.99,
+      -31.915,
+      15.767,
+      111.073,
+      -31.842,
+      16.401
+     ],
+     "mats": [
+      "Fournil • Croûte au levain"
+     ]
+    },
+    {
+     "n": "Fournil • Baguette.001",
+     "t": "MESH",
+     "bb": [
+      110.955,
+      -31.921,
+      15.767,
+      111.083,
+      -31.789,
+      16.361
+     ],
+     "mats": [
+      "Fournil • Croûte au levain"
+     ]
+    },
+    {
+     "n": "Fournil • Baguette.002",
+     "t": "MESH",
+     "bb": [
+      110.994,
+      -31.885,
+      15.767,
+      111.137,
+      -31.791,
+      16.387
+     ],
+     "mats": [
+      "Fournil • Croûte au levain"
+     ]
+    },
+    {
+     "n": "Fournil • Baguette.003",
+     "t": "MESH",
+     "bb": [
+      110.895,
+      -31.894,
+      15.767,
+      111.077,
+      -31.73,
+      16.447
+     ],
+     "mats": [
+      "Fournil • Croûte au levain"
+     ]
+    },
+    {
+     "n": "Fournil • Baguette.004",
+     "t": "MESH",
+     "bb": [
+      110.989,
+      -31.992,
+      15.767,
+      111.097,
+      -31.822,
+      16.375
+     ],
+     "mats": [
+      "Fournil • Croûte au levain"
+     ]
+    },
+    {
+     "n": "Fournil • Baguette.005",
+     "t": "MESH",
+     "bb": [
+      110.994,
+      -31.867,
+      15.767,
+      111.144,
+      -31.684,
+      16.373
+     ],
+     "mats": [
+      "Fournil • Croûte au levain"
+     ]
+    },
+    {
+     "n": "Fournil • Baguette.006",
+     "t": "MESH",
+     "bb": [
+      110.843,
+      -31.935,
+      15.767,
+      111.045,
+      -31.803,
+      16.405
+     ],
+     "mats": [
+      "Fournil • Croûte au levain"
+     ]
+    },
+    {
+     "n": "Fournil • Baguette.007",
+     "t": "MESH",
+     "bb": [
+      111.003,
+      -31.975,
+      15.767,
+      111.242,
+      -31.798,
+      16.491
+     ],
+     "mats": [
+      "Fournil • Croûte au levain"
+     ]
+    },
+    {
+     "n": "Fournil • Baguette.008",
+     "t": "MESH",
+     "bb": [
+      110.905,
+      -31.859,
+      15.767,
+      111.07,
+      -31.619,
+      16.465
+     ],
+     "mats": [
+      "Fournil • Croûte au levain"
+     ]
+    },
+    {
+     "n": "Fournil • Baguette.009",
+     "t": "MESH",
+     "bb": [
+      110.921,
+      -32.054,
+      15.767,
+      111.058,
+      -31.845,
+      16.356
+     ],
+     "mats": [
+      "Fournil • Croûte au levain"
+     ]
+    },
+    {
+     "n": "Fournil • Baguette.010",
+     "t": "MESH",
+     "bb": [
+      111.029,
+      -31.868,
+      15.767,
+      111.25,
+      -31.705,
+      16.375
+     ],
+     "mats": [
+      "Fournil • Croûte au levain"
+     ]
+    },
+    {
+     "n": "Fournil • Baguette.011",
+     "t": "MESH",
+     "bb": [
+      110.785,
+      -31.874,
+      15.767,
+      111.019,
+      -31.739,
+      16.39
+     ],
+     "mats": [
+      "Fournil • Croûte au levain"
+     ]
+    },
+    {
+     "n": "Fournil • Tartelette aux pommes",
+     "t": "MESH",
+     "bb": [
+      110.433,
+      -31.602,
+      15.783,
+      110.574,
+      -31.462,
+      15.808
+     ],
+     "mats": [
+      "Fournil • Pâte",
+      "Fournil • Pomme",
+      "Fournil • Croûte au levain"
+     ]
+    },
+    {
+     "n": "Fournil • Tartelette aux pommes.001",
+     "t": "MESH",
+     "bb": [
+      110.336,
+      -31.638,
+      15.783,
+      110.476,
+      -31.498,
+      15.808
+     ],
+     "mats": [
+      "Fournil • Pâte",
+      "Fournil • Pomme",
+      "Fournil • Croûte au levain"
+     ]
+    },
+    {
+     "n": "Fournil • Tartelette aux pommes.002",
+     "t": "MESH",
+     "bb": [
+      110.282,
+      -31.721,
+      15.783,
+      110.415,
+      -31.588,
+      15.808
+     ],
+     "mats": [
+      "Fournil • Pâte",
+      "Fournil • Pomme",
+      "Fournil • Croûte au levain"
+     ]
+    },
+    {
+     "n": "Fournil • Tartelette aux pommes.003",
+     "t": "MESH",
+     "bb": [
+      110.293,
+      -31.819,
+      15.783,
+      110.414,
+      -31.698,
+      15.808
+     ],
+     "mats": [
+      "Fournil • Pâte",
+      "Fournil • Pomme",
+      "Fournil • Croûte au levain"
+     ]
+    },
+    {
+     "n": "Fournil • Tartelette aux pommes.004",
+     "t": "MESH",
+     "bb": [
+      110.367,
+      -31.892,
+      15.783,
+      110.47,
+      -31.788,
+      15.808
+     ],
+     "mats": [
+      "Fournil • Pâte",
+      "Fournil • Pomme",
+      "Fournil • Croûte au levain"
+     ]
+    },
+    {
+     "n": "Fournil • Tartelette aux pommes.005",
+     "t": "MESH",
+     "bb": [
+      110.46,
+      -31.926,
+      15.783,
+      110.577,
+      -31.809,
+      15.808
+     ],
+     "mats": [
+      "Fournil • Pâte",
+      "Fournil • Pomme",
+      "Fournil • Croûte au levain"
+     ]
+    },
+    {
+     "n": "Fournil • Tartelette aux pommes.006",
+     "t": "MESH",
+     "bb": [
+      110.559,
+      -31.887,
+      15.783,
+      110.671,
+      -31.775,
+      15.808
+     ],
+     "mats": [
+      "Fournil • Pâte",
+      "Fournil • Pomme",
+      "Fournil • Croûte au levain"
+     ]
+    },
+    {
+     "n": "Fournil • Tartelette aux pommes.007",
+     "t": "MESH",
+     "bb": [
+      110.614,
+      -31.803,
+      15.783,
+      110.731,
+      -31.686,
+      15.808
+     ],
+     "mats": [
+      "Fournil • Pâte",
+      "Fournil • Pomme",
+      "Fournil • Croûte au levain"
+     ]
+    },
+    {
+     "n": "Fournil • Tartelette aux pommes.008",
+     "t": "MESH",
+     "bb": [
+      110.617,
+      -31.692,
+      15.783,
+      110.719,
+      -31.59,
+      15.808
+     ],
+     "mats": [
+      "Fournil • Pâte",
+      "Fournil • Pomme",
+      "Fournil • Croûte au levain"
+     ]
+    },
+    {
+     "n": "Fournil • Tartelette aux pommes.009",
+     "t": "MESH",
+     "bb": [
+      110.542,
+      -31.621,
+      15.783,
+      110.665,
+      -31.498,
+      15.808
+     ],
+     "mats": [
+      "Fournil • Pâte",
+      "Fournil • Pomme",
+      "Fournil • Croûte au levain"
+     ]
+    },
+    {
+     "n": "Fournil • Tartelette aux pommes.010",
+     "t": "MESH",
+     "bb": [
+      110.462,
+      -31.814,
+      15.783,
+      110.565,
+      -31.709,
+      15.808
+     ],
+     "mats": [
+      "Fournil • Pâte",
+      "Fournil • Pomme",
+      "Fournil • Croûte au levain"
+     ]
+    },
+    {
+     "n": "Fournil • Tartelette aux pommes.011",
+     "t": "MESH",
+     "bb": [
+      110.456,
+      -31.69,
+      15.783,
+      110.56,
+      -31.585,
+      15.808
+     ],
+     "mats": [
+      "Fournil • Pâte",
+      "Fournil • Pomme",
+      "Fournil • Croûte au levain"
+     ]
+    },
+    {
+     "n": "Fournil • Pain aux raisins",
+     "t": "MESH",
+     "bb": [
+      110.414,
+      -31.682,
+      15.965,
+      110.6,
+      -31.497,
+      16.011
+     ],
+     "mats": [
+      "Fournil • Cacao",
+      "Fournil • Dorure au beurre"
+     ]
+    },
+    {
+     "n": "Fournil • Pain aux raisins.001",
+     "t": "MESH",
+     "bb": [
+      110.311,
+      -31.796,
+      15.965,
+      110.495,
+      -31.61,
+      16.011
+     ],
+     "mats": [
+      "Fournil • Cacao",
+      "Fournil • Dorure au beurre"
+     ]
+    },
+    {
+     "n": "Fournil • Pain aux raisins.002",
+     "t": "MESH",
+     "bb": [
+      110.439,
+      -31.886,
+      15.965,
+      110.596,
+      -31.732,
+      16.011
+     ],
+     "mats": [
+      "Fournil • Cacao",
+      "Fournil • Dorure au beurre"
+     ]
+    },
+    {
+     "n": "Fournil • Pain aux raisins.003",
+     "t": "MESH",
+     "bb": [
+      110.53,
+      -31.787,
+      15.965,
+      110.713,
+      -31.605,
+      16.011
+     ],
+     "mats": [
+      "Fournil • Cacao",
+      "Fournil • Dorure au beurre"
+     ]
+    },
+    {
+     "n": "Fournil • Corbeille en osier",
+     "t": "MESH",
+     "bb": [
+      109.584,
+      -32.124,
+      15.745,
+      110.261,
+      -31.469,
+      15.848
+     ],
+     "mats": [
+      "Fournil • Lin écru",
+      "Fournil • Osier 0",
+      "Fournil • Osier 1",
+      "Fournil • Osier 2"
+     ]
+    },
+    {
+     "n": "Fournil • Croissant au beurre",
+     "t": "MESH",
+     "bb": [
+      109.933,
+      -32.046,
+      15.798,
+      110.151,
+      -31.894,
+      15.887
+     ],
+     "mats": [
+      "Fournil • Dorure au beurre"
+     ]
+    },
+    {
+     "n": "Fournil • Croissant au beurre.001",
+     "t": "MESH",
+     "bb": [
+      109.717,
+      -32.043,
+      15.798,
+      109.92,
+      -31.916,
+      15.885
+     ],
+     "mats": [
+      "Fournil • Dorure au beurre"
+     ]
+    },
+    {
+     "n": "Fournil • Croissant au beurre.002",
+     "t": "MESH",
+     "bb": [
+      109.928,
+      -31.956,
+      15.798,
+      110.148,
+      -31.803,
+      15.887
+     ],
+     "mats": [
+      "Fournil • Dorure au beurre"
+     ]
+    },
+    {
+     "n": "Fournil • Croissant au beurre.003",
+     "t": "MESH",
+     "bb": [
+      109.708,
+      -31.958,
+      15.798,
+      109.92,
+      -31.82,
+      15.887
+     ],
+     "mats": [
+      "Fournil • Dorure au beurre"
+     ]
+    },
+    {
+     "n": "Fournil • Croissant au beurre.004",
+     "t": "MESH",
+     "bb": [
+      109.931,
+      -31.862,
+      15.799,
+      110.139,
+      -31.718,
+      15.883
+     ],
+     "mats": [
+      "Fournil • Dorure au beurre"
+     ]
+    },
+    {
+     "n": "Fournil • Croissant au beurre.005",
+     "t": "MESH",
+     "bb": [
+      109.694,
+      -31.885,
+      15.798,
+      109.927,
+      -31.714,
+      15.89
+     ],
+     "mats": [
+      "Fournil • Dorure au beurre"
+     ]
+    },
+    {
+     "n": "Fournil • Croissant au beurre.006",
+     "t": "MESH",
+     "bb": [
+      109.922,
+      -31.777,
+      15.798,
+      110.138,
+      -31.623,
+      15.885
+     ],
+     "mats": [
+      "Fournil • Dorure au beurre"
+     ]
+    },
+    {
+     "n": "Fournil • Croissant au beurre.007",
+     "t": "MESH",
+     "bb": [
+      109.7,
+      -31.777,
+      15.798,
+      109.913,
+      -31.642,
+      15.889
+     ],
+     "mats": [
+      "Fournil • Dorure au beurre"
+     ]
+    },
+    {
+     "n": "Fournil • Croissant au beurre.008",
+     "t": "MESH",
+     "bb": [
+      109.923,
+      -31.675,
+      15.798,
+      110.13,
+      -31.545,
+      15.887
+     ],
+     "mats": [
+      "Fournil • Dorure au beurre"
+     ]
+    },
+    {
+     "n": "Fournil • Croissant au beurre.009",
+     "t": "MESH",
+     "bb": [
+      109.7,
+      -31.684,
+      15.798,
+      109.905,
+      -31.556,
+      15.886
+     ],
+     "mats": [
+      "Fournil • Dorure au beurre"
+     ]
+    },
+    {
+     "n": "Fournil • Croissants",
+     "t": "FONT",
+     "bb": null,
+     "mats": []
+    },
+    {
+     "n": "Fournil • Corbeille en osier.001",
+     "t": "MESH",
+     "bb": [
+      108.949,
+      -32.151,
+      15.745,
+      109.626,
+      -31.496,
+      15.848
+     ],
+     "mats": [
+      "Fournil • Lin écru",
+      "Fournil • Osier 0",
+      "Fournil • Osier 1",
+      "Fournil • Osier 2"
+     ]
+    },
+    {
+     "n": "Fournil • Pain aux raisins.004",
+     "t": "MESH",
+     "bb": [
+      109.363,
+      -32.062,
+      15.806,
+      109.551,
+      -31.873,
+      15.856
+     ],
+     "mats": [
+      "Fournil • Cacao",
+      "Fournil • Dorure au beurre"
+     ]
+    },
+    {
+     "n": "Fournil • Pain aux raisins.005",
+     "t": "MESH",
+     "bb": [
+      109.214,
+      -32.068,
+      15.806,
+      109.402,
+      -31.879,
+      15.853
+     ],
+     "mats": [
+      "Fournil • Cacao",
+      "Fournil • Dorure au beurre"
+     ]
+    },
+    {
+     "n": "Fournil • Pain aux raisins.006",
+     "t": "MESH",
+     "bb": [
+      109.074,
+      -32.056,
+      15.806,
+      109.232,
+      -31.901,
+      15.858
+     ],
+     "mats": [
+      "Fournil • Cacao",
+      "Fournil • Dorure au beurre"
+     ]
+    },
+    {
+     "n": "Fournil • Pain aux raisins.007",
+     "t": "MESH",
+     "bb": [
+      109.342,
+      -31.916,
+      15.806,
+      109.535,
+      -31.722,
+      15.854
+     ],
+     "mats": [
+      "Fournil • Cacao",
+      "Fournil • Dorure au beurre"
+     ]
+    },
+    {
+     "n": "Fournil • Pain aux raisins.008",
+     "t": "MESH",
+     "bb": [
+      109.211,
+      -31.897,
+      15.806,
+      109.362,
+      -31.75,
+      15.856
+     ],
+     "mats": [
+      "Fournil • Cacao",
+      "Fournil • Dorure au beurre"
+     ]
+    },
+    {
+     "n": "Fournil • Pain aux raisins.009",
+     "t": "MESH",
+     "bb": [
+      109.053,
+      -31.921,
+      15.806,
+      109.237,
+      -31.736,
+      15.853
+     ],
+     "mats": [
+      "Fournil • Cacao",
+      "Fournil • Dorure au beurre"
+     ]
+    },
+    {
+     "n": "Fournil • Pain aux raisins.010",
+     "t": "MESH",
+     "bb": [
+      109.362,
+      -31.737,
+      15.806,
+      109.502,
+      -31.6,
+      15.852
+     ],
+     "mats": [
+      "Fournil • Cacao",
+      "Fournil • Dorure au beurre"
+     ]
+    },
+    {
+     "n": "Fournil • Pain aux raisins.011",
+     "t": "MESH",
+     "bb": [
+      109.177,
+      -31.777,
+      15.806,
+      109.383,
+      -31.569,
+      15.859
+     ],
+     "mats": [
+      "Fournil • Cacao",
+      "Fournil • Dorure au beurre"
+     ]
+    },
+    {
+     "n": "Fournil • Pain aux raisins.012",
+     "t": "MESH",
+     "bb": [
+      109.046,
+      -31.775,
+      15.806,
+      109.235,
+      -31.584,
+      15.855
+     ],
+     "mats": [
+      "Fournil • Cacao",
+      "Fournil • Dorure au beurre"
+     ]
+    },
+    {
+     "n": "Fournil • Pains aux raisins",
+     "t": "FONT",
+     "bb": null,
+     "mats": []
+    },
+    {
+     "n": "Fournil • Corbeille en osier.002",
+     "t": "MESH",
+     "bb": [
+      108.313,
+      -32.179,
+      15.745,
+      108.99,
+      -31.524,
+      15.848
+     ],
+     "mats": [
+      "Fournil • Lin écru",
+      "Fournil • Osier 0",
+      "Fournil • Osier 1",
+      "Fournil • Osier 2"
+     ]
+    },
+    {
+     "n": "Fournil • Brioche",
+     "t": "MESH",
+     "bb": [
+      108.731,
+      -32.062,
+      15.807,
+      108.886,
+      -31.917,
+      15.904
+     ],
+     "mats": [
+      "Fournil • Croûte au levain",
+      "Fournil • Dorure au beurre"
+     ]
+    },
+    {
+     "n": "Fournil • Brioche.001",
+     "t": "MESH",
+     "bb": [
+      108.565,
+      -32.091,
+      15.807,
+      108.75,
+      -31.901,
+      15.903
+     ],
+     "mats": [
+      "Fournil • Croûte au levain",
+      "Fournil • Dorure au beurre"
+     ]
+    },
+    {
+     "n": "Fournil • Brioche.002",
+     "t": "MESH",
+     "bb": [
+      108.414,
+      -32.098,
+      15.807,
+      108.6,
+      -31.908,
+      15.903
+     ],
+     "mats": [
+      "Fournil • Croûte au levain",
+      "Fournil • Dorure au beurre"
+     ]
+    },
+    {
+     "n": "Fournil • Brioche.003",
+     "t": "MESH",
+     "bb": [
+      108.698,
+      -31.947,
+      15.807,
+      108.906,
+      -31.742,
+      15.91
+     ],
+     "mats": [
+      "Fournil • Croûte au levain",
+      "Fournil • Dorure au beurre"
+     ]
+    },
+    {
+     "n": "Fournil • Brioche.004",
+     "t": "MESH",
+     "bb": [
+      108.58,
+      -31.928,
+      15.807,
+      108.723,
+      -31.774,
+      15.906
+     ],
+     "mats": [
+      "Fournil • Croûte au levain",
+      "Fournil • Dorure au beurre"
+     ]
+    },
+    {
+     "n": "Fournil • Brioche.005",
+     "t": "MESH",
+     "bb": [
+      108.399,
+      -31.957,
+      15.807,
+      108.602,
+      -31.759,
+      15.909
+     ],
+     "mats": [
+      "Fournil • Croûte au levain",
+      "Fournil • Dorure au beurre"
+     ]
+    },
+    {
+     "n": "Fournil • Brioche.006",
+     "t": "MESH",
+     "bb": [
+      108.699,
+      -31.8,
+      15.807,
+      108.893,
+      -31.6,
+      15.91
+     ],
+     "mats": [
+      "Fournil • Croûte au levain",
+      "Fournil • Dorure au beurre"
+     ]
+    },
+    {
+     "n": "Fournil • Brioche.007",
+     "t": "MESH",
+     "bb": [
+      108.543,
+      -31.811,
+      15.807,
+      108.748,
+      -31.602,
+      15.911
+     ],
+     "mats": [
+      "Fournil • Croûte au levain",
+      "Fournil • Dorure au beurre"
+     ]
+    },
+    {
+     "n": "Fournil • Brioche.008",
+     "t": "MESH",
+     "bb": [
+      108.421,
+      -31.781,
+      15.807,
+      108.568,
+      -31.645,
+      15.905
+     ],
+     "mats": [
+      "Fournil • Croûte au levain",
+      "Fournil • Dorure au beurre"
+     ]
+    },
+    {
+     "n": "Fournil • Brioche.009",
+     "t": "MESH",
+     "bb": [
+      108.604,
+      -31.905,
+      15.886,
+      108.811,
+      -31.701,
+      15.987
+     ],
+     "mats": [
+      "Fournil • Croûte au levain",
+      "Fournil • Dorure au beurre"
+     ]
+    },
+    {
+     "n": "Fournil • Brioches",
+     "t": "FONT",
+     "bb": null,
+     "mats": []
+    },
+    {
+     "n": "Fournil • Corbeille en osier.003",
+     "t": "MESH",
+     "bb": [
+      107.678,
+      -32.206,
+      15.745,
+      108.355,
+      -31.551,
+      15.848
+     ],
+     "mats": [
+      "Fournil • Lin écru",
+      "Fournil • Osier 0",
+      "Fournil • Osier 1",
+      "Fournil • Osier 2"
+     ]
+    },
+    {
+     "n": "Fournil • Levain",
+     "t": "MESH",
+     "bb": [
+      107.825,
+      -32.133,
+      15.807,
+      108.218,
+      -31.877,
+      15.943
+     ],
+     "mats": [
+      "Fournil • Croûte au levain"
+     ]
+    },
+    {
+     "n": "Fournil • Levain.006",
+     "t": "MESH",
+     "bb": [
+      107.805,
+      -31.897,
+      15.807,
+      108.216,
+      -31.61,
+      15.943
+     ],
+     "mats": [
+      "Fournil • Croûte au levain"
+     ]
+    },
+    {
+     "n": "Fournil • Levain.007",
+     "t": "FONT",
+     "bb": null,
+     "mats": []
+    },
+    {
+     "n": "Fournil • Graines",
+     "t": "MESH",
+     "bb": [
+      109.759,
+      -32.398,
+      16.354,
+      110.105,
+      -32.092,
+      16.666
+     ],
+     "mats": [
+      "Fournil • Craie",
+      "Fournil • Graine de tournesol",
+      "Fournil • Croûte au levain"
+     ]
+    },
+    {
+     "n": "Fournil • Campagne.001",
+     "t": "MESH",
+     "bb": [
+      109.362,
+      -32.401,
+      16.379,
+      109.74,
+      -32.139,
+      16.633
+     ],
+     "mats": [
+      "Fournil • Croûte au levain"
+     ]
+    },
+    {
+     "n": "Fournil • Levain.008",
+     "t": "MESH",
+     "bb": [
+      108.968,
+      -32.396,
+      16.379,
+      109.323,
+      -32.175,
+      16.635
+     ],
+     "mats": [
+      "Fournil • Croûte au levain"
+     ]
+    },
+    {
+     "n": "Fournil • Graines.001",
+     "t": "MESH",
+     "bb": [
+      108.603,
+      -32.424,
+      16.363,
+      108.893,
+      -32.177,
+      16.652
+     ],
+     "mats": [
+      "Fournil • Craie",
+      "Fournil • Graine de tournesol",
+      "Fournil • Croûte au levain"
+     ]
+    },
+    {
+     "n": "Fournil • Campagne.002",
+     "t": "MESH",
+     "bb": [
+      108.141,
+      -32.455,
+      16.371,
+      108.542,
+      -32.181,
+      16.645
+     ],
+     "mats": [
+      "Fournil • Croûte au levain"
+     ]
+    },
+    {
+     "n": "Fournil • Levain.009",
+     "t": "MESH",
+     "bb": [
+      107.775,
+      -32.455,
+      16.382,
+      108.13,
+      -32.223,
+      16.629
+     ],
+     "mats": [
+      "Fournil • Croûte au levain"
+     ]
+    },
+    {
+     "n": "Fournil • Campagne.003",
+     "t": "MESH",
+     "bb": [
+      109.749,
+      -32.355,
+      16.801,
+      110.128,
+      -32.076,
+      16.92
+     ],
+     "mats": [
+      "Fournil • Croûte au levain"
+     ]
+    },
+    {
+     "n": "Fournil • Graines.002",
+     "t": "MESH",
+     "bb": [
+      109.822,
+      -32.322,
+      16.918,
+      110.055,
+      -32.109,
+      17.021
+     ],
+     "mats": [
+      "Fournil • Craie",
+      "Fournil • Graine de tournesol",
+      "Fournil • Croûte au levain"
+     ]
+    },
+    {
+     "n": "Fournil • Levain.010",
+     "t": "MESH",
+     "bb": [
+      109.339,
+      -32.362,
+      16.801,
+      109.741,
+      -32.103,
+      16.941
+     ],
+     "mats": [
+      "Fournil • Croûte au levain"
+     ]
+    },
+    {
+     "n": "Fournil • Graines.003",
+     "t": "MESH",
+     "bb": [
+      108.955,
+      -32.425,
+      16.801,
+      109.328,
+      -32.074,
+      16.947
+     ],
+     "mats": [
+      "Fournil • Craie",
+      "Fournil • Graine de tournesol",
+      "Fournil • Croûte au levain"
+     ]
+    },
+    {
+     "n": "Fournil • Graines.004",
+     "t": "MESH",
+     "bb": [
+      109.025,
+      -32.356,
+      16.918,
+      109.258,
+      -32.143,
+      17.021
+     ],
+     "mats": [
+      "Fournil • Craie",
+      "Fournil • Graine de tournesol",
+      "Fournil • Croûte au levain"
+     ]
+    },
+    {
+     "n": "Fournil • Campagne.004",
+     "t": "MESH",
+     "bb": [
+      108.555,
+      -32.402,
+      16.801,
+      108.93,
+      -32.133,
+      16.922
+     ],
+     "mats": [
+      "Fournil • Croûte au levain"
+     ]
+    },
+    {
+     "n": "Fournil • Levain.011",
+     "t": "MESH",
+     "bb": [
+      108.145,
+      -32.411,
+      16.801,
+      108.543,
+      -32.158,
+      16.941
+     ],
+     "mats": [
+      "Fournil • Croûte au levain"
+     ]
+    },
+    {
+     "n": "Fournil • Graines.005",
+     "t": "MESH",
+     "bb": [
+      108.228,
+      -32.391,
+      16.918,
+      108.46,
+      -32.178,
+      17.021
+     ],
+     "mats": [
+      "Fournil • Craie",
+      "Fournil • Graine de tournesol",
+      "Fournil • Croûte au levain"
+     ]
+    },
+    {
+     "n": "Fournil • Graines.006",
+     "t": "MESH",
+     "bb": [
+      107.786,
+      -32.449,
+      16.801,
+      108.105,
+      -32.154,
+      16.935
+     ],
+     "mats": [
+      "Fournil • Craie",
+      "Fournil • Graine de tournesol",
+      "Fournil • Croûte au levain"
+     ]
+    },
+    {
+     "n": "Fournil • NOTRE FOURNÉE",
+     "t": "FONT",
+     "bb": null,
+     "mats": []
+    },
+    {
+     "n": "Fournil • Pain au levain",
+     "t": "FONT",
+     "bb": null,
+     "mats": []
+    },
+    {
+     "n": "Fournil • Croissants.001",
+     "t": "FONT",
+     "bb": null,
+     "mats": []
+    },
+    {
+     "n": "Fournil • Brioches.001",
+     "t": "FONT",
+     "bb": null,
+     "mats": []
+    },
+    {
+     "n": "Fournil • Tartes aux pommes",
+     "t": "FONT",
+     "bb": null,
+     "mats": []
+    },
+    {
+     "n": "Fournil • SEL",
+     "t": "FONT",
+     "bb": null,
+     "mats": []
+    },
+    {
+     "n": "Fournil • SUCRE",
+     "t": "FONT",
+     "bb": null,
+     "mats": []
+    },
+    {
+     "n": "Fournil • Corbeilles, lin, plateau à étages et bouquet",
+     "t": "MESH",
+     "bb": [
+      106.439,
+      -32.698,
+      14.783,
+      110.938,
+      -31.431,
+      17.077
+     ],
+     "mats": [
+      "Fournil • Chêne fumé Y",
+      "Fournil • Chêne fumé Z",
+      "Fournil • Cuivre battu",
+      "Fournil • Laiton"
+     ]
+    },
+    {
+     "n": "Fournil • Graines.007",
+     "t": "MESH",
+     "bb": [
+      111.586,
+      -32.159,
+      15.92,
+      111.891,
+      -31.827,
+      16.065
+     ],
+     "mats": [
+      "Fournil • Craie",
+      "Fournil • Graine de tournesol",
+      "Fournil • Croûte au levain"
+     ]
+    },
+    {
+     "n": "Fournil • Croissant au beurre.010",
+     "t": "MESH",
+     "bb": [
+      111.761,
+      -31.512,
+      15.736,
+      111.875,
+      -31.316,
+      15.803
+     ],
+     "mats": [
+      "Fournil • Dorure au beurre"
+     ]
+    },
+    {
+     "n": "Fournil • Croissant au beurre.011",
+     "t": "MESH",
+     "bb": [
+      111.672,
+      -31.516,
+      15.736,
+      111.785,
+      -31.319,
+      15.803
+     ],
+     "mats": [
+      "Fournil • Dorure au beurre"
+     ]
+    },
+    {
+     "n": "Fournil • Croissant au beurre.012",
+     "t": "MESH",
+     "bb": [
+      111.579,
+      -31.52,
+      15.736,
+      111.692,
+      -31.323,
+      15.803
+     ],
+     "mats": [
+      "Fournil • Dorure au beurre"
+     ]
+    },
+    {
+     "n": "Fournil • Croissant au beurre.013",
+     "t": "MESH",
+     "bb": [
+      111.616,
+      -31.478,
+      15.785,
+      111.811,
+      -31.368,
+      15.852
+     ],
+     "mats": [
+      "Fournil • Dorure au beurre"
+     ]
+    },
+    {
+     "n": "Fournil • DU JOUR",
+     "t": "FONT",
+     "bb": null,
+     "mats": []
+    },
+    {
+     "n": "Fournil • Vitrine",
+     "t": "LIGHT",
+     "bb": null,
+     "mats": [],
+     "loc": [
+      111.78,
+      -31.81,
+      16.71
+     ],
+     "energie": 5.900000095367432,
+     "genre": "AREA",
+     "couleur": [
+      1.0,
+      0.74,
+      0.45
+     ]
+    },
+    {
+     "n": "Fournil • Cloches de la vitrine",
+     "t": "MESH",
+     "bb": [
+      111.449,
+      -32.321,
+      14.787,
+      111.986,
+      -31.058,
+      16.274
+     ],
+     "mats": [
+      "Fournil • Chêne fumé X",
+      "Fournil • Cuivre battu",
+      "Fournil • Laiton",
+      "Fournil • Faïence"
+     ]
+    },
+    {
+     "n": "Fournil • Brioche.010",
+     "t": "MESH",
+     "bb": [
+      111.577,
+      -28.47,
+      15.92,
+      111.728,
+      -28.308,
+      16.021
+     ],
+     "mats": [
+      "Fournil • Croûte au levain",
+      "Fournil • Dorure au beurre"
+     ]
+    },
+    {
+     "n": "Fournil • Brioche.011",
+     "t": "MESH",
+     "bb": [
+      111.431,
+      -28.481,
+      15.92,
+      111.594,
+      -28.309,
+      16.021
+     ],
+     "mats": [
+      "Fournil • Croûte au levain",
+      "Fournil • Dorure au beurre"
+     ]
+    },
+    {
+     "n": "Fournil • Brioche.012",
+     "t": "MESH",
+     "bb": [
+      111.571,
+      -28.318,
+      15.92,
+      111.721,
+      -28.157,
+      16.021
+     ],
+     "mats": [
+      "Fournil • Croûte au levain",
+      "Fournil • Dorure au beurre"
+     ]
+    },
+    {
+     "n": "Fournil • Brioche.013",
+     "t": "MESH",
+     "bb": [
+      111.425,
+      -28.329,
+      15.92,
+      111.587,
+      -28.157,
+      16.021
+     ],
+     "mats": [
+      "Fournil • Croûte au levain",
+      "Fournil • Dorure au beurre"
+     ]
+    },
+    {
+     "n": "Fournil • Brioche.014",
+     "t": "MESH",
+     "bb": [
+      111.505,
+      -28.396,
+      16.009,
+      111.654,
+      -28.236,
+      16.112
+     ],
+     "mats": [
+      "Fournil • Croûte au levain",
+      "Fournil • Dorure au beurre"
+     ]
+    },
+    {
+     "n": "Fournil • Tartelette aux pommes.012",
+     "t": "MESH",
+     "bb": [
+      111.547,
+      -28.831,
+      15.735,
+      111.651,
+      -28.727,
+      15.76
+     ],
+     "mats": [
+      "Fournil • Pâte",
+      "Fournil • Pomme",
+      "Fournil • Croûte au levain"
+     ]
+    },
+    {
+     "n": "Fournil • Tartelette aux pommes.013",
+     "t": "MESH",
+     "bb": [
+      111.453,
+      -28.891,
+      15.735,
+      111.557,
+      -28.787,
+      15.76
+     ],
+     "mats": [
+      "Fournil • Pâte",
+      "Fournil • Pomme",
+      "Fournil • Croûte au levain"
+     ]
+    },
+    {
+     "n": "Fournil • Tartelette aux pommes.014",
+     "t": "MESH",
+     "bb": [
+      111.458,
+      -29.003,
+      15.735,
+      111.562,
+      -28.899,
+      15.76
+     ],
+     "mats": [
+      "Fournil • Pâte",
+      "Fournil • Pomme",
+      "Fournil • Croûte au levain"
+     ]
+    },
+    {
+     "n": "Fournil • Tartelette aux pommes.015",
+     "t": "MESH",
+     "bb": [
+      111.557,
+      -29.055,
+      15.735,
+      111.661,
+      -28.95,
+      15.76
+     ],
+     "mats": [
+      "Fournil • Pâte",
+      "Fournil • Pomme",
+      "Fournil • Croûte au levain"
+     ]
+    },
+    {
+     "n": "Fournil • Tartelette aux pommes.016",
+     "t": "MESH",
+     "bb": [
+      111.652,
+      -28.995,
+      15.735,
+      111.756,
+      -28.89,
+      15.76
+     ],
+     "mats": [
+      "Fournil • Pâte",
+      "Fournil • Pomme",
+      "Fournil • Croûte au levain"
+     ]
+    },
+    {
+     "n": "Fournil • Tartelette aux pommes.017",
+     "t": "MESH",
+     "bb": [
+      111.647,
+      -28.883,
+      15.735,
+      111.751,
+      -28.778,
+      15.76
+     ],
+     "mats": [
+      "Fournil • Pâte",
+      "Fournil • Pomme",
+      "Fournil • Croûte au levain"
+     ]
+    },
+    {
+     "n": "Fournil • Tartelette aux pommes.018",
+     "t": "MESH",
+     "bb": [
+      111.55,
+      -28.886,
+      15.828,
+      111.654,
+      -28.782,
+      15.853
+     ],
+     "mats": [
+      "Fournil • Pâte",
+      "Fournil • Pomme",
+      "Fournil • Croûte au levain"
+     ]
+    },
+    {
+     "n": "Fournil • Tartelette aux pommes.019",
+     "t": "MESH",
+     "bb": [
+      111.504,
+      -28.974,
+      15.828,
+      111.608,
+      -28.869,
+      15.853
+     ],
+     "mats": [
+      "Fournil • Pâte",
+      "Fournil • Pomme",
+      "Fournil • Croûte au levain"
+     ]
+    },
+    {
+     "n": "Fournil • Tartelette aux pommes.020",
+     "t": "MESH",
+     "bb": [
+      111.603,
+      -28.969,
+      15.828,
+      111.707,
+      -28.865,
+      15.853
+     ],
+     "mats": [
+      "Fournil • Pâte",
+      "Fournil • Pomme",
+      "Fournil • Croûte au levain"
+     ]
+    },
+    {
+     "n": "Fournil • AUX POMMES",
+     "t": "FONT",
+     "bb": null,
+     "mats": []
+    },
+    {
+     "n": "Fournil • Vitrine.001",
+     "t": "LIGHT",
+     "bb": null,
+     "mats": [],
+     "loc": [
+      111.65,
+      -28.74,
+      16.71
+     ],
+     "energie": 5.900000095367432,
+     "genre": "AREA",
+     "couleur": [
+      1.0,
+      0.74,
+      0.45
+     ]
+    },
+    {
+     "n": "Fournil • Cloches de la vitrine.001",
+     "t": "MESH",
+     "bb": [
+      111.316,
+      -29.252,
+      14.787,
+      111.853,
+      -27.989,
+      16.274
+     ],
+     "mats": [
+      "Fournil • Chêne fumé X",
+      "Fournil • Cuivre battu",
+      "Fournil • Laiton",
+      "Fournil • Faïence"
+     ]
+    },
+    {
+     "n": "Fournil • Suspension",
+     "t": "LIGHT",
+     "bb": null,
+     "mats": [],
+     "loc": [
+      110.26,
+      -31.63,
+      16.75
+     ],
+     "energie": 13.0,
+     "genre": "AREA",
+     "couleur": [
+      1.0,
+      0.69,
+      0.38
+     ]
+    },
+    {
+     "n": "Fournil • Suspension.001",
+     "t": "LIGHT",
+     "bb": null,
+     "mats": [],
+     "loc": [
+      108.35,
+      -31.72,
+      16.75
+     ],
+     "energie": 13.0,
+     "genre": "AREA",
+     "couleur": [
+      1.0,
+      0.69,
+      0.38
+     ]
+    },
+    {
+     "n": "Fournil • Suspension.002",
+     "t": "LIGHT",
+     "bb": null,
+     "mats": [],
+     "loc": [
+      110.14,
+      -28.8,
+      16.75
+     ],
+     "energie": 13.0,
+     "genre": "AREA",
+     "couleur": [
+      1.0,
+      0.69,
+      0.38
+     ]
+    },
+    {
+     "n": "Fournil • Suspension.003",
+     "t": "LIGHT",
+     "bb": null,
+     "mats": [],
+     "loc": [
+      108.23,
+      -28.89,
+      16.75
+     ],
+     "energie": 13.0,
+     "genre": "AREA",
+     "couleur": [
+      1.0,
+      0.69,
+      0.38
+     ]
+    },
+    {
+     "n": "Fournil • Au-dessus du four",
+     "t": "LIGHT",
+     "bb": null,
+     "mats": [],
+     "loc": [
+      108.36,
+      -30.3,
+      17.25
+     ],
+     "energie": 28.0,
+     "genre": "AREA",
+     "couleur": [
+      1.0,
+      0.69,
+      0.49
+     ]
+    },
+    {
+     "n": "Fournil • Reflet chaud du four",
+     "t": "LIGHT",
+     "bb": null,
+     "mats": [],
+     "loc": [
+      106.87,
+      -30.36,
+      15.96
+     ],
+     "energie": 6.71745491027832,
+     "genre": "POINT",
+     "couleur": [
+      1.0,
+      0.22,
+      0.02
+     ]
+    },
+    {
+     "n": "Fournil • Depuis la boutique",
+     "t": "LIGHT",
+     "bb": null,
+     "mats": [],
+     "loc": [
+      111.24,
+      -30.17,
+      16.07
+     ],
+     "energie": 53.279998779296875,
+     "genre": "AREA",
+     "couleur": [
+      0.83,
+      0.9,
+      1.0
+     ]
+    },
+    {
+     "n": "Fournil • Éclairage des vitrines",
+     "t": "LIGHT",
+     "bb": null,
+     "mats": [],
+     "loc": [
+      110.39,
+      -30.13,
+      16.76
+     ],
+     "energie": 19.0,
+     "genre": "AREA",
+     "couleur": [
+      1.0,
+      0.76,
+      0.48
+     ]
+    },
+    {
+     "n": "Fournil • Quatre suspensions de cuivre",
+     "t": "MESH",
+     "bb": [
+      108.058,
+      -31.888,
+      16.752,
+      110.438,
+      -28.63,
+      17.458
+     ],
+     "mats": [
+      "Fournil • Fonte ancienne",
+      "Fournil • Cuivre battu",
+      "Fournil • Laiton",
+      "Fournil • Faïence"
+     ]
+    },
+    {
+     "n": "Mobilier • fournil",
+     "t": "EMPTY",
+     "bb": [
+      111.722,
+      -30.152,
+      14.782,
+      111.722,
+      -30.152,
+      14.782
+     ],
+     "mats": []
+    }
+   ],
+   "cameras": [
+    {
+     "n": "Devanture • Le Fournil du Mont",
+     "x": 114.229,
+     "y": -31.645,
+     "zc": 16.147,
+     "az": 299.8,
+     "pitch": 1.87,
+     "lens": 13.8,
+     "sensor": 36.0,
+     "fit": "AUTO",
+     "fov": 105.05,
+     "dof": false,
+     "sous": [
+      14.381,
+      "Pavés taillés • Avancée et Grande Rue.001"
+     ],
+     "expo": null
+    },
+    {
+     "n": "Vers la rue • Le Fournil du Mont",
+     "x": 108.6,
+     "y": -30.177,
+     "zc": 16.272,
+     "az": 89.01,
+     "pitch": -2.98,
+     "lens": 19.5,
+     "sensor": 36.0,
+     "fit": "AUTO",
+     "fov": 85.42,
+     "dof": false,
+     "sous": [
+      14.787,
+      "Fournil • Comptoirs, étagères, poutres et tapis de carreaux"
+     ],
+     "expo": null
+    },
+    {
+     "n": "Le Fournil du Mont • 1",
+     "x": 111.708,
+     "y": -30.249,
+     "zc": 16.314,
+     "az": 270.11,
+     "pitch": -5.06,
+     "lens": 17.3,
+     "sensor": 36.0,
+     "fit": "AUTO",
+     "fov": 92.27,
+     "dof": false,
+     "sous": [
+      14.782,
+      "Plancher • chêne posé à joints perdus.002"
+     ],
+     "expo": null
+    },
+    {
+     "n": "Le Fournil du Mont • 2",
+     "x": 110.579,
+     "y": -30.649,
+     "zc": 16.286,
+     "az": 223.77,
+     "pitch": -10.5,
+     "lens": 36.0,
+     "sensor": 36.0,
+     "fit": "AUTO",
+     "fov": 53.13,
+     "dof": false,
+     "sous": [
+      14.787,
+      "Fournil • Comptoirs, étagères, poutres et tapis de carreaux"
+     ],
+     "expo": null
+    },
+    {
+     "n": "Le Fournil du Mont • 3",
+     "x": 110.59,
+     "y": -29.373,
+     "zc": 16.225,
+     "az": 326.11,
+     "pitch": -21.82,
+     "lens": 47.0,
+     "sensor": 36.0,
+     "fit": "AUTO",
+     "fov": 41.91,
+     "dof": false,
+     "sous": [
+      14.787,
+      "Fournil • Comptoirs, étagères, poutres et tapis de carreaux"
+     ],
+     "expo": null
+    },
+    {
+     "n": "Le Fournil du Mont • 4",
+     "x": 109.598,
+     "y": -29.421,
+     "zc": 16.392,
+     "az": 246.58,
+     "pitch": -7.42,
+     "lens": 24.0,
+     "sensor": 36.0,
+     "fit": "AUTO",
+     "fov": 73.74,
+     "dof": false,
+     "sous": [
+      14.787,
+      "Fournil • Comptoirs, étagères, poutres et tapis de carreaux"
+     ],
+     "expo": null
+    },
+    {
+     "n": "Le Fournil du Mont • 5",
+     "x": 113.083,
+     "y": -32.002,
+     "zc": 16.296,
+     "az": 283.31,
+     "pitch": -14.52,
+     "lens": 33.0,
+     "sensor": 36.0,
+     "fit": "AUTO",
+     "fov": 57.22,
+     "dof": false,
+     "sous": [
+      14.33,
+      "Pavés taillés • Avancée et Grande Rue.004"
+     ],
+     "expo": null
+    }
+   ]
+  },
+  {
+   "nom": "L’Atelier des Marées",
+   "idx": 17,
+   "o": [
+    110.41295354217266,
+    -9.92766588235095,
+    17.514
+   ],
+   "u": [
+    -0.08185750644177504,
+    0.9966440430961973
+   ],
+   "W": 4.85,
+   "D": 5.4,
+   "H": 2.67,
+   "sol": [
+    17.663,
+    "Pavés taillés • Avancée et Grande Rue.004"
+   ],
+   "plafond": [
+    19.838,
+    "Devanture et vitrages • estampe"
+   ],
+   "murs": {
+    "fond": [
+     0.17,
+     "Devanture et vitrages • estampe"
+    ],
+    "gauche": [
+     0.3,
+     "Devanture et vitrages • estampe"
+    ],
+    "droite": [
+     0.01,
+     "Librairie • moulures rapportées"
+    ]
+   },
+   "mobilier": [
+    {
+     "n": "Estampe • Presse à taille-douce",
+     "t": "MESH",
+     "bb": [
+      106.935,
+      -12.449,
+      17.514,
+      109.251,
+      -10.842,
+      19.013
+     ],
+     "mats": [
+      "Estampe • Papier chiffon",
+      "Estampe • Cuivre rouge",
+      "Estampe • Laiton ancien",
+      "Estampe • Fer bruni"
+     ]
+    },
+    {
+     "n": "Estampe • Cartonniers, estampes et bibliothèque",
+     "t": "MESH",
+     "bb": [
+      104.546,
+      -12.753,
+      17.515,
+      105.849,
+      -7.959,
+      20.171
+     ],
+     "mats": [
+      "Estampe • Mur vert de gris",
+      "Estampe • Papier chiffon",
+      "Estampe • Tranches de vélin",
+      "Estampe • Laiton ancien"
+     ]
+    },
+    {
+     "n": "Estampe • Émail vert",
+     "t": "LIGHT",
+     "bb": null,
+     "mats": [],
+     "loc": [
+      108.29,
+      -8.21,
+      18.72
+     ],
+     "energie": 9.399999618530273,
+     "genre": "AREA",
+     "couleur": [
+      1.0,
+      0.79,
+      0.53
+     ]
+    },
+    {
+     "n": "Estampe • Établi, plaque et outils du graveur",
+     "t": "MESH",
+     "bb": [
+      105.772,
+      -8.958,
+      17.514,
+      109.206,
+      -7.673,
+      18.969
+     ],
+     "mats": [
+      "Estampe • Papier chiffon",
+      "Estampe • Tranches de vélin",
+      "Estampe • Cuivre rouge",
+      "Estampe • Laiton ancien"
+     ]
+    },
+    {
+     "n": "Estampe • Tabouret de bois tourné",
+     "t": "MESH",
+     "bb": [
+      107.515,
+      -9.303,
+      17.516,
+      107.923,
+      -8.894,
+      18.039
+     ],
+     "mats": [
+      "Estampe • Fer bruni",
+      "Estampe • Noyer • X",
+      "Estampe • Noyer • Z",
+      "Estampe • Maroquin 1"
+     ]
+    },
+    {
+     "n": "Estampe • Épreuve au séchoir 1",
+     "t": "MESH",
+     "bb": [
+      108.839,
+      -12.271,
+      19.137,
+      109.374,
+      -12.15,
+      19.773
+     ],
+     "mats": [
+      "Estampe • Vents et marées"
+     ]
+    },
+    {
+     "n": "Estampe • Épreuve au séchoir 2",
+     "t": "MESH",
+     "bb": [
+      108.155,
+      -12.312,
+      19.001,
+      108.743,
+      -12.151,
+      19.711
+     ],
+     "mats": [
+      "Estampe • Le Mont-Saint-Michel"
+     ]
+    },
+    {
+     "n": "Estampe • Épreuve au séchoir 3",
+     "t": "MESH",
+     "bb": [
+      107.541,
+      -12.343,
+      19.073,
+      108.034,
+      -12.181,
+      19.677
+     ],
+     "mats": [
+      "Estampe • La coquille du pèlerin"
+     ]
+    },
+    {
+     "n": "Estampe • Épreuve au séchoir 4",
+     "t": "MESH",
+     "bb": [
+      106.842,
+      -12.387,
+      18.996,
+      107.417,
+      -12.291,
+      19.7
+     ],
+     "mats": [
+      "Estampe • Le gardien de la nuit"
+     ]
+    },
+    {
+     "n": "Estampe • Épreuve au séchoir 5",
+     "t": "MESH",
+     "bb": [
+      106.207,
+      -12.426,
+      19.124,
+      106.736,
+      -12.296,
+      19.756
+     ],
+     "mats": [
+      "Estampe • Le Mont-Saint-Michel"
+     ]
+    },
+    {
+     "n": "Estampe • Applique de bibliothèque",
+     "t": "LIGHT",
+     "bb": null,
+     "mats": [],
+     "loc": [
+      104.98,
+      -9.53,
+      19.27
+     ],
+     "energie": 3.299999952316284,
+     "genre": "POINT",
+     "couleur": [
+      1.0,
+      0.64,
+      0.31
+     ]
+    },
+    {
+     "n": "Estampe • Applique de bibliothèque.001",
+     "t": "LIGHT",
+     "bb": null,
+     "mats": [],
+     "loc": [
+      105.12,
+      -11.2,
+      19.27
+     ],
+     "energie": 3.299999952316284,
+     "genre": "POINT",
+     "couleur": [
+      1.0,
+      0.64,
+      0.31
+     ]
+    },
+    {
+     "n": "Estampe • Marée",
+     "t": "LIGHT",
+     "bb": null,
+     "mats": [],
+     "loc": [
+      105.13,
+      -10.36,
+      19.83
+     ],
+     "energie": 6.599999904632568,
+     "genre": "AREA",
+     "couleur": [
+      1.0,
+      0.79,
+      0.53
+     ]
+    },
+    {
+     "n": "Estampe • Suspension",
+     "t": "LIGHT",
+     "bb": null,
+     "mats": [],
+     "loc": [
+      108.63,
+      -11.49,
+      19.6
+     ],
+     "energie": 35.0,
+     "genre": "AREA",
+     "couleur": [
+      1.0,
+      0.75,
+      0.47
+     ]
+    },
+    {
+     "n": "Estampe • Suspension.001",
+     "t": "LIGHT",
+     "bb": null,
+     "mats": [],
+     "loc": [
+      107.35,
+      -8.72,
+      19.6
+     ],
+     "energie": 35.0,
+     "genre": "AREA",
+     "couleur": [
+      1.0,
+      0.75,
+      0.47
+     ]
+    },
+    {
+     "n": "Estampe • Spot de galerie",
+     "t": "LIGHT",
+     "bb": null,
+     "mats": [],
+     "loc": [
+      107.54,
+      -11.11,
+      19.94
+     ],
+     "energie": 11.0,
+     "genre": "AREA",
+     "couleur": [
+      1.0,
+      0.79,
+      0.53
+     ]
+    },
+    {
+     "n": "Estampe • Spot de galerie.001",
+     "t": "LIGHT",
+     "bb": null,
+     "mats": [],
+     "loc": [
+      108.39,
+      -8.87,
+      19.95
+     ],
+     "energie": 11.0,
+     "genre": "AREA",
+     "couleur": [
+      1.0,
+      0.79,
+      0.53
+     ]
+    },
+    {
+     "n": "Estampe • Spot de galerie.002",
+     "t": "LIGHT",
+     "bb": null,
+     "mats": [],
+     "loc": [
+      106.26,
+      -11.64,
+      19.95
+     ],
+     "energie": 11.0,
+     "genre": "AREA",
+     "couleur": [
+      1.0,
+      0.79,
+      0.53
+     ]
+    },
+    {
+     "n": "Estampe • Spot de galerie.003",
+     "t": "LIGHT",
+     "bb": null,
+     "mats": [],
+     "loc": [
+      106.04,
+      -8.92,
+      19.95
+     ],
+     "energie": 11.0,
+     "genre": "AREA",
+     "couleur": [
+      1.0,
+      0.79,
+      0.53
+     ]
+    },
+    {
+     "n": "Estampe • Galerie, séchoir et luminaires",
+     "t": "MESH",
+     "bb": [
+      104.547,
+      -12.834,
+      17.514,
+      110.299,
+      -7.512,
+      20.184
+     ],
+     "mats": [
+      "Estampe • Mur vert de gris",
+      "Estampe • Papier chiffon",
+      "Estampe • Laiton ancien",
+      "Estampe • Fer bruni"
+     ]
+    },
+    {
+     "n": "Estampe • Vitrine",
+     "t": "LIGHT",
+     "bb": null,
+     "mats": [],
+     "loc": [
+      110.42,
+      -11.51,
+      19.54
+     ],
+     "energie": 12.5,
+     "genre": "AREA",
+     "couleur": [
+      1.0,
+      0.84,
+      0.66
+     ]
+    },
+    {
+     "n": "Estampe • Vitrine.001",
+     "t": "LIGHT",
+     "bb": null,
+     "mats": [],
+     "loc": [
+      110.16,
+      -8.37,
+      19.54
+     ],
+     "energie": 12.5,
+     "genre": "AREA",
+     "couleur": [
+      1.0,
+      0.84,
+      0.66
+     ]
+    },
+    {
+     "n": "Estampe • Petits chevalets en vitrine",
+     "t": "MESH",
+     "bb": [
+      109.472,
+      -12.203,
+      17.514,
+      110.22,
+      -7.745,
+      19.168
+     ],
+     "mats": [
+      "Estampe • Laiton ancien",
+      "Estampe • Noir de fumée",
+      "Estampe • Buis des outils",
+      "Estampe • La coquille du pèlerin"
+     ]
+    },
+    {
+     "n": "Estampe • Clarté de la porte",
+     "t": "LIGHT",
+     "bb": null,
+     "mats": [],
+     "loc": [
+      109.63,
+      -9.99,
+      18.86
+     ],
+     "energie": 54.720001220703125,
+     "genre": "AREA",
+     "couleur": [
+      0.78,
+      0.86,
+      1.0
+     ]
+    },
+    {
+     "n": "Mobilier • estampe",
+     "t": "EMPTY",
+     "bb": [
+      110.114,
+      -9.952,
+      17.514,
+      110.114,
+      -9.952,
+      17.514
+     ],
+     "mats": []
+    }
+   ],
+   "cameras": [
+    {
+     "n": "Devanture • L’Atelier des Marées",
+     "x": 112.276,
+     "y": -7.567,
+     "zc": 19.004,
+     "az": 221.7,
+     "pitch": -0.79,
+     "lens": 15.0,
+     "sensor": 36.0,
+     "fit": "AUTO",
+     "fov": 100.39,
+     "dof": false,
+     "sous": [
+      17.614,
+      "Pavés taillés • Avancée et Grande Rue.002"
+     ],
+     "expo": null
+    },
+    {
+     "n": "Vers la rue • L’Atelier des Marées",
+     "x": 106.995,
+     "y": -10.098,
+     "zc": 19.004,
+     "az": 86.8,
+     "pitch": -2.98,
+     "lens": 19.5,
+     "sensor": 36.0,
+     "fit": "AUTO",
+     "fov": 85.42,
+     "dof": false,
+     "sous": [
+      17.514,
+      "Plancher • chêne posé à joints perdus.003"
+     ],
+     "expo": null
+    },
+    {
+     "n": "L’Atelier des Marées • 1",
+     "x": 110.184,
+     "y": -9.868,
+     "zc": 18.972,
+     "az": 263.66,
+     "pitch": -3.46,
+     "lens": 16.7,
+     "sensor": 36.0,
+     "fit": "AUTO",
+     "fov": 94.29,
+     "dof": false,
+     "sous": [
+      17.514,
+      "Devanture et vitrages • estampe"
+     ],
+     "expo": null
+    },
+    {
+     "n": "L’Atelier des Marées • 2",
+     "x": 109.028,
+     "y": -9.32,
+     "zc": 18.829,
+     "az": 203.84,
+     "pitch": -7.05,
+     "lens": 26.0,
+     "sensor": 36.0,
+     "fit": "AUTO",
+     "fov": 69.39,
+     "dof": false,
+     "sous": [
+      17.514,
+      "Plancher • chêne posé à joints perdus.003"
+     ],
+     "expo": null
+    },
+    {
+     "n": "L’Atelier des Marées • 3",
+     "x": 108.464,
+     "y": -9.367,
+     "zc": 19.23,
+     "az": 326.69,
+     "pitch": -31.53,
+     "lens": 31.0,
+     "sensor": 36.0,
+     "fit": "AUTO",
+     "fov": 60.28,
+     "dof": false,
+     "sous": [
+      17.514,
+      "Plancher • chêne posé à joints perdus.003"
+     ],
+     "expo": null
+    },
+    {
+     "n": "L’Atelier des Marées • 4",
+     "x": 109.491,
+     "y": -11.036,
+     "zc": 19.329,
+     "az": 235.99,
+     "pitch": -37.05,
+     "lens": 28.3,
+     "sensor": 36.0,
+     "fit": "AUTO",
+     "fov": 64.92,
+     "dof": false,
+     "sous": [
+      17.514,
+      "Plancher • chêne posé à joints perdus.003"
+     ],
+     "expo": null
+    },
+    {
+     "n": "L’Atelier des Marées • 5",
+     "x": 107.263,
+     "y": -10.605,
+     "zc": 19.082,
+     "az": 274.7,
+     "pitch": -0.14,
+     "lens": 26.0,
+     "sensor": 36.0,
+     "fit": "AUTO",
+     "fov": 69.39,
+     "dof": false,
+     "sous": [
+      17.514,
+      "Plancher • chêne posé à joints perdus.003"
+     ],
+     "expo": null
+    }
+   ]
+  },
+  {
+   "nom": "Le Cabinet de marine",
+   "idx": 34,
+   "o": [
+    132.15486793020796,
+    20.432274700981353,
+    18.2633
+   ],
+   "u": [
+    -0.17581456068294135,
+    0.9844233033872493
+   ],
+   "W": 4.85,
+   "D": 5.4,
+   "H": 2.67,
+   "sol": [
+    17.763,
+    "Devanture et vitrages • marine"
+   ],
+   "plafond": [
+    21.036,
+    "Devanture et vitrages • marine"
+   ],
+   "murs": {
+    "fond": [
+     0.49,
+     "Devanture et vitrages • marine"
+    ],
+    "gauche": [
+     0.3,
+     "Devanture et vitrages • marine"
+    ],
+    "droite": [
+     0.05,
+     "Devanture et vitrages • marine"
+    ]
+   },
+   "mobilier": [
+    {
+     "n": "Marine · Lambris et solives",
+     "t": "MESH",
+     "bb": [
+      126.117,
+      17.043,
+      18.263,
+      132.286,
+      22.767,
+      20.937
+     ],
+     "mats": [
+      "Marine · Minuit",
+      "Marine · Miel",
+      "Marine · Pétrole"
+     ]
+    },
+    {
+     "n": "Marine · Tapis à médaillons",
+     "t": "MESH",
+     "bb": [
+      127.47,
+      18.784,
+      18.264,
+      130.957,
+      21.188,
+      18.275
+     ],
+     "mats": [
+      "Marine · Chanvre",
+      "Marine · Laine",
+      "Marine · Toile"
+     ]
+    },
+    {
+     "n": "Marine · Rideaux de lin à galons",
+     "t": "MESH",
+     "bb": [
+      131.32,
+      18.089,
+      18.975,
+      132.263,
+      22.646,
+      20.722
+     ],
+     "mats": [
+      "Marine · Laiton",
+      "Marine · Vieil or",
+      "Marine · Miel",
+      "Marine · Toile"
+     ]
+    },
+    {
+     "n": "Marine · Meuble à cartes et côte de la Manche",
+     "t": "MESH",
+     "bb": [
+      126.122,
+      17.063,
+      18.263,
+      127.661,
+      21.922,
+      20.933
+     ],
+     "mats": [
+      "Marine · Minuit",
+      "Marine · Wengé",
+      "Marine · Pétrole",
+      "Marine · Miel"
+     ]
+    },
+    {
+     "n": "Marine · L’Étoile du Mont • goélette gréée",
+     "t": "MESH",
+     "bb": [
+      126.621,
+      18.466,
+      19.122,
+      127.292,
+      20.478,
+      20.508
+     ],
+     "mats": [
+      "Marine · Wengé",
+      "Marine · Miel",
+      "Marine · Gravure",
+      "Marine · Laiton"
+     ]
+    },
+    {
+     "n": "Marine · Bibliothèque • atlas",
+     "t": "MESH",
+     "bb": [
+      126.798,
+      17.119,
+      18.263,
+      127.538,
+      18.328,
+      20.836
+     ],
+     "mats": [
+      "Marine · Pétrole",
+      "Marine · Vieil or",
+      "Marine · Laiton",
+      "Marine · Feuillets"
+     ]
+    },
+    {
+     "n": "Marine · Bibliothèque • récits de mer",
+     "t": "MESH",
+     "bb": [
+      126.169,
+      20.643,
+      18.263,
+      126.909,
+      21.852,
+      20.836
+     ],
+     "mats": [
+      "Marine · Pétrole",
+      "Marine · Vieil or",
+      "Marine · Laiton",
+      "Marine · Feuillets"
+     ]
+    },
+    {
+     "n": "Marine · Rampe",
+     "t": "LIGHT",
+     "bb": null,
+     "mats": [],
+     "loc": [
+      127.62,
+      17.93,
+      20.57
+     ],
+     "energie": 5.5,
+     "genre": "AREA",
+     "couleur": [
+      1.0,
+      0.69,
+      0.42
+     ]
+    },
+    {
+     "n": "Marine · Rampe.001",
+     "t": "LIGHT",
+     "bb": null,
+     "mats": [],
+     "loc": [
+      127.33,
+      19.57,
+      20.57
+     ],
+     "energie": 13.0,
+     "genre": "AREA",
+     "couleur": [
+      1.0,
+      0.69,
+      0.42
+     ]
+    },
+    {
+     "n": "Marine · Rampe.002",
+     "t": "LIGHT",
+     "bb": null,
+     "mats": [],
+     "loc": [
+      127.04,
+      21.21,
+      20.57
+     ],
+     "energie": 5.5,
+     "genre": "AREA",
+     "couleur": [
+      1.0,
+      0.69,
+      0.42
+     ]
+    },
+    {
+     "n": "Marine · Laitons • lampes de bibliothèque",
+     "t": "MESH",
+     "bb": [
+      126.23,
+      17.525,
+      20.581,
+      127.719,
+      21.489,
+      20.678
+     ],
+     "mats": [
+      "Marine · Vieil or",
+      "Marine · Laiton",
+      "Marine · Opaline"
+     ]
+    },
+    {
+     "n": "Marine · Établi de menuisier",
+     "t": "MESH",
+     "bb": [
+      128.192,
+      17.401,
+      18.265,
+      130.745,
+      18.621,
+      19.088
+     ],
+     "mats": [
+      "Marine · Cèdre",
+      "Marine · Chêne",
+      "Marine · Wengé",
+      "Marine · Miel"
+     ]
+    },
+    {
+     "n": "Marine · Écume • quille et couples de cotre",
+     "t": "MESH",
+     "bb": [
+      128.933,
+      17.677,
+      19.089,
+      130.13,
+      18.141,
+      19.353
+     ],
+     "mats": [
+      "Marine · Wengé",
+      "Marine · Miel",
+      "Marine · Gravure",
+      "Marine · Laiton"
+     ]
+    },
+    {
+     "n": "Marine · Épure et compas à pointes sèches",
+     "t": "MESH",
+     "bb": [
+      129.006,
+      17.513,
+      19.089,
+      130.656,
+      18.56,
+      20.413
+     ],
+     "mats": [
+      "Marine · Wengé",
+      "Marine · Gravure",
+      "Marine · Miel",
+      "Marine · Vieil or"
+     ]
+    },
+    {
+     "n": "Marine · Lampe articulée",
+     "t": "LIGHT",
+     "bb": null,
+     "mats": [],
+     "loc": [
+      130.17,
+      18.13,
+      19.5
+     ],
+     "energie": 3.5,
+     "genre": "AREA",
+     "couleur": [
+      1.0,
+      0.71,
+      0.46
+     ]
+    },
+    {
+     "n": "Marine · Boîte d’accastillage, outils et fils",
+     "t": "MESH",
+     "bb": [
+      128.214,
+      17.38,
+      19.088,
+      130.665,
+      18.501,
+      20.412
+     ],
+     "mats": [
+      "Marine · Miel",
+      "Marine · Chanvre",
+      "Marine · Toile",
+      "Marine · Noir"
+     ]
+    },
+    {
+     "n": "Marine · Tabouret",
+     "t": "MESH",
+     "bb": [
+      129.301,
+      18.457,
+      18.271,
+      129.881,
+      19.036,
+      18.805
+     ],
+     "mats": [
+      "Marine · Miel",
+      "Marine · Chêne",
+      "Marine · Vieil or"
+     ]
+    },
+    {
+     "n": "Marine · Horloge en laiton et rose des vents",
+     "t": "MESH",
+     "bb": [
+      127.665,
+      21.972,
+      19.577,
+      129.29,
+      22.355,
+      20.326
+     ],
+     "mats": [
+      "Marine · Laiton",
+      "Marine · Vieil or",
+      "Marine · Gravure",
+      "Marine · Écru"
+     ]
+    },
+    {
+     "n": "Marine · Fauteuil club • cuir capitonné",
+     "t": "MESH",
+     "bb": [
+      127.354,
+      20.668,
+      18.263,
+      128.768,
+      22.091,
+      19.276
+     ],
+     "mats": [
+      "Marine · Wengé",
+      "Marine · Fauve",
+      "Marine · Laiton",
+      "Marine · Vieil or"
+     ]
+    },
+    {
+     "n": "Marine · Lampadaire",
+     "t": "LIGHT",
+     "bb": null,
+     "mats": [],
+     "loc": [
+      127.22,
+      21.58,
+      19.89
+     ],
+     "energie": 9.0,
+     "genre": "POINT",
+     "couleur": [
+      1.0,
+      0.57,
+      0.28
+     ]
+    },
+    {
+     "n": "Marine · Lecture",
+     "t": "LIGHT",
+     "bb": null,
+     "mats": [],
+     "loc": [
+      127.35,
+      21.55,
+      19.52
+     ],
+     "energie": 12.0,
+     "genre": "POINT",
+     "couleur": [
+      1.0,
+      0.6,
+      0.27
+     ]
+    },
+    {
+     "n": "Marine · Lampadaire plissé",
+     "t": "MESH",
+     "bb": [
+      126.932,
+      21.298,
+      18.266,
+      127.5,
+      21.866,
+      19.857
+     ],
+     "mats": [
+      "Marine · Vieil or",
+      "Marine · Laiton",
+      "Marine · Opaline",
+      "Marine · Chanvre"
+     ]
+    },
+    {
+     "n": "Marine · Guéridon",
+     "t": "MESH",
+     "bb": [
+      128.676,
+      21.168,
+      18.27,
+      129.535,
+      22.026,
+      18.811
+     ],
+     "mats": [
+      "Marine · Miel",
+      "Marine · Laiton"
+     ]
+    },
+    {
+     "n": "Marine · Lecture interrompue, lunettes et café",
+     "t": "MESH",
+     "bb": [
+      128.828,
+      21.243,
+      18.811,
+      129.372,
+      21.922,
+      18.902
+     ],
+     "mats": [
+      "Marine · Pétrole",
+      "Marine · Feuillets",
+      "Marine · Gravure",
+      "Marine · Vieil or"
+     ]
+    },
+    {
+     "n": "Marine · Longue-vue sur trépied",
+     "t": "MESH",
+     "bb": [
+      129.94,
+      21.397,
+      18.266,
+      131.06,
+      22.353,
+      19.879
+     ],
+     "mats": [
+      "Marine · Chêne",
+      "Marine · Miel",
+      "Marine · Laiton",
+      "Marine · Vieil or"
+     ]
+    },
+    {
+     "n": "Marine · Porte-cartes en cuir et rouleaux",
+     "t": "MESH",
+     "bb": [
+      131.003,
+      18.045,
+      18.266,
+      131.621,
+      18.626,
+      19.244
+     ],
+     "mats": [
+      "Marine · Fauve",
+      "Marine · Wengé",
+      "Marine · Vieil or",
+      "Marine · Écru"
+     ]
+    },
+    {
+     "n": "Marine · Petit phare",
+     "t": "MESH",
+     "bb": [
+      126.727,
+      20.467,
+      19.12,
+      126.883,
+      20.622,
+      19.487
+     ],
+     "mats": [
+      "Marine · Écru",
+      "Marine · Brique",
+      "Marine · Noir",
+      "Marine · Ardoise"
+     ]
+    },
+    {
+     "n": "Marine · Coquilles sur les carnets",
+     "t": "MESH",
+     "bb": [
+      127.071,
+      18.387,
+      19.121,
+      127.329,
+      18.726,
+      19.254
+     ],
+     "mats": [
+      "Marine · Feuillets",
+      "Marine · Toile",
+      "Marine · Gravure",
+      "Marine · Fauve"
+     ]
+    },
+    {
+     "n": "Marine · Baie",
+     "t": "LIGHT",
+     "bb": null,
+     "mats": [],
+     "loc": [
+      132.07,
+      18.81,
+      19.86
+     ],
+     "energie": 58.0,
+     "genre": "AREA",
+     "couleur": [
+      0.78,
+      0.87,
+      1.0
+     ]
+    },
+    {
+     "n": "Marine · Baie.001",
+     "t": "LIGHT",
+     "bb": null,
+     "mats": [],
+     "loc": [
+      131.52,
+      21.92,
+      19.86
+     ],
+     "energie": 58.0,
+     "genre": "AREA",
+     "couleur": [
+      0.78,
+      0.87,
+      1.0
+     ]
+    },
+    {
+     "n": "Marine · Rebond",
+     "t": "LIGHT",
+     "bb": null,
+     "mats": [],
+     "loc": [
+      129.24,
+      19.96,
+      20.76
+     ],
+     "energie": 39.0,
+     "genre": "AREA",
+     "couleur": [
+      1.0,
+      0.86,
+      0.68
+     ]
+    },
+    {
+     "n": "Mobilier • marine",
+     "t": "EMPTY",
+     "bb": [
+      131.86,
+      20.38,
+      18.263,
+      131.86,
+      20.38,
+      18.263
+     ],
+     "mats": []
+    }
+   ],
+   "cameras": [
+    {
+     "n": "Devanture • Le Cabinet de marine",
+     "x": 134.651,
+     "y": 22.839,
+     "zc": 19.713,
+     "az": 231.97,
+     "pitch": -0.0,
+     "lens": 15.0,
+     "sensor": 36.0,
+     "fit": "AUTO",
+     "fov": 100.39,
+     "dof": false,
+     "sous": [
+      18.154,
+      "Pavés des venelles et courtines • 4"
+     ],
+     "expo": null
+    },
+    {
+     "n": "Vers la rue • Le Cabinet de marine",
+     "x": 128.769,
+     "y": 19.939,
+     "zc": 19.753,
+     "az": 81.37,
+     "pitch": -2.98,
+     "lens": 19.5,
+     "sensor": 36.0,
+     "fit": "AUTO",
+     "fov": 85.42,
+     "dof": false,
+     "sous": [
+      18.275,
+      "Marine · Tapis à médaillons"
+     ],
+     "expo": null
+    },
+    {
+     "n": "Le Cabinet de marine • 1",
+     "x": 131.448,
+     "y": 20.358,
+     "zc": 19.637,
+     "az": 259.32,
+     "pitch": -2.13,
+     "lens": 19.0,
+     "sensor": 36.0,
+     "fit": "AUTO",
+     "fov": 86.9,
+     "dof": false,
+     "sous": [
+      18.263,
+      "Plancher • chêne posé à joints perdus.004"
+     ],
+     "expo": null
+    },
+    {
+     "n": "Le Cabinet de marine • 2",
+     "x": 129.287,
+     "y": 19.461,
+     "zc": 19.677,
+     "az": 272.32,
+     "pitch": 3.47,
+     "lens": 32.0,
+     "sensor": 36.0,
+     "fit": "AUTO",
+     "fov": 58.72,
+     "dof": false,
+     "sous": [
+      18.275,
+      "Marine · Tapis à médaillons"
+     ],
+     "expo": null
+    },
+    {
+     "n": "Le Cabinet de marine • 3",
+     "x": 129.935,
+     "y": 20.192,
+     "zc": 19.659,
+     "az": 189.39,
+     "pitch": -4.62,
+     "lens": 26.0,
+     "sensor": 36.0,
+     "fit": "AUTO",
+     "fov": 69.39,
+     "dof": false,
+     "sous": [
+      18.275,
+      "Marine · Tapis à médaillons"
+     ],
+     "expo": null
+    },
+    {
+     "n": "Le Cabinet de marine • 4",
+     "x": 129.714,
+     "y": 19.402,
+     "zc": 19.499,
+     "az": 317.5,
+     "pitch": -6.49,
+     "lens": 27.0,
+     "sensor": 36.0,
+     "fit": "AUTO",
+     "fov": 67.38,
+     "dof": false,
+     "sous": [
+      18.275,
+      "Marine · Tapis à médaillons"
+     ],
+     "expo": null
+    },
+    {
+     "n": "Le Cabinet de marine • 5",
+     "x": 129.827,
+     "y": 19.468,
+     "zc": 19.925,
+     "az": 192.93,
+     "pitch": -24.31,
+     "lens": 33.0,
+     "sensor": 36.0,
+     "fit": "AUTO",
+     "fov": 57.22,
+     "dof": false,
+     "sous": [
+      18.275,
+      "Marine · Tapis à médaillons"
+     ],
+     "expo": null
+    }
+   ]
+  }
+ ],
+ "exposition_scene": 0.04665720462799072,
+ "look": "AgX - Medium High Contrast"
+}

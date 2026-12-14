@@ -1,0 +1,266 @@
+{
+ "axe": "axe-entree.json",
+ "graine": 2024,
+ "collection": "Entrée • habillage d’après photos",
+ "facades": [],
+ "objets": [],
+ "fanions": [],
+ "modules": [
+  "entree.py"
+ ],
+ "entree": {
+  "halle": {
+   "emprise": "029   La Terrasse",
+   "masquer": [
+    "La Terrasse"
+   ],
+   "trame": 2.85,
+   "sabliere": 2.85,
+   "muret": 0.5,
+   "marche": 0.22,
+   "pente": 17.0,
+   "montee_max": 2.5,
+   "debord": 0.65,
+   "recul_fond": 2.6,
+   "fondation": 2.8,
+   "travee_entree": 3,
+   "portee_max": 4.6,
+   "garde_corps": 0.72,
+   "panneau": 1.35,
+   "bois": "#7f654b",
+   "rouge_materiau": "Bourg   ·   Carmin",
+   "part_bois": 0.5,
+   "lampes_travees": [
+    0,
+    2,
+    4
+   ],
+   "lampes_watts": 75.0
+  },
+  "pont": {
+   "a": [
+    39.397,
+    -114.288
+   ],
+   "b": [
+    41.603,
+    -113.672
+   ],
+   "largeur": 3.12,
+   "z": 8.445,
+   "surepaisseur": 0.0,
+   "bois": "#b0a89c",
+   "part": 0.5,
+   "planche": 0.21,
+   "hauteur": 1.08,
+   "pas": 1.5,
+   "masques": [
+    {
+     "objet": "Passages piétons • tablier, galerie, tour et coursive",
+     "boite": [
+      38.8,
+      -116.0,
+      8.25,
+      42.2,
+      -112.0,
+      8.5
+     ],
+     "raison": "ancien platelage sombre posé en travers"
+    },
+    {
+     "objet": "Pont-levis • flèches, chaînes et herse",
+     "boite": [
+      38.8,
+      -116.1,
+      8.25,
+      42.3,
+      -112.0,
+      9.6
+     ],
+     "materiaux": [
+      "L’atelier • fer"
+     ],
+     "taille_min": 0.3,
+     "raison": "garde-corps de métal noir"
+    }
+   ],
+   "garde_corps": [
+    [
+     [
+      37.32,
+      -112.57
+     ],
+     [
+      38.996,
+      -112.853,
+      8.445
+     ],
+     [
+      41.202,
+      -112.237,
+      8.445
+     ]
+    ],
+    [
+     [
+      37.52,
+      -117.68
+     ],
+     [
+      39.798,
+      -115.723,
+      8.445
+     ],
+     [
+      42.004,
+      -115.107,
+      8.445
+     ]
+    ]
+   ],
+   "bois_garde_corps": "#a39b8e",
+   "ferrures": [
+    0.22,
+    0.78
+   ],
+   "ferrure": 0.045,
+   "joint": 0.014
+  },
+  "devanture": {
+   "rouge_materiau": "Bourg   ·   Carmin",
+   "kit": {
+    "porte-menu": {
+     "tourner": -90,
+     "mesure": "x",
+     "taille": 0.95,
+     "ancre": [
+      0.5,
+      1.0,
+      0.5
+     ],
+     "tache": "tâche 01a25814-f549-7952-b925-b88d2ea96cb8"
+    }
+   },
+   "masques": [
+    {
+     "objet": "Baies   ·   Hôtel principal des Établissements Poulard",
+     "boite": [
+      21.0,
+      -113.0,
+      7.5,
+      41.2,
+      -106.0,
+      31.0
+     ],
+     "materiaux": [
+      "Bourg   ·   Vert tendre"
+     ],
+     "ligne": [
+      [
+       21.3,
+       -106.68
+      ],
+      [
+       31.85,
+       -109.64
+      ],
+      [
+       40.8,
+       -111.52
+      ]
+     ],
+     "tol": 0.7,
+     "raison": "volets verts absents de la façade réelle"
+    },
+    {
+     "objet": "Vitrage et détails · Baies   ·   Hôtel principal",
+     "boite": [
+      21.0,
+      -113.0,
+      7.5,
+      41.2,
+      -106.0,
+      31.0
+     ],
+     "materiaux": [
+      "Bourg   ·   Vert tendre"
+     ],
+     "ligne": [
+      [
+       21.3,
+       -106.68
+      ],
+      [
+       31.85,
+       -109.64
+      ],
+      [
+       40.8,
+       -111.52
+      ]
+     ],
+     "tol": 0.7,
+     "raison": "volets verts absents de la façade réelle"
+    }
+   ],
+   "segments": [
+    {
+     "type": "devanture",
+     "ouest": [
+      32.05,
+      -109.73
+     ],
+     "est": [
+      40.556,
+      -111.475
+     ],
+     "saillie": 0.36,
+     "trame": 1.1,
+     "piliers": [
+      [
+       0.2,
+       0.4
+      ],
+      [
+       2.86,
+       1.12
+      ],
+      [
+       5.78,
+       0.5
+      ],
+      [
+       8.48,
+       0.4
+      ]
+     ],
+     "portes": [
+      4.0
+     ],
+     "porte_menus": [
+      {
+       "glb": "porte-menu",
+       "w": 2.86,
+       "h": 1.45
+      }
+     ]
+    },
+    {
+     "type": "galerie",
+     "ouest": [
+      35.4,
+      -110.417
+     ],
+     "est": [
+      40.556,
+      -111.475
+     ],
+     "bas": 3.5,
+     "haut": 5.95,
+     "saillie": 0.5,
+     "trame": 0.78
+    }
+   ]
+  }
+ }
+}

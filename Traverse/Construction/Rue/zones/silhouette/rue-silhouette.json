@@ -1,0 +1,229 @@
+{
+ "axe": "axe-silhouette.json",
+ "graine": 2024,
+ "collection": "Silhouette • compléments d’après photos",
+ "facades": [],
+ "objets": [],
+ "fanions": [],
+ "kit": {},
+ "modules": [
+  "silhouette.py"
+ ],
+ "silhouette": {
+  "souches": {
+   "graine": 7,
+   "part_brique": 0.15,
+   "teinte_brique": "#6e4a3c",
+   "part_teinte_brique": 0.8,
+   "hauteur": [
+    1.1,
+    1.7
+   ],
+   "faitage_min": 2.4,
+   "sans_souche": [
+    "Chapelle",
+    "Église"
+   ]
+  },
+  "arbres": {
+   "teinte_feuillage": "#2c4a22",
+   "part_feuillage": 0.5,
+   "massifs": [
+    {
+     "nom": "pied des remparts nord-est",
+     "poly": [
+      [
+       88,
+       78
+      ],
+      [
+       98,
+       70
+      ],
+      [
+       106,
+       63
+      ],
+      [
+       113,
+       55
+      ],
+      [
+       119,
+       48
+      ],
+      [
+       128,
+       50
+      ],
+      [
+       122,
+       60
+      ],
+      [
+       114,
+       69
+      ],
+      [
+       107,
+       78
+      ],
+      [
+       99,
+       86
+      ],
+      [
+       91,
+       88
+      ]
+     ],
+     "n": 34,
+     "h": [
+      9,
+      15
+     ],
+     "etale": 0.5,
+     "z": [
+      6.6,
+      45
+     ],
+     "ecart": 2.6,
+     "pente_max_nz": 0.25,
+     "eviter": [
+      [
+       80,
+       81,
+       9.5
+      ]
+     ]
+    },
+    {
+     "nom": "haut du versant nord",
+     "poly": [
+      [
+       -45,
+       57
+      ],
+      [
+       40,
+       57
+      ],
+      [
+       72,
+       60
+      ],
+      [
+       80,
+       72
+      ],
+      [
+       40,
+       80
+      ],
+      [
+       -45,
+       78
+      ]
+     ],
+     "n": 45,
+     "h": [
+      14,
+      20
+     ],
+     "etale": 0.42,
+     "ecart": 3.0,
+     "eviter": [
+      [
+       47.8,
+       70.3,
+       9.0
+      ],
+      [
+       80,
+       81,
+       10.0
+      ]
+     ]
+    },
+    {
+     "nom": "terrasses du sud-est",
+     "poly": [
+      [
+       10,
+       -62
+      ],
+      [
+       40,
+       -62
+      ],
+      [
+       40,
+       -80
+      ],
+      [
+       10,
+       -80
+      ]
+     ],
+     "n": 10,
+     "h": [
+      11,
+      16
+     ],
+     "etale": 0.55,
+     "ecart": 4.0
+    },
+    {
+     "nom": "rocher au-dessus de l’Avancée",
+     "poly": [
+      [
+       -25,
+       -84
+      ],
+      [
+       12,
+       -84
+      ],
+      [
+       12,
+       -97
+      ],
+      [
+       -25,
+       -97
+      ]
+     ],
+     "n": 12,
+     "h": [
+      4.5,
+      7.5
+     ],
+     "etale": 0.8,
+     "ecart": 2.2,
+     "types": [
+      "Pépinière • Feuillu • port bas",
+      "Pépinière • Feuillu • port étalé"
+     ]
+    }
+   ],
+   "hauteur_gabarit": 1.0
+  },
+  "pavillons": {
+   "mats": [
+    {
+     "nom": "tour du Roy",
+     "xy": [
+      43.6,
+      -120.2
+     ],
+     "mat": 10.5,
+     "drapeau": [
+      4.2,
+      2.7
+     ],
+     "cap": 90
+    }
+   ]
+  }
+ }
+}

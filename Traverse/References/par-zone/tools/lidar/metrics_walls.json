@@ -1,0 +1,26 @@
+{
+ "merveille_mur_nord": {
+  "pts_verticaux": 5345,
+  "aire_mur_m2_estimee": 2600,
+  "densite_pts_par_m2_mur": 2.06
+ },
+ "pignon_nord": {
+  "pts_verticaux": 310,
+  "aire_mur_m2_estimee": 280,
+  "densite_pts_par_m2_mur": 1.11
+ },
+ "tourelle": {
+  "pts_verticaux": 106,
+  "aire_mur_m2_estimee": 200,
+  "densite_pts_par_m2_mur": 0.53
+ },
+ "hauteurs": {
+  "fleche_archange_zmax": 158.08,
+  "bras_nord_zmax_99_9": 104.85,
+  "merveille_toit_zmax": 92.76,
+  "tour_liberte_zmax": 25.88,
+  "tour_basse_zmax": 24.45,
+  "tour_roy_zmax": 26.19,
+  "tour_arcade_zmax": 21.79
+ }
+}

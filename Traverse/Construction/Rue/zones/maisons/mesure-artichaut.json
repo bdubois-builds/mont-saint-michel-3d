@@ -1,0 +1,1623 @@
+{
+"passage": [
+{
+"s": 30.0,
+"sol": 8.09,
+"largeur": 5.27,
+"gauche": "Baies   ·   La Poste",
+"droite": "Moellons • Murets, terrasses et garde-corps",
+"plafond": [
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+]
+]
+},
+{
+"s": 30.5,
+"sol": 8.08,
+"largeur": 5.35,
+"gauche": "Moellons • 007   La Poste",
+"droite": "Moellons • Murets, terrasses et garde-corps",
+"plafond": [
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+]
+]
+},
+{
+"s": 31.0,
+"sol": 8.07,
+"largeur": 7.71,
+"gauche": "Marches • pierres et nez adoucis",
+"droite": "Grande Rue • deux niches voûtées",
+"plafond": [
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+]
+]
+},
+{
+"s": 31.5,
+"sol": 8.07,
+"largeur": 7.79,
+"gauche": "Marches • pierres et nez adoucis",
+"droite": "Moellons • Pavés et marches • réseau public",
+"plafond": [
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+]
+]
+},
+{
+"s": 32.0,
+"sol": 8.06,
+"largeur": 7.79,
+"gauche": "Marches • pierres et nez adoucis",
+"droite": "Moellons • Pavés et marches • réseau public",
+"plafond": [
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+]
+]
+},
+{
+"s": 32.5,
+"sol": 8.04,
+"largeur": 6.19,
+"gauche": "Baies   ·   Maison.037",
+"droite": "Pavés et marches • réseau public",
+"plafond": [
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+]
+]
+},
+{
+"s": 33.0,
+"sol": 8.02,
+"largeur": 4.29,
+"gauche": "Moellons • 079   Maison",
+"droite": "Pavés et marches • réseau public",
+"plafond": [
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+]
+]
+},
+{
+"s": 33.5,
+"sol": 8.0,
+"largeur": 4.14,
+"gauche": "Baies   ·   Maison.037",
+"droite": "Moellons • Pavés et marches • réseau public",
+"plafond": [
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+]
+]
+},
+{
+"s": 34.0,
+"sol": 7.99,
+"largeur": 4.53,
+"gauche": "Baies   ·   Maison.037",
+"droite": "Moellons • Murets, terrasses et garde-corps",
+"plafond": [
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+]
+]
+},
+{
+"s": 34.5,
+"sol": 7.97,
+"largeur": 4.55,
+"gauche": "Baies   ·   Maison.037",
+"droite": "Murets, terrasses et garde-corps",
+"plafond": [
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+]
+]
+},
+{
+"s": 35.0,
+"sol": 7.95,
+"largeur": 4.53,
+"gauche": "Baies   ·   Maison.037",
+"droite": "Moellons • Murets, terrasses et garde-corps",
+"plafond": [
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+]
+]
+},
+{
+"s": 35.5,
+"sol": 7.93,
+"largeur": 4.6,
+"gauche": "Moellons • 079   Maison",
+"droite": "Moellons • Murets, terrasses et garde-corps",
+"plafond": [
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+2.27,
+"Baies   ·   Maison.037"
+]
+]
+},
+{
+"s": 36.0,
+"sol": 7.9,
+"largeur": 3.85,
+"gauche": "Baies   ·   Maison.037",
+"droite": "Moellons • Murets, terrasses et garde-corps",
+"plafond": [
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+]
+]
+},
+{
+"s": 36.5,
+"sol": 7.89,
+"largeur": 4.01,
+"gauche": "Vitrage et détails · Baies   ·   Maison.037",
+"droite": "Murets, terrasses et garde-corps",
+"plafond": [
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+]
+]
+},
+{
+"s": 37.0,
+"sol": 7.87,
+"largeur": 4.25,
+"gauche": "Vitrage et détails · Baies   ·   Maison.037",
+"droite": "Moellons • Pavés et marches • réseau public",
+"plafond": [
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+]
+]
+},
+{
+"s": 37.5,
+"sol": 7.85,
+"largeur": 4.25,
+"gauche": "Moellons • 079   Maison",
+"droite": "Moellons • Pavés et marches • réseau public",
+"plafond": [
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+]
+]
+},
+{
+"s": 38.0,
+"sol": 7.83,
+"largeur": 4.12,
+"gauche": "Moellons • 079   Maison",
+"droite": "Maison de l’Artichaut   ·   galerie sur rue",
+"plafond": [
+[
+3.43,
+"Maison de l’Artichaut   ·   galerie sur rue"
+],
+[
+3.43,
+"Maison de l’Artichaut   ·   galerie sur rue"
+],
+[
+3.43,
+"Maison de l’Artichaut   ·   galerie sur rue"
+],
+[
+3.43,
+"Maison de l’Artichaut   ·   galerie sur rue"
+],
+[
+3.65,
+"Maison de l’Artichaut   ·   galerie sur rue"
+]
+]
+},
+{
+"s": 38.5,
+"sol": 7.81,
+"largeur": 4.11,
+"gauche": "Moellons • 079   Maison",
+"droite": "Moellons • Maison de l’Artichaut   ·   galerie sur rue",
+"plafond": [
+[
+3.67,
+"Maison de l’Artichaut   ·   galerie sur rue"
+],
+[
+3.46,
+"Maison de l’Artichaut   ·   galerie sur rue"
+],
+[
+3.46,
+"Maison de l’Artichaut   ·   galerie sur rue"
+],
+[
+3.46,
+"Maison de l’Artichaut   ·   galerie sur rue"
+],
+[
+3.34,
+"Maison de l’Artichaut   ·   galerie sur rue"
+]
+]
+},
+{
+"s": 39.0,
+"sol": 7.78,
+"largeur": 4.06,
+"gauche": "Baies   ·   Maison.037",
+"droite": "Moellons • Maison de l’Artichaut   ·   galerie sur rue",
+"plafond": [
+[
+3.7,
+"Maison de l’Artichaut   ·   galerie sur rue"
+],
+[
+3.7,
+"Maison de l’Artichaut   ·   galerie sur rue"
+],
+[
+3.7,
+"Maison de l’Artichaut   ·   galerie sur rue"
+],
+[
+3.48,
+"Maison de l’Artichaut   ·   galerie sur rue"
+],
+[
+3.39,
+"Maison de l’Artichaut   ·   galerie sur rue"
+]
+]
+},
+{
+"s": 39.5,
+"sol": 7.77,
+"largeur": 4.04,
+"gauche": "Vitrage et détails · Baies   ·   Maison.037",
+"droite": "Moellons • Maison de l’Artichaut   ·   galerie sur rue",
+"plafond": [
+[
+3.71,
+"Maison de l’Artichaut   ·   galerie sur rue"
+],
+[
+3.71,
+"Maison de l’Artichaut   ·   galerie sur rue"
+],
+[
+3.71,
+"Maison de l’Artichaut   ·   galerie sur rue"
+],
+[
+3.71,
+"Maison de l’Artichaut   ·   galerie sur rue"
+],
+[
+3.5,
+"Maison de l’Artichaut   ·   galerie sur rue"
+]
+]
+},
+{
+"s": 40.0,
+"sol": 7.74,
+"largeur": 3.85,
+"gauche": "Baies   ·   Maison.037",
+"droite": "Moellons • Maison de l’Artichaut   ·   galerie sur rue",
+"plafond": [
+[
+3.74,
+"Maison de l’Artichaut   ·   galerie sur rue"
+],
+[
+3.74,
+"Maison de l’Artichaut   ·   galerie sur rue"
+],
+[
+3.74,
+"Maison de l’Artichaut   ·   galerie sur rue"
+],
+[
+3.74,
+"Maison de l’Artichaut   ·   galerie sur rue"
+],
+[
+3.74,
+"Maison de l’Artichaut   ·   galerie sur rue"
+]
+]
+},
+{
+"s": 40.5,
+"sol": 7.72,
+"largeur": 4.0,
+"gauche": "Moellons • 079   Maison",
+"droite": "Moellons • Maison de l’Artichaut   ·   galerie sur rue",
+"plafond": [
+[
+3.76,
+"Maison de l’Artichaut   ·   galerie sur rue"
+],
+[
+3.76,
+"Maison de l’Artichaut   ·   galerie sur rue"
+],
+[
+3.76,
+"Maison de l’Artichaut   ·   galerie sur rue"
+],
+[
+3.76,
+"Maison de l’Artichaut   ·   galerie sur rue"
+],
+[
+3.76,
+"Maison de l’Artichaut   ·   galerie sur rue"
+]
+]
+},
+{
+"s": 41.0,
+"sol": 7.7,
+"largeur": 3.97,
+"gauche": "Moellons • 079   Maison",
+"droite": "Moellons • Maison de l’Artichaut   ·   galerie sur rue",
+"plafond": [
+[
+3.78,
+"Maison de l’Artichaut   ·   galerie sur rue"
+],
+[
+3.78,
+"Maison de l’Artichaut   ·   galerie sur rue"
+],
+[
+3.78,
+"Maison de l’Artichaut   ·   galerie sur rue"
+],
+[
+3.78,
+"Maison de l’Artichaut   ·   galerie sur rue"
+],
+[
+3.78,
+"Maison de l’Artichaut   ·   galerie sur rue"
+]
+]
+},
+{
+"s": 41.5,
+"sol": 7.67,
+"largeur": 3.94,
+"gauche": "Moellons • 079   Maison",
+"droite": "Maison de l’Artichaut   ·   galerie sur rue",
+"plafond": [
+[
+9.02,
+"Maison de l’Artichaut   ·   galerie sur rue"
+],
+[
+4.59,
+"Maison de l’Artichaut   ·   galerie sur rue"
+],
+[
+4.59,
+"Maison de l’Artichaut   ·   galerie sur rue"
+],
+[
+4.59,
+"Maison de l’Artichaut   ·   galerie sur rue"
+],
+[
+null,
+null
+]
+]
+},
+{
+"s": 42.0,
+"sol": 7.67,
+"largeur": 4.3,
+"gauche": "008   Maison",
+"droite": "Moellons • Pavés et marches • réseau public",
+"plafond": [
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+]
+]
+},
+{
+"s": 42.5,
+"sol": 7.67,
+"largeur": 4.12,
+"gauche": "Baies   ·   Maison.002",
+"droite": "075   Maison",
+"plafond": [
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+]
+]
+},
+{
+"s": 43.0,
+"sol": 7.66,
+"largeur": 4.32,
+"gauche": "Baies   ·   Maison.002",
+"droite": "Baies   ·   Maison.034",
+"plafond": [
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+]
+]
+},
+{
+"s": 43.5,
+"sol": 7.66,
+"largeur": 4.56,
+"gauche": "Baies   ·   Maison.002",
+"droite": "Baies   ·   Maison.034",
+"plafond": [
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+]
+]
+},
+{
+"s": 44.0,
+"sol": 7.64,
+"largeur": 4.67,
+"gauche": "Baies   ·   Maison.002",
+"droite": "Vitrage et détails · Baies   ·   Maison.034",
+"plafond": [
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+]
+]
+},
+{
+"s": 44.5,
+"sol": 7.64,
+"largeur": 4.76,
+"gauche": "Vitrage et détails · Baies   ·   Maison.002",
+"droite": "Baies   ·   Maison.034",
+"plafond": [
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+]
+]
+},
+{
+"s": 45.0,
+"sol": 7.63,
+"largeur": 5.08,
+"gauche": "Vitrage et détails · Baies   ·   Maison.002",
+"droite": "Vitrage et détails · Baies   ·   Maison.034",
+"plafond": [
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+]
+]
+},
+{
+"s": 45.5,
+"sol": 7.63,
+"largeur": 5.43,
+"gauche": "Baies   ·   Maison.002",
+"droite": "Moellons • Pavés et marches • réseau public",
+"plafond": [
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+]
+]
+},
+{
+"s": 46.0,
+"sol": 7.62,
+"largeur": 5.7,
+"gauche": "Vitrage et détails · Baies   ·   Maison.002",
+"droite": "Moellons • Pavés et marches • réseau public",
+"plafond": [
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+]
+]
+},
+{
+"s": 46.5,
+"sol": 7.61,
+"largeur": 6.04,
+"gauche": "Vitrage et détails · Baies   ·   Maison.002",
+"droite": "Vitrage et détails · Baies   ·   Maison.036",
+"plafond": [
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+]
+]
+},
+{
+"s": 47.0,
+"sol": 7.61,
+"largeur": 6.14,
+"gauche": "Baies   ·   Maison.002",
+"droite": "Baies   ·   Maison.036",
+"plafond": [
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+]
+]
+},
+{
+"s": 47.5,
+"sol": 7.6,
+"largeur": 6.55,
+"gauche": "Vitrage et détails · Baies   ·   Maison.002",
+"droite": "Vitrage et détails · Baies   ·   Maison.036",
+"plafond": [
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+]
+]
+},
+{
+"s": 48.0,
+"sol": 7.6,
+"largeur": 6.75,
+"gauche": "Vitrage et détails · Baies   ·   Maison.002",
+"droite": "Baies   ·   Maison.036",
+"plafond": [
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+]
+]
+},
+{
+"s": 48.5,
+"sol": 7.59,
+"largeur": 7.07,
+"gauche": "Vitrage et détails · Baies   ·   Maison.002",
+"droite": "Vitrage et détails · Baies   ·   Maison.036",
+"plafond": [
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+]
+]
+},
+{
+"s": 49.0,
+"sol": 7.59,
+"largeur": 7.48,
+"gauche": "Vitrage et détails · Baies   ·   Maison.002",
+"droite": "Moellons • 077   Maison",
+"plafond": [
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+]
+]
+},
+{
+"s": 49.5,
+"sol": 7.59,
+"largeur": 8.75,
+"gauche": "Vitrage et détails · Baies   ·   Maison.002",
+"droite": "076   Maison",
+"plafond": [
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+],
+[
+null,
+null
+]
+]
+}
+],
+"candidats": {
+"pr1": {
+"0": [
+1.28,
+"Murets, terrasses et garde-corps",
+[
+0.92,
+-0.4,
+0.0
+]
+],
+"30": null,
+"60": [
+3.1,
+"Devanture et vitrages • maison",
+[
+-0.5,
+-0.86,
+0.0
+]
+],
+"90": [
+2.31,
+"Vantail gauche • maison",
+[
+-0.5,
+-0.86,
+0.0
+]
+],
+"120": [
+1.55,
+"Devanture et vitrages • maison",
+[
+-0.86,
+0.5,
+0.0
+]
+],
+"150": [
+1.98,
+"Devanture et vitrages • maison",
+[
+0.5,
+0.86,
+0.0
+]
+],
+"180": [
+3.3,
+"018   Maisons Ponceau et Eudes",
+[
+0.51,
+0.86,
+0.0
+]
+],
+"210": [
+5.3,
+"Versants et grève du Mont",
+[
+0.0,
+0.65,
+0.76
+]
+],
+"240": [
+2.03,
+"059   Maison",
+[
+0.71,
+-0.7,
+0.0
+]
+],
+"270": [
+0.64,
+"Baies   ·   Maison.023",
+[
+0.7,
+0.71,
+0.0
+]
+],
+"300": [
+2.42,
+"Versants et grève du Mont",
+[
+0.71,
+-0.68,
+0.19
+]
+],
+"330": [
+0.64,
+"Murets, terrasses et garde-corps",
+[
+0.92,
+-0.4,
+0.0
+]
+]
+},
+"pr2": {
+"0": [
+0.83,
+"059   Maison",
+[
+0.71,
+-0.7,
+0.0
+]
+],
+"30": [
+2.32,
+"059   Maison",
+[
+0.71,
+-0.7,
+0.0
+]
+],
+"60": [
+4.85,
+"Blocs dressés et assises du soubassement",
+[
+-0.86,
+0.5,
+0.0
+]
+],
+"90": [
+1.09,
+"018   Maisons Ponceau et Eudes",
+[
+-0.86,
+0.5,
+0.0
+]
+],
+"120": [
+0.83,
+"Baies   ·   Maisons Ponceau et Eudes",
+[
+-0.86,
+0.5,
+0.0
+]
+],
+"150": [
+0.96,
+"Baies   ·   Maisons Ponceau et Eudes",
+[
+-0.86,
+0.5,
+0.0
+]
+],
+"180": [
+1.65,
+"Baies   ·   Maisons Ponceau et Eudes",
+[
+-0.86,
+0.5,
+0.0
+]
+],
+"210": [
+9.85,
+"Murets, terrasses et garde-corps",
+[
+0.76,
+0.64,
+0.0
+]
+],
+"240": [
+1.85,
+"Baies   ·   Maison.023",
+[
+0.71,
+-0.7,
+0.0
+]
+],
+"270": [
+0.82,
+"059   Maison",
+[
+0.71,
+-0.7,
+0.0
+]
+],
+"300": [
+0.61,
+"059   Maison",
+[
+0.71,
+-0.7,
+0.0
+]
+],
+"330": [
+0.61,
+"059   Maison",
+[
+0.71,
+-0.7,
+0.0
+]
+]
+},
+"pr3": {
+"0": [
+1.09,
+"059   Maison",
+[
+0.71,
+-0.7,
+0.0
+]
+],
+"30": [
+2.67,
+"Baies   ·   Maison.023",
+[
+0.71,
+-0.7,
+0.0
+]
+],
+"60": [
+3.75,
+"Vitrage et détails · Baies   ·   Maisons Ponceau et Eudes",
+[
+-0.86,
+0.5,
+0.0
+]
+],
+"90": [
+2.03,
+"Baies   ·   Maisons Ponceau et Eudes",
+[
+-0.5,
+-0.86,
+0.0
+]
+],
+"120": [
+1.87,
+"018   Maisons Ponceau et Eudes",
+[
+-0.86,
+0.5,
+0.0
+]
+],
+"150": [
+2.41,
+"018   Maisons Ponceau et Eudes",
+[
+-0.68,
+0.73,
+0.0
+]
+],
+"180": [
+3.06,
+"Baies   ·   Maisons Ponceau et Eudes",
+[
+-0.68,
+0.73,
+0.0
+]
+],
+"210": [
+6.22,
+"058   Maison",
+[
+0.47,
+0.88,
+0.0
+]
+],
+"240": [
+3.05,
+"060   Maison",
+[
+0.7,
+-0.71,
+0.0
+]
+],
+"270": [
+0.97,
+"Baies   ·   Maison.024",
+[
+0.7,
+-0.71,
+0.0
+]
+],
+"300": [
+0.8,
+"060   Maison",
+[
+0.7,
+-0.71,
+0.0
+]
+],
+"330": [
+0.8,
+"060   Maison",
+[
+0.7,
+-0.71,
+0.0
+]
+]
+},
+"roy s4g z2": [
+1.05,
+"Porte du Roy • voûte et châtelet"
+],
+"roy s4g z5": [
+0.18,
+"Moellons • Porte du Roy • voûte et châtelet"
+],
+"roy s4g z8": [
+0.18,
+"Moellons • Porte du Roy • voûte et châtelet"
+],
+"roy s4d z2": [
+1.28,
+"Porte du Roy • voûte et châtelet"
+],
+"roy s4d z5": [
+0.01,
+"Porte du Roy • voûte et châtelet"
+],
+"roy s4d z8": [
+0.01,
+"Porte du Roy • voûte et châtelet"
+],
+"roy s6g z2": [
+1.09,
+"Porte du Roy • voûte et châtelet"
+],
+"roy s6g z5": [
+0.13,
+"Moellons • Porte du Roy • voûte et châtelet"
+],
+"roy s6g z8": [
+0.13,
+"Moellons • Porte du Roy • voûte et châtelet"
+],
+"roy s6d z2": [
+1.43,
+"Moellons • Porte du Roy • voûte et châtelet"
+],
+"roy s6d z5": [
+0.07,
+"Porte du Roy • voûte et châtelet"
+],
+"roy s6d z8": [
+0.07,
+"Porte du Roy • voûte et châtelet"
+],
+"roy s8g z2": [
+3.15,
+"006   Maison"
+],
+"roy s8g z5": [
+3.15,
+"006   Maison"
+],
+"roy s8g z8": [
+3.15,
+"006   Maison"
+],
+"roy s8d z2": [
+1.4,
+"Pavés et marches • réseau public"
+],
+"roy s8d z5": [
+1.37,
+"Moellons • Pavés et marches • réseau public"
+],
+"roy s8d z8": null,
+"roy s10g z2": [
+3.11,
+"Vitrage et détails · Baies   ·   Maison.001"
+],
+"roy s10g z5": [
+3.13,
+"Baies   ·   Maison.001"
+],
+"roy s10g z8": [
+3.17,
+"Vitrage et détails · Baies   ·   Maison.001"
+],
+"roy s10d z2": [
+1.36,
+"Moellons • Pavés et marches • réseau public"
+],
+"roy s10d z5": [
+2.05,
+"Murets, terrasses et garde-corps"
+],
+"roy s10d z8": null,
+"roy s12g z2": [
+3.15,
+"Vitrage et détails · Baies   ·   Maison.001"
+],
+"roy s12g z5": [
+3.04,
+"Baies   ·   Maison.001"
+],
+"roy s12g z8": [
+3.04,
+"Baies   ·   Maison.001"
+],
+"roy s12d z2": [
+1.65,
+"Pavés et marches • réseau public"
+],
+"roy s12d z5": [
+4.54,
+"Pavés et marches • réseau public"
+],
+"roy s12d z8": null,
+"roy s14g z2": [
+3.19,
+"Vitrage et détails · Baies   ·   Maison.001"
+],
+"roy s14g z5": [
+3.26,
+"006   Maison"
+],
+"roy s14g z8": [
+3.26,
+"006   Maison"
+],
+"roy s14d z2": [
+1.63,
+"Pavés et marches • réseau public"
+],
+"roy s14d z5": [
+2.09,
+"Moellons • Murets, terrasses et garde-corps"
+],
+"roy s14d z8": [
+4.79,
+"Tours, échauguettes et clochetons"
+]
+}
+}

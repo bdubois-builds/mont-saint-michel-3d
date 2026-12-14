@@ -1,0 +1,518 @@
+{
+ "axe": "axe_grande_rue.json",
+ "graine": 2024,
+ "facades": [
+  {
+   "nom": "042 • rive ouest, face à la placette",
+   "s": 54,
+   "cote": "g",
+   "bois": "#9a8c74",
+   "torchis": "#e9e6dc",
+   "limite": [
+    4.5,
+    4.5
+   ],
+   "ressaut": 0.09,
+   "etages": 3,
+   "h_etage": 2.7,
+   "haut": "ardoise",
+   "lucarnes": 3,
+   "toit": 0.45,
+   "trame": 1.0,
+   "croix": 0,
+   "echarpes": "aucune",
+   "vitrage": 0.6,
+   "appuis": true,
+   "vitre": "sombre",
+   "revue": "t094 : trois rangs de fenêtres sous le toit (le relevé en compte deux), grille régulière de bois beige clair sans croix ; la première vague en posait quatre"
+  },
+  {
+   "nom": "039 • rive est, maison rouge",
+   "s": 61,
+   "cote": "d",
+   "bois": "#6e2a2a",
+   "torchis": "#e6dcc6",
+   "limite": [
+    3.0,
+    1.6
+   ],
+   "ressaut": 0.1,
+   "etages": 2,
+   "h_etage": 2.75,
+   "haut": "ardoise",
+   "toit": 0.4,
+   "croix": 0,
+   "appuis": true,
+   "vitre": "sombre",
+   "revue": "t096 : deux étages de bois rouge à potelets droits, sans croix ; trois dans la première vague"
+  },
+  {
+   "nom": "039 • rive est, maison gris-vert",
+   "s": 65.5,
+   "cote": "d",
+   "bois": "#7f938a",
+   "torchis": "#ebe8df",
+   "limite": [
+    1.6,
+    3.0
+   ],
+   "ressaut": 0.1,
+   "etages": 2,
+   "h_etage": 2.75,
+   "haut": "ardoise",
+   "lucarnes": 2,
+   "toit": 0.4,
+   "potelets": 3,
+   "croix": 0,
+   "echarpes": "aucune",
+   "vitre": "sombre",
+   "revue": "t097 : colombage serré gris-vert, deux étages ; trois dans la première vague"
+  },
+  {
+   "nom": "009 • au coude de la rue",
+   "s": 55,
+   "cote": "d",
+   "bois": "#3f7a72",
+   "torchis": "#eee2bc",
+   "limite": [
+    3.0,
+    3.0
+   ],
+   "ressaut": 0.1,
+   "etages": 1,
+   "h_etage": 2.6,
+   "haut": "mur",
+   "toit": 0.5,
+   "potelets": 2,
+   "croix": 0,
+   "echarpes": "aucune",
+   "vitrage": 0.4,
+   "appuis": true,
+   "vitre": "sombre",
+   "revue": "t093 à t095 : un étage de bois vert sous le toit, potelets droits et serrés ; la première vague montait deux étages jusqu'à la pointe du pignon et dépassait des rampants"
+  },
+  {
+   "nom": "077 • adossée au rempart",
+   "s": 47,
+   "cote": "d",
+   "bois": "#4a504c",
+   "torchis": "#e3d6a2",
+   "limite": [
+    3.5,
+    3.5
+   ],
+   "rdc": 2.9,
+   "ressaut": 0.1,
+   "etages": 1,
+   "h_etage": 2.6,
+   "haut": "ardoise",
+   "nu_haut": 0.4,
+   "toit": 0.35,
+   "trame": 1.6,
+   "potelets": 0,
+   "croix": 0,
+   "echarpes": "aucune",
+   "vitrage": 1.0,
+   "vitre": "sombre",
+   "revue": "t092 : un seul étage à grands panneaux crème sous le toit ; deux étages à croix dans la première vague"
+  },
+  {
+   "nom": "009 • façade sur le coude",
+   "o": [
+    87.6,
+    -95.8
+   ],
+   "d": [
+    0.92,
+    -0.39
+   ],
+   "s_ref": 50,
+   "bois": "#3f7a72",
+   "torchis": "#eee2bc",
+   "limite": [
+    4.5,
+    4.5
+   ],
+   "etages": 1,
+   "h_etage": 2.6,
+   "haut": "ardoise",
+   "toit": 0.5,
+   "potelets": 2,
+   "croix": 0,
+   "echarpes": "aucune",
+   "vitrage": 0.35,
+   "appuis": true,
+   "vitre": "sombre",
+   "revue": "t093, t094 : la grande façade verte des Lutins regarde le bas de la rue ; la première vague n'avait habillé que le petit côté (3,6 m) et laissait ce mur en pierre à volets verts"
+  }
+ ],
+ "objets": [
+  {
+   "glb": "enseigne-coquille",
+   "s": 52,
+   "cote": "g",
+   "h": 3.6
+  },
+  {
+   "glb": "enseigne-clef",
+   "s": 70,
+   "cote": "d",
+   "h": 3.5
+  },
+  {
+   "glb": "enseigne-ble",
+   "s": 88,
+   "cote": "g",
+   "h": 3.5
+  },
+  {
+   "glb": "enseigne-voilier",
+   "s": 60,
+   "cote": "d",
+   "h": 3.7
+  },
+  {
+   "glb": "enseigne-ancre",
+   "s": 78,
+   "cote": "g",
+   "h": 3.5
+  },
+  {
+   "glb": "enseigne-voilier",
+   "s": 96,
+   "cote": "d",
+   "h": 3.4
+  },
+  {
+   "glb": "lanterne",
+   "s": 48,
+   "cote": "g",
+   "h": 3.4
+  },
+  {
+   "glb": "lanterne",
+   "s": 64,
+   "cote": "g",
+   "h": 3.3
+  },
+  {
+   "glb": "lanterne",
+   "s": 74,
+   "cote": "d",
+   "h": 3.3
+  },
+  {
+   "glb": "lanterne",
+   "s": 84,
+   "cote": "d",
+   "h": 3.3
+  },
+  {
+   "glb": "lanterne",
+   "s": 94,
+   "cote": "g",
+   "h": 3.3
+  },
+  {
+   "glb": "porte-menu",
+   "s": 56,
+   "cote": "g",
+   "h": 1.5
+  },
+  {
+   "glb": "porte-menu",
+   "s": 67,
+   "cote": "d",
+   "h": 1.5
+  },
+  {
+   "glb": "porte-menu",
+   "s": 86,
+   "cote": "g",
+   "h": 1.5
+  },
+  {
+   "glb": "pot-fleurs",
+   "s": 57,
+   "cote": "d",
+   "sol": true,
+   "ecart": 0.3
+  },
+  {
+   "glb": "pot-fleurs",
+   "s": 58.2,
+   "cote": "d",
+   "sol": true,
+   "ecart": 0.3
+  },
+  {
+   "glb": "pot-fleurs",
+   "s": 69,
+   "cote": "g",
+   "sol": true,
+   "ecart": 0.3
+  },
+  {
+   "glb": "pot-fleurs",
+   "s": 80,
+   "cote": "d",
+   "sol": true,
+   "ecart": 0.3
+  },
+  {
+   "glb": "presentoir-cartes",
+   "s": 53,
+   "cote": "g",
+   "sol": true,
+   "ecart": 0.42
+  },
+  {
+   "glb": "presentoir-cartes",
+   "s": 76,
+   "cote": "d",
+   "sol": true,
+   "ecart": 0.42
+  },
+  {
+   "glb": "tonneau",
+   "s": 63,
+   "cote": "g",
+   "sol": true,
+   "ecart": 0.48
+  },
+  {
+   "glb": "cageots-cidre",
+   "s": 75,
+   "cote": "g",
+   "sol": true,
+   "ecart": 0.08,
+   "angle": 0
+  },
+  {
+   "glb": "chevalet-ardoise",
+   "s": 70.5,
+   "cote": "d",
+   "sol": true,
+   "ecart": 0.45
+  },
+  {
+   "glb": "banc-bois",
+   "s": 47.5,
+   "cote": "g",
+   "sol": true,
+   "ecart": 0.08,
+   "angle": 0
+  },
+  {
+   "glb": "table-bistrot",
+   "s": 51.5,
+   "cote": "g",
+   "sol": true,
+   "ecart": 0.1,
+   "angle": 0
+  },
+  {
+   "glb": "lanterne-chaine",
+   "s": 90,
+   "cote": "d",
+   "h": 3.7
+  }
+ ],
+ "fanions": [
+  {
+   "s": 50,
+   "h": 5.3,
+   "fleche": 0.6
+  },
+  {
+   "s": 56,
+   "h": 5.0
+  },
+  {
+   "s": 62,
+   "h": 4.9
+  },
+  {
+   "s": 68,
+   "h": 5.1
+  },
+  {
+   "s": 74,
+   "h": 4.8
+  },
+  {
+   "s": 80,
+   "h": 5.0
+  },
+  {
+   "s": 86,
+   "h": 4.8
+  },
+  {
+   "s": 92,
+   "h": 4.9
+  },
+  {
+   "s": 98,
+   "h": 4.8
+  }
+ ],
+ "kit": {
+  "enseigne-coquille": {
+   "mesure": "y",
+   "taille": 1.15,
+   "ancre": [
+    0.5,
+    1.0,
+    0.72
+   ],
+   "tache": "tâche 01a25814-ec50-700a-ae03-5cb1c4bedaf1"
+  },
+  "enseigne-voilier": {
+   "mesure": "y",
+   "taille": 1.05,
+   "ancre": [
+    0.5,
+    1.0,
+    0.72
+   ],
+   "tache": "tâche 01a25814-ef4b-7a3c-88f3-dc60896723b0"
+  },
+  "lanterne": {
+   "mesure": "z",
+   "taille": 0.95,
+   "ancre": [
+    0.5,
+    1.0,
+    0.22
+   ],
+   "tache": "tâche 01a25814-f24b-79dc-b656-f61ea0a28d9b"
+  },
+  "porte-menu": {
+   "tourner": -90,
+   "mesure": "x",
+   "taille": 0.8,
+   "ancre": [
+    0.5,
+    1.0,
+    0.5
+   ],
+   "tache": "tâche 01a25814-f549-7952-b925-b88d2ea96cb8"
+  },
+  "pot-fleurs": {
+   "mesure": "z",
+   "taille": 0.55,
+   "ancre": [
+    0.5,
+    0.5,
+    0.0
+   ],
+   "tache": "tâche 01a25815-1ece-7961-9180-2a019b9b241c"
+  },
+  "presentoir-cartes": {
+   "mesure": "z",
+   "taille": 1.75,
+   "ancre": [
+    0.5,
+    0.5,
+    0.0
+   ],
+   "tache": "tâche 01a25815-21bf-7557-b75c-7ebf388dd1dc"
+  },
+  "enseigne-clef": {
+   "tourner": 180,
+   "mesure": "z",
+   "taille": 1.15,
+   "ancre": [
+    0.5,
+    1.0,
+    0.75
+   ],
+   "tache": "tâche 01a25840-80a6-7554-88fe-af7fb2b6108e"
+  },
+  "enseigne-ancre": {
+   "mesure": "y",
+   "taille": 0.95,
+   "ancre": [
+    0.5,
+    1.0,
+    0.63
+   ],
+   "tache": "tâche 01a25840-8382-73b7-9973-c6d9a1d064cd"
+  },
+  "enseigne-ble": {
+   "mesure": "y",
+   "taille": 0.95,
+   "ancre": [
+    0.5,
+    1.0,
+    0.72
+   ],
+   "tache": "tâche 01a25840-865b-79fd-8ec8-d32278231745"
+  },
+  "tonneau": {
+   "mesure": "z",
+   "taille": 0.9,
+   "ancre": [
+    0.5,
+    0.5,
+    0.0
+   ],
+   "tache": "tâche 01a25815-2838-76d0-9aec-5efab127428f"
+  },
+  "cageots-cidre": {
+   "tourner": 90,
+   "mesure": "z",
+   "taille": 0.8,
+   "ancre": [
+    0.5,
+    1.0,
+    0.0
+   ],
+   "tache": "tâche 01a25841-b5d8-74d7-b66f-4c42104393e0"
+  },
+  "chevalet-ardoise": {
+   "tourner": 90,
+   "mesure": "z",
+   "taille": 1.0,
+   "ancre": [
+    0.5,
+    0.5,
+    0.0
+   ],
+   "tache": "tâche 01a25841-b892-76d3-9011-d79929a06b43"
+  },
+  "banc-bois": {
+   "tourner": -90,
+   "mesure": "x",
+   "taille": 1.6,
+   "ancre": [
+    0.5,
+    1.0,
+    0.0
+   ],
+   "tache": "tâche 01a25841-b2e8-7c13-b3aa-38bdc35d3a66"
+  },
+  "table-bistrot": {
+   "tourner": 90,
+   "mesure": "z",
+   "taille": 0.88,
+   "ancre": [
+    0.5,
+    1.0,
+    0.0
+   ],
+   "tache": "tâche 01a25841-bb47-7030-8e03-c12343d89963"
+  },
+  "lanterne-chaine": {
+   "mesure": "z",
+   "taille": 1.0,
+   "ancre": [
+    0.5,
+    1.0,
+    0.72
+   ],
+   "tache": "tâche 01a25841-161b-7eb4-98b1-9726004e9e6f"
+  }
+ }
+}

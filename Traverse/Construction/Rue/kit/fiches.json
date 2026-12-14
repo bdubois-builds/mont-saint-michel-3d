@@ -1,0 +1,202 @@
+{
+ "enseigne-poisson": {
+  "mesure": "y",
+  "taille": 1.0,
+  "ancre": [
+   0.5,
+   1.0,
+   0.72
+  ],
+  "usage": "mur",
+  "h": 3.5,
+  "tache": "tâche 01a25840-7dbd-7483-bff4-c1929b5b5d0b"
+ },
+ "enseigne-clef": {
+  "tourner": 180,
+  "mesure": "z",
+  "taille": 1.15,
+  "ancre": [
+   0.5,
+   1.0,
+   0.75
+  ],
+  "usage": "mur",
+  "h": 3.6,
+  "tache": "tâche 01a25840-80a6-7554-88fe-af7fb2b6108e"
+ },
+ "enseigne-ancre": {
+  "mesure": "y",
+  "taille": 0.95,
+  "ancre": [
+   0.5,
+   1.0,
+   0.63
+  ],
+  "usage": "mur",
+  "h": 3.5,
+  "tache": "tâche 01a25840-8382-73b7-9973-c6d9a1d064cd"
+ },
+ "enseigne-ble": {
+  "mesure": "y",
+  "taille": 0.95,
+  "ancre": [
+   0.5,
+   1.0,
+   0.72
+  ],
+  "usage": "mur",
+  "h": 3.5,
+  "tache": "tâche 01a25840-865b-79fd-8ec8-d32278231745"
+ },
+ "lanterne-chaine": {
+  "mesure": "z",
+  "taille": 1.0,
+  "ancre": [
+   0.5,
+   1.0,
+   0.72
+  ],
+  "usage": "mur",
+  "h": 3.7,
+  "tache": "tâche 01a25841-161b-7eb4-98b1-9726004e9e6f"
+ },
+ "jardiniere": {
+  "tourner": 90,
+  "mesure": "x",
+  "taille": 0.9,
+  "ancre": [
+   0.5,
+   1.0,
+   0.0
+  ],
+  "usage": "mur",
+  "h": 4.3,
+  "tache": "tâche 01a25841-18d3-7c48-9763-c20f4e265f3b"
+ },
+ "suspension-fleurie": {
+  "mesure": "z",
+  "taille": 0.75,
+  "ancre": [
+   0.5,
+   0.5,
+   1.0
+  ],
+  "usage": "mur",
+  "h": 3.2,
+  "ecart": 0.45,
+  "tache": "tâche 01a25841-1b97-777d-876e-6711e32ac3e3"
+ },
+ "banc-granit": {
+  "mesure": "x",
+  "taille": 1.6,
+  "ancre": [
+   0.5,
+   1.0,
+   0.0
+  ],
+  "usage": "sol",
+  "ecart": 0.08,
+  "tache": "tâche 01a25841-1e5a-7ebb-9cbe-dba1a2bf70ca"
+ },
+ "banc-bois": {
+  "tourner": -90,
+  "mesure": "x",
+  "taille": 1.6,
+  "ancre": [
+   0.5,
+   1.0,
+   0.0
+  ],
+  "usage": "sol",
+  "ecart": 0.08,
+  "tache": "tâche 01a25841-b2e8-7c13-b3aa-38bdc35d3a66"
+ },
+ "tonneau": {
+  "mesure": "z",
+  "taille": 0.9,
+  "ancre": [
+   0.5,
+   0.5,
+   0.0
+  ],
+  "usage": "sol",
+  "ecart": 0.48,
+  "tache": "tâche 01a25815-2838-76d0-9aec-5efab127428f"
+ },
+ "cageots-cidre": {
+  "tourner": 90,
+  "mesure": "z",
+  "taille": 0.8,
+  "ancre": [
+   0.5,
+   1.0,
+   0.0
+  ],
+  "usage": "sol",
+  "ecart": 0.08,
+  "tache": "tâche 01a25841-b5d8-74d7-b66f-4c42104393e0"
+ },
+ "chevalet-ardoise": {
+  "tourner": 90,
+  "mesure": "z",
+  "taille": 1.0,
+  "ancre": [
+   0.5,
+   0.5,
+   0.0
+  ],
+  "usage": "sol",
+  "ecart": 0.45,
+  "tache": "tâche 01a25841-b892-76d3-9011-d79929a06b43"
+ },
+ "table-bistrot": {
+  "tourner": 90,
+  "mesure": "z",
+  "taille": 0.88,
+  "ancre": [
+   0.5,
+   1.0,
+   0.0
+  ],
+  "usage": "sol",
+  "ecart": 0.1,
+  "tache": "tâche 01a25841-bb47-7030-8e03-c12343d89963"
+ },
+ "goeland": {
+  "tourner": 90,
+  "mesure": "x",
+  "taille": 0.55,
+  "ancre": [
+   0.5,
+   0.5,
+   0.0
+  ],
+  "usage": "sol",
+  "ecart": 0.3,
+  "tache": "tâche 01a25815-2b2b-7977-8ea5-1e172f66777e"
+ },
+ "bombarde": {
+  "mesure": "x",
+  "taille": 3.0,
+  "ancre": [
+   0.5,
+   1.0,
+   0.0
+  ],
+  "usage": "sol",
+  "ecart": 0.1,
+  "tache": "tâche 01a25847-756f-72f4-9d62-6766426d5992"
+ },
+ "valeriane": {
+  "mesure": "z",
+  "taille": 0.7,
+  "ancre": [
+   0.5,
+   0.9,
+   0.0
+  ],
+  "usage": "mur",
+  "h": 1.2,
+  "tache": "tâche 01a25847-78c1-7329-a811-d9cbb966c163"
+ }
+}

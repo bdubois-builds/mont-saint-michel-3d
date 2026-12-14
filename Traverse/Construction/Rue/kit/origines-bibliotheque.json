@@ -1,0 +1,224 @@
+{
+ "enseigne-poisson.glb": {
+  "invite": "A medieval-style hanging shop sign: a black wrought-iron wall bracket arm with a straight top bar and a curled scroll underneath, from which hangs by two short chains a fish-shaped painted wooden signboard, deep blue background with a gilded fish emblem carved in relief, no text, no letters, weathered paint, old Norman village street sign, single isolated object",
+  "tache": "01a25840-7dbd-7483-bff4-c1929b5b5d0b",
+  "modele": "01a25841-6192-7c05-aee1-424527709eb7",
+  "generateur": "Tripo 3D Studio, text_to_model, family hd, v3.5-20261108, texture standard, PBR",
+  "date": "2026-12-09 (UTC)",
+  "reprise": false,
+  "triangles": 19456,
+  "octets": 1731264,
+  "sha256": "4869afd0314f111135bd1f9abcbb808b278d6853939ecd9b4c322165977a7aa0",
+  "conversion": "kit/convertir.mjs (meshopt décodé, textures 1024 px)"
+ },
+ "enseigne-clef.glb": {
+  "invite": "A medieval-style hanging locksmith sign: a black wrought-iron wall bracket arm with a triangular brace and small spirals, from which hangs a large gilded wrought-iron key shape, ornate bow and bit, no text, no letters, weathered gold paint, old Norman village street sign, single isolated object",
+  "tache": "01a25840-80a6-7554-88fe-af7fb2b6108e",
+  "modele": "01a25841-9af0-76c8-a9b6-198ae6b94bb2",
+  "generateur": "Tripo 3D Studio, text_to_model, family hd, v3.5-20261108, texture standard, PBR",
+  "date": "2026-12-09 (UTC)",
+  "reprise": false,
+  "triangles": 19590,
+  "octets": 1526280,
+  "sha256": "354313094a5fdee4b2bbcfe0f3058d9ebfcedc8eab68ff31e324f771c8d60abc",
+  "conversion": "kit/convertir.mjs (meshopt décodé, textures 1024 px)"
+ },
+ "enseigne-ancre.glb": {
+  "invite": "A medieval-style hanging shop sign: a black wrought-iron wall bracket arm with a long horizontal bar and a big curled scroll brace, from which hangs a round painted wooden signboard, ochre yellow background with a dark blue ship anchor emblem carved in relief, no text, no letters, weathered paint, old Norman harbour village street sign, single isolated object",
+  "tache": "01a25840-8382-73b7-9973-c6d9a1d064cd",
+  "modele": "01a25841-810d-77fd-9bf0-c56290a8a44e",
+  "generateur": "Tripo 3D Studio, text_to_model, family hd, v3.5-20261108, texture standard, PBR",
+  "date": "2026-12-09 (UTC)",
+  "reprise": false,
+  "triangles": 19560,
+  "octets": 1524420,
+  "sha256": "b7666fe461500875dff19317a31b6b80f87bb23123b0547e86df7083aa54d17f",
+  "conversion": "kit/convertir.mjs (meshopt décodé, textures 1024 px)"
+ },
+ "enseigne-ble.glb": {
+  "invite": "A medieval-style hanging bakery sign: a black wrought-iron wall bracket arm decorated with iron leaves, from which hangs a square painted wooden signboard with a pointed gable top, dark green background with a golden wheat sheaf emblem carved in relief, no text, no letters, weathered paint, old Norman village street sign, single isolated object",
+  "tache": "01a25840-865b-79fd-8ec8-d32278231745",
+  "modele": "01a25841-a4d3-7af0-8cbe-06c1b2e8c6e3",
+  "generateur": "Tripo 3D Studio, text_to_model, family hd, v3.5-20261108, texture standard, PBR",
+  "date": "2026-12-09 (UTC)",
+  "reprise": false,
+  "triangles": 19574,
+  "octets": 1542052,
+  "sha256": "051783b45352741698ff5a77e54f278f57face2d8117721bdd4617678d1de39b",
+  "conversion": "kit/convertir.mjs (meshopt décodé, textures 1024 px)"
+ },
+ "lanterne-chaine.glb": {
+  "invite": "An old hexagonal hanging street lantern with a black iron frame, amber glass panes and a domed cap, suspended from a short iron chain under a horizontal black wrought-iron wall bracket arm with a curled scroll brace, old Norman town, single isolated object",
+  "tache": "01a25841-161b-7eb4-98b1-9726004e9e6f",
+  "modele": "01a25842-3067-7622-9b49-8b34794a6622",
+  "generateur": "Tripo 3D Studio, text_to_model, family hd, v3.5-20261108, texture standard, PBR",
+  "date": "2026-12-09 (UTC)",
+  "reprise": false,
+  "triangles": 18394,
+  "octets": 1485768,
+  "sha256": "e257817d87b6b1e1df343ad806f2ed9e079115fed424ea57120134a6c4d004c0",
+  "conversion": "kit/convertir.mjs (meshopt décodé, textures 1024 px)"
+ },
+ "jardiniere.glb": {
+  "invite": "A long rectangular weathered wooden window box planter, flat back, overflowing with red geranium flowers and green leaves trailing over the front edge, French village window, single isolated object",
+  "tache": "01a25841-18d3-7c48-9763-c20f4e265f3b",
+  "modele": "01a25842-6a9d-7cd0-9ed4-6d1c1f7813df",
+  "generateur": "Tripo 3D Studio, text_to_model, family hd, v3.5-20261108, texture standard, PBR",
+  "date": "2026-12-09 (UTC)",
+  "reprise": false,
+  "triangles": 19592,
+  "octets": 1519840,
+  "sha256": "9bebc95dafda2596f2787242ed86a2ba92f8f6c4661a5d4cbdb2fb19598ac506",
+  "conversion": "kit/convertir.mjs (meshopt décodé, textures 1024 px)"
+ },
+ "suspension-fleurie.glb": {
+  "invite": "A round hanging flower basket with trailing red and pink petunias and green ivy, hanging from three thin black chains joined at a hook, single isolated object",
+  "tache": "01a25841-1b97-777d-876e-6711e32ac3e3",
+  "modele": "01a25842-5bc8-78d4-acfe-f4d4cd9b115a",
+  "generateur": "Tripo 3D Studio, text_to_model, family hd, v3.5-20261108, texture standard, PBR",
+  "date": "2026-12-09 (UTC)",
+  "reprise": false,
+  "triangles": 19778,
+  "octets": 1515468,
+  "sha256": "79bda9bd1c53cc43874116f5aa9066ffe5d66645883d5a27dc960cafc9f05be7",
+  "conversion": "kit/convertir.mjs (meshopt décodé, textures 1024 px)"
+ },
+ "banc-granit.glb": {
+  "invite": "A simple rustic grey granite bench: one thick rough-hewn granite slab resting on two granite block supports, weathered stone with lichen spots, medieval village, single isolated object",
+  "tache": "01a25841-1e5a-7ebb-9cbe-dba1a2bf70ca",
+  "modele": "01a25842-3cb7-7630-bbcf-98ac59657e61",
+  "generateur": "Tripo 3D Studio, text_to_model, family hd, v3.5-20261108, texture standard, PBR",
+  "date": "2026-12-09 (UTC)",
+  "reprise": false,
+  "triangles": 14264,
+  "octets": 1628772,
+  "sha256": "885423c21ec19278dab592649df24903e8108de4f2964c21454dd4a8c852bc7b",
+  "conversion": "kit/convertir.mjs (meshopt décodé, textures 1024 px)"
+ },
+ "banc-bois.glb": {
+  "invite": "A traditional weathered wooden park bench with a slatted backrest and slatted seat on simple dark cast-iron legs, faded oak wood, French village square, single isolated object",
+  "tache": "01a25841-b2e8-7c13-b3aa-38bdc35d3a66",
+  "modele": "01a25842-e6d3-7bfd-a1fd-383eb5d238c1",
+  "generateur": "Tripo 3D Studio, text_to_model, family hd, v3.5-20261108, texture standard, PBR",
+  "date": "2026-12-09 (UTC)",
+  "reprise": false,
+  "triangles": 13208,
+  "octets": 1630352,
+  "sha256": "3ee9408c25e1fb4b4d94a7a38b7b4852f4a08ddcec58a84f996a7f645bdc899a",
+  "conversion": "kit/convertir.mjs (meshopt décodé, textures 1024 px)"
+ },
+ "tonneau.glb": {
+  "invite": "An old oak cider barrel standing upright with rusty iron hoops, weathered wood, single isolated object",
+  "tache": "01a25815-2838-76d0-9aec-5efab127428f",
+  "modele": "01a25816-d6eb-7c0f-bb02-882be789b268",
+  "generateur": "Tripo 3D Studio, text_to_model, family hd, v3.5-20261108, texture standard, PBR",
+  "date": "2026-12-08",
+  "reprise": false,
+  "triangles": 11616,
+  "octets": 1518908,
+  "sha256": "ce7812fd4ac618d567199531c225e1234c6a1eddbcfc1cb7a58ec02a9ccc3e99",
+  "conversion": "kit/convertir.mjs (meshopt décodé, textures 1024 px)"
+ },
+ "cageots-cidre.glb": {
+  "invite": "A compact stack of three rustic wooden slatted crates filled with red and green apples, with a few dark green glass cider bottles with plain unlabeled caps standing in the top crate, no labels, no text, Normandy farm shop display, single isolated object",
+  "tache": "01a25841-b5d8-74d7-b66f-4c42104393e0",
+  "modele": "01a25843-5077-70d8-8fa9-7de0a22907f3",
+  "generateur": "Tripo 3D Studio, text_to_model, family hd, v3.5-20261108, texture standard, PBR",
+  "date": "2026-12-09 (UTC)",
+  "reprise": false,
+  "triangles": 18572,
+  "octets": 1304772,
+  "sha256": "5ca17da101d023aa760d7edd2a40b184792d07e802741cd3ec3da27a5b767e72",
+  "conversion": "kit/convertir.mjs (meshopt décodé, textures 1024 px)"
+ },
+ "chevalet-ardoise.glb": {
+  "invite": "A wooden A-frame sidewalk chalkboard easel sign standing open on the ground, dark slate boards with faint smudged chalk scribbles that are not readable, no letters, no text, cafe pavement sign, single isolated object",
+  "tache": "01a25841-b892-76d3-9011-d79929a06b43",
+  "modele": "01a25843-252a-7df1-ab6e-31ebe4345689",
+  "generateur": "Tripo 3D Studio, text_to_model, family hd, v3.5-20261108, texture standard, PBR",
+  "date": "2026-12-09 (UTC)",
+  "reprise": false,
+  "triangles": 10442,
+  "octets": 1001844,
+  "sha256": "474c8d0469beda0d53bb7860a105d632dd5c8992842f583657f58c4e1ac20830",
+  "conversion": "kit/convertir.mjs (meshopt décodé, textures 1024 px)"
+ },
+ "table-bistrot.glb": {
+  "invite": "A small French bistro terrace set: one round marble-top cafe table on a black cast-iron pedestal base with two woven rattan bistro chairs facing each other, single isolated group of furniture, no people",
+  "tache": "01a25841-bb47-7030-8e03-c12343d89963",
+  "modele": "01a25842-d1d9-792f-b11f-f6ebceadff07",
+  "generateur": "Tripo 3D Studio, text_to_model, family hd, v3.5-20261108, texture standard, PBR",
+  "date": "2026-12-09 (UTC)",
+  "reprise": false,
+  "triangles": 24912,
+  "octets": 1954820,
+  "sha256": "32f41f06b5ffd335086557069bc72ceb696376c65cd822ab1c2d3b00fe83f89d",
+  "conversion": "kit/convertir.mjs (meshopt décodé, textures 1024 px)"
+ },
+ "goeland.glb": {
+  "invite": "A realistic European herring gull standing still, white body, grey wings with black tips, yellow beak with a red spot, pink legs, single isolated bird",
+  "tache": "01a25815-2b2b-7977-8ea5-1e172f66777e",
+  "modele": "01a25816-3f09-71e3-8823-144d77b38938",
+  "generateur": "Tripo 3D Studio, text_to_model, family hd, v3.5-20261108, texture standard, PBR",
+  "date": "2026-12-08",
+  "reprise": false,
+  "triangles": 14332,
+  "octets": 1210712,
+  "sha256": "5b820efdbb37ee2436fdf0e7c11e791a941dab285bbfab1d9764a319371bdbc9",
+  "conversion": "kit/convertir.mjs (meshopt décodé, textures 1024 px)"
+ },
+ "bombarde.glb": {
+  "invite": "Early 15th-century medieval wrought-iron bombard, like the Michelettes: a very wide, short and heavy cylindrical gun tube with a large open muzzle, built from longitudinal rusty iron bars bound by many thick raised iron rings closely spaced along its whole length, a narrower powder chamber at the rear, the tube lying horizontally directly on a low massive rectangular oak timber bed made of two squared beams, no wheels, no carriage, three round grey granite stone balls on the ground at the muzzle end, single isolated object",
+  "invite_negative": "wheels, wheeled carriage, smooth cast bronze barrel, naval cannon, modern cannon",
+  "tache": "01a25847-756f-72f4-9d62-6766426d5992",
+  "modele": "01a25848-9e5f-73cc-97d7-9510b22814fe",
+  "generateur": "Tripo 3D Studio, text_to_model, family hd, v3.5-20261108, texture standard, PBR",
+  "date": "2026-12-09 (UTC)",
+  "reprise": true,
+  "triangles": 19552,
+  "octets": 1569640,
+  "sha256": "2c20be9c1505b648d7de23400a210fe2de899570a5550a55bf71c71a2478d38b",
+  "conversion": "kit/convertir.mjs (meshopt décodé, textures 1024 px)"
+ },
+ "valeriane.glb": {
+  "invite": "A wild tuft of red valerian (Centranthus ruber), the plant that grows on old stone walls: several upright fleshy stems with opposite lance-shaped grey-green leaves, topped by dense dome-shaped clusters of tiny deep crimson-red flowers, loose natural bushy shape, roots hidden, bare plant only, single isolated plant",
+  "invite_negative": "pot, planter, soil base, ground slab, pedestal, box, star-shaped big petals, blue leaves",
+  "tache": "01a25847-78c1-7329-a811-d9cbb966c163",
+  "modele": "01a25848-c592-7c69-b6e1-38ea2bc9bbda",
+  "generateur": "Tripo 3D Studio, text_to_model, family hd, v3.5-20261108, texture standard, PBR",
+  "date": "2026-12-09 (UTC)",
+  "reprise": true,
+  "triangles": 14830,
+  "octets": 1335728,
+  "sha256": "a50d9a651f804c81bab839fb59b7296a372cac5fa60f54c3bbba13b57039c9d5",
+  "conversion": "kit/convertir.mjs (meshopt décodé, textures 1024 px)"
+ },
+ "_ecartes": {
+  "bombarde-v1": {
+   "tache": "01a25842-7a44-71be-9454-55f8b4221b6d",
+   "raison": "canon de fonte lisse sur affût à roues, pas une bombarde cerclée"
+  },
+  "valeriane-v1": {
+   "tache": "01a25842-7d42-7398-9376-8e030e11dfc3",
+   "raison": "socle de terre parasite, feuillage bleu et fleurs étoilées peu ressemblantes"
+  },
+  "fougeres-lierre": {
+   "tache": "01a25842-7ff4-7dc6-9a30-76c0f7671373",
+   "modele": "01a25843-d866-742b-955b-36eb48882624",
+   "invite": "A low clump of wild green ferns mixed with dark green ivy trailing on the ground, foot-of-a-stone-wall vegetation, flat back side, no pot, no soil base, single isolated plant clump",
+   "raison": "objet correct (touffe basse) mais 17e de la liste : écarté pour tenir le plafond de 16 objets ; GLB converti conservé dans zones/kit/ecartes/",
+   "fiche_proposee": {
+    "tourner": 90,
+    "mesure": "x",
+    "taille": 0.9,
+    "ancre": [
+     0.5,
+     1.0,
+     0.0
+    ],
+    "usage": "sol",
+    "ecart": 0.0
+   }
+  }
+ }
+}

@@ -1,0 +1,883 @@
+{
+ "collection": "Maisons ouvertes • vie des intérieurs",
+ "axe": "../../axe_grande_rue.json",
+ "graine": 1976,
+ "note": "Propositions scénographiques : tout l'intérieur est interprété. Compléments posés par rayons sur les plateaux et sols de la maquette ; mobilier d'origine ni déplacé ni masqué.",
+ "modules": [
+  "interieurs_existants.py"
+ ],
+ "kit_interieurs": {
+  "assiette": {
+   "aplatir": true,
+   "mesure": "x",
+   "taille": 0.26,
+   "tache": "tâche 01a2587f-6131-7a50-b765-59f9ac350243"
+  },
+  "bolee": {
+   "mesure": "x",
+   "taille": 0.12,
+   "tache": "tâche 01a2587f-63fe-7302-af9c-b50f96279e32"
+  },
+  "pichet": {
+   "mesure": "z",
+   "taille": 0.24,
+   "tache": "tâche 01a2587f-66ba-790c-9074-79bfb638cb55"
+  },
+  "miche": {
+   "mesure": "x",
+   "taille": 0.26,
+   "tache": "tâche 01a2587f-69b4-7a68-adf0-b140a28d1ec2"
+  },
+  "marmite": {
+   "mesure": "x",
+   "taille": 0.38,
+   "tache": "tâche 01a2587f-6cf2-7343-8e0e-32877d01f77b"
+  },
+  "bouquet": {
+   "mesure": "z",
+   "taille": 0.42,
+   "tache": "tâche 01a25880-e633-767e-9956-5b63ba0f33f2"
+  },
+  "chat": {
+   "mesure": "y",
+   "taille": 0.48,
+   "tache": "tâche 01a25880-ebcf-768e-80d6-1965ebeb3736"
+  },
+  "panier-buches": {
+   "mesure": "x",
+   "taille": 0.55,
+   "tache": "tâche 01a25880-ee93-7b2e-8627-a779bdc81d53"
+  },
+  "tour-potier": {
+   "mesure": "x",
+   "taille": 0.95,
+   "tache": "tâche 01a25880-f186-7cd0-89b0-5c3aff4fa2cc"
+  },
+  "poteries": {
+   "mesure": "x",
+   "taille": 0.42,
+   "tache": "tâche 01a25882-100c-7539-8f55-286f3a6bf51b"
+  },
+  "panier-paille": {
+   "mesure": "y",
+   "taille": 0.55,
+   "tache": "tâche 01a25882-12ce-7c86-bc96-b3d6ec04934d"
+  },
+  "balance": {
+   "mesure": "y",
+   "taille": 0.42,
+   "tache": "tâche 01a25882-159f-7b98-a4f0-e20bbaa20e0e"
+  },
+  "livres": {
+   "mesure": "z",
+   "taille": 0.2,
+   "tache": "tâche 01a25882-18b3-758c-915a-e4d8b1b72065"
+  },
+  "corbeille-ouvrage": {
+   "mesure": "z",
+   "taille": 0.34,
+   "tache": "tâche 01a25882-1b7f-7b89-8660-7b4fd6a12a96"
+  },
+  "sabots": {
+   "mesure": "z",
+   "taille": 0.13,
+   "incliner": [
+    0,
+    -90
+   ],
+   "tache": "tâche 01a25883-5860-76b3-a4bf-a19b90d437ad",
+   "note": "Taille ramenée de 0,30 à 0,13 m après le contrôle d'intégration : la paire mesurait 0,70 m de long."
+  },
+  "bougeoir": {
+   "mesure": "z",
+   "taille": 0.17,
+   "tache": "tâche 01a25883-5b51-7315-ac9a-378e73ac1749"
+  },
+  "pains-varies": {
+   "mesure": "y",
+   "taille": 0.55,
+   "tache": "tâche 01a25883-5e16-7e2b-9eb3-1a34f2e202ab"
+  },
+  "sac-farine": {
+   "mesure": "z",
+   "taille": 0.68,
+   "tache": "tâche 01a25883-60f4-77b2-aa25-ea08d1b74c12"
+  },
+  "bannetons": {
+   "mesure": "x",
+   "taille": 0.25,
+   "tache": "tâche 01a25883-63ac-752c-af5d-70fade6075c5"
+  },
+  "encres-rouleaux": {
+   "mesure": "x",
+   "taille": 0.4,
+   "tache": "tâche 01a25884-c262-750f-9c91-f5dc72f84415"
+  },
+  "globe": {
+   "mesure": "z",
+   "taille": 0.45,
+   "tache": "tâche 01a25884-c8fe-726d-b830-710481a5c283"
+  },
+  "coffre-marin": {
+   "mesure": "x",
+   "taille": 0.8,
+   "tache": "tâche 01a25884-cbc2-7c00-969f-f30928d4f099"
+  },
+  "sextant": {
+   "mesure": "x",
+   "taille": 0.3,
+   "tache": "tâche 01a25884-ce92-7507-85c8-3ff76593eb8c"
+  },
+  "lampe-tempete": {
+   "mesure": "z",
+   "taille": 0.3,
+   "tache": "tâche 01a25884-d166-78e7-af74-034bb1fde598"
+  }
+ },
+ "interieurs": {
+  "pieces": [
+   {
+    "cle": "Auberge",
+    "nom": "Auberge Saint-Pierre",
+    "sol": 8.294,
+    "objets": [
+     {
+      "glb": "chat",
+      "p": [
+       105.67,
+       -80.19
+      ],
+      "cap": 35
+     },
+     {
+      "glb": "panier-buches",
+      "p": [
+       105.05,
+       -81.64
+      ],
+      "cap": 20,
+      "assise": 0.2
+     },
+     {
+      "glb": "marmite",
+      "p": [
+       105.4,
+       -81.05
+      ],
+      "cap": -10,
+      "assise": 0.12
+     },
+     {
+      "glb": "pichet",
+      "p": [
+       102.98,
+       -81.86
+      ],
+      "cap": 40,
+      "assise": 0.04
+     },
+     {
+      "glb": "bolee",
+      "p": [
+       103.2,
+       -81.95
+      ],
+      "assise": 0.04
+     },
+     {
+      "glb": "bolee",
+      "p": [
+       103.42,
+       -81.64
+      ],
+      "assise": 0.04
+     },
+     {
+      "dessin": "plateau",
+      "p": [
+       105.02,
+       -81.93
+      ],
+      "lxyz": [
+       0.42,
+       0.26,
+       0.025
+      ],
+      "mats": [
+       [
+        "Auberge • Chêne fumé X",
+        "#6b4a2e"
+       ]
+      ],
+      "cap": 30,
+      "assise": 0.12
+     },
+     {
+      "glb": "miche",
+      "p": [
+       105.02,
+       -81.93
+      ],
+      "cap": 30,
+      "dz": 0.025,
+      "assise": 0.04
+     }
+    ],
+    "lumieres": []
+   },
+   {
+    "cle": "Grès",
+    "nom": "Grès de la baie",
+    "sol": 10.203,
+    "objets": [
+     {
+      "glb": "tour-potier",
+      "p": [
+       101.6,
+       -59.6
+      ],
+      "cap": -26.5,
+      "assise": 0.3
+     },
+     {
+      "glb": "panier-paille",
+      "p": [
+       102.54,
+       -59.72
+      ],
+      "cap": -20,
+      "assise": 0.2
+     },
+     {
+      "glb": "poteries",
+      "p": [
+       101.19,
+       -57.38
+      ],
+      "cap": 60,
+      "assise": 0.12
+     },
+     {
+      "glb": "balance",
+      "p": [
+       101.0,
+       -57.79
+      ],
+      "cap": 156,
+      "assise": 0.1
+     },
+     {
+      "dessin": "pile",
+      "p": [
+       101.49,
+       -57.03
+      ],
+      "n": 8,
+      "ep": 0.002,
+      "lxy": [
+       0.38,
+       0.28
+      ],
+      "mats": [
+       [
+        "#e9d6d0"
+       ],
+       [
+        "#f2ece2"
+       ]
+      ],
+      "cap": -20,
+      "assise": 0.1
+     }
+    ],
+    "lumieres": []
+   },
+   {
+    "cle": "Venelles",
+    "nom": "Maison des venelles",
+    "sol": 29.165,
+    "objets": [
+     {
+      "dessin": "plaid",
+      "p": [
+       84.95,
+       -31.62
+      ],
+      "lxyz": [
+       0.5,
+       0.38,
+       0.05
+      ],
+      "mats": [
+       [
+        "#a8553e"
+       ]
+      ],
+      "cap": -23,
+      "assise": 0.1
+     },
+     {
+      "glb": "corbeille-ouvrage",
+      "p": [
+       83.3,
+       -31.6
+      ],
+      "cap": 15,
+      "assise": 0.12
+     },
+     {
+      "glb": "sabots",
+      "p": [
+       82.05,
+       -31.85
+      ],
+      "cap": 60,
+      "assise": 0.08
+     },
+     {
+      "glb": "livres",
+      "p": [
+       85.75,
+       -32.35
+      ],
+      "cap": -30,
+      "assise": 0.08
+     },
+     {
+      "dessin": "egouttoir",
+      "p": [
+       86.33,
+       -34.1
+      ],
+      "long": 0.42,
+      "mats": [
+       [
+        "Habitat · Chêne",
+        "#b08a5a"
+       ]
+      ],
+      "cap": 70,
+      "depuis": 1.2,
+      "assise": 0.1
+     },
+     {
+      "glb": "assiette",
+      "p": [
+       86.33,
+       -34.1
+      ],
+      "cap": 70,
+      "depuis": 1.2,
+      "dz": 0.12,
+      "assise": 0.0,
+      "vary": 0
+     },
+     {
+      "glb": "bougeoir",
+      "p": [
+       82.75,
+       -34.55
+      ],
+      "assise": 0.04,
+      "depuis": 1.3
+     },
+     {
+      "glb": "bouquet",
+      "p": [
+       85.69,
+       -35.9
+      ],
+      "depuis": 1.2,
+      "assise": 0.05
+     }
+    ],
+    "lumieres": [
+     {
+      "p": [
+       83.4,
+       -33.4
+      ],
+      "h": 1.9,
+      "w": 6,
+      "r": 0.3
+     }
+    ]
+   },
+   {
+    "cle": "Fournil",
+    "nom": "Le Fournil du Mont",
+    "sol": 14.778,
+    "objets": [
+     {
+      "glb": "sac-farine",
+      "p": [
+       107.62,
+       -29.95
+      ],
+      "cap": 10,
+      "assise": 0.15
+     },
+     {
+      "glb": "sac-farine",
+      "p": [
+       107.58,
+       -30.55
+      ],
+      "cap": -25,
+      "assise": 0.15
+     },
+     {
+      "dessin": "pelle",
+      "p": [
+       107.45,
+       -29.35
+      ],
+      "long": 1.9,
+      "incl": 12,
+      "mats": [
+       [
+        "Fournil • Chêne fumé X",
+        "#7a5a3a"
+       ]
+      ],
+      "cap": 90,
+      "depuis": 0.6,
+      "assise": 0.05,
+      "vary": 0
+     },
+     {
+      "glb": "bannetons",
+      "p": [
+       108.3,
+       -28.35
+      ],
+      "depuis": 1.3,
+      "assise": 0.06
+     },
+     {
+      "glb": "pains-varies",
+      "p": [
+       110.95,
+       -28.45
+      ],
+      "cap": 90,
+      "depuis": 1.3,
+      "assise": 0.1
+     },
+     {
+      "glb": "miche",
+      "p": [
+       108.8,
+       -28.45
+      ],
+      "depuis": 1.3,
+      "assise": 0.05
+     },
+     {
+      "glb": "miche",
+      "p": [
+       109.1,
+       -28.6
+      ],
+      "depuis": 1.3,
+      "assise": 0.05,
+      "cap": 70
+     },
+     {
+      "dessin": "torchon",
+      "p": [
+       108.0,
+       -29.0
+      ],
+      "lh": [
+       0.32,
+       0.4
+      ],
+      "mats": [
+       [
+        "Fournil • Lin écru",
+        "#e8e0cf"
+       ]
+      ],
+      "depuis": 1.3,
+      "assise": 0.0,
+      "vary": 0,
+      "decal": [
+       0,
+       -0.18
+      ]
+     }
+    ],
+    "lumieres": []
+   },
+   {
+    "cle": "Marées",
+    "nom": "L’Atelier des Marées",
+    "sol": 17.514,
+    "objets": [
+     {
+      "glb": "encres-rouleaux",
+      "p": [
+       107.4,
+       -8.45
+      ],
+      "cap": 180,
+      "assise": 0.08
+     },
+     {
+      "dessin": "pile",
+      "p": [
+       105.35,
+       -10.05
+      ],
+      "n": 14,
+      "ep": 0.0025,
+      "lxy": [
+       0.5,
+       0.35
+      ],
+      "mats": [
+       [
+        "Estampe • Papier chiffon",
+        "#efe8d8"
+       ]
+      ],
+      "cap": 90,
+      "assise": 0.1
+     },
+     {
+      "dessin": "pile",
+      "p": [
+       108.55,
+       -8.35
+      ],
+      "n": 9,
+      "ep": 0.0025,
+      "lxy": [
+       0.42,
+       0.3
+      ],
+      "mats": [
+       [
+        "Estampe • Papier chiffon",
+        "#efe8d8"
+       ]
+      ],
+      "cap": 4,
+      "assise": 0.1
+     },
+     {
+      "dessin": "etendoir",
+      "p": [
+       106.6,
+       -11.95
+      ],
+      "long": 1.3,
+      "z": 2.0,
+      "n": 4,
+      "feuille": [
+       0.26,
+       0.34
+      ],
+      "mats": [
+       [
+        "#3a3a3a"
+       ],
+       [
+        "Estampe • Papier chiffon",
+        "#efe8d8"
+       ],
+       [
+        "Estampe • Vents et marées",
+        "#e0d6c2"
+       ]
+      ],
+      "cap": 0,
+      "depuis": 0.3,
+      "assise": 0.0,
+      "vary": 0
+     },
+     {
+      "glb": "livres",
+      "p": [
+       105.3,
+       -11.2
+      ],
+      "cap": 90,
+      "assise": 0.08
+     }
+    ],
+    "lumieres": []
+   },
+   {
+    "cle": "Marine",
+    "nom": "Le Cabinet de marine",
+    "sol": 18.263,
+    "objets": [
+     {
+      "glb": "globe",
+      "p": [
+       128.05,
+       19.55
+      ],
+      "assise": 0.1,
+      "h_sol": 0.505,
+      "cap": 20
+     },
+     {
+      "glb": "coffre-marin",
+      "p": [
+       128.05,
+       19.4
+      ],
+      "cap": 90,
+      "assise": 0.2
+     },
+     {
+      "glb": "sextant",
+      "p": [
+       128.05,
+       19.15
+      ],
+      "cap": 95,
+      "assise": 0.08,
+      "h_sol": 0.505
+     },
+     {
+      "dessin": "cordage",
+      "p": [
+       128.75,
+       18.95
+      ],
+      "mats": [
+       [
+        "Marine · Chanvre",
+        "#b59a6a"
+       ]
+      ],
+      "assise": 0.12
+     },
+     {
+      "glb": "lampe-tempete",
+      "p": [
+       128.35,
+       18.85
+      ],
+      "assise": 0.05
+     }
+    ],
+    "lumieres": [
+     {
+      "p": [
+       128.4,
+       19.4
+      ],
+      "h": 0.9,
+      "w": 4,
+      "r": 0.2
+     }
+    ]
+   }
+  ],
+  "cameras": [
+   {
+    "nom": "Auberge Saint-Pierre • vie • âtre",
+    "x": 104.2,
+    "y": -79.2,
+    "zc": 9.794,
+    "az": 140.5,
+    "pitch": -14,
+    "fov": 70,
+    "sol": 8.294,
+    "h": 1.5
+   },
+   {
+    "nom": "Auberge Saint-Pierre • vie • table",
+    "x": 102.1,
+    "y": -80.7,
+    "zc": 9.744,
+    "az": 135,
+    "pitch": -25,
+    "fov": 60,
+    "sol": 8.294,
+    "h": 1.45
+   },
+   {
+    "nom": "Auberge Saint-Pierre • vie • entrée",
+    "x": 103.6,
+    "y": -80.6,
+    "zc": 9.794,
+    "az": 300,
+    "pitch": -5,
+    "fov": 70,
+    "sol": 8.294,
+    "h": 1.5
+   },
+   {
+    "nom": "Grès de la baie • vie • tour",
+    "x": 103.6,
+    "y": -58.6,
+    "zc": 11.703,
+    "az": 243.4,
+    "pitch": -18,
+    "fov": 65,
+    "sol": 10.203,
+    "h": 1.5
+   },
+   {
+    "nom": "Grès de la baie • vie • comptoir",
+    "x": 102.9,
+    "y": -57.3,
+    "zc": 11.703,
+    "az": 259,
+    "pitch": -20,
+    "fov": 60,
+    "sol": 10.203,
+    "h": 1.5
+   },
+   {
+    "nom": "Grès de la baie • vie • ensemble",
+    "x": 103.9,
+    "y": -57.0,
+    "zc": 11.703,
+    "az": 225,
+    "pitch": -10,
+    "fov": 80,
+    "sol": 10.203,
+    "h": 1.5
+   },
+   {
+    "nom": "Maison des venelles • vie • salon",
+    "x": 85.6,
+    "y": -33.2,
+    "zc": 30.665,
+    "az": 315,
+    "pitch": -15,
+    "fov": 70,
+    "sol": 29.165,
+    "h": 1.5
+   },
+   {
+    "nom": "Maison des venelles • vie • cuisine",
+    "x": 84.6,
+    "y": -33.9,
+    "zc": 30.665,
+    "az": 77,
+    "pitch": -15,
+    "fov": 65,
+    "sol": 29.165,
+    "h": 1.5
+   },
+   {
+    "nom": "Maison des venelles • vie • seuil",
+    "x": 83.2,
+    "y": -33.4,
+    "zc": 30.665,
+    "az": 323.4,
+    "pitch": -25,
+    "fov": 70,
+    "sol": 29.165,
+    "h": 1.5
+   },
+   {
+    "nom": "Le Fournil du Mont • vie • four",
+    "x": 109.6,
+    "y": -30.6,
+    "zc": 16.278,
+    "az": 281,
+    "pitch": -15,
+    "fov": 70,
+    "sol": 14.778,
+    "h": 1.5
+   },
+   {
+    "nom": "Le Fournil du Mont • vie • plan de travail",
+    "x": 109.4,
+    "y": -30.4,
+    "zc": 16.278,
+    "az": 0,
+    "pitch": -25,
+    "fov": 70,
+    "sol": 14.778,
+    "h": 1.5
+   },
+   {
+    "nom": "Le Fournil du Mont • vie • étal",
+    "x": 109.2,
+    "y": -30.2,
+    "zc": 16.278,
+    "az": 180,
+    "pitch": -25,
+    "fov": 70,
+    "sol": 14.778,
+    "h": 1.5
+   },
+   {
+    "nom": "L’Atelier des Marées • vie • établi",
+    "x": 108.0,
+    "y": -10.0,
+    "zc": 19.014,
+    "az": 10,
+    "pitch": -25,
+    "fov": 70,
+    "sol": 17.514,
+    "h": 1.5
+   },
+   {
+    "nom": "L’Atelier des Marées • vie • séchoir",
+    "x": 108.6,
+    "y": -9.6,
+    "zc": 19.014,
+    "az": 200,
+    "pitch": 5,
+    "fov": 75,
+    "sol": 17.514,
+    "h": 1.5
+   },
+   {
+    "nom": "L’Atelier des Marées • vie • cartonniers",
+    "x": 107.6,
+    "y": -10.4,
+    "zc": 19.014,
+    "az": 270,
+    "pitch": -15,
+    "fov": 70,
+    "sol": 17.514,
+    "h": 1.5
+   },
+   {
+    "nom": "Le Cabinet de marine • vie • meuble",
+    "x": 129.4,
+    "y": 20.0,
+    "zc": 19.763,
+    "az": 280,
+    "pitch": -12,
+    "fov": 70,
+    "sol": 18.263,
+    "h": 1.5
+   },
+   {
+    "nom": "Le Cabinet de marine • vie • établi",
+    "x": 129.6,
+    "y": 19.8,
+    "zc": 19.763,
+    "az": 165,
+    "pitch": -25,
+    "fov": 70,
+    "sol": 18.263,
+    "h": 1.5
+   },
+   {
+    "nom": "Le Cabinet de marine • vie • fauteuil",
+    "x": 129.8,
+    "y": 19.4,
+    "zc": 19.763,
+    "az": 330,
+    "pitch": -12,
+    "fov": 75,
+    "sol": 18.263,
+    "h": 1.5
+   }
+  ]
+ }
+}

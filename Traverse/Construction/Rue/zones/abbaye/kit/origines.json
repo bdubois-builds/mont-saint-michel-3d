@@ -1,0 +1,50 @@
+[
+ {
+  "fichier": "potelet-corde.glb",
+  "invite": "A single black metal crowd-control stanchion post, slim cylindrical pole about one meter tall with a round weighted flat base and a small ball finial on top, matte black powder-coated steel, museum queue barrier post without any rope attached, isolated object, no text, no logo",
+  "task_id": "01a25883-e124-7c08-9938-c68385bd321e",
+  "model_id": "01a25885-0413-7afe-8938-4c210eddc018",
+  "date": "2026-12-09",
+  "outil": "Tripo 3D v3.5-20261108",
+  "droits": "à confirmer selon l'abonnement Tripo du propriétaire",
+  "reglages": "family hd, texture et pbr, texture_quality standard, textures ramenées à 512 px (convertir.mjs)",
+  "sha256": "e91f1e2dc964d0f0d384cab032cf6677f99cc498dc342400d04f81566e6631fc",
+  "octets": 398984
+ },
+ {
+  "fichier": "gargouille.glb",
+  "invite": "A single medieval gothic gargoyle water spout carved in weathered grey granite with patches of yellow lichen, an elongated crouching beast with open mouth projecting horizontally from a short square stone block at its back, isolated architectural fragment, no text, no logo",
+  "task_id": "01a25883-e3ea-7d1b-b6dd-06cb475de597",
+  "model_id": "01a25885-484f-73ee-a827-565e23fef520",
+  "date": "2026-12-09",
+  "outil": "Tripo 3D v3.5-20261108",
+  "droits": "à confirmer selon l'abonnement Tripo du propriétaire",
+  "reglages": "family hd, texture et pbr, texture_quality standard, textures ramenées à 512 px (convertir.mjs)",
+  "sha256": "c1e5117cd8e20c239ad3e9dc5d877f03b6e0f0e99def57dab370bd7865e5fce7",
+  "octets": 742308
+ },
+ {
+  "fichier": "corbeille.glb",
+  "invite": "A single rectangular outdoor public litter bin for a historic site, dark anthracite grey powder-coated steel box about one meter tall with a hooded flat top and a wide slot opening on the front, plain panels, slightly weathered, isolated object, no text, no logo",
+  "task_id": "01a25884-4f89-7dc2-8558-4348c2481824",
+  "model_id": "01a25885-eff1-70ca-b44a-cb66dcf5b0ea",
+  "date": "2026-12-09",
+  "outil": "Tripo 3D v3.5-20261108",
+  "droits": "à confirmer selon l'abonnement Tripo du propriétaire",
+  "reglages": "family hd, texture et pbr, texture_quality standard, textures ramenées à 512 px (convertir.mjs)",
+  "sha256": "be72b4bd439b5076f19477f90a21a1c978100cc8345293c42927dd7d72864a78",
+  "octets": 367016
+ },
+ {
+  "fichier": "poteau-directionnel.glb",
+  "invite": "A single pedestrian wayfinding signpost for a heritage site: a slender rust-brown weathering steel pole about three meters tall carrying four plain dark green rectangular direction blades with pointed arrow ends, two pointing left and two pointing right, completely blank blades without any lettering or symbols, isolated object, no text, no logo",
+  "task_id": "01a25884-5317-7409-90ce-c48b8856c976",
+  "model_id": "01a25885-b922-71b8-b763-91db479c3771",
+  "date": "2026-12-09",
+  "outil": "Tripo 3D v3.5-20261108",
+  "droits": "à confirmer selon l'abonnement Tripo du propriétaire",
+  "reglages": "family hd, texture et pbr, texture_quality standard, textures ramenées à 512 px (convertir.mjs)",
+  "sha256": "43130d510b4f4924749e14483795ba5708a821dd399fb45b18754f2428b72bda",
+  "octets": 540032
+ }
+]

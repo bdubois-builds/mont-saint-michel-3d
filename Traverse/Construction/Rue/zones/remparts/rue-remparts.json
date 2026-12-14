@@ -1,0 +1,225 @@
+{
+ "collection": "Remparts • habillage d’après photos",
+ "axe": "axe-remparts.json",
+ "axes": {
+  "barbacane": "axe-remparts-barbacane.json"
+ },
+ "graine": 2024,
+ "modules": [
+  "remparts.py"
+ ],
+ "tons": {
+  "moellons": "#b39c7a",
+  "part_moellons": 0.45,
+  "pierre": [
+   "#c9bda4",
+   "#b3a68e"
+  ],
+  "bois": "#56301f",
+  "porte": "#7c4a2a",
+  "acier": "#96583a",
+  "galva": "#b4b2aa",
+  "part_pierre": 0.45,
+  "vitrage": "#14120f"
+ },
+ "parements": [
+  {
+   "nom": "Mur de clôture au nord du bâtiment à grandes baies",
+   "axe": "barbacane",
+   "s": 28,
+   "cote": "g",
+   "rdc": -0.4,
+   "limite": [
+    7.0,
+    4.6
+   ],
+   "hauteur": 2.75,
+   "epaisseur": 0.45,
+   "arriere": 0.14,
+   "chaperon": true,
+   "trame": []
+  },
+  {
+   "nom": "Bâtiment à grandes baies du chemin de ronde de la Barbacane",
+   "axe": "barbacane",
+   "s": 44,
+   "cote": "g",
+   "rdc": 0.3,
+   "limite": [
+    12.6,
+    10.4
+   ],
+   "epaisseur": 0.24,
+   "corniche": true,
+   "trame": [
+    "porte",
+    "porte",
+    "verriere",
+    "verriere",
+    "verriere",
+    "verriere"
+   ]
+  }
+ ],
+ "mains_courantes": [
+  {
+   "nom": "Escalier du chemin des Remparts",
+   "s0": 8.0,
+   "s1": 10.5,
+   "cote": "g",
+   "ecart": 0.1,
+   "metal": "galva"
+  }
+ ],
+ "crosses": [
+  {
+   "s": 19.5,
+   "cote": "d",
+   "hauteur": 3.5,
+   "volute": 0.36,
+   "rayon": 0.045
+  },
+  {
+   "s": 27.0,
+   "cote": "d",
+   "hauteur": 3.5,
+   "volute": 0.36,
+   "rayon": 0.045
+  }
+ ],
+ "garde_corps": [
+  {
+   "nom": "Tour du Nord, bord sud de la plate-forme",
+   "z": 35.6,
+   "hauteur": 1.05,
+   "lisses": 5,
+   "entraxe": 1.3,
+   "points": [
+    [
+     77.25,
+     78.17
+    ],
+    [
+     78.4,
+     76.87
+    ],
+    [
+     79.55,
+     75.57
+    ],
+    [
+     80.69,
+     74.27
+    ]
+   ]
+  }
+ ],
+ "appliques": [
+  {
+   "glb": "lanterne",
+   "axe": "barbacane",
+   "s": 38.2,
+   "cote": "g",
+   "h": 3.2
+  }
+ ],
+ "perches": [
+  {
+   "glb": "goeland",
+   "s": 23.0,
+   "cote": "g"
+  },
+  {
+   "glb": "goeland",
+   "s": 38.0,
+   "cote": "g"
+  },
+  {
+   "glb": "goeland",
+   "s": 233.0,
+   "cote": "g"
+  },
+  {
+   "glb": "goeland",
+   "axe": "barbacane",
+   "s": 7.0,
+   "cote": "g"
+  },
+  {
+   "glb": "valeriane",
+   "axe": "barbacane",
+   "s": 27.0,
+   "cote": "d",
+   "pied": true,
+   "ecart": 0.2,
+   "angle": 8
+  },
+  {
+   "glb": "valeriane",
+   "axe": "barbacane",
+   "s": 33.5,
+   "cote": "d",
+   "pied": true,
+   "ecart": 0.2,
+   "angle": -12
+  },
+  {
+   "glb": "valeriane",
+   "axe": "barbacane",
+   "s": 41.0,
+   "cote": "d",
+   "pied": true,
+   "ecart": 0.2,
+   "angle": 5
+  },
+  {
+   "glb": "valeriane",
+   "s": 4.0,
+   "cote": "g",
+   "pied": true,
+   "ecart": 0.2,
+   "angle": -6
+  },
+  {
+   "glb": "valeriane",
+   "s": 16.0,
+   "cote": "d",
+   "pied": true,
+   "ecart": 0.2,
+   "angle": 10
+  }
+ ],
+ "kit": {
+  "lanterne": {
+   "mesure": "z",
+   "taille": 0.95,
+   "ancre": [
+    0.5,
+    1.0,
+    0.22
+   ],
+   "tache": "tâche 01a25814-f24b-79dc-b656-f61ea0a28d9b"
+  },
+  "goeland": {
+   "mesure": "z",
+   "taille": 0.44,
+   "ancre": [
+    0.5,
+    0.5,
+    0.0
+   ],
+   "tache": "tâche 01a25815-2b2b-7977-8ea5-1e172f66777e"
+  },
+  "valeriane": {
+   "mesure": "z",
+   "taille": 0.62,
+   "ancre": [
+    0.5,
+    0.5,
+    0.2
+   ],
+   "tache": "tâche 01a2583d-af65-767a-8885-f0c569c6f4e9",
+   "tourner": 90
+  }
+ }
+}

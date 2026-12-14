@@ -1,0 +1,96 @@
+[
+{
+"key": "f01-porte-depuis-la-digue",
+"x": -33.0,
+"y": -113.9,
+"z": 6.8,
+"az": 306.7,
+"pitch": 7,
+"fov": 62,
+"note": "cadrage voisin de la photo Commons « Les Fanils im Mont-Saint-Michel » (2022), 19 m avant la porte"
+},
+{
+"key": "f02-porte-de-pres",
+"x": -42.3,
+"y": -106.9,
+"z": 6.4,
+"az": 306.7,
+"pitch": -2,
+"fish": 17.7,
+"note": "7 m avant la porte, grand-angle"
+},
+{
+"key": "f03-cour-vers-logis",
+"x": -57.88,
+"y": -95.19,
+"z": 7.18,
+"az": 308.0,
+"pitch": 4,
+"fish": 17.7,
+"note": "s = 14, cour entre le corps de garde et le logis"
+},
+{
+"key": "f04-entree-passage",
+"x": -62.677,
+"y": -91.587,
+"z": 7.82,
+"az": 315.0,
+"pitch": -2,
+"fish": 17.7,
+"expo": 0.9,
+"note": "s = 20, devant l'arcade sud-est (vue o02 de la première vague)"
+},
+{
+"key": "f05-sous-le-logis",
+"x": -66.28,
+"y": -88.13,
+"z": 8.56,
+"az": 315.0,
+"pitch": 2,
+"fish": 17.7,
+"expo": 1.6,
+"note": "s = 25, sous le logis"
+},
+{
+"key": "f06-cour-interieure",
+"x": -82.4,
+"y": -71.7,
+"z": 11.8,
+"az": 135.5,
+"pitch": 5,
+"fov": 68,
+"note": "s = 48, cadrage voisin du cliché MAP APMH00015007 et d’une vue Tripadvisor de la cour (non datée)"
+},
+{
+"key": "f07-greve",
+"x": -125,
+"y": -130,
+"z": 5,
+"az": 40,
+"pitch": 6,
+"fov": 70,
+"h": 1.6,
+"note": "vue o09 de la première vague, cadrage voisin de la photo Commons « FranceNormandie…FanilsTourGabriel »"
+},
+{
+"key": "f08-cour-vers-porte",
+"x": -60.28,
+"y": -93.39,
+"z": 7.48,
+"az": 127.0,
+"pitch": 0,
+"fish": 17.7,
+"note": "s = 17, revers du corps de garde"
+},
+{
+"key": "f09-dessus",
+"x": -38.0,
+"y": -122.0,
+"z": 6.0,
+"h": 19.0,
+"az": 318.0,
+"pitch": -24,
+"fov": 62,
+"note": "vue plongeante de contrôle"
+}
+]
