@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "blocks": [
+    {
+      "name": "Blocs/1976ca052d43f76b40177e7362593b9bb4d7a49e8a546ec7430dfa6ced64f018.bin",
+      "sha256": "1976ca052d43f76b40177e7362593b9bb4d7a49e8a546ec7430dfa6ced64f018",
+      "bytes": 8388608
+    },
+    {
+      "name": "Blocs/2dbb5ce77a1f24d25a2d3100d95430b0e22f53cf4efd27fd1825852900a6ed6b.bin",
+      "sha256": "2dbb5ce77a1f24d25a2d3100d95430b0e22f53cf4efd27fd1825852900a6ed6b",
+      "bytes": 8388608
+    },
+    {
+      "name": "Blocs/5edf182b881d692a233532096734e15907b750856e3bb2379aed3e42b66432d0.bin",
+      "sha256": "5edf182b881d692a233532096734e15907b750856e3bb2379aed3e42b66432d0",
+      "bytes": 8388608
+    },
+    {
+      "name": "Blocs/0da3ab4e32493c4cd2882a2e758cd33fdc7b911835ada6fe7195849a830c3775.bin",
+      "sha256": "0da3ab4e32493c4cd2882a2e758cd33fdc7b911835ada6fe7195849a830c3775",
+      "bytes": 8388608
+    },
+    {
+      "name": "Blocs/2e23a0ca3bdc3766a9828279bdff2b6f5348be083ce6d13550fee890c4698cb8.bin",
+      "sha256": "2e23a0ca3bdc3766a9828279bdff2b6f5348be083ce6d13550fee890c4698cb8",
+      "bytes": 8388608
+    },
+    {
+      "name": "Blocs/705ac0822f7d363895c15310e2f472a1fb97356a7b8c95d55787ca358c6fe108.bin",
+      "sha256": "705ac0822f7d363895c15310e2f472a1fb97356a7b8c95d55787ca358c6fe108",
+      "bytes": 8388608
+    },
+    {
+      "name": "Blocs/1fdd363b150c1c2d18a9e9717bd7547a450b7239ad84df381933efe4c9b09b7a.bin",
+      "sha256": "1fdd363b150c1c2d18a9e9717bd7547a450b7239ad84df381933efe4c9b09b7a",
+      "bytes": 8388608
+    },
+    {
+      "name": "Blocs/41cc098fda8d6a634400800274b0bdd0af03bff15d7e339c9e6eb94820d38fa6.bin",
+      "sha256": "41cc098fda8d6a634400800274b0bdd0af03bff15d7e339c9e6eb94820d38fa6",
+      "bytes": 8388608
+    },
+    {
+      "name": "Blocs/22409504bf9f797fa33f66c27c460a6fe9353487c68de3f31277152e56353db1.bin",
+      "sha256": "22409504bf9f797fa33f66c27c460a6fe9353487c68de3f31277152e56353db1",
+      "bytes": 8388608
+    },
+    {
+      "name": "Blocs/f06384b32c7029c9d25a20b0eac037710a4ecd593416afbb80a158dde8fd6c7d.bin",
+      "sha256": "f06384b32c7029c9d25a20b0eac037710a4ecd593416afbb80a158dde8fd6c7d",
+      "bytes": 8388608
+    },
+    {
+      "name": "Blocs/58211e996bec4a53d8bd1e5f1f12bf432d7cb86b8c843feaf3e1864d95786e5e.bin",
+      "sha256": "58211e996bec4a53d8bd1e5f1f12bf432d7cb86b8c843feaf3e1864d95786e5e",
+      "bytes": 8388608
+    },
+    {
+      "name": "Blocs/6374dcd51c2014cb92aa76864d33321c15295e94c0b8f38a1a6b501c44300e94.bin",
+      "sha256": "6374dcd51c2014cb92aa76864d33321c15295e94c0b8f38a1a6b501c44300e94",
+      "bytes": 8388608
+    },
+    {
+      "name": "Blocs/4ab34487a542075f75f565d596fbcf9c34af7467ee8785f1a1654b689111f588.bin",
+      "sha256": "4ab34487a542075f75f565d596fbcf9c34af7467ee8785f1a1654b689111f588",
+      "bytes": 8388608
+    },
+    {
+      "name": "Blocs/3e5024a0e8616c6b6d36b2441fd8a017074533465250c1bcf03da25deb88d5a8.bin",
+      "sha256": "3e5024a0e8616c6b6d36b2441fd8a017074533465250c1bcf03da25deb88d5a8",
+      "bytes": 8388608
+    },
+    {
+      "name": "Blocs/01926d35490ffe1179345158c9bace94681c461274aef78c50ae22f31d3f357e.bin",
+      "sha256": "01926d35490ffe1179345158c9bace94681c461274aef78c50ae22f31d3f357e",
+      "bytes": 8388608
+    },
+    {
+      "name": "Blocs/d4cab9fb71ea94a44071f30848f2b319a119318b8f22cc00b5faa2f9d1e3247b.bin",
+      "sha256": "d4cab9fb71ea94a44071f30848f2b319a119318b8f22cc00b5faa2f9d1e3247b",
+      "bytes": 8388608
+    },
+    {
+      "name": "Blocs/cdfff064cc1087742732152dabf90ad9d7548a858633ac7d143b5b19e9e5b110.bin",
+      "sha256": "cdfff064cc1087742732152dabf90ad9d7548a858633ac7d143b5b19e9e5b110",
+      "bytes": 8388608
+    },
+    {
+      "name": "Blocs/dae7afd5ecac47bbbe064cb5e4c4e54e0ef3a96731b0100300b56679c6769371.bin",
+      "sha256": "dae7afd5ecac47bbbe064cb5e4c4e54e0ef3a96731b0100300b56679c6769371",
+      "bytes": 8388608
+    },
+    {
+      "name": "Blocs/729be0f938e1432f86409929e0f3289b08510e200a398f02a0f7bc1a3e6063ec.bin",
+      "sha256": "729be0f938e1432f86409929e0f3289b08510e200a398f02a0f7bc1a3e6063ec",
+      "bytes": 3225197
+    }
+  ],
+  "files": [
+    {
+      "name": "Entre-la-pierre-et-la-lumiere-V18.mp4",
+      "bytes": 154220141,
+      "sha256": "46ff695bbd69acd333de9bf11475ce9d52402f8d9db08f83accd78812ad3ed5c",
+      "width": 1632,
+      "height": 682,
+      "frames": 2160,
+      "fps": 24,
+      "group": "Montages/V18",
+      "seconds": 90,
+      "audio": true,
+      "ranges": [
+        [
+          0,
+          154220141
+        ]
+      ],
+      "codec": "h264"
+    }
+  ]
+}
