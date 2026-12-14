@@ -1,0 +1,208 @@
+{
+  "jour occidental": {
+    "vue": 27,
+    "rectangle": [
+      314,
+      175,
+      326,
+      187
+    ],
+    "pas": 2,
+    "total": 36,
+    "contacts": [
+      {
+        "objet": "Merveille • salle des Chevaliers",
+        "mat": "Cloître • reflets des vitrages côté mer",
+        "n": 29,
+        "transmission": []
+      },
+      {
+        "objet": "Merveille • salle des Chevaliers",
+        "mat": "L’atelier • fer",
+        "n": 7,
+        "transmission": []
+      }
+    ]
+  },
+  "jour médian": {
+    "vue": 27,
+    "rectangle": [
+      276,
+      163,
+      286,
+      175
+    ],
+    "pas": 2,
+    "total": 30,
+    "contacts": [
+      {
+        "objet": "Merveille • salle des Chevaliers",
+        "mat": "Cloître • reflets des vitrages côté mer",
+        "n": 20,
+        "transmission": []
+      },
+      {
+        "objet": "Merveille • salle des Chevaliers",
+        "mat": "Accord nord • Moellons et joints de sable",
+        "n": 8,
+        "transmission": []
+      },
+      {
+        "objet": "Merveille • salle des Chevaliers",
+        "mat": "L’atelier • fer",
+        "n": 2,
+        "transmission": []
+      }
+    ]
+  },
+  "jour oriental": {
+    "vue": 27,
+    "rectangle": [
+      229,
+      155,
+      237,
+      165
+    ],
+    "pas": 2,
+    "total": 20,
+    "contacts": [
+      {
+        "objet": "Merveille • salle des Chevaliers",
+        "mat": "Cloître • reflets des vitrages côté mer",
+        "n": 12,
+        "transmission": []
+      },
+      {
+        "objet": "Merveille • salle des Chevaliers",
+        "mat": "L’atelier • fer",
+        "n": 8,
+        "transmission": []
+      }
+    ]
+  },
+  "petits jours en hauteur": {
+    "vue": 27,
+    "rectangle": [
+      366,
+      103,
+      407,
+      112
+    ],
+    "pas": 2,
+    "total": 105,
+    "contacts": [
+      {
+        "objet": "Merveille",
+        "mat": "Accord nord • Moellons de granit",
+        "n": 67,
+        "transmission": []
+      },
+      {
+        "objet": "Cloître • Six arcades du retour",
+        "mat": "Croisée • granite gris brun et lichens",
+        "n": 37,
+        "transmission": []
+      },
+      {
+        "objet": "Merveille",
+        "mat": "Croisée • granite gris brun et lichens",
+        "n": 1,
+        "transmission": []
+      }
+    ]
+  },
+  "baie axiale": {
+    "vue": 29,
+    "rectangle": [
+      255,
+      99,
+      275,
+      146
+    ],
+    "pas": 2,
+    "total": 240,
+    "contacts": [
+      {
+        "objet": "Élévation 05 • grande arcade, triforium et verrière",
+        "mat": "Verre en losange • chœur, triforium et chapelles",
+        "n": 216,
+        "transmission": [
+          "BSDF_TRANSPARENT"
+        ]
+      },
+      {
+        "objet": "Rond-point • meneaux et remplages extérieurs",
+        "mat": "Chevet • granite des meneaux extérieurs",
+        "n": 14,
+        "transmission": [
+          "BSDF_TRANSPARENT"
+        ]
+      },
+      {
+        "objet": "Élévation 05 • grande arcade, triforium et verrière",
+        "mat": "Plombs et barlotières des vitraux",
+        "n": 10,
+        "transmission": []
+      }
+    ]
+  },
+  "culée": {
+    "vue": 29,
+    "rectangle": [
+      211,
+      121,
+      228,
+      185
+    ],
+    "pas": 2,
+    "total": 288,
+    "contacts": [
+      {
+        "objet": "Arcs-boutants • 05",
+        "mat": "Arcs-boutants • pierre grise et lichens des glacis",
+        "n": 257,
+        "transmission": []
+      },
+      {
+        "objet": "Chevet • claveaux, chaperons et retombées",
+        "mat": "Arcs-boutants • pierre grise et lichens des glacis",
+        "n": 31,
+        "transmission": []
+      }
+    ]
+  },
+  "lancette": {
+    "vue": 25,
+    "rectangle": [
+      240,
+      99,
+      246,
+      132
+    ],
+    "pas": 2,
+    "total": 51,
+    "contacts": [
+      {
+        "objet": "Merveille • réfectoire et salle des Hôtes",
+        "mat": "Accord nord • Pierre taillée",
+        "n": 27,
+        "transmission": []
+      },
+      {
+        "objet": "Mur nord • réfectoire",
+        "mat": "Réfectoire • grisaille • nord",
+        "n": 17,
+        "transmission": [
+          "Alpha 0.48",
+          "Alpha 0.955"
+        ]
+      },
+      {
+        "objet": "Mur nord • réfectoire",
+        "mat": "Mortier de pose à la chaux",
+        "n": 7,
+        "transmission": []
+      }
+    ]
+  }
+}

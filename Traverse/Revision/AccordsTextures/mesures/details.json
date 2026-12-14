@@ -1,0 +1,23 @@
+{
+  "13-Triplet": {
+    "sha256": "84564d9108927f11c4de76cc110977146390f3f9975f6240c38a59cacb78f0e4",
+    "magenta": 0,
+    "luminance_moyenne": 103.93,
+    "ecart_type": 35.95,
+    "pixels_tres_clairs": 0
+  },
+  "27-Rue-nord": {
+    "sha256": "d2cd0143121fd03f71b7926eadf3e35eab8950ebcc2be4c5dae46dd75b700ba5",
+    "magenta": 0,
+    "luminance_moyenne": 70.68,
+    "ecart_type": 28.27,
+    "pixels_tres_clairs": 0
+  },
+  "29-Chevet": {
+    "sha256": "6dbe416c2024edd4e8243f09daab33a26fae4a82acca6c64c511ad03e1821d6c",
+    "magenta": 0,
+    "luminance_moyenne": 87.53,
+    "ecart_type": 23.76,
+    "pixels_tres_clairs": 0
+  }
+}

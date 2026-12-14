@@ -1,0 +1,81 @@
+{
+  "base": "53a2a9df64ea8e85837e34b4b50b16d43d58150928d6438edecc06c9ec3bb642",
+  "rendus": {
+    "01-Soutien": {
+      "apres": "1c45f62124ff3c615169e92c99f13dc7df3589649152837a9ef05c1b0f86e48f"
+    },
+    "02-Contreplongee": {
+      "apres": "829828c265943a3557bd2655ba203d88dd942062acef1d31ea111c20741aa850"
+    },
+    "03-Passage": {
+      "apres": "d1c9ef8925bd61bca3d89c78d898a5437a5b54099428288594171516f3316387"
+    },
+    "04-Terrasse": {
+      "apres": "b65947592952f7423c8cfd6a7ffd5c26943c2dd73e63116dd472968623c1b5c5"
+    },
+    "05-Etage": {
+      "apres": "d689916ea35f1333bbe0b4f4c30bb663055339a88e29280c4ca8b8a896861236"
+    },
+    "06-Socle": {
+      "apres": "a518a832ec3d52c304ea87be93f6821c3f93c89da84f7a020ec1662fedc99ed6"
+    },
+    "07-Logis": {
+      "apres": "681d5d239574df28f003a4a26383819a453668c737ff07ef30ca57f6940aa1f8"
+    },
+    "08-Retour": {
+      "apres": "f9f42453c9988f15caad16fe00c9befb6c38be5f0e119ecef60074aadcf9165c"
+    },
+    "09-Alignement": {
+      "apres": "996f464de31e4798f14a531252c6a33738a136a56f9978d5eac64f39faef2a0d"
+    },
+    "10-Portail": {
+      "apres": "c0497b0f11bb27da9f545200d10a15d74b6d1a54ff021dfce8c06da5701ce724"
+    },
+    "11-Voussures": {
+      "apres": "6b71f5a2a8c434ae9b089d1c3bc5930a92e5e6123376606a9aeaaf05ba160ff0"
+    },
+    "12-Degré": {
+      "apres": "1443744185613998b779ea184ebc9f3145b923379d013d909490aa76142c0af4"
+    },
+    "13-Triplet": {
+      "apres": "0701ea389b7b8f97b25a5659e3adca4203073bdff86160f0d8705d5e224be838",
+      "soleil": "0fa6c8b0246916726ee8a2e44c87ffea7eeca436c95da6339a3974ae0b04ea1a"
+    },
+    "14-Ouest": {
+      "apres": "7d203478f868131d9900831f882f61ce203170e9bdf0bbce4aa93a0b026fa42e"
+    },
+    "15-Jardin": {
+      "apres": "7b972c7cdf9d4691947764ce7f42714ffb670e1a55c46ba50f00ec3ffa1af8ea"
+    },
+    "16-Pignon": {
+      "apres": "88bad4924367b9f1e304d09b51735cb9d95cfc12dbb913baca42b114d3db2b6a",
+      "soleil": "6c712b5c8d504bbfc92614238bba64a1807f7e904f29a4f50fbd67f27928fd02"
+    },
+    "17-Ébrasement": {
+      "apres": "d71c9c834acea27d0f6764a5dea9e37e5d7c452c1e3ad01e02cde458aa5d4117"
+    },
+    "18-Recul": {
+      "apres": "bb98e812003b4093774e94d952e7d1096a4122e4745cae8bb708746b8c5d3f06"
+    },
+    "19-Beffroi": {
+      "apres": "6fe7f45854bff96f997d6f405edd31bc9598f567fa30a8b89f73ba5eae60bf28",
+      "soleil": "8c04f103134eaef34655f42d3935c09a6198c8c28aa0ec4b34c86b8389d6bd70"
+    },
+    "20-Clocher": {
+      "apres": "d299dccc2f7d88435d1d1c91ae618329a5ce4e1de9e808259eab7246b72b201d"
+    },
+    "21-Arcature": {
+      "apres": "388d6348e053142aade3442aa6465c7510411de4be98a6e6bb8d4ffdbf264455",
+      "soleil": "c857498756377e4cc80d7846e253443f51f691f006478535c8ab1256c912bf21"
+    },
+    "22-Degré-haut": {
+      "apres": "4a366704a392aba72159b7277fbb16368c196c8cc1ff5a1d44271b8e91dd7f8c"
+    },
+    "23-Sud": {
+      "apres": "fd930982b6ef6d556e14e1d55fc85adca2e140356e9aa0d6afe310917d1fcff6"
+    },
+    "24-Calage": {
+      "apres": "08a6c8d61f23d31710072edf29def816ab0b91e2ed7115062caa18620100eb20"
+    }
+  }
+}
