@@ -1,0 +1,530 @@
+{
+ "collection": "Abords de l’abbaye • d’après photos",
+ "axe": "axe-abbaye.json",
+ "graine": 2026,
+ "facades": [],
+ "objets": [],
+ "fanions": [],
+ "modules": [
+  "abbaye.py"
+ ],
+ "kit": {
+  "potelet-corde": {
+   "mesure": "z",
+   "taille": 0.98,
+   "ancre": [
+    0.5,
+    0.5,
+    0.0
+   ],
+   "tache": "tâche 01a25883-e124-7c08-9938-c68385bd321e"
+  },
+  "corbeille": {
+   "tourner": -90,
+   "mesure": "z",
+   "taille": 0.95,
+   "ancre": [
+    0.5,
+    1.0,
+    0.0
+   ],
+   "tache": "tâche 01a25884-4f89-7dc2-8558-4348c2481824"
+  },
+  "poteau-directionnel": {
+   "mesure": "z",
+   "taille": 3.1,
+   "ancre": [
+    0.5,
+    0.5,
+    0.0
+   ],
+   "tache": "tâche 01a25884-5317-7409-90ce-c48b8856c976"
+  },
+  "gargouille": {
+   "tourner": 180,
+   "mesure": "y",
+   "taille": 1.15,
+   "ancre": [
+    0.5,
+    1.0,
+    0.5
+   ],
+   "tache": "tâche 01a25883-e3ea-7d1b-b6dd-06cb475de597"
+  },
+  "banc-granit": {
+   "mesure": "x",
+   "taille": 1.6,
+   "ancre": [
+    0.5,
+    1.0,
+    0.0
+   ],
+   "tache": "tâche 01a25841-1e5a-7ebb-9cbe-dba1a2bf70ca"
+  },
+  "lanterne-chaine": {
+   "mesure": "z",
+   "taille": 1.0,
+   "ancre": [
+    0.5,
+    1.0,
+    0.72
+   ],
+   "tache": "tâche 01a25841-161b-7eb4-98b1-9726004e9e6f"
+  },
+  "valeriane": {
+   "mesure": "z",
+   "taille": 0.7,
+   "ancre": [
+    0.5,
+    0.9,
+    0.0
+   ],
+   "tache": "tâche 01a25847-78c1-7329-a811-d9cbb966c163"
+  }
+ },
+ "abbaye": {
+  "tons": {
+   "fer": "#1d1c1b",
+   "acier": "#4a4541",
+   "fonte": "#4c5953",
+   "bois": "#6b5440",
+   "bois_vert": "#9db3a4",
+   "plaque": "#1b2420",
+   "vert": "#2f4a3c",
+   "clair": "#dcd9cf",
+   "bleu": "#27476b"
+  },
+  "mains_courantes": [
+   {
+    "nom": "Grand Degré extérieur, contre le mur ouest",
+    "points": [
+     [
+      49.75,
+      60.8
+     ],
+     [
+      49.75,
+      36.2
+     ]
+    ],
+    "z": 40.0,
+    "h": 0.95,
+    "pas": 1.5,
+    "mur": [
+     -1,
+     0
+    ],
+    "portee": 1.9,
+    "ecart": 0.08,
+    "matiere": "fer",
+    "photos": "Commons, Mont Saint-Michel - Abbaye - Chatelet (01) : main courante fine au milieu de la volée ; posée ici contre le mur pour laisser le passage libre"
+   },
+   {
+    "nom": "Escalier du Gouffre, mur est",
+    "points": [
+     [
+      47.75,
+      19.4
+     ],
+     [
+      47.75,
+      11.0
+     ]
+    ],
+    "z": 53.7,
+    "h": 0.95,
+    "pas": 1.0,
+    "mur": [
+     1,
+     0
+    ],
+    "portee": 1.7,
+    "ecart": 0.08,
+    "matiere": "bois",
+    "rayon": 0.022,
+    "photos": "Commons, Mont Saint-Michel - Abbaye - Chatelet (02) : main courante de bois à gauche en montant"
+   }
+  ],
+  "descentes": [
+   {
+    "nom": "façade occidentale, extrémité nord",
+    "x": -34.5,
+    "y": 0.8,
+    "z": 80.0,
+    "d": [
+     0.966,
+     0.259
+    ],
+    "hauteur": 2.7,
+    "cuvette": "pierre",
+    "cuvette_largeur": 0.34,
+    "photos": "Commons, West terrace of Mont Saint-Michel Abbey 09"
+   }
+  ],
+  "panneaux": [
+   {
+    "nom": "Châtelet, base de la tourelle ouest",
+    "type": "mural",
+    "x": 45.7,
+    "y": 23.2,
+    "z": 52.1,
+    "d": [
+     0,
+     -1
+    ],
+    "h": 2.15,
+    "largeur": 0.55,
+    "hauteur": 0.8,
+    "fond": "sombre",
+    "fleche": 1,
+    "photos": "Commons, 2026 Abbaye du Mont Saint-Michel. Entrée du Châtelet"
+   },
+   {
+    "nom": "Châtelet, base de la tourelle est",
+    "type": "mural",
+    "x": 49.9,
+    "y": 23.2,
+    "z": 52.1,
+    "d": [
+     0,
+     -1
+    ],
+    "h": 2.15,
+    "largeur": 0.55,
+    "hauteur": 0.8,
+    "fond": "sombre",
+    "fleche": -1,
+    "photos": "Commons, 2026 Abbaye du Mont Saint-Michel. Entrée du Châtelet"
+   },
+   {
+    "nom": "parvis du Châtelet, stèle",
+    "type": "totem",
+    "x": 51.6,
+    "y": 24.5,
+    "z": 52.05,
+    "d": [
+     1,
+     0
+    ],
+    "largeur": 0.45,
+    "hauteur": 1.45,
+    "fond": "clair",
+    "fleche": -1,
+    "ecart": 0.4,
+    "photos": "Commons, 2026 Abbaye du Mont Saint-Michel. Entrée du Châtelet"
+   },
+   {
+    "nom": "pied du Grand Degré intérieur, stèle fléchée",
+    "type": "totem",
+    "x": 30.2,
+    "y": -5.8,
+    "z": 65.1,
+    "d": [
+     -0.72,
+     0.69
+    ],
+    "largeur": 0.32,
+    "hauteur": 1.5,
+    "fond": "clair",
+    "fleche": 1,
+    "ecart": 0.3,
+    "photos": "Commons, Escalier du Grand Degré (Abbey of Mont Saint-Michel) 03"
+   },
+   {
+    "nom": "portail sud, stèle",
+    "type": "totem",
+    "x": -19.6,
+    "y": -18.0,
+    "z": 80.08,
+    "d": [
+     -0.259,
+     0.966
+    ],
+    "largeur": 0.5,
+    "hauteur": 1.6,
+    "fond": "clair",
+    "ecart": 0.4,
+    "photos": "référence Gaultier"
+   },
+   {
+    "nom": "placette du Grand Degré, pupitre",
+    "type": "pupitre",
+    "x": 57.3,
+    "y": 65.6,
+    "z": 38.55,
+    "d": [
+     0,
+     1
+    ],
+    "largeur": 1.2,
+    "hauteur": 0.8,
+    "fond": "clair",
+    "ecart": 0.45,
+    "photos": "Panoramax thosam c39179fb (t166)",
+    "note": "adossé au mur nord de la placette ; la photo le montre près du mur de gauche"
+   },
+   {
+    "nom": "terrasse de l’Ouest, bâtiment sud",
+    "type": "mural",
+    "x": -37.6,
+    "y": -17.3,
+    "z": 80.0,
+    "d": [
+     0.259,
+     -0.966
+    ],
+    "h": 1.5,
+    "largeur": 0.35,
+    "hauteur": 1.1,
+    "fond": "vert",
+    "bandeau": true,
+    "photos": "Commons, West terrace of Mont Saint-Michel Abbey 01 et 09"
+   }
+  ],
+  "portes": [
+   {
+    "nom": "façade occidentale, porte latérale nord",
+    "objet": "Façade occidentale • parement et arcatures",
+    "materiau": "L’atelier • bleu_fr",
+    "boite": [
+     -34,
+     -6,
+     -26,
+     3.5
+    ],
+    "zmax": 84.5,
+    "vers": [
+     0.966,
+     0.259
+    ],
+    "teinte": "vert",
+    "photos": "référence Portail ; Commons, West terrace 09 : vantaux vert pâle, bleus dans la maquette"
+   },
+   {
+    "nom": "façade occidentale, porte latérale sud",
+    "objet": "Façade occidentale • parement et arcatures",
+    "materiau": "Village  •  Bois ancien",
+    "boite": [
+     -33,
+     -17.5,
+     -25,
+     -10.5
+    ],
+    "zmax": 84.5,
+    "vers": [
+     0.966,
+     0.259
+    ],
+    "teinte": "vert",
+    "photos": "référence Portail : vantaux vert pâle, bruns dans la maquette"
+   }
+  ],
+  "poses": [
+   {
+    "glb": "banc-granit",
+    "nom": "placette, banc 1",
+    "x": 58.2,
+    "y": 58.1,
+    "z": 38.2,
+    "d": [
+     -1,
+     0
+    ],
+    "h": 0.35,
+    "sol": true,
+    "ecart": 0.08,
+    "photos": "Panoramax thosam 444bf716 (t165) : banc contre le mur ; c39179fb (t166)"
+   },
+   {
+    "glb": "banc-granit",
+    "nom": "placette, banc 2",
+    "x": 58.2,
+    "y": 59.9,
+    "z": 38.2,
+    "d": [
+     -1,
+     0
+    ],
+    "h": 0.35,
+    "sol": true,
+    "ecart": 0.08,
+    "photos": "t165, t166"
+   },
+   {
+    "glb": "corbeille",
+    "nom": "placette, corbeille 1",
+    "x": 58.7,
+    "y": 61.0,
+    "z": 38.3,
+    "d": [
+     -1,
+     0
+    ],
+    "h": 0.35,
+    "sol": true,
+    "ecart": 0.06,
+    "photos": "Panoramax thosam 007f3804 (t168)"
+   },
+   {
+    "glb": "corbeille",
+    "nom": "placette, corbeille 2",
+    "x": 57.0,
+    "y": 60.2,
+    "z": 38.3,
+    "d": [
+     0,
+     1
+    ],
+    "h": 0.35,
+    "sol": true,
+    "ecart": 0.06,
+    "photos": "t168"
+   },
+   {
+    "glb": "poteau-directionnel",
+    "nom": "placette, poteau directionnel",
+    "x": 57.2,
+    "y": 62.45,
+    "z": 38.4,
+    "az": 135,
+    "echelle": [
+     0.55,
+     0.55,
+     1.0
+    ],
+    "photos": "t166, t167"
+   },
+   {
+    "glb": "valeriane",
+    "nom": "Grand Degré extérieur, mur ouest 1",
+    "x": 50.2,
+    "y": 56.0,
+    "z": 42.5,
+    "d": [
+     -1,
+     0
+    ],
+    "h": 2.6,
+    "photos": "Commons, Chatelet (01)"
+   },
+   {
+    "glb": "valeriane",
+    "nom": "Grand Degré extérieur, mur ouest 2",
+    "x": 50.2,
+    "y": 51.5,
+    "z": 44.0,
+    "d": [
+     -1,
+     0
+    ],
+    "h": 3.6,
+    "angle": 9,
+    "photos": "Commons, Chatelet (01)"
+   },
+   {
+    "glb": "valeriane",
+    "nom": "Grand Degré extérieur, mur ouest 3",
+    "x": 50.2,
+    "y": 46.0,
+    "z": 46.4,
+    "d": [
+     -1,
+     0
+    ],
+    "h": 1.9,
+    "angle": -7,
+    "photos": "Commons, Chatelet (01)"
+   },
+   {
+    "glb": "valeriane",
+    "nom": "Grand Degré extérieur, mur ouest 4",
+    "x": 50.2,
+    "y": 40.5,
+    "z": 48.7,
+    "d": [
+     -1,
+     0
+    ],
+    "h": 2.9,
+    "photos": "Commons, Chatelet (01)"
+   },
+   {
+    "glb": "lanterne-chaine",
+    "nom": "pied du Grand Degré intérieur",
+    "x": 30.8,
+    "y": -5.2,
+    "z": 65.2,
+    "d": [
+     0.72,
+     -0.69
+    ],
+    "h": 3.9,
+    "photos": "référence Machicoulis"
+   },
+   {
+    "glb": "banc-granit",
+    "nom": "Saut-Gaultier, mur ouest",
+    "x": -23.2,
+    "y": -23.0,
+    "z": 80.08,
+    "d": [
+     -1,
+     0
+    ],
+    "sol": true,
+    "ecart": 0.08,
+    "photos": "référence Gaultier ; Panoramax mapcomplete 4c55f9ad"
+   },
+   {
+    "glb": "gargouille",
+    "nom": "portail sud, épaule est du gâble",
+    "x": -18.93,
+    "y": -18.43,
+    "z": 80.08,
+    "d": [
+     -0.259,
+     0.966
+    ],
+    "h": 6.0,
+    "ecart": -0.1,
+    "photos": "référence Gaultier"
+   }
+  ],
+  "barrieres": [
+   {
+    "nom": "portail sud, baie est",
+    "points": [
+     [
+      -21.75,
+      -16.75
+     ],
+     [
+      -20.7,
+      -16.5
+     ]
+    ],
+    "z": 80.08,
+    "corde": "noire",
+    "photos": "référence Gaultier"
+   },
+   {
+    "nom": "parvis du Châtelet",
+    "points": [
+     [
+      51.7,
+      25.6
+     ],
+     [
+      51.7,
+      27.2
+     ]
+    ],
+    "z": 52.0,
+    "corde": "chanvre",
+    "photos": "Commons, 2026 Abbaye du Mont Saint-Michel. Entrée du Châtelet"
+   }
+  ],
+  "collection": "Abords de l’abbaye • compléments d’après photos",
+  "note_collection": "rue.py pose une propriété de scène « Habillage • <collection> », limitée à 63 octets : le nom demandé par le brief en ferait 69. La configuration porte donc un nom court et le module renomme la collection à la fin."
+ }
+}

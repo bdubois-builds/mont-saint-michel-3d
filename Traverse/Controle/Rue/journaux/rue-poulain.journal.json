@@ -1,0 +1,137 @@
+[
+ {
+  "ouvrage": "crête du glacis existant",
+  "points": 13,
+  "pente_m_par_m": 1.821,
+  "angle": 61.2,
+  "z_jonction": 56.96,
+  "etat": "relevé"
+ },
+ {
+  "ouvrage": "glacis et rampants",
+  "pied": [
+   -18.15,
+   -53.4,
+   34.68
+  ],
+  "tete": [
+   -18.79,
+   -31.4,
+   69.3
+  ],
+  "longueur_en_pente": 42.21,
+  "largeur": 2.3,
+  "glacis": 1.3,
+  "surelevation_max": 3.61,
+  "supports": {
+   "Versants et grève du Mont": 31,
+   "Tribunes et bâtiments monastiques": 14
+  },
+  "joues": [
+   {
+    "cote": "ouest",
+    "tete": 53.98,
+    "pied": 50.62,
+    "sous": "Tribunes et bâtiments monastiques"
+   },
+   {
+    "cote": "est",
+    "tete": 55.34,
+    "pied": 52.01,
+    "sous": "Tribunes et bâtiments monastiques"
+   }
+  ],
+  "triangles": 740,
+  "etat": "construit"
+ },
+ {
+  "ouvrage": "voie du traîneau",
+  "longrines": 2,
+  "traverses": 77,
+  "ecartement": 0.64,
+  "triangles": 1980,
+  "etat": "construit"
+ },
+ {
+  "degagement": "Blocs du rivage • 11",
+  "instances": 1,
+  "modeles": [
+   "Granite • éclat 11"
+  ],
+  "etat": "masquées par modificateur (rien supprimé)"
+ },
+ {
+  "degagement": "Blocs du rivage • 15",
+  "instances": 2,
+  "modeles": [
+   "Granite • éclat 15"
+  ],
+  "etat": "masquées par modificateur (rien supprimé)"
+ },
+ {
+  "degagement": "Buisson 509",
+  "pos": [
+   -19.18,
+   -38.4,
+   51.95
+  ],
+  "etat": "objet masqué (hide_render, hide_viewport), rien supprimé"
+ },
+ {
+  "degagement": "Buisson 710",
+  "pos": [
+   -16.78,
+   -52.2,
+   34.79
+  ],
+  "etat": "objet masqué (hide_render, hide_viewport), rien supprimé"
+ },
+ {
+  "degagement": "Dalles en bancs • 01",
+  "instances": 2,
+  "modeles": [
+   "Granite • éclat 01"
+  ],
+  "etat": "masquées par modificateur (rien supprimé)"
+ },
+ {
+  "degagement": "Dalles en bancs • 04",
+  "instances": 2,
+  "modeles": [
+   "Granite • éclat 04"
+  ],
+  "etat": "masquées par modificateur (rien supprimé)"
+ },
+ {
+  "degagement": "Dalles en bancs • 05",
+  "instances": 1,
+  "modeles": [
+   "Granite • éclat 05"
+  ],
+  "etat": "masquées par modificateur (rien supprimé)"
+ },
+ {
+  "degagement": "Dalles en bancs • 07",
+  "instances": 2,
+  "modeles": [
+   "Granite • éclat 07"
+  ],
+  "etat": "masquées par modificateur (rien supprimé)"
+ },
+ {
+  "degagement": "Fougères",
+  "instances": 2,
+  "modeles": [
+   "Modèle • Fougères"
+  ],
+  "etat": "masquées par modificateur (rien supprimé)"
+ },
+ {
+  "degagement": "Graminées",
+  "instances": 3,
+  "modeles": [
+   "Modèle • Graminées"
+  ],
+  "etat": "masquées par modificateur (rien supprimé)"
+ }
+]

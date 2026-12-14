@@ -1,0 +1,143 @@
+{
+ "objets": [
+  {
+   "fichier": "enseigne-coquille.glb",
+   "octets": 1424568,
+   "sha256": "e0b4fa8f6ed586c1a3bdaf9fcabc6ddb913f71af6b3becac5a27b16790333d0a",
+   "generateur": "Tripo 3D, texte vers modèle, HD v3.5-20261108, textures PBR 2K",
+   "date": "2026-12-08",
+   "tache": "01a25814-ec50-700a-ae03-5cb1c4bedaf1",
+   "modele": "01a25815-fef0-7d08-908f-85d71fddc23f",
+   "prompt": "A medieval-style hanging shop sign: an ornate black wrought-iron wall bracket with curled scrollwork, from which hangs an oval dark green painted wooden signboard with a gilded scallop shell emblem in relief, no text, weathered paint, old French village street sign, single isolated object",
+   "adaptations": "décodage meshopt, déquantification, textures ramenées à 1024 px (convertir.mjs)",
+   "pose": {
+    "mesure": "y",
+    "taille": 1.15,
+    "ancre": [
+     0.5,
+     1.0,
+     0.72
+    ],
+    "tache": "tâche 01a25814-ec50-700a-ae03-5cb1c4bedaf1"
+   }
+  },
+  {
+   "fichier": "enseigne-voilier.glb",
+   "octets": 1484216,
+   "sha256": "ee30539f97cf9f6803bb33e7220f45e13678a3f8bf1885d53d53be1d8e983191",
+   "generateur": "Tripo 3D, texte vers modèle, HD v3.5-20261108, textures PBR 2K",
+   "date": "2026-12-08",
+   "tache": "01a25814-ef4b-7a3c-88f3-dc60896723b0",
+   "modele": "01a25816-063d-7437-892a-44bc02dd3e5f",
+   "prompt": "A medieval-style hanging shop sign: an ornate black wrought-iron wall bracket with spiral scrollwork, from which hangs a shield-shaped dark red painted wooden signboard with a gilded sailing ship emblem in relief, no text, weathered paint, old French village street sign, single isolated object",
+   "adaptations": "décodage meshopt, déquantification, textures ramenées à 1024 px (convertir.mjs)",
+   "pose": {
+    "mesure": "y",
+    "taille": 1.05,
+    "ancre": [
+     0.5,
+     1.0,
+     0.72
+    ],
+    "tache": "tâche 01a25814-ef4b-7a3c-88f3-dc60896723b0"
+   }
+  },
+  {
+   "fichier": "lanterne.glb",
+   "octets": 1316804,
+   "sha256": "74c3463f94a91bdd15520a8ffde4390f8b956b49475f486fadfdefc18c63a8bb",
+   "generateur": "Tripo 3D, texte vers modèle, HD v3.5-20261108, textures PBR 2K",
+   "date": "2026-12-08",
+   "tache": "01a25814-f24b-79dc-b656-f61ea0a28d9b",
+   "modele": "01a25816-1c78-715d-9a18-a107b7ceb350",
+   "prompt": "An antique four-sided street lantern with clear glass panes and a black iron frame with a small pointed cap, mounted on a curved wrought-iron wall bracket with a scroll, old French town gas-lamp style, single isolated object",
+   "adaptations": "décodage meshopt, déquantification, textures ramenées à 1024 px (convertir.mjs)",
+   "pose": {
+    "mesure": "z",
+    "taille": 0.95,
+    "ancre": [
+     0.5,
+     1.0,
+     0.22
+    ],
+    "tache": "tâche 01a25814-f24b-79dc-b656-f61ea0a28d9b"
+   }
+  },
+  {
+   "fichier": "porte-menu.glb",
+   "octets": 891140,
+   "sha256": "861523f7361dc902d134ff22b98bebac77af5ace706b2aebcbe2f21e70a33f9c",
+   "generateur": "Tripo 3D, texte vers modèle, HD v3.5-20261108, textures PBR 2K",
+   "date": "2026-12-08",
+   "tache": "01a25814-f549-7952-b925-b88d2ea96cb8",
+   "modele": "01a25816-4233-7c3f-b8ff-6f08c6ceba18",
+   "prompt": "A wall-mounted restaurant menu display case: flat rectangular dark red painted wooden frame with a glass front and a small arched wooden pediment on top, cream paper sheets pinned inside with no readable text, traditional French bistro, single isolated object",
+   "adaptations": "décodage meshopt, déquantification, textures ramenées à 1024 px (convertir.mjs)",
+   "pose": {
+    "tourner": -90,
+    "mesure": "x",
+    "taille": 0.8,
+    "ancre": [
+     0.5,
+     1.0,
+     0.5
+    ],
+    "tache": "tâche 01a25814-f549-7952-b925-b88d2ea96cb8"
+   }
+  },
+  {
+   "fichier": "pot-fleurs.glb",
+   "octets": 1054976,
+   "sha256": "b115dc447e66634c75e48bdff657243ff967f184f96be5922f96e6a43cddf377",
+   "generateur": "Tripo 3D, texte vers modèle, HD v3.5-20261108, textures PBR 2K",
+   "date": "2026-12-08",
+   "tache": "01a25815-1ece-7961-9180-2a019b9b241c",
+   "modele": "01a25816-a36e-7be3-8928-a9529b563d2e",
+   "prompt": "A round glazed dark red ceramic flower pot filled with blooming pink and yellow kalanchoe flowers and green leaves, single isolated object",
+   "adaptations": "décodage meshopt, déquantification, textures ramenées à 1024 px (convertir.mjs)",
+   "pose": {
+    "mesure": "z",
+    "taille": 0.55,
+    "ancre": [
+     0.5,
+     0.5,
+     0.0
+    ],
+    "tache": "tâche 01a25815-1ece-7961-9180-2a019b9b241c"
+   }
+  },
+  {
+   "fichier": "presentoir-cartes.glb",
+   "octets": 1667736,
+   "sha256": "8e2a6d99a8de81ef6d634e2a5a5ede0fbb1623ea1f8713cb2996a042c8052ae3",
+   "generateur": "Tripo 3D, texte vers modèle, HD v3.5-20261108, textures PBR 2K",
+   "date": "2026-12-08",
+   "tache": "01a25815-21bf-7557-b75c-7ebf388dd1dc",
+   "modele": "01a25816-4b4c-7ee3-9204-a3dc8fa2ea00",
+   "prompt": "A rotating wire postcard display stand: tall black metal spinner rack on a round base filled with rows of colorful landscape postcards, souvenir shop, single isolated object",
+   "adaptations": "décodage meshopt, déquantification, textures ramenées à 1024 px (convertir.mjs)",
+   "pose": {
+    "mesure": "z",
+    "taille": 1.75,
+    "ancre": [
+     0.5,
+     0.5,
+     0.0
+    ],
+    "tache": "tâche 01a25815-21bf-7557-b75c-7ebf388dd1dc"
+   }
+  }
+ ],
+ "non_integres": [
+  {
+   "nom": "tonneau",
+   "tache": "01a25815-2838-76d0-9aec-5efab127428f",
+   "prompt": "An old oak cider barrel standing upright with rusty iron hoops, weathered wood, single isolated object"
+  },
+  {
+   "nom": "goeland",
+   "tache": "01a25815-2b2b-7977-8ea5-1e172f66777e",
+   "prompt": "A realistic European herring gull standing still, white body, grey wings with black tips, yellow beak with a red spot, pink legs, single isolated bird"
+  }
+ ]
+}

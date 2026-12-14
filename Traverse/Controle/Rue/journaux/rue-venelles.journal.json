@@ -1,0 +1,63 @@
+[
+ {
+  "ouvrage": "croix du cimetière",
+  "centre": [
+   94.1,
+   -21.0
+  ],
+  "sol": 27.42,
+  "denivele_emprise": 0.2,
+  "hauteur": 4.01,
+  "triangles": 112,
+  "etat": "construit"
+ },
+ {
+  "main_courante": "Escalier des Monteux • 52 marches",
+  "points": 63,
+  "cote": "droite",
+  "distance_mur": 0.74,
+  "triangles": 2464,
+  "etat": "construit"
+ },
+ {
+  "main_courante": "Escalier des Monteux • 21 marches",
+  "points": 20,
+  "cote": "gauche",
+  "distance_mur": 0.64,
+  "triangles": 792,
+  "etat": "construit"
+ },
+ {
+  "main_courante": "Escaliers de la Truie qui File • 8 marches",
+  "points": 8,
+  "cote": "gauche",
+  "distance_mur": 0.82,
+  "triangles": 352,
+  "etat": "construit"
+ },
+ {
+  "main_courante": "Escaliers de la Truie qui File • 7 marches",
+  "points": 7,
+  "cote": "gauche",
+  "distance_mur": 0.68,
+  "triangles": 324,
+  "etat": "construit"
+ },
+ {
+  "main_courante": "Escalier des Monteux • 4 marches",
+  "etat": "trop courte"
+ },
+ {
+  "masque": "Saint-Pierre • Jeanne d’Arc • évocation",
+  "raison": "remplacée par la statue en bronze patiné et son socle refait"
+ },
+ {
+  "statue": "Statue du parvis • bronze patiné",
+  "pied": [
+   102.46,
+   10.62,
+   24.35
+  ],
+  "etat": "posée"
+ }
+]

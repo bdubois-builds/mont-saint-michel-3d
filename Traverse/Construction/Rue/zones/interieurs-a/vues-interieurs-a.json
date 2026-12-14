@@ -1,0 +1,98 @@
+[
+ {
+  "key": "rue042",
+  "titre": "La Bolée du Guet • depuis la rue",
+  "x": 91.085,
+  "y": -92.269,
+  "z": 7.61,
+  "az": 309.1,
+  "pitch": -2.0,
+  "fov": 72.0,
+  "h": 1.55,
+  "expo": 0.17
+ },
+ {
+  "key": "c1",
+  "titre": "La Bolée du Guet • entrée",
+  "x": 88.344,
+  "y": -89.02,
+  "z": 7.73,
+  "az": 274.5,
+  "pitch": -5.3,
+  "fov": 93.3,
+  "h": 1.5,
+  "expo": 1.0
+ },
+ {
+  "key": "c2",
+  "titre": "La Bolée du Guet • âtre",
+  "x": 86.333,
+  "y": -87.699,
+  "z": 7.73,
+  "az": 259.1,
+  "pitch": -10.5,
+  "fov": 84.0,
+  "h": 1.42,
+  "expo": 1.0
+ },
+ {
+  "key": "c3",
+  "titre": "La Bolée du Guet • vers la rue",
+  "x": 84.868,
+  "y": -87.147,
+  "z": 7.73,
+  "az": 154.2,
+  "pitch": -5.3,
+  "fov": 93.3,
+  "h": 1.55,
+  "expo": 1.0
+ },
+ {
+  "key": "rue083",
+  "titre": "Aux Sablés de la Grève • depuis la rue",
+  "x": 107.07,
+  "y": -55.977,
+  "z": 10.42,
+  "az": 122.6,
+  "pitch": -2.0,
+  "fov": 96.0,
+  "h": 1.55,
+  "expo": 0.17
+ },
+ {
+  "key": "b1",
+  "titre": "Aux Sablés de la Grève • entrée",
+  "x": 110.206,
+  "y": -56.231,
+  "z": 10.64,
+  "az": 148.9,
+  "pitch": -5.5,
+  "fov": 93.3,
+  "h": 1.5,
+  "expo": 1.0
+ },
+ {
+  "key": "b2",
+  "titre": "Aux Sablés de la Grève • comptoir",
+  "x": 111.694,
+  "y": -57.216,
+  "z": 10.64,
+  "az": 168.5,
+  "pitch": -7.5,
+  "fov": 81.2,
+  "h": 1.45,
+  "expo": 1.0
+ },
+ {
+  "key": "b3",
+  "titre": "Aux Sablés de la Grève • vers la rue",
+  "x": 113.555,
+  "y": -58.083,
+  "z": 10.64,
+  "az": 268.0,
+  "pitch": -6.0,
+  "fov": 93.3,
+  "h": 1.55,
+  "expo": 1.0
+ }
+]

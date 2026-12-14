@@ -1,0 +1,822 @@
+[
+ {
+  "piece": "Auberge Saint-Pierre",
+  "objet": "Auberge • chat • 00",
+  "pos": [
+   105.67,
+   -80.19,
+   8.294
+  ],
+  "support": "Dalles en pierre blonde",
+  "hauteur_sur_sol": -0.0,
+  "dims": [
+   0.284,
+   0.461,
+   0.274
+  ],
+  "etat": "posé"
+ },
+ {
+  "piece": "Auberge Saint-Pierre",
+  "objet": "Auberge • panier-buches • 01",
+  "avertissement": "assise inégale",
+  "ecart": 0.758,
+  "support": "Dalles en pierre blonde"
+ },
+ {
+  "piece": "Auberge Saint-Pierre",
+  "objet": "Auberge • panier-buches • 01",
+  "pos": [
+   105.05,
+   -81.64,
+   8.294
+  ],
+  "support": "Dalles en pierre blonde",
+  "hauteur_sur_sol": -0.0,
+  "dims": [
+   0.569,
+   0.568,
+   0.489
+  ],
+  "etat": "posé"
+ },
+ {
+  "piece": "Auberge Saint-Pierre",
+  "objet": "Auberge • marmite • 02",
+  "pos": [
+   105.4,
+   -81.05,
+   8.292
+  ],
+  "support": "Dalles en pierre blonde",
+  "hauteur_sur_sol": -0.002,
+  "dims": [
+   0.376,
+   0.505,
+   0.221
+  ],
+  "etat": "posé"
+ },
+ {
+  "piece": "Auberge Saint-Pierre",
+  "objet": "Auberge • pichet • 03",
+  "pos": [
+   102.98,
+   -81.86,
+   9.052
+  ],
+  "support": "Saint-Pierre • Table et chemins de lin.004",
+  "hauteur_sur_sol": 0.758,
+  "dims": [
+   0.158,
+   0.176,
+   0.241
+  ],
+  "etat": "posé"
+ },
+ {
+  "piece": "Auberge Saint-Pierre",
+  "objet": "Auberge • bolee • 04",
+  "pos": [
+   103.2,
+   -81.95,
+   9.055
+  ],
+  "support": "Saint-Pierre • Table et chemins de lin.004",
+  "hauteur_sur_sol": 0.761,
+  "dims": [
+   0.124,
+   0.124,
+   0.06
+  ],
+  "etat": "posé"
+ },
+ {
+  "piece": "Auberge Saint-Pierre",
+  "objet": "Auberge • bolee • 05",
+  "avertissement": "assise inégale",
+  "ecart": 0.074,
+  "support": "Saint-Pierre • Couvert • éventail en lin et cristaller.011"
+ },
+ {
+  "piece": "Auberge Saint-Pierre",
+  "objet": "Auberge • bolee • 05",
+  "pos": [
+   103.42,
+   -81.64,
+   9.067
+  ],
+  "support": "Saint-Pierre • Couvert • éventail en lin et cristaller.011",
+  "hauteur_sur_sol": 0.773,
+  "dims": [
+   0.124,
+   0.124,
+   0.06
+  ],
+  "etat": "posé"
+ },
+ {
+  "piece": "Auberge Saint-Pierre",
+  "objet": "Auberge • plateau • 06",
+  "pos": [
+   105.02,
+   -81.93,
+   9.054
+  ],
+  "support": "Saint-Pierre • Table et chemins de lin.005",
+  "hauteur_sur_sol": 0.76,
+  "dims": [
+   0.494,
+   0.449,
+   0.025
+  ],
+  "etat": "posé"
+ },
+ {
+  "piece": "Auberge Saint-Pierre",
+  "objet": "Auberge • miche • 07",
+  "pos": [
+   105.02,
+   -81.93,
+   9.079
+  ],
+  "support": "Saint-Pierre • Table et chemins de lin.005",
+  "hauteur_sur_sol": 0.785,
+  "dims": [
+   0.263,
+   0.268,
+   0.099
+  ],
+  "etat": "posé"
+ },
+ {
+  "piece": "Grès de la baie",
+  "objet": "Grès • tour-potier • 08",
+  "pos": [
+   101.6,
+   -59.6,
+   10.202
+  ],
+  "support": "Plancher • chêne posé à joints perdus",
+  "hauteur_sur_sol": -0.001,
+  "dims": [
+   0.965,
+   0.599,
+   0.65
+  ],
+  "etat": "posé"
+ },
+ {
+  "piece": "Grès de la baie",
+  "objet": "Grès • panier-paille • 09",
+  "pos": [
+   102.54,
+   -59.72,
+   10.202
+  ],
+  "support": "Plancher • chêne posé à joints perdus",
+  "hauteur_sur_sol": -0.001,
+  "dims": [
+   0.396,
+   0.535,
+   0.338
+  ],
+  "etat": "posé"
+ },
+ {
+  "piece": "Grès de la baie",
+  "objet": "Grès • poteries • 10",
+  "pos": [
+   101.19,
+   -57.38,
+   11.211
+  ],
+  "support": "Atelier • Comptoir",
+  "hauteur_sur_sol": 1.008,
+  "dims": [
+   0.436,
+   0.435,
+   0.309
+  ],
+  "etat": "posé"
+ },
+ {
+  "piece": "Grès de la baie",
+  "objet": "Grès • balance • 11",
+  "pos": [
+   101.0,
+   -57.79,
+   11.211
+  ],
+  "support": "Atelier • Comptoir",
+  "hauteur_sur_sol": 1.008,
+  "dims": [
+   0.211,
+   0.433,
+   0.202
+  ],
+  "etat": "posé"
+ },
+ {
+  "piece": "Grès de la baie",
+  "objet": "Grès • pile • 12",
+  "avertissement": "assise inégale",
+  "ecart": 1.009,
+  "support": "Atelier • Comptoir"
+ },
+ {
+  "piece": "Grès de la baie",
+  "objet": "Grès • pile • 12",
+  "pos": [
+   101.49,
+   -57.03,
+   11.211
+  ],
+  "support": "Atelier • Comptoir",
+  "hauteur_sur_sol": 1.008,
+  "dims": [
+   0.479,
+   0.441,
+   0.016
+  ],
+  "etat": "posé"
+ },
+ {
+  "piece": "Maison des venelles",
+  "objet": "Venelles • plaid • 13",
+  "avertissement": "assise inégale",
+  "ecart": 0.466,
+  "support": "Maison · Canapé en lin"
+ },
+ {
+  "piece": "Maison des venelles",
+  "objet": "Venelles • plaid • 13",
+  "pos": [
+   84.95,
+   -31.62,
+   29.643
+  ],
+  "support": "Maison · Canapé en lin",
+  "hauteur_sur_sol": 0.478,
+  "dims": [
+   0.598,
+   0.542,
+   0.05
+  ],
+  "etat": "posé"
+ },
+ {
+  "piece": "Maison des venelles",
+  "objet": "Venelles • corbeille-ouvrage • 14",
+  "pos": [
+   83.3,
+   -31.6,
+   29.177
+  ],
+  "support": "Maison · Tapis tissé",
+  "hauteur_sur_sol": 0.012,
+  "dims": [
+   0.319,
+   0.321,
+   0.345
+  ],
+  "etat": "posé"
+ },
+ {
+  "piece": "Maison des venelles",
+  "objet": "Venelles • sabots • 15",
+  "pos": [
+   82.05,
+   -31.85,
+   29.165
+  ],
+  "support": "Plancher • chêne posé à joints perdus.001",
+  "hauteur_sur_sol": -0.0,
+  "dims": [
+   0.736,
+   0.606,
+   0.305
+  ],
+  "etat": "posé"
+ },
+ {
+  "piece": "Maison des venelles",
+  "objet": "Venelles • livres • 16",
+  "pos": [
+   85.75,
+   -32.35,
+   29.165
+  ],
+  "support": "Plancher • chêne posé à joints perdus.001",
+  "hauteur_sur_sol": 0.0,
+  "dims": [
+   0.148,
+   0.197,
+   0.194
+  ],
+  "etat": "posé"
+ },
+ {
+  "piece": "Maison des venelles",
+  "objet": "Venelles • egouttoir • 17",
+  "pos": [
+   86.33,
+   -34.1,
+   30.075
+  ],
+  "support": "Maison · Meubles peints, évier et crédence",
+  "hauteur_sur_sol": 0.91,
+  "dims": [
+   0.366,
+   0.472,
+   0.13
+  ],
+  "etat": "posé"
+ },
+ {
+  "piece": "Maison des venelles",
+  "objet": "Venelles • assiette • 18",
+  "pos": [
+   86.33,
+   -34.1,
+   30.195
+  ],
+  "support": "Maison · Meubles peints, évier et crédence",
+  "hauteur_sur_sol": 1.03,
+  "dims": [
+   0.26,
+   0.256,
+   0.054
+  ],
+  "etat": "posé"
+ },
+ {
+  "piece": "Maison des venelles",
+  "objet": "Venelles • bougeoir • 19",
+  "pos": [
+   82.75,
+   -34.55,
+   29.929
+  ],
+  "support": "Maison · Table de ferme",
+  "hauteur_sur_sol": 0.764,
+  "dims": [
+   0.071,
+   0.072,
+   0.17
+  ],
+  "etat": "posé"
+ },
+ {
+  "piece": "Maison des venelles",
+  "objet": "Venelles • bouquet • 20",
+  "avertissement": "assise inégale",
+  "ecart": 0.15,
+  "support": "Maison · Vaisselle, herbes fraîches et ustensiles"
+ },
+ {
+  "piece": "Maison des venelles",
+  "objet": "Venelles • bouquet • 20",
+  "pos": [
+   85.69,
+   -35.9,
+   30.225
+  ],
+  "support": "Maison · Vaisselle, herbes fraîches et ustensiles",
+  "hauteur_sur_sol": 1.06,
+  "dims": [
+   0.165,
+   0.277,
+   0.425
+  ],
+  "etat": "posé"
+ },
+ {
+  "piece": "Le Fournil du Mont",
+  "objet": "Fournil • sac-farine • 21",
+  "pos": [
+   107.62,
+   -29.95,
+   14.782
+  ],
+  "support": "Plancher • chêne posé à joints perdus.002",
+  "hauteur_sur_sol": 0.004,
+  "dims": [
+   0.392,
+   0.553,
+   0.67
+  ],
+  "etat": "posé"
+ },
+ {
+  "piece": "Le Fournil du Mont",
+  "objet": "Fournil • sac-farine • 22",
+  "pos": [
+   107.58,
+   -30.55,
+   14.782
+  ],
+  "support": "Plancher • chêne posé à joints perdus.002",
+  "hauteur_sur_sol": 0.004,
+  "dims": [
+   0.4,
+   0.565,
+   0.684
+  ],
+  "etat": "posé"
+ },
+ {
+  "piece": "Le Fournil du Mont",
+  "objet": "Fournil • pelle • 23",
+  "pos": [
+   107.45,
+   -29.35,
+   14.781
+  ],
+  "support": "Plancher • chêne posé à joints perdus.002",
+  "hauteur_sur_sol": 0.003,
+  "dims": [
+   0.426,
+   0.3,
+   1.86
+  ],
+  "etat": "posé"
+ },
+ {
+  "piece": "Le Fournil du Mont",
+  "objet": "Fournil • bannetons • 24",
+  "pos": [
+   108.3,
+   -28.35,
+   15.748
+  ],
+  "support": "Fournil • Comptoirs, étagères, poutres et tapis de carreaux",
+  "hauteur_sur_sol": 0.97,
+  "dims": [
+   0.251,
+   0.252,
+   0.322
+  ],
+  "etat": "posé"
+ },
+ {
+  "piece": "Le Fournil du Mont",
+  "objet": "Fournil • pains-varies • 25",
+  "avertissement": "assise inégale",
+  "ecart": 0.323,
+  "support": "Fournil • Comptoirs, étagères, poutres et tapis de carreaux"
+ },
+ {
+  "piece": "Le Fournil du Mont",
+  "objet": "Fournil • pains-varies • 25",
+  "pos": [
+   110.95,
+   -28.45,
+   15.748
+  ],
+  "support": "Fournil • Comptoirs, étagères, poutres et tapis de carreaux",
+  "hauteur_sur_sol": 0.97,
+  "dims": [
+   0.335,
+   0.533,
+   0.128
+  ],
+  "etat": "posé"
+ },
+ {
+  "piece": "Le Fournil du Mont",
+  "objet": "Fournil • miche • 26",
+  "avertissement": "assise inégale",
+  "ecart": 0.057,
+  "support": "Fournil • Planche, ingrédients, ustensiles et balance"
+ },
+ {
+  "piece": "Le Fournil du Mont",
+  "objet": "Fournil • miche • 26",
+  "pos": [
+   108.8,
+   -28.45,
+   15.805
+  ],
+  "support": "Fournil • Planche, ingrédients, ustensiles et balance",
+  "hauteur_sur_sol": 1.027,
+  "dims": [
+   0.268,
+   0.273,
+   0.101
+  ],
+  "etat": "posé"
+ },
+ {
+  "piece": "Le Fournil du Mont",
+  "objet": "Fournil • miche • 27",
+  "pos": [
+   109.1,
+   -28.6,
+   15.748
+  ],
+  "support": "Fournil • Comptoirs, étagères, poutres et tapis de carreaux",
+  "hauteur_sur_sol": 0.97,
+  "dims": [
+   0.266,
+   0.271,
+   0.1
+  ],
+  "etat": "posé"
+ },
+ {
+  "piece": "Le Fournil du Mont",
+  "objet": "Fournil • torchon • 28",
+  "pos": [
+   108.0,
+   -29.18,
+   15.748
+  ],
+  "support": "Fournil • Comptoirs, étagères, poutres et tapis de carreaux",
+  "hauteur_sur_sol": 0.97,
+  "dims": [
+   0.32,
+   0.03,
+   0.4
+  ],
+  "etat": "posé"
+ },
+ {
+  "piece": "L’Atelier des Marées",
+  "objet": "Marées • encres-rouleaux • 29",
+  "pos": [
+   107.4,
+   -8.45,
+   18.411
+  ],
+  "support": "Estampe • Établi, plaque et outils du graveur",
+  "hauteur_sur_sol": 0.897,
+  "dims": [
+   0.385,
+   0.398,
+   0.116
+  ],
+  "etat": "posé"
+ },
+ {
+  "piece": "L’Atelier des Marées",
+  "objet": "Marées • pile • 30",
+  "pos": [
+   105.35,
+   -10.05,
+   18.479
+  ],
+  "support": "Estampe • Cartonniers, estampes et bibliothèque",
+  "hauteur_sur_sol": 0.965,
+  "dims": [
+   0.408,
+   0.544,
+   0.035
+  ],
+  "etat": "posé"
+ },
+ {
+  "piece": "L’Atelier des Marées",
+  "objet": "Marées • pile • 31",
+  "avertissement": "assise inégale",
+  "ecart": 0.092,
+  "support": "Estampe • Établi, plaque et outils du graveur"
+ },
+ {
+  "piece": "L’Atelier des Marées",
+  "objet": "Marées • pile • 31",
+  "pos": [
+   108.55,
+   -8.35,
+   18.494
+  ],
+  "support": "Estampe • Établi, plaque et outils du graveur",
+  "hauteur_sur_sol": 0.98,
+  "dims": [
+   0.449,
+   0.332,
+   0.022
+  ],
+  "etat": "posé"
+ },
+ {
+  "piece": "L’Atelier des Marées",
+  "objet": "Marées • etendoir • 32",
+  "pos": [
+   106.6,
+   -11.95,
+   17.513
+  ],
+  "support": "Plancher • chêne posé à joints perdus.003",
+  "hauteur_sur_sol": -0.001,
+  "dims": [
+   1.3,
+   0.016,
+   0.375
+  ],
+  "etat": "posé"
+ },
+ {
+  "piece": "L’Atelier des Marées",
+  "objet": "Marées • livres • 33",
+  "avertissement": "assise inégale",
+  "ecart": 0.156,
+  "support": "Estampe • Cartonniers, estampes et bibliothèque"
+ },
+ {
+  "piece": "L’Atelier des Marées",
+  "objet": "Marées • livres • 33",
+  "pos": [
+   105.3,
+   -11.2,
+   18.583
+  ],
+  "support": "Estampe • Cartonniers, estampes et bibliothèque",
+  "hauteur_sur_sol": 1.069,
+  "dims": [
+   0.155,
+   0.206,
+   0.203
+  ],
+  "etat": "posé"
+ },
+ {
+  "piece": "Le Cabinet de marine",
+  "objet": "Marine • globe • 34",
+  "pos": [
+   128.05,
+   19.55,
+   18.768
+  ],
+  "support": "Marine · Tapis à médaillons",
+  "hauteur_sur_sol": 0.505,
+  "dims": [
+   0.363,
+   0.372,
+   0.443
+  ],
+  "etat": "posé"
+ },
+ {
+  "piece": "Le Cabinet de marine",
+  "objet": "Marine • coffre-marin • 35",
+  "pos": [
+   128.05,
+   19.4,
+   18.275
+  ],
+  "support": "Marine · Tapis à médaillons",
+  "hauteur_sur_sol": 0.012,
+  "dims": [
+   0.809,
+   0.559,
+   0.514
+  ],
+  "etat": "posé"
+ },
+ {
+  "piece": "Le Cabinet de marine",
+  "objet": "Marine • sextant • 36",
+  "pos": [
+   128.05,
+   19.15,
+   18.768
+  ],
+  "support": "Marine · Tapis à médaillons",
+  "hauteur_sur_sol": 0.505,
+  "dims": [
+   0.294,
+   0.248,
+   0.311
+  ],
+  "etat": "posé"
+ },
+ {
+  "piece": "Le Cabinet de marine",
+  "objet": "Marine • cordage • 37",
+  "pos": [
+   128.75,
+   18.95,
+   18.263
+  ],
+  "support": "Plancher • chêne posé à joints perdus.004",
+  "hauteur_sur_sol": -0.0,
+  "dims": [
+   0.554,
+   0.551,
+   0.029
+  ],
+  "etat": "posé"
+ },
+ {
+  "piece": "Le Cabinet de marine",
+  "objet": "Marine • lampe-tempete • 38",
+  "pos": [
+   128.35,
+   18.85,
+   18.263
+  ],
+  "support": "Plancher • chêne posé à joints perdus.004",
+  "hauteur_sur_sol": 0.0,
+  "dims": [
+   0.112,
+   0.151,
+   0.296
+  ],
+  "etat": "posé"
+ },
+ {
+  "piece": "Maison des venelles",
+  "lumiere": "Venelles • appoint 0",
+  "w": 6,
+  "pos": [
+   83.4,
+   -33.4,
+   31.07
+  ],
+  "etat": "allumée"
+ },
+ {
+  "piece": "Le Cabinet de marine",
+  "lumiere": "Marine • appoint 0",
+  "w": 4,
+  "pos": [
+   128.4,
+   19.4,
+   19.16
+  ],
+  "etat": "allumée"
+ },
+ {
+  "camera": "Auberge Saint-Pierre • vie • âtre",
+  "etat": "créée"
+ },
+ {
+  "camera": "Auberge Saint-Pierre • vie • table",
+  "etat": "créée"
+ },
+ {
+  "camera": "Auberge Saint-Pierre • vie • entrée",
+  "etat": "créée"
+ },
+ {
+  "camera": "Grès de la baie • vie • tour",
+  "etat": "créée"
+ },
+ {
+  "camera": "Grès de la baie • vie • comptoir",
+  "etat": "créée"
+ },
+ {
+  "camera": "Grès de la baie • vie • ensemble",
+  "etat": "créée"
+ },
+ {
+  "camera": "Maison des venelles • vie • salon",
+  "etat": "créée"
+ },
+ {
+  "camera": "Maison des venelles • vie • cuisine",
+  "etat": "créée"
+ },
+ {
+  "camera": "Maison des venelles • vie • seuil",
+  "etat": "créée"
+ },
+ {
+  "camera": "Le Fournil du Mont • vie • four",
+  "etat": "créée"
+ },
+ {
+  "camera": "Le Fournil du Mont • vie • plan de travail",
+  "etat": "créée"
+ },
+ {
+  "camera": "Le Fournil du Mont • vie • étal",
+  "etat": "créée"
+ },
+ {
+  "camera": "L’Atelier des Marées • vie • établi",
+  "etat": "créée"
+ },
+ {
+  "camera": "L’Atelier des Marées • vie • séchoir",
+  "etat": "créée"
+ },
+ {
+  "camera": "L’Atelier des Marées • vie • cartonniers",
+  "etat": "créée"
+ },
+ {
+  "camera": "Le Cabinet de marine • vie • meuble",
+  "etat": "créée"
+ },
+ {
+  "camera": "Le Cabinet de marine • vie • établi",
+  "etat": "créée"
+ },
+ {
+  "camera": "Le Cabinet de marine • vie • fauteuil",
+  "etat": "créée"
+ }
+]

@@ -1,0 +1,326 @@
+[
+ {
+  "ouvrage": "main courante",
+  "nom": "Grand Degré extérieur, contre le mur ouest",
+  "potelets": 16,
+  "troncons": 13,
+  "rates": 2,
+  "z": [
+   39.88,
+   49.82
+  ],
+  "supports": [
+   "Dalles de passage • 4",
+   "Marches • pierres et nez adoucis",
+   "Pavés des venelles et courtines • 4"
+  ],
+  "triangles": 684,
+  "etat": "construit"
+ },
+ {
+  "ouvrage": "main courante",
+  "nom": "Escalier du Gouffre, mur est",
+  "potelets": 6,
+  "troncons": 4,
+  "rates": 4,
+  "z": [
+   53.7,
+   56.66
+  ],
+  "supports": [
+   "Grand Degré • 156 marches, paliers et terrasse",
+   "Marches • pierres et nez adoucis"
+  ],
+  "triangles": 232,
+  "etat": "construit"
+ },
+ {
+  "ouvrage": "descente",
+  "nom": "façade occidentale, extrémité nord",
+  "mur": "Terrasse • bâtiments nord et sud",
+  "pied": [
+   -30.74,
+   1.81,
+   79.98
+  ],
+  "hauteur": 2.7,
+  "triangles": 244,
+  "etat": "construite"
+ },
+ {
+  "ouvrage": "panneau",
+  "nom": "Châtelet, base de la tourelle ouest",
+  "genre": "mural",
+  "support": "Châtelet • porte, tourelles et machicoulis",
+  "pos": [
+   45.71,
+   20.0,
+   54.24
+  ],
+  "triangles": 55,
+  "etat": "construit"
+ },
+ {
+  "ouvrage": "panneau",
+  "nom": "Châtelet, base de la tourelle est",
+  "genre": "mural",
+  "support": "Châtelet • porte, tourelles et machicoulis",
+  "pos": [
+   49.89,
+   20.19,
+   54.34
+  ],
+  "triangles": 55,
+  "etat": "construit"
+ },
+ {
+  "ouvrage": "panneau",
+  "nom": "parvis du Châtelet, stèle",
+  "genre": "totem",
+  "support": "sol, adossé à Murets, terrasses et garde-corps",
+  "pos": [
+   52.67,
+   24.38,
+   52.02
+  ],
+  "triangles": 29,
+  "etat": "construit"
+ },
+ {
+  "ouvrage": "panneau",
+  "nom": "pied du Grand Degré intérieur, stèle fléchée",
+  "genre": "totem",
+  "support": "sol, adossé à Murs nord • chapelles, transept et escalier",
+  "pos": [
+   29.23,
+   -4.83,
+   65.21
+  ],
+  "triangles": 29,
+  "etat": "construit"
+ },
+ {
+  "ouvrage": "panneau",
+  "nom": "portail sud, stèle",
+  "genre": "totem",
+  "support": "sol, adossé à Portail sud de l’abbatiale • trumeau et archivoltes",
+  "pos": [
+   -20.03,
+   -16.39,
+   80.08
+  ],
+  "triangles": 26,
+  "etat": "construit"
+ },
+ {
+  "ouvrage": "panneau",
+  "nom": "placette du Grand Degré, pupitre",
+  "genre": "pupitre",
+  "support": "sol, adossé à Murets, terrasses et garde-corps",
+  "pos": [
+   57.41,
+   66.44,
+   38.67
+  ],
+  "triangles": 54,
+  "etat": "construit"
+ },
+ {
+  "ouvrage": "panneau",
+  "nom": "terrasse de l’Ouest, bâtiment sud",
+  "genre": "mural",
+  "support": "Terrasse • bâtiments nord et sud",
+  "pos": [
+   -36.6,
+   -21.04,
+   81.55
+  ],
+  "triangles": 54,
+  "etat": "construit"
+ },
+ {
+  "ouvrage": "porte",
+  "nom": "façade occidentale, porte latérale nord",
+  "objet": "Façade occidentale • parement et arcatures",
+  "materiau_recouvert": "L’atelier • bleu_fr",
+  "centre": [
+   -29.65,
+   -1.44
+  ],
+  "largeur": 0.93,
+  "seuil": 79.9,
+  "linteau": 82.3,
+  "sommets": 456,
+  "triangles": 84,
+  "etat": "vantaux posés devant la porte d’origine (non masquée)"
+ },
+ {
+  "ouvrage": "porte",
+  "nom": "façade occidentale, porte latérale sud",
+  "objet": "Façade occidentale • parement et arcatures",
+  "materiau_recouvert": "Village  •  Bois ancien",
+  "centre": [
+   -25.9,
+   -14.91
+  ],
+  "largeur": 0.93,
+  "seuil": 79.9,
+  "linteau": 82.3,
+  "sommets": 456,
+  "triangles": 84,
+  "etat": "vantaux posés devant la porte d’origine (non masquée)"
+ },
+ {
+  "objet": "banc-granit",
+  "nom": "placette, banc 1",
+  "pos": [
+   56.83,
+   58.09,
+   38.35
+  ],
+  "support": "Versants et grève du Mont",
+  "etat": "posé"
+ },
+ {
+  "objet": "banc-granit",
+  "nom": "placette, banc 2",
+  "pos": [
+   56.66,
+   59.91,
+   38.5
+  ],
+  "support": "Versants et grève du Mont",
+  "etat": "posé"
+ },
+ {
+  "objet": "corbeille",
+  "nom": "placette, corbeille 1",
+  "pos": [
+   57.7,
+   60.94,
+   38.31
+  ],
+  "support": "Murets, terrasses et garde-corps",
+  "etat": "posé"
+ },
+ {
+  "objet": "corbeille",
+  "nom": "placette, corbeille 2",
+  "pos": [
+   57.01,
+   60.75,
+   38.31
+  ],
+  "support": "Murets, terrasses et garde-corps",
+  "etat": "posé"
+ },
+ {
+  "objet": "poteau-directionnel",
+  "nom": "placette, poteau directionnel",
+  "pos": [
+   57.2,
+   62.45,
+   38.39
+  ],
+  "support": "Pavés des venelles et courtines • 5",
+  "etat": "posé"
+ },
+ {
+  "objet": "valeriane",
+  "nom": "Grand Degré extérieur, mur ouest 1",
+  "pos": [
+   48.59,
+   56.0,
+   44.73
+  ],
+  "support": "Pavés et marches • réseau public",
+  "etat": "posé"
+ },
+ {
+  "objet": "valeriane",
+  "nom": "Grand Degré extérieur, mur ouest 2",
+  "pos": [
+   48.43,
+   51.5,
+   47.34
+  ],
+  "support": "Murets, terrasses et garde-corps",
+  "etat": "posé"
+ },
+ {
+  "objet": "valeriane",
+  "nom": "Grand Degré extérieur, mur ouest 3",
+  "pos": [
+   48.46,
+   46.0,
+   47.93
+  ],
+  "support": "Murets, terrasses et garde-corps",
+  "etat": "posé"
+ },
+ {
+  "objet": "valeriane",
+  "nom": "Grand Degré extérieur, mur ouest 4",
+  "pos": [
+   48.35,
+   40.5,
+   51.33
+  ],
+  "support": "Marches • pierres et nez adoucis",
+  "etat": "posé"
+ },
+ {
+  "objet": "lanterne-chaine",
+  "nom": "pied du Grand Degré intérieur",
+  "pos": [
+   31.95,
+   -6.3,
+   69.08
+  ],
+  "support": "Logis • murailles, baies et bandeaux",
+  "etat": "posé"
+ },
+ {
+  "objet": "banc-granit",
+  "nom": "Saut-Gaultier, mur ouest",
+  "pos": [
+   -23.26,
+   -23.04,
+   80.08
+  ],
+  "support": "Saut-Gaultier • grands emmarchements et balustrades",
+  "etat": "posé"
+ },
+ {
+  "objet": "gargouille",
+  "nom": "portail sud, épaule est du gâble",
+  "pos": [
+   -19.74,
+   -15.43,
+   86.08
+  ],
+  "support": "Portail sud de l’abbatiale • trumeau et archivoltes",
+  "etat": "posé"
+ },
+ {
+  "ouvrage": "barrière à corde",
+  "nom": "portail sud, baie est",
+  "potelets": 2,
+  "triangles": 112,
+  "etat": "posée"
+ },
+ {
+  "ouvrage": "barrière à corde",
+  "nom": "parvis du Châtelet",
+  "potelets": 2,
+  "triangles": 112,
+  "etat": "posée"
+ },
+ {
+  "ouvrage": "collection",
+  "nom": "Abords de l’abbaye • compléments d’après photos",
+  "objets": 30,
+  "triangles": 1854,
+  "etat": "construite"
+ }
+]

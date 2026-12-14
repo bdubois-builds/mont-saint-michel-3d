@@ -1,0 +1,471 @@
+[
+ {
+  "facade": "042 • rive ouest, face à la placette",
+  "mur": "042   Maison",
+  "longueur": 9.0,
+  "sol": 7.61,
+  "egout": 21.6,
+  "a": [
+   90.42,
+   -87.37,
+   12.0
+  ],
+  "normale": [
+   0.795,
+   -0.607,
+   0.0
+  ],
+  "triangles": 3156,
+  "etat": "construit",
+  "etages": 3,
+  "tete": 18.86,
+  "reste": 2.73,
+  "haut": "ardoise"
+ },
+ {
+  "facade": "039 • rive est, maison rouge",
+  "mur": "039   Maison",
+  "longueur": 4.8,
+  "sol": 7.86,
+  "egout": 18.76,
+  "a": [
+   94.07,
+   -90.43,
+   12.16
+  ],
+  "normale": [
+   -0.869,
+   0.494,
+   0.0
+  ],
+  "triangles": 1152,
+  "etat": "construit",
+  "etages": 2,
+  "tete": 16.51,
+  "reste": 2.24,
+  "haut": "ardoise"
+ },
+ {
+  "facade": "039 • rive est, maison gris-vert",
+  "mur": "Baies   ·   Maison.015",
+  "longueur": 4.8,
+  "sol": 7.9,
+  "egout": 20.45,
+  "a": [
+   97.01,
+   -85.2,
+   12.25
+  ],
+  "normale": [
+   -0.869,
+   0.494,
+   0.0
+  ],
+  "triangles": 1248,
+  "etat": "construit",
+  "etages": 2,
+  "tete": 16.55,
+  "reste": 3.9,
+  "haut": "ardoise"
+ },
+ {
+  "facade": "009 • au coude de la rue",
+  "mur": "Vitrage et détails · Baies   ·   Maison.003",
+  "longueur": 3.6,
+  "sol": 7.64,
+  "egout": 15.62,
+  "a": [
+   91.24,
+   -94.24,
+   12.02
+  ],
+  "normale": [
+   -0.798,
+   0.603,
+   0.0
+  ],
+  "triangles": 312,
+  "etat": "construit",
+  "etages": 1,
+  "tete": 13.39,
+  "reste": 2.23,
+  "haut": "mur"
+ },
+ {
+  "facade": "077 • adossée au rempart",
+  "mur": "Baies   ·   Maison.036",
+  "longueur": 6.0,
+  "sol": 7.61,
+  "egout": 14.96,
+  "a": [
+   84.87,
+   -102.18,
+   11.76
+  ],
+  "normale": [
+   -0.398,
+   0.917,
+   0.0
+  ],
+  "triangles": 528,
+  "etat": "construit",
+  "etages": 1,
+  "tete": 13.11,
+  "reste": 1.84,
+  "haut": "ardoise"
+ },
+ {
+  "facade": "009 • façade sur le coude",
+  "mur": "Baies   ·   Maison.003",
+  "longueur": 7.5,
+  "sol": 7.56,
+  "egout": 13.79,
+  "a": [
+   94.15,
+   -100.85,
+   11.99
+  ],
+  "normale": [
+   -0.921,
+   -0.389,
+   0.0
+  ],
+  "triangles": 804,
+  "etat": "construit",
+  "etages": 1,
+  "tete": 13.31,
+  "reste": 0.47,
+  "haut": "ardoise"
+ },
+ {
+  "objet": "enseigne-coquille",
+  "s": 52,
+  "pos": [
+   86.73,
+   -92.71,
+   11.18
+  ],
+  "support": "Pan de bois   ·   042 • rive ouest, face à la placette",
+  "etat": "posé"
+ },
+ {
+  "objet": "enseigne-clef",
+  "s": 70,
+  "pos": [
+   99.95,
+   -79.8,
+   11.58
+  ],
+  "support": "010   Restaurant L'Auberge Saint-Pierre",
+  "etat": "posé"
+ },
+ {
+  "objet": "enseigne-ble",
+  "s": 88,
+  "pos": [
+   104.52,
+   -61.99,
+   13.43
+  ],
+  "support": "Baies   ·   Maison.025",
+  "etat": "posé"
+ },
+ {
+  "objet": "enseigne-voilier",
+  "s": 60,
+  "pos": [
+   94.88,
+   -88.44,
+   11.53
+  ],
+  "support": "Pan de bois   ·   039 • rive est, maison rouge",
+  "etat": "posé"
+ },
+ {
+  "objet": "enseigne-ancre",
+  "s": 78,
+  "pos": [
+   100.44,
+   -71.04,
+   12.16
+  ],
+  "support": "Moellons • 040   Maison",
+  "etat": "posé"
+ },
+ {
+  "objet": "enseigne-voilier",
+  "s": 96,
+  "pos": [
+   109.72,
+   -55.44,
+   14.05
+  ],
+  "support": "Moellons • 083   Maison",
+  "etat": "posé"
+ },
+ {
+  "objet": "lanterne",
+  "s": 48,
+  "pos": [
+   84.37,
+   -95.26,
+   11.0
+  ],
+  "support": "008   Maison",
+  "etat": "posé"
+ },
+ {
+  "objet": "lanterne",
+  "s": 64,
+  "pos": [
+   93.35,
+   -83.02,
+   11.11
+  ],
+  "support": "041   Maison",
+  "etat": "posé"
+ },
+ {
+  "objet": "lanterne",
+  "s": 74,
+  "pos": [
+   101.73,
+   -76.17,
+   11.64
+  ],
+  "support": "010   Restaurant L'Auberge Saint-Pierre",
+  "etat": "posé"
+ },
+ {
+  "objet": "lanterne",
+  "s": 84,
+  "pos": [
+   105.0,
+   -66.46,
+   12.66
+  ],
+  "support": "Baies   ·   Maison.039",
+  "etat": "posé"
+ },
+ {
+  "objet": "lanterne",
+  "s": 94,
+  "pos": [
+   106.88,
+   -56.51,
+   13.72
+  ],
+  "support": "Baies   ·   Maison.026",
+  "etat": "posé"
+ },
+ {
+  "objet": "porte-menu",
+  "s": 56,
+  "pos": [
+   89.3,
+   -88.82,
+   9.22
+  ],
+  "support": "042   Maison",
+  "etat": "posé"
+ },
+ {
+  "objet": "porte-menu",
+  "s": 67,
+  "pos": [
+   98.94,
+   -81.87,
+   9.46
+  ],
+  "support": "010   Restaurant L'Auberge Saint-Pierre",
+  "etat": "posé"
+ },
+ {
+  "objet": "porte-menu",
+  "s": 86,
+  "pos": [
+   103.53,
+   -63.03,
+   11.27
+  ],
+  "support": "Baies   ·   Maison.020",
+  "etat": "posé"
+ },
+ {
+  "objet": "pot-fleurs",
+  "s": 57,
+  "pos": [
+   93.8,
+   -91.38,
+   8.26
+  ],
+  "support": "Pavés des venelles et courtines • 5",
+  "etat": "posé"
+ },
+ {
+  "objet": "pot-fleurs",
+  "s": 58.2,
+  "pos": [
+   93.82,
+   -90.06,
+   8.0
+  ],
+  "support": "Baies   ·   Maison.015",
+  "etat": "posé"
+ },
+ {
+  "objet": "pot-fleurs",
+  "s": 69,
+  "pos": [
+   96.56,
+   -79.11,
+   8.03
+  ],
+  "support": "Baies   ·   Maison.033",
+  "etat": "posé"
+ },
+ {
+  "objet": "pot-fleurs",
+  "s": 80,
+  "pos": [
+   103.72,
+   -70.29,
+   8.87
+  ],
+  "support": "080   Maison",
+  "etat": "posé"
+ },
+ {
+  "objet": "presentoir-cartes",
+  "s": 53,
+  "pos": [
+   87.54,
+   -92.08,
+   7.59
+  ],
+  "support": "Baies   ·   Maison.018",
+  "etat": "posé"
+ },
+ {
+  "objet": "presentoir-cartes",
+  "s": 76,
+  "pos": [
+   101.75,
+   -73.89,
+   8.5
+  ],
+  "support": "080   Maison",
+  "etat": "posé"
+ },
+ {
+  "objet": "tonneau",
+  "s": 63,
+  "pos": [
+   93.24,
+   -84.16,
+   7.8
+  ],
+  "support": "Vitrage et détails · Baies   ·   Maison.017",
+  "etat": "posé"
+ },
+ {
+  "objet": "cageots-cidre",
+  "s": 75,
+  "pos": [
+   99.23,
+   -73.75,
+   8.42
+  ],
+  "support": "072   Maison",
+  "etat": "posé"
+ },
+ {
+  "objet": "chevalet-ardoise",
+  "s": 70.5,
+  "pos": [
+   99.69,
+   -79.11,
+   8.12
+  ],
+  "support": "Devanture et vitrages • auberge",
+  "etat": "posé"
+ },
+ {
+  "objet": "banc-bois",
+  "s": 47.5,
+  "pos": [
+   84.23,
+   -95.82,
+   7.61
+  ],
+  "support": "Baies   ·   Maison.002",
+  "etat": "posé"
+ },
+ {
+  "objet": "table-bistrot",
+  "s": 51.5,
+  "pos": [
+   86.44,
+   -93.05,
+   7.59
+  ],
+  "support": "Baies   ·   Maison.018",
+  "etat": "posé"
+ },
+ {
+  "objet": "lanterne-chaine",
+  "s": 90,
+  "pos": [
+   107.0,
+   -60.91,
+   13.73
+  ],
+  "support": "Baies   ·   Hôtel - Bar - Restaurant La Croix Blanche",
+  "etat": "posé"
+ },
+ {
+  "fanions": 50,
+  "portee": 10.28,
+  "etat": "tendu"
+ },
+ {
+  "fanions": 56,
+  "portee": 4.15,
+  "etat": "tendu"
+ },
+ {
+  "fanions": 62,
+  "portee": 4.09,
+  "etat": "tendu"
+ },
+ {
+  "fanions": 68,
+  "portee": 3.26,
+  "etat": "tendu"
+ },
+ {
+  "fanions": 74,
+  "portee": 3.21,
+  "etat": "tendu"
+ },
+ {
+  "fanions": 80,
+  "portee": 2.92,
+  "etat": "tendu"
+ },
+ {
+  "fanions": 86,
+  "portee": 2.8,
+  "etat": "tendu"
+ },
+ {
+  "fanions": 92,
+  "portee": 2.45,
+  "etat": "tendu"
+ },
+ {
+  "fanions": 98,
+  "portee": 2.47,
+  "etat": "tendu"
+ }
+]
