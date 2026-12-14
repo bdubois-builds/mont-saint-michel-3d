@@ -1,0 +1,263 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mont-Saint-Michel · L’abbaye à 360°</title>
+<style>
+:root{color-scheme:light;--encre:#163935;--paper:#f6f4ed;--miel:#d2ae69;--line:#c9ccc0;--petit:12px}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--encre);font:15px/1.5 system-ui,sans-serif}
+button,input,select{font:inherit;color:inherit;cursor:pointer}button,select{border:1px solid var(--line);background:transparent;min-height:42px;border-radius:5px;padding:7px 15px}button:hover,select:hover{background:#e7e9de}button[aria-pressed=true],button.plein{background:var(--encre);border-color:var(--encre);color:white}button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible,canvas:focus-visible{outline:3px solid #cf8a31;outline-offset:3px}
+[hidden]{display:none!important}h1,h2,p,figure{margin:0}h1,h2{font:normal clamp(31px,3.5vw,54px)/1.05 Georgia,serif;letter-spacing:-.035em}h1 sup{font-size:.55em;vertical-align:top}h2{font-size:clamp(26px,2.25vw,38px);margin:10px 0 16px}
+header,main,footer{max-width:1540px;margin:auto;padding:0 clamp(15px,4vw,66px)}header{padding-top:25px;padding-bottom:22px;display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:12px}.verge{height:56px;width:36px;flex:none}small,.kicker{font-size:var(--petit);text-transform:uppercase;letter-spacing:.15em;font-weight:650}.kicker{display:block;color:#786039;margin-bottom:7px}nav{display:flex;gap:6px;font-size:14px;flex-wrap:wrap}nav button{border-radius:30px;padding-inline:18px}main{display:grid;grid-template-columns:minmax(0,1fr) clamp(260px,24vw,350px);gap:clamp(20px,2.6vw,42px)}
+#cadre{width:100%;height:clamp(396px,65vh,880px);background:#132824;position:relative;display:grid;place-items:center;color:#fff;isolation:isolate;overflow:hidden;border-radius:7px;user-select:none}
+#cadre:fullscreen{height:100vh;max-height:none;border-radius:0}
+#ecran,#orbite,#duo{cursor:grab;touch-action:none;position:absolute}
+#ecran:active,#orbite:active{cursor:grabbing}#ecran,#orbite{width:100%;height:100%;object-fit:contain}
+#duo{cursor:ew-resize;max-height:100%;max-width:100%;overflow:hidden;--x:50%}
+#duo img{display:block;width:100%;height:100%;pointer-events:none}#origine{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--x)) 0 0)}
+#ligne{position:absolute;top:0;bottom:0;width:2px;background:#fff;left:var(--x);box-shadow:0 0 6px #0006}#ligne span{display:grid;place-content:center;background:var(--paper);color:var(--encre);border-radius:50%;height:42px;width:42px;position:absolute;left:1px;top:50%;transform:translate(-50%,-50%);font-size:22px}
+#duo small{position:absolute;bottom:14px;font-size:11px;background:#112e2bea;font-weight:600;border-radius:3px;padding:5px 10px;left:14px}#duo small:last-child{right:14px;left:auto}
+#zoom,#agrandir,#indication{position:absolute;z-index:3;border:none;background:#112e2bdc;backdrop-filter:blur(10px);border-radius:5px;top:14px}
+#zoom{right:65px;display:flex}#zoom button,#agrandir{border:none;color:white;width:42px;font-size:22px;padding:0;line-height:1}#zoom button:hover,#agrandir:hover{background:#2c524f}
+#indication{left:14px;padding:10px 13px;letter-spacing:.09em;font:600 12px/22px system-ui;pointer-events:none}
+#agrandir{right:14px}#tirette{display:flex;gap:14px;align-items:center;margin:12px 0 7px}#tirette button{min-width:52px;font:22px/20px system-ui}#tirette input{width:100%;accent-color:var(--encre);margin:0;min-width:20px;height:32px;}
+#astuce{display:block;text-align:center;font-size:13px;color:#55655e}
+aside{border-top:1px solid var(--encre);padding-top:16px}#notes{color:#435750;min-height:4.5em;font:16px/1.52 Georgia,serif}
+#sommaire{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:24px}#sommaire button{text-align:left;border:none;padding:0;border-radius:4px;overflow:hidden;line-height:1.16}
+#sommaire img{width:100%;aspect-ratio:2/1;object-fit:cover;display:block}#sommaire span{display:block;font-size:13px;padding:8px}
+#choix{display:flex;gap:8px;align-items:center;margin-top:22px}#choix select{flex:1;min-width:0;width:100%}#choix button{font-size:18px;padding:4px 12px}#options{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}#options button{font-size:13px;flex:1;padding:5px 8px;white-space:nowrap}
+#rapprocher,#carte,#ouest{display:block;width:100%;margin-top:12px;font-size:14px}#photo{margin-top:14px;padding-top:14px;border-top:1px solid var(--line);font-size:13px}#photo button{padding:0;border:0;display:block;width:100%;overflow:hidden;background:#e9e7de}#photo img{display:block;max-width:100%;width:100%;height:clamp(110px,19vh,240px);object-fit:contain}#photo figcaption{margin-top:9px}
+a{color:inherit;text-underline-offset:3px}#credit{color:#57645b;font-size:12px;display:block;margin-top:6px;overflow-wrap:anywhere}#azimuts{margin-top:24px;display:grid;grid-template-columns:1fr 1fr;gap:7px}
+footer{margin-top:25px;margin-bottom:18px;font-size:12px;color:#586963}footer>div{border-top:1px solid var(--line);padding:12px 0;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}summary{cursor:pointer}details{max-width:860px}details p{margin-top:9px}
+dialog{max-width:95vw;background:var(--paper);padding:16px;border:none;border-radius:5px;color:inherit}dialog::backdrop{background:#081512de}dialog img{display:block;max-height:78vh;max-width:88vw;margin:auto}dialog div{display:flex;align-items:center;justify-content:space-between;margin-top:10px;gap:12px;font-size:13px}
+@media(max-width:1000px){header{gap:16px;padding-top:20px}#cadre{height:min(56vh,65vw)}main{grid-template-columns:minmax(0,1fr) 235px}#sommaire span{font-size:12px;padding:6px 5px}#sommaire{gap:6px}}
+@media(max-width:780px){header{padding-bottom:14px;gap:13px}main{display:block}#cadre{height:clamp(246px,70vw,58vh)}aside{margin-top:16px;padding-top:12px}nav{width:100%;gap:4px;flex-wrap:nowrap}nav button{font-size:clamp(11px,3.2vw,14px);flex:1;padding:5px;white-space:nowrap}#indication{top:7px;left:7px;font-size:10px;padding:5px 8px}#zoom,#agrandir{top:7px}#zoom{right:50px}#agrandir{right:7px}#zoom button,#agrandir{width:36px;min-height:34px;font-size:20px}#notes{min-height:0}#sommaire{grid-template-columns:repeat(3,1fr);margin-top:13px}#sommaire span{font-size:12px}#astuce{font-size:12px}h2{margin:5px 0 8px}.verge{height:45px;width:27px}#duo small{bottom:7px;font-size:9px}#tirette{margin:8px 0 4px;gap:6px}#tirette button{min-width:40px;padding:6px}#choix{margin-top:10px}#azimuts{grid-template-columns:repeat(4,1fr);margin-top:14px}#azimuts button{font-size:12px;padding:5px}#photo img{height:auto;max-height:340px}}
+</style></head>
+<body><header><div class="logo">
+<svg class="verge" viewBox="0 0 36 60" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 58h32M4 55V29l5-7 3 6v27m12 0V28l3-6 5 7v26M12 28l6-15 6 15M18 13V1m-3 6h6M12 31h12M4 34h28M8 55V40m20 15V40M15 55V44q0-4 3-6 3 2 3 6v11"/></svg>
+<div><small class="kicker">Mont-Saint-Michel &nbsp; / &nbsp; La Traversée</small><h1>L’abbaye à 360°</h1></div></div>
+<nav aria-label="Modes de visite"><button data-mode="pano" aria-pressed="true">Panoramas</button><button data-mode="tour">Tour extérieur</button><button data-mode="comp">Avant / après</button></nav></header>
+<main><section aria-label="Rendus Blender">
+<div id="cadre">
+<canvas id="ecran" tabindex="0" aria-label="Panorama. Flèches pour regarder autour de soi."></canvas>
+<img id="orbite" alt="" hidden draggable="false">
+<div id="duo" hidden><img id="corrige" alt="Rendu après correction"><img id="origine" alt="Rendu avant correction"><div id="ligne"><span>↔</span></div><small id="et1">Avant</small><small id="et2">Après</small></div>
+<div id="indication"></div>
+<div id="zoom"><button id="moins" title="Élargir le champ" aria-label="Dézoomer">−</button><button id="retour" title="Recentrer" aria-label="Recentrer">↺</button><button id="plus" title="Rapprocher" aria-label="Zoomer">+</button></div>
+<button id="agrandir" title="Plein écran" aria-label="Basculer le plein écran">⛶</button></div>
+<div id="tirette"><button id="gauche" aria-label="Vers la gauche">←</button><input type="range" id="reglage" aria-label="Orientation horizontale"><button id="droite" aria-label="Vers la droite">→</button></div>
+<span id="astuce"></span></section>
+<aside><small id="numero" class="kicker"></small><h2 id="titre" aria-live="polite"></h2><p id="notes"></p>
+<div id="sommaire"></div><div id="choix" hidden><button id="precedent" aria-label="Cadrage précédent">‹</button><select id="choisir" aria-label="Choisir le cadrage"></select><button id="suivant" aria-label="Cadrage suivant">›</button></div>
+<div id="options" hidden><button data-x="100">Avant</button><button data-x="50">Comparer</button><button data-x="0">Après</button></div>
+<div id="azimuts" hidden></div>
+<button id="rapprocher" hidden></button>
+<button id="carte" hidden aria-pressed="false">Repérer les faces inversées</button>
+<button id="ouest" hidden>Voir les vitres du portail ouest</button>
+<figure id="photo" hidden><button id="ouvrir" title="Agrandir la photographie"><img id="original" alt=""></button><figcaption><p id="notePhoto"></p><span id="credit"></span></figcaption></figure>
+</aside></main>
+<footer><div><span>Étude d’architecture &nbsp; · &nbsp; Blender 4.5 LTS &nbsp; / &nbsp; Cycles</span>
+<details><summary>Méthode et crédits</summary><p>Six panoramas sphériques, 24 vues extérieures et 50 paires de rendus. La commande « Repérer les faces inversées » du rond-point du chœur montre deux cartes de contrôle des arcs. Le cadre serré des comparaisons permet de contrôler les parements. La flèche peut y sortir du champ. Chaque paire conserve la caméra et les réglages du premier état. Les photos documentent les formes, avec une position, un éclairage et une date qui peuvent différer.</p>
+<p>Les rendus de contrôle emploient un débruitage et quatre ou cinq échantillons par pixel, huit pour le panorama du préau. Le relief de la photogrammétrie et certaines sculptures sont simplifiés. Le verre de l’église simule la lumière diffuse côté intérieur et les reflets côté extérieur. Les vues en direction de la mer à travers les baies ouest sont conservées.</p>
+<p>Adaptation de <a href="https://github.com/bdubois-builds/mont-saint-michel-3d" target="_blank" rel="noopener">Mont-Saint-Michel — La Traversée</a> par bdubois-builds, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> pour la géométrie originale. Drones-Center pour le Centre des monuments nationaux. Relief © IGN. Cartographie © contributeurs d’OpenStreetMap. Matériaux Poly Haven. Les photographies sont créditées individuellement sous les images de référence.</p></details></div></footer>
+<dialog id="lightbox"><img id="grand" alt=""><div><span id="auteur"></span><button id="fermer">Fermer</button></div></dialog>
+<script>
+'use strict';
+const $=id=>document.getElementById(id),all=s=>[...document.querySelectorAll(s)];
+const visites=__VISITES__,details=__DETAILS__,references=__REFS__,images=__IMAGES__;
+const cadre=$('cadre'),canvas=$('ecran'),ctx=canvas.getContext('2d',{alpha:false}),duo=$('duo'),reg=$('reglage');
+const sph=Object.keys(visites),noms=Object.keys(details),rad=Math.PI/180;
+let mode='pano',point=0,orb=0,vue=0,yaw=0,pitch=0,fov=96,cut=50,texture=null,drag=null,delay,frame;
+const borner=(v,a,b)=>Math.min(b,Math.max(a,v)),mod=(n,m)=>(n%m+m)%m;
+const az=i=>String(i*15).padStart(3,'0');
+const direction=i=>['Nord','Nord-est','Est','Sud-est','Sud','Sud-ouest','Ouest','Nord-ouest'][Math.round(i/3)%8];
+for(let i=0;i<24;i++){
+  const n='Tour'+az(i);
+  noms.push(n);
+  details[n]=[direction(i)+' · '+i*15+'°',i>=4&&i<=9?'Le cadre serré permet de vérifier la disparition des bandes lumineuses sous les chapelles et le raccord de la balustrade.':'Les deux états sont vus depuis la même caméra. La série « Tour extérieur » offre un cadre plus large pour examiner la silhouette.'];
+}
+for(const [i,n] of noms.entries())$('choisir').add(new Option(String(i+1).padStart(2,'0')+'  '+details[n][0],n));
+for(const [i,n] of sph.entries()){
+ const b=document.createElement('button'),im=new Image(),sp=document.createElement('span');
+ im.src=images['apres/'+n];im.alt='';sp.textContent=visites[n][0];
+ b.append(im,sp);b.onclick=()=>{point=i;charger()};$('sommaire').append(b);
+}
+for(let i=0;i<24;i+=3){
+ const b=document.createElement('button');b.textContent=direction(i);b.onclick=()=>{orb=i;afficher()};$('azimuts').append(b);
+}
+const pressed=(b,t)=>b.setAttribute('aria-pressed',String(t));
+function dessiner(rapide){
+ if(mode!=='pano'||!texture)return;
+ // Projection rectilinéaire sur une sphère. Le dernier texel rejoint le premier.
+ const w=Math.min(rapide?480:1340,Math.max(1,Math.round(cadre.clientWidth*devicePixelRatio)));
+ const h=Math.max(1,Math.round(w*cadre.clientHeight/cadre.clientWidth));
+ if(canvas.width!==w||canvas.height!==h){canvas.width=w;canvas.height=h}
+ const pixels=ctx.createImageData(w,h),out=pixels.data,src=texture.data,W=texture.width,H=texture.height;
+ const dp=2*Math.tan(fov*rad/2)/w,sp=Math.sin(pitch*rad),cp=Math.cos(pitch*rad);
+ const ang=.5+yaw/360,d=.5/Math.PI;
+ let k=0;
+ for(let j=0;j<h;j++){
+  const y=(h/2-j-.5)*dp,z=cp-y*sp,v=sp+y*cp;
+  for(let i=0;i<w;i++){
+    const x=(i+.5-w/2)*dp;
+    let a=ang+Math.atan2(x,z)*d;
+    a=(a-Math.floor(a))*W;
+    const b=borner((.5-2*d*Math.atan2(v,Math.sqrt(x*x+z*z)))*H,0,H-1.0001);
+    const X=a|0,Y=b|0,s=a-X,t=b-Y,p=(Y*W+X)*4,q=p+(X+1===W?1-W:1)*4,r=p+W*4,l=q+W*4;
+    for(let c=0;c<3;c++)out[k++]=(1-t)*(src[p+c]*(1-s)+src[q+c]*s)+t*(src[r+c]*(1-s)+src[l+c]*s);
+    out[k++]=255;
+  }
+ }
+ ctx.putImageData(pixels,0,0);
+}
+function tracer(){
+ cancelAnimationFrame(frame);clearTimeout(delay);
+ frame=requestAnimationFrame(()=>dessiner(true)); delay=setTimeout(()=>dessiner(false),100);
+ reg.value=mod(yaw+180,360)-180;
+ $('indication').textContent='360°  ·  '+Math.round(fov)+'° de champ';
+}
+function initial(){yaw=point===0?-32:point===1?-18:0;pitch=visites[sph[point]][1];fov=96;tracer()}
+function reference(n){
+ const ref=references[n];
+ $('photo').hidden=!ref;
+ if(!ref)return;
+ $('original').src=images['reference/'+n];$('original').alt=ref.title;
+ $('credit').replaceChildren(lien(ref.author,ref.page_url),'  ·  ',lien(ref.license,ref.license_url));
+ $('notePhoto').textContent=ref.note;
+}
+$('ouest').onclick=()=>{yaw=180;pitch=21;fov=81;tracer();cadre.scrollIntoView({block:'nearest'})};
+const liens={
+ SphereCloitre:['BaiesOuest','Comparer les baies sur la mer'],
+ SpherePreau:['Colonnettes','Comparer les arcades du cloître'],
+ SphereNef:['ArcadeNord','Comparer les arches de la nef'],
+ SphereChoeur:['RondPoint','Comparer les arches du chœur'],
+ SphereChevet:['BoutantsSud','Comparer les arcs-boutants'],
+ SphereParvis:['Porte','Comparer le portail occidental']
+};
+let carte=false;
+$('rapprocher').onclick=()=>{
+ vue=noms.indexOf(liens[sph[point]][0]);cut=50;changer('comp');
+ cadre.scrollIntoView({block:'nearest'});
+};
+$('carte').onclick=()=>{carte=!carte;cut=50;afficher();cadre.scrollIntoView({block:'nearest'})};
+function charger(){
+ const n=sph[point],img=new Image();
+ $('rapprocher').hidden=false;$('rapprocher').textContent=liens[n][1]+'  →';
+ $('ouest').hidden=n!=='SphereNef';reference(n);
+ texture=null;
+ img.onload=()=>{
+   if(mode!=='pano'||sph[point]!==n)return;
+   const c=document.createElement('canvas'),cx=c.getContext('2d',{willReadFrequently:true});
+   c.width=img.naturalWidth;c.height=img.naturalHeight;cx.drawImage(img,0,0);texture=cx.getImageData(0,0,c.width,c.height);
+   initial();
+ };
+ img.src=images['apres/'+n];
+ $('numero').textContent='Panorama  0'+(point+1)+' / 06';$('titre').textContent=visites[n][0];$('notes').textContent=visites[n][2];
+ all('#sommaire button').forEach((b,i)=>pressed(b,i===point));
+ canvas.setAttribute('aria-label',visites[n][0]+'. Utiliser les flèches pour regarder autour de soi.');
+}
+function placer(){
+ if(mode!=='comp')return;
+ const im=$('corrige');
+ const a=im.naturalWidth/im.naturalHeight||1.5;
+ const w=Math.min(cadre.clientWidth,cadre.clientHeight*a);
+ duo.style.width=w+'px';duo.style.height=(w/a)+'px';
+}
+function couper(t){
+ cut=borner(Math.round(t),0,100);reg.value=cut;
+ duo.style.setProperty('--x',cut+'%');$('ligne').hidden=cut===0||cut===100;
+ $('et1').hidden=cut<20;$('et2').hidden=cut>80;
+ all('[data-x]').forEach(b=>pressed(b,cut===+b.dataset.x));
+}
+function lien(t,u){
+ const a=document.createElement('a');a.textContent=t;a.href=u;a.target='_blank';a.rel='noopener noreferrer';return a;
+}
+function afficher(){
+ if(mode==='tour'){
+   const angle=orb*15;
+   $('orbite').src=images['apres/Large'+az(orb)];$('orbite').alt='Abbaye vue depuis le '+direction(orb).toLowerCase();
+   $('numero').textContent='Vue  '+String(orb+1).padStart(2,'0')+' / 24';
+   $('indication').textContent='Azimut  '+angle+'°';$('titre').textContent=direction(orb)+' · '+angle+'°';
+   $('notes').textContent=['Les murs de la Merveille portent les galeries du cloître et la toiture du réfectoire.','Depuis le nord-est, le chevet et ses arcs se dégagent au-dessus des salles de la Merveille.','Vue sur la couronne des chapelles, la balustrade et les deux étages d’arcs-boutants du chœur.','Les pinacles et le bras sud du transept se détachent au-dessus des logis.','Le pignon du transept sud permet de situer l’oculus au-dessus des deux baies.','Le parvis ouest, les toits du village et la flèche apparaissent dans un même plan.','Le parvis et le portail marquent l’axe de la nef. La flèche est en retrait, au-dessus de la croisée.','Le regard embrasse les galeries tournées vers la mer et les contreforts du nord.'][Math.round(orb/3)%8];
+   reg.value=orb;all('#azimuts button').forEach((b,i)=>pressed(b,i*3===orb));
+ }else if(mode==='comp'){
+   const n=noms[vue];$('choisir').value=n;
+   $('numero').textContent='Comparaison  '+String(vue+1).padStart(2,'0')+' / 50';$('titre').textContent=details[n][0];$('notes').textContent=details[n][1];
+   if(n!=='RondPoint')carte=false;
+   $('carte').hidden=n!=='RondPoint';pressed($('carte'),carte);
+   $('carte').textContent=carte?'Revenir aux rendus du chœur':'Repérer les faces inversées';
+   if(carte){
+     $('titre').textContent='Orientation des pierres';
+     $('notes').textContent='Trois travées au nord du chœur, vues en coupe. Le rouge signale les faces de pierre vues à l’envers, le bleu les vitres et le noir les vides. Sur 898 079 rayons, 84 131 touchaient un revers avant correction et aucun après.';
+   }
+   $('corrige').onload=placer;
+   $('corrige').src=images[carte?'diagnostic/apres':'apres/'+n];
+   $('origine').src=images[carte?'diagnostic/avant':'avant/'+n];
+   $('corrige').alt=carte?'Coupe du chœur après correction, sans revers rouge':'Rendu après correction';
+   $('origine').alt=carte?'Coupe du chœur avant correction, revers en rouge':'Rendu avant correction';
+   couper(cut);
+   $('indication').textContent=vue<26?'Détail  '+(vue+1)+' / 26':'Tour  ·  '+(vue-26)*15+'°';
+   if(carte)$('photo').hidden=true;else reference(n);
+ }
+}
+function changer(m){
+ mode=m;drag=null;carte=false;$('carte').hidden=true;$('rapprocher').hidden=true;
+ all('[data-mode]').forEach(b=>pressed(b,b.dataset.mode===m));
+ for(const id of ['ecran','sommaire','zoom'])$(id).hidden=m!=='pano';
+ for(const id of ['orbite','azimuts'])$(id).hidden=m!=='tour';
+ for(const id of ['duo','choix','options'])$(id).hidden=m!=='comp';
+ $('photo').hidden=true;$('ouest').hidden=true;
+ reg.min=m==='pano'?-180:0;reg.max=m==='pano'?180:m==='tour'?23:100;
+ reg.setAttribute('aria-label',m==='pano'?'Orientation horizontale':m==='tour'?'Position autour de l’abbaye':'Pourcentage du rendu avant correction');
+ $('astuce').textContent=m==='pano'?'Faites glisser la vue dans tous les sens. Utilisez + et − pour zoomer.':m==='tour'?'Glissez ou utilisez les flèches pour avancer de 15° autour de l’abbaye.':'Déplacez la séparation. À gauche, l’état précédent. À droite, la révision.';
+ if(m==='pano')charger();else afficher();
+}
+function decaler(s){
+ if(mode==='pano'){yaw+=12*s;tracer()}
+ if(mode==='tour'){orb=mod(orb+s,24);afficher()}
+ if(mode==='comp')couper(cut+s*10);
+}
+function agrandir(s){fov=borner(fov+s,48,118);tracer()}
+function suivant(s){vue=mod(vue+s,noms.length);afficher()}
+reg.oninput=()=>{if(mode==='pano'){yaw=+reg.value;tracer()}else if(mode==='tour'){orb=+reg.value;afficher()}else couper(+reg.value)};
+$('gauche').onclick=()=>decaler(-1);$('droite').onclick=()=>decaler(1);
+$('moins').onclick=()=>agrandir(8);$('plus').onclick=()=>agrandir(-8);$('retour').onclick=initial;
+$('precedent').onclick=()=>suivant(-1);$('suivant').onclick=()=>suivant(1);
+$('choisir').onchange=e=>{vue=noms.indexOf(e.target.value);afficher()};
+all('[data-mode]').forEach(b=>b.onclick=()=>changer(b.dataset.mode));all('[data-x]').forEach(b=>b.onclick=()=>couper(+b.dataset.x));
+$('ouvrir').onclick=()=>{
+ const ref=references[mode==='pano'?sph[point]:noms[vue]];
+ $('grand').src=$('original').src;$('grand').alt=ref.title;
+ $('auteur').textContent=ref.title+' · '+ref.author+' · '+ref.license;$('lightbox').showModal();
+};
+$('fermer').onclick=()=>$('lightbox').close();
+const position=e=>{const b=duo.getBoundingClientRect();couper(100*(e.clientX-b.left)/b.width)};
+cadre.addEventListener('pointerdown',e=>{
+ if(e.target.closest('button')||!e.isPrimary||e.button!==0)return;
+ cadre.setPointerCapture(e.pointerId);drag=[e.clientX,e.clientY,yaw,pitch,orb,e.pointerId];
+ if(mode==='comp')position(e);
+});
+cadre.addEventListener('pointermove',e=>{
+ if(!drag||e.pointerId!==drag[5])return;
+ const dx=e.clientX-drag[0],dy=e.clientY-drag[1];
+ if(mode==='pano'){yaw=drag[2]-dx*fov/cadre.clientWidth;pitch=borner(drag[3]+dy*fov/cadre.clientWidth,-89,89);tracer()}
+ if(mode==='tour'){orb=mod(drag[4]-Math.round(dx/Math.max(19,cadre.clientWidth/14)),24);afficher()}
+ if(mode==='comp')position(e);
+});
+cadre.addEventListener('lostpointercapture',()=>{drag=null});
+canvas.addEventListener('wheel',e=>{e.preventDefault();agrandir(Math.sign(e.deltaY)*5)},{passive:false});
+document.addEventListener('keydown',e=>{
+ if($('lightbox').open||/INPUT|SELECT/.test(e.target.tagName)||e.altKey||e.metaKey||e.ctrlKey)return;
+ if(['ArrowRight','ArrowLeft'].includes(e.key))decaler(e.key==='ArrowRight'?1:-1);
+ else if(['ArrowUp','ArrowDown'].includes(e.key)){
+   const s=e.key==='ArrowUp'?1:-1;
+   if(mode==='pano'){pitch=borner(pitch+s*8,-89,89);tracer()}
+   else if(mode==='comp')suivant(-s);else decaler(-s);
+ }else if(mode==='pano'&&['+','-','='].includes(e.key))agrandir(e.key==='-'?6:-6);
+ else return;
+ e.preventDefault();
+});
+if(!document.fullscreenEnabled)$('agrandir').hidden=true;
+$('agrandir').onclick=()=>document.fullscreenElement?document.exitFullscreen():cadre.requestFullscreen();
+new ResizeObserver(()=>{if(mode==='pano')tracer();else placer()}).observe(cadre);
+changer('pano');
+</script></body></html>
