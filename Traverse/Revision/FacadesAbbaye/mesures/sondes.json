@@ -1,0 +1,982 @@
+[
+  {
+    "travee": "Merveille • Chevaliers • travée 1",
+    "cible": "verrière",
+    "point": [
+      -2.3812150955200195,
+      38.94512939453125,
+      75.20999908447266
+    ],
+    "attendu": "Cloître • reflets des vitrages côté mer",
+    "recu": "Cloître • reflets des vitrages côté mer",
+    "objet": "Merveille • Chevaliers • travée 1",
+    "ecart_m": 0.0,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • Chevaliers • travée 1",
+    "cible": "châssis",
+    "point": [
+      -1.9952287673950195,
+      39.269798278808594,
+      71.62000274658203
+    ],
+    "attendu": "Cloître • reflets des vitrages côté mer",
+    "recu": "Cloître • reflets des vitrages côté mer",
+    "objet": "Merveille • Chevaliers • travée 1",
+    "ecart_m": 0.0,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • Chevaliers • travée 1",
+    "cible": "châssis",
+    "point": [
+      -2.9272022247314453,
+      39.172874450683594,
+      71.62000274658203
+    ],
+    "attendu": "Cloître • reflets des vitrages côté mer",
+    "recu": "Cloître • reflets des vitrages côté mer",
+    "objet": "Merveille • Chevaliers • travée 1",
+    "ecart_m": 0.0,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • Chevaliers • travée 2",
+    "cible": "verrière",
+    "point": [
+      -5.940776824951172,
+      38.57493591308594,
+      75.20999908447266
+    ],
+    "attendu": "Cloître • reflets des vitrages côté mer",
+    "recu": "Cloître • reflets des vitrages côté mer",
+    "objet": "Merveille • Chevaliers • travée 2",
+    "ecart_m": 0.0,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • Chevaliers • travée 2",
+    "cible": "châssis",
+    "point": [
+      -5.204300880432129,
+      38.966217041015625,
+      71.62000274658203
+    ],
+    "attendu": "Cloître • reflets des vitrages côté mer",
+    "recu": "Cloître • reflets des vitrages côté mer",
+    "objet": "Merveille • Chevaliers • travée 2",
+    "ecart_m": 0.0,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • Chevaliers • travée 2",
+    "cible": "châssis",
+    "point": [
+      -5.96022367477417,
+      38.88759994506836,
+      71.62000274658203
+    ],
+    "attendu": "Cloître • reflets des vitrages côté mer",
+    "recu": "Cloître • reflets des vitrages côté mer",
+    "objet": "Merveille • Chevaliers • travée 2",
+    "ecart_m": 0.0,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • Chevaliers • travée 3",
+    "cible": "verrière",
+    "point": [
+      -9.770779609680176,
+      38.17661666870117,
+      75.20999908447266
+    ],
+    "attendu": "Cloître • reflets des vitrages côté mer",
+    "recu": "Cloître • reflets des vitrages côté mer",
+    "objet": "Merveille • Chevaliers • travée 3",
+    "ecart_m": 0.0,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • Chevaliers • travée 3",
+    "cible": "châssis",
+    "point": [
+      -9.783304214477539,
+      38.500057220458984,
+      71.62000274658203
+    ],
+    "attendu": "Cloître • reflets des vitrages côté mer",
+    "recu": "Cloître • reflets des vitrages côté mer",
+    "objet": "Merveille • Chevaliers • travée 3",
+    "ecart_m": 0.0,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • Chevaliers • travée 3",
+    "cible": "châssis",
+    "point": [
+      -10.638690948486328,
+      38.411094665527344,
+      71.62000274658203
+    ],
+    "attendu": "Cloître • reflets des vitrages côté mer",
+    "recu": "Cloître • reflets des vitrages côté mer",
+    "objet": "Merveille • Chevaliers • travée 3",
+    "ecart_m": 0.0,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • Chevaliers • travée 4",
+    "cible": "oculus",
+    "point": [
+      -13.733474731445312,
+      37.816776275634766,
+      76.23999786376953
+    ],
+    "attendu": "Cloître • reflets des vitrages côté mer",
+    "recu": "Cloître • reflets des vitrages côté mer",
+    "objet": "Merveille • salle des Chevaliers",
+    "ecart_m": 0.0,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • Chevaliers • travée 4",
+    "cible": "jour de galerie",
+    "point": [
+      -12.51604175567627,
+      38.44608688354492,
+      70.97000122070312
+    ],
+    "attendu": "Merveille • fond des jours",
+    "recu": "Merveille • fond des jours",
+    "objet": "Merveille • Chevaliers • travée 4",
+    "ecart_m": 0.0,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • Chevaliers • travée 4",
+    "cible": "jour de galerie",
+    "point": [
+      -13.06607437133789,
+      38.38888168334961,
+      70.97000122070312
+    ],
+    "attendu": "Merveille • fond des jours",
+    "recu": "Merveille • fond des jours",
+    "objet": "Merveille • Chevaliers • travée 4",
+    "ecart_m": 0.0,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • Chevaliers • travée 4",
+    "cible": "jour de galerie",
+    "point": [
+      -13.616107940673828,
+      38.33168029785156,
+      70.97000122070312
+    ],
+    "attendu": "Merveille • fond des jours",
+    "recu": "Merveille • fond des jours",
+    "objet": "Merveille • Chevaliers • travée 4",
+    "ecart_m": 0.0,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • Chevaliers • travée 4",
+    "cible": "jour de galerie",
+    "point": [
+      -14.166141510009766,
+      38.27447509765625,
+      70.97000122070312
+    ],
+    "attendu": "Merveille • fond des jours",
+    "recu": "Merveille • fond des jours",
+    "objet": "Merveille • Chevaliers • travée 4",
+    "ecart_m": 0.0,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • Chevaliers • travée 4",
+    "cible": "jour de galerie",
+    "point": [
+      -14.716175079345703,
+      38.2172737121582,
+      70.97000122070312
+    ],
+    "attendu": "Merveille • fond des jours",
+    "recu": "Merveille • fond des jours",
+    "objet": "Merveille • Chevaliers • travée 4",
+    "ecart_m": 0.0,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • Chevaliers • travée 4",
+    "cible": "jour de galerie",
+    "point": [
+      -12.51604175567627,
+      38.44608688354492,
+      71.98999786376953
+    ],
+    "attendu": "Merveille • fond des jours",
+    "recu": "Merveille • fond des jours",
+    "objet": "Merveille • Chevaliers • travée 4",
+    "ecart_m": 0.0,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • Chevaliers • travée 4",
+    "cible": "jour de galerie",
+    "point": [
+      -13.06607437133789,
+      38.38888168334961,
+      71.98999786376953
+    ],
+    "attendu": "Merveille • fond des jours",
+    "recu": "Merveille • fond des jours",
+    "objet": "Merveille • Chevaliers • travée 4",
+    "ecart_m": 0.0,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • Chevaliers • travée 4",
+    "cible": "jour de galerie",
+    "point": [
+      -13.616107940673828,
+      38.33168029785156,
+      71.98999786376953
+    ],
+    "attendu": "Merveille • fond des jours",
+    "recu": "Merveille • fond des jours",
+    "objet": "Merveille • Chevaliers • travée 4",
+    "ecart_m": 0.0,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • Chevaliers • travée 4",
+    "cible": "jour de galerie",
+    "point": [
+      -14.166141510009766,
+      38.27447509765625,
+      71.98999786376953
+    ],
+    "attendu": "Merveille • fond des jours",
+    "recu": "Merveille • fond des jours",
+    "objet": "Merveille • Chevaliers • travée 4",
+    "ecart_m": 0.0,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • Chevaliers • travée 4",
+    "cible": "jour de galerie",
+    "point": [
+      -14.716175079345703,
+      38.2172737121582,
+      71.98999786376953
+    ],
+    "attendu": "Merveille • fond des jours",
+    "recu": "Merveille • fond des jours",
+    "objet": "Merveille • Chevaliers • travée 4",
+    "ecart_m": 0.0,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • Chevaliers • travée 5",
+    "cible": "oculus",
+    "point": [
+      -17.568471908569336,
+      37.417938232421875,
+      76.23999786376953
+    ],
+    "attendu": "Cloître • reflets des vitrages côté mer",
+    "recu": "Cloître • reflets des vitrages côté mer",
+    "objet": "Merveille • salle des Chevaliers",
+    "ecart_m": 0.0,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • Chevaliers • travée 5",
+    "cible": "fente",
+    "point": [
+      -16.64634895324707,
+      39.47536087036133,
+      71.9000015258789
+    ],
+    "attendu": "Merveille • fond des jours",
+    "recu": "Merveille • fond des jours",
+    "objet": "Merveille • Chevaliers • travée 5",
+    "ecart_m": 4e-06,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • Chevaliers • travée 5",
+    "cible": "fente",
+    "point": [
+      -18.556049346923828,
+      39.27675247192383,
+      71.9000015258789
+    ],
+    "attendu": "Merveille • fond des jours",
+    "recu": "Merveille • fond des jours",
+    "objet": "Merveille • Chevaliers • travée 5",
+    "ecart_m": 4e-06,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • Chevaliers • travée 6",
+    "cible": "verrière",
+    "point": [
+      -21.260778427124023,
+      36.98165512084961,
+      75.20999908447266
+    ],
+    "attendu": "Cloître • reflets des vitrages côté mer",
+    "recu": "Cloître • reflets des vitrages côté mer",
+    "objet": "Merveille • Chevaliers • travée 6",
+    "ecart_m": 0.0,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • Chevaliers • travée 6",
+    "cible": "jour de galerie",
+    "point": [
+      -20.176036834716797,
+      37.649444580078125,
+      70.97000122070312
+    ],
+    "attendu": "Merveille • fond des jours",
+    "recu": "Merveille • fond des jours",
+    "objet": "Merveille • Chevaliers • travée 6",
+    "ecart_m": 4e-06,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • Chevaliers • travée 6",
+    "cible": "jour de galerie",
+    "point": [
+      -20.726070404052734,
+      37.59224319458008,
+      70.97000122070312
+    ],
+    "attendu": "Merveille • fond des jours",
+    "recu": "Merveille • fond des jours",
+    "objet": "Merveille • Chevaliers • travée 6",
+    "ecart_m": 0.0,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • Chevaliers • travée 6",
+    "cible": "jour de galerie",
+    "point": [
+      -21.276103973388672,
+      37.535037994384766,
+      70.97000122070312
+    ],
+    "attendu": "Merveille • fond des jours",
+    "recu": "Merveille • fond des jours",
+    "objet": "Merveille • Chevaliers • travée 6",
+    "ecart_m": 4e-06,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • Chevaliers • travée 6",
+    "cible": "jour de galerie",
+    "point": [
+      -21.82613754272461,
+      37.47783660888672,
+      70.97000122070312
+    ],
+    "attendu": "Merveille • fond des jours",
+    "recu": "Merveille • fond des jours",
+    "objet": "Merveille • Chevaliers • travée 6",
+    "ecart_m": 0.0,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • Chevaliers • travée 6",
+    "cible": "jour de galerie",
+    "point": [
+      -22.376171112060547,
+      37.420631408691406,
+      70.97000122070312
+    ],
+    "attendu": "Merveille • fond des jours",
+    "recu": "Merveille • fond des jours",
+    "objet": "Merveille • Chevaliers • travée 6",
+    "ecart_m": 0.0,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • Chevaliers • travée 6",
+    "cible": "jour de galerie",
+    "point": [
+      -20.176036834716797,
+      37.649444580078125,
+      71.98999786376953
+    ],
+    "attendu": "Merveille • fond des jours",
+    "recu": "Merveille • fond des jours",
+    "objet": "Merveille • Chevaliers • travée 6",
+    "ecart_m": 4e-06,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • Chevaliers • travée 6",
+    "cible": "jour de galerie",
+    "point": [
+      -20.726070404052734,
+      37.59224319458008,
+      71.98999786376953
+    ],
+    "attendu": "Merveille • fond des jours",
+    "recu": "Merveille • fond des jours",
+    "objet": "Merveille • Chevaliers • travée 6",
+    "ecart_m": 0.0,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • Chevaliers • travée 6",
+    "cible": "jour de galerie",
+    "point": [
+      -21.276103973388672,
+      37.535037994384766,
+      71.98999786376953
+    ],
+    "attendu": "Merveille • fond des jours",
+    "recu": "Merveille • fond des jours",
+    "objet": "Merveille • Chevaliers • travée 6",
+    "ecart_m": 4e-06,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • Chevaliers • travée 6",
+    "cible": "jour de galerie",
+    "point": [
+      -21.82613754272461,
+      37.47783660888672,
+      71.98999786376953
+    ],
+    "attendu": "Merveille • fond des jours",
+    "recu": "Merveille • fond des jours",
+    "objet": "Merveille • Chevaliers • travée 6",
+    "ecart_m": 0.0,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • Chevaliers • travée 6",
+    "cible": "jour de galerie",
+    "point": [
+      -22.376171112060547,
+      37.420631408691406,
+      71.98999786376953
+    ],
+    "attendu": "Merveille • fond des jours",
+    "recu": "Merveille • fond des jours",
+    "objet": "Merveille • Chevaliers • travée 6",
+    "ecart_m": 0.0,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • Chevaliers • travée 7",
+    "cible": "verrière",
+    "point": [
+      -25.075782775878906,
+      36.584896087646484,
+      75.20999908447266
+    ],
+    "attendu": "Cloître • reflets des vitrages côté mer",
+    "recu": "Cloître • reflets des vitrages côté mer",
+    "objet": "Merveille • Chevaliers • travée 7",
+    "ecart_m": 0.0,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • Chevaliers • travée 7",
+    "cible": "châssis",
+    "point": [
+      -25.013790130615234,
+      36.93619155883789,
+      71.55999755859375
+    ],
+    "attendu": "Cloître • reflets des vitrages côté mer",
+    "recu": "Cloître • reflets des vitrages côté mer",
+    "objet": "Merveille • Chevaliers • travée 7",
+    "ecart_m": 4e-06,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • Chevaliers • travée 7",
+    "cible": "châssis",
+    "point": [
+      -25.86917495727539,
+      36.847232818603516,
+      71.55999755859375
+    ],
+    "attendu": "Cloître • reflets des vitrages côté mer",
+    "recu": "Cloître • reflets des vitrages côté mer",
+    "objet": "Merveille • Chevaliers • travée 7",
+    "ecart_m": 0.0,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • arcade du retour et trèfles",
+    "cible": "arcade du retour",
+    "point": [
+      -28.741981506347656,
+      36.9908332824707,
+      71.32599639892578
+    ],
+    "attendu": "Accord nord • Moellons de granit",
+    "recu": "Accord nord • Moellons de granit",
+    "objet": "Merveille • mur des Chevaliers",
+    "ecart_m": 2e-06,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • arcade du retour et trèfles",
+    "cible": "châssis",
+    "point": [
+      -28.38119888305664,
+      38.65508270263672,
+      74.20600128173828
+    ],
+    "attendu": "Cloître • reflets des vitrages côté mer",
+    "recu": "Cloître • reflets des vitrages côté mer",
+    "objet": "Merveille • arcade du retour et trèfles",
+    "ecart_m": 0.0,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • arcade du retour et trèfles",
+    "cible": "châssis",
+    "point": [
+      -28.896419525146484,
+      38.601497650146484,
+      74.20600128173828
+    ],
+    "attendu": "Cloître • reflets des vitrages côté mer",
+    "recu": "Cloître • reflets des vitrages côté mer",
+    "objet": "Merveille • arcade du retour et trèfles",
+    "ecart_m": 0.0,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • arcade du retour et trèfles",
+    "cible": "trèfle",
+    "point": [
+      -28.542131423950195,
+      38.713748931884766,
+      76.52799987792969
+    ],
+    "attendu": "Cloître • reflets des vitrages côté mer",
+    "recu": "Cloître • reflets des vitrages côté mer",
+    "objet": "Merveille • arcade du retour et trèfles",
+    "ecart_m": 0.0,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • arcade du retour et trèfles",
+    "cible": "châssis",
+    "point": [
+      -31.02593421936035,
+      38.380027770996094,
+      74.20600128173828
+    ],
+    "attendu": "Cloître • reflets des vitrages côté mer",
+    "recu": "Cloître • reflets des vitrages côté mer",
+    "objet": "Merveille • arcade du retour et trèfles",
+    "ecart_m": 0.0,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • arcade du retour et trèfles",
+    "cible": "châssis",
+    "point": [
+      -31.541156768798828,
+      38.326446533203125,
+      74.20600128173828
+    ],
+    "attendu": "Cloître • reflets des vitrages côté mer",
+    "recu": "Cloître • reflets des vitrages côté mer",
+    "objet": "Merveille • arcade du retour et trèfles",
+    "ecart_m": 0.0,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • arcade du retour et trèfles",
+    "cible": "trèfle",
+    "point": [
+      -31.186866760253906,
+      38.438697814941406,
+      76.52799987792969
+    ],
+    "attendu": "Cloître • reflets des vitrages côté mer",
+    "recu": "Cloître • reflets des vitrages côté mer",
+    "objet": "Merveille • arcade du retour et trèfles",
+    "ecart_m": 0.0,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • Hôtes • travée 1",
+    "cible": "lancette",
+    "point": [
+      33.847076416015625,
+      42.128746032714844,
+      70.84700012207031
+    ],
+    "attendu": "Hôtes • petits plombs en losange",
+    "recu": "Hôtes • petits plombs en losange",
+    "objet": "Merveille • Hôtes • travée 1",
+    "ecart_m": 0.0,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • Hôtes • travée 1",
+    "cible": "lancette",
+    "point": [
+      32.958866119384766,
+      42.036373138427734,
+      70.84700012207031
+    ],
+    "attendu": "Hôtes • petits plombs en losange",
+    "recu": "Hôtes • petits plombs en losange",
+    "objet": "Merveille • Hôtes • travée 1",
+    "ecart_m": 0.0,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • Hôtes • travée 1",
+    "cible": "lancette",
+    "point": [
+      33.80313491821289,
+      42.04374694824219,
+      73.2300033569336
+    ],
+    "attendu": "Hôtes • petits plombs en losange",
+    "recu": "Hôtes • petits plombs en losange",
+    "objet": "Merveille • Hôtes • travée 1",
+    "ecart_m": 0.0,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • Hôtes • travée 1",
+    "cible": "lancette",
+    "point": [
+      33.01936340332031,
+      41.96223449707031,
+      73.2300033569336
+    ],
+    "attendu": "Hôtes • petits plombs en losange",
+    "recu": "Hôtes • petits plombs en losange",
+    "objet": "Merveille • Hôtes • travée 1",
+    "ecart_m": 0.0,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • Hôtes • travée 2",
+    "cible": "lancette",
+    "point": [
+      28.88709831237793,
+      41.643070220947266,
+      70.84700012207031
+    ],
+    "attendu": "Hôtes • petits plombs en losange",
+    "recu": "Hôtes • petits plombs en losange",
+    "objet": "Merveille • Hôtes • travée 2",
+    "ecart_m": 0.0,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • Hôtes • travée 2",
+    "cible": "lancette",
+    "point": [
+      27.998889923095703,
+      41.550697326660156,
+      70.84700012207031
+    ],
+    "attendu": "Hôtes • petits plombs en losange",
+    "recu": "Hôtes • petits plombs en losange",
+    "objet": "Merveille • Hôtes • travée 2",
+    "ecart_m": 0.0,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • Hôtes • travée 2",
+    "cible": "lancette",
+    "point": [
+      28.842121124267578,
+      41.568016052246094,
+      73.2300033569336
+    ],
+    "attendu": "Hôtes • petits plombs en losange",
+    "recu": "Hôtes • petits plombs en losange",
+    "objet": "Merveille • Hôtes • travée 2",
+    "ecart_m": 0.0,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • Hôtes • travée 2",
+    "cible": "lancette",
+    "point": [
+      28.058347702026367,
+      41.48650360107422,
+      73.2300033569336
+    ],
+    "attendu": "Hôtes • petits plombs en losange",
+    "recu": "Hôtes • petits plombs en losange",
+    "objet": "Merveille • Hôtes • travée 2",
+    "ecart_m": 0.0,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • Hôtes • travée 3",
+    "cible": "lancette",
+    "point": [
+      23.87388801574707,
+      41.11164474487305,
+      70.84700012207031
+    ],
+    "attendu": "Hôtes • petits plombs en losange",
+    "recu": "Hôtes • petits plombs en losange",
+    "objet": "Merveille • Hôtes • travée 3",
+    "ecart_m": 4e-06,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • Hôtes • travée 3",
+    "cible": "lancette",
+    "point": [
+      22.98567771911621,
+      41.01927185058594,
+      70.84700012207031
+    ],
+    "attendu": "Hôtes • petits plombs en losange",
+    "recu": "Hôtes • petits plombs en losange",
+    "objet": "Merveille • Hôtes • travée 3",
+    "ecart_m": 0.0,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • Hôtes • travée 3",
+    "cible": "lancette",
+    "point": [
+      23.828908920288086,
+      41.03658676147461,
+      73.2300033569336
+    ],
+    "attendu": "Hôtes • petits plombs en losange",
+    "recu": "Hôtes • petits plombs en losange",
+    "objet": "Merveille • Hôtes • travée 3",
+    "ecart_m": 4e-06,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • Hôtes • travée 3",
+    "cible": "lancette",
+    "point": [
+      23.045137405395508,
+      40.955078125,
+      73.2300033569336
+    ],
+    "attendu": "Hôtes • petits plombs en losange",
+    "recu": "Hôtes • petits plombs en losange",
+    "objet": "Merveille • Hôtes • travée 3",
+    "ecart_m": 0.0,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • Hôtes • travée 4",
+    "cible": "lancette",
+    "point": [
+      18.902311325073242,
+      40.594600677490234,
+      70.84700012207031
+    ],
+    "attendu": "Hôtes • petits plombs en losange",
+    "recu": "Hôtes • petits plombs en losange",
+    "objet": "Merveille • Hôtes • travée 4",
+    "ecart_m": 0.0,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • Hôtes • travée 4",
+    "cible": "lancette",
+    "point": [
+      18.014101028442383,
+      40.502227783203125,
+      70.84700012207031
+    ],
+    "attendu": "Hôtes • petits plombs en losange",
+    "recu": "Hôtes • petits plombs en losange",
+    "objet": "Merveille • Hôtes • travée 4",
+    "ecart_m": 4e-06,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • Hôtes • travée 4",
+    "cible": "lancette",
+    "point": [
+      18.858367919921875,
+      40.50959777832031,
+      73.2300033569336
+    ],
+    "attendu": "Hôtes • petits plombs en losange",
+    "recu": "Hôtes • petits plombs en losange",
+    "objet": "Merveille • Hôtes • travée 4",
+    "ecart_m": 0.0,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • Hôtes • travée 4",
+    "cible": "lancette",
+    "point": [
+      18.074596405029297,
+      40.42808532714844,
+      73.2300033569336
+    ],
+    "attendu": "Hôtes • petits plombs en losange",
+    "recu": "Hôtes • petits plombs en losange",
+    "objet": "Merveille • Hôtes • travée 4",
+    "ecart_m": 0.0,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • Hôtes • travée 5",
+    "cible": "lancette",
+    "point": [
+      13.86703872680664,
+      39.76931381225586,
+      73.68000030517578
+    ],
+    "attendu": "Hôtes • petits plombs en losange",
+    "recu": "Hôtes • petits plombs en losange",
+    "objet": "Merveille • Hôtes • travée 5",
+    "ecart_m": 0.0,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • Hôtes • travée 5",
+    "cible": "lancette",
+    "point": [
+      13.083266258239746,
+      39.687801361083984,
+      73.68000030517578
+    ],
+    "attendu": "Hôtes • petits plombs en losange",
+    "recu": "Hôtes • petits plombs en losange",
+    "objet": "Merveille • Hôtes • travée 5",
+    "ecart_m": 0.0,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • Hôtes • travée 6",
+    "cible": "lancette",
+    "point": [
+      8.922039031982422,
+      39.51643753051758,
+      70.84700012207031
+    ],
+    "attendu": "Hôtes • petits plombs en losange",
+    "recu": "Hôtes • petits plombs en losange",
+    "objet": "Merveille • Hôtes • travée 6",
+    "ecart_m": 4e-06,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • Hôtes • travée 6",
+    "cible": "lancette",
+    "point": [
+      8.033829689025879,
+      39.4240608215332,
+      70.84700012207031
+    ],
+    "attendu": "Hôtes • petits plombs en losange",
+    "recu": "Hôtes • petits plombs en losange",
+    "objet": "Merveille • Hôtes • travée 6",
+    "ecart_m": 0.0,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • Hôtes • travée 6",
+    "cible": "lancette",
+    "point": [
+      8.87602710723877,
+      39.45132827758789,
+      73.2300033569336
+    ],
+    "attendu": "Hôtes • petits plombs en losange",
+    "recu": "Hôtes • petits plombs en losange",
+    "objet": "Merveille • Hôtes • travée 6",
+    "ecart_m": 0.0,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • Hôtes • travée 6",
+    "cible": "lancette",
+    "point": [
+      8.092254638671875,
+      39.369815826416016,
+      73.2300033569336
+    ],
+    "attendu": "Hôtes • petits plombs en losange",
+    "recu": "Hôtes • petits plombs en losange",
+    "objet": "Merveille • Hôtes • travée 6",
+    "ecart_m": 0.0,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • Hôtes • travée 7",
+    "cible": "lancette",
+    "point": [
+      3.8387160301208496,
+      38.95760726928711,
+      70.84700012207031
+    ],
+    "attendu": "Hôtes • petits plombs en losange",
+    "recu": "Hôtes • petits plombs en losange",
+    "objet": "Merveille • Hôtes • travée 7",
+    "ecart_m": 0.0,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • Hôtes • travée 7",
+    "cible": "lancette",
+    "point": [
+      2.9505066871643066,
+      38.865234375,
+      70.84700012207031
+    ],
+    "attendu": "Hôtes • petits plombs en losange",
+    "recu": "Hôtes • petits plombs en losange",
+    "objet": "Merveille • Hôtes • travée 7",
+    "ecart_m": 0.0,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • Hôtes • travée 7",
+    "cible": "lancette",
+    "point": [
+      3.793738603591919,
+      38.88255310058594,
+      73.2300033569336
+    ],
+    "attendu": "Hôtes • petits plombs en losange",
+    "recu": "Hôtes • petits plombs en losange",
+    "objet": "Merveille • Hôtes • travée 7",
+    "ecart_m": 0.0,
+    "conforme": true
+  },
+  {
+    "travee": "Merveille • Hôtes • travée 7",
+    "cible": "lancette",
+    "point": [
+      3.0099658966064453,
+      38.80104064941406,
+      73.2300033569336
+    ],
+    "attendu": "Hôtes • petits plombs en losange",
+    "recu": "Hôtes • petits plombs en losange",
+    "objet": "Merveille • Hôtes • travée 7",
+    "ecart_m": 0.0,
+    "conforme": true
+  }
+]

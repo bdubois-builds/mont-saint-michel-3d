@@ -1,0 +1,142 @@
+{
+  "orbite/00": {
+    "sha256": "1d45e3247c0cf97ad93351da74796a7a362f76af08b135cec68e5fe06730fb1d",
+    "magenta": 0,
+    "luminance_moyenne": 140.38,
+    "ecart_type": 67.16,
+    "pixels_tres_clairs": 0
+  },
+  "orbite/01": {
+    "sha256": "01f0ef754f7194592c18dfb1b174dd41cd4dd2e2ca97f746d7e2dffb9fd2c99b",
+    "magenta": 0,
+    "luminance_moyenne": 146.03,
+    "ecart_type": 70.8,
+    "pixels_tres_clairs": 0
+  },
+  "orbite/02": {
+    "sha256": "9d7ed2bd7b25635006ca1abd05c7a2777f47df64337946aee6fdec83df57edf7",
+    "magenta": 0,
+    "luminance_moyenne": 148.11,
+    "ecart_type": 71.87,
+    "pixels_tres_clairs": 0
+  },
+  "orbite/03": {
+    "sha256": "fb214dbdd45f9837ee6115af46b47dc5caf90ba92443724c521cace4048c1386",
+    "magenta": 0,
+    "luminance_moyenne": 147.59,
+    "ecart_type": 70.32,
+    "pixels_tres_clairs": 0
+  },
+  "orbite/04": {
+    "sha256": "11151b793baab7779e1d941d8a4f8a9fb9b2f4501fe7af6164bb7c55d5983a20",
+    "magenta": 0,
+    "luminance_moyenne": 144.38,
+    "ecart_type": 66.58,
+    "pixels_tres_clairs": 0
+  },
+  "orbite/05": {
+    "sha256": "21b6d5cc9dc883b27baa2c8bdffc2e9a6f46db3de3dbf34f721d57796db97fbc",
+    "magenta": 0,
+    "luminance_moyenne": 140.02,
+    "ecart_type": 62.58,
+    "pixels_tres_clairs": 0
+  },
+  "orbite/06": {
+    "sha256": "79d40e5520b739ae7e01b65f561adfcf766694b63e2f60e54777220873e1c6b3",
+    "magenta": 0,
+    "luminance_moyenne": 139.75,
+    "ecart_type": 59.5,
+    "pixels_tres_clairs": 0
+  },
+  "orbite/07": {
+    "sha256": "66e86bc8f48d6ae94661df07e40e607195d6b24b4bc73d540858b878856c8517",
+    "magenta": 0,
+    "luminance_moyenne": 142.71,
+    "ecart_type": 54.9,
+    "pixels_tres_clairs": 0
+  },
+  "orbite/08": {
+    "sha256": "c1d13a1cec2e03968cc7a94705a158198ce7013bcceb9560f464c8916cd47975",
+    "magenta": 0,
+    "luminance_moyenne": 148.05,
+    "ecart_type": 48.75,
+    "pixels_tres_clairs": 0
+  },
+  "orbite/09": {
+    "sha256": "1f86879cc3a0aa5df9ef1c11a932a55291c47307b802b4896e2b8eb15556c160",
+    "magenta": 0,
+    "luminance_moyenne": 151.24,
+    "ecart_type": 42.24,
+    "pixels_tres_clairs": 0
+  },
+  "orbite/10": {
+    "sha256": "efa44536d243776c405e0f5e3dab29a7ab66cb9cc7138d86837555204bc6b34b",
+    "magenta": 0,
+    "luminance_moyenne": 155.43,
+    "ecart_type": 40.89,
+    "pixels_tres_clairs": 0
+  },
+  "orbite/11": {
+    "sha256": "fec5f354210e7ac341d1df25687c07fb8d355ba4c80efe351af88aaffe416fc9",
+    "magenta": 0,
+    "luminance_moyenne": 154.48,
+    "ecart_type": 43.9,
+    "pixels_tres_clairs": 0
+  },
+  "orbite/12": {
+    "sha256": "645fd1bd6129b21e7014144782c640f2ca5838f3ea3b937fd1f4ccb1bcee6056",
+    "magenta": 0,
+    "luminance_moyenne": 146.86,
+    "ecart_type": 51.96,
+    "pixels_tres_clairs": 0
+  },
+  "orbite/13": {
+    "sha256": "48cc13f0a0aeda3175be3adaeb35a53498b6ed08f24aea2135871f0953345b5b",
+    "magenta": 0,
+    "luminance_moyenne": 138.81,
+    "ecart_type": 55.55,
+    "pixels_tres_clairs": 0
+  },
+  "orbite/14": {
+    "sha256": "007146762770580d90fb22518a3bdec4d98065489d07f135016a8c40efaed80f",
+    "magenta": 0,
+    "luminance_moyenne": 133.46,
+    "ecart_type": 59.51,
+    "pixels_tres_clairs": 0
+  },
+  "orbite/15": {
+    "sha256": "4a20df41471a070854445bb89882cad95ad2fb5c300f77c5e0a49867dedb4180",
+    "magenta": 0,
+    "luminance_moyenne": 135.0,
+    "ecart_type": 63.92,
+    "pixels_tres_clairs": 0
+  },
+  "soleil/37-Galerie": {
+    "sha256": "000548d6a695f538d5d43af2f8ae230e22be29086e0d77f9fbdc9929d1d7b571",
+    "magenta": 0,
+    "luminance_moyenne": 107.65,
+    "ecart_type": 47.13,
+    "pixels_tres_clairs": 0
+  },
+  "soleil/35-Chevaliers": {
+    "sha256": "3311f8f0f50675ef61a187f5e60d6334e025a9600762090d59c87c5603ada730",
+    "magenta": 0,
+    "luminance_moyenne": 124.53,
+    "ecart_type": 38.08,
+    "pixels_tres_clairs": 0
+  },
+  "soleil/41-Lancettes": {
+    "sha256": "cbaade0181f3b42dc7c05dbd9cba4bb2ae2bf77f260e163aef8ed218674e736a",
+    "magenta": 0,
+    "luminance_moyenne": 114.77,
+    "ecart_type": 41.34,
+    "pixels_tres_clairs": 0
+  },
+  "soleil/40-Massif": {
+    "sha256": "dd8c37f10c5a9c1d25a49891eebbbc1c6fe8b309849552aaa1936c881598f5f0",
+    "magenta": 0,
+    "luminance_moyenne": 123.82,
+    "ecart_type": 37.09,
+    "pixels_tres_clairs": 0
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "ensemble": {
+    "n": 426,
+    "mediane_largeur_m": [
+      0.8855,
+      1.24,
+      0.8694
+    ],
+    "mediane_erreur_absolue_m": [
+      0.3545,
+      0.0192
+    ],
+    "maximum_erreur_absolue_m": [
+      0.4711,
+      0.0835
+    ]
+  },
+  "par_pile": [
+    {
+      "n": 71,
+      "mediane_largeur_m": [
+        0.946,
+        1.24,
+        0.9484
+      ],
+      "mediane_erreur_absolue_m": [
+        0.294,
+        0.0146
+      ],
+      "maximum_erreur_absolue_m": [
+        0.376,
+        0.03
+      ]
+    },
+    {
+      "n": 71,
+      "mediane_largeur_m": [
+        0.883,
+        1.2401,
+        0.8652
+      ],
+      "mediane_erreur_absolue_m": [
+        0.3571,
+        0.0197
+      ],
+      "maximum_erreur_absolue_m": [
+        0.435,
+        0.0478
+      ]
+    },
+    {
+      "n": 71,
+      "mediane_largeur_m": [
+        0.879,
+        1.24,
+        0.8651
+      ],
+      "mediane_erreur_absolue_m": [
+        0.361,
+        0.0135
+      ],
+      "maximum_erreur_absolue_m": [
+        0.4711,
+        0.0782
+      ]
+    },
+    {
+      "n": 71,
+      "mediane_largeur_m": [
+        0.864,
+        1.24,
+        0.8651
+      ],
+      "mediane_erreur_absolue_m": [
+        0.376,
+        0.032
+      ],
+      "maximum_erreur_absolue_m": [
+        0.459,
+        0.0835
+      ]
+    },
+    {
+      "n": 71,
+      "mediane_largeur_m": [
+        0.889,
+        1.2401,
+        0.8651
+      ],
+      "mediane_erreur_absolue_m": [
+        0.3511,
+        0.0197
+      ],
+      "maximum_erreur_absolue_m": [
+        0.3931,
+        0.0416
+      ]
+    },
+    {
+      "n": 71,
+      "mediane_largeur_m": [
+        0.884,
+        1.24,
+        0.8652
+      ],
+      "mediane_erreur_absolue_m": [
+        0.356,
+        0.0208
+      ],
+      "maximum_erreur_absolue_m": [
+        0.379,
+        0.0397
+      ]
+    }
+  ],
+  "ordre_largeur": [
+    "relevé",
+    "avant",
+    "après"
+  ],
+  "ordre_erreur": [
+    "avant",
+    "après"
+  ]
+}
