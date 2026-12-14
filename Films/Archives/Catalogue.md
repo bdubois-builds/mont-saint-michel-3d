@@ -1,6 +1,6 @@
 # Mont-Saint-Michel · Entre la pierre et la lumière
 
-**53 vidéos** · 24 images par seconde · 2,567 Go une fois restaurées
+**55 vidéos** · 24 images par seconde · 2,645 Go une fois restaurées
 
 ## Aperçu du montage
 
@@ -32,10 +32,11 @@ Les liens sont relatifs aux fichiers restaurés. Conserver le dossier des vidéo
 | V3 | — | [Entre-la-pierre-et-la-lumiere-50s.mp4](Films/Montages/V3/Entre-la-pierre-et-la-lumiere-50s.mp4) | `00:00:50:00` | 1 200 | 1912 × 800 | H.264 | Oui | 111,27 | `MSM-3EF57AAFD458` |
 | V2 | — | [Entre-la-pierre-et-la-lumiere-32s.mp4](Films/Montages/V2/Entre-la-pierre-et-la-lumiere-32s.mp4) | `00:00:32:00` | 768 | 1434 × 600 | H.264 | Oui | 64,32 | `MSM-7EA8CE1401AB` |
 
-## Séquences · 12
+## Séquences · 13
 
 | Édition | Plan | Fichier | Durée | Images | Définition | Codec | Son | Mo | ID média |
 |---|---|---|---|---:|---|---|---|---:|---|
+| V10 | — | [La-Naissance-du-jour.mp4](Films/Sequences/V10/La-Naissance-du-jour.mp4) | `00:00:18:00` | 432 | 1912 × 800 | H.264 | Oui | 17,35 | `MSM-46BE90693566` |
 | V9 | — | [La-Veille.mp4](Films/Sequences/V9/La-Veille.mp4) | `00:00:12:00` | 288 | 1912 × 800 | H.264 | Oui | 8,96 | `MSM-F5AA01295F1C` |
 | V8 | — | [Sous-les-ogives.mp4](Films/Sequences/V8/Sous-les-ogives.mp4) | `00:00:12:00` | 288 | 1912 × 800 | H.264 | Oui | 21,42 | `MSM-43AA70DD2898` |
 | V7 | — | [Le-Large.mp4](Films/Sequences/V7/Le-Large.mp4) | `00:00:12:00` | 288 | 1912 × 800 | H.264 | Oui | 20,4 | `MSM-93CA9B477B8E` |
@@ -49,10 +50,11 @@ Les liens sont relatifs aux fichiers restaurés. Conserver le dossier des vidéo
 | V2 | — | [Revelation-20s.mp4](Films/Sequences/V2/Revelation-20s.mp4) | `00:00:20:00` | 480 | 1434 × 600 | H.264 | Oui | 38,77 | `MSM-003F8BA20A1E` |
 | V1 | — | [Elevation-12s.mp4](Films/Sequences/V1/Elevation-12s.mp4) | `00:00:12:00` | 288 | 1434 × 600 | H.264 | Oui | 27,46 | `MSM-9C715D82076A` |
 
-## Masters · 4
+## Masters · 5
 
 | Édition | Plan | Fichier | Durée | Images | Définition | Codec | Son | Mo | ID média |
 |---|---|---|---|---:|---|---|---|---:|---|
+| V10 | — | [La-Naissance-du-jour-4K.mp4](Films/Masters/V10/La-Naissance-du-jour-4K.mp4) | `00:00:18:00` | 432 | 4096 × 1714 | H.264 | Oui | 60,29 | `MSM-015AA7A059E7` |
 | V9 | — | [La-Veille-4K.mp4](Films/Masters/V9/La-Veille-4K.mp4) | `00:00:12:00` | 288 | 4096 × 1714 | H.264 | Oui | 35,08 | `MSM-D9900341DC06` |
 | V8 | — | [Sous-les-ogives-4K.mp4](Films/Masters/V8/Sous-les-ogives-4K.mp4) | `00:00:12:00` | 288 | 4096 × 1714 | H.264 | Oui | 79,44 | `MSM-69FBFAAB967B` |
 | V7 | — | [Le-Large-ProRes.mov](Films/Masters/V7/Le-Large-ProRes.mov) | `00:00:12:00` | 288 | 1912 × 800 | ProRes | Oui | 288,65 | `MSM-7101A7AF74DA` |
@@ -116,6 +118,7 @@ Comparer le SHA-256 de chaque fichier restauré à la ligne portant son identifi
 | `MSM-7BAD6B635971` | `7bad6b635971def50fd57e4d4854638e7ac68227d8d12992803c38f6e1b1d633` |
 | `MSM-3EF57AAFD458` | `3ef57aafd458395773173cf8566cef091cd8dd94004fee2088a51d8d57790c6e` |
 | `MSM-7EA8CE1401AB` | `7ea8ce1401ab7e7e32edce281b08a947721397ab553673a824e2f0c0a021ba55` |
+| `MSM-46BE90693566` | `46be9069356618598903d7a027ad0c8247ae7765bfd3e0767cbfcfedc5feafe7` |
 | `MSM-F5AA01295F1C` | `f5aa01295f1c3dee60b89a35a09d00802eddb7910a5634be322e03d208384e2f` |
 | `MSM-43AA70DD2898` | `43aa70dd28982e3c22026afbc4099a02fdb350955ca7bb4b7d593f41114ed3b4` |
 | `MSM-93CA9B477B8E` | `93ca9b477b8ef1f09a29271f6b85e2a2e66306bcda8e793459e3a4a24a4e1701` |
@@ -128,6 +131,7 @@ Comparer le SHA-256 de chaque fichier restauré à la ligne portant son identifi
 | `MSM-F1011894824A` | `f1011894824a6973b06af7bdc6b4471be2d2ac75dfcef952709c6ab03fefd10b` |
 | `MSM-003F8BA20A1E` | `003f8ba20a1e4127403df2635241a618a3ec5e4d7a907f93a383d9fa118a2229` |
 | `MSM-9C715D82076A` | `9c715d82076a519a446c1b215a66f2696c876d8dc1ff07ff69357c2685c60829` |
+| `MSM-015AA7A059E7` | `015aa7a059e7aee3cfffa32fb37179f1b7a75d0cb8fde12d3c776e1e645c1f61` |
 | `MSM-D9900341DC06` | `d9900341dc06797097cde1ae8d3b93ac0e958bc109b321ee683325a55c7bc488` |
 | `MSM-69FBFAAB967B` | `69fbfaab967b4391c1922b0d49a8467c5b0921e0ce696d6807f2a2179fa376d8` |
 | `MSM-7101A7AF74DA` | `7101a7af74dab65a3c185c0dc1dbb115bf7ba2b89481dfacfd8cac5333eb3296` |
