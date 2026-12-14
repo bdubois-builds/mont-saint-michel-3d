@@ -1,0 +1,242 @@
+# Références Mont-Saint-Michel classées par partie
+
+Bibliothèque de références pour les agents de modélisation : chaque dossier-feuille est **une partie du Mont** que l'on peut confier à un agent, avec ses photos, un README, un manifest (licences, URL) et, pour les lacunes, une analyse LiDAR. **Aucune modélisation n'a été faite ici.**
+
+Généré le 9 déc. 2026 (heure de New York). Contenu : 1560 photos Commons classées (sur 1 560), 91 vues de rue Panoramax, 369 images de vidéos YouTube (non versionnées). Une même image peut figurer dans 2–3 parties (rôle primaire ou secondaire) : 2331 liens au total, un seul fichier sur le disque (lien physique).
+
+## Comment s'en servir (agent qui reprend une partie)
+
+1. Choisis une partie dans l'arbre ci-dessous. Ouvre son `README.md` : description, comptes par source, 5 meilleures références, directions couvertes / manquantes, problèmes connus du modèle, images à confirmer, LiDAR.
+2. Regarde `contact_sheet.jpg` (toutes sources, usage local) ou `contact_sheet_cc.jpg` (sans YouTube) avant de choisir tes références. Légende : C=Commons, Cv=Commons tiré d'une vidéo CC, P=Panoramax, V=YouTube, * rôle secondaire, ? classement incertain.
+3. Les images sont dans `commons/`, `panoramax/`, `video/` (liens physiques vers `/workspace/msm-references`, `/workspace/msm-refs-par-zone/_sources/panoramax`, `/workspace/msm-video-refs` : ne pas supprimer ces dossiers sources). Pour les vues lointaines, des sous-dossiers `depuis-S`, `depuis-NO`… indiquent le secteur de la caméra.
+4. `manifest_partie.csv` (par partie) et `manifest.csv` (global) donnent pour chaque image : rôle, confiance du classement (visuel / tag / titre / plage-video), flag, source, licence, URL de la page et de l'image, URL vidéo + horodatage, GPS, secteur de prise de vue, cap.
+5. **Ne te fie pas à un classement marqué « à confirmer » / « ? » sans l'avoir regardé.** « Verdict » = nombre de photos (Commons + Panoramax) classées sans doute : **bon** ≥ 12, **partiel** 2–11, **aucun** ≤ 1 (les images de vidéos sont comptées à part et ne suffisent pas pour un verdict « bon »).
+6. Repère : Blender, 1 unité = 1 m, origine Lambert-93 (367 760 ; 6 846 810), Z NGF-IGN69, +Y = nord. Les images YouTube ne sont ni commitées ni redistribuables : cite l'URL + horodatage.
+7. Ne modélise pas depuis le LiDAR seul : il donne hauteurs, emprises, pentes et volumes (toitures, rochers), pas les murs ni le décor (voir la section LiDAR).
+
+## Arbre des parties (verdict · photos sûres / photos · images de vidéo)
+
+~~~
+abbaye/
+  exterieur/
+    chevet-arcs-boutants  [BON]  19/20 photos, 14 vidéo, 2 à confirmer
+    fleche-tour-croisee  [BON]  62/65 photos, 31 vidéo, 6 à confirmer
+    tourelle-escalier  [PARTIEL]  2/5 photos, 6 vidéo, 4 à confirmer, LACUNE
+    transept-sud  [AUCUN]  0/0 photos, 2 vidéo
+    transept-nord  [PARTIEL]  8/8 photos, 4 vidéo
+    pignon-nord  [PARTIEL]  3/4 photos, 2 vidéo, 1 à confirmer, LACUNE
+    nef-flancs  [PARTIEL]  7/11 photos, 12 vidéo, 7 à confirmer
+    facade-ouest-terrasse  [BON]  67/68 photos, 20 vidéo, 1 à confirmer
+    merveille-faces  [BON]  34/44 photos, 4 vidéo, 14 à confirmer, LACUNE
+    toitures-vues-hautes  [AUCUN]  1/1 photos, 12 vidéo, LACUNE
+    vues-generales-abbaye  [BON]  21/25 photos, 5 vidéo, 4 à confirmer
+  interieur/
+    eglise-nef  [BON]  65/66 photos, 35 vidéo, 36 à confirmer
+    choeur-deambulatoire  [PARTIEL]  11/11 photos, 44 vidéo, 35 à confirmer
+    transept-croisee  [AUCUN]  1/1 photos, 0 vidéo
+    eglise-mobilier-details  [PARTIEL]  7/7 photos, 0 vidéo
+    cloitre  [BON]  80/80 photos, 29 vidéo
+    refectoire  [BON]  36/36 photos, 9 vidéo
+    salle-des-chevaliers  [BON]  35/35 photos, 9 vidéo, 9 à confirmer
+    salle-des-hotes  [BON]  35/35 photos, 9 vidéo, 9 à confirmer
+    crypte-gros-piliers  [BON]  31/31 photos, 2 vidéo
+    crypte-saint-martin  [BON]  16/16 photos, 0 vidéo
+    crypte-notre-dame-sous-terre  [PARTIEL]  10/10 photos, 0 vidéo
+    promenoir-des-moines  [PARTIEL]  10/10 photos, 0 vidéo
+    aumonerie-citerne  [PARTIEL]  11/11 photos, 0 vidéo
+    grande-roue-poulain  [PARTIEL]  8/8 photos, 10 vidéo
+    salles-diverses  [BON]  38/38 photos, 32 vidéo, 22 à confirmer, LACUNE
+portes-chatelet-grand-degre/
+  avancee-boulevard  [BON]  49/49 photos, 7 vidéo, 7 à confirmer
+  porte-du-roy  [BON]  17/17 photos, 0 vidéo
+  chatelet  [BON]  22/23 photos, 19 vidéo, 20 à confirmer
+  grand-degre  [BON]  24/26 photos, 23 vidéo, 25 à confirmer
+  belle-chaise-salle-des-gardes  [PARTIEL]  10/10 photos, 0 vidéo
+remparts/
+  chemin-de-ronde  [BON]  80/81 photos, 75 vidéo, 1 à confirmer
+  remparts-cote-mer  [AUCUN]  0/0 photos, 22 vidéo, LACUNE
+  tour-du-roi  [BON]  19/19 photos, 0 vidéo, LACUNE
+  tour-de-la-liberte  [PARTIEL]  3/3 photos, 0 vidéo, LACUNE
+  tour-basse  [PARTIEL]  2/2 photos, 0 vidéo, LACUNE
+  tour-boucle  [BON]  18/18 photos, 0 vidéo
+  tour-gabriel  [BON]  18/18 photos, 0 vidéo
+  tour-du-nord  [PARTIEL]  10/10 photos, 0 vidéo
+  tour-de-la-reine  [PARTIEL]  10/10 photos, 0 vidéo
+  tour-de-l-arcade  [PARTIEL]  4/4 photos, 0 vidéo, LACUNE
+  tour-denis  [AUCUN]  0/0 photos, 0 vidéo, LACUNE
+  enceinte-fanils  [PARTIEL]  5/5 photos, 0 vidéo
+village/
+  grande-rue  [BON]  180/180 photos, 41 vidéo
+  ruelles-escaliers  [PARTIEL]  5/5 photos, 74 vidéo, 23 à confirmer, LACUNE
+  saint-pierre-cimetiere  [BON]  86/86 photos, 11 vidéo, 11 à confirmer
+  maisons-remarquables  [BON]  43/43 photos, 0 vidéo
+  toits-du-bourg  [BON]  12/12 photos, 30 vidéo
+  jardins  [BON]  41/41 photos, 2 vidéo
+  chapelle-saint-aubert  [BON]  25/25 photos, 0 vidéo
+site/
+  greve-chaussee-passerelle  [BON]  65/65 photos, 27 vidéo
+  vues-lointaines-baie  [BON]  193/193 photos, 4 vidéo
+  vues-aeriennes  [PARTIEL]  11/11 photos, 32 vidéo
+  nuit  [BON]  57/57 photos, 0 vidéo
+  bois-nord-rochers  [AUCUN]  0/3 photos, 9 vidéo, 12 à confirmer, LACUNE
+documents/
+  plans-gravures  [AUCUN]  1/1 photos, 0 vidéo
+  details-decor  [AUCUN]  1/1 photos, 0 vidéo
+~~~
+
+## Tableau récapitulatif
+
+| Partie | Verdict | Photos sûres | Photos (total) | Images vidéo | Incertaines | Lacune connue |
+|---|---|---:|---:|---:|---:|---|
+| [abbaye/exterieur/chevet-arcs-boutants](abbaye/exterieur/chevet-arcs-boutants/README.md) | bon | 19 | 20 | 14 | 2 |  |
+| [abbaye/exterieur/fleche-tour-croisee](abbaye/exterieur/fleche-tour-croisee/README.md) | bon | 62 | 65 | 31 | 6 |  |
+| [abbaye/exterieur/tourelle-escalier](abbaye/exterieur/tourelle-escalier/README.md) | partiel | 2 | 5 | 6 | 4 | oui |
+| [abbaye/exterieur/transept-sud](abbaye/exterieur/transept-sud/README.md) | aucun | 0 | 0 | 2 | 0 |  |
+| [abbaye/exterieur/transept-nord](abbaye/exterieur/transept-nord/README.md) | partiel | 8 | 8 | 4 | 0 |  |
+| [abbaye/exterieur/pignon-nord](abbaye/exterieur/pignon-nord/README.md) | partiel | 3 | 4 | 2 | 1 | oui |
+| [abbaye/exterieur/nef-flancs](abbaye/exterieur/nef-flancs/README.md) | partiel | 7 | 11 | 12 | 7 |  |
+| [abbaye/exterieur/facade-ouest-terrasse](abbaye/exterieur/facade-ouest-terrasse/README.md) | bon | 67 | 68 | 20 | 1 |  |
+| [abbaye/exterieur/merveille-faces](abbaye/exterieur/merveille-faces/README.md) | bon | 34 | 44 | 4 | 14 | oui |
+| [abbaye/exterieur/toitures-vues-hautes](abbaye/exterieur/toitures-vues-hautes/README.md) | aucun | 1 | 1 | 12 | 0 | oui |
+| [abbaye/exterieur/vues-generales-abbaye](abbaye/exterieur/vues-generales-abbaye/README.md) | bon | 21 | 25 | 5 | 4 |  |
+| [abbaye/interieur/eglise-nef](abbaye/interieur/eglise-nef/README.md) | bon | 65 | 66 | 35 | 36 |  |
+| [abbaye/interieur/choeur-deambulatoire](abbaye/interieur/choeur-deambulatoire/README.md) | partiel | 11 | 11 | 44 | 35 |  |
+| [abbaye/interieur/transept-croisee](abbaye/interieur/transept-croisee/README.md) | aucun | 1 | 1 | 0 | 0 |  |
+| [abbaye/interieur/eglise-mobilier-details](abbaye/interieur/eglise-mobilier-details/README.md) | partiel | 7 | 7 | 0 | 0 |  |
+| [abbaye/interieur/cloitre](abbaye/interieur/cloitre/README.md) | bon | 80 | 80 | 29 | 0 |  |
+| [abbaye/interieur/refectoire](abbaye/interieur/refectoire/README.md) | bon | 36 | 36 | 9 | 0 |  |
+| [abbaye/interieur/salle-des-chevaliers](abbaye/interieur/salle-des-chevaliers/README.md) | bon | 35 | 35 | 9 | 9 |  |
+| [abbaye/interieur/salle-des-hotes](abbaye/interieur/salle-des-hotes/README.md) | bon | 35 | 35 | 9 | 9 |  |
+| [abbaye/interieur/crypte-gros-piliers](abbaye/interieur/crypte-gros-piliers/README.md) | bon | 31 | 31 | 2 | 0 |  |
+| [abbaye/interieur/crypte-saint-martin](abbaye/interieur/crypte-saint-martin/README.md) | bon | 16 | 16 | 0 | 0 |  |
+| [abbaye/interieur/crypte-notre-dame-sous-terre](abbaye/interieur/crypte-notre-dame-sous-terre/README.md) | partiel | 10 | 10 | 0 | 0 |  |
+| [abbaye/interieur/promenoir-des-moines](abbaye/interieur/promenoir-des-moines/README.md) | partiel | 10 | 10 | 0 | 0 |  |
+| [abbaye/interieur/aumonerie-citerne](abbaye/interieur/aumonerie-citerne/README.md) | partiel | 11 | 11 | 0 | 0 |  |
+| [abbaye/interieur/grande-roue-poulain](abbaye/interieur/grande-roue-poulain/README.md) | partiel | 8 | 8 | 10 | 0 |  |
+| [abbaye/interieur/salles-diverses](abbaye/interieur/salles-diverses/README.md) | bon | 38 | 38 | 32 | 22 | oui |
+| [portes-chatelet-grand-degre/avancee-boulevard](portes-chatelet-grand-degre/avancee-boulevard/README.md) | bon | 49 | 49 | 7 | 7 |  |
+| [portes-chatelet-grand-degre/porte-du-roy](portes-chatelet-grand-degre/porte-du-roy/README.md) | bon | 17 | 17 | 0 | 0 |  |
+| [portes-chatelet-grand-degre/chatelet](portes-chatelet-grand-degre/chatelet/README.md) | bon | 22 | 23 | 19 | 20 |  |
+| [portes-chatelet-grand-degre/grand-degre](portes-chatelet-grand-degre/grand-degre/README.md) | bon | 24 | 26 | 23 | 25 |  |
+| [portes-chatelet-grand-degre/belle-chaise-salle-des-gardes](portes-chatelet-grand-degre/belle-chaise-salle-des-gardes/README.md) | partiel | 10 | 10 | 0 | 0 |  |
+| [remparts/chemin-de-ronde](remparts/chemin-de-ronde/README.md) | bon | 80 | 81 | 75 | 1 |  |
+| [remparts/remparts-cote-mer](remparts/remparts-cote-mer/README.md) | aucun | 0 | 0 | 22 | 0 | oui |
+| [remparts/tour-du-roi](remparts/tour-du-roi/README.md) | bon | 19 | 19 | 0 | 0 | oui |
+| [remparts/tour-de-la-liberte](remparts/tour-de-la-liberte/README.md) | partiel | 3 | 3 | 0 | 0 | oui |
+| [remparts/tour-basse](remparts/tour-basse/README.md) | partiel | 2 | 2 | 0 | 0 | oui |
+| [remparts/tour-boucle](remparts/tour-boucle/README.md) | bon | 18 | 18 | 0 | 0 |  |
+| [remparts/tour-gabriel](remparts/tour-gabriel/README.md) | bon | 18 | 18 | 0 | 0 |  |
+| [remparts/tour-du-nord](remparts/tour-du-nord/README.md) | partiel | 10 | 10 | 0 | 0 |  |
+| [remparts/tour-de-la-reine](remparts/tour-de-la-reine/README.md) | partiel | 10 | 10 | 0 | 0 |  |
+| [remparts/tour-de-l-arcade](remparts/tour-de-l-arcade/README.md) | partiel | 4 | 4 | 0 | 0 | oui |
+| [remparts/tour-denis](remparts/tour-denis/README.md) | aucun | 0 | 0 | 0 | 0 | oui |
+| [remparts/enceinte-fanils](remparts/enceinte-fanils/README.md) | partiel | 5 | 5 | 0 | 0 |  |
+| [village/grande-rue](village/grande-rue/README.md) | bon | 180 | 180 | 41 | 0 |  |
+| [village/ruelles-escaliers](village/ruelles-escaliers/README.md) | partiel | 5 | 5 | 74 | 23 | oui |
+| [village/saint-pierre-cimetiere](village/saint-pierre-cimetiere/README.md) | bon | 86 | 86 | 11 | 11 |  |
+| [village/maisons-remarquables](village/maisons-remarquables/README.md) | bon | 43 | 43 | 0 | 0 |  |
+| [village/toits-du-bourg](village/toits-du-bourg/README.md) | bon | 12 | 12 | 30 | 0 |  |
+| [village/jardins](village/jardins/README.md) | bon | 41 | 41 | 2 | 0 |  |
+| [village/chapelle-saint-aubert](village/chapelle-saint-aubert/README.md) | bon | 25 | 25 | 0 | 0 |  |
+| [site/greve-chaussee-passerelle](site/greve-chaussee-passerelle/README.md) | bon | 65 | 65 | 27 | 0 |  |
+| [site/vues-lointaines-baie](site/vues-lointaines-baie/README.md) | bon | 193 | 193 | 4 | 0 |  |
+| [site/vues-aeriennes](site/vues-aeriennes/README.md) | partiel | 11 | 11 | 32 | 0 |  |
+| [site/nuit](site/nuit/README.md) | bon | 57 | 57 | 0 | 0 |  |
+| [site/bois-nord-rochers](site/bois-nord-rochers/README.md) | aucun | 0 | 3 | 9 | 12 | oui |
+| [documents/plans-gravures](documents/plans-gravures/README.md) | aucun | 1 | 1 | 0 | 0 |  |
+| [documents/details-decor](documents/details-decor/README.md) | aucun | 1 | 1 | 0 | 0 |  |
+
+Total : 57 parties — bon 30, partiel 19, aucun 8.
+
+<!-- PLANS-INDEX-BEGIN -->
+## Sources complémentaires : plans, coupes, élévations, cartes, photos (9 déc. 2026)
+
+Ajouts : planches de Corroyer (1877, domaine public), album Corroyer / Delmaet et Durandelle (1876), plans anciens, plan-relief, nouvelles photos Commons. Détail par partie dans `<partie>/plans/` et `<partie>/README.md`. Les documents sont dans `manifest.csv` (source différente de commons / panoramax / youtube ; colonne view_type : plan, coupe, élévation, vue, carte, photo, photo-maquette). À demander : `documents/A_DEMANDER.md`. Chronométrage : `documents/TIMING_sources.md`.
+
+**Couverture.** Avant : bon 30, partiel 19, aucun 8 (photos seulement). **Après ajout des nouvelles photos Commons** (mêmes seuils) : bon 31, partiel 18, aucun 8. **Avec documents** (règle : +1 niveau si la partie a au moins 3 documents primaires non photographiques : plan, coupe, élévation, vue, carte ; aide à la modélisation, pas couverture photographique) : bon 34, partiel 17, aucun 6.
+
+| Partie | Verdict avant | + photos ajoutées | Documents (primaires / total) | Verdict après photos | Verdict avec documents | Lacune |
+|---|---|---:|---:|---|---|---|
+| [abbaye/exterieur/chevet-arcs-boutants](abbaye/exterieur/chevet-arcs-boutants/README.md) | bon | 3 | 1 / 5 | bon | bon |  |
+| [abbaye/exterieur/tourelle-escalier](abbaye/exterieur/tourelle-escalier/README.md) | partiel | 0 | 0 / 0 | partiel | partiel | oui |
+| [abbaye/exterieur/transept-sud](abbaye/exterieur/transept-sud/README.md) | aucun | 0 | 0 / 0 | aucun | aucun |  |
+| [abbaye/exterieur/transept-nord](abbaye/exterieur/transept-nord/README.md) | partiel | 0 | 1 / 2 | partiel | partiel |  |
+| [abbaye/exterieur/pignon-nord](abbaye/exterieur/pignon-nord/README.md) | partiel | 0 | 0 / 3 | partiel | partiel | oui |
+| [abbaye/exterieur/nef-flancs](abbaye/exterieur/nef-flancs/README.md) | partiel | 2 | 0 / 7 | partiel | partiel |  |
+| [abbaye/exterieur/facade-ouest-terrasse](abbaye/exterieur/facade-ouest-terrasse/README.md) | bon | 1 | 6 / 10 | bon | bon |  |
+| [abbaye/exterieur/merveille-faces](abbaye/exterieur/merveille-faces/README.md) | bon | 1 | 6 / 13 | bon | bon | oui |
+| [abbaye/exterieur/toitures-vues-hautes](abbaye/exterieur/toitures-vues-hautes/README.md) | aucun | 0 | 0 / 11 | aucun | aucun | oui |
+| [abbaye/exterieur/vues-generales-abbaye](abbaye/exterieur/vues-generales-abbaye/README.md) | bon | 0 | 10 / 16 | bon | bon |  |
+| [abbaye/interieur/eglise-nef](abbaye/interieur/eglise-nef/README.md) | bon | 0 | 8 / 13 | bon | bon |  |
+| [abbaye/interieur/choeur-deambulatoire](abbaye/interieur/choeur-deambulatoire/README.md) | partiel | 0 | 4 / 6 | partiel | bon ↑ |  |
+| [abbaye/interieur/transept-croisee](abbaye/interieur/transept-croisee/README.md) | aucun | 0 | 0 / 5 | aucun | aucun |  |
+| [abbaye/interieur/cloitre](abbaye/interieur/cloitre/README.md) | bon | 0 | 5 / 6 | bon | bon |  |
+| [abbaye/interieur/refectoire](abbaye/interieur/refectoire/README.md) | bon | 0 | 3 / 8 | bon | bon |  |
+| [abbaye/interieur/salle-des-chevaliers](abbaye/interieur/salle-des-chevaliers/README.md) | bon | 0 | 5 / 8 | bon | bon |  |
+| [abbaye/interieur/salle-des-hotes](abbaye/interieur/salle-des-hotes/README.md) | bon | 0 | 1 / 3 | bon | bon |  |
+| [abbaye/interieur/crypte-gros-piliers](abbaye/interieur/crypte-gros-piliers/README.md) | bon | 0 | 2 / 5 | bon | bon |  |
+| [abbaye/interieur/crypte-notre-dame-sous-terre](abbaye/interieur/crypte-notre-dame-sous-terre/README.md) | partiel | 0 | 1 / 1 | partiel | partiel |  |
+| [abbaye/interieur/promenoir-des-moines](abbaye/interieur/promenoir-des-moines/README.md) | partiel | 0 | 2 / 7 | partiel | partiel |  |
+| [abbaye/interieur/aumonerie-citerne](abbaye/interieur/aumonerie-citerne/README.md) | partiel | 0 | 1 / 4 | partiel | partiel |  |
+| [abbaye/interieur/salles-diverses](abbaye/interieur/salles-diverses/README.md) | bon | 0 | 2 / 16 | bon | bon | oui |
+| [portes-chatelet-grand-degre/avancee-boulevard](portes-chatelet-grand-degre/avancee-boulevard/README.md) | bon | 0 | 1 / 6 | bon | bon |  |
+| [portes-chatelet-grand-degre/porte-du-roy](portes-chatelet-grand-degre/porte-du-roy/README.md) | bon | 5 | 5 / 6 | bon | bon |  |
+| [portes-chatelet-grand-degre/chatelet](portes-chatelet-grand-degre/chatelet/README.md) | bon | 1 | 4 / 6 | bon | bon |  |
+| [portes-chatelet-grand-degre/grand-degre](portes-chatelet-grand-degre/grand-degre/README.md) | bon | 1 | 4 / 5 | bon | bon |  |
+| [portes-chatelet-grand-degre/belle-chaise-salle-des-gardes](portes-chatelet-grand-degre/belle-chaise-salle-des-gardes/README.md) | partiel | 1 | 3 / 7 | partiel | bon ↑ |  |
+| [remparts/chemin-de-ronde](remparts/chemin-de-ronde/README.md) | bon | 4 | 0 / 5 | bon | bon |  |
+| [remparts/remparts-cote-mer](remparts/remparts-cote-mer/README.md) | aucun | 1 | 5 / 27 | aucun | partiel ↑ | oui |
+| [remparts/tour-du-roi](remparts/tour-du-roi/README.md) | bon | 1 | 0 / 0 | bon | bon | oui |
+| [remparts/tour-de-la-liberte](remparts/tour-de-la-liberte/README.md) | partiel | 3 | 0 / 0 | partiel | partiel | oui |
+| [remparts/tour-basse](remparts/tour-basse/README.md) | partiel | 2 | 0 / 1 | partiel | partiel | oui |
+| [remparts/tour-boucle](remparts/tour-boucle/README.md) | bon | 3 | 1 / 3 | bon | bon |  |
+| [remparts/tour-gabriel](remparts/tour-gabriel/README.md) | bon | 4 | 3 / 3 | bon | bon |  |
+| [remparts/tour-du-nord](remparts/tour-du-nord/README.md) | partiel | 4 | 0 / 0 | bon | bon ↑ |  |
+| [remparts/tour-de-l-arcade](remparts/tour-de-l-arcade/README.md) | partiel | 2 | 0 / 0 | partiel | partiel | oui |
+| [remparts/tour-denis](remparts/tour-denis/README.md) | aucun | 0 | 0 / 14 | aucun | aucun | oui |
+| [village/grande-rue](village/grande-rue/README.md) | bon | 2 | 1 / 6 | bon | bon |  |
+| [village/ruelles-escaliers](village/ruelles-escaliers/README.md) | partiel | 2 | 2 / 4 | partiel | partiel | oui |
+| [village/maisons-remarquables](village/maisons-remarquables/README.md) | bon | 2 | 0 / 0 | bon | bon |  |
+| [village/toits-du-bourg](village/toits-du-bourg/README.md) | bon | 0 | 1 / 4 | bon | bon |  |
+| [village/chapelle-saint-aubert](village/chapelle-saint-aubert/README.md) | bon | 0 | 1 / 1 | bon | bon |  |
+| [site/vues-lointaines-baie](site/vues-lointaines-baie/README.md) | bon | 0 | 1 / 2 | bon | bon |  |
+| [site/vues-aeriennes](site/vues-aeriennes/README.md) | partiel | 0 | 21 / 23 | partiel | bon ↑ |  |
+| [site/bois-nord-rochers](site/bois-nord-rochers/README.md) | aucun | 0 | 0 / 4 | aucun | aucun | oui |
+| [documents/plans-gravures](documents/plans-gravures/README.md) | aucun | 0 | 16 / 27 | aucun | partiel ↑ |  |
+<!-- PLANS-INDEX-END -->
+
+## Ce qui manque vraiment (en clair)
+
+- **Aucune photo fiable** : transept sud, toitures / vues hautes (quelques images de drone seulement), côté mer des remparts (que des images vidéo), bois du nord et rochers, tour Denis (démolie en 1732, voir plus bas).
+- **Très peu de photos** : tourelle d'escalier (2 clichés sûrs + 3 candidats + images de drone), pignon nord (3 clichés depuis le cloître + 1 candidat + drone), tour Basse (2), tour de la Liberté (3), transept nord (8 dont 5 vues du cloître).
+- **Ruelles et escaliers** : 5 photos sûres seulement ; le reste est de l'image vidéo (plages horaires approximatives).
+
+## LiDAR et relevés : ce qu'on a et ce qu'il permet
+
+**Données trouvées.** (1) LiDAR HD IGN, dalle 0367-6847 (mission 25LHDEE, acquisition du 4 mars 2026, Licence Ouverte 2.0), citée dans le dépôt (Traverse/Documentation/Degre.md, Sources.md, Controle/Altitudes.txt) mais **absente du dépôt et de la boîte** : je l'ai téléchargée (77 Mo, 14 791 744 points) dans `/workspace/msm-lidar/` et extrait 6,7 M de points autour du Mont. (2) Les grilles de marche du modèle (eglise.npz, crypte.npz, bourg.npz, parvis.npz) sont dérivées du modèle, pas des relevés. (3) Le « scan » Drones-Center (photogrammétrie CC BY 4.0) n'existe que **dans les .blend** (Traverse.blend 587 Mo, Mont-Saint-Michel-Merveille.blend 569 Mo) : je ne l'ai pas ouvert (pas de Blender). Il porte les faces verticales que le LiDAR aérien n'a pas. (4) Les nuages de points intérieurs d'Art Graphique & Patrimoine n'ont jamais été obtenus (Sources.md).
+
+**Lecture générale.** 12–40 pts/m² sur les toits et les sols (plusieurs bandes de vol), classes IGN utilisables (sol 2, végétation 3–5, bâti 6) ; sol visible sous les arbres. Mais seulement ≈0,5–2 pts/m² sur les murs et 4–18 % de points « verticaux » : les façades sont sous-échantillonnées, les ruelles sous les toits ou les arbres n'ont pas de sol. Ce que le LiDAR donne : **hauteurs d'égout et de faîtage, emprises, pentes, profil du rocher, tracé des falaises**. Ce qu'il ne donne pas : baies, rose, escalier à vis, étages, parements.
+
+| Zone lacune | Ce que le LiDAR donne | Ce qu'il ne donne pas | Figure |
+|---|---|---|---|
+| Pignon nord / flanc nord de la nef | ≈27 pts/m² ; profil du pignon et rampants ; faîtage du bras nord ≈ 99,1–99,9 m NGF ; nef ≈ 102 m ; contreforts du flanc nord visibles | mur du pignon ≈1,1 pt/m² (pas de rose) ; flanc nord caché sous ≈80 m NGF par les toits du cloître/Merveille | abbaye/exterieur/pignon-nord/lidar/lidar_pignon-nord.png ; abbaye/exterieur/nef-flancs/lidar/lidar_flanc-nord-nef.png |
+| Merveille face nord | ≈40 pts/m² ; profil en gradins du mur et du rocher (92 → 50 m NGF) ; toits 92,8 m ; mur ≈2,1 pts/m² | baies, parement ; pied du mur masqué par ≈95 000 pts de végétation | abbaye/exterieur/merveille-faces/lidar/lidar_merveille-face-nord.png |
+| Bois du nord / rochers | sol sous canopée (356 000 pts), arbres (461 000 pts), pente du rocher, falaises et bâti | rochers verticaux sous-échantillonnés ; texture | site/bois-nord-rochers/lidar/lidar_bois-nord-rochers.png |
+| Tourelle d'escalier | petite structure ronde ≈4 m, sommet 103,6 m NGF, 25 pts/m² en toiture | murs ≈0,5 pt/m² : ni escalier ni ouvertures | abbaye/exterieur/tourelle-escalier/lidar/lidar_tourelle-escalier.png |
+| Tours Liberté / Basse / Roy | emprise ronde, couronnement ≈25–28 m NGF, 12–23 pts/m² | faces sur la mer (3–7 % de points verticaux) | remparts/tour-de-la-liberte/lidar/lidar_tour-liberte.png ; tour-basse ; tour-du-roi |
+| Tour Denis | rien : démolie en 1732, fondations ≈1,5 m sous la grève (Inrap 2011) | tout | remparts/tour-denis/README.md |
+| Étages de la Grande Rue | toitures, égouts, faîtages, emprises, pente de la rue (sol à 100 % sur l'axe) | façades (6,8 % de points verticaux) : étages et ouvertures invisibles | village/grande-rue/lidar/lidar_grande-rue-haut-du-bourg.png |
+| Ruelles / escaliers latéraux | sol visible sur 78–94 % des axes pour Poste, Gué, Grand Degré, Truie qui File, Cocus ; pente approximative | Chemin des Remparts 31 %, Ruelle de l'Église 29 %, Cimetière 40 %, Escalier de la Liberté 20 % ; marches non résolues | village/ruelles-escaliers/lidar/lidar_ruelles-escaliers.png |
+
+Vue d'ensemble : site/vues-aeriennes/lidar/lidar_overview_topdown.png. Scripts et mesures : tools/lidar/ (metrics_*.json). Limite de méthode : points « verticaux » estimés par normales locales (10 voisins) ; densités murales par zone indicatives ; la tuile s'arrête à y≈190 m (nord) et x≈240 m (est).
+
+## Sources et licences
+
+- Commons : 1 560 images (CC BY / CC BY-SA / CC0 / domaine public ; 89 sont des images extraites de vidéos CC, usage interne). Auteur, licence, URL dans le manifest.
+- Panoramax : 91 vues (thosam, msm50170, amcrepin ; CC BY-SA 4.0), URL dans le manifest ; téléchargées en local (1920 px max).
+- YouTube : 369 images. **Droits réservés** : jamais dans git ; seulement URL + horodatage dans manifest.csv.
+- LiDAR : © IGN, Licence Ouverte 2.0. OSM (positions des tours) : ODbL.
+
+## Reconstruire
+
+Scripts dans tools/ : classify.py (règles + corrections visuelles), link.py (liens physiques), build_docs.py (README, planches, manifests), build_index.py (ce fichier). Les classements « visuel » ont été faits sur planches contact ; tous les autres viennent des tags du manifest Commons, du titre ou de plages horaires de vidéo.

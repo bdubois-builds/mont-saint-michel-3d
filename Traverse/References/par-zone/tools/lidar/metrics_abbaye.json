@@ -1,0 +1,193 @@
+{
+ "pignon-nord": {
+  "points": 55208,
+  "pts_par_m2_emprise": 27.3,
+  "classes": {
+   "non classe": 4191,
+   "sol": 149,
+   "veg. basse": 44,
+   "veg. moyenne": 90,
+   "veg. haute": 403,
+   "bati": 45170,
+   "virtuel": 5161
+  },
+  "cellules_non_vides_pct": 99.0,
+  "pts_par_m2_cellules_pleines": 27.5,
+  "bati_cellules": 6914,
+  "bati_cellules_a_etendue_verticale_>=1m_pct": 25.2,
+  "bati_pts_sous_le_toit_>1m_pct": 28.9,
+  "bati_z_max": 158.46,
+  "verticalite": {
+   "pts_surface_bati": 54522,
+   "pts_face_verticale": 7258,
+   "face_verticale_pct": 13.3,
+   "faces_par_axe": {
+    "N-S (faces N ou S)": 4184,
+    "NE-SO": 898,
+    "E-O (faces E ou O)": 1262,
+    "SE-NO": 914
+   }
+  },
+  "vues_elevation": [
+   {
+    "vue": "elevation vue du NORD (couleur = profondeur y)",
+    "remplissage_vertical_pct": 52.4,
+    "pts": 50273
+   },
+   {
+    "vue": "coupe vue de l'OUEST, tranche x=-20..-3 (bras nord)",
+    "remplissage_vertical_pct": 24.0,
+    "pts": 19463
+   }
+  ],
+  "bbox": [
+   -32,
+   14,
+   -4,
+   40
+  ],
+  "figure": "abbaye/exterieur/pignon-nord/lidar/lidar_pignon-nord.png"
+ },
+ "nef-flanc-nord": {
+  "points": 40011,
+  "pts_par_m2_emprise": 25.0,
+  "classes": {
+   "non classe": 2636,
+   "sol": 5364,
+   "veg. basse": 362,
+   "veg. moyenne": 1099,
+   "veg. haute": 1027,
+   "bati": 25776,
+   "virtuel": 3747
+  },
+  "cellules_non_vides_pct": 100.2,
+  "pts_par_m2_cellules_pleines": 25.0,
+  "bati_cellules": 4255,
+  "bati_cellules_a_etendue_verticale_>=1m_pct": 15.4,
+  "bati_pts_sous_le_toit_>1m_pct": 15.3,
+  "bati_z_max": 102.68,
+  "verticalite": {
+   "pts_surface_bati": 32159,
+   "pts_face_verticale": 2493,
+   "face_verticale_pct": 7.8,
+   "faces_par_axe": {
+    "N-S (faces N ou S)": 1356,
+    "NE-SO": 158,
+    "E-O (faces E ou O)": 532,
+    "SE-NO": 447
+   }
+  },
+  "vues_elevation": [
+   {
+    "vue": "elevation vue du NORD",
+    "remplissage_vertical_pct": 51.2,
+    "pts": 40011
+   },
+   {
+    "vue": "elevation vue du SUD",
+    "remplissage_vertical_pct": 51.2,
+    "pts": 40011
+   }
+  ],
+  "bbox": [
+   -48,
+   -8,
+   -8,
+   32
+  ],
+  "figure": "abbaye/exterieur/nef-flancs/lidar/lidar_flanc-nord-nef.png"
+ },
+ "merveille-face-nord": {
+  "points": 222457,
+  "pts_par_m2_emprise": 39.9,
+  "classes": {
+   "non classe": 24439,
+   "sol": 34056,
+   "veg. basse": 2407,
+   "veg. moyenne": 4503,
+   "veg. haute": 95386,
+   "bati": 55407,
+   "virtuel": 6259
+  },
+  "cellules_non_vides_pct": 99.3,
+  "pts_par_m2_cellules_pleines": 40.1,
+  "bati_cellules": 9248,
+  "bati_cellules_a_etendue_verticale_>=1m_pct": 20.7,
+  "bati_pts_sous_le_toit_>1m_pct": 26.2,
+  "bati_z_max": 109.88,
+  "verticalite": {
+   "pts_surface_bati": 86105,
+   "pts_face_verticale": 15646,
+   "face_verticale_pct": 18.2,
+   "faces_par_axe": {
+    "N-S (faces N ou S)": 8234,
+    "NE-SO": 2227,
+    "E-O (faces E ou O)": 3510,
+    "SE-NO": 1675
+   }
+  },
+  "vues_elevation": [
+   {
+    "vue": "elevation vue du NORD (couleur = profondeur y)",
+    "remplissage_vertical_pct": 64.7,
+    "pts": 222457
+   },
+   {
+    "vue": "coupe x=0..12 vue de l'OUEST",
+    "remplissage_vertical_pct": 19.9,
+    "pts": 28136
+   }
+  ],
+  "bbox": [
+   -30,
+   60,
+   8,
+   70
+  ],
+  "figure": "abbaye/exterieur/merveille-faces/lidar/lidar_merveille-face-nord.png"
+ },
+ "tourelle-escalier": {
+  "points": 19289,
+  "pts_par_m2_emprise": 24.6,
+  "classes": {
+   "non classe": 559,
+   "bati": 18730
+  },
+  "cellules_non_vides_pct": 98.3,
+  "pts_par_m2_cellules_pleines": 25.0,
+  "bati_cellules": 3063,
+  "bati_cellules_a_etendue_verticale_>=1m_pct": 31.1,
+  "bati_pts_sous_le_toit_>1m_pct": 32.7,
+  "bati_z_max": 158.46,
+  "verticalite": {
+   "pts_surface_bati": 19289,
+   "pts_face_verticale": 2528,
+   "face_verticale_pct": 13.1,
+   "faces_par_axe": {
+    "N-S (faces N ou S)": 1427,
+    "NE-SO": 297,
+    "E-O (faces E ou O)": 453,
+    "SE-NO": 351
+   }
+  },
+  "vues_elevation": [
+   {
+    "vue": "elevation vue du SUD",
+    "remplissage_vertical_pct": 47.7,
+    "pts": 19289
+   },
+   {
+    "vue": "elevation vue de l'OUEST",
+    "remplissage_vertical_pct": 44.9,
+    "pts": 19289
+   }
+  ],
+  "bbox": [
+   -20,
+   8,
+   -20,
+   8
+  ],
+  "figure": "abbaye/exterieur/tourelle-escalier/lidar/lidar_tourelle-escalier.png"
+ }
+}
