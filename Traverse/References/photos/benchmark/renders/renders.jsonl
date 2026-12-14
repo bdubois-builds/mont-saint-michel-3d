@@ -1,0 +1,29 @@
+{"id": "ext_baie-sud_model13", "camera": "13  Depuis la baie", "loc": [-131.0, -875.0, 13.0], "rot_deg": [93.1, 0.0, -8.8], "lens": 84.4, "sensor": 36.0, "secs": 32.1}
+{"id": "ext_aerien-sud-est_model00", "camera": "00  Le Mont", "loc": [240.0, -535.0, 226.0], "rot_deg": [73.6, -0.0, 23.7], "lens": 51.9, "sensor": 36.0, "secs": 37.7}
+{"id": "ext_ouest_flanc-occidental", "camera": "Flanc occidental", "loc": [-475.0, -197.0, 14.0], "rot_deg": [95.2, 0.0, -67.4], "lens": 49.0, "sensor": 36.0, "secs": 28.0}
+{"id": "ext_nord_pleine-mer", "camera": "Le nord à pleine mer", "loc": [-375.0, 378.0, 11.0], "rot_deg": [96.0, -0.0, -133.6], "lens": 49.0, "sensor": 36.0, "secs": 31.2}
+{"id": "merveille_ext-nord_model10", "camera": "10  La Merveille", "loc": [170.0, 525.0, 227.0], "rot_deg": [72.7, 0.0, 162.5], "lens": 49.8, "sensor": 36.0, "secs": 29.0}
+{"id": "village_grande-rue_model03", "camera": "03  Grande Rue", "loc": [104.57, -64.17, 11.26], "rot_deg": [96.8, -0.0, -17.4], "lens": 18.0, "sensor": 36.0, "secs": 16.3}
+{"id": "village_porte-du-roy_model02", "camera": "02  Porte du Roy", "loc": [28.41, -111.68, 9.73], "rot_deg": [99.4, 0.0, -92.9], "lens": 21.0, "sensor": 36.0, "secs": 10.2}
+{"id": "village_tour-gabriel_estran", "camera": "La tour Gabriel", "loc": [-167.0, -62.0, 30.0], "rot_deg": [73.6, 0.0, -69.7], "lens": 40.0, "sensor": 36.0, "secs": 11.5}
+{"id": "village_saint-pierre_model04", "camera": "04  Saint-Pierre", "loc": [93.13, -22.45, 29.16], "rot_deg": [100.9, 0.0, -9.1], "lens": 21.0, "sensor": 36.0, "secs": 12.4}
+{"id": "montee_grand-degre_model06", "camera": "06  Grand Degré", "loc": [49.73, 31.56, 53.2], "rot_deg": [-63.2, 180.0, -7.4], "lens": 15.9, "sensor": 36.0, "secs": 10.5}
+{"id": "montee_marches-chatelet", "camera": "Les marches du Châtelet", "loc": [47.25, 25.1, 53.64], "rot_deg": [72.4, -0.0, -168.9], "lens": 26.0, "sensor": 36.0, "secs": 15.6}
+{"id": "terrasse_ouest_model07", "camera": "07  Terrasse de l’Ouest", "loc": [-51.17, -8.8, 81.54], "rot_deg": [107.2, 0.0, -88.8], "lens": 21.0, "sensor": 36.0, "secs": 9.2}
+{"id": "terrasse_parvis", "camera": "Le parvis de l’abbaye", "loc": [-37.18, -4.75, 81.5], "rot_deg": [76.5, 0.0, 142.4], "lens": 21.0, "sensor": 36.0, "secs": 7.7}
+{"id": "terrasse_ouest_pavage", "camera": "La terrasse de l’Ouest", "loc": [-54.0, -15.95, 80.7], "rot_deg": [89.9, 0.0, -74.6], "lens": 20.0, "sensor": 36.0, "secs": 19.9}
+{"id": "abbatiale_chevet_model19", "camera": "19  Le chevet", "loc": [44.0, -30.0, 105.0], "rot_deg": [111.5, -0.0, 55.2], "lens": 29.0, "sensor": 36.0, "secs": 14.4}
+{"id": "abbatiale_nef-romane", "camera": "02 • La nef romane", "loc": [-23.44, -6.05, 81.62], "rot_deg": [94.6, 0.0, -74.9], "lens": 17.0, "sensor": 36.0, "secs": 19.2}
+{"id": "abbatiale_choeur-gothique", "camera": "01 • Le chœur gothique", "loc": [2.38, 0.93, 82.06], "rot_deg": [114.0, -0.0, -74.9], "lens": 18.5, "sensor": 36.0, "secs": 7.4}
+{"id": "merveille_cloitre_model14", "camera": "14  Cloître de la Merveille", "loc": [-24.43, 18.7, 79.99], "rot_deg": [91.0, 0.0, 2.1], "lens": 19.0, "sensor": 36.0, "secs": 11.5}
+{"id": "merveille_cloitre-quinconce", "camera": "02 • En quinconce", "loc": [-23.42, 34.01, 79.92], "rot_deg": [91.9, 0.0, -94.6], "lens": 31.0, "sensor": 36.0, "secs": 20.5}
+{"id": "merveille_refectoire", "camera": "04 • Le réfectoire", "loc": [-22.87, 26.13, 79.94], "rot_deg": [96.5, 0.0, -84.1], "lens": 23.0, "sensor": 36.0, "secs": 21.0}
+{"id": "fondations_gros-piliers", "camera": "F05 • Les Gros Piliers", "loc": [14.67, 0.68, 73.16], "rot_deg": [98.8, 0.0, -34.4], "lens": 19.0, "sensor": 36.0, "secs": 8.3}
+{"id": "fondations_deux-cheminees", "camera": "F02 • Les deux cheminées", "loc": [13.89, 36.24, 70.87], "rot_deg": [97.1, -0.0, 109.2], "lens": 21.0, "sensor": 36.0, "secs": 33.1}
+{"id": "fondations_sous-les-crochets", "camera": "F01 • Sous les crochets", "loc": [8.08, 30.76, 70.76], "rot_deg": [96.0, 0.0, -77.6], "lens": 18.7, "sensor": 36.0, "secs": 6.9}
+{"id": "seuils_portail", "camera": "Vue • Portail", "loc": [-35.4, -10.41, 81.62], "rot_deg": [91.0, -0.0, -72.9], "lens": 23.0, "sensor": 36.0, "secs": 27.0}
+{"id": "seuils_franchir", "camera": "Vue • Franchir", "loc": [-28.82, -8.3, 81.74], "rot_deg": [94.0, -0.0, -72.6], "lens": 22.0, "sensor": 36.0, "secs": 20.2}
+{"id": "seuils_sud", "camera": "Vue • Sud", "loc": [-23.36, -12.22, 81.7], "rot_deg": [92.0, -0.0, -159.9], "lens": 24.0, "sensor": 36.0, "secs": 6.0}
+{"id": "montee_salle-des-gardes", "camera": "Vue • Gardes", "loc": [41.57, 7.47, 62.19], "rot_deg": [94.1, 0.0, -94.8], "lens": 19.0, "sensor": 36.0, "secs": 4.8}
+{"id": "seuils_franchir", "camera": "BENCH_cam", "loc": [0.0, 0.0, 0.0], "rot_deg": [0.0, -0.0, 0.0], "lens": 22.0, "sensor": 36.0, "secs": 10.5}
+{"id": "ext_nord-ouest_gps108", "camera": "BENCH_cam", "loc": [-263.4, 172.9, 4.0], "rot_deg": [99.2, -0.0, -123.3], "lens": 40.0, "sensor": 36.0, "secs": 25.7}
