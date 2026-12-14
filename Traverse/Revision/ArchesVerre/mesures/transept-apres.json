@@ -1,0 +1,246 @@
+[
+  {
+    "bras": "Bras nord • quatre lancettes et trois oculi",
+    "face": 59160,
+    "pas": 0.025,
+    "points": 10106,
+    "dimensions": [
+      1.15,
+      0.0,
+      5.77
+    ],
+    "nef": {
+      "pierre": 546,
+      "verre": 7651,
+      "fer ou plomb": 1909
+    },
+    "dehors": {
+      "pierre": 92,
+      "fer ou plomb": 2349,
+      "verre": 7665
+    }
+  },
+  {
+    "bras": "Bras nord • quatre lancettes et trois oculi",
+    "face": 59729,
+    "pas": 0.025,
+    "points": 13317,
+    "dimensions": [
+      1.46,
+      0.0,
+      6.025
+    ],
+    "nef": {
+      "pierre": 616,
+      "verre": 10092,
+      "fer ou plomb": 2609
+    },
+    "dehors": {
+      "pierre": 116,
+      "fer ou plomb": 2904,
+      "verre": 10297
+    }
+  },
+  {
+    "bras": "Bras nord • quatre lancettes et trois oculi",
+    "face": 60298,
+    "pas": 0.025,
+    "points": 13317,
+    "dimensions": [
+      1.46,
+      0.0,
+      6.025
+    ],
+    "nef": {
+      "pierre": 616,
+      "verre": 10110,
+      "fer ou plomb": 2591
+    },
+    "dehors": {
+      "pierre": 116,
+      "fer ou plomb": 2891,
+      "verre": 10310
+    }
+  },
+  {
+    "bras": "Bras nord • quatre lancettes et trois oculi",
+    "face": 60867,
+    "pas": 0.025,
+    "points": 10106,
+    "dimensions": [
+      1.15,
+      0.0,
+      5.77
+    ],
+    "nef": {
+      "pierre": 546,
+      "verre": 7658,
+      "fer ou plomb": 1902
+    },
+    "dehors": {
+      "pierre": 92,
+      "fer ou plomb": 2344,
+      "verre": 7670
+    }
+  },
+  {
+    "bras": "Bras nord • quatre lancettes et trois oculi",
+    "face": 61412,
+    "pas": 0.025,
+    "points": 2183,
+    "dimensions": [
+      1.318,
+      0.0,
+      1.318
+    ],
+    "nef": {
+      "fer ou plomb": 422,
+      "verre": 1761
+    },
+    "dehors": {
+      "fer ou plomb": 422,
+      "verre": 1761
+    }
+  },
+  {
+    "bras": "Bras nord • quatre lancettes et trois oculi",
+    "face": 61921,
+    "pas": 0.025,
+    "points": 2183,
+    "dimensions": [
+      1.318,
+      0.0,
+      1.318
+    ],
+    "nef": {
+      "fer ou plomb": 425,
+      "verre": 1758
+    },
+    "dehors": {
+      "fer ou plomb": 425,
+      "verre": 1758
+    }
+  },
+  {
+    "bras": "Bras nord • quatre lancettes et trois oculi",
+    "face": 62430,
+    "pas": 0.025,
+    "points": 5123,
+    "dimensions": [
+      2.02,
+      0.0,
+      2.02
+    ],
+    "nef": {
+      "fer ou plomb": 1025,
+      "verre": 4098
+    },
+    "dehors": {
+      "fer ou plomb": 1025,
+      "verre": 4098
+    }
+  },
+  {
+    "bras": "Bras sud • baies en plein cintre et oculus",
+    "face": 20082,
+    "pas": 0.025,
+    "points": 8408,
+    "dimensions": [
+      1.606,
+      0.0,
+      3.455
+    ],
+    "nef": {
+      "pierre": 81,
+      "fer ou plomb": 1570,
+      "verre": 6757
+    },
+    "dehors": {
+      "pierre": 81,
+      "fer ou plomb": 1570,
+      "verre": 6757
+    }
+  },
+  {
+    "bras": "Bras sud • baies en plein cintre et oculus",
+    "face": 30607,
+    "pas": 0.025,
+    "points": 8408,
+    "dimensions": [
+      1.606,
+      0.0,
+      3.455
+    ],
+    "nef": {
+      "pierre": 80,
+      "fer ou plomb": 1575,
+      "verre": 6753
+    },
+    "dehors": {
+      "pierre": 80,
+      "fer ou plomb": 1575,
+      "verre": 6753
+    }
+  },
+  {
+    "bras": "Bras sud • baies en plein cintre et oculus",
+    "face": 39674,
+    "pas": 0.025,
+    "points": 7109,
+    "dimensions": [
+      2.378,
+      0.0,
+      2.378
+    ],
+    "nef": {
+      "fer ou plomb": 1557,
+      "verre": 5552
+    },
+    "dehors": {
+      "fer ou plomb": 1557,
+      "verre": 5552
+    }
+  },
+  {
+    "bras": "Bras sud • baie occidentale",
+    "face": 7258,
+    "pas": 0.025,
+    "points": 866,
+    "dimensions": [
+      1.4892,
+      0.0,
+      0.503
+    ],
+    "nef": {
+      "fer ou plomb": 170,
+      "verre": 683,
+      "pierre": 13
+    },
+    "dehors": {
+      "fer ou plomb": 170,
+      "verre": 683,
+      "pierre": 13
+    }
+  },
+  {
+    "bras": "Bras sud • baie occidentale",
+    "face": 14184,
+    "pas": 0.025,
+    "points": 7537,
+    "dimensions": [
+      1.606,
+      0.0,
+      2.952
+    ],
+    "nef": {
+      "pierre": 68,
+      "fer ou plomb": 1424,
+      "verre": 6045
+    },
+    "dehors": {
+      "pierre": 68,
+      "fer ou plomb": 1424,
+      "verre": 6045
+    }
+  }
+]

@@ -1,0 +1,214 @@
+{
+  "soleil": {
+    "scene": {
+      "vers": [
+        -0.4298229217529297,
+        -0.5111289620399475,
+        0.7443113327026367
+      ],
+      "energie": 3.6500000953674316,
+      "angle": 0.03999999910593033,
+      "couleur": [
+        1.0,
+        0.8309999704360962,
+        0.656000018119812
+      ]
+    },
+    "epreuve": {
+      "vers": [
+        0.4240240454673767,
+        0.7344312071800232,
+        0.5299192070960999
+      ],
+      "energie": 3.6500000953674316,
+      "angle": 0.03999999910593033,
+      "couleur": [
+        1.0,
+        0.8309999704360962,
+        0.656000018119812
+      ]
+    }
+  },
+  "verre": {
+    "04-Lancettes": {
+      "pixels": 51170,
+      "panneaux": 7,
+      "maquette": {
+        "sha256": "e76755be68bcbaa523a4120500b05cbcb7cb073380090d9e6637b2f6109b5010",
+        "moyenne": 213.4,
+        "p05_p50_p95_p99": [
+          204.8,
+          214.51,
+          217.72,
+          218.86
+        ],
+        "minimum": 122,
+        "maximum": 226,
+        "presque_blancs": 0
+      },
+      "nord_est": {
+        "sha256": "7e7ad6510d3b83b64177fea90fce779f187ec07b972ae06c25c66458a7123086",
+        "moyenne": 213.56,
+        "p05_p50_p95_p99": [
+          205.04,
+          214.65,
+          217.79,
+          218.86
+        ],
+        "minimum": 122,
+        "maximum": 226,
+        "presque_blancs": 0
+      }
+    },
+    "05-Revers": {
+      "pixels": 103218,
+      "panneaux": 7,
+      "maquette": {
+        "sha256": "71c36d6b6a14bd00c1cb33a335c20e7d9e09f8a87fd2526fd18228b34f0ebd55",
+        "moyenne": 32.77,
+        "p05_p50_p95_p99": [
+          19.37,
+          33.23,
+          44.02,
+          48.3
+        ],
+        "minimum": 2,
+        "maximum": 78,
+        "presque_blancs": 0
+      },
+      "nord_est": {
+        "sha256": "67b317feb4421d778c8f784efcc5c7ae14d50f704f7ecc4e0e5a68527a535297",
+        "moyenne": 51.38,
+        "p05_p50_p95_p99": [
+          23.09,
+          54.37,
+          70.93,
+          76.86
+        ],
+        "minimum": 1,
+        "maximum": 120,
+        "presque_blancs": 0
+      }
+    },
+    "06-Plombs": {
+      "pixels": 26239,
+      "panneaux": 4,
+      "maquette": {
+        "sha256": "1b9dbb06e61255c9a999ee3a35f4fca504eae78209f6ee45038013f30825ed34",
+        "moyenne": 36.0,
+        "p05_p50_p95_p99": [
+          22.37,
+          36.66,
+          46.94,
+          49.72
+        ],
+        "minimum": 3,
+        "maximum": 62,
+        "presque_blancs": 0
+      },
+      "nord_est": {
+        "sha256": "92dfb0ac32344c768f816c0fdfd51c70be093d10b63cd2995ed7debee75661f8",
+        "moyenne": 59.92,
+        "p05_p50_p95_p99": [
+          26.86,
+          60.44,
+          99.42,
+          118.11
+        ],
+        "minimum": 5,
+        "maximum": 140,
+        "presque_blancs": 0
+      }
+    },
+    "20-Tresse": {
+      "pixels": 51154,
+      "panneaux": 3,
+      "maquette": {
+        "sha256": "01c513799456233459d5cffc80c78f44be7297ea548c181a4b863a96559f79a9",
+        "moyenne": 206.46,
+        "p05_p50_p95_p99": [
+          131.34,
+          221.29,
+          224.14,
+          225.0
+        ],
+        "minimum": 15,
+        "maximum": 229,
+        "presque_blancs": 0
+      },
+      "nord_est": {
+        "sha256": "c1528cf76a901d8dea1799a6b38645e09dbc89db080772ccf3a26dd142dc481e",
+        "moyenne": 206.55,
+        "p05_p50_p95_p99": [
+          131.99,
+          221.29,
+          224.14,
+          224.93
+        ],
+        "minimum": 15,
+        "maximum": 229,
+        "presque_blancs": 0
+      }
+    },
+    "23-Reflets": {
+      "pixels": 15283,
+      "panneaux": 18,
+      "maquette": {
+        "sha256": "ae7f93180351a473f593cf507a81c28eb29fe70ce64f7f0b777b8f33f51395f9",
+        "moyenne": 35.27,
+        "p05_p50_p95_p99": [
+          26.03,
+          30.67,
+          59.59,
+          66.52
+        ],
+        "minimum": 8,
+        "maximum": 87,
+        "presque_blancs": 0
+      },
+      "nord_est": {
+        "sha256": "1dc2cb4cbfdc261534b2b0aec8a663279695836304f689ed33b2ab108d026e70",
+        "moyenne": 49.0,
+        "p05_p50_p95_p99": [
+          28.09,
+          48.1,
+          78.59,
+          101.64
+        ],
+        "minimum": 10,
+        "maximum": 156,
+        "presque_blancs": 0
+      }
+    },
+    "29-Baie": {
+      "pixels": 930,
+      "panneaux": 31,
+      "maquette": {
+        "sha256": "7f3ecf14537575daa71c419dd500ae09b6199f29edba19290427764f55aed5c2",
+        "moyenne": 34.42,
+        "p05_p50_p95_p99": [
+          21.95,
+          33.66,
+          50.9,
+          59.46
+        ],
+        "minimum": 12,
+        "maximum": 74,
+        "presque_blancs": 0
+      },
+      "nord_est": {
+        "sha256": "13e5b2d251928223650d1558612672fdda9bd4ad6a78fd5b87e56111cf024ae8",
+        "moyenne": 54.76,
+        "p05_p50_p95_p99": [
+          32.98,
+          49.51,
+          88.52,
+          102.77
+        ],
+        "minimum": 21,
+        "maximum": 142,
+        "presque_blancs": 0
+      }
+    }
+  }
+}

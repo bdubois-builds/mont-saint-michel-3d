@@ -1,0 +1,13 @@
+Village 2023303
+Fondations 171755
+Terrasse 122251
+Abbatiale 138571
+Merveille 74590
+Seuils 23995
+Montée 81970
+Maillages examinés 3091 positions 2733080 dont caméra 6881
+OBSTACLES 0
+SOLS ABSENTS 0
+Écarts au sol en m · médiane, 95e et max [0.00027922 0.00799939 0.24379738]
+Maillages instanciés examinés 21781 positions bloquées 0
+PASSAGES VALIDÉS
