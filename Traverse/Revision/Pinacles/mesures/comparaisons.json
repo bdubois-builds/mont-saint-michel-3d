@@ -1,0 +1,501 @@
+{
+  "total": 160574,
+  "median": [
+    0.07011514988798143,
+    0.02506433998510433
+  ],
+  "p90": [
+    0.20995529792182505,
+    0.10643372927053389
+  ],
+  "maximum": [
+    0.7400929849599301,
+    0.598000415843789
+  ],
+  "over10cm": [
+    58508,
+    17579
+  ],
+  "smaller": 119474,
+  "larger": 39192,
+  "cameras": {
+    "01-Terrasse": {
+      "camera": "Pinacles • 01-Terrasse",
+      "position": [
+        26.049999237060547,
+        7.670000076293945,
+        92.13999938964844
+      ],
+      "rotation": [
+        0.5084437131881714,
+        0.6247581839561462,
+        -0.45961883664131165,
+        -0.37404918670654297
+      ],
+      "projection": "PERSP",
+      "focale": 18.770225524902344,
+      "decalage": [
+        0.0,
+        0.013000000268220901
+      ],
+      "exposition": 0.20000000298023224,
+      "taille": [
+        1000,
+        649
+      ],
+      "echantillons": 8,
+      "avant": {
+        "sha256": "81376ebb84933d30c496bd30fb6f3037829ded65213c8db82a7635e301696004",
+        "magenta": 0
+      },
+      "apres": {
+        "sha256": "96c8e6252689f40ff3636b43972eca14e2a52c7d09882d09468a9b24741ab71d",
+        "magenta": 0
+      }
+    },
+    "02-Dentelle": {
+      "camera": "Pinacles • 02-Dentelle",
+      "position": [
+        35.099998474121094,
+        -25.0,
+        110.16999816894531
+      ],
+      "rotation": [
+        0.7098180055618286,
+        0.6349016427993774,
+        0.203373521566391,
+        0.22737102210521698
+      ],
+      "projection": "PERSP",
+      "focale": 103.40171813964844,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.20000000298023224,
+      "taille": [
+        720,
+        1000
+      ],
+      "echantillons": 8,
+      "avant": {
+        "sha256": "20e929d5804f293a8b7cbc997eaeecb308e94b68114e31bba1f6bd68824548c9",
+        "magenta": 0
+      },
+      "apres": {
+        "sha256": "61504b9d27ac007a1ac6d9ca2e15bac0415af9a6d9ed46b55e83e56bae3fa0fc",
+        "magenta": 0
+      }
+    },
+    "03-Culees": {
+      "camera": "Pinacles • 03-Culees",
+      "position": [
+        35.400001525878906,
+        -21.200000762939453,
+        106.29000091552734
+      ],
+      "rotation": [
+        0.6858388781547546,
+        0.62861168384552,
+        0.2477756142616272,
+        0.2703324854373932
+      ],
+      "projection": "PERSP",
+      "focale": 48.1431884765625,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.20000000298023224,
+      "taille": [
+        810,
+        686
+      ],
+      "echantillons": 6,
+      "avant": {
+        "sha256": "a6ae47eb375721e84eb3baf2940cac8211f26f0ee902e28954020eff32a69314",
+        "magenta": 0
+      },
+      "apres": {
+        "sha256": "35449ea0022188319c46703ab9e77278f3685beb5ba45a940b007375aadf8431",
+        "magenta": 0
+      }
+    },
+    "04-Galerie": {
+      "camera": "Pinacles • 04-Galerie",
+      "position": [
+        28.649999618530273,
+        14.100000381469727,
+        98.55999755859375
+      ],
+      "rotation": [
+        0.28056877851486206,
+        0.1474272906780243,
+        -0.4411707818508148,
+        -0.8395919799804688
+      ],
+      "projection": "PERSP",
+      "focale": 55.3983039855957,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.20000000298023224,
+      "taille": [
+        680,
+        810
+      ],
+      "echantillons": 6,
+      "avant": {
+        "sha256": "97c01680b9ecbdf08a1946d8811e8ff86d0475648a7c52be480692e45dc4288f",
+        "magenta": 0
+      },
+      "apres": {
+        "sha256": "04264e0bc61093e7e589c535e62cfc1eaec3f5916f7fe4b74a39ba7ca4573032",
+        "magenta": 0
+      }
+    },
+    "05-Sud": {
+      "camera": "Pinacles • 05-Sud",
+      "position": [
+        47.0,
+        -114.0,
+        92.0
+      ],
+      "rotation": [
+        0.6706339716911316,
+        0.7289252877235413,
+        0.10122046619653702,
+        0.09312596917152405
+      ],
+      "projection": "PERSP",
+      "focale": 110.5241470336914,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.20000000298023224,
+      "taille": [
+        1000,
+        559
+      ],
+      "echantillons": 8,
+      "avant": {
+        "sha256": "c1096a716741c0e094cb36a8f73c198b7127a096a4b74d3cc351f725533dd2a7",
+        "magenta": 0
+      },
+      "apres": {
+        "sha256": "f05538ffb9012c4741a9021c1c8557ae85aab84afd695c572163ead3c298ae3e",
+        "magenta": 0
+      }
+    },
+    "06-Fleuron": {
+      "camera": "Pinacles • 06-Fleuron",
+      "position": [
+        23.670000076293945,
+        -10.479999542236328,
+        112.45999908447266
+      ],
+      "rotation": [
+        0.7752408385276794,
+        0.598357617855072,
+        0.12367352098226547,
+        0.16023322939872742
+      ],
+      "projection": "PERSP",
+      "focale": 55.3983039855957,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.20000000298023224,
+      "taille": [
+        705,
+        810
+      ],
+      "echantillons": 6,
+      "avant": {
+        "sha256": "4f6204e8f7d91a181999891cb5da9eabfe874971a3f75e9001beed01d5ef64b9",
+        "magenta": 0
+      },
+      "apres": {
+        "sha256": "bc9d502f11ab0bcf730c8613fb442304f913ad5b2639154eedfecab9e21427e9",
+        "magenta": 0
+      }
+    },
+    "07-Chevet": {
+      "camera": "Pinacles • 07-Chevet",
+      "position": [
+        61.79999923706055,
+        27.399999618530273,
+        98.0999984741211
+      ],
+      "rotation": [
+        0.3574555516242981,
+        0.37581971287727356,
+        0.6195061206817627,
+        0.5892344117164612
+      ],
+      "projection": "PERSP",
+      "focale": 41.39716720581055,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.20000000298023224,
+      "taille": [
+        1000,
+        704
+      ],
+      "echantillons": 8,
+      "avant": {
+        "sha256": "5720da49797c3afa7cf4783fe1b9d40b8726e06f99e59718a0ec64ac2ebc4158",
+        "magenta": 0
+      },
+      "apres": {
+        "sha256": "b87d08bc663d2135f594e34662b13910ad7437b7a589a3fbcaeeecf176f07bcc",
+        "magenta": 0
+      }
+    },
+    "08-Nord": {
+      "camera": "Pinacles • 08-Nord",
+      "position": [
+        16.5,
+        45.900001525878906,
+        110.9000015258789
+      ],
+      "rotation": [
+        0.02178298309445381,
+        0.017770880833268166,
+        0.6318898797035217,
+        0.7745482325553894
+      ],
+      "projection": "PERSP",
+      "focale": 50.8304328918457,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.20000000298023224,
+      "taille": [
+        810,
+        503
+      ],
+      "echantillons": 6,
+      "avant": {
+        "sha256": "c8cd02b57f476562ee4eec9c7e0c2e797adf1e8640fbeae4ac5ef8e39e86c55b",
+        "magenta": 0
+      },
+      "apres": {
+        "sha256": "b66f916e9b0f805f93b8accb0dda3e5985eac4175ea6b04b392acebc12eecb53",
+        "magenta": 0
+      }
+    },
+    "09-Rempart": {
+      "camera": "Pinacles • 09-Rempart",
+      "position": [
+        8.699999809265137,
+        -6.519999980926514,
+        109.55999755859375
+      ],
+      "rotation": [
+        0.7146592736244202,
+        0.5654696822166443,
+        -0.25546643137931824,
+        -0.32286685705184937
+      ],
+      "projection": "PERSP",
+      "focale": 40.42866134643555,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.20000000298023224,
+      "taille": [
+        810,
+        698
+      ],
+      "echantillons": 6,
+      "avant": {
+        "sha256": "27f064b1ca6aa28fdd2337140330001415a7be87da597694328769db5150f1ac",
+        "magenta": 0
+      },
+      "apres": {
+        "sha256": "170186481203494068288484be0021a5a9d0d7e9da9db6a6d46932e14fc0eb46",
+        "magenta": 0
+      }
+    },
+    "10-Escalier": {
+      "camera": "Pinacles • 10-Escalier",
+      "position": [
+        12.5,
+        0.6299999952316284,
+        108.4000015258789
+      ],
+      "rotation": [
+        0.32485538721084595,
+        0.2626081109046936,
+        -0.5711865425109863,
+        -0.7065775990486145
+      ],
+      "projection": "PERSP",
+      "focale": 43.45584487915039,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.20000000298023224,
+      "taille": [
+        810,
+        730
+      ],
+      "echantillons": 6,
+      "avant": {
+        "sha256": "31c2bdcaa50575eab15eaeb37f6bb9d544c7ba79ca97a8c10c93a149ab0b015a",
+        "magenta": 0
+      },
+      "apres": {
+        "sha256": "6e32fe96fa14c0f9af086b795a3cad34d19b064e94ddb23e71aa75c89ed2f650",
+        "magenta": 0
+      }
+    },
+    "11-Arc": {
+      "camera": "Pinacles • 11-Arc",
+      "position": [
+        29.31999969482422,
+        9.130000114440918,
+        94.72000122070312
+      ],
+      "rotation": [
+        0.6861465573310852,
+        0.5496469140052795,
+        -0.2979338765144348,
+        -0.37192296981811523
+      ],
+      "projection": "PERSP",
+      "focale": 51.399932861328125,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.20000000298023224,
+      "taille": [
+        628,
+        810
+      ],
+      "echantillons": 6,
+      "avant": {
+        "sha256": "d0fac36210ab556c9bfed4766b4950ab60016418a402ce35af16524ab3d5bbbe",
+        "magenta": 0
+      },
+      "apres": {
+        "sha256": "2b5422a67c22f4b559f17d3db4895b89936a9d672ab9ae8d823cc5ca6e757466",
+        "magenta": 0
+      }
+    },
+    "12-Rives": {
+      "camera": "Pinacles • 12-Rives",
+      "position": [
+        31.1200008392334,
+        31.700000762939453,
+        96.80000305175781
+      ],
+      "rotation": [
+        0.11075934767723083,
+        0.09506076574325562,
+        0.6443066596984863,
+        0.7507095336914062
+      ],
+      "projection": "PERSP",
+      "focale": 49.454593658447266,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.20000000298023224,
+      "taille": [
+        810,
+        600
+      ],
+      "echantillons": 6,
+      "avant": {
+        "sha256": "8fcf121ac6a73b7b04252d786f0acbc7b52880ab358bde0a118d24827ff15289",
+        "magenta": 0
+      },
+      "apres": {
+        "sha256": "b404bc683af26794302881f9412d7f3468b6de174f7afd8335cd7748e43155b8",
+        "magenta": 0
+      }
+    },
+    "13-AlSepPhoenix": {
+      "camera": "Pinacles • 13-AlSepPhoenix",
+      "position": [
+        105.92124938964844,
+        -333.2805480957031,
+        17.02019500732422
+      ],
+      "rotation": [
+        0.6125618815422058,
+        0.7798203229904175,
+        0.10810043662786484,
+        0.07044568657875061
+      ],
+      "projection": "PERSP",
+      "focale": 273.5762939453125,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.20000000298023224,
+      "taille": [
+        1280,
+        851
+      ],
+      "echantillons": 7,
+      "avant": {
+        "sha256": "29d2ac084cbe4521eb65e3db116fdee2269dc0f30c69b888c6f181c014e5a6fa",
+        "magenta": 0
+      },
+      "apres": {
+        "sha256": "d43de155f96e025bfe56cecc3d0e8b3380f48398bcbc2cb2696a0492a4b90ff9",
+        "magenta": 0
+      }
+    },
+    "14-Parapet": {
+      "camera": "Pinacles • 14-Parapet",
+      "position": [
+        22.311567306518555,
+        6.548517227172852,
+        92.53084564208984
+      ],
+      "rotation": [
+        0.5437701940536499,
+        0.5904631018638611,
+        -0.4364001154899597,
+        -0.40647536516189575
+      ],
+      "projection": "PERSP",
+      "focale": 29.316425323486328,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.17000000178813934,
+      "taille": [
+        1000,
+        628
+      ],
+      "echantillons": 8,
+      "avant": {
+        "sha256": "1a8db053eec4c479f315a1f8989172a03ec667686354da7e5ece9d3b0a5bb141",
+        "magenta": 0
+      },
+      "apres": {
+        "sha256": "2a5a35389fd9fabb4c979300f5e5630dd3b41e64f6af0d895dcb85dedda95662",
+        "magenta": 0
+      }
+    }
+  },
+  "source": "4ef13b3e5d23deb66683d0c2b6d6b70bc61cbedf138ea99ac3ba88736326848b",
+  "sha256": "842d954af376effe5952b8d048f12c3d3812448cf6172eaca9cbbea62d5fc659"
+}

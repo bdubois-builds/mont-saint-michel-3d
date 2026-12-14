@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The choir pinnacles · Mont-Saint-Michel</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#173638;background:#f5f4ef;font:15px/1.52 system-ui,sans-serif;--ink:#143339;--rust:#964323;--teal:#007566;--line:#d4dad5}
+header{background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:space-between;padding:16px 4%;gap:12px}#mark{display:flex;gap:14px;align-items:center}
+h1,h2,h3{font:normal 29px/1.12 Georgia,serif;margin:5px 0}h2{font-size:clamp(24px,2.4vw,36px);margin-bottom:13px}h3{font-size:23px}
+small,.eyebrow{font:600 10.5px/1.6 system-ui;letter-spacing:.14em;text-transform:uppercase;color:var(--rust)}
+header small{color:#e8be82}button,select{font:inherit;color:inherit;border:1px solid #c2cdc7;border-radius:5px;background:#fffefa;cursor:pointer;padding:8px 13px;font-size:14px;font-weight:510}
+button:hover{border-color:var(--teal);background:#eef4f1}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #de9137;outline-offset:2px}
+button.active{color:white;background:var(--ink);border-color:var(--ink)}
+nav,.bar,.group,.key,.inline{display:flex;gap:8px;align-items:center;flex-wrap:wrap}nav button{color:#e5efea;background:none;border-color:#658180;padding:10px 18px}nav button:hover{background:#2c4c51;border-color:#ffffff8c}
+nav button.active{background:#f4e8cf;color:#153638;border-color:#f4e8cf}
+main,footer{max-width:1720px;margin:auto;padding:20px 4% 0}.bar{justify-content:space-between;margin-bottom:14px}
+.group{gap:0}.group button{border-radius:0}.group button:first-child{border-radius:5px 0 0 5px}.group button:last-child{border-radius:0 5px 5px 0}
+.cols>*{min-width:0}#viewer{min-width:0;width:100%}.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(270px,26%);gap:3%}#viewer{background:#14292d;display:grid;place-items:center;position:relative;height:min(63vh,870px);min-height:360px;border-radius:6px;overflow:hidden}
+#canvas{position:relative;overflow:hidden;touch-action:none;user-select:none;cursor:ew-resize;background:#324245;max-width:100%;max-height:100%}
+#canvas img{position:absolute;inset:0;height:100%;width:100%;pointer-events:none}
+#left{clip-path:inset(0 calc(100% - var(--cut)) 0 0)}#split{position:absolute;top:0;height:100%;width:2px;background:white;left:var(--cut);transform:translateX(-1px);box-shadow:0 0 5px #0006}
+#split:after{content:'‹ ›';white-space:pre;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:white;color:#173438;border-radius:25px;width:37px;text-align:center;line-height:37px;font-weight:750;font-size:17px;box-shadow:0 1px 9px #0005}
+.tag{position:absolute;top:12px;padding:5px 9px;background:#132f36e8;border-radius:3px;letter-spacing:.11em;text-transform:uppercase;color:white;font-size:10px;font-weight:650}
+#before{left:12px}#after{right:12px}input{width:100%;accent-color:var(--teal);cursor:pointer;margin:0}#slider{margin:15px 0 5px}
+p{margin:8px 0 14px}.muted,footer{color:#52676a;font-size:13px}.muted strong{color:var(--ink)}
+aside{align-self:start}hr{border:0;border-top:1px solid var(--line);margin:20px 0 15px}
+#strip{display:grid;grid-template-columns:repeat(14,minmax(0,1fr));gap:6px;margin:10px 0}
+#strip button{display:block;position:relative;background:var(--ink);height:clamp(44px,5.1vw,80px);border:0;padding:0;overflow:hidden}
+#strip img{width:100%;height:100%;object-fit:cover;opacity:.86}
+#strip button.active{outline:3px solid #b1632a;outline-offset:1px}#strip button.active img{opacity:1}#strip span{position:absolute;bottom:0;left:0;font-size:11px;background:#18353af7;color:white;padding:1px 6px}
+#counter{font-variant-numeric:tabular-nums;font-size:13px}
+#map{width:100%;display:block;min-height:300px;max-height:51vh;overflow:visible}
+#map text{font:11px system-ui;pointer-events:none}
+#map g[role]{cursor:pointer}#map g[role]:focus-visible circle{stroke:var(--rust);stroke-width:3}#map g[role]:hover circle{fill:#f3c37f}
+#map .sel text{font-weight:700}#map .sel circle{fill:var(--rust)}
+#study .cols{grid-template-columns:1.2fr 1fr;gap:4%}
+.paper{border:1px solid var(--line);background:#fffefa;padding:14px 20px;border-radius:5px}
+#cuts{width:100%;display:block;margin:8px auto;max-height:340px}
+.num{display:flex;gap:20px;align-items:center;margin:8px 0 14px}
+.num b{display:block;font:27px Georgia;font-variant-numeric:tabular-nums}.num small{font-size:10px}#to{color:var(--teal)}
+.key{justify-content:center;color:#486264;font-size:12px}.key i{height:3px;width:21px;background:currentColor;display:inline-block}
+#memo{max-width:730px;max-height:82vh;border:0;border-radius:9px;background:#fcfbf7;color:var(--ink);padding:28px}dialog::backdrop{background:#112933b9}a{color:#146b64}footer{margin:18px auto;padding-top:13px;padding-bottom:18px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:14px;align-items:center}
+[hidden]{display:none!important}
+body.big aside,body.big #strip,body.big footer,body.big header{display:none}body.big .cols{display:block}body.big #viewer{height:calc(100vh - 156px)}
+@media(max-width:930px){#study .cols,.cols{grid-template-columns:minmax(0,1fr);gap:15px}#strip{grid-template-columns:repeat(7,1fr);gap:8px}#viewer{height:53vh;min-height:260px}header{flex-wrap:wrap}h1{font-size:24px}p{max-width:730px}#map{max-height:430px}button,select{padding:7px 10px;font-size:13px}#select{max-width:51vw}main{padding-top:13px}#mode,#compare{width:100%}#mode{justify-content:space-between}#counter{font-size:11px}nav button{padding:7px 16px}#study .paper{padding:12px}footer{flex-wrap:wrap}}
+@media(max-width:520px){.tag{top:7px}#viewer{height:auto;aspect-ratio:var(--ratio,1.5);max-height:59vh;min-height:208px}#strip{order:-1}#mark svg{width:26px}#map{min-height:216px}.num{gap:12px}#study .bar{gap:14px}main{padding:12px 3%}body.big #viewer{height:calc(100dvh - 194px)}#study #pin{max-width:100%}}
+</style>
+<header>
+ <div id="mark"><svg viewBox="0 0 36 58" fill="none" stroke="#e6bc7c" stroke-linejoin="round" stroke-width="1.45" width="37" height="54" aria-hidden="true"><path d="M16 5h4m-2-4v7m-1 0L11 34M19 8l6 26M8 34v22h20V34M5 56h26M11 17l4 1m6 0 4-1m-16 8 4 1m10 0 4-1M7 32l4 2m14 0 4-2M8 44q8-7 10-16 2 9 10 16m-16 12V44l6-8 6 8v12M4 38h7m14 0h7"/></svg><div><small>Mont-Saint-Michel &nbsp; / &nbsp; Abbey church</small><h1>Pinnacles of the choir</h1></div></div>
+ <nav><button id="photos" class="active">Compare views</button><button id="measure">40 profiles</button><button id="info">Notes</button></nav>
+</header>
+<main>
+<section id="pictures">
+ <div class="bar">
+  <div class="inline" id="mode"><button id="prev" aria-label="Previous view">←</button><select id="select" aria-label="Camera"></select><button id="next" aria-label="Next view">→</button><span id="counter"></span></div>
+  <div class="inline"><div class="group" id="switch"><button data-mode="0">Before</button><button data-mode="1">Split</button><button data-mode="2">Revised</button><button data-mode="3">Photo</button></div><button id="full">Enlarge</button></div>
+ </div>
+ <div class="cols">
+  <div><div id="viewer"><div id="canvas">
+   <img id="right" alt="Revised scene"><img id="left" alt="Previous scene">
+   <span class="tag" id="before">Before</span><span class="tag" id="after">Revised</span><div id="split"></div>
+  </div></div>
+  <input id="slider" type="range" min="0" max="100" value="49" aria-label="Percentage of previous render or photograph visible">
+  <div class="muted" id="hint"></div></div>
+  <aside><small id="cat"></small><h2 id="name"></h2><p id="desc"></p><button id="inspect"></button><hr><p class="muted" id="source"></p><div id="toPhoto"><button id="match">Match the south photo ↗</button></div></aside>
+ </div>
+ <div id="strip" aria-label="View thumbnails"></div>
+</section>
+<section id="study" hidden>
+ <div class="bar"><div><small>Plan and horizontal sections</small><h2>Where the profiles changed</h2></div><button id="back">← Return to renders</button></div>
+ <div class="cols">
+  <div><div class="paper"><svg id="map" viewBox="0 0 540 450" aria-label="Select a pinnacle on the plan of the choir"></svg></div>
+  <p class="muted">Choose a labelled stone on the plan. Lines connect the centres of each tier. M03a and M03b flank the stair. The plan uses their fitted axes.</p></div>
+  <aside class="paper"><div class="bar"><select id="pin" aria-label="Pinnacle"></select><small id="top"></small></div>
+   <div class="num"><div><small>Before</small><b id="from"></b></div>→<div><small>Revised</small><b id="to"></b></div></div>
+   <div class="muted" id="fit"></div><hr>
+   <div class="inline" style="justify-content:space-between"><span>Section height</span><b id="z"></b></div>
+   <input id="level" type="range" min="0" aria-label="Choose section elevation">
+   <svg id="cuts" viewBox="0 0 464 245" aria-label="Overlaid horizontal sections"></svg>
+   <div class="key"><i style="color:#718482"></i>Survey<i style="color:#ae501f"></i>Before<i style="color:#007568"></i>Revised</div>
+   <p class="muted" id="where"></p>
+  </aside>
+ </div>
+</section>
+</main>
+<footer><span>La Traversée du Mont-Saint-Michel &nbsp; · &nbsp; Blender 4.5 LTS</span><span>Survey by Drones-Center, 2022 &nbsp; · &nbsp; CC BY 4.0</span></footer>
+<dialog id="memo"><form method="dialog"><button style="float:right">Close ×</button></form><small>Scope and sources</small><h2>Reading the comparisons</h2>
+<p>The left image shows the earlier scene or the reference photo. The right image shows the revision. Move the divider or use the slider. The arrow keys change views outside a slider or menu. Escape leaves the enlarged view.</p>
+<p>The two renders in each pair share a camera and lighting at frame 398. The views use 5–8 samples with denoising. The south photograph and the four-pinnacle terrace photo informed two camera fits. Lens, atmosphere and sun angle remain approximate.</p>
+<p>Each plan marker opens a series of measured slices. At intervals of 10 cm, 48 rays measure the outer edge around a fixed axis. Each median uses the rays with a return in all three models, across all heights shown. In the drawings, straight lines join adjacent sampled rays. A gap indicates a missing return. The full study also tests an offset grid.</p>
+<p>These measurements describe agreement with the survey used to build the model. They do not establish the absolute accuracy of the monument. The leaf shapes and stone weathering are interpretations. The current condition of R09 and R10 could not be confirmed from a clear modern photograph.</p>
+<p class="muted"><a href="https://sketchfab.com/3d-models/le-mont-saint-michel-1ee28153b0954635999a2c897c0fad59">Survey</a> by Drones-Center for the Centre des monuments nationaux, 2022. Geometry transformed and sectioned. <a href="https://commons.wikimedia.org/wiki/File:Mont_Saint-Michel_-_Abbaye_-_Chevet.jpg">South photograph</a> by AlSepPhoenix, Wikimedia Commons. Both under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p><div class="muted" id="hash"></div></dialog>
+<script>
+const DATA=__PINS__;
+const $=x=>document.getElementById(x), plan=DATA.plans;
+const cameras=[
+ ['14','Four pinnacles over the bay','Chapel terrace','R07','Compare the stepped silhouette of the leaves with the old square blocks. These four tips sit above three bays of open stonework.'],
+ ['13','South elevation','Photographic alignment','E03','Follow the steep centre pinnacle down to the shoulder above the stair. The photograph also shows the lighter roof line and more irregular patches of lichen.'],
+ ['02','Escalier de Dentelle','Stair tower','E03','Three projecting courses run round a five-sided taper. Five corner shafts alternate with five carved gables that rise about 31 cm higher.'],
+ ['06','The terminal flower','Carved stone','E03','A collar below a ring of lobes replaces the angular cap. The small gilded cross behind it belongs to the ridge of the choir.'],
+ ['11','Hooks on the arrises','Chapel terrace','R07','Projecting leaves turn up at the tips and return on either side. Compare the narrow shadow at each root with the former blocky hooks.'],
+ ['01','Across the lower rail','Chapel terrace','R06','Look at the slim ribs below the four shafts. Each central bay carries two pierced panels, with a stone sill and continuous handrail.'],
+ ['04','Along the parapet','Eastern chapels','R08','The shafts sit on the retained plinths. The angle of each pyramid follows the surviving faces in the survey.'],
+ ['12','The two low heads','North-east terrace','R10','The 2022 survey shows two shorter, irregular crowns here. The end pier is elongated. No unobstructed recent photograph confirms their present condition.'],
+ ['08','North buttresses','North elevation','E10','The smaller outboard pinnacles of E09 and E10 reach over 105 m in the project. The old model gave them the same 103.14 m height as the southern ones.'],
+ ['09','At roof level','Clerestory','I01','The clerestory has nine slender pinnacles. The upper tips sit near the slate roof, behind the larger crowns on the outer buttresses.'],
+ ['10','The stair landing','Upper gallery','M03+1','Two separate pinnacles frame the inclined stair. Their shafts sit on opposite sides of the landing.'],
+ ['03','Below the tower','Flying buttresses','E03','From this closer angle, compare the tall blind arcades beneath the gables, the ribs of the staircase and the adjoining clerestory.'],
+ ['05','The sequence of heights','South elevation','E02','Several tips overlap from the south. Follow the line of the clerestory from the crossing to the tall stair tower.'],
+ ['07','Around the apse','Eastern elevation','E05','The two upper tiers follow the flying buttresses. The lower pinnacles stand farther east on the projecting chapel terraces.']
+];
+let idx=0,photo=false,cut=50,activeId='R07';
+const txt=(id,s)=>$(id).textContent=s;
+const groupNames={I:'Clerestory',M:'Intermediate pier',E:'Outer buttress',R:'Chapel terrace'};
+const code=k=>k==='M03-1'?'M03a':k==='M03+1'?'M03b':k;
+function selectOption(sel,key,value){const o=new Option(value,key);$(sel).add(o)}
+cameras.forEach(([id,title],i)=>{
+ selectOption('select',i,id+' · '+title);
+ const b=document.createElement('button');b.title=title;b.setAttribute('aria-label',title);
+ const t=new Image();t.src=DATA.images[id][2];t.alt='';b.append(t);
+ const label=document.createElement('span');label.textContent=id;b.append(label);
+ b.onclick=()=>go(i);$('strip').append(b);
+});
+function size(){
+ const item=DATA.images[cameras[idx][0]],w=$('viewer').clientWidth,h=$('viewer').clientHeight,ar=item[3]/item[4];
+ Object.assign($('canvas').style,{width:Math.min(w,h*ar)+'px',height:Math.min(h,w/ar)+'px'})
+}
+new ResizeObserver(size).observe($('viewer'));
+function show(v){
+ cut=Math.max(0,Math.min(100,v));$('slider').value=cut;$('canvas').style.setProperty('--cut',cut+'%');
+ $('split').hidden=!cut||cut===100;$('before').hidden=cut<17;$('after').hidden=cut>83;
+ const k=photo?3:cut===100?0:cut===0?2:1;
+ [...$('switch').children].forEach((b,i)=>{b.classList.toggle('active',k===i);b.setAttribute('aria-pressed',String(k===i))});
+ const id=cameras[idx][0],f=DATA.images[id];
+ txt('hint',photo?'Drag between the photograph and the revised model. Move left to reveal the render.':'Drag the divider to compare the same camera before and after.   ·   '+f[3]+' × '+f[4]+' px');
+}
+function mode(i){
+ photo=i===3;const f=DATA.images[cameras[idx][0]];
+ $('left').src=photo?DATA.photo:f[1];$('left').alt=photo?'Reference by AlSepPhoenix':'Previous scene';
+ txt('before',photo?'Photo':'Before');
+ show([100,50,0,51][i])
+}
+function go(i){
+ idx=(i+cameras.length)%cameras.length;
+ const [id,t,cat,k,desc]=cameras[idx];
+ const f=DATA.images[id];$('viewer').style.setProperty('--ratio',f[3]/f[4]);$('right').src=f[2];$('select').value=idx;
+ $('switch').lastElementChild.hidden=id!=='13';$('toPhoto').hidden=id==='13';
+ txt('counter',String(idx+1).padStart(2,'0')+' / '+cameras.length);
+ txt('cat',cat+'  /  '+id);txt('name',t);txt('desc',desc);txt('inspect','Inspect section '+code(k)+'  →');
+ txt('source',id==='13'?'Photo by AlSepPhoenix, CC BY 4.0. Fitted on 16 approximate landmarks. Weather and light differ between the photo and Blender.':id==='14'?'Camera estimated from your view of the four pinnacles. The profile is from the drone survey. The leaf carving and stone finish are interpretations.':'Blender Cycles  ·  Frame 398. Both images use the same camera, exposure and lighting.');
+ [...$('strip').children].forEach((b,j)=>b.classList.toggle('active',j===idx));
+ size();mode(id==='13'?3:1)
+}
+$('prev').onclick=()=>go(idx-1);$('next').onclick=()=>go(idx+1);
+$('select').onchange=e=>go(+e.target.value);
+$('switch').onclick=e=>{if(e.target.dataset.mode)mode(+e.target.dataset.mode)};
+$('slider').oninput=e=>show(+e.target.value);
+function drag(e){const r=$('canvas').getBoundingClientRect();show(Math.round(100*(e.clientX-r.left)/r.width))}
+$('canvas').onpointerdown=e=>{$('canvas').setPointerCapture(e.pointerId);drag(e)};
+$('canvas').onpointermove=e=>{if($('canvas').hasPointerCapture(e.pointerId))drag(e)};
+function expand(){const on=document.body.classList.toggle('big');txt('full',on?'Exit enlarged view':'Enlarge');window.scrollTo(0,0);size()}
+$('full').onclick=expand;
+$('match').onclick=()=>{go(1);window.scrollTo(0,0)};
+const svgNS='http://www.w3.org/2000/svg';
+function el(root,tag,attrs,str=''){
+ const n=document.createElementNS(svgNS,tag);
+ for(const [k,v] of Object.entries(attrs))n.setAttribute(k,v);
+ n.textContent=str;root.append(n);return n;
+}
+const format=x=>x.toFixed(1)+' cm';
+function axis(k){
+ const {x,y}=plan[k],c=Math.cos(.256),s=Math.sin(.256);
+ return [(x*c+y*s-5)*14.17+46,230-(-s*x+c*y)*14.17];
+}
+function initialise(){
+ const map=$('map'),ids=Object.keys(plan);
+ for(const g of 'IMER'){
+  let a=ids.filter(k=>k[0]===g).sort();
+  if(g==='M')a=[a[0],a[1],'M03+1','M03-1',...a.slice(4)];
+  el(map,'polyline',{points:a.map(k=>axis(k).join(',')).join(' '),fill:'none',stroke:'#adbcb4','stroke-width':1.5});
+ }
+ for(let i=1;i<=10;i++){
+  let st=String(i).padStart(2,'0'),a=ids.filter(k=>k.slice(1,3)===st&&k[0]!=='R');
+  el(map,'polyline',{points:a.map(k=>axis(k).join(',')).join(' '),fill:'none',stroke:'#afbfbd','stroke-dasharray':'3 3'})
+ }
+ el(map,'path',{d:'M41 103 L57 47 L60 80Z',fill:'#164149'});el(map,'text',{x:59,y:39,fill:'#164149'},'N');
+ el(map,'text',{x:32,y:230,fill:'#52676a'},'CHOIR');
+ el(map,'path',{d:'M32 394v7h70.85v-7',fill:'none',stroke:'#164149','stroke-width':1.5});
+ el(map,'text',{x:58,y:418,fill:'#52676a'},'5 m');
+ for(const k of ids.sort()){
+  const [x,y]=axis(k),g=el(map,'g',{role:'button',tabindex:0,'aria-label':'Section '+code(k),'data-i':k,transform:'translate('+x+','+y+')'});
+  selectOption('pin',k,code(k)+' · '+(k==='E03'?'Stair tower':groupNames[k[0]]));
+  let dx=0,dy=-15;
+  if(k.startsWith('E')||k.startsWith('R'))dy=y>230?22:-15;
+  if(k.startsWith('I'))dy=y>230?-15:22;
+  if(k==='M03-1'){dx=15;dy=-9}
+  if(k==='M03+1'){dx=-15;dy=21}
+  if(['R06','R07','E05','E06','M05','M06','I05','I06'].includes(k)){dx=k[0]==='I'?-22:20;dy=4}
+  if(k==='R09'||k==='R10'){dx=12;dy=-15}
+  if(k==='R04'||k==='R03'){dx=18;dy=9}
+  if(k==='R05'){dy=19;dx=16}
+  if(k==='E08'||k==='E09'||k==='E10')dy=-14;
+  el(g,'circle',{cx:0,cy:0,r:k==='E03'?10:8,fill:'#166463',stroke:'white','stroke-width':1.8});
+  el(g,'text',{x:dx,y:dy,'text-anchor':'middle',fill:'#143339',stroke:'#fffefa','stroke-width':'3','paint-order':'stroke'},code(k));
+  g.onclick=()=>pick(k);
+  g.onkeydown=e=>{if(['Enter',' '].includes(e.key)){e.preventDefault();pick(k)}}
+ }
+}
+function pick(k){
+ activeId=k;
+ document.querySelectorAll('#map g').forEach(g=>g.classList.toggle('sel',g.dataset.i===k));
+ $('pin').value=k;
+ const d=plan[k];
+ txt('top','Top '+d.z.toFixed(2)+' m');
+ txt('from',format(d.median[0]));txt('to',format(d.median[1]));
+ txt('fit','Median difference in radius across '+d.N.toLocaleString('en')+' shared measurements on the first grid.');
+ $('level').max=d.slices.length-1;
+ $('level').value=k==='E03'?50:Math.floor(d.slices.length*.55);draw()
+}
+function draw(){
+ const h=$('cuts'),k=activeId;
+ const [z,...s]=plan[k].slices[$('level').value];txt('z',z.toFixed(2)+' m');
+ const lim=Math.max(180,...s.flat()),r=93/lim;
+ h.replaceChildren();
+ for(let m=0;m<2;m++){
+  const x=114+m*235;
+  el(h,'text',{x:x,y:14,'text-anchor':'middle',fill:'#26494a','font-size':13},m?'Revised':'Before');
+  el(h,'path',{d:'M'+(x-102)+' 125h204 M'+x+' 25v196',stroke:'#c6d2cc','stroke-dasharray':'3 3'});
+  for(const j of [0,m+1]){
+   const a=s[j];let path='';
+   for(let i=0;i<=48;i++){
+    let rad=a[i%48];if(rad<0)continue;
+    let th=i*2*Math.PI/48;
+    path+=(i===0||a[i-1]<0?'M':'L')+(x+rad*r*Math.cos(th)).toFixed(2)+' '+(125-rad*r*Math.sin(th)).toFixed(2)+' ';
+   }
+   el(h,'path',{d:path,stroke:['#718482','#ae501f','#007568'][j],'stroke-width':j?2.3:1.5,'stroke-linejoin':'round',fill:j||a.includes(-1)?'none':'#e5eae5'});
+  }
+  const len=lim>600?500:100;
+  el(h,'path',{d:'M'+(x-len*r/2)+' 226v4h'+(len*r)+'v-4',stroke:'#52676a',fill:'none'});
+  el(h,'text',{x:x,y:244,'text-anchor':'middle','font-size':11,fill:'#52676a'},(len/10)+' cm')
+ }
+ const valid=s[0].filter((v,i)=>v>=0&&s[1][i]>=0&&s[2][i]>=0).length;
+ txt('where',valid+' of 48 directions shared at this level. '+(k==='R09'||k==='R10'?'The survey has very few returns near these low heads.':'Move the slider to cut through a different stone course.'))
+}
+$('level').oninput=draw;$('pin').onchange=e=>pick(e.target.value);
+function screen(study){
+ $('pictures').hidden=study;$('study').hidden=!study;
+ $('measure').classList.toggle('active',study);$('photos').classList.toggle('active',!study);window.scrollTo(0,0);
+ if(study)pick(activeId);else size()
+}
+$('inspect').onclick=()=>{activeId=cameras[idx][3];screen(true)};
+$('measure').onclick=()=>screen(true);
+$('back').onclick=$('photos').onclick=()=>screen(false);
+$('info').onclick=()=>$('memo').showModal();
+document.onkeydown=e=>{
+ if($('memo').open||!$('study').hidden)return;
+ if(e.key==='Escape'&&document.body.classList.contains('big'))expand();
+ if(e.target.matches('input,select'))return;
+ if(e.key==='ArrowLeft')go(idx-1);
+ if(e.key==='ArrowRight')go(idx+1)
+};
+txt('hash','Scene SHA-256  ·  '+DATA.scene.slice(0,20)+'…');
+initialise();go(0);
+</script>
+</html>
