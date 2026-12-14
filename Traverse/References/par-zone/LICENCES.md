@@ -14,3 +14,10 @@
 - **Orthophotos IGN** : © IGN, Licence Ouverte 2.0.
 - Rien de non libre n'est commité : POP / MPP, Google Street View, Mapillary (jeton absent) ne sont que des références dans documents/A_DEMANDER.md.
 <!-- SC-END -->
+
+<!-- PINACLES-BEGIN -->
+## Pinacles du chevet (14 déc. 2026)
+- **Images** `abbaye/exterieur/chevet-arcs-boutants/pinacles/commons/` : Jean Bazard, *Le Mont Saint-Michel en 1948 (8)* et *(9)*, CC BY-SA 3.0 ; Camille Enlart (Médiathèque de l'architecture et du patrimoine, notice APMH00034834), copie Commons CC BY-SA 4.0 ; deux photographies de la collection A. D. White (Cornell University Library), « No restrictions » selon Commons. Auteur, licence et URL : `manifest.csv` du dossier.
+- **Mesures LiDAR** (`pinacles/lidar/`) : dérivées d'IGN LiDAR HD, Licence Ouverte 2.0.
+- **Textes cités** (`pinacles/textes/`) : Corroyer 1877, Gout 1910, Besnard 1911, Viollet-le-Duc (domaine public) ; citations courtes d'articles de presse et de guides, avec source.
+<!-- PINACLES-END -->
