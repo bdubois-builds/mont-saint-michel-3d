@@ -1,0 +1,2564 @@
+{
+  "01-mer": {
+    "avant": {
+      "sha256": "93240a56de4e8aa3a23c2e1e031fd543b62e3a0152a32f31dd4bde21c91ffd55",
+      "magenta": 0,
+      "luminance_moyenne": 113.49,
+      "ecart_type": 53.69,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "34a68e79c05d4877250300d2578708f5b02325c008ffc80ee8c9a8f31ed18fd2",
+      "magenta": 0,
+      "luminance_moyenne": 114.03,
+      "ecart_type": 52.38,
+      "pixels_tres_clairs": 0
+    },
+    "reglages": {
+      "camera": "Drone • 01-mer",
+      "position": [
+        -21.0,
+        181.0,
+        126.0
+      ],
+      "rotation": [
+        0.04859527572989464,
+        0.03990050405263901,
+        -0.6333211660385132,
+        -0.7713305354118347
+      ],
+      "projection": "PERSP",
+      "focale": 55.3983039855957,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.07999999821186066,
+      "taille": [
+        768,
+        354
+      ],
+      "echantillons": 5
+    }
+  },
+  "02-ouest": {
+    "avant": {
+      "sha256": "850c13f5d7bf47a005497dc8a405bc668fc62587902e1031cce4761d650a6a60",
+      "magenta": 0,
+      "luminance_moyenne": 125.3,
+      "ecart_type": 36.21,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "d909e22b435fbd44b8e772be89527b6d08927fa759750c138f56b0da24713b34",
+      "magenta": 0,
+      "luminance_moyenne": 124.92,
+      "ecart_type": 34.78,
+      "pixels_tres_clairs": 0
+    },
+    "reglages": {
+      "camera": "Drone • 02-ouest",
+      "position": [
+        -94.0,
+        -8.0,
+        96.0
+      ],
+      "rotation": [
+        0.67173171043396,
+        0.5346274375915527,
+        -0.31932976841926575,
+        -0.4012213349342346
+      ],
+      "projection": "PERSP",
+      "focale": 67.17691802978516,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.07999999821186066,
+      "taille": [
+        768,
+        354
+      ],
+      "echantillons": 5
+    }
+  },
+  "03-haut": {
+    "avant": {
+      "sha256": "c1d7bfdf488ab9761e691160c867a1a0ef80abefb1d568bf3cfc93c9e4b487ab",
+      "magenta": 0,
+      "luminance_moyenne": 50.75,
+      "ecart_type": 27.55,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "3c1768a43a1f0ccd3ccb13b6a3bcdbf4f199538d78e73396406a7e72594b1594",
+      "magenta": 0,
+      "luminance_moyenne": 51.01,
+      "ecart_type": 21.84,
+      "pixels_tres_clairs": 0
+    },
+    "reglages": {
+      "camera": "Drone • 03-haut",
+      "position": [
+        -8.58590030670166,
+        26.974599838256836,
+        85.8499984741211
+      ],
+      "rotation": [
+        0.12612739205360413,
+        0.17956829071044922,
+        -0.7983660697937012,
+        -0.5607662200927734
+      ],
+      "projection": "PERSP",
+      "focale": 25.995302200317383,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.07999999821186066,
+      "taille": [
+        768,
+        354
+      ],
+      "echantillons": 5
+    }
+  },
+  "04-degre": {
+    "avant": {
+      "sha256": "30bb95ae2dd75c7349e2c5dae3181956e755b49a040dce4da9b7fea129950b49",
+      "magenta": 0,
+      "luminance_moyenne": 100.12,
+      "ecart_type": 52.57,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "0bfbc981a2cf89d592c5d0aff1ddf77cfbd2c02f654db57f13b3b6a58a1fcab8",
+      "magenta": 0,
+      "luminance_moyenne": 95.34,
+      "ecart_type": 52.69,
+      "pixels_tres_clairs": 0
+    },
+    "reglages": {
+      "camera": "Drone • 04-degre",
+      "position": [
+        -9.0,
+        -24.0,
+        81.0
+      ],
+      "rotation": [
+        0.47057899832725525,
+        0.5927076935768127,
+        0.5119195580482483,
+        0.4064374268054962
+      ],
+      "projection": "PERSP",
+      "focale": 26.190162658691406,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.07999999821186066,
+      "taille": [
+        768,
+        321
+      ],
+      "echantillons": 5
+    }
+  },
+  "05-vol": {
+    "avant": {
+      "sha256": "29d2c1d5a4200a69d93dda794ffdacd35a1ebc80ae2786884147e0514631e259",
+      "magenta": 0,
+      "luminance_moyenne": 100.06,
+      "ecart_type": 46.29,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "d46b20096d659ab495c583b845c15f2ed290f50d2b09dc2e421fccb01e3c6239",
+      "magenta": 0,
+      "luminance_moyenne": 102.13,
+      "ecart_type": 44.32,
+      "pixels_tres_clairs": 0
+    },
+    "reglages": {
+      "camera": "Drone • 05-vol",
+      "position": [
+        -19.0,
+        20.0,
+        121.0
+      ],
+      "rotation": [
+        0.3710488975048065,
+        0.2094801366329193,
+        -0.44476160407066345,
+        -0.7877994179725647
+      ],
+      "projection": "PERSP",
+      "focale": 21.45156478881836,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.07999999821186066,
+      "taille": [
+        608,
+        253
+      ],
+      "echantillons": 4
+    }
+  },
+  "06-rose": {
+    "avant": {
+      "sha256": "28f54f4ce3fea26c20f123a6925c595d1f1a536f58f2392cd802a8b139f419a6",
+      "magenta": 0,
+      "luminance_moyenne": 88.83,
+      "ecart_type": 40.87,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "451347a65a0aa933742fde00900f03b6821bd0b79f81581861fcb30db678b07e",
+      "magenta": 0,
+      "luminance_moyenne": 89.76,
+      "ecart_type": 39.7,
+      "pixels_tres_clairs": 0
+    },
+    "reglages": {
+      "camera": "Drone • 06-rose",
+      "position": [
+        -13.0,
+        34.0,
+        102.0
+      ],
+      "rotation": [
+        0.2328115850687027,
+        0.16128763556480408,
+        -0.5461558103561401,
+        -0.7883520126342773
+      ],
+      "projection": "PERSP",
+      "focale": 22.2281494140625,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.07999999821186066,
+      "taille": [
+        768,
+        320
+      ],
+      "echantillons": 5
+    }
+  },
+  "07-arcs": {
+    "avant": {
+      "sha256": "0a7e733e87d6d878e03cd377f64c7ce60dafa92e82a99580669acff962c74167",
+      "magenta": 0,
+      "luminance_moyenne": 115.26,
+      "ecart_type": 55.2,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "179daf7cdb71b2a98161218b668271a23892de828338fd1b95c7335f5d4832f6",
+      "magenta": 0,
+      "luminance_moyenne": 121.27,
+      "ecart_type": 53.19,
+      "pixels_tres_clairs": 0
+    },
+    "reglages": {
+      "camera": "Drone • 07-arcs",
+      "position": [
+        67.0,
+        -103.0,
+        104.0
+      ],
+      "rotation": [
+        0.7002451419830322,
+        0.6714411377906799,
+        0.1678602695465088,
+        0.17506136000156403
+      ],
+      "projection": "PERSP",
+      "focale": 77.96656799316406,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.07999999821186066,
+      "taille": [
+        608,
+        297
+      ],
+      "echantillons": 4
+    }
+  },
+  "08-sud": {
+    "avant": {
+      "sha256": "c46ba85cd081fde7aebd260c5f6590b43889dbe082a4f5bb138f9cb8d1f20868",
+      "magenta": 0,
+      "luminance_moyenne": 130.66,
+      "ecart_type": 52.26,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "221836892cee35a0d44f33e0c6744c71fc0f943d1e0b9db20087e52df815b5fd",
+      "magenta": 0,
+      "luminance_moyenne": 131.53,
+      "ecart_type": 51.68,
+      "pixels_tres_clairs": 0
+    },
+    "reglages": {
+      "camera": "Drone • 08-sud",
+      "position": [
+        30.0,
+        -197.0,
+        108.0
+      ],
+      "rotation": [
+        0.7503740191459656,
+        0.6564909219741821,
+        0.050827205181121826,
+        0.05809588357806206
+      ],
+      "projection": "PERSP",
+      "focale": 53.796329498291016,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.07999999821186066,
+      "taille": [
+        608,
+        297
+      ],
+      "echantillons": 4
+    }
+  },
+  "09-chevet": {
+    "avant": {
+      "sha256": "65a7e9511bc76d44d4155184c32871fda7a199c80af837803cf6c4172afc2dbf",
+      "magenta": 0,
+      "luminance_moyenne": 78.88,
+      "ecart_type": 25.5,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "1991d0c55d762d0922e5da67eb92eac719d7a4d43ecdf5ab742f6af17229676a",
+      "magenta": 0,
+      "luminance_moyenne": 83.12,
+      "ecart_type": 24.17,
+      "pixels_tres_clairs": 0
+    },
+    "reglages": {
+      "camera": "Drone • 09-chevet",
+      "position": [
+        55.0,
+        15.0,
+        125.0
+      ],
+      "rotation": [
+        0.5420054793357849,
+        0.2752736508846283,
+        0.3595484495162964,
+        0.7079402804374695
+      ],
+      "projection": "PERSP",
+      "focale": 49.454593658447266,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.07999999821186066,
+      "taille": [
+        608,
+        297
+      ],
+      "echantillons": 4
+    }
+  },
+  "10-est": {
+    "avant": {
+      "sha256": "93989197bc784891c71ae0577b05c0d10a8e66fc4348063cb3bf08dad054a92f",
+      "magenta": 0,
+      "luminance_moyenne": 87.88,
+      "ecart_type": 51.2,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "77913bfa5e2d9758ef7156860348b11e12d4b722cc408c8c18c40ac4a14c0e29",
+      "magenta": 0,
+      "luminance_moyenne": 87.78,
+      "ecart_type": 51.14,
+      "pixels_tres_clairs": 0
+    },
+    "reglages": {
+      "camera": "Drone • 10-est",
+      "position": [
+        98.0,
+        61.0,
+        97.0
+      ],
+      "rotation": [
+        0.409820020198822,
+        0.3255767822265625,
+        0.5300268530845642,
+        0.6671722531318665
+      ],
+      "projection": "PERSP",
+      "focale": 37.73778533935547,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.07999999821186066,
+      "taille": [
+        608,
+        297
+      ],
+      "echantillons": 4
+    }
+  },
+  "11-portail": {
+    "avant": {
+      "sha256": "e0e58a753b1a302a29451abbfe9c5d6e27825b09d9299f420329a11be2e8b284",
+      "magenta": 0,
+      "luminance_moyenne": 114.91,
+      "ecart_type": 38.48,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "94e2719d1e21869890f78a7e2161ef603aee070b50ce1948ea98eec2614feb29",
+      "magenta": 0,
+      "luminance_moyenne": 116.57,
+      "ecart_type": 38.3,
+      "pixels_tres_clairs": 0
+    },
+    "reglages": {
+      "camera": "Drone • 11-portail",
+      "position": [
+        27.0,
+        -87.0,
+        107.0
+      ],
+      "rotation": [
+        0.7755918502807617,
+        0.5826374888420105,
+        0.1458793431520462,
+        0.1941908895969391
+      ],
+      "projection": "PERSP",
+      "focale": 43.45584487915039,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.07999999821186066,
+      "taille": [
+        608,
+        297
+      ],
+      "echantillons": 4
+    }
+  },
+  "12-nord": {
+    "avant": {
+      "sha256": "576bff7d34e6b1253d2340e9abbcf696f64af915bd3631b98fab9816c70dbcc3",
+      "magenta": 0,
+      "luminance_moyenne": 110.53,
+      "ecart_type": 56.54,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "670fb6c685d6ecdd10ac0d91f23be47958b0680ae0438b76a9fafd44063ad619",
+      "magenta": 0,
+      "luminance_moyenne": 113.32,
+      "ecart_type": 53.28,
+      "pixels_tres_clairs": 0
+    },
+    "reglages": {
+      "camera": "Drone • 12-nord",
+      "position": [
+        22.0,
+        125.0,
+        128.0
+      ],
+      "rotation": [
+        0.07813906669616699,
+        0.05860668793320656,
+        0.5971464514732361,
+        0.7961630821228027
+      ],
+      "projection": "PERSP",
+      "focale": 45.69566345214844,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.07999999821186066,
+      "taille": [
+        768,
+        375
+      ],
+      "echantillons": 5
+    }
+  },
+  "13-fleche": {
+    "avant": {
+      "sha256": "cedcc9672e37ae48ec518809eb8ebc5132073d05bed58a05875814b48422f8ca",
+      "magenta": 0,
+      "luminance_moyenne": 113.29,
+      "ecart_type": 43.01,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "8204a89f030f5e9a864e7928dd4cc3f3b71d9e735d03994d596faa87c697fc44",
+      "magenta": 0,
+      "luminance_moyenne": 113.48,
+      "ecart_type": 42.8,
+      "pixels_tres_clairs": 0
+    },
+    "reglages": {
+      "camera": "Drone • 13-fleche",
+      "position": [
+        10.0,
+        30.0,
+        176.0
+      ],
+      "rotation": [
+        0.13856537640094757,
+        0.047826990485191345,
+        0.3227454125881195,
+        0.9350655674934387
+      ],
+      "projection": "PERSP",
+      "focale": 23.88680648803711,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.07999999821186066,
+      "taille": [
+        608,
+        297
+      ],
+      "echantillons": 4
+    }
+  },
+  "14-verticale": {
+    "avant": {
+      "sha256": "03da918ba15e4d5c7925dff1e85e1b87d56786b555c7a067ea932170c05c5506",
+      "magenta": 0,
+      "luminance_moyenne": 115.16,
+      "ecart_type": 34.79,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "88d87c387b7da4e0b4257750a1518a9c936e9003c350d8f39c77c0c072426807",
+      "magenta": 0,
+      "luminance_moyenne": 115.36,
+      "ecart_type": 34.53,
+      "pixels_tres_clairs": 0
+    },
+    "reglages": {
+      "camera": "Drone • 14-verticale",
+      "position": [
+        -20.0,
+        28.0,
+        371.0
+      ],
+      "rotation": [
+        0.33994200825691223,
+        0.01813344471156597,
+        -0.050085391849279404,
+        -0.9389366507530212
+      ],
+      "projection": "PERSP",
+      "focale": 24.774873733520508,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.07999999821186066,
+      "taille": [
+        608,
+        297
+      ],
+      "echantillons": 4
+    }
+  },
+  "15-ref": {
+    "avant": {
+      "sha256": "48e9991457f138f9c0bc7891c919b4ff83a247d8f6539274ad3fc2e0eaf735cb",
+      "magenta": 0,
+      "luminance_moyenne": 70.47,
+      "ecart_type": 26.79,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "b94aa7b73107f5f229c3716ad374a9137ccb92530289f9494ac4aaa59b446276",
+      "magenta": 0,
+      "luminance_moyenne": 70.09,
+      "ecart_type": 23.19,
+      "pixels_tres_clairs": 0
+    },
+    "reglages": {
+      "camera": "Drone • 15-ref",
+      "position": [
+        16.0,
+        98.0,
+        87.0
+      ],
+      "rotation": [
+        3.245991919698099e-08,
+        -2.9275222246383237e-08,
+        0.6697390675544739,
+        0.7425965070724487
+      ],
+      "projection": "PERSP",
+      "focale": 44.55156326293945,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.07999999821186066,
+      "taille": [
+        768,
+        375
+      ],
+      "echantillons": 5
+    }
+  },
+  "16-cloitre": {
+    "avant": {
+      "sha256": "ce1e9a2631dc5683ad7d0d4616c779de5f3dd21391a73096fa963dac56c941e5",
+      "magenta": 0,
+      "luminance_moyenne": 68.56,
+      "ecart_type": 31.39,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "4554c93a88329c617c2c771672fdd0315a83c66d703d7ed228f0763ba0c78b8b",
+      "magenta": 0,
+      "luminance_moyenne": 64.7,
+      "ecart_type": 27.2,
+      "pixels_tres_clairs": 0
+    },
+    "reglages": {
+      "camera": "Drone • 16-cloitre",
+      "position": [
+        -48.0,
+        68.0,
+        88.0
+      ],
+      "rotation": [
+        0.2866714894771576,
+        0.23177455365657806,
+        -0.5844374895095825,
+        -0.7228643298149109
+      ],
+      "projection": "PERSP",
+      "focale": 39.49739456176758,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.07999999821186066,
+      "taille": [
+        608,
+        297
+      ],
+      "echantillons": 4
+    }
+  },
+  "17-tour": {
+    "avant": {
+      "sha256": "1a3f66217ece7dbcf1ca03519ec0631e911557c0989ef7209ee1c97ff685b1b9",
+      "magenta": 0,
+      "luminance_moyenne": 93.6,
+      "ecart_type": 69.41,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "cc6bb633763e16904f9804dd236be06a2ac08d156b7935c9dc17329a18f02b3c",
+      "magenta": 0,
+      "luminance_moyenne": 96.62,
+      "ecart_type": 67.44,
+      "pixels_tres_clairs": 0
+    },
+    "reglages": {
+      "camera": "Drone • 17-tour",
+      "position": [
+        26.0,
+        30.0,
+        113.0
+      ],
+      "rotation": [
+        0.26529502868652344,
+        0.23944485187530518,
+        0.6257677674293518,
+        0.6933249831199646
+      ],
+      "projection": "PERSP",
+      "focale": 50.8304328918457,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.07999999821186066,
+      "taille": [
+        608,
+        297
+      ],
+      "echantillons": 4
+    }
+  },
+  "18-sud": {
+    "avant": {
+      "sha256": "6081bd804f3508d362386724f3bd6d5423dd02082f6cee5cf49e71d82a487c8a",
+      "magenta": 0,
+      "luminance_moyenne": 93.3,
+      "ecart_type": 25.62,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "c070b8093c259d14d6ab07d7aa891630109959d18385faec05b221f34b5217a5",
+      "magenta": 0,
+      "luminance_moyenne": 93.49,
+      "ecart_type": 21.24,
+      "pixels_tres_clairs": 0
+    },
+    "reglages": {
+      "camera": "Drone • 18-sud",
+      "position": [
+        18.0,
+        19.0,
+        91.0
+      ],
+      "rotation": [
+        0.8797155022621155,
+        0.433173269033432,
+        -0.08663465827703476,
+        -0.17594309151172638
+      ],
+      "projection": "PERSP",
+      "focale": 29.95703125,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.07999999821186066,
+      "taille": [
+        608,
+        297
+      ],
+      "echantillons": 4
+    }
+  },
+  "19-est": {
+    "avant": {
+      "sha256": "ef37100d49f6903b1be8be91a031af97df82b71db51a30fd132fe7496d81c292",
+      "magenta": 0,
+      "luminance_moyenne": 78.91,
+      "ecart_type": 45.14,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "8ecc7ff28753415e19a1b903abda721604b2ed86d1553e76ec205c36830dd944",
+      "magenta": 0,
+      "luminance_moyenne": 76.55,
+      "ecart_type": 45.1,
+      "pixels_tres_clairs": 0
+    },
+    "reglages": {
+      "camera": "Drone • 19-est",
+      "position": [
+        94.0,
+        32.0,
+        90.0
+      ],
+      "rotation": [
+        0.5519763231277466,
+        0.441952645778656,
+        0.4419527053833008,
+        0.5519763231277466
+      ],
+      "projection": "PERSP",
+      "focale": 57.088706970214844,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.07999999821186066,
+      "taille": [
+        608,
+        297
+      ],
+      "echantillons": 4
+    }
+  },
+  "20-baies": {
+    "avant": {
+      "sha256": "cb4469ef079d51419dc77c99c2289d7e007a71ef731e78919ee007089b85da8a",
+      "magenta": 0,
+      "luminance_moyenne": 110.3,
+      "ecart_type": 38.07,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "e059048dafae0334ca2447222b6e811c978554ac2f746c806820a4c3a0fd3556",
+      "magenta": 0,
+      "luminance_moyenne": 111.91,
+      "ecart_type": 33.94,
+      "pixels_tres_clairs": 0
+    },
+    "reglages": {
+      "camera": "Drone • 20-baies",
+      "position": [
+        -65.0,
+        24.0,
+        88.0
+      ],
+      "rotation": [
+        0.6006633639335632,
+        0.47053468227386475,
+        -0.39860278367996216,
+        -0.508838415145874
+      ],
+      "projection": "PERSP",
+      "focale": 69.60083770751953,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.07999999821186066,
+      "taille": [
+        608,
+        297
+      ],
+      "echantillons": 4
+    }
+  },
+  "21-angle": {
+    "avant": {
+      "sha256": "1bf9251ca854de678d447f13594582ea21b9ed61c9f606e591ffd065c767b475",
+      "magenta": 0,
+      "luminance_moyenne": 88.29,
+      "ecart_type": 40.28,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "9020718ea5cf4c7d76024819378515c6bc18cbefcfe4ffc5f3c121101e3eafa3",
+      "magenta": 0,
+      "luminance_moyenne": 80.86,
+      "ecart_type": 37.21,
+      "pixels_tres_clairs": 0
+    },
+    "reglages": {
+      "camera": "Drone • 21-angle",
+      "position": [
+        -48.0,
+        51.0,
+        94.0
+      ],
+      "rotation": [
+        0.36917760968208313,
+        0.22662809491157532,
+        -0.4715280532836914,
+        -0.7681203484535217
+      ],
+      "projection": "PERSP",
+      "focale": 58.87534713745117,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.07999999821186066,
+      "taille": [
+        608,
+        297
+      ],
+      "echantillons": 4
+    }
+  },
+  "22-pignon": {
+    "avant": {
+      "sha256": "83ba0a05c5ecf86673c6d4ef1949ef8b5d1757c00e10b04eed81a197ed5d0df3",
+      "magenta": 0,
+      "luminance_moyenne": 68.49,
+      "ecart_type": 33.2,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "9c2fe247833530ebc9671e7ab654a073dd89da722c6f65396fa6b3bb2cc017f2",
+      "magenta": 0,
+      "luminance_moyenne": 67.29,
+      "ecart_type": 32.73,
+      "pixels_tres_clairs": 0
+    },
+    "reglages": {
+      "camera": "Drone • 22-pignon",
+      "position": [
+        -1.6399999856948853,
+        28.860000610351562,
+        99.0
+      ],
+      "rotation": [
+        0.13394597172737122,
+        0.09066176414489746,
+        0.5531460642814636,
+        0.8172321319580078
+      ],
+      "projection": "PERSP",
+      "focale": 43.45584487915039,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.07999999821186066,
+      "taille": [
+        608,
+        297
+      ],
+      "echantillons": 4
+    }
+  },
+  "23-nordest": {
+    "avant": {
+      "sha256": "f91542bae2f7d3dc23f2e017212949105638687cc895fd0c752f07d0c38b57bf",
+      "magenta": 0,
+      "luminance_moyenne": 70.42,
+      "ecart_type": 30.57,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "c94268ac2b5c2ebba43fec175f0f54a49354dd58c662b1aff2963c09d0dd77e6",
+      "magenta": 0,
+      "luminance_moyenne": 70.88,
+      "ecart_type": 28.33,
+      "pixels_tres_clairs": 0
+    },
+    "reglages": {
+      "camera": "Drone • 23-nordest",
+      "position": [
+        53.0,
+        80.0,
+        93.0
+      ],
+      "rotation": [
+        0.24966774880886078,
+        0.19407743215560913,
+        0.5822321772575378,
+        0.7490031719207764
+      ],
+      "projection": "PERSP",
+      "focale": 38.60112380981445,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.07999999821186066,
+      "taille": [
+        608,
+        297
+      ],
+      "echantillons": 4
+    }
+  },
+  "24-lancettes": {
+    "avant": {
+      "sha256": "ee2898ede707f0b85fb517712883bcf202105313efa39c52eda278bbaf088377",
+      "magenta": 0,
+      "luminance_moyenne": 84.23,
+      "ecart_type": 28.59,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "2e3591926384672c527ac495e7f7d771f6fa7e717052b53885d2ef9cad1be767",
+      "magenta": 0,
+      "luminance_moyenne": 72.84,
+      "ecart_type": 21.13,
+      "pixels_tres_clairs": 0
+    },
+    "reglages": {
+      "camera": "Drone • 24-lancettes",
+      "position": [
+        10.0,
+        69.0,
+        83.0
+      ],
+      "rotation": [
+        0.08493096381425858,
+        0.08213179558515549,
+        -0.6902925372123718,
+        -0.7138188481330872
+      ],
+      "projection": "PERSP",
+      "focale": 57.088706970214844,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.07999999821186066,
+      "taille": [
+        768,
+        375
+      ],
+      "echantillons": 5
+    }
+  },
+  "25-toiture": {
+    "avant": {
+      "sha256": "ffe5337cd5a8de51fcf169c07aefd69a2a43c20733c4f1ddd9be3030d4c3a48d",
+      "magenta": 0,
+      "luminance_moyenne": 73.81,
+      "ecart_type": 35.43,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "7a0f328118b339075449dad7047148520a0fc8fa80d2b34605f7947d03e9a0fe",
+      "magenta": 0,
+      "luminance_moyenne": 73.13,
+      "ecart_type": 34.24,
+      "pixels_tres_clairs": 0
+    },
+    "reglages": {
+      "camera": "Drone • 25-toiture",
+      "position": [
+        -22.0,
+        38.0,
+        103.0
+      ],
+      "rotation": [
+        0.41400524973869324,
+        0.10945649445056915,
+        -0.2309798151254654,
+        -0.8736516833305359
+      ],
+      "projection": "PERSP",
+      "focale": 26.190162658691406,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.07999999821186066,
+      "taille": [
+        608,
+        380
+      ],
+      "echantillons": 4
+    }
+  },
+  "26-fleche": {
+    "avant": {
+      "sha256": "6940a96f5bf70e0bb9120c873bc61a56ec0c21a26b70740be7131d4ddc0987d2",
+      "magenta": 0,
+      "luminance_moyenne": 149.63,
+      "ecart_type": 48.7,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "5a258a12e82f32999dedd116654fcdee64df8a3083986890caf872459437fa3a",
+      "magenta": 0,
+      "luminance_moyenne": 150.05,
+      "ecart_type": 47.94,
+      "pixels_tres_clairs": 0
+    },
+    "reglages": {
+      "camera": "Drone • 26-fleche",
+      "position": [
+        -24.0,
+        32.0,
+        143.0
+      ],
+      "rotation": [
+        0.23961856961250305,
+        0.20635642111301422,
+        -0.6190693378448486,
+        -0.7188555002212524
+      ],
+      "projection": "PERSP",
+      "focale": 31.814891815185547,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.07999999821186066,
+      "taille": [
+        474,
+        608
+      ],
+      "echantillons": 4
+    }
+  },
+  "27-mur": {
+    "avant": {
+      "sha256": "9d89a4eb137693a91f65b3aca7201bf62a2b699326e82f2b5e82aac73e7435ad",
+      "magenta": 0,
+      "luminance_moyenne": 72.79,
+      "ecart_type": 39.34,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "f13abf3f0312658bad737b5a12c75748c4f8d674ea90f2eff0c213f1fa95d16c",
+      "magenta": 0,
+      "luminance_moyenne": 69.45,
+      "ecart_type": 36.28,
+      "pixels_tres_clairs": 0
+    },
+    "reglages": {
+      "camera": "Drone • 27-mur",
+      "position": [
+        -14.0,
+        80.0,
+        84.0
+      ],
+      "rotation": [
+        0.00889958068728447,
+        0.007903198711574078,
+        0.6639635562896729,
+        0.7476702332496643
+      ],
+      "projection": "PERSP",
+      "focale": 42.40534210205078,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.07999999821186066,
+      "taille": [
+        768,
+        375
+      ],
+      "echantillons": 5
+    }
+  },
+  "28-pentes": {
+    "avant": {
+      "sha256": "53c0027be5b90b3ef7b7fd261e8a0451bc5397ff88f4f33495d856b0a011f9d6",
+      "magenta": 0,
+      "luminance_moyenne": 93.5,
+      "ecart_type": 46.11,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "96b68a1c710956bf466e2a8c56938ad3eb6506810cbbf413d51715d5ea4be798",
+      "magenta": 0,
+      "luminance_moyenne": 98.22,
+      "ecart_type": 44.2,
+      "pixels_tres_clairs": 0
+    },
+    "reglages": {
+      "camera": "Drone • 28-pentes",
+      "position": [
+        14.0,
+        42.0,
+        103.0
+      ],
+      "rotation": [
+        0.020088423043489456,
+        0.01803659088909626,
+        -0.6678407192230225,
+        -0.7438144683837891
+      ],
+      "projection": "PERSP",
+      "focale": 36.90546798706055,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.07999999821186066,
+      "taille": [
+        608,
+        297
+      ],
+      "echantillons": 4
+    }
+  },
+  "29-escalier": {
+    "avant": {
+      "sha256": "efbdb4e624900604984e65b8095cb56c39e28096b6ba4869db14fc238477c857",
+      "magenta": 0,
+      "luminance_moyenne": 104.25,
+      "ecart_type": 53.75,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "e3164af8db3d0364810c5092e7e0d079b2d815a8d411896fabb090e46ef03e20",
+      "magenta": 0,
+      "luminance_moyenne": 100.42,
+      "ecart_type": 54.0,
+      "pixels_tres_clairs": 0
+    },
+    "reglages": {
+      "camera": "Drone • 29-escalier",
+      "position": [
+        -10.579999923706055,
+        -25.360000610351562,
+        79.80000305175781
+      ],
+      "rotation": [
+        0.4603005051612854,
+        0.675751268863678,
+        0.47584113478660583,
+        0.3241279423236847
+      ],
+      "projection": "PERSP",
+      "focale": 21.45156478881836,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.07999999821186066,
+      "taille": [
+        608,
+        254
+      ],
+      "echantillons": 4
+    }
+  },
+  "30-croisee": {
+    "avant": {
+      "sha256": "327f37dcf60fcdb3ce1a02a9aff56baa68ae8d5da4fa5f2785153acd7be9639f",
+      "magenta": 0,
+      "luminance_moyenne": 50.99,
+      "ecart_type": 53.04,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "6a2e8dcf123757b9ee88fd0ec9cf7eaaf86ccc542b2f625894bacd0951a5c14f",
+      "magenta": 0,
+      "luminance_moyenne": 63.72,
+      "ecart_type": 54.86,
+      "pixels_tres_clairs": 0
+    },
+    "reglages": {
+      "camera": "Drone • 30-croisee",
+      "position": [
+        -6.965000152587891,
+        27.649999618530273,
+        110.76000213623047
+      ],
+      "rotation": [
+        0.0933862254023552,
+        0.0904473289847374,
+        -0.6898092031478882,
+        -0.7122229933738708
+      ],
+      "projection": "PERSP",
+      "focale": 57.088706970214844,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.07999999821186066,
+      "taille": [
+        608,
+        309
+      ],
+      "echantillons": 4
+    }
+  },
+  "31-raccord": {
+    "avant": {
+      "sha256": "93a05cc1a23c599d86528bef79fb1589417c4ddc36ddc239efba265a7bce3943",
+      "magenta": 0,
+      "luminance_moyenne": 61.63,
+      "ecart_type": 51.42,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "afa9229d408183fb2c41937ad4c703b84599de49280ce9671eaf2e539560f62c",
+      "magenta": 0,
+      "luminance_moyenne": 63.11,
+      "ecart_type": 49.24,
+      "pixels_tres_clairs": 0
+    },
+    "reglages": {
+      "camera": "Drone • 31-raccord",
+      "position": [
+        -15.420000076293945,
+        23.36400032043457,
+        85.4000015258789
+      ],
+      "rotation": [
+        0.3251327574253082,
+        0.3490205407142639,
+        -0.6430971622467041,
+        -0.5990821719169617
+      ],
+      "projection": "PERSP",
+      "focale": 26.00014877319336,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.07999999821186066,
+      "taille": [
+        608,
+        280
+      ],
+      "echantillons": 4
+    }
+  },
+  "32-tourelle": {
+    "avant": {
+      "sha256": "bf20a936933fdecc6b2a9d55c3b96adbcc59a1692d166257d8eaa3d10b05af10",
+      "magenta": 0,
+      "luminance_moyenne": 97.06,
+      "ecart_type": 58.34,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "94ed12061531353af5f8bddd1c28466fb8e26b1d28131b8450a5dd0213334c09",
+      "magenta": 0,
+      "luminance_moyenne": 96.89,
+      "ecart_type": 58.44,
+      "pixels_tres_clairs": 0
+    },
+    "reglages": {
+      "camera": "Drone • 32-tourelle",
+      "position": [
+        68.0,
+        33.0,
+        91.0
+      ],
+      "rotation": [
+        0.4995975196361542,
+        0.4211801290512085,
+        0.4879101812839508,
+        0.5787515044212341
+      ],
+      "projection": "PERSP",
+      "focale": 32.47285842895508,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.15000000596046448,
+      "taille": [
+        608,
+        468
+      ],
+      "echantillons": 4
+    }
+  },
+  "BaiesOuest": {
+    "avant": {
+      "sha256": "8ed6c86a9aad824f7ecaa655d77dae2ad066be910013381dc925cb598b84de75",
+      "magenta": 0,
+      "luminance_moyenne": 69.1,
+      "ecart_type": 48.22,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "27acba2bfa3da1dac0c6a0b88069cbbbd3f55b27c4d385e06dc7fc8386df6e08",
+      "magenta": 0,
+      "luminance_moyenne": 68.78,
+      "ecart_type": 48.06,
+      "pixels_tres_clairs": 0
+    },
+    "reglages": {
+      "camera": "Drone • BaiesOuest",
+      "position": [
+        -24.168434143066406,
+        26.620235443115234,
+        79.9800033569336
+      ],
+      "rotation": [
+        0.4798397421836853,
+        0.4641110599040985,
+        0.5176320672035217,
+        0.5351746082305908
+      ],
+      "projection": "PERSP",
+      "focale": 12.999999046325684,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.47999998927116394,
+      "taille": [
+        512,
+        341
+      ],
+      "echantillons": 4
+    }
+  },
+  "CloitreNord": {
+    "avant": {
+      "sha256": "37c5645712c1a762744b95278f730429c86799d061552c46489e2d7de39556ee",
+      "magenta": 0,
+      "luminance_moyenne": 66.99,
+      "ecart_type": 29.95,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "17e2b6917e493c40e443cb68e91cb1ae51bfcd7c4255df8a15913142923bda59",
+      "magenta": 0,
+      "luminance_moyenne": 67.11,
+      "ecart_type": 29.96,
+      "pixels_tres_clairs": 0
+    },
+    "reglages": {
+      "camera": "Drone • CloitreNord",
+      "position": [
+        -24.34915542602539,
+        34.16117858886719,
+        79.87000274658203
+      ],
+      "rotation": [
+        0.6623042821884155,
+        0.6832864880561829,
+        0.22070136666297913,
+        0.2139241248369217
+      ],
+      "projection": "PERSP",
+      "focale": 34.999996185302734,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.5400000214576721,
+      "taille": [
+        512,
+        341
+      ],
+      "echantillons": 4
+    }
+  },
+  "Preau": {
+    "avant": {
+      "sha256": "bffb9057b1ad58f04772a5a79168a32d3c8effe001120813138c2f462c2a495e",
+      "magenta": 0,
+      "luminance_moyenne": 76.27,
+      "ecart_type": 48.7,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "a8848485d35b1f3668e42b0e5b538a04e235449a3a2b1193f6ab503a08a50cbd",
+      "magenta": 0,
+      "luminance_moyenne": 76.2,
+      "ecart_type": 48.72,
+      "pixels_tres_clairs": 0
+    },
+    "reglages": {
+      "camera": "Drone • Preau",
+      "position": [
+        -13.959168434143066,
+        26.562089920043945,
+        79.9800033569336
+      ],
+      "rotation": [
+        0.46100425720214844,
+        0.4862460196018219,
+        0.5386959910392761,
+        0.5107313394546509
+      ],
+      "projection": "PERSP",
+      "focale": 34.999996185302734,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.2199999988079071,
+      "taille": [
+        512,
+        341
+      ],
+      "echantillons": 4
+    }
+  },
+  "RondPoint": {
+    "avant": {
+      "sha256": "535e2c8bc9461591452d3a21b1f676a6ec36c296322c4b2d296e36f0c1dbe31a",
+      "magenta": 0,
+      "luminance_moyenne": 109.94,
+      "ecart_type": 46.2,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "f889c704a41b5512c8ae3ce312e08f05e18b6badf7817022b461cc069842e0f9",
+      "magenta": 0,
+      "luminance_moyenne": 109.59,
+      "ecart_type": 46.03,
+      "pixels_tres_clairs": 0
+    },
+    "reglages": {
+      "camera": "Drone • RondPoint",
+      "position": [
+        12.356907844543457,
+        1.6454845666885376,
+        82.27999877929688
+      ],
+      "rotation": [
+        0.5192877650260925,
+        0.7960013151168823,
+        -0.2604750096797943,
+        -0.1699262112379074
+      ],
+      "projection": "PERSP",
+      "focale": 26.999998092651367,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.2199999988079071,
+      "taille": [
+        512,
+        341
+      ],
+      "echantillons": 4
+    }
+  },
+  "Triforium": {
+    "avant": {
+      "sha256": "471b035546ea0df63a929cda4fccc552a472e479e2fe8a43202d84816f95e4c0",
+      "magenta": 0,
+      "luminance_moyenne": 146.6,
+      "ecart_type": 46.11,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "97ab0842cf7c016ff4f695af70b614697d1d4aa3186c3bc7046c8fee249ad51b",
+      "magenta": 0,
+      "luminance_moyenne": 146.05,
+      "ecart_type": 46.14,
+      "pixels_tres_clairs": 0
+    },
+    "reglages": {
+      "camera": "Drone • Triforium",
+      "position": [
+        10.765885353088379,
+        -0.13177378475666046,
+        82.30000305175781
+      ],
+      "rotation": [
+        0.3458505868911743,
+        0.9342684745788574,
+        -0.08137740939855576,
+        -0.030124559998512268
+      ],
+      "projection": "PERSP",
+      "focale": 44.999996185302734,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.2199999988079071,
+      "taille": [
+        512,
+        341
+      ],
+      "echantillons": 4
+    }
+  },
+  "P001": {
+    "avant": {
+      "sha256": "a0e300ad10cfe8071a400aab7e35ad9b07f6057582daa2b86a6f3ba99f663948",
+      "magenta": 0,
+      "luminance_moyenne": 119.69,
+      "ecart_type": 76.05,
+      "pixels_tres_clairs": 1482
+    },
+    "apres": {
+      "sha256": "9d9a72dde54ec89a64293cbcdbfe7cdeb0c35a7c60c7a89f28aef265aacc0627",
+      "magenta": 0,
+      "luminance_moyenne": 119.33,
+      "ecart_type": 76.13,
+      "pixels_tres_clairs": 1459
+    },
+    "reglages": {
+      "camera": "Drone • P001",
+      "position": [
+        64.0,
+        51.0,
+        42.0
+      ],
+      "rotation": [
+        0.145335391163826,
+        0.34114205837249756,
+        0.8544033765792847,
+        0.36399808526039124
+      ],
+      "projection": "PERSP",
+      "focale": 23.038949966430664,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.11999999731779099,
+      "taille": [
+        512,
+        384
+      ],
+      "echantillons": 4
+    }
+  },
+  "P008": {
+    "avant": {
+      "sha256": "e54e9764ae3d1f60c14659b89f9725fdf03782ac901bd0552c13213666919bf9",
+      "magenta": 0,
+      "luminance_moyenne": 134.93,
+      "ecart_type": 59.52,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "d12ee62bcda71d4909967c53b61879578aac0debf102d42848cb6d73401cc485",
+      "magenta": 0,
+      "luminance_moyenne": 133.14,
+      "ecart_type": 61.86,
+      "pixels_tres_clairs": 0
+    },
+    "reglages": {
+      "camera": "Drone • P008",
+      "position": [
+        -16.200000762939453,
+        11.75,
+        82.0
+      ],
+      "rotation": [
+        0.1611894965171814,
+        0.44216611981391907,
+        -0.8289662003517151,
+        -0.3021955192089081
+      ],
+      "projection": "PERSP",
+      "focale": 45.11735534667969,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.11999999731779099,
+      "taille": [
+        340,
+        512
+      ],
+      "echantillons": 4
+    }
+  },
+  "P009": {
+    "avant": {
+      "sha256": "8ba24b33cf4c07a440ac3ae75221db536340f9cf72407b739d576b0474b45148",
+      "magenta": 0,
+      "luminance_moyenne": 155.8,
+      "ecart_type": 38.21,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "97ceb48b4c6c7d3253b6e2387e402e449738519897d7dcbd4e48528fdfec7150",
+      "magenta": 0,
+      "luminance_moyenne": 152.21,
+      "ecart_type": 39.6,
+      "pixels_tres_clairs": 0
+    },
+    "reglages": {
+      "camera": "Drone • P009",
+      "position": [
+        -20.799999237060547,
+        -27.5,
+        81.69999694824219
+      ],
+      "rotation": [
+        0.4282391667366028,
+        0.8581353425979614,
+        -0.2534196376800537,
+        -0.12646512687206268
+      ],
+      "projection": "PERSP",
+      "focale": 36.5239143371582,
+      "decalage": [
+        0.021324999630451202,
+        -0.06193799898028374
+      ],
+      "exposition": 0.11999999731779099,
+      "taille": [
+        384,
+        512
+      ],
+      "echantillons": 4
+    }
+  },
+  "P014": {
+    "avant": {
+      "sha256": "9dbed141e542784466d739f1b5e1763a2e2e21521f3ec8426314c612a216e675",
+      "magenta": 0,
+      "luminance_moyenne": 114.77,
+      "ecart_type": 71.94,
+      "pixels_tres_clairs": 595
+    },
+    "apres": {
+      "sha256": "e2e08912d6462df14a781e17184bb3dab75cb45767f12564d8dd49f594d5ff1c",
+      "magenta": 0,
+      "luminance_moyenne": 114.23,
+      "ecart_type": 71.96,
+      "pixels_tres_clairs": 590
+    },
+    "reglages": {
+      "camera": "Drone • P014",
+      "position": [
+        56.900001525878906,
+        44.70000076293945,
+        43.5
+      ],
+      "rotation": [
+        0.08490251004695892,
+        0.2027643620967865,
+        0.8998395800590515,
+        0.376785010099411
+      ],
+      "projection": "PERSP",
+      "focale": 40.42866134643555,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.11999999731779099,
+      "taille": [
+        385,
+        512
+      ],
+      "echantillons": 4
+    }
+  },
+  "P015": {
+    "avant": {
+      "sha256": "3aeb6f1729df644d499caa6a2f65dc57f61a8f3e69d768a68ec8135af3adc875",
+      "magenta": 0,
+      "luminance_moyenne": 135.65,
+      "ecart_type": 75.59,
+      "pixels_tres_clairs": 3685
+    },
+    "apres": {
+      "sha256": "b83e47245e261a369a4dd199e0eec3fabf4ead6c20353a75246d2858179c2aef",
+      "magenta": 0,
+      "luminance_moyenne": 134.97,
+      "ecart_type": 75.82,
+      "pixels_tres_clairs": 3641
+    },
+    "reglages": {
+      "camera": "Drone • P015",
+      "position": [
+        67.25,
+        54.75,
+        47.099998474121094
+      ],
+      "rotation": [
+        0.20907099545001984,
+        0.43170326948165894,
+        0.7897155284881592,
+        0.38245388865470886
+      ],
+      "projection": "PERSP",
+      "focale": 26.686098098754883,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.11999999731779099,
+      "taille": [
+        512,
+        341
+      ],
+      "echantillons": 4
+    }
+  },
+  "P016": {
+    "avant": {
+      "sha256": "d13d71d68811d29e332d28af4932de06fe240530fc0cf50f501a3836d7932c67",
+      "magenta": 0,
+      "luminance_moyenne": 118.11,
+      "ecart_type": 41.59,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "9d208ef31bd0ef320b3bf3f8e0d4db5ed5efe2dc72213bae2042c3157510fb34",
+      "magenta": 0,
+      "luminance_moyenne": 110.82,
+      "ecart_type": 38.27,
+      "pixels_tres_clairs": 0
+    },
+    "reglages": {
+      "camera": "Drone • P016",
+      "position": [
+        -18.144899368286133,
+        -27.602699279785156,
+        81.66000366210938
+      ],
+      "rotation": [
+        0.541019856929779,
+        0.8404839634895325,
+        0.025004249066114426,
+        0.016095245257019997
+      ],
+      "projection": "PERSP",
+      "focale": 25.814481735229492,
+      "decalage": [
+        0.0700170025229454,
+        -0.017085000872612
+      ],
+      "exposition": 0.11999999731779099,
+      "taille": [
+        512,
+        341
+      ],
+      "echantillons": 4
+    }
+  },
+  "P033": {
+    "avant": {
+      "sha256": "18178b60665d65533b92faea265ca078c7c2522e06ce801d0b2d7e245346305e",
+      "magenta": 0,
+      "luminance_moyenne": 71.63,
+      "ecart_type": 22.88,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "fc1a4abcc7827f86e37384a3ffe8708dfd2c8e82b42a36f75405ee8fb374decd",
+      "magenta": 0,
+      "luminance_moyenne": 72.31,
+      "ecart_type": 23.1,
+      "pixels_tres_clairs": 0
+    },
+    "reglages": {
+      "camera": "Drone • P033",
+      "position": [
+        -26.177522659301758,
+        29.34940528869629,
+        79.95999908447266
+      ],
+      "rotation": [
+        0.354303240776062,
+        0.651397705078125,
+        -0.5630616545677185,
+        -0.3648449182510376
+      ],
+      "projection": "PERSP",
+      "focale": 63.823184967041016,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.5299999713897705,
+      "taille": [
+        512,
+        341
+      ],
+      "echantillons": 4
+    }
+  },
+  "P034": {
+    "avant": {
+      "sha256": "dc23a79b60f0655ca61e072e13f9612b6888a0bcca9e97ecb6a4513c4108d5ee",
+      "magenta": 0,
+      "luminance_moyenne": 76.7,
+      "ecart_type": 11.84,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "1611ca8045aff62511ec017af4aa2674c3de92f860f9379520656ffa5cf2cc7b",
+      "magenta": 0,
+      "luminance_moyenne": 75.46,
+      "ecart_type": 13.05,
+      "pixels_tres_clairs": 0
+    },
+    "reglages": {
+      "camera": "Drone • P034",
+      "position": [
+        -1.206897497177124,
+        32.77629852294922,
+        80.06999969482422
+      ],
+      "rotation": [
+        0.36027777194976807,
+        0.5628355145454407,
+        0.6265501976013184,
+        0.40106236934661865
+      ],
+      "projection": "PERSP",
+      "focale": 228.71168518066406,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.5899999737739563,
+      "taille": [
+        288,
+        512
+      ],
+      "echantillons": 4
+    }
+  },
+  "P044": {
+    "avant": {
+      "sha256": "decebdd3aefa9138e7bf8ab9a6c0f97e5c2442393b2a4b43f9e992bcdc2ca874",
+      "magenta": 0,
+      "luminance_moyenne": 53.75,
+      "ecart_type": 37.33,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "fa3bd6bedfee4a395520b6b7f13f6a868c52cc86835c52086e0422764d59c230",
+      "magenta": 0,
+      "luminance_moyenne": 56.33,
+      "ecart_type": 36.75,
+      "pixels_tres_clairs": 0
+    },
+    "reglages": {
+      "camera": "Drone • P044",
+      "position": [
+        21.943471908569336,
+        34.11442565917969,
+        80.35108184814453
+      ],
+      "rotation": [
+        0.4635227620601654,
+        0.5779224038124084,
+        -0.5208843350410461,
+        -0.4240659177303314
+      ],
+      "projection": "PERSP",
+      "focale": 40.36778259277344,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.3199999928474426,
+      "taille": [
+        340,
+        512
+      ],
+      "echantillons": 4
+    }
+  },
+  "P045": {
+    "avant": {
+      "sha256": "62d85a5e1ac4dfb70375866bd89d248417550b5ef8dfb28e6fd2b1bff0050e55",
+      "magenta": 0,
+      "luminance_moyenne": 60.06,
+      "ecart_type": 29.93,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "eda00a71345fc0a0c5495e6e8e09f5086832a57f6d9539fbd51c48ff5c4649c6",
+      "magenta": 0,
+      "luminance_moyenne": 66.06,
+      "ecart_type": 28.76,
+      "pixels_tres_clairs": 0
+    },
+    "reglages": {
+      "camera": "Drone • P045",
+      "position": [
+        10.818643569946289,
+        29.972843170166016,
+        80.32405853271484
+      ],
+      "rotation": [
+        0.527800440788269,
+        0.5690795183181763,
+        -0.4644237756729126,
+        -0.4264807403087616
+      ],
+      "projection": "PERSP",
+      "focale": 23.075603485107422,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.49000000953674316,
+      "taille": [
+        512,
+        384
+      ],
+      "echantillons": 4
+    }
+  },
+  "P052": {
+    "avant": {
+      "sha256": "e89ebc103021be9e81fb87df419db172b70c0567acf649b23c139278f157a1be",
+      "magenta": 0,
+      "luminance_moyenne": 98.91,
+      "ecart_type": 37.84,
+      "pixels_tres_clairs": 1
+    },
+    "apres": {
+      "sha256": "aaedc9903f8cfa352057fa20d6062df73bb613b7e461d48d4db79746cb9aa5d9",
+      "magenta": 0,
+      "luminance_moyenne": 99.47,
+      "ecart_type": 37.45,
+      "pixels_tres_clairs": 0
+    },
+    "reglages": {
+      "camera": "Drone • P052",
+      "position": [
+        17.172500610351562,
+        37.250274658203125,
+        70.984130859375
+      ],
+      "rotation": [
+        0.3189239203929901,
+        0.3831271231174469,
+        0.6785888075828552,
+        0.5394612550735474
+      ],
+      "projection": "PERSP",
+      "focale": 23.726669311523438,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.5299999713897705,
+      "taille": [
+        512,
+        341
+      ],
+      "echantillons": 4
+    }
+  },
+  "P053": {
+    "avant": {
+      "sha256": "518fcbe0ea9d576c5ce71ebcf1a388955ec90e3103ffeae86ac4a7ad14df59dd",
+      "magenta": 0,
+      "luminance_moyenne": 128.07,
+      "ecart_type": 33.1,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "05d42e27fee1a5161a72c282143fa8fcf916142d21b0276afb6a3888b67e55fa",
+      "magenta": 0,
+      "luminance_moyenne": 128.38,
+      "ecart_type": 32.57,
+      "pixels_tres_clairs": 1
+    },
+    "reglages": {
+      "camera": "Drone • P053",
+      "position": [
+        30.614362716674805,
+        39.17637634277344,
+        70.5996322631836
+      ],
+      "rotation": [
+        0.2860513925552368,
+        0.37873145937919617,
+        0.6907223463058472,
+        0.5455636978149414
+      ],
+      "projection": "PERSP",
+      "focale": 25.384565353393555,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.7200000286102295,
+      "taille": [
+        512,
+        341
+      ],
+      "echantillons": 4
+    }
+  },
+  "P053b": {
+    "avant": {
+      "sha256": "dfd0acff71bc50277eb0a99eb20fe07ed8a661a1ea4caef6fb72c9f8749c217d",
+      "magenta": 0,
+      "luminance_moyenne": 138.76,
+      "ecart_type": 34.2,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "51ba9aeede2e2d1ba54df112d53d96f31387d70bbca0c88ced3fd3a19a98b370",
+      "magenta": 0,
+      "luminance_moyenne": 139.02,
+      "ecart_type": 32.83,
+      "pixels_tres_clairs": 0
+    },
+    "reglages": {
+      "camera": "Drone • P053b",
+      "position": [
+        35.19396209716797,
+        39.43079376220703,
+        70.7644271850586
+      ],
+      "rotation": [
+        0.28867465257644653,
+        0.38584014773368835,
+        0.685860812664032,
+        0.5453340411186218
+      ],
+      "projection": "PERSP",
+      "focale": 25.896177291870117,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.7200000286102295,
+      "taille": [
+        512,
+        341
+      ],
+      "echantillons": 4
+    }
+  },
+  "P072": {
+    "avant": {
+      "sha256": "30ac59fd54a767bc14c41770eec72d4855a2329cbd5fa5e3a78c722843a30a36",
+      "magenta": 0,
+      "luminance_moyenne": 90.79,
+      "ecart_type": 55.56,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "4a5d0b863a2340e896e4a636f39c513d94f19fdb08868cf45025a0aa4f3b2e32",
+      "magenta": 0,
+      "luminance_moyenne": 82.1,
+      "ecart_type": 56.78,
+      "pixels_tres_clairs": 0
+    },
+    "reglages": {
+      "camera": "Drone • P072",
+      "position": [
+        29.063289642333984,
+        -7.577104091644287,
+        66.91000366210938
+      ],
+      "rotation": [
+        0.46296578645706177,
+        0.8630174994468689,
+        -0.17813420295715332,
+        -0.09556009620428085
+      ],
+      "projection": "PERSP",
+      "focale": 32.47285842895508,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.6499999761581421,
+      "taille": [
+        381,
+        512
+      ],
+      "echantillons": 4
+    }
+  },
+  "P079": {
+    "avant": {
+      "sha256": "d5072cc4ea000fa773380410401ad4dc9f874653b6904b83869a21305acd9bfb",
+      "magenta": 0,
+      "luminance_moyenne": 160.72,
+      "ecart_type": 48.17,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "70166f42fa402bd0bde6042cd5f2d400c3bf9effc7368bbc960bfe347c400ac7",
+      "magenta": 0,
+      "luminance_moyenne": 157.67,
+      "ecart_type": 50.47,
+      "pixels_tres_clairs": 0
+    },
+    "reglages": {
+      "camera": "Drone • P079",
+      "position": [
+        113.95999908447266,
+        45.220001220703125,
+        23.18000030517578
+      ],
+      "rotation": [
+        0.5109382271766663,
+        0.4858171343803406,
+        -0.48866650462150574,
+        -0.513934850692749
+      ],
+      "projection": "PERSP",
+      "focale": 81.19275665283203,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.15000000596046448,
+      "taille": [
+        384,
+        512
+      ],
+      "echantillons": 4
+    }
+  },
+  "P080": {
+    "avant": {
+      "sha256": "f350ed0b2eae6d8f592427f9f53c1d511a2ae7a3e7e12a9aefc40e0ef3336705",
+      "magenta": 0,
+      "luminance_moyenne": 148.34,
+      "ecart_type": 40.18,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "ab3a376ba80acada8a32a59ec3e8123c7c58138f92c01a2586dacc48ecee5312",
+      "magenta": 0,
+      "luminance_moyenne": 147.36,
+      "ecart_type": 40.01,
+      "pixels_tres_clairs": 0
+    },
+    "reglages": {
+      "camera": "Drone • P080",
+      "position": [
+        76.0,
+        -192.0,
+        8.300000190734863
+      ],
+      "rotation": [
+        0.6767215728759766,
+        0.7147210240364075,
+        -0.12830795347690582,
+        -0.12148617953062057
+      ],
+      "projection": "PERSP",
+      "focale": 114.94559478759766,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.15000000596046448,
+      "taille": [
+        512,
+        384
+      ],
+      "echantillons": 4
+    }
+  },
+  "P081": {
+    "avant": {
+      "sha256": "3f3af5cfd2d5db5e687e1c4adce40b3f5bbe4e3213c2433bd0a60b8da5c712d4",
+      "magenta": 0,
+      "luminance_moyenne": 173.68,
+      "ecart_type": 23.15,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "5db2bfd3ef99a02ad08c39c44cab0a63b84ccede34a50028aebd775809816cb9",
+      "magenta": 0,
+      "luminance_moyenne": 168.55,
+      "ecart_type": 25.03,
+      "pixels_tres_clairs": 0
+    },
+    "reglages": {
+      "camera": "Drone • P081",
+      "position": [
+        99.16000366210938,
+        -100.98999786376953,
+        16.5
+      ],
+      "rotation": [
+        0.522487461566925,
+        0.5058462023735046,
+        -0.4774317443370819,
+        -0.4931381642818451
+      ],
+      "projection": "PERSP",
+      "focale": 57.088706970214844,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.15000000596046448,
+      "taille": [
+        341,
+        512
+      ],
+      "echantillons": 4
+    }
+  },
+  "P130": {
+    "avant": {
+      "sha256": "94c02087834232ed7b32456a5d4419a8f9e835002365e8571cbad900b557ade8",
+      "magenta": 0,
+      "luminance_moyenne": 105.34,
+      "ecart_type": 54.58,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "4a9c28cfc2c710e3da31b29f87a5fff2e2520a37052c2097dbd2f210f8b7bd7e",
+      "magenta": 0,
+      "luminance_moyenne": 93.16,
+      "ecart_type": 59.75,
+      "pixels_tres_clairs": 0
+    },
+    "reglages": {
+      "camera": "Drone • P130",
+      "position": [
+        -50.70000076293945,
+        24.899999618530273,
+        59.75
+      ],
+      "rotation": [
+        0.22545164823532104,
+        0.4117969274520874,
+        -0.7744738459587097,
+        -0.4240107536315918
+      ],
+      "projection": "PERSP",
+      "focale": 45.69566345214844,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.12999999523162842,
+      "taille": [
+        340,
+        512
+      ],
+      "echantillons": 4
+    }
+  },
+  "P132": {
+    "avant": {
+      "sha256": "67781426ac1a5c10300ede4132f835d57631dc7a099b70acb9ddda22875cf405",
+      "magenta": 0,
+      "luminance_moyenne": 109.12,
+      "ecart_type": 39.71,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "8ec8fc5dace32334da5fd3e55971f80d027010d3f6cc284295a584e11dde1899",
+      "magenta": 0,
+      "luminance_moyenne": 108.2,
+      "ecart_type": 44.95,
+      "pixels_tres_clairs": 0
+    },
+    "reglages": {
+      "camera": "Drone • P132",
+      "position": [
+        60.400001525878906,
+        -35.599998474121094,
+        39.45000076293945
+      ],
+      "rotation": [
+        0.6689990162849426,
+        0.7275289297103882,
+        -0.11197855323553085,
+        -0.10296983271837234
+      ],
+      "projection": "PERSP",
+      "focale": 23.88680648803711,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.12999999523162842,
+      "taille": [
+        512,
+        341
+      ],
+      "echantillons": 4
+    }
+  },
+  "P133": {
+    "avant": {
+      "sha256": "a7366878d8466b86a0672a11a54fc629c16cbca488d38643d7a08dbfee638d9f",
+      "magenta": 0,
+      "luminance_moyenne": 109.59,
+      "ecart_type": 57.02,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "ff2bb20746fae5f93e2a6815286fc098abc5d685ab15ee68e9dd1f489790b653",
+      "magenta": 0,
+      "luminance_moyenne": 104.05,
+      "ecart_type": 60.22,
+      "pixels_tres_clairs": 0
+    },
+    "reglages": {
+      "camera": "Drone • P133",
+      "position": [
+        -59.400001525878906,
+        23.100000381469727,
+        59.75
+      ],
+      "rotation": [
+        0.281973659992218,
+        0.4786967933177948,
+        -0.7164179086685181,
+        -0.4220018982887268
+      ],
+      "projection": "PERSP",
+      "focale": 37.73778533935547,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.12999999523162842,
+      "taille": [
+        384,
+        512
+      ],
+      "echantillons": 4
+    }
+  },
+  "P134": {
+    "avant": {
+      "sha256": "b1b582d09062bb70b10852a31521c9efe3fa9c334390d6f65316e0acb11500d1",
+      "magenta": 0,
+      "luminance_moyenne": 115.26,
+      "ecart_type": 45.13,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "31fa87b988b04def85bbc76506da5ca987202923e941cc9c658c1252d0faa8ff",
+      "magenta": 0,
+      "luminance_moyenne": 115.71,
+      "ecart_type": 47.01,
+      "pixels_tres_clairs": 0
+    },
+    "reglages": {
+      "camera": "Drone • P134",
+      "position": [
+        49.29999923706055,
+        -31.200000762939453,
+        49.20000076293945
+      ],
+      "rotation": [
+        0.6419801115989685,
+        0.3857412040233612,
+        -0.3412748873233795,
+        -0.5679760575294495
+      ],
+      "projection": "PERSP",
+      "focale": 27.19503402709961,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.12999999523162842,
+      "taille": [
+        512,
+        384
+      ],
+      "echantillons": 4
+    }
+  },
+  "P135": {
+    "avant": {
+      "sha256": "832abe330c2337aa71db9b5daa87af62c8f9ce6fab27f5e3a2ac0d837885fc26",
+      "magenta": 0,
+      "luminance_moyenne": 91.02,
+      "ecart_type": 36.97,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "f9180e518de92467e87b68280ec62566c282ba7d5adef7e74cebc6abc6a0878e",
+      "magenta": 0,
+      "luminance_moyenne": 91.67,
+      "ecart_type": 36.33,
+      "pixels_tres_clairs": 0
+    },
+    "reglages": {
+      "camera": "Drone • P135",
+      "position": [
+        -44.29999923706055,
+        10.899999618530273,
+        82.0
+      ],
+      "rotation": [
+        0.9713910818099976,
+        0.22773975133895874,
+        0.015369676984846592,
+        0.06555718183517456
+      ],
+      "projection": "PERSP",
+      "focale": 37.73778533935547,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.12999999523162842,
+      "taille": [
+        512,
+        384
+      ],
+      "echantillons": 4
+    }
+  },
+  "P141": {
+    "avant": {
+      "sha256": "fa715a942af7ddbf20192bd608ac878f3437d6e69bb0b792fc4123be20cf6536",
+      "magenta": 0,
+      "luminance_moyenne": 64.38,
+      "ecart_type": 50.68,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "0da4e133b437b607446c1fc186af06b7d03442be3f341b9f4c11ff32c2d8be84",
+      "magenta": 0,
+      "luminance_moyenne": 64.38,
+      "ecart_type": 53.84,
+      "pixels_tres_clairs": 0
+    },
+    "reglages": {
+      "camera": "Drone • P141",
+      "position": [
+        103.51399993896484,
+        11.57800006866455,
+        24.821392059326172
+      ],
+      "rotation": [
+        0.3381284475326538,
+        0.4521726369857788,
+        0.6679030656814575,
+        0.48488616943359375
+      ],
+      "projection": "PERSP",
+      "focale": 25.853904724121094,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.15000000596046448,
+      "taille": [
+        410,
+        512
+      ],
+      "echantillons": 4
+    }
+  },
+  "P144": {
+    "avant": {
+      "sha256": "15ba1d96d70482c78cb8265187e8e858e29a9bf959926e0ecd8d563e49b84438",
+      "magenta": 0,
+      "luminance_moyenne": 76.65,
+      "ecart_type": 38.61,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "5ae6431f53aeba973509d6ffee247fa4ea8fb711ab20e251a54f86bde3362a4e",
+      "magenta": 0,
+      "luminance_moyenne": 78.38,
+      "ecart_type": 38.0,
+      "pixels_tres_clairs": 0
+    },
+    "reglages": {
+      "camera": "Drone • P144",
+      "position": [
+        103.4280014038086,
+        16.1299991607666,
+        24.616622924804688
+      ],
+      "rotation": [
+        0.07648526132106781,
+        0.06397757679224014,
+        0.7438098192214966,
+        0.6609113812446594
+      ],
+      "projection": "PERSP",
+      "focale": 32.92827224731445,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.15000000596046448,
+      "taille": [
+        384,
+        512
+      ],
+      "echantillons": 4
+    }
+  }
+}

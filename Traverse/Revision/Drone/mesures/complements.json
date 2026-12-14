@@ -1,0 +1,464 @@
+{
+  "Large000": {
+    "reglages": {
+      "camera": "Photo • Large000",
+      "position": [
+        -3.0,
+        130.0,
+        111.0
+      ],
+      "rotation": [
+        2.8492765924426067e-09,
+        6.163062948871811e-08,
+        -0.6751435399055481,
+        -0.7376863956451416
+      ],
+      "projection": "PERSP",
+      "focale": 27.0,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.07999999821186066,
+      "taille": [
+        448,
+        358
+      ],
+      "echantillons": 3
+    },
+    "sha256": "efab41814688dbf7f42a502e884b295a85bff584cc5ae994846a8c5c9bf6855b",
+    "magenta": 0,
+    "luminance_moyenne": 146.06,
+    "ecart_type": 68.59,
+    "pixels_tres_clairs": 0
+  },
+  "Large030": {
+    "reglages": {
+      "camera": "Photo • Large030",
+      "position": [
+        59.0,
+        113.38715362548828,
+        111.0
+      ],
+      "rotation": [
+        0.19092734158039093,
+        0.17473995685577393,
+        0.6521384716033936,
+        0.7125504612922668
+      ],
+      "projection": "PERSP",
+      "focale": 27.0,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.07999999821186066,
+      "taille": [
+        448,
+        358
+      ],
+      "echantillons": 3
+    },
+    "sha256": "625f4ff0a363cd4870defa5c4dea25bc530ef37990b43db7b1fa39ba1995363f",
+    "magenta": 0,
+    "luminance_moyenne": 152.71,
+    "ecart_type": 71.24,
+    "pixels_tres_clairs": 0
+  },
+  "Large060": {
+    "reglages": {
+      "camera": "Photo • Large060",
+      "position": [
+        104.38715362548828,
+        68.0,
+        111.0
+      ],
+      "rotation": [
+        0.3688431978225708,
+        0.33757176995277405,
+        0.5846914052963257,
+        0.6388552188873291
+      ],
+      "projection": "PERSP",
+      "focale": 27.0,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.07999999821186066,
+      "taille": [
+        448,
+        358
+      ],
+      "echantillons": 3
+    },
+    "sha256": "3bb847077ea5a28c1dc4b407111ff69c2ba4466fd78a72d323be2bcd05c6d85b",
+    "magenta": 0,
+    "luminance_moyenne": 154.05,
+    "ecart_type": 68.93,
+    "pixels_tres_clairs": 0
+  },
+  "Large090": {
+    "reglages": {
+      "camera": "Photo • Large090",
+      "position": [
+        121.0,
+        6.0,
+        111.0
+      ],
+      "rotation": [
+        0.5216230750083923,
+        0.47739848494529724,
+        0.4773985743522644,
+        0.5216231346130371
+      ],
+      "projection": "PERSP",
+      "focale": 27.0,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.07999999821186066,
+      "taille": [
+        448,
+        358
+      ],
+      "echantillons": 3
+    },
+    "sha256": "ec51a1ab061a2967e96fe758ebb8f5d25aa54f34d4ee4ac5b81ed65efc94a2b1",
+    "magenta": 0,
+    "luminance_moyenne": 150.84,
+    "ecart_type": 63.72,
+    "pixels_tres_clairs": 0
+  },
+  "Large120": {
+    "reglages": {
+      "camera": "Photo • Large120",
+      "position": [
+        104.38715362548828,
+        -56.0,
+        111.0
+      ],
+      "rotation": [
+        0.6388552188873291,
+        0.5846913456916809,
+        0.3375716805458069,
+        0.3688432574272156
+      ],
+      "projection": "PERSP",
+      "focale": 27.0,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.07999999821186066,
+      "taille": [
+        448,
+        358
+      ],
+      "echantillons": 3
+    },
+    "sha256": "c84208afe19a0d46b22c34e14b28fc3e7670da8dedd77e0c761c9015ab7682bc",
+    "magenta": 0,
+    "luminance_moyenne": 145.12,
+    "ecart_type": 59.28,
+    "pixels_tres_clairs": 0
+  },
+  "Large150": {
+    "reglages": {
+      "camera": "Photo • Large150",
+      "position": [
+        59.0,
+        -101.38715362548828,
+        111.0
+      ],
+      "rotation": [
+        0.7125504016876221,
+        0.6521385312080383,
+        0.1747400164604187,
+        0.19092731177806854
+      ],
+      "projection": "PERSP",
+      "focale": 27.0,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.07999999821186066,
+      "taille": [
+        448,
+        358
+      ],
+      "echantillons": 3
+    },
+    "sha256": "82a0a13214c672534ecb66805c6292f7fb2185ee7201e3b5854e6ad52050786c",
+    "magenta": 0,
+    "luminance_moyenne": 144.43,
+    "ecart_type": 51.81,
+    "pixels_tres_clairs": 0
+  },
+  "Large180": {
+    "reglages": {
+      "camera": "Photo • Large180",
+      "position": [
+        -3.0,
+        -118.0,
+        111.0
+      ],
+      "rotation": [
+        0.7376863956451416,
+        0.6751435399055481,
+        0.0,
+        0.0
+      ],
+      "projection": "PERSP",
+      "focale": 27.0,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.07999999821186066,
+      "taille": [
+        448,
+        358
+      ],
+      "echantillons": 3
+    },
+    "sha256": "63c367c92a1db148f9eab1c9b4ab56a6143d178374eb6c0a79cf05d9cd0216c1",
+    "magenta": 0,
+    "luminance_moyenne": 149.61,
+    "ecart_type": 44.82,
+    "pixels_tres_clairs": 0
+  },
+  "Large210": {
+    "reglages": {
+      "camera": "Photo • Large210",
+      "position": [
+        -65.0,
+        -101.38715362548828,
+        111.0
+      ],
+      "rotation": [
+        0.7125504016876221,
+        0.6521385312080383,
+        -0.1747400164604187,
+        -0.19092731177806854
+      ],
+      "projection": "PERSP",
+      "focale": 27.0,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.07999999821186066,
+      "taille": [
+        448,
+        358
+      ],
+      "echantillons": 3
+    },
+    "sha256": "994bfc96b1e2f21b34b0484b1204b31aa491addf87b0dd00830422fb7cc8ee16",
+    "magenta": 0,
+    "luminance_moyenne": 152.57,
+    "ecart_type": 38.64,
+    "pixels_tres_clairs": 0
+  },
+  "Large240": {
+    "reglages": {
+      "camera": "Photo • Large240",
+      "position": [
+        -110.38715362548828,
+        -56.0,
+        111.0
+      ],
+      "rotation": [
+        0.6388552188873291,
+        0.5846913456916809,
+        -0.3375716805458069,
+        -0.3688432574272156
+      ],
+      "projection": "PERSP",
+      "focale": 27.0,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.07999999821186066,
+      "taille": [
+        448,
+        358
+      ],
+      "echantillons": 3
+    },
+    "sha256": "0495767f5dbaaac2f0ce019c2a94cbded251960880db47b9baf2de78c6c17059",
+    "magenta": 0,
+    "luminance_moyenne": 155.93,
+    "ecart_type": 38.13,
+    "pixels_tres_clairs": 0
+  },
+  "Large270": {
+    "reglages": {
+      "camera": "Photo • Large270",
+      "position": [
+        -127.0,
+        6.0,
+        111.0
+      ],
+      "rotation": [
+        0.5216230750083923,
+        0.47739848494529724,
+        -0.4773985743522644,
+        -0.5216231346130371
+      ],
+      "projection": "PERSP",
+      "focale": 27.0,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.07999999821186066,
+      "taille": [
+        448,
+        358
+      ],
+      "echantillons": 3
+    },
+    "sha256": "6d1aa234d3556a725a1180a5a76d7ad60de2f4656efdcca90c19a3e723446ea5",
+    "magenta": 0,
+    "luminance_moyenne": 148.28,
+    "ecart_type": 47.94,
+    "pixels_tres_clairs": 0
+  },
+  "Large300": {
+    "reglages": {
+      "camera": "Photo • Large300",
+      "position": [
+        -110.38715362548828,
+        68.0,
+        111.0
+      ],
+      "rotation": [
+        0.3688431978225708,
+        0.33757176995277405,
+        -0.5846914052963257,
+        -0.6388552188873291
+      ],
+      "projection": "PERSP",
+      "focale": 27.0,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.07999999821186066,
+      "taille": [
+        448,
+        358
+      ],
+      "echantillons": 3
+    },
+    "sha256": "a95f9d178dbf6dcde1ff213c3245d7b87614a6227f77179ef066f22484e91955",
+    "magenta": 0,
+    "luminance_moyenne": 139.19,
+    "ecart_type": 56.78,
+    "pixels_tres_clairs": 0
+  },
+  "Large330": {
+    "reglages": {
+      "camera": "Photo • Large330",
+      "position": [
+        -65.0,
+        113.38715362548828,
+        111.0
+      ],
+      "rotation": [
+        0.19092734158039093,
+        0.17473995685577393,
+        -0.6521384716033936,
+        -0.7125504612922668
+      ],
+      "projection": "PERSP",
+      "focale": 27.0,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.07999999821186066,
+      "taille": [
+        448,
+        358
+      ],
+      "echantillons": 3
+    },
+    "sha256": "2b11a076800b32737e3670f7b60c5a9eeaba46f3a55ba29f614f71e0f0a8b386",
+    "magenta": 0,
+    "luminance_moyenne": 138.08,
+    "ecart_type": 62.92,
+    "pixels_tres_clairs": 0
+  },
+  "Detail-01-mer": {
+    "reglages": {
+      "camera": "Drone • 01-mer",
+      "position": [
+        -21.0,
+        181.0,
+        126.0
+      ],
+      "rotation": [
+        0.04859527572989464,
+        0.03990050405263901,
+        -0.6333211660385132,
+        -0.7713305354118347
+      ],
+      "projection": "PERSP",
+      "focale": 55.3983039855957,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.07999999821186066,
+      "taille": [
+        1236,
+        570
+      ],
+      "echantillons": 10
+    },
+    "sha256": "4137ab985e0a05fc9bbf5c22b49dc7483682e2c643fb2d8a52703d74cf0532d5",
+    "magenta": 0,
+    "luminance_moyenne": 113.88,
+    "ecart_type": 52.64,
+    "pixels_tres_clairs": 0
+  },
+  "Detail-09-chevet": {
+    "reglages": {
+      "camera": "Drone • 09-chevet",
+      "position": [
+        55.0,
+        15.0,
+        125.0
+      ],
+      "rotation": [
+        0.5420054793357849,
+        0.2752736508846283,
+        0.3595484495162964,
+        0.7079402804374695
+      ],
+      "projection": "PERSP",
+      "focale": 49.454593658447266,
+      "decalage": [
+        0.0,
+        0.0
+      ],
+      "exposition": 0.07999999821186066,
+      "taille": [
+        947,
+        462
+      ],
+      "echantillons": 8
+    },
+    "sha256": "fa980505e1941c60c75bac31125cd9b8cd29d4b202065f35e35043e1893ea0af",
+    "magenta": 0,
+    "luminance_moyenne": 83.14,
+    "ecart_type": 24.5,
+    "pixels_tres_clairs": 0
+  }
+}

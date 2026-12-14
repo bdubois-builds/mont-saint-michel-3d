@@ -1,0 +1,1002 @@
+{
+  "01-mer": {
+    "eye": [
+      -21,
+      181,
+      126
+    ],
+    "target": [
+      0,
+      15,
+      92.8
+    ],
+    "fov": 36,
+    "expo": 0.08,
+    "aspect": 2.17
+  },
+  "02-ouest": {
+    "eye": [
+      -94,
+      -8,
+      96
+    ],
+    "target": [
+      -29,
+      27,
+      79
+    ],
+    "fov": 30,
+    "expo": 0.08,
+    "aspect": 2.17
+  },
+  "03-haut": {
+    "eye": [
+      -8.5859,
+      26.9746,
+      85.85
+    ],
+    "target": [
+      -5.0836,
+      19.5828,
+      88.8
+    ],
+    "fov": 69.4,
+    "expo": 0.08,
+    "aspect": 2.17
+  },
+  "04-degre": {
+    "eye": [
+      -9,
+      -24,
+      81
+    ],
+    "target": [
+      -26,
+      -21.5,
+      85
+    ],
+    "fov": 69,
+    "expo": 0.08,
+    "aspect": 2.39
+  },
+  "05-vol": {
+    "eye": [
+      -19,
+      20,
+      121
+    ],
+    "target": [
+      4,
+      1,
+      103
+    ],
+    "fov": 80,
+    "expo": 0.08,
+    "aspect": 2.4
+  },
+  "06-rose": {
+    "eye": [
+      -13,
+      34,
+      102
+    ],
+    "target": [
+      -2,
+      17,
+      94.4
+    ],
+    "fov": 78,
+    "expo": 0.08,
+    "aspect": 2.4
+  },
+  "07-arcs": {
+    "eye": [
+      67,
+      -103,
+      104
+    ],
+    "target": [
+      11,
+      2,
+      99
+    ],
+    "fov": 26,
+    "expo": 0.08,
+    "aspect": 2.05
+  },
+  "08-sud": {
+    "eye": [
+      30,
+      -197,
+      108
+    ],
+    "target": [
+      -1,
+      2,
+      81
+    ],
+    "fov": 37,
+    "expo": 0.08,
+    "aspect": 2.05
+  },
+  "09-chevet": {
+    "eye": [
+      55,
+      15,
+      125
+    ],
+    "target": [
+      18,
+      5,
+      97
+    ],
+    "fov": 40,
+    "expo": 0.08,
+    "aspect": 2.05
+  },
+  "10-est": {
+    "eye": [
+      98,
+      61,
+      97
+    ],
+    "target": [
+      25,
+      24,
+      78
+    ],
+    "fov": 51,
+    "expo": 0.08,
+    "aspect": 2.05
+  },
+  "11-portail": {
+    "eye": [
+      27,
+      -87,
+      107
+    ],
+    "target": [
+      -12,
+      -14,
+      83
+    ],
+    "fov": 45,
+    "expo": 0.08,
+    "aspect": 2.05
+  },
+  "12-nord": {
+    "eye": [
+      22,
+      125,
+      128
+    ],
+    "target": [
+      0,
+      14,
+      95
+    ],
+    "fov": 43,
+    "expo": 0.08,
+    "aspect": 2.05
+  },
+  "13-fleche": {
+    "eye": [
+      10,
+      30,
+      176
+    ],
+    "target": [
+      0,
+      -3,
+      132
+    ],
+    "fov": 74,
+    "expo": 0.08,
+    "aspect": 2.05
+  },
+  "14-verticale": {
+    "eye": [
+      -20,
+      28,
+      371
+    ],
+    "target": [
+      0,
+      4,
+      79
+    ],
+    "fov": 72,
+    "expo": 0.08,
+    "aspect": 2.05
+  },
+  "15-ref": {
+    "eye": [
+      16,
+      98,
+      87
+    ],
+    "target": [
+      16,
+      40,
+      81
+    ],
+    "fov": 44,
+    "expo": 0.08,
+    "aspect": 2.05
+  },
+  "16-cloitre": {
+    "eye": [
+      -48,
+      68,
+      88
+    ],
+    "target": [
+      -16,
+      34,
+      78
+    ],
+    "fov": 49,
+    "expo": 0.08,
+    "aspect": 2.05
+  },
+  "17-tour": {
+    "eye": [
+      26,
+      30,
+      113
+    ],
+    "target": [
+      0,
+      1,
+      109
+    ],
+    "fov": 39,
+    "expo": 0.08,
+    "aspect": 2.05
+  },
+  "18-sud": {
+    "eye": [
+      18,
+      19,
+      91
+    ],
+    "target": [
+      23,
+      31,
+      81
+    ],
+    "fov": 62,
+    "expo": 0.08,
+    "aspect": 2.05
+  },
+  "19-est": {
+    "eye": [
+      94,
+      32,
+      90
+    ],
+    "target": [
+      36,
+      32,
+      77
+    ],
+    "fov": 35,
+    "expo": 0.08,
+    "aspect": 2.05
+  },
+  "20-baies": {
+    "eye": [
+      -65,
+      24,
+      88
+    ],
+    "target": [
+      -29,
+      30,
+      79
+    ],
+    "fov": 29,
+    "expo": 0.08,
+    "aspect": 2.05
+  },
+  "21-angle": {
+    "eye": [
+      -48,
+      51,
+      94
+    ],
+    "target": [
+      -28,
+      35,
+      81
+    ],
+    "fov": 34,
+    "expo": 0.08,
+    "aspect": 2.05
+  },
+  "22-pignon": {
+    "eye": [
+      -1.64,
+      28.86,
+      99
+    ],
+    "target": [
+      -4.83,
+      19.39,
+      95
+    ],
+    "fov": 45,
+    "expo": 0.08,
+    "aspect": 2.05
+  },
+  "23-nordest": {
+    "eye": [
+      53,
+      80,
+      93
+    ],
+    "target": [
+      20,
+      36,
+      79
+    ],
+    "fov": 50,
+    "expo": 0.08,
+    "aspect": 2.05
+  },
+  "24-lancettes": {
+    "eye": [
+      10,
+      69,
+      83
+    ],
+    "target": [
+      17,
+      40,
+      82
+    ],
+    "fov": 35,
+    "expo": 0.08,
+    "aspect": 2.05
+  },
+  "25-toiture": {
+    "eye": [
+      -22,
+      38,
+      103
+    ],
+    "target": [
+      -11,
+      29,
+      78
+    ],
+    "fov": 69,
+    "expo": 0.08,
+    "aspect": 1.6
+  },
+  "26-fleche": {
+    "eye": [
+      -24,
+      32,
+      143
+    ],
+    "target": [
+      0,
+      0,
+      137
+    ],
+    "fov": 59,
+    "expo": 0.08,
+    "aspect": 0.78
+  },
+  "27-mur": {
+    "eye": [
+      -14,
+      80,
+      84
+    ],
+    "target": [
+      -15,
+      38,
+      79
+    ],
+    "fov": 46,
+    "expo": 0.08,
+    "aspect": 2.05
+  },
+  "28-pentes": {
+    "eye": [
+      14,
+      42,
+      103
+    ],
+    "target": [
+      16,
+      5,
+      99
+    ],
+    "fov": 52,
+    "expo": 0.08,
+    "aspect": 2.05
+  },
+  "BaiesOuest": {
+    "eye": [
+      -24.168434143066406,
+      26.620235443115234,
+      79.9800033569336
+    ],
+    "target": [
+      -34.10365295410156,
+      25.533742904663086,
+      79.64684295654297
+    ],
+    "lens": 13.0,
+    "fov": 108.32469653813787,
+    "expo": 0.48,
+    "sensor": 36.0,
+    "fit": "HORIZONTAL",
+    "shift_y": 0.0,
+    "type": "PERSP",
+    "aspect": 1.5
+  },
+  "RondPoint": {
+    "eye": [
+      12.356907844543457,
+      1.6454845666885376,
+      82.27999877929688
+    ],
+    "target": [
+      17.76736831665039,
+      9.027328491210938,
+      86.3093032836914
+    ],
+    "lens": 27.0,
+    "fov": 67.38013718106679,
+    "expo": 0.22,
+    "sensor": 36.0,
+    "fit": "HORIZONTAL",
+    "shift_y": 0.0,
+    "type": "PERSP",
+    "aspect": 1.5
+  },
+  "CloitreNord": {
+    "eye": [
+      -24.34915542602539,
+      34.16117858886719,
+      79.87000274658203
+    ],
+    "target": [
+      -30.196014404296875,
+      42.267784118652344,
+      80.18179321289062
+    ],
+    "lens": 35.0,
+    "fov": 54.43222611864906,
+    "expo": 0.54,
+    "sensor": 36.0,
+    "fit": "HORIZONTAL",
+    "shift_y": 0.0,
+    "type": "PERSP",
+    "aspect": 1.5
+  },
+  "Preau": {
+    "eye": [
+      -13.959168434143066,
+      26.562089920043945,
+      79.9800033569336
+    ],
+    "target": [
+      -23.892812728881836,
+      25.542741775512695,
+      80.5125732421875
+    ],
+    "lens": 35.0,
+    "fov": 54.43222611864906,
+    "expo": 0.22,
+    "sensor": 36.0,
+    "fit": "HORIZONTAL",
+    "shift_y": 0.0,
+    "type": "PERSP",
+    "aspect": 1.5
+  },
+  "Triforium": {
+    "eye": [
+      10.765885353088379,
+      -0.13177378475666046,
+      82.30000305175781
+    ],
+    "target": [
+      11.89166259765625,
+      6.2815446853637695,
+      89.88960266113281
+    ],
+    "lens": 45.0,
+    "fov": 43.60282117071586,
+    "expo": 0.22,
+    "sensor": 36.0,
+    "fit": "HORIZONTAL",
+    "shift_y": 0.0,
+    "type": "PERSP",
+    "aspect": 1.5
+  },
+  "P008": {
+    "eye": [
+      -16.2,
+      11.75,
+      82
+    ],
+    "target": [
+      0.35,
+      0.65,
+      105.7
+    ],
+    "fov": 43.5,
+    "expo": 0.12,
+    "sujet": "Clocher depuis la cour côté nord",
+    "repere": "La tour se détache derrière les garde-corps ajourés et le mur d’angle du transept, avec un vitrage cintré en bas à gauche.",
+    "aspect": 0.6644444444444444
+  },
+  "P009": {
+    "eye": [
+      -20.8,
+      -27.5,
+      81.7
+    ],
+    "target": [
+      -2.1,
+      1.4,
+      107.6
+    ],
+    "fov": 52.47072,
+    "expo": 0.12,
+    "sujet": "Flèche et tourelle depuis le sud-ouest",
+    "repere": "Les contreforts de la nef et la balustrade à gauche convergent vers la tour, derrière la tourelle ronde à toit conique.",
+    "shift_x": 0.021325,
+    "shift_y": -0.061938,
+    "aspect": 0.75
+  },
+  "P016": {
+    "eye": [
+      -18.1449,
+      -27.6027,
+      81.66
+    ],
+    "target": [
+      -18.9342,
+      -14.3488,
+      87.7
+    ],
+    "fov": 69.77482,
+    "expo": 0.12,
+    "sujet": "Portail sud de la nef",
+    "repere": "Le gâble pointu est à gauche des baies et contreforts du bas-côté, sous deux registres de garde-corps.",
+    "shift_x": 0.070017,
+    "shift_y": -0.017085,
+    "aspect": 1.5025041736227045
+  },
+  "P033": {
+    "eye": [
+      -26.17752217459068,
+      29.349404462905408,
+      79.96
+    ],
+    "target": [
+      -24.1489392623424,
+      29.467096298366876,
+      81.08
+    ],
+    "fov": 31.5,
+    "expo": 0.53,
+    "sujet": "Cloître, dragon sculpté",
+    "repere": "Une créature ailée est inscrite entre deux arcs sous une frise, sans indice pour fixer la travée.",
+    "roll": -5,
+    "aspect": 1.5
+  },
+  "P034": {
+    "eye": [
+      -1.2068974853383192,
+      32.776298483516555,
+      80.07
+    ],
+    "target": [
+      -3.287943334649193,
+      32.55269800707256,
+      81.035
+    ],
+    "fov": 9.0,
+    "expo": 0.59,
+    "sujet": "Cloître, relief figuré",
+    "repere": "Le personnage entre les rinceaux est vu vers l’ouest selon les métadonnées, la travée exacte reste incertaine.",
+    "aspect": 0.5622222222222222
+  },
+  "P044": {
+    "eye": [
+      21.943470963220292,
+      34.11442674504618,
+      80.35107879290328
+    ],
+    "target": [
+      31.897150542911053,
+      35.07581263263099,
+      82.50571327823604
+    ],
+    "fov": 48.064199452278544,
+    "roll": -0.4261531962701128,
+    "expo": 0.32,
+    "sujet": "Réfectoire vers la croix",
+    "repere": "Deux fenêtres hautes encadrent la croix au fond de la salle, dans l’axe de la table à bancs.",
+    "aspect": 0.6644444444444444
+  },
+  "P045": {
+    "eye": [
+      10.81864311602581,
+      29.972843275897258,
+      80.32405831158319
+    ],
+    "target": [
+      20.605784955852112,
+      32.025123619106125,
+      81.11736591626422
+    ],
+    "fov": 75.91163894940846,
+    "roll": 0.27837238169760914,
+    "expo": 0.49,
+    "sujet": "Réfectoire depuis le côté sud",
+    "repere": "Les colonnettes à droite et les entraits de la charpente convergent vers les deux lancettes et la croix.",
+    "aspect": 1.3333333333333333
+  },
+  "P130": {
+    "eye": [
+      -50.7,
+      24.9,
+      59.75
+    ],
+    "target": [
+      -42.4096,
+      19.3081,
+      66.1453
+    ],
+    "fov": 43,
+    "sujet": "Jardins, angle de l’abbaye",
+    "repere": "Une haute maçonnerie en ressauts cache la tour, dont seule dépasse la flèche, près de deux arcs jumelés.",
+    "expo": 0.13,
+    "aspect": 0.6644444444444444
+  },
+  "P133": {
+    "eye": [
+      -59.4,
+      23.1,
+      59.75
+    ],
+    "target": [
+      -50.1612,
+      19.2732,
+      65.2931
+    ],
+    "fov": 51,
+    "sujet": "Corps de bâtiment roman côté jardins",
+    "repere": "Le haut de la tour apparaît derrière la maçonnerie romane et les haies du jardin.",
+    "expo": 0.13,
+    "aspect": 0.75
+  },
+  "P135": {
+    "eye": [
+      -44.3,
+      10.9,
+      82
+    ],
+    "target": [
+      -45.9,
+      22.7,
+      58
+    ],
+    "fov": 51,
+    "sujet": "Jardins de l’abbaye vus d’en haut",
+    "repere": "Une haie découpée borde le chemin longeant la pelouse, avec une volée de marches à droite.",
+    "expo": 0.13,
+    "aspect": 1.3333333333333333
+  },
+  "P014": {
+    "eye": [
+      56.9,
+      44.7,
+      43.5
+    ],
+    "target": [
+      46.36,
+      22.5,
+      67.7
+    ],
+    "fov": 48,
+    "expo": 0.12,
+    "sujet": "Châtelet et tour de la Merveille",
+    "repere": "Derrière le passage en escalier, les deux tourelles du Châtelet à gauche font face à la haute tourelle polygonale à droite.",
+    "aspect": 0.7511111111111111
+  },
+  "P052": {
+    "eye": [
+      17.172501547948073,
+      37.25027606199359,
+      70.98412788759954
+    ],
+    "target": [
+      8.508763861858013,
+      32.25631477794033,
+      73.18065615479347
+    ],
+    "fov": 74.37081526062572,
+    "roll": -1.1423218806057793,
+    "expo": 0.53,
+    "sujet": "Salle des Hôtes et ses deux foyers",
+    "repere": "Les hottes des cheminées occupent le mur du fond, à droite des passages à degrés.",
+    "aspect": 1.5
+  },
+  "P053": {
+    "eye": [
+      30.614362814361527,
+      39.17637534383697,
+      70.59963141231366
+    ],
+    "target": [
+      22.284614865385215,
+      33.64326599135487,
+      73.08359042011013
+    ],
+    "fov": 70.68031890077354,
+    "roll": 1.0674481680610304,
+    "expo": 0.72,
+    "sujet": "Salle des Hôtes vers l’ouest",
+    "repere": "Une verrière verte et des bancs longent le mur sud tandis que les colonnes rejoignent les foyers au fond.",
+    "aspect": 1.5
+  },
+  "P072": {
+    "eye": [
+      29.063289576254828,
+      -7.577104024626562,
+      66.91
+    ],
+    "target": [
+      31.622105872699805,
+      -1.6427583015457419,
+      71.2
+    ],
+    "fov": 58,
+    "expo": 0.65,
+    "sujet": "Grand Degré vers Belle-Chaise",
+    "repere": "Passage sombre au fond, haute baie à droite et arcs en saillie sur le mur gauche.",
+    "aspect": 0.7433333333333333
+  },
+  "P079": {
+    "eye": [
+      113.96,
+      45.22,
+      23.18
+    ],
+    "target": [
+      141.32,
+      45.06,
+      21.8
+    ],
+    "fov": 25,
+    "expo": 0.15,
+    "sujet": "Tour Boucle · détail du toit",
+    "repere": "Petite lucarne, haute cheminée et parapet moussu se détachent sur la grève.",
+    "aspect": 0.75
+  },
+  "P080": {
+    "eye": [
+      76,
+      -192,
+      8.3
+    ],
+    "target": [
+      113.1,
+      -92,
+      14.13
+    ],
+    "fov": 17.8,
+    "expo": 0.15,
+    "sujet": "Tour de la Reine depuis la grève",
+    "repere": "Tour à consoles en dessous des pignons à pans de bois, devant les anciennes places de stationnement.",
+    "aspect": 1.3333333333333333
+  },
+  "P081": {
+    "eye": [
+      99.16,
+      -100.99,
+      16.5
+    ],
+    "target": [
+      110.57,
+      -100.33,
+      16.13
+    ],
+    "fov": 35,
+    "expo": 0.15,
+    "sujet": "Tour de la Reine depuis le rempart",
+    "repere": "Le parapet diagonal rejoint la tour à couronnement saillant, la baie s’ouvre sur la droite.",
+    "aspect": 0.6666666666666666
+  },
+  "P132": {
+    "eye": [
+      60.4,
+      -35.6,
+      39.45
+    ],
+    "target": [
+      63.4071,
+      -26.0628,
+      40.2897
+    ],
+    "fov": 74,
+    "sujet": "Jardin entre les maisons",
+    "repere": "Un sentier longe un mur à gauche et mène à un escalier entre un grand pignon et un jardin fleuri.",
+    "expo": 0.13,
+    "aspect": 1.5
+  },
+  "P134": {
+    "eye": [
+      49.3,
+      -31.2,
+      49.2
+    ],
+    "target": [
+      59.2255,
+      -29.9813,
+      43.8829
+    ],
+    "fov": 67,
+    "sujet": "Maisons et jardin sur le versant est",
+    "repere": "Le sentier en escalier domine un jardin fleuri et des maisons à lucarnes avec la baie en arrière-plan.",
+    "expo": 0.13,
+    "aspect": 1.3333333333333333
+  },
+  "P141": {
+    "eye": [
+      103.514,
+      11.578,
+      24.821392487535395
+    ],
+    "target": [
+      101.525,
+      10.814,
+      25.494184841017624
+    ],
+    "fov": 69.6928,
+    "sujet": "Saint-Pierre, contre-plongée sur la statue",
+    "repere": "L’arc du portail derrière Jeanne d’Arc et la flèche de l’abbaye apparaissent ensemble.",
+    "expo": 0.15,
+    "roll": -0.7913,
+    "aspect": 0.8
+  },
+  "P144": {
+    "eye": [
+      103.428,
+      16.13,
+      24.61662335924924
+    ],
+    "target": [
+      102.206,
+      10.133,
+      25.323230166756556
+    ],
+    "fov": 57.3258,
+    "sujet": "Escalier et pignon de Saint-Pierre",
+    "repere": "Le pignon à petite croix surmonte le portail au sommet de l’escalier, entre la niche et le muret de droite.",
+    "expo": 0.15,
+    "roll": -1.6852,
+    "aspect": 0.75
+  },
+  "29-escalier": {
+    "eye": [
+      -10.58,
+      -25.36,
+      79.8
+    ],
+    "target": [
+      -23.43,
+      -20.76,
+      85.17
+    ],
+    "fov": 80,
+    "aspect": 2.39,
+    "expo": 0.08
+  },
+  "30-croisee": {
+    "eye": [
+      -6.965,
+      27.65,
+      110.76
+    ],
+    "target": [
+      0.29,
+      0.46,
+      109.86
+    ],
+    "fov": 35,
+    "aspect": 1.97,
+    "expo": 0.08
+  },
+  "31-raccord": {
+    "eye": [
+      -15.42,
+      23.364,
+      85.4
+    ],
+    "target": [
+      -8.33,
+      18.756,
+      86.0
+    ],
+    "fov": 69.39,
+    "aspect": 2.17,
+    "expo": 0.08
+  },
+  "P053b": {
+    "eye": [
+      35.193963625058245,
+      39.4307948125965,
+      70.76442458478971
+    ],
+    "target": [
+      27.025914810420737,
+      34.17797400473239,
+      73.14997528057646
+    ],
+    "fov": 69.60503461554916,
+    "roll": 1.465838483900647,
+    "expo": 0.72,
+    "sujet": "Salle des Hôtes vers l’ouest",
+    "repere": "Une verrière verte et des bancs longent le mur sud tandis que les colonnes rejoignent les foyers au fond.",
+    "aspect": 1.5
+  },
+  "P015": {
+    "eye": [
+      67.25,
+      54.75,
+      47.1
+    ],
+    "target": [
+      37,
+      35.35,
+      75.5
+    ],
+    "fov": 68,
+    "expo": 0.12,
+    "sujet": "Pignon oriental de la Merveille",
+    "repere": "La tourelle polygonale borde le mur éclairé du pignon, à droite des pinacles et de la tour du Châtelet.",
+    "aspect": 1.5025041736227045
+  },
+  "P001": {
+    "eye": [
+      64,
+      51,
+      42
+    ],
+    "target": [
+      45,
+      31,
+      68.5
+    ],
+    "fov": 76,
+    "expo": 0.12,
+    "sujet": "Merveille depuis les degrés extérieurs",
+    "repere": "Tourelles rondes du Châtelet à gauche, tourelle élancée devant le pignon de la Merveille à droite, murs de soutènement en premier plan.",
+    "aspect": 1.3333333333333333
+  },
+  "32-tourelle": {
+    "eye": [
+      68,
+      33,
+      91
+    ],
+    "target": [
+      40.9,
+      29,
+      86.3
+    ],
+    "fov": 58,
+    "aspect": 1.3,
+    "expo": 0.15
+  }
+}

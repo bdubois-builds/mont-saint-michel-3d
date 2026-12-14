@@ -1,0 +1,442 @@
+{
+  "fichier": "Traverse-150-lancette.blend",
+  "sha256_entree": "5ae5c18b6f011a6fa1224e008fac1c1b5e339b8eb00a84b12d55ff246b920d45",
+  "plan_original": {
+    "scene": "La Traversée",
+    "camera": "Traversée • plan-séquence",
+    "debut": 1,
+    "fin": 1721,
+    "image": 398,
+    "repères": [
+      [
+        "La baie",
+        1,
+        null
+      ],
+      [
+        "Parvis",
+        111,
+        null
+      ],
+      [
+        "Le seuil",
+        410,
+        null
+      ],
+      [
+        "Nef",
+        605,
+        null
+      ],
+      [
+        "Croisée",
+        840,
+        null
+      ],
+      [
+        "Retour",
+        1000,
+        null
+      ],
+      [
+        "Vers le large",
+        1410,
+        null
+      ]
+    ],
+    "actions": 20,
+    "cles": 17,
+    "rendu": [
+      2560,
+      1440,
+      100
+    ],
+    "moteur": "CYCLES",
+    "transparence": false,
+    "lancette": 1.0
+  },
+  "refectoire": {
+    "masque": {
+      "sud": 4321,
+      "est": 250,
+      "polygones_source_masques": 4571
+    },
+    "nord": {
+      "deposes": 4861,
+      "baies": 31,
+      "faces": 6534
+    },
+    "est": {
+      "baies": 2,
+      "faces": 517
+    },
+    "couverture": {
+      "versants": 2,
+      "faces_ardoises": 4,
+      "normales_retournees": 2,
+      "faitage_m": 37.31
+    },
+    "vitrages": 64
+  },
+  "revers": {
+    "trumeaux": 27,
+    "faces neuves": 2784,
+    "mortier habillé": 82,
+    "tableaux repris": 5000,
+    "faces de la souche": 658,
+    "faces sous la rive": 1347
+  },
+  "cloitre_ext": {
+    "faces des souches": 10448,
+    "faces du retour ouest": 6684,
+    "faces des anciens fonds vitrés": 6763,
+    "Couverture du petit pignon": 137,
+    "Six arcades du retour": 474,
+    "Jours du nord et paire de lancettes": 1706,
+    "Couronnement des deux souches": 160
+  },
+  "transept": {
+    "objet": "Transept nord • remplage, boudins et descentes",
+    "pierres": 471,
+    "faces": 8971,
+    "sommets": 11772,
+    "remplage": 860,
+    "joints": 239,
+    "pignon": 145,
+    "descentes": 2,
+    "oculi": 3,
+    "lancettes": 4
+  },
+  "chevet_ext": {
+    "objet": "Chevet • cadres des verrières et des chapelles",
+    "baies": 47,
+    "faces_parement": 2973,
+    "pierres": 1631,
+    "faces": 28649,
+    "sommets": 38294,
+    "detail": {
+      "Élévation 00 • grande arcade, triforium et verrière": [
+        2,
+        118
+      ],
+      "Élévation 01 • grande arcade, triforium et verrière": [
+        2,
+        118
+      ],
+      "Élévation 02 • grande arcade, triforium et verrière": [
+        2,
+        118
+      ],
+      "Élévation 03 • grande arcade, triforium et verrière": [
+        2,
+        118
+      ],
+      "Élévation 04 • grande arcade, triforium et verrière": [
+        2,
+        118
+      ],
+      "Élévation 05 • grande arcade, triforium et verrière": [
+        2,
+        118
+      ],
+      "Élévation 06 • grande arcade, triforium et verrière": [
+        2,
+        118
+      ],
+      "Élévation 07 • grande arcade, triforium et verrière": [
+        2,
+        118
+      ],
+      "Élévation 08 • grande arcade, triforium et verrière": [
+        2,
+        118
+      ],
+      "Élévation 09 • grande arcade, triforium et verrière": [
+        2,
+        118
+      ],
+      "Élévation 10 • grande arcade, triforium et verrière": [
+        2,
+        118
+      ],
+      "Travée 01 • chapelles du déambulatoire": [
+        1,
+        67
+      ],
+      "Travée 02 • chapelles du déambulatoire": [
+        1,
+        67
+      ],
+      "Travée 03 • chapelles du déambulatoire": [
+        1,
+        67
+      ],
+      "Travée 04 • chapelles du déambulatoire": [
+        5,
+        335
+      ],
+      "Travée 05 • chapelle axiale": [
+        5,
+        335
+      ],
+      "Travée 06 • chapelles du déambulatoire": [
+        5,
+        335
+      ],
+      "Travée 07 • chapelles du déambulatoire": [
+        5,
+        335
+      ],
+      "Travée 08 • chapelles du déambulatoire": [
+        1,
+        67
+      ],
+      "Travée 09 • chapelles du déambulatoire": [
+        1,
+        67
+      ]
+    }
+  },
+  "grisaille": {
+    "Verre en losange • reflets ambrés et bleutés": {
+      "mix_filtre": 0.052,
+      "interieur": "conservé",
+      "losanges": "maillage"
+    },
+    "Verre soufflé • grisaille et filets de plomb": {
+      "mix_filtre": 0.091,
+      "interieur": "conservé",
+      "losanges": "cames procédurales"
+    },
+    "Verre soufflé • grisaille romane • nord": {
+      "mix_filtre": 0.091,
+      "interieur": "conservé",
+      "losanges": "cames procédurales"
+    },
+    "Verre soufflé • grisaille romane • ouest": {
+      "mix_filtre": 0.091,
+      "interieur": "conservé",
+      "losanges": "cames procédurales"
+    },
+    "Verre soufflé • grisaille romane • sud": {
+      "mix_filtre": 0.091,
+      "interieur": "conservé",
+      "losanges": "cames procédurales"
+    },
+    "escalier": {
+      "verre": "Descente • verre sur cour",
+      "faces": 74
+    }
+  },
+  "beffroi": {
+    "retraits": {
+      "Tour de la croisée • Sud": 216,
+      "Tour de la croisée • Nord": 216,
+      "Tour de la croisée • Ouest": 216,
+      "Tour de la croisée • Est": 216,
+      "Flèche et clocher": 28772
+    },
+    "surfaces": 2544,
+    "tests_traversee": [
+      72,
+      72
+    ],
+    "pierres": [
+      "Tour de la croisée • Sud",
+      "Tour de la croisée • Nord",
+      "Tour de la croisée • Ouest",
+      "Tour de la croisée • Est",
+      "Clair-étage • 01",
+      "Clair-étage • 02",
+      "Clair-étage • 03",
+      "Clair-étage • 04",
+      "Clair-étage • 05",
+      "Clair-étage • 06",
+      "Clair-étage • 07",
+      "Clair-étage • 08",
+      "Clair-étage • 09",
+      "Clair-étage • 10",
+      "Clair-étage • 11",
+      "Arcs-boutants • 01",
+      "Arcs-boutants • 02",
+      "Arcs-boutants • 04",
+      "Arcs-boutants • 05",
+      "Arcs-boutants • 06",
+      "Arcs-boutants • 07",
+      "Arcs-boutants • 08",
+      "Arcs-boutants • 09",
+      "Arcs-boutants • 10",
+      "Chevet • terrasse, balustrade et appuis des arcs-boutants",
+      "Chevet • pinacles et corbeaux des chapelles",
+      "Chevet • cadres des verrières et des chapelles"
+    ]
+  },
+  "tourelle": {
+    "masque": 4504,
+    "faces": 6468,
+    "centre_haut": [
+      40.91,
+      28.81
+    ],
+    "centre_bas": [
+      40.81,
+      28.65
+    ],
+    "arcades": 16
+  },
+  "portail": {
+    "retraits": {
+      "Abbatiale": {
+        "nord": 36,
+        "sud": 862,
+        "rive": 112
+      },
+      "Tribunes et bâtiments monastiques": {
+        "nord": 20,
+        "sud": 210,
+        "rive": 0
+      },
+      "Portail sud de l’abbatiale • trumeau et archivoltes": {
+        "sud": 132
+      }
+    },
+    "collatéral": {
+      "objet": "Reprise • parement et glacis du collatéral sud",
+      "faces": 3356,
+      "sommets": 4536
+    },
+    "pignon": {
+      "objet": "Reprise • pignon cintré des anciennes infirmeries",
+      "faces": 963,
+      "sommets": 1294
+    }
+  },
+  "consoles": {
+    "objet": "Reprise • arcs et consoles face à Belle-Chaise",
+    "faces": 6788,
+    "sommets": 9264,
+    "arcades": 4,
+    "consoles": 4,
+    "niches_grillées": 2,
+    "oriel": 1
+  },
+  "sculptures": {
+    "033": {
+      "objet": "Écoinçon • Églantine 8.006",
+      "motif": "Dragon ailé et palmettes",
+      "sommets": 29499,
+      "triangles": 58994,
+      "volumes_fermes": 3,
+      "volume_m3": 0.0028383784859349463,
+      "saillie_m": 0.0689559507369995,
+      "ancrages_m": [
+        0.008674438744783408,
+        0.007961831688880927,
+        0.007959462404251105
+      ],
+      "marge_profil_arc_m": 0.029681041836738586,
+      "marge_frise_m": 0.011920375823974538
+    },
+    "034": {
+      "objet": "Écoinçon • Églantine 8.003",
+      "motif": "Vendangeur et sarments",
+      "sommets": 41073,
+      "triangles": 82194,
+      "volumes_fermes": 1,
+      "volume_m3": 0.002560880711666318,
+      "saillie_m": 0.07241734147071838,
+      "ancrages_m": [
+        0.019331518262624747
+      ],
+      "marge_profil_arc_m": 0.030394628643989563,
+      "marge_frise_m": 0.0054663848876952414
+    }
+  },
+  "hotes": {
+    "sommets du verre et des plombs": 828,
+    "sources déjà présentes déplacées": 2,
+    "retrait final en mètres": 0.14,
+    "pierres du parement commun": 212
+  },
+  "socle": {
+    "Merveille": 7866,
+    "Tribunes et bâtiments monastiques": 1752,
+    "faces_pierre": 1452,
+    "faces_buis": 4416
+  },
+  "jardins": {
+    "faces_marches_et_allees": 2749,
+    "faces_massifs": 45588
+  },
+  "remparts": {
+    "reine": {
+      "troncons": 31,
+      "arc_m": 28.82,
+      "jours": 10,
+      "faces_deposees": 346,
+      "faces_ajoutees": 328
+    },
+    "boucle": {
+      "faces_deposees": 63,
+      "faces_ajoutees": 202,
+      "jours": 2,
+      "porte": 1,
+      "hauteur_faitage_m": 21.998,
+      "souche_m": 26.811
+    }
+  },
+  "saint_pierre": {
+    "objet": "Saint-Pierre • Parvis et fenêtres jumelles",
+    "baies": 2,
+    "marches": 6,
+    "sommets_faîtage": 110,
+    "largeur_m": 3.336,
+    "assise": 16,
+    "faces": 1020,
+    "muret_masqué": 16
+  },
+  "lumiere": {
+    "objet": "Rond-point • meneaux et remplages extérieurs",
+    "baies_jumelees": 7,
+    "faces": 11228,
+    "sommets": 12180,
+    "direction": [
+      0.6017473936080933,
+      -0.009023822844028473,
+      0.7986354827880859
+    ],
+    "attenuation": [
+      12.3,
+      8.15,
+      4.49
+    ]
+  },
+  "finition": {
+    "Merveille": {
+      "créneaux": 22472,
+      "sous la tourelle": 3260,
+      "angle nord-ouest": 849,
+      "retour ouest": 268
+    },
+    "Les trois baies • banquettes, embrasures et pierres de taille": {
+      "fond du retour": 1
+    },
+    "Abbatiale": {
+      "pente": 164,
+      "flanc": 405
+    },
+    "Tribunes et bâtiments monastiques": {
+      "pente": 226,
+      "flanc": 246
+    }
+  },
+  "rose_sud": {
+    "objet": "Reprise • oculus et fenêtres du transept sud",
+    "faces": 1980,
+    "sommets": 2704,
+    "pignon": 18,
+    "relevé": 1781
+  },
+  "prises": 61,
+  "sha256_sortie": "49010ba88d367c6031569d93e662a465be1a1ce5166b236e963de0a635f70844"
+}
