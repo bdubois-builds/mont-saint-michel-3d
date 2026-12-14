@@ -2,6 +2,16 @@
 
 ![La Merveille depuis la baie, la nuit](../Atelier/PierreLumiere/nuit/La-Veille.jpg)
 
+**55 vidéos originales · 24 images par seconde · 2,645 Go après restauration**
+
+## V10 · La naissance du jour
+
+[Voir l’ouverture de 18 secondes](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/3a5a320fcd3202bf25098d932fb97dd97b0017dc/Films/Archives/Proxies/Sequences/V10/La-Naissance-du-jour.mp4) · [Catalogue des 55 vidéos](Catalogue.md) · [Index des originaux](index.json)
+
+Le master 4 096 × 1 714 et la copie de montage 1 912 × 800 sont archivés avec le mix français de travail. Le script local restaurer.py utilise l’index à jour de cette branche. La cinémathèque en ligne et recuperer.py ci-dessous restent associés aux 53 vidéos de la V9.
+
+## Archive V9 · La Veille
+
 **53 vidéos originales · 24 images par seconde · 2,57 Go après restauration**  
 [Cinémathèque à télécharger](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/film/archives-montage/Films/Archives/Cinematheque.html) · [Catalogue Excel](Catalogue.csv) · [Aperçus vidéo](Proxies) · [Scène de La Veille](../Atelier/PierreLumiere/nuit)
 
