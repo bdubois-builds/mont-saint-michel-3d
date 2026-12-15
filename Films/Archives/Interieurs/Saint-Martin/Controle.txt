@@ -1,0 +1,40 @@
+Read blend: "/workspace/Saint-Martin/Crypte-Saint-Martin.blend"
+Blender 4.5.17 LTS • 56 objets • 18 matériaux
+Bibliothèques externes 0
+Lampes exclues des réflexions et transmissions 17
+Panneaux de verre sans émission 4
+Origine du repère en mètres (3.5426, -11.4955, 71.05)
+Polygones avant modificateurs 234236 • maillages contrôlés 24
+Dégagement minimal des douze vues fixes 0.571 m
+Sonde (-3.68, -0.32, 2.808) direction (0, 0, 1) • SM • Petit appareil • enduit du berceau • (-3.68, -0.32, 7.857)
+Sonde (-1.48, -0.32, 2.808) direction (0, 0, 1) • SM • Petit appareil • enduit du berceau • (-1.48, -0.32, 7.858)
+Sonde (0.05, -0.32, 2.808) direction (0, 0, 1) • SM • Claveaux • dos et piédroits • (0.05, -0.32, 7.614)
+Sonde (1.34, -0.32, 2.808) direction (0, 0, 1) • SM • Petit appareil • enduit du berceau • (1.34, -0.32, 7.861)
+Sonde (3.04, -0.32, 2.808) direction (0, 0, 1) • SM • Petit appareil • enduit du berceau • (3.04, -0.32, 7.861)
+Sonde (4.36, -0.32, 2.808) direction (0, 0, 1) • SM • Petit appareil • enduit du berceau • (4.36, -0.32, 6.26)
+Sonde (5.42, -0.32, 2.808) direction (0, 0, 1) • SM • Petit appareil • enduit du berceau • (5.42, -0.32, 6.13)
+Sonde (6.73, -0.32, 2.808) direction (0, 0, 1) • SM • Petit appareil • enduit du berceau • (6.73, -0.32, 5.333)
+Sonde (-1.826, -2.0, 1.635) direction (0, 0, -1) • SM • Dallage • pavés anciens • (-1.826, -2.0, 0.001)
+Sonde (-1.826, 0.0, 1.635) direction (0, 0, -1) • SM • Lit de sable • (-1.826, 0.0, -0.014)
+Sonde (-1.826, 2.4, 1.635) direction (0, 0, -1) • SM • Dallage • pavés anciens • (-1.826, 2.4, 0.003)
+Sonde (3.635, -0.716, 1.42) direction (1, 0, 0) • SM • Granit • nez des assises • (7.032, -0.716, 1.42)
+Sonde (3.635, -0.716, 2.03) direction (1, 0, 0) • SM • Granit • nez des assises • (7.039, -0.716, 2.03)
+Sonde (3.635, -0.716, 2.819) direction (1, 0, 0) • SM • Plombs • est • (7.707, -0.716, 2.819)
+Sonde (3.635, -0.716, 3.42) direction (1, 0, 0) • SM • Plombs • est • (7.707, -0.716, 3.42)
+Sonde (3.635, -0.716, 4.09) direction (1, 0, 0) • SM • Claveaux • dos et piédroits • (6.936, -0.716, 4.09)
+Sonde (3.635, -0.716, 4.32) direction (1, 0, 0) • SM • Claveaux • dos et piédroits • (7.014, -0.716, 4.32)
+Sonde (3.635, -0.716, 4.56) direction (1, 0, 0) • SM • Petit appareil • enduit du berceau • (7.012, -0.716, 4.56)
+Sonde (3.635, -0.716, 5.05) direction (1, 0, 0) • SM • Petit appareil • enduit du berceau • (6.844, -0.716, 5.05)
+Sonde (3.635, -0.716, 5.45) direction (1, 0, 0) • SM • Petit appareil • enduit du berceau • (6.585, -0.716, 5.45)
+Sonde (3.635, -0.716, 5.8) direction (1, 0, 0) • SM • Petit appareil • enduit du berceau • (6.18, -0.716, 5.8)
+Sonde (3.635, -0.716, 6.0) direction (1, 0, 0) • SM • Petit appareil • enduit du berceau • (5.765, -0.716, 6.0)
+Sonde (2.672, 3.065, 2.24) direction (0, 0, -1) • SM • Retours et impostes • (2.672, 3.065, 0.152)
+Sonde (2.9320000000000004, 3.065, 2.24) direction (0, 0, -1) • SM • Retours et impostes • (2.932, 3.065, 0.304)
+Sonde (3.192, 3.065, 2.24) direction (0, 0, -1) • SM • Retours et impostes • (3.192, 3.065, 0.456)
+Sonde (3.452, 3.065, 2.24) direction (0, 0, -1) • SM • Retours et impostes • (3.452, 3.065, 0.608)
+Sonde (3.712, 3.065, 2.24) direction (0, 0, -1) • SM • Retours et impostes • (3.712, 3.065, 0.76)
+Sondes de cadrage en contact avec le décor 3276 sur 3276 • ouvertures directes sur le monde 0
+Découverte du sanctuaire • images 1 à 144 • marge minimale 0.978 m
+Les plombs du jour oriental • images 145 à 240 • marge minimale 0.711 m
+La naissance des arcs • images 241 à 360 • marge minimale 1.425 m
+Contrôle terminé.
