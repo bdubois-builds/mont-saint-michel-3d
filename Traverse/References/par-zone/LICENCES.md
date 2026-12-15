@@ -45,3 +45,10 @@
 - Elles restent © Ministère de la Culture (France), Médiathèque du patrimoine et de la photographie, diffusion GrandPalaisRmn Photo. Elles sont mises en ligne parce que le ministère a donné son accord pour ce projet open source collaboratif, dans ce dépôt public.
 - Les images tirées de vidéos YouTube, les images Commons extraites de vidéos et les planches `contact_sheet.jpg` qui en contiennent restent hors du dépôt.
 <!-- POP-PUBLIC-END -->
+
+<!-- VIDEO-PUBLIC-BEGIN -->
+## Images tirées des vidéos (15 déc. 2026, après-midi)
+- Les images de zones tirées des 9 vidéos YouTube, les extraits Commons issus de vidéos, les planches contact et les planches de couverture sont ajoutés.
+- Baptiste a indiqué que chaque chaîne YouTube concernée a donné son accord pour utiliser sa vidéo dans ce projet. Les images restent créditées à leur chaîne, avec l'URL de la vidéo et l'horodatage dans `documents/video-refs/frames.csv`.
+- Les fichiers vidéo eux-mêmes ne sont pas dans le dépôt.
+<!-- VIDEO-PUBLIC-END -->

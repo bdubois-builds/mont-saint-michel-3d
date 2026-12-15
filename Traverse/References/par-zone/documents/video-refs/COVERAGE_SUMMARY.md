@@ -1,6 +1,6 @@
 # Mont-Saint-Michel — couverture des références et déblocage par vidéo (9 déc. 2026)
 
-Reference use only. The frames are third-party YouTube material (copyright of their authors); do NOT commit or publish them. They live outside the git repo.
+The frames are third-party YouTube material (copyright of their authors). They are in this repository because Baptiste reported that each channel agreed to the use of its video for this project. Credit each frame to its channel, with the video URL and timestamp in frames.csv.
 
 Files: `frames.csv` (every kept frame: video, URL, timestamp, sharpness), `sheet_<zone>.jpg` (one contact sheet per zone, label = video key + mm:ss), one folder per zone with full-size 1080p frames (369 frames, 13 zones). Original downloads (≤1080p) are in `_dl/`, candidate frames in `work/`.
 
