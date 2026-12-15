@@ -78,3 +78,9 @@ Ajouts : 2 photos Commons, 0 plans/planches (avant : 35 photos Commons, 8 plans/
 
 
 <!-- ENRICH-20261215-END -->
+
+<!-- POP-20261215-BEGIN -->
+## Images POP Mémoire (ministère de la Culture)
+
+3 images POP Mémoire sont listées dans « manifest_partie.csv » (source « pop-memoire » ; 2 en rôle primaire, 0 à confirmer). Les fichiers ne sont pas copiés ici : ils sont dans « ../../../documents/pop-memoire/images/ » (nom = référence de la notice, par exemple « APMH00081269.jpg »). Crédit : © Ministère de la Culture (France), Médiathèque du patrimoine et de la photographie, publiées avec l'accord du ministère.
+<!-- POP-20261215-END -->

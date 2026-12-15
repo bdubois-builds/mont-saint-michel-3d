@@ -65,3 +65,9 @@ Ajouts : 13 photos Commons, 3 plans/planches (avant : 10 photos Commons, 1 plans
 | plan | secondaire | corroyer-1877 | Corroyer 1877, fig. 16 : Plan au niveau de l'Église basse, du Réfectoire et de la Salle des Chevaliers | `plans/corroyer1877_fig16_plan-au-niveau-de-l-eglise-basse-du-refectoire-e.jpg` | Domaine public (publié en 1877, auteur mort en 1904) |
 
 <!-- ENRICH-20261215-END -->
+
+<!-- POP-20261215-BEGIN -->
+## Images POP Mémoire (ministère de la Culture)
+
+18 images POP Mémoire sont listées dans « manifest_partie.csv » (source « pop-memoire » ; 14 en rôle primaire, 12 à confirmer). Les fichiers ne sont pas copiés ici : ils sont dans « ../../../documents/pop-memoire/images/ » (nom = référence de la notice, par exemple « APMH00081256.jpg »). Crédit : © Ministère de la Culture (France), Médiathèque du patrimoine et de la photographie, publiées avec l'accord du ministère.
+<!-- POP-20261215-END -->

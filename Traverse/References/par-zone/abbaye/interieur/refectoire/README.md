@@ -74,3 +74,9 @@ Ajouts : 2 photos Commons, 1 plans/planches (avant : 36 photos Commons, 8 plans/
 | élévation | secondaire | corroyer-1877 | Corroyer 1877, fig. 56 et 57 : colonnes de l'Aumônerie et du Réfectoire (élévations de chapiteaux et bases) | `plans/corroyer1877_p176_fig56-57_colonnes-de-l-aumonerie-et-du-refectoire.jpg` | Domaine public (publié en 1877, auteur mort en 1904) |
 
 <!-- ENRICH-20261215-END -->
+
+<!-- POP-20261215-BEGIN -->
+## Images POP Mémoire (ministère de la Culture)
+
+5 images POP Mémoire sont listées dans « manifest_partie.csv » (source « pop-memoire » ; 4 en rôle primaire, 0 à confirmer). Les fichiers ne sont pas copiés ici : ils sont dans « ../../../documents/pop-memoire/images/ » (nom = référence de la notice, par exemple « AP66P00566.jpg »). Crédit : © Ministère de la Culture (France), Médiathèque du patrimoine et de la photographie, publiées avec l'accord du ministère.
+<!-- POP-20261215-END -->

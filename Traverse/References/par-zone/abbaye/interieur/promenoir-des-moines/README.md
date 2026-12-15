@@ -71,3 +71,9 @@ Ajouts : 10 photos Commons, 3 plans/planches (avant : 10 photos Commons, 7 plans
 | élévation | primaire | corroyer-1877 | Corroyer 1877, fig. 54 et 55 : colonnes de l'Aquilon et du Promenoir (élévations de chapiteaux et bases) | `plans/corroyer1877_p175_fig54-55_colonnes-de-l-aquilon-et-du-promenoir.jpg` | Domaine public (publié en 1877, auteur mort en 1904) |
 
 <!-- ENRICH-20261215-END -->
+
+<!-- POP-20261215-BEGIN -->
+## Images POP Mémoire (ministère de la Culture)
+
+4 images POP Mémoire sont listées dans « manifest_partie.csv » (source « pop-memoire » ; 4 en rôle primaire, 0 à confirmer). Les fichiers ne sont pas copiés ici : ils sont dans « ../../../documents/pop-memoire/images/ » (nom = référence de la notice, par exemple « AP07R06549.jpg »). Crédit : © Ministère de la Culture (France), Médiathèque du patrimoine et de la photographie, publiées avec l'accord du ministère.
+<!-- POP-20261215-END -->

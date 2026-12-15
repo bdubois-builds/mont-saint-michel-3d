@@ -60,3 +60,9 @@ _Sélection automatique par résolution ; à revalider à l'œil sur contact_she
 
 - contact_sheet_cc.jpg : toutes les images du dossier (sans YouTube). Légende : C = photo Commons, Pl = plan / planche, * = rôle secondaire, ? = à confirmer.
 - manifest_partie.csv : une ligne par image (auteur, licence, URL de la page et de l'image, drapeaux). manifest.csv : même contenu, format interne.
+
+<!-- POP-20261215-BEGIN -->
+## Images POP Mémoire (ministère de la Culture)
+
+37 images POP Mémoire sont listées dans « manifest_partie.csv » (source « pop-memoire » ; 34 en rôle primaire, 11 à confirmer). Les fichiers ne sont pas copiés ici : ils sont dans « ../../../documents/pop-memoire/images/ » (nom = référence de la notice, par exemple « APMH00114933.jpg »). Crédit : © Ministère de la Culture (France), Médiathèque du patrimoine et de la photographie, publiées avec l'accord du ministère.
+<!-- POP-20261215-END -->

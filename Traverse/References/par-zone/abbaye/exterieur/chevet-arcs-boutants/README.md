@@ -79,3 +79,9 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 ## Pinacles (recherche détaillée du 14 déc. 2026)
 
 Voir [pinacles/PINACLES.md](pinacles/PINACLES.md) (synthèse, chiffres sourcés), [pinacles/lidar/](pinacles/lidar/) (pointes mesurées au LiDAR HD), [pinacles/textes/EXTRAITS_SOURCES.md](pinacles/textes/EXTRAITS_SOURCES.md) et [pinacles/A_DEMANDER_pinacles.md](pinacles/A_DEMANDER_pinacles.md).
+
+<!-- POP-20261215-BEGIN -->
+## Images POP Mémoire (ministère de la Culture)
+
+73 images POP Mémoire sont listées dans « manifest_partie.csv » (source « pop-memoire » ; 69 en rôle primaire, 3 à confirmer). Les fichiers ne sont pas copiés ici : ils sont dans « ../../../documents/pop-memoire/images/ » (nom = référence de la notice, par exemple « AP07R06572.jpg »). Crédit : © Ministère de la Culture (France), Médiathèque du patrimoine et de la photographie, publiées avec l'accord du ministère.
+<!-- POP-20261215-END -->

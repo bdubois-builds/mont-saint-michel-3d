@@ -121,3 +121,9 @@ Ajouts : 0 photos Commons, 4 plans/planches (avant : 66 photos Commons, 13 plans
 | photo | secondaire | gout-1910 | La nef (XIe siècle) après restauration, vue prise en 1910 (Gout t.2, fig. 459) | `plans/gout1910_v02_p363_fig459_la-nef-apres-restauration-1910.jpg` | Domaine public (publié en 1910, auteur mort en 1923) |
 
 <!-- ENRICH-20261215-END -->
+
+<!-- POP-20261215-BEGIN -->
+## Images POP Mémoire (ministère de la Culture)
+
+11 images POP Mémoire sont listées dans « manifest_partie.csv » (source « pop-memoire » ; 7 en rôle primaire, 0 à confirmer). Les fichiers ne sont pas copiés ici : ils sont dans « ../../../documents/pop-memoire/images/ » (nom = référence de la notice, par exemple « AP07R06481.jpg »). Crédit : © Ministère de la Culture (France), Médiathèque du patrimoine et de la photographie, publiées avec l'accord du ministère.
+<!-- POP-20261215-END -->
