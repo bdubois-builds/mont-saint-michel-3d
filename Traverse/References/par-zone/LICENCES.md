@@ -38,3 +38,10 @@
 - Les images de la base Mémoire (POP / MPP) ne sont pas ajoutées : elles sont © Ministère de la Culture. Seul l'index des notices est dans `documents/pop-memoire/`.
 - Les images tirées de vidéos YouTube, les images Commons extraites de vidéos et les planches `contact_sheet.jpg` qui en contiennent restent hors du dépôt.
 <!-- PUSH-FULL-END -->
+
+<!-- POP-PUBLIC-BEGIN -->
+## Images de la base Mémoire (15 déc. 2026, après-midi)
+- Les 22 images POP téléchargées, la planche `contact_pop.jpg` et les exports de notices sont ajoutés dans `documents/pop-memoire/`.
+- Elles restent © Ministère de la Culture (France), Médiathèque du patrimoine et de la photographie, diffusion GrandPalaisRmn Photo. Elles sont mises en ligne parce que le ministère a donné son accord pour ce projet open source collaboratif, dans ce dépôt public.
+- Les images tirées de vidéos YouTube, les images Commons extraites de vidéos et les planches `contact_sheet.jpg` qui en contiennent restent hors du dépôt.
+<!-- POP-PUBLIC-END -->
