@@ -1,0 +1,344 @@
+{
+  "OTIO_SCHEMA": "Timeline.1",
+  "name": "Entre la pierre et la lumière · Triptyque",
+  "metadata": {
+    "mont_saint_michel": {
+      "width": 1912,
+      "height": 800
+    }
+  },
+  "global_start_time": {
+    "OTIO_SCHEMA": "RationalTime.1",
+    "value": 0.0,
+    "rate": 24.0
+  },
+  "tracks": {
+    "OTIO_SCHEMA": "Stack.1",
+    "name": "Pistes",
+    "metadata": {},
+    "effects": [],
+    "markers": [],
+    "source_range": null,
+    "enabled": true,
+    "children": [
+      {
+        "OTIO_SCHEMA": "Track.1",
+        "name": "V1 · Image",
+        "metadata": {},
+        "effects": [],
+        "markers": [],
+        "source_range": null,
+        "enabled": true,
+        "kind": "Video",
+        "children": [
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "name": "Sous les ogives",
+            "metadata": {
+              "mont_saint_michel": {
+                "media_id": "MSM-43AA70DD2898",
+                "sha256": "43aa70dd28982e3c22026afbc4099a02fdb350955ca7bb4b7d593f41114ed3b4"
+              }
+            },
+            "effects": [],
+            "markers": [],
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 0.0,
+                "rate": 24.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 288.0,
+                "rate": 24.0
+              }
+            },
+            "enabled": true,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "name": "Sous-les-ogives.mp4",
+                "metadata": {},
+                "target_url": "Sequences/V8/Sous-les-ogives.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 24.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 288.0,
+                    "rate": 24.0
+                  }
+                },
+                "available_image_bounds": null
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "name": "Le large",
+            "metadata": {
+              "mont_saint_michel": {
+                "media_id": "MSM-93CA9B477B8E",
+                "sha256": "93ca9b477b8ef1f09a29271f6b85e2a2e66306bcda8e793459e3a4a24a4e1701"
+              }
+            },
+            "effects": [],
+            "markers": [],
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 0.0,
+                "rate": 24.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 288.0,
+                "rate": 24.0
+              }
+            },
+            "enabled": true,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "name": "Le-Large.mp4",
+                "metadata": {},
+                "target_url": "Sequences/V7/Le-Large.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 24.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 288.0,
+                    "rate": 24.0
+                  }
+                },
+                "available_image_bounds": null
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "name": "La veille",
+            "metadata": {
+              "mont_saint_michel": {
+                "media_id": "MSM-F5AA01295F1C",
+                "sha256": "f5aa01295f1c3dee60b89a35a09d00802eddb7910a5634be322e03d208384e2f"
+              }
+            },
+            "effects": [],
+            "markers": [],
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 0.0,
+                "rate": 24.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 288.0,
+                "rate": 24.0
+              }
+            },
+            "enabled": true,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "name": "La-Veille.mp4",
+                "metadata": {},
+                "target_url": "Sequences/V9/La-Veille.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 24.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 288.0,
+                    "rate": 24.0
+                  }
+                },
+                "available_image_bounds": null
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          }
+        ]
+      },
+      {
+        "OTIO_SCHEMA": "Track.1",
+        "name": "A1 · Son original",
+        "metadata": {},
+        "effects": [],
+        "markers": [],
+        "source_range": null,
+        "enabled": true,
+        "kind": "Audio",
+        "children": [
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "name": "Sous les ogives",
+            "metadata": {
+              "mont_saint_michel": {
+                "media_id": "MSM-43AA70DD2898",
+                "sha256": "43aa70dd28982e3c22026afbc4099a02fdb350955ca7bb4b7d593f41114ed3b4"
+              }
+            },
+            "effects": [],
+            "markers": [],
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 0.0,
+                "rate": 24.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 288.0,
+                "rate": 24.0
+              }
+            },
+            "enabled": true,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "name": "Sous-les-ogives.mp4",
+                "metadata": {},
+                "target_url": "Sequences/V8/Sous-les-ogives.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 24.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 288.0,
+                    "rate": 24.0
+                  }
+                },
+                "available_image_bounds": null
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "name": "Le large",
+            "metadata": {
+              "mont_saint_michel": {
+                "media_id": "MSM-93CA9B477B8E",
+                "sha256": "93ca9b477b8ef1f09a29271f6b85e2a2e66306bcda8e793459e3a4a24a4e1701"
+              }
+            },
+            "effects": [],
+            "markers": [],
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 0.0,
+                "rate": 24.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 288.0,
+                "rate": 24.0
+              }
+            },
+            "enabled": true,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "name": "Le-Large.mp4",
+                "metadata": {},
+                "target_url": "Sequences/V7/Le-Large.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 24.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 288.0,
+                    "rate": 24.0
+                  }
+                },
+                "available_image_bounds": null
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "name": "La veille",
+            "metadata": {
+              "mont_saint_michel": {
+                "media_id": "MSM-F5AA01295F1C",
+                "sha256": "f5aa01295f1c3dee60b89a35a09d00802eddb7910a5634be322e03d208384e2f"
+              }
+            },
+            "effects": [],
+            "markers": [],
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 0.0,
+                "rate": 24.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "value": 288.0,
+                "rate": 24.0
+              }
+            },
+            "enabled": true,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "name": "La-Veille.mp4",
+                "metadata": {},
+                "target_url": "Sequences/V9/La-Veille.mp4",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 0.0,
+                    "rate": 24.0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "value": 288.0,
+                    "rate": 24.0
+                  }
+                },
+                "available_image_bounds": null
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          }
+        ]
+      }
+    ]
+  }
+}
