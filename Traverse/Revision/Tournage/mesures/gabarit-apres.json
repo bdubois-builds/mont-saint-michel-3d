@@ -1,0 +1,111 @@
+{
+ "positions": 5183,
+ "intervalles": 5166,
+ "sondes_par_pose": 5,
+ "maillages": 4941,
+ "candidats": 141,
+ "methode": "Maillages caméra à 398, instances de collection comprises, hors instances procédurales. Distance plafonnée à 20 cm. Rayons 0 à 4 au plan proche, 5 vers la pose suivante.",
+ "minima": {
+  "TR": [
+   0.2,
+   null,
+   null
+  ],
+  "SC01": [
+   0.2,
+   null,
+   null
+  ],
+  "SC02": [
+   0.2,
+   null,
+   null
+  ],
+  "SC03": [
+   0.2,
+   null,
+   null
+  ],
+  "SC04": [
+   0.2,
+   null,
+   null
+  ],
+  "SC05": [
+   0.2,
+   null,
+   null
+  ],
+  "SC06": [
+   0.2,
+   null,
+   null
+  ],
+  "VM01": [
+   0.2,
+   null,
+   null
+  ],
+  "VM02": [
+   0.2,
+   null,
+   null
+  ],
+  "VM03": [
+   0.2,
+   null,
+   null
+  ],
+  "VM04": [
+   0.2,
+   null,
+   null
+  ],
+  "VM05": [
+   0.2,
+   null,
+   null
+  ],
+  "VM06": [
+   0.2,
+   null,
+   null
+  ],
+  "VM07": [
+   0.2,
+   null,
+   null
+  ],
+  "V18-01": [
+   0.2,
+   null,
+   null
+  ],
+  "V18-02": [
+   0.2,
+   null,
+   null
+  ],
+  "V18-03": [
+   0.2,
+   null,
+   null
+  ],
+  "V18-04": [
+   0.2,
+   null,
+   null
+  ],
+  "V18-05": [
+   0.2,
+   null,
+   null
+  ],
+  "V18-06": [
+   0.2,
+   null,
+   null
+  ]
+ },
+ "intersections": []
+}

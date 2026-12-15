@@ -1,0 +1,14 @@
+{
+  "test_en_memoire": false,
+  "UV_plats_sur_faces_texturees": [
+    3109,
+    0
+  ],
+  "geometries_inchangees": 32,
+  "rectos_inchanges": 10,
+  "faces_reaffectees": 3300,
+  "triangles_uv_repris": 46,
+  "coins_uv_deplaces": 83,
+  "maximum_en_texels_1k": 0.23702578246593475,
+  "variation_relative_max_des_aires_uv_voisines": 0.21550958806818177
+}

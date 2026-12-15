@@ -1,0 +1,98 @@
+{
+  "images_relues": 3456,
+  "images_hors_plage_identiques": 3330,
+  "sous_images_controlees": 252,
+  "angle_obturateur_max_deg": 0.27131,
+  "erreurs_max_relecture": {
+    "position_m": 1.8544989617696672e-05,
+    "rotation_deg": 1.8860476299618384e-05,
+    "focale_mm": 1.8957010183839884e-06,
+    "exposition_IL": 1.4871478049016673e-08
+  },
+  "transitions": {
+    "337": {
+      "avant": {
+        "pas_au_raccord_m": 0.0,
+        "saut_vertical_m": 0.0,
+        "variation_pas_max_m": 8.604447,
+        "rotation_au_raccord_deg": 0.208814,
+        "rotation_max_deg": 1.05545,
+        "ecart_IL_max": 0.04,
+        "ecart_focale_max_mm": 0.973545
+      },
+      "apres": {
+        "pas_au_raccord_m": 0.0,
+        "saut_vertical_m": 0.0,
+        "variation_pas_max_m": 1.691553,
+        "rotation_au_raccord_deg": 0.0,
+        "rotation_max_deg": 1.35349,
+        "ecart_IL_max": 0.002901,
+        "ecart_focale_max_mm": 0.078362
+      },
+      "deplacement_max_m": 34.06475,
+      "plage": [
+        316,
+        357
+      ],
+      "distance_max_rail_initial_m": 1.9e-05,
+      "recul_sur_rail": false
+    },
+    "697": {
+      "avant": {
+        "pas_au_raccord_m": 0.331647,
+        "saut_vertical_m": 0.015479,
+        "variation_pas_max_m": 0.24075,
+        "rotation_au_raccord_deg": 5.602349,
+        "rotation_max_deg": 5.602349,
+        "ecart_IL_max": 0.01,
+        "ecart_focale_max_mm": 2.299999
+      },
+      "apres": {
+        "pas_au_raccord_m": 0.202342,
+        "saut_vertical_m": 0.00865,
+        "variation_pas_max_m": 0.026789,
+        "rotation_au_raccord_deg": 0.587563,
+        "rotation_max_deg": 0.591223,
+        "ecart_IL_max": 0.000725,
+        "ecart_focale_max_mm": 0.15332
+      },
+      "deplacement_max_m": 0.22927,
+      "plage": [
+        676,
+        717
+      ],
+      "distance_max_rail_initial_m": 5e-06,
+      "recul_sur_rail": false
+    },
+    "1273": {
+      "avant": {
+        "pas_au_raccord_m": 0.262001,
+        "saut_vertical_m": 0.262001,
+        "variation_pas_max_m": 0.439887,
+        "rotation_au_raccord_deg": 0.022565,
+        "rotation_max_deg": 0.20387,
+        "ecart_IL_max": 0.12,
+        "ecart_focale_max_mm": 0.5
+      },
+      "apres": {
+        "pas_au_raccord_m": 0.1646,
+        "saut_vertical_m": 0.032204,
+        "variation_pas_max_m": 0.037632,
+        "rotation_au_raccord_deg": 0.087399,
+        "rotation_max_deg": 0.19159,
+        "ecart_IL_max": 0.008672,
+        "ecart_focale_max_mm": 0.038448
+      },
+      "deplacement_max_m": 0.52914,
+      "plage": [
+        1252,
+        1293
+      ],
+      "distance_max_rail_initial_m": 0.18174,
+      "recul_sur_rail": false
+    }
+  },
+  "source_sha256": "f99d379c9ec5a4d3c4df3b7dc5296c4b4a36ae7d41e3cd8df5218bfc7e8562d3",
+  "sortie_sha256": "d9e6e5764797814c3c0a51b962d4a266f9ef5762e424b51accf6782120f0fd85",
+  "blender": "4.5.17 LTS"
+}
