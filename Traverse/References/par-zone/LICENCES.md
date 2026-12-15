@@ -21,3 +21,12 @@
 - **Mesures LiDAR** (`pinacles/lidar/`) : dérivées d'IGN LiDAR HD, Licence Ouverte 2.0.
 - **Textes cités** (`pinacles/textes/`) : Corroyer 1877, Gout 1910, Besnard 1911, Viollet-le-Duc (domaine public) ; citations courtes d'articles de presse et de guides, avec source.
 <!-- PINACLES-END -->
+
+<!-- ENRICH-INT-BEGIN -->
+## Enrichissement des salles intérieures (15 déc. 2026)
+- **Photos Commons** (dossiers `commons/`, fichiers `wce*`) : CC BY, CC BY-SA, CC0 ou « No restrictions » / domaine public selon la page Commons ; auteur, licence et URL de la page par ligne dans `manifest_partie.csv` (colonnes author, license, source_url). Vignettes de 800 px dans git.
+- **Copies Commons de la Médiathèque de l'architecture et du patrimoine** (Enlart, Mieusement, Durand) : CC BY-SA 4.0 selon la page Commons, crédit dans la colonne author.
+- **Planches de Gout (1910) et de Corroyer (1877)**, fichiers `plans/gout1910_*` et `plans/corroyer1877_*` : domaine public (auteurs morts en 1923 et 1904), scans Internet Archive.
+- **Plans redessinés Commons** (`plans/wcp*`) : licence de la page Commons, indiquée par ligne.
+- Aucune image YouTube ni aucune image POP / MPP n'a été ajoutée.
+<!-- ENRICH-INT-END -->

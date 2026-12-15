@@ -55,3 +55,17 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 - `contact_sheet.jpg` : 11 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.
 - `manifest_partie.csv` : une ligne par image (licence, URL, horodatage).
 - Les fichiers de commons/, panoramax/, video/ sont des liens physiques vers les originaux (pas de copie).
+
+<!-- ENRICH-20261215-BEGIN -->
+## Enrichissement du 15 déc. 2026
+
+Ajouts : 15 photos Commons, 4 plans/planches (avant : 11 photos Commons, 4 plans/planches ; les images de vidéos ne sont pas comptées). Voir contact_sheet_ajouts_2026-12-15.jpg et les lignes wce*, wcp*, gout1910_v0*, corroyer1877_p* de manifest_partie.csv.
+
+| Type | Rôle | Source | Titre | Fichier | Licence |
+|---|---|---|---|---|---|
+| coupe | primaire | gout-1910 | Coupe longitudinale sur le grand degré abbatial et élévation de la citerne dite de l'Aumônerie, projet de restauration mais à exécution en 1901 (Gout, fig. 456) | `plans/gout1910_v02_p369_fig456_coupe-grand-degre-abbatial-citerne-aumonerie.jpg` | Domaine public (publié en 1910, auteur mort en 1923) |
+| photo | primaire | gout-1910 | Salle de l'Aquilon, escalier du XVIIe siècle accédant au promenoir des moines (Gout, fig. 433) | `plans/gout1910_v02_p327_fig433_salle-de-l-aquilon-escalier-xviie.jpg` | Domaine public (publié en 1910, auteur mort en 1923) |
+| élévation | secondaire | corroyer-1877 | Corroyer 1877, fig. 54 et 55 : colonnes de l'Aquilon et du Promenoir (élévations de chapiteaux et bases) | `plans/corroyer1877_p175_fig54-55_colonnes-de-l-aquilon-et-du-promenoir.jpg` | Domaine public (publié en 1877, auteur mort en 1904) |
+| élévation | primaire | corroyer-1877 | Corroyer 1877, fig. 56 et 57 : colonnes de l'Aumônerie et du Réfectoire (élévations de chapiteaux et bases) | `plans/corroyer1877_p176_fig56-57_colonnes-de-l-aumonerie-et-du-refectoire.jpg` | Domaine public (publié en 1877, auteur mort en 1904) |
+
+<!-- ENRICH-20261215-END -->

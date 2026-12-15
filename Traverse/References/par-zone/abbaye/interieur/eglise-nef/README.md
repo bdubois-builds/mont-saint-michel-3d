@@ -107,3 +107,17 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 - `contact_sheet.jpg` : 36 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.
 - `manifest_partie.csv` : une ligne par image (licence, URL, horodatage).
 - Les fichiers de commons/, panoramax/, video/ sont des liens physiques vers les originaux (pas de copie).
+
+<!-- ENRICH-20261215-BEGIN -->
+## Enrichissement du 15 déc. 2026
+
+Ajouts : 0 photos Commons, 4 plans/planches (avant : 66 photos Commons, 13 plans/planches ; les images de vidéos ne sont pas comptées). Voir contact_sheet_ajouts_2026-12-15.jpg et les lignes wce*, wcp*, gout1910_v0*, corroyer1877_p* de manifest_partie.csv.
+
+| Type | Rôle | Source | Titre | Fichier | Licence |
+|---|---|---|---|---|---|
+| plan | primaire | gout-1910 | Plan de l'abbaye en 1775 à la hauteur de l'église (Gout, planche XXXII) | `plans/gout1910_v02_p316-317_plXXXII_plan-1775-hauteur-de-l-eglise.jpg` | Domaine public (publié en 1910, auteur mort en 1923) |
+| plan | primaire | gout-1910 | Plan de l'église abbatiale au XVIIe siècle avec la dénomination des chapelles (Gout, planche XXIX) | `plans/gout1910_v02_p284-285_plXXIX_plan-eglise-abbatiale-xviie-chapelles.jpg` | Domaine public (publié en 1910, auteur mort en 1923) |
+| coupe | secondaire | gout-1910 | Coupes de la nef, projet de restauration exécuté en 1905-1909 (Gout, planche XXXIII) | `plans/gout1910_v02_p361_plXXXIII_coupes-de-la-nef-projet-1905-1909.jpg` | Domaine public (publié en 1910, auteur mort en 1923) |
+| photo | secondaire | gout-1910 | La nef (XIe siècle) après restauration, vue prise en 1910 (Gout t.2, fig. 459) | `plans/gout1910_v02_p363_fig459_la-nef-apres-restauration-1910.jpg` | Domaine public (publié en 1910, auteur mort en 1923) |
+
+<!-- ENRICH-20261215-END -->

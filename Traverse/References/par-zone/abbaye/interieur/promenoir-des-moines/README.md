@@ -58,3 +58,16 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 - `contact_sheet.jpg` : 10 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.
 - `manifest_partie.csv` : une ligne par image (licence, URL, horodatage).
 - Les fichiers de commons/, panoramax/, video/ sont des liens physiques vers les originaux (pas de copie).
+
+<!-- ENRICH-20261215-BEGIN -->
+## Enrichissement du 15 déc. 2026
+
+Ajouts : 10 photos Commons, 3 plans/planches (avant : 10 photos Commons, 7 plans/planches ; les images de vidéos ne sont pas comptées). Voir contact_sheet_ajouts_2026-12-15.jpg et les lignes wce*, wcp*, gout1910_v0*, corroyer1877_p* de manifest_partie.csv.
+
+| Type | Rôle | Source | Titre | Fichier | Licence |
+|---|---|---|---|---|---|
+| plan | secondaire | gout-1910 | Plan de l'abbaye en 1775 à la hauteur du Promenoir, dressé en 1775 par l'ingénieur du roi (Gout, planche XXXI) | `plans/gout1910_v02_p312-313_plXXXI_plan-1775-hauteur-du-promenoir.jpg` | Domaine public (publié en 1910, auteur mort en 1923) |
+| photo | secondaire | gout-1910 | Salle de l'Aquilon, escalier du XVIIe siècle accédant au promenoir des moines (Gout, fig. 433) | `plans/gout1910_v02_p327_fig433_salle-de-l-aquilon-escalier-xviie.jpg` | Domaine public (publié en 1910, auteur mort en 1923) |
+| élévation | primaire | corroyer-1877 | Corroyer 1877, fig. 54 et 55 : colonnes de l'Aquilon et du Promenoir (élévations de chapiteaux et bases) | `plans/corroyer1877_p175_fig54-55_colonnes-de-l-aquilon-et-du-promenoir.jpg` | Domaine public (publié en 1877, auteur mort en 1904) |
+
+<!-- ENRICH-20261215-END -->

@@ -42,3 +42,17 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 - `contact_sheet.jpg` : 16 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.
 - `manifest_partie.csv` : une ligne par image (licence, URL, horodatage).
 - Les fichiers de commons/, panoramax/, video/ sont des liens physiques vers les originaux (pas de copie).
+
+<!-- ENRICH-20261215-BEGIN -->
+## Enrichissement du 15 déc. 2026
+
+Ajouts : 8 photos Commons, 4 plans/planches (avant : 16 photos Commons, 0 plans/planches ; les images de vidéos ne sont pas comptées). Voir contact_sheet_ajouts_2026-12-15.jpg et les lignes wce*, wcp*, gout1910_v0*, corroyer1877_p* de manifest_partie.csv.
+
+| Type | Rôle | Source | Titre | Fichier | Licence |
+|---|---|---|---|---|---|
+| photo | primaire | gout-1910 | Chapelle Saint-Martin, face Est (crypte du transept sud), XIe siècle (Gout, fig. 244) | `plans/gout1910_v02_p50_fig244_chapelle-saint-martin-face-est.jpg` | Domaine public (publié en 1910, auteur mort en 1923) |
+| photo | primaire | gout-1910 | Chapelle Saint-Martin (XIe siècle) (Gout t.1, fig. 54) | `plans/gout1910_v01_p141_fig54_chapelle-saint-martin-xie-siecle.jpg` | Domaine public (publié en 1910, auteur mort en 1923) |
+| plan | secondaire | gout-1910 | Plan de l'église carolingienne (Notre-Dame-sous-Terre) indiquant les additions (Gout, fig. 270) | `plans/gout1910_v02_p83_fig270_plan-eglise-carolingienne-notre-dame-sous-terre.jpg` | Domaine public (publié en 1910, auteur mort en 1923) |
+| plan | secondaire | corroyer-1877 | Corroyer 1877, fig. 16 : Plan au niveau de l'Église basse, du Réfectoire et de la Salle des Chevaliers | `plans/corroyer1877_fig16_plan-au-niveau-de-l-eglise-basse-du-refectoire-e.jpg` | Domaine public (publié en 1877, auteur mort en 1904) |
+
+<!-- ENRICH-20261215-END -->
