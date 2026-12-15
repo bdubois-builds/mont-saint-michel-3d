@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Le Mont-Saint-Michel · Revue des élévations</title>
+<style>
+*{box-sizing:border-box}
+:root{--papier:#f5f3ed;--encre:#142d35;--vert:#184c4e;--gris:#526668;--filet:#c5ceca;--or:#efbc73;--clair:#fcfbf7}
+body{font:15px/1.48 system-ui,sans-serif;background:var(--papier);color:var(--encre);margin:auto}
+header{display:flex;align-items:center;justify-content:space-between;padding:15px 4vw;border-bottom:1px solid var(--filet);gap:15px;flex-wrap:wrap}
+strong{font-weight:650}
+.k,.bar,.badge,.tech{font:600 11px/1.5 system-ui,sans-serif;letter-spacing:.13em;text-transform:uppercase}
+.k,.tech,.bar{color:var(--gris)}
+h1,h2,p{margin:0}
+h1,h2{font:normal 28px/1.14 Georgia,serif;letter-spacing:-.02em}
+h2{font-size:clamp(25px,2.25vw,39px);margin-top:6px}
+main{width:92%;max-width:1580px;margin:22px auto 35px;display:grid;gap:2.6vw;grid-template-columns:minmax(0,1fr) clamp(257px,23vw,355px)}
+article,aside{min-width:0}
+aside{display:flex;flex-direction:column;gap:10px}
+aside input,select{background:var(--clair);border:1px solid var(--filet);border-radius:4px;width:100%;font:inherit;padding:9px 10px;color:var(--encre)}
+button,a{color:inherit}
+button{font:600 13px system-ui;background:none;border:1px solid var(--filet);border-radius:5px;padding:9px 12px;cursor:pointer}
+button:hover{background:#dee7df}
+button[aria-pressed=true]{color:white;background:var(--vert);border-color:var(--vert)}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #ca8229;outline-offset:1px}
+button[hidden]{display:none}
+.nav,.outils{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.nav{justify-content:space-between;gap:10px}
+.nav button{font-size:18px;padding:5px 14px}
+.outils{margin:17px 0 12px}
+#stage{background:#101e25;color:white;display:flex;align-items:center;justify-content:center;gap:2px;padding:0;overflow:hidden;position:relative;border-radius:6px;isolation:isolate}
+figure{position:relative;margin:0;flex:1 1 0;min-width:0;display:grid;place-items:center;height:100%;background:#101e25}
+figure img{display:block;width:100%;height:100%;object-fit:contain;max-height:min(56vh,700px);min-height:120px;user-select:none;-webkit-user-drag:none}
+#stage.superpose figure{width:100%}
+#stage.superpose figure+figure{position:absolute;inset:0;clip-path:inset(0 0 0 var(--x));height:auto}
+#stage.superpose figure+figure img{max-height:100%;position:absolute}
+.badge{position:absolute;top:10px;left:11px;z-index:1;background:#0c2027dc;color:white;border-radius:3px;padding:5px 9px;letter-spacing:.06em;font-size:10px}
+#stage.superpose figure+figure .badge{left:auto;right:11px}
+#barre{position:absolute;left:var(--x);height:100%;width:2px;background:var(--or);transform:translateX(-1px)}
+#barre:after{content:'↔';position:absolute;border-radius:40px;top:50%;left:50%;transform:translate(-50%,-50%);font:bold 19px/32px system-ui;width:32px;text-align:center;background:var(--or);color:#192f37}
+#curseur{width:100%;height:100%;opacity:0;margin:0;position:absolute;inset:0;cursor:ew-resize;z-index:5;touch-action:pan-y}
+#stage:focus-within{outline:3px solid var(--or);outline-offset:3px}
+.tech{margin:10px 0 13px;font-size:10px;letter-spacing:.06em;display:flex;justify-content:space-between;gap:5px;flex-wrap:wrap}
+#note{font:normal clamp(17px,1.5vw,22px)/1.39 Georgia,serif;margin:8px 0 15px;max-width:68ch}
+#origine,details,footer{color:var(--gris);font-size:13px}
+#origine{margin-bottom:12px}
+details{padding-top:14px;border-top:1px solid var(--filet)}
+details p,details li{max-width:82ch;margin-top:8px}
+summary{cursor:pointer;color:var(--vert);font-weight:600}
+#liste{overflow:auto;max-height:calc(100vh - 257px);min-height:320px;padding-right:5px}
+#liste button{display:flex;width:100%;gap:13px;padding:9px 7px;align-items:center;text-align:left;border-width:0;border-radius:4px;border-bottom:1px solid var(--filet);line-height:1.35}
+#liste button span{display:block;font-size:11px;opacity:.83;font-weight:500;letter-spacing:.075em;margin-bottom:2px}
+#liste img{width:77px;height:51px;object-fit:cover;border-radius:2px;background:#b4c4c4}
+#liste .sel{background:var(--vert);color:white}
+footer{width:92%;margin:0 auto 20px;border-top:1px solid var(--filet);padding-top:12px}
+a{color:#285b61;text-underline-offset:3px}
+.une{display:flex;align-items:center;gap:12px}
+.une>span{font-size:23px;color:#a16d29}
+@media(max-width:870px){main{display:block}aside{margin-top:25px}#liste{max-height:38vh}header h1{font-size:24px}.tech{line-height:1.6}}
+@media(max-width:610px){h2{font-size:24px}.nav{align-items:flex-start;display:grid;grid-template-columns:1fr auto}.nav button{padding:5px 10px}button{padding:8px;font-size:12px}#stage.multi{flex-direction:column}#stage.multi figure{width:100%;flex-basis:auto}#stage.multi img{max-height:36vh}.badge{top:5px;left:5px;font-size:9px;padding:4px 6px}header{gap:4px;padding:12px 4vw}main{margin-top:17px}.outils{margin-top:12px}}
+dialog{background:var(--papier);color:var(--encre);border:none;border-radius:8px;padding:18px;width:min(94vw,730px);max-height:94vh}
+dialog::backdrop{background:#0c202bd9}
+dialog .nav{margin-bottom:12px}#grand{display:block;margin:0 auto;object-fit:contain;max-height:66vh;width:100%;background:#101e25}
+#angle{width:100%;accent-color:var(--vert);cursor:ew-resize;margin:18px 0}
+#complet{font-size:13px;color:var(--vert);text-decoration:underline;cursor:pointer}
+#cercle{background:var(--vert);color:white}
+#vuepopup.hd{width:min(96vw,1290px)}
+#vuepopup.hd #grand{max-height:79vh}
+#vuepopup #point{font-size:12px}
+@media(max-width:680px){header>.k{display:none}#cercle{font-size:12px}header h1{font-size:21px}}
+</style>
+<header><div class="une"><span>✧</span><h1>Le Mont-Saint-Michel</h1></div><span class="k">Revue des élévations &nbsp; / &nbsp; Blender 4.5</span><button id="cercle">Tour à 360°</button></header>
+<dialog id="vuepopup"><div class="nav"><strong id="point"></strong><button id="fermer">Fermer ×</button></div>
+<img id="grand" alt=""><div id="controle"><input id="angle" aria-label="Angle autour de l’abbaye" type="range" min="0" max="11" step="1" value="0">
+<div class="nav"><button id="recul">← 30°</button><span class="k" id="direction"></span><button id="avance">30° →</button></div></div>
+</dialog>
+<main>
+<article>
+<div class="nav"><div aria-live="polite"><div class="k" id="serie"></div><h2 id="titre"></h2></div><div class="outils"><button id="prec" aria-label="Vue précédente">←</button><button id="suiv" aria-label="Vue suivante">→</button></div></div>
+<div class="outils" id="modes">
+<button data-mode="apres">Après</button><button data-mode="avant">Avant</button><button data-mode="glisse">Balayer</button><button data-mode="duo">Avant / après</button><button data-mode="lumiere">Deux éclairages</button><button data-mode="photo">Photo / après</button><button data-mode="trois">Les trois vues</button></div>
+<div id="stage"></div>
+<div class="tech"><span id="pose"></span><a id="complet" href="#agrandir" hidden>Voir en grand ↗</a><span id="info"></span></div>
+<p id="note"></p><p id="origine"></p>
+<details><summary>Comment lire les comparaisons</summary>
+<p>Les 61 paires ont été calculées avec Cycles à l’image 398. La caméra, la lumière, l’exposition, les dimensions et le nombre d’échantillons de chaque paire sont les mêmes. Les aperçus à 4 ou 5 échantillons sont débruités. Un reflet fin peut donc fluctuer d’une image à l’autre.</p>
+<p>Le témoin est Traverse-150-lancette.blend. Les vues 01 à 04 reprennent les angles des signalements, les vues 05 à 14 suivent les repères des images du drone. Les vues 01, 03, 19 et 24 proposent aussi un essai de lumière au nord-est. Les photos de la série P sont les fichiers de référence du premier tirage. Leur cadrage est estimé et la météo varie. P053 et P053b présentent la même photo depuis deux positions dans le modèle.</p>
+<p>Utilisez les flèches gauche et droite pour changer de vue. Le mode Balayer permet de déplacer le curseur sur l’image. Dans la liste, sélectionnez une série ou cherchez un numéro. L’album est autonome et ne requiert aucune connexion, sauf pour ouvrir les sources.</p></details>
+</article>
+<aside><label class="k" for="groupe" id="total"></label><select id="groupe" aria-label="Série"><option value="">Toutes les séries</option></select><input id="q" type="search" placeholder="Vue, lieu ou détail…" aria-label="Rechercher une vue"><div id="liste"></div></aside>
+</main>
+<footer>Mont-Saint-Michel 3D · Projet Mont-Saint-Michel 3D, bdubois-builds · Relevé Drones-Center ·  <a href="https://github.com/bdubois-builds/mont-saint-michel-3d">Traverse</a>. Les crédits et licences détaillés accompagnent le dossier de contrôle. Les photographies conservent les licences indiquées sous chaque vue.</footer>
+<script id="extras" type="application/json">__EXTRAS__</script><script id="donnees" type="application/json">__DONNEES__</script>
+<script>
+const data=JSON.parse(document.getElementById('donnees').textContent), $=id=>document.getElementById(id),norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()
+const extra=JSON.parse($('extras').textContent)
+const caps=['Nord','Nord-est','Nord-est','Est','Sud-est','Sud-est','Sud','Sud-ouest','Sud-ouest','Ouest','Nord-ouest','Nord-ouest']
+function afficherAngle(k){
+ k=(k+12)%12
+ $('angle').value=k
+ $('grand').src=extra.tour[k];$('grand').alt='L’abbaye vue depuis un angle de '+(30*k)+'°'
+ $('point').textContent='Orbite de l’abbaye   /   '+(k+1)+' sur 12'
+ $('direction').textContent=k*30+'°   ·   '+caps[k]
+}
+function tourner(pas){afficherAngle(+$('angle').value+pas)}
+$('cercle').onclick=()=>{$('vuepopup').className='';$('controle').hidden=false;afficherAngle(+$('angle').value);$('vuepopup').showModal();$('angle').focus()}
+$('fermer').onclick=()=>$('vuepopup').close()
+$('angle').oninput=()=>afficherAngle(+$('angle').value)
+$('recul').onclick=()=>tourner(-1);$('avance').onclick=()=>tourner(1)
+$('complet').onclick=e=>{
+ e.preventDefault();$('vuepopup').className='hd';$('controle').hidden=true;$('point').textContent='Après   /   '+active.titre
+ $('grand').src=extra.details[active.id];$('grand').alt=active.titre;$('vuepopup').showModal()
+}
+let serie=data,active=data.find(x=>x.id===location.hash.slice(1))||data[0],mode='glisse',pos=43
+const touches=[...document.querySelectorAll('[data-mode]')]
+function fig(i,label){
+ const f=document.createElement('figure'),img=new Image(),b=document.createElement('span')
+ img.alt=label+' · '+active.titre;img.src=i;b.className='badge';b.textContent=label
+ f.append(img,b);return f
+}
+function anchor(url,text){const a=document.createElement('a');a.href=url;a.textContent=text;a.target='_blank';a.rel='noopener noreferrer';return a}
+function montrer(){
+ const a=active,el=$('stage'),o=$('origine')
+ if(!extra.soleil[a.id]&&mode==='lumiere')mode='glisse'
+ if(!a.photo&&['photo','trois'].includes(mode))mode='glisse'
+ $('complet').hidden=!extra.details[a.id]
+ $('serie').textContent=a.id+'   /   '+a.groupe
+ $('titre').textContent=a.titre;$('note').textContent=a.note
+ $('pose').textContent=a.pose;$('info').textContent=mode==='glisse'?'Déplacer le trait sur le rendu':'Cycles · image 398'
+ touches.forEach(t=>{t.hidden=(!a.photo&&['photo','trois'].includes(t.dataset.mode))||(t.dataset.mode==='lumiere'&&!extra.soleil[a.id]);t.setAttribute('aria-pressed',mode===t.dataset.mode)})
+ el.replaceChildren();o.replaceChildren()
+ el.className=mode==='glisse'?'superpose':(['duo','trois','photo','lumiere'].includes(mode)?'multi':'')
+ if(a.photo){
+   o.append('Photo '+a.id.slice(1,4)+' · ',anchor(a.url,a.auteur),' · ',anchor(a.url_licence,a.licence),' · '+a.titrePhoto)
+   if(['photo','trois'].includes(mode))el.append(fig(a.photo,'Photographie'))
+ }else if(a.id.slice(0,2)<='14')o.textContent='Cadrage approché d’après la capture '+a.id.slice(0,2)+'. Les deux images comparées sont des rendus Blender.'
+ if(mode==='lumiere'){
+   el.append(fig(a.apres,'Sud-ouest'),fig(extra.soleil[a.id],'Nord-est'))
+   o.textContent='Même copie corrigée dans les deux cadres. Seule la direction du soleil extérieur change. La scène enregistrée conserve le soleil du sud-ouest.'
+ }else{
+   if(!['apres','photo'].includes(mode))el.append(fig(a.avant,'Avant'))
+   if(mode!=='avant')el.append(fig(a.apres,'Après'))
+ }
+ if(mode==='glisse'){
+   const barre=document.createElement('div'),c=document.createElement('input')
+   barre.id='barre';c.id='curseur';c.type='range';c.min=0;c.max=100;c.value=pos;c.setAttribute('aria-label','Part visible du rendu avant les reprises')
+   c.oninput=()=>{pos=+c.value;el.style.setProperty('--x',pos+'%')};c.oninput()
+   el.append(barre,c)
+ }
+ document.querySelectorAll('#liste button').forEach(b=>{b.classList.toggle('sel',b.dataset.n===a.id);b.setAttribute('aria-current',b.dataset.n===a.id?'true':'false')})
+ const b=$('liste').querySelector('.sel')
+ if(b){const l=$('liste'),t=b.offsetTop-l.firstElementChild.offsetTop;if(t<l.scrollTop||t+b.offsetHeight>l.scrollTop+l.clientHeight)l.scrollTop=t-l.clientHeight/3}
+}
+function selection(a){active=a;montrer();try{history.replaceState(null,'','#'+a.id)}catch{}}
+function filtre(){
+ const k=$('groupe').value,txt=norm($('q').value.trim())
+ serie=data.filter(a=>(!k||k===a.groupe)&&norm(a.id+' '+a.titre+' '+a.note).includes(txt))
+ $('total').textContent=serie.length+' vue'+(serie.length===1?'':'s')+' sur '+data.length
+ $('liste').replaceChildren()
+ for(const a of serie){
+  const b=document.createElement('button'),i=new Image(),v=document.createElement('div'),n=document.createElement('span')
+  i.src=a.apres;i.loading='lazy';i.alt='';n.textContent=a.id;v.append(n,a.titre);b.dataset.n=a.id;b.append(i,v);b.onclick=()=>selection(a);$('liste').append(b)
+ }
+ if(serie.length)selection(serie.find(a=>norm(a.id)===txt)||(serie.includes(active)?active:serie[0]))
+ else $('liste').textContent='Aucun résultat. Essayez un autre mot ou une autre série.'
+}
+function pas(n){if(serie.length)selection(serie[(serie.indexOf(active)+n+serie.length)%serie.length])}
+for(const k of new Set(data.map(a=>a.groupe)))$('groupe').add(new Option(k,k))
+$('prec').onclick=()=>pas(-1);$('suiv').onclick=()=>pas(1);$('q').oninput=filtre;$('groupe').onchange=filtre
+touches.forEach(b=>b.onclick=()=>{mode=b.dataset.mode;montrer()})
+addEventListener('keydown',e=>{if($('vuepopup').open){
+ if(!$('controle').hidden&&['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();tourner(e.key==='ArrowLeft'?-1:1)}return
+ }if(!['INPUT','SELECT'].includes(e.target.tagName)&&['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();pas(e.key==='ArrowLeft'?-1:1)}})
+filtre()
+</script></html>

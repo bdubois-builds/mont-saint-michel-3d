@@ -1,0 +1,321 @@
+{
+  "debut": 23900,
+  "fin_exclue": 30500,
+  "positions": 6600,
+  "abscisse_horizontale_m": 138.957,
+  "pas_horizontal_max_m": 0.025185,
+  "pas_vertical_max_m": 0.227,
+  "altitudes_relatives_m": [
+    0.28,
+    0.53,
+    1.17,
+    1.63,
+    1.88
+  ],
+  "garde_m": 0.3,
+  "appuis_distants_de_m": 0.15,
+  "marche_m": 0.245,
+  "tete_m": 1.9,
+  "portee_laterale_m": 2.0,
+  "triangles": {
+    "Murets, terrasses et garde-corps": 19085,
+    "Pavés et marches • réseau public": 9409
+  },
+  "maillages_ajoutes": [],
+  "hors_zone_ou_vides": [],
+  "murets": {
+    "lateraux": {
+      "gauche_0.28": {
+        "min_m": 0.641995,
+        "indice": 29655,
+        "impacts": 4600,
+        "sous_garde": 0
+      },
+      "gauche_0.53": {
+        "min_m": 0.641995,
+        "indice": 29655,
+        "impacts": 4574,
+        "sous_garde": 0
+      },
+      "gauche_1.17": {
+        "min_m": 0.829929,
+        "indice": 26178,
+        "impacts": 2734,
+        "sous_garde": 0
+      },
+      "gauche_1.63": {
+        "min_m": 0.829929,
+        "indice": 26178,
+        "impacts": 1929,
+        "sous_garde": 0
+      },
+      "gauche_1.88": {
+        "min_m": 0.814734,
+        "indice": 26039,
+        "impacts": 1554,
+        "sous_garde": 0
+      },
+      "droite_0.28": {
+        "min_m": 0.550116,
+        "indice": 29642,
+        "impacts": 2031,
+        "sous_garde": 0
+      },
+      "droite_0.53": {
+        "min_m": 0.550116,
+        "indice": 29642,
+        "impacts": 2030,
+        "sous_garde": 0
+      },
+      "droite_1.17": {
+        "min_m": 1.33407,
+        "indice": 29057,
+        "impacts": 1692,
+        "sous_garde": 0
+      },
+      "droite_1.63": {
+        "min_m": 1.328592,
+        "indice": 29064,
+        "impacts": 1610,
+        "sous_garde": 0
+      },
+      "droite_1.88": {
+        "min_m": 1.329559,
+        "indice": 29073,
+        "impacts": 1579,
+        "sous_garde": 0
+      }
+    },
+    "stations_bloquees": 0,
+    "gabarits_coupes": 0,
+    "liaisons_coupees": 0,
+    "exemples_gabarits": [],
+    "exemples_liaisons": [],
+    "objets_gabarit": [],
+    "segments_coupes": 0,
+    "alertes": 0,
+    "indices_stations": [],
+    "indices_segments": []
+  },
+  "pavage": {
+    "lateraux": {
+      "gauche_0.28": {
+        "min_m": 0.650884,
+        "indice": 29344,
+        "impacts": 308,
+        "sous_garde": 0
+      },
+      "gauche_0.53": {
+        "min_m": 1.278694,
+        "indice": 24275,
+        "impacts": 160,
+        "sous_garde": 0
+      },
+      "gauche_1.17": {
+        "min_m": 1.464564,
+        "indice": 24220,
+        "impacts": 109,
+        "sous_garde": 0
+      },
+      "gauche_1.63": {
+        "min_m": 1.536721,
+        "indice": 24178,
+        "impacts": 57,
+        "sous_garde": 0
+      },
+      "gauche_1.88": {
+        "min_m": 1.577741,
+        "indice": 24171,
+        "impacts": 50,
+        "sous_garde": 0
+      },
+      "droite_0.28": {
+        "min_m": 0.616134,
+        "indice": 27972,
+        "impacts": 1013,
+        "sous_garde": 0
+      },
+      "droite_0.53": {
+        "min_m": 1.439402,
+        "indice": 27667,
+        "impacts": 915,
+        "sous_garde": 0
+      },
+      "droite_1.17": {
+        "min_m": 1.439402,
+        "indice": 27667,
+        "impacts": 824,
+        "sous_garde": 0
+      },
+      "droite_1.63": {
+        "min_m": 1.439402,
+        "indice": 27667,
+        "impacts": 755,
+        "sous_garde": 0
+      },
+      "droite_1.88": {
+        "min_m": 1.439402,
+        "indice": 27667,
+        "impacts": 697,
+        "sous_garde": 0
+      }
+    },
+    "stations_bloquees": 0,
+    "gabarits_coupes": 0,
+    "liaisons_coupees": 0,
+    "exemples_gabarits": [],
+    "exemples_liaisons": [],
+    "objets_gabarit": [],
+    "segments_coupes": 0,
+    "alertes": 0,
+    "indices_stations": [],
+    "indices_segments": []
+  },
+  "ajouts": {
+    "lateraux": {
+      "gauche_0.28": {
+        "min_m": null,
+        "indice": null,
+        "impacts": 0,
+        "sous_garde": 0
+      },
+      "gauche_0.53": {
+        "min_m": null,
+        "indice": null,
+        "impacts": 0,
+        "sous_garde": 0
+      },
+      "gauche_1.17": {
+        "min_m": null,
+        "indice": null,
+        "impacts": 0,
+        "sous_garde": 0
+      },
+      "gauche_1.63": {
+        "min_m": null,
+        "indice": null,
+        "impacts": 0,
+        "sous_garde": 0
+      },
+      "gauche_1.88": {
+        "min_m": null,
+        "indice": null,
+        "impacts": 0,
+        "sous_garde": 0
+      },
+      "droite_0.28": {
+        "min_m": null,
+        "indice": null,
+        "impacts": 0,
+        "sous_garde": 0
+      },
+      "droite_0.53": {
+        "min_m": null,
+        "indice": null,
+        "impacts": 0,
+        "sous_garde": 0
+      },
+      "droite_1.17": {
+        "min_m": null,
+        "indice": null,
+        "impacts": 0,
+        "sous_garde": 0
+      },
+      "droite_1.63": {
+        "min_m": null,
+        "indice": null,
+        "impacts": 0,
+        "sous_garde": 0
+      },
+      "droite_1.88": {
+        "min_m": null,
+        "indice": null,
+        "impacts": 0,
+        "sous_garde": 0
+      }
+    },
+    "stations_bloquees": 0,
+    "gabarits_coupes": 0,
+    "liaisons_coupees": 0,
+    "exemples_gabarits": [],
+    "exemples_liaisons": [],
+    "objets_gabarit": [],
+    "segments_coupes": 0,
+    "alertes": 0,
+    "indices_stations": [],
+    "indices_segments": []
+  },
+  "appuis": {
+    "-0.15": {
+      "absents": 0,
+      "absents_pavage": 0,
+      "indices_absents": [],
+      "ecarts_abs_m_q50_q95_max": [
+        0.011052,
+        0.028002,
+        0.215999
+      ],
+      "ecarts_pavage_m_q50_q95_max": [
+        0.011052,
+        0.028002,
+        0.215999
+      ],
+      "releves_plus_1mm": 0,
+      "relevement_max_m": 0.0
+    },
+    "+0.00": {
+      "absents": 0,
+      "absents_pavage": 0,
+      "indices_absents": [],
+      "ecarts_abs_m_q50_q95_max": [
+        0.011052,
+        0.021417,
+        0.193551
+      ],
+      "ecarts_pavage_m_q50_q95_max": [
+        0.011052,
+        0.021417,
+        0.193551
+      ],
+      "releves_plus_1mm": 0,
+      "relevement_max_m": 0.0
+    },
+    "+0.15": {
+      "absents": 0,
+      "absents_pavage": 0,
+      "indices_absents": [],
+      "ecarts_abs_m_q50_q95_max": [
+        0.010991,
+        0.025497,
+        0.237149
+      ],
+      "ecarts_pavage_m_q50_q95_max": [
+        0.010991,
+        0.025497,
+        0.237149
+      ],
+      "releves_plus_1mm": 0,
+      "relevement_max_m": 0.0
+    }
+  },
+  "grille_limites_xyz_m": [
+    [
+      43.06,
+      5.672,
+      14.948
+    ],
+    [
+      114.168,
+      71.0,
+      58.7
+    ]
+  ],
+  "grille_ajouts": {
+    "pas_m": 0.08,
+    "positions": 121849,
+    "obstacles": 0,
+    "premieres_faces_par_objet": {},
+    "exemples_xyz": []
+  },
+  "conforme": true
+}

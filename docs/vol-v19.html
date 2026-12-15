@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Entre la pierre et la lumière · Le vol V19</title>
+<link rel="stylesheet" href="style.css">
+<style>
+main.wrap { max-width: 1180px; padding: clamp(26px,4vw,56px) 0 60px }
+main h1 { font-size: clamp(2.45rem,5.2vw,4.4rem); margin: 0 0 26px; line-height: 1.08 }
+video { display: block; width: 100%; height: auto; background: var(--ink); aspect-ratio: 1920/804 }
+main p { margin: 1rem 0 }
+main h2 { font-size: 1.8rem; margin: 2.2rem 0 .7rem }
+main .overline { margin: 0 0 .8rem }
+.links, .copies { display: flex; flex-wrap: wrap; gap: 10px 22px }
+.links { font-size: .95rem; font-weight: 600 }
+.copies { gap: 12px }
+.copies button { flex: 1 1 210px; border: 0; font: inherit; color: var(--paper); background: var(--ink); text-align: left; cursor: pointer; padding: 1rem 1.25rem }
+.copies button:hover { background: #36564e }
+.copies button:disabled { opacity: .65; cursor: wait }
+button:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px }
+.copies small { display:block; margin-top:.2rem }
+#etat { margin: .75rem 0; display: block }
+progress { width: 100%; accent-color: var(--ink) }
+.note { color: var(--sub); font-size: .93rem; max-width: 85ch }
+</style>
+</head>
+<body>
+<header class="wrap masthead">
+<a class="wordmark" href="index.html">Le Mont <i>en 3D</i></a>
+<a href="https://github.com/bdubois-builds/mont-saint-michel-3d/tree/main/Films/Atelier/Vol-V19">Dossier de tournage</a>
+</header>
+<main class="wrap">
+<p class="overline">Vol V19 · 90 secondes · 24 images/s</p>
+<h1>Entre la pierre et la lumière</h1>
+<video controls playsinline preload="none" poster="vol-v19.jpg" width="1920" height="804" aria-label="Traversée aérienne du Mont-Saint-Michel, version muette">
+<source src="Projection-V19.mp4" type="video/mp4">
+</video>
+<p>Cette projection est muette en attendant le nouveau mixage. La <a href="https://github.com/bdubois-builds/mont-saint-michel-3d/tree/main/Films/Archives/V18">V18 avec narration</a> reste disponible.</p>
+<p class="links">
+<a href="Projection-V19.mp4" download>Copie légère · 71 Mo</a>
+<a href="https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/refs/heads/main/Films/Archives/V19/Mont-Saint-Michel-V19-Dossier.zip">Caméra et montage · ZIP</a>
+<a href="https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/refs/heads/main/Films/Archives/V19/Comparer-les-vols.html">Comparatif hors ligne · HTML</a>
+</p>
+<h2>Télécharger les originaux</h2>
+<div class="copies">
+<button data-id="film">Film H.264 ↓<small>1 920 × 804 · 128 Mo</small></button>
+<button data-id="master">Master HEVC 10 bits ↓<small>2 560 × 1 072 · 235 Mo</small></button>
+<button data-id="modele">Maquette Blender ↓<small>Blender 4.5 LTS · 760 Mo</small></button>
+</div>
+<output id="etat" aria-live="polite"></output>
+<progress hidden aria-label="Part vérifiée du fichier"></progress>
+<p class="note">Gardez cet onglet ouvert pendant le téléchargement. Le navigateur vérifie chaque bloc avant de réunir le fichier en mémoire. Pour la maquette, privilégiez un ordinateur ou <a href="https://github.com/bdubois-builds/mont-saint-michel-3d/tree/main/Films/Archives/V19">le téléchargement par Python</a>.</p>
+<p class="note"><a href="https://github.com/bdubois-builds/mont-saint-michel-3d/blob/main/Films/Atelier/Vol-V19/Credits-V19.md">Crédits et licences</a> · Drones-Center pour le Centre des monuments nationaux, IGN, contributeurs d’OpenStreetMap et Poly Haven.</p>
+</main>
+<script>
+const base = 'https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/7d55d8c22bc8cc980a6bec407fbfaf43dfd2b8f6/Films/Archives/V19/';
+const indexSHA = '3f7fffb4acc366a92ab26fdaa02637c2034df3ce815ba3bc2ba693aed16caf46';
+const etat = document.querySelector('#etat');
+const barre = document.querySelector('progress');
+const boutons = document.querySelectorAll('button[data-id]');
+
+async function lire(nom, sha) {
+  for (let essai = 0; essai < 3; essai++) {
+    try {
+      const r = await fetch(base + nom, {cache: essai ? 'reload' : 'default'});
+      if (!r.ok) throw Error('HTTP ' + r.status);
+      const data = await r.arrayBuffer();
+      const h = new Uint8Array(await crypto.subtle.digest('SHA-256', data));
+      if (Array.from(h, b => b.toString(16).padStart(2, '0')).join('') !== sha) throw Error('Intégrité');
+      return data;
+    } catch (e) {
+      if (essai === 2) throw e;
+      await new Promise(resolve => setTimeout(resolve, 1000 * (essai + 1)));
+    }
+  }
+}
+
+async function recevoir(id) {
+  boutons.forEach(b => b.disabled = true);
+  etat.textContent = 'Vérification de l’index…';
+  try {
+    const index = JSON.parse(new TextDecoder().decode(await lire('index.json', indexSHA)));
+    const f = index.files.find(x => x.id === id);
+    const morceaux = [];
+    barre.value = 0;
+    barre.max = f.bytes;
+    barre.hidden = false;
+    for (const bloc of index.blocks.slice(f.first_block, f.first_block + f.block_count)) {
+      const data = await lire(bloc.name, bloc.sha256);
+      if (data.byteLength !== bloc.bytes) throw Error('Taille');
+      morceaux.push(data);
+      barre.value += data.byteLength;
+      etat.textContent = f.name + ' · ' + morceaux.length + ' / ' + f.block_count + ' blocs vérifiés';
+    }
+    const fichier = new Blob(morceaux, {type: id === 'modele' ? 'application/octet-stream' : 'video/mp4'});
+    if (fichier.size !== f.bytes) throw Error('Fichier incomplet');
+    const lien = document.createElement('a');
+    lien.download = f.name;
+    lien.href = URL.createObjectURL(fichier);
+    lien.textContent = 'Enregistrer ' + f.name;
+    etat.replaceChildren('Blocs vérifiés. ', lien);
+    lien.click();
+    setTimeout(() => {
+      URL.revokeObjectURL(lien.href);
+      if (lien.isConnected) etat.textContent = 'Blocs vérifiés. Consultez les téléchargements de votre navigateur.';
+    }, 120000);
+  } catch {
+    etat.textContent = 'Téléchargement interrompu. Réessayez ou utilisez le script Python ci-dessous.';
+  } finally {
+    barre.hidden = true;
+    boutons.forEach(b => b.disabled = false);
+  }
+}
+boutons.forEach(b => b.addEventListener('click', () => recevoir(b.dataset.id)));
+</script>
+</body>
+</html>

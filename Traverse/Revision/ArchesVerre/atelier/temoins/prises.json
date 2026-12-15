@@ -1,0 +1,38 @@
+{
+  "P044": {
+    "eye": [
+      21.943470963220292,
+      34.11442674504618,
+      80.35107879290328
+    ],
+    "target": [
+      31.897150542911053,
+      35.07581263263099,
+      82.50571327823604
+    ],
+    "fov": 48.064199452278544,
+    "roll": -0.4261531962701128,
+    "expo": 0.32,
+    "sujet": "Réfectoire vers la croix",
+    "repere": "Deux fenêtres hautes encadrent la croix au fond de la salle, dans l’axe de la table à bancs.",
+    "aspect": 0.6644444444444444
+  },
+  "P045": {
+    "eye": [
+      10.81864311602581,
+      29.972843275897258,
+      80.32405831158319
+    ],
+    "target": [
+      20.605784955852112,
+      32.025123619106125,
+      81.11736591626422
+    ],
+    "fov": 75.91163894940846,
+    "roll": 0.27837238169760914,
+    "expo": 0.49,
+    "sujet": "Réfectoire depuis le côté sud",
+    "repere": "Les colonnettes à droite et les entraits de la charpente convergent vers les deux lancettes et la croix.",
+    "aspect": 1.3333333333333333
+  }
+}

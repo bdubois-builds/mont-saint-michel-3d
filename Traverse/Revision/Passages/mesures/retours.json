@@ -1,0 +1,36 @@
+{
+  "retour sur le palier": {
+    "grille": {
+      "positions": 705,
+      "impacts_verticaux": 0,
+      "ecart_minimum_points_m": 0.103
+    },
+    "guide": {
+      "positions": 132,
+      "impacts_verticaux": 0,
+      "ecart_minimum_points_m": 1.365
+    },
+    "avec_deports_de_30_cm": {
+      "positions": 396,
+      "impacts_verticaux": 0,
+      "ecart_minimum_points_m": 1.065
+    }
+  },
+  "parapet du Châtelet": {
+    "grille": {
+      "positions": 705,
+      "impacts_verticaux": 0,
+      "ecart_minimum_points_m": 0.224
+    },
+    "guide": {
+      "positions": 132,
+      "impacts_verticaux": 0,
+      "ecart_minimum_points_m": 1.442
+    },
+    "avec_deports_de_30_cm": {
+      "positions": 396,
+      "impacts_verticaux": 0,
+      "ecart_minimum_points_m": 1.143
+    }
+  }
+}

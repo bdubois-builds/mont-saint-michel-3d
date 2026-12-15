@@ -1,0 +1,22 @@
+{
+  "source": "Cameras-des-deux-films.blend",
+  "sha256": "f99d379c9ec5a4d3c4df3b7dc5296c4b4a36ae7d41e3cd8df5218bfc7e8562d3",
+  "films": {
+    "Sous le chœur": {
+      "fps": 24,
+      "images": 2016,
+      "plans": 6,
+      "obturateur": 0.41999998688697815,
+      "source_script": "e544d8681478bfe2b727dd6399a7aa80fbce4b2d6e0f9cc4cd8c6a16c1d5cfcb",
+      "maquette_originale": "ae0b5c8bd78a4e1a547431618bd6e351a15ff7567fc6fb55c94d2959955ff20c"
+    },
+    "Vol sacré": {
+      "fps": 24,
+      "images": 1440,
+      "plans": 7,
+      "obturateur": 0.3400000035762787,
+      "source_script": "6bc4d822de130e76d855101af16de8e236403f8228036436091c99b8fbbaf7d8",
+      "maquette_originale": "ae0b5c8bd78a4e1a547431618bd6e351a15ff7567fc6fb55c94d2959955ff20c"
+    }
+  }
+}

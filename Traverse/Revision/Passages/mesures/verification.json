@@ -1,0 +1,298 @@
+{
+  "sha256": "c1557be86eac710f5572bd59972a12417fe8e601f1a58480fa507801ccbd25ae",
+  "film_inchange": true,
+  "images_identiques": 337,
+  "circulation_confirmee": true,
+  "maillages": {
+    "Montée • 01 • mur de la Grande Rue": {
+      "faces": 26302,
+      "aire_min_m2": 0.00011966301826760173,
+      "uv_plats": 0,
+      "materiaux": [
+        "Montée • Ragréage",
+        "Montée • Gris",
+        "Montée • Roux",
+        "Montée • Bleuté",
+        "Montée • Clair",
+        "Montée • Vieille rive",
+        "Montée • Couvertine",
+        "Montée • fer bruni du portillon"
+      ]
+    },
+    "Montée • 02 • coude et jardin": {
+      "faces": 49158,
+      "aire_min_m2": 0.00010133374598808587,
+      "uv_plats": 0,
+      "materiaux": [
+        "Montée • Ragréage",
+        "Montée • Gris",
+        "Montée • Roux",
+        "Montée • Bleuté",
+        "Montée • Clair",
+        "Montée • Vieille rive",
+        "Montée • Couvertine",
+        "Montée • fer bruni du portillon"
+      ]
+    },
+    "Montée • 03 • dernier lit des jardins": {
+      "faces": 23508,
+      "aire_min_m2": 0.00013406635844148695,
+      "uv_plats": 0,
+      "materiaux": [
+        "Montée • Ragréage",
+        "Montée • Gris",
+        "Montée • Roux",
+        "Montée • Bleuté",
+        "Montée • Clair",
+        "Montée • Vieille rive",
+        "Montée • Couvertine",
+        "Montée • fer bruni du portillon"
+      ]
+    },
+    "Montée • 04 • perron à deux niveaux": {
+      "faces": 11384,
+      "aire_min_m2": 0.00012943685578648,
+      "uv_plats": 0,
+      "materiaux": [
+        "Montée • Ragréage",
+        "Montée • Gris",
+        "Montée • Roux",
+        "Montée • Bleuté",
+        "Montée • Clair",
+        "Montée • Vieille rive",
+        "Montée • Couvertine",
+        "Montée • fer bruni du portillon"
+      ]
+    },
+    "Montée • 04 • retour du jardin": {
+      "faces": 3402,
+      "aire_min_m2": 0.00013108686835039407,
+      "uv_plats": 0,
+      "materiaux": [
+        "Montée • Ragréage",
+        "Montée • Gris",
+        "Montée • Roux",
+        "Montée • Bleuté",
+        "Montée • Clair",
+        "Montée • Vieille rive",
+        "Montée • Couvertine",
+        "Montée • fer bruni du portillon"
+      ]
+    },
+    "Montée • 05 • escalier du palier": {
+      "faces": 13344,
+      "aire_min_m2": 0.00011806610564235598,
+      "uv_plats": 0,
+      "materiaux": [
+        "Montée • Ragréage",
+        "Montée • Gris",
+        "Montée • Roux",
+        "Montée • Bleuté",
+        "Montée • Clair",
+        "Montée • Vieille rive",
+        "Montée • Couvertine",
+        "Montée • fer bruni du portillon"
+      ]
+    },
+    "Montée • 05 • portillon ouvert et grille à lames": {
+      "faces": 294,
+      "aire_min_m2": 0.0003449353389441967,
+      "uv_plats": 0,
+      "materiaux": [
+        "Montée • Ragréage",
+        "Montée • Gris",
+        "Montée • Roux",
+        "Montée • Bleuté",
+        "Montée • Clair",
+        "Montée • Vieille rive",
+        "Montée • Couvertine",
+        "Montée • fer bruni du portillon"
+      ]
+    },
+    "Montée • 05 • aile du soutènement": {
+      "faces": 6074,
+      "aire_min_m2": 0.00010391062824055552,
+      "uv_plats": 0,
+      "materiaux": [
+        "Montée • Ragréage",
+        "Montée • Gris",
+        "Montée • Roux",
+        "Montée • Bleuté",
+        "Montée • Clair",
+        "Montée • Vieille rive",
+        "Montée • Couvertine",
+        "Montée • fer bruni du portillon"
+      ]
+    },
+    "Montée • 05 • rive de la première volée": {
+      "faces": 9454,
+      "aire_min_m2": 0.00011325598461553454,
+      "uv_plats": 0,
+      "materiaux": [
+        "Montée • Ragréage",
+        "Montée • Gris",
+        "Montée • Roux",
+        "Montée • Bleuté",
+        "Montée • Clair",
+        "Montée • Vieille rive",
+        "Montée • Couvertine",
+        "Montée • fer bruni du portillon"
+      ]
+    },
+    "Montée • 06 • retour sur le palier": {
+      "faces": 1470,
+      "aire_min_m2": 0.0001204559812322259,
+      "uv_plats": 0,
+      "materiaux": [
+        "Montée • Ragréage",
+        "Montée • Gris",
+        "Montée • Roux",
+        "Montée • Bleuté",
+        "Montée • Clair",
+        "Montée • Vieille rive",
+        "Montée • Couvertine",
+        "Montée • fer bruni du portillon"
+      ]
+    },
+    "Montée • 06 • parapet du Châtelet": {
+      "faces": 50858,
+      "aire_min_m2": 0.00010341715096728876,
+      "uv_plats": 0,
+      "materiaux": [
+        "Montée • Ragréage",
+        "Montée • Gris",
+        "Montée • Roux",
+        "Montée • Bleuté",
+        "Montée • Clair",
+        "Montée • Vieille rive",
+        "Montée • Couvertine",
+        "Montée • fer bruni du portillon"
+      ]
+    },
+    "Montée • maison 088, essentes sur la Grande Rue": {
+      "faces": 7782,
+      "aire_min_m2": 0.0005952268838882446,
+      "uv_plats": 0,
+      "materiaux": [
+        "Maison 088 • essente patinée 01",
+        "Maison 088 • essente patinée 02",
+        "Maison 088 • essente patinée 03",
+        "Maison 088 • essente patinée 04",
+        "Maison 088 • essente patinée 05"
+      ]
+    },
+    "Montée • main courante du ressaut": {
+      "faces": 5636,
+      "aire_min_m2": 1.3307530025485903e-05,
+      "uv_plats": null,
+      "materiaux": [
+        "Abbaye • fer noir des mains courantes"
+      ]
+    },
+    "Montée • main courante du palier haut": {
+      "faces": 1798,
+      "aire_min_m2": 1.331605471932562e-05,
+      "uv_plats": null,
+      "materiaux": [
+        "Abbaye • fer noir des mains courantes"
+      ]
+    },
+    "Avant-porte • courtine et passage": {
+      "faces": 218,
+      "aire_min_m2": 0.019803300499916077,
+      "uv_plats": 0,
+      "materiaux": [
+        "Avant-porte • granit sous la pluie",
+        "Avant-porte • taille des claveaux"
+      ]
+    },
+    "Avant-porte • claveaux et piédroits": {
+      "faces": 376,
+      "aire_min_m2": 0.028237497434020042,
+      "uv_plats": 0,
+      "materiaux": [
+        "Avant-porte • granit sous la pluie",
+        "Avant-porte • taille des claveaux"
+      ]
+    },
+    "Avant-porte • assises du parapet": {
+      "faces": 78,
+      "aire_min_m2": 0.023682154715061188,
+      "uv_plats": 0,
+      "materiaux": [
+        "Avant-porte • granit sous la pluie",
+        "Avant-porte • taille des claveaux"
+      ]
+    },
+    "Montée • hortensias du jardin": {
+      "faces": 40446,
+      "aire_min_m2": 3.99726013711188e-06,
+      "uv_plats": null,
+      "materiaux": [
+        "Jardin • hortensia • Rameau",
+        "Jardin • hortensia • Pétiole",
+        "Jardin • hortensia • Limon",
+        "Jardin • hortensia • Sauge",
+        "Jardin • hortensia • Fougère",
+        "Jardin • hortensia • Pousse",
+        "Jardin • hortensia • Rose",
+        "Jardin • hortensia • Poudré",
+        "Jardin • hortensia • Lilas",
+        "Jardin • hortensia • Mauve",
+        "Jardin • hortensia • Cœur",
+        "Jardin • hortensia • Bouton"
+      ]
+    },
+    "Montée • retour du giron au jardin": {
+      "faces": 20,
+      "aire_min_m2": 0.00014688850205857307,
+      "uv_plats": null,
+      "materiaux": [
+        "Montée • granit bouchardé et usure du nez"
+      ]
+    },
+    "Montée • grille du haut de la Grande Rue": {
+      "faces": 260,
+      "aire_min_m2": 1.283384335692972e-05,
+      "uv_plats": null,
+      "materiaux": [
+        "Montée • ombre du collecteur",
+        "Montée • cadre en fonte grisée",
+        "Montée • fonte polie du caniveau"
+      ]
+    },
+    "Chevet • éperon et gâble de la Dentelle": {
+      "faces": 10506,
+      "aire_min_m2": 1.1780483873735648e-05,
+      "uv_plats": 0,
+      "materiaux": [
+        "Arcs-boutants • pierre grise et lichens des glacis",
+        "Pinacles • Crochets exposés",
+        "Pinacles • Sous les gâbles",
+        "Pinacles • Ciel de la tour"
+      ]
+    },
+    "Chevet • éperon de rive E01": {
+      "faces": 4604,
+      "aire_min_m2": 1.603212695044931e-05,
+      "uv_plats": 0,
+      "materiaux": [
+        "Arcs-boutants • pierre grise et lichens des glacis",
+        "Pinacles • Crochets exposés",
+        "Pinacles • Sous les gâbles",
+        "Pinacles • Ciel de la tour"
+      ]
+    },
+    "Chevet • éperon de rive E02": {
+      "faces": 4604,
+      "aire_min_m2": 1.602739212103188e-05,
+      "uv_plats": 0,
+      "materiaux": [
+        "Arcs-boutants • pierre grise et lichens des glacis",
+        "Pinacles • Crochets exposés",
+        "Pinacles • Sous les gâbles",
+        "Pinacles • Ciel de la tour"
+      ]
+    }
+  }
+}

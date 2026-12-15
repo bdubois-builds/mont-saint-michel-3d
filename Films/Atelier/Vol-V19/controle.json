@@ -1,0 +1,116 @@
+{
+  "poses": 2088,
+  "sha256": {
+    "envol": "aacdb16e6b9e4b38ed8c2bca3b7914a5d4829906a792c92333f470b88237f083",
+    "ascension": "ad834d803438df134b93f311ceed9a58fe7ef64224fa1a4a7ed95a7af730e288",
+    "village": "b43118d508a632c5f787fd199f3725d80e120cecbfaa799fc7a1c1d8c204dbae",
+    "nef": "9da12c476fcff435742f4b223ebfe5db7220d7e576da49eddf7befe42aa45be8",
+    "final": "cbe6f76b4a2165468c1eb9a73ba8fbe6530080345015724f85d082c7b6f8e7cb"
+  },
+  "intervalles": 2084,
+  "maillages": 4941,
+  "candidats": 190,
+  "methode": "5 sondes du plan proche et 1 segment vers la pose suivante, hors coupes à 877 (verre du triplet), 1944 et 2016. Maillages de la scène et instances de collections à 398, hors instances procédurales. Minima plafonnés à 1 mètre autour de l’œil et 3 mètres sur l’axe caméra.",
+  "coupes": [
+    877,
+    1944,
+    2016
+  ],
+  "minima": {
+    "reflet": [
+      1.0,
+      null,
+      null
+    ],
+    "orbite": [
+      1.0,
+      null,
+      null
+    ],
+    "Triplet": [
+      0.18626,
+      876,
+      "Les trois baies • banquettes, embrasures et pierres de taille"
+    ],
+    "Ascension": [
+      0.17371,
+      877,
+      "Les trois baies • banquettes, embrasures et pierres de taille"
+    ],
+    "Village": [
+      0.65149,
+      1298,
+      "Baies   ·   Maison.045"
+    ],
+    "nef": [
+      0.75793,
+      1752,
+      "Portail ouest • chêne et bleu de Prusse"
+    ],
+    "ogives": [
+      1.0,
+      null,
+      null
+    ],
+    "large": [
+      0.27702,
+      2059,
+      "Colonnette • plinthe octogonale, tore et tailloir.115"
+    ]
+  },
+  "minima_sur_axe": {
+    "reflet": [
+      3.0,
+      null,
+      null
+    ],
+    "orbite": [
+      3.0,
+      null,
+      null
+    ],
+    "Triplet": [
+      0.18628,
+      876,
+      "Les trois baies • banquettes, embrasures et pierres de taille"
+    ],
+    "Ascension": [
+      3.0,
+      null,
+      null
+    ],
+    "Village": [
+      3.0,
+      null,
+      null
+    ],
+    "nef": [
+      2.11993,
+      1644,
+      "Abbatiale"
+    ],
+    "ogives": [
+      3.0,
+      null,
+      null
+    ],
+    "large": [
+      0.58416,
+      2048,
+      "Colonnette • plinthe octogonale, tore et tailloir.115"
+    ]
+  },
+  "voisins_moins_de_20cm": [
+    [
+      876,
+      "Les trois baies • banquettes, embrasures et pierres de taille",
+      0.18626
+    ],
+    [
+      877,
+      "Les trois baies • banquettes, embrasures et pierres de taille",
+      0.17371
+    ]
+  ],
+  "intersections": []
+}

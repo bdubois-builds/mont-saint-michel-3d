@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mont-Saint-Michel · Revue photographique</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f5ef;color:#183336;font:15px/1.48 system-ui,sans-serif}
+header{background:#193637;color:#fffcf2}header>div,main{width:min(96%,1600px);margin:auto;padding:0 1.2vw}
+header>div,.ligne,nav,.gauche,.boutons{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+header>div,.ligne,nav{justify-content:space-between}
+header>div{padding-block:15px}header h1{font:normal clamp(24px,2.3vw,36px) Georgia,serif;letter-spacing:-.025em;margin:0}header small{color:#e0bb87}
+small,.caps,figcaption{font:600 11px/1.5 system-ui,sans-serif;letter-spacing:.115em;text-transform:uppercase}
+small,.caps{color:#526764}
+main{padding-top:18px;padding-bottom:28px}
+select,button{border:1px solid #a9b6ae;background:#fffef9;border-radius:5px;color:inherit;font:inherit;padding:8px 13px;min-height:40px;cursor:pointer}
+select{max-width:min(360px,92vw);text-overflow:ellipsis}
+button:hover,select:hover{background:#eeebdf;border-color:#42685d}
+button[aria-pressed=true]{background:#1e5552;color:white;border-color:#1e5552}
+:focus-visible{outline:3px solid #c99150;outline-offset:2px}
+.num{font-variant-numeric:tabular-nums;text-align:center;min-width:75px}
+nav{border-bottom:1px solid #cfcfc3;padding-bottom:15px}
+h2{font:normal clamp(24px,2.45vw,40px)/1.14 Georgia,serif;letter-spacing:-.025em;margin:3px 0}
+.ligne{margin:15px 0} .boutons{gap:0}.boutons button{border-radius:0}.boutons button+button{border-left:0}
+.boutons button:first-child{border-radius:6px 0 0 6px}.boutons button:last-child{border-radius:0 6px 6px 0}
+#galerie{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:9px}
+figure{margin:0;background:#112729;position:relative;border-radius:6px;overflow:hidden}
+figcaption{padding:9px 13px;display:flex;justify-content:space-between;align-items:center;color:#f9f6ea;background:#244343}
+figure.final figcaption{color:#fff5d6;background:#23615a}
+figure.reference figcaption{background:#6b5a45}
+figure img{display:block;width:100%;height:clamp(265px,43vh,600px);object-fit:contain;cursor:zoom-in}
+#galerie.solo img{height:65vh}#galerie.double img{height:56vh}
+#galerie .dessus{position:absolute;bottom:0;left:0;clip-path:inset(0 0 0 var(--x,50%));pointer-events:none}
+#galerie .barre{position:absolute;left:var(--x,50%);top:36px;bottom:0;border-left:2px solid white;pointer-events:none;filter:drop-shadow(1px 0 2px #0008)}
+#glissiere{width:min(90%,640px);margin:13px auto;accent-color:#1e5552;display:block}
+[hidden]{display:none!important}
+#note{display:grid;grid-template-columns:1.3fr 1fr;gap:3vw;border-bottom:1px solid #cfcfc3;padding:16px 0}
+p{margin:4px 0}#constat{font:normal clamp(17px,1.28vw,21px)/1.46 Georgia,serif}#credit,#technique,details{font-size:13px;color:#48615f}
+#credit{overflow-wrap:anywhere}#technique{padding-top:8px;font-variant-numeric:tabular-nums}a{color:#20575b;text-underline-offset:2px}
+summary{cursor:pointer;font-weight:600;padding:9px 0}details p{max-width:110ch}
+dialog{width:100vw;max-width:100%;height:100vh;max-height:100%;border:none;background:#0d2425;color:white;padding:10px;text-align:center}
+dialog img{width:100%;height:calc(100% - 60px);object-fit:contain;cursor:zoom-in}
+dialog img.zoom{width:auto;min-width:100%;height:auto;cursor:zoom-out}dialog button{position:fixed;right:20px;top:20px;color:#183336}dialog p{padding:8px}
+@media(max-width:800px){.gauche{flex:1 1 100%;width:100%}select{flex:1;min-width:125px;font-size:14px;width:100%}nav,.ligne{gap:8px}
+#galerie{grid-auto-flow:row;grid-template-columns:repeat(2,minmax(0,1fr))}
+#galerie.solo{grid-template-columns:1fr}
+#galerie.triple figure:first-child{grid-column:1/-1}
+figure img,#galerie.double img{height:30vh}
+#galerie.double figure img{height:36vh}
+#galerie.solo img{height:53vh}
+#note{grid-template-columns:1fr;gap:12px}figcaption{letter-spacing:.04em;font-size:10px;padding:8px}#galerie.triple figure:not(:first-child) figcaption{height:46px}
+header>div{gap:4px}header small{font-size:10px}
+button{font-size:13px;padding:7px 11px}
+}
+</style>
+<header><div><h1>Mont-Saint-Michel</h1><small>La Traversée &nbsp; / &nbsp; Revue photographique</small></div></header>
+<main>
+<nav aria-label="Choix de la vue">
+<div class="gauche"><select id="partie" aria-label="Filtrer par secteur"></select><select id="vues" aria-label="Point de vue"></select></div>
+<div class="gauche"><button id="prec" aria-label="Vue précédente">←</button><span id="numero" class="num"></span><button id="suiv" aria-label="Vue suivante">→</button><button id="photos" aria-pressed="false">Avec photo</button></div>
+</nav>
+<div class="ligne">
+<div aria-live="polite"><small id="rubrique"></small><h2 id="titre"></h2></div>
+<div class="boutons" aria-label="Mode de comparaison"><button data-mode="tous">Ensemble</button><button data-mode="duo">Photo et révision</button><button data-mode="glisse">Avant / après</button></div></div>
+<section id="galerie" aria-label="Images de comparaison"></section>
+<input type="range" min="0" max="100" value="50" hidden id="glissiere" aria-label="Part du rendu avant correction">
+<section id="note"><div><small>Observation</small><p id="constat"></p></div><div><small id="legenderef"></small><p id="indication"></p><div id="credit"></div></div></section>
+<div id="technique"></div>
+<details><summary>Méthode, sources et limites</summary>
+<p id="compte"></p>
+<p>Le premier rendu réunit les branches 3D du dépôt et les 15 configurations du bourg. Le second utilise la copie révisée. Tous deux ont été recalculés sur la scène complète avec Blender 4.5.17 et Cycles, à l’image 398. Le point de vue, l’optique, l’exposition et les réglages de calcul sont identiques pour chaque paire. Certaines sources de lumière locales ont été corrigées dans le modèle.</p>
+<p>Les images débruitées à basse résolution servent à examiner la composition. Le grain des matériaux, les sculptures et les ombres fines sont à contrôler à plus haute définition. Un cliché pris à une autre date ou depuis le sol permet d’identifier des formes communes, sans garantir une superposition. Les dix intérieurs du bourg sont des restitutions libres.</p>
+<p>Raccourcis clavier ← et → pour changer de vue. Cliquer sur une image pour l’agrandir. En mode avant / après, déplacer le curseur sous la vue pour séparer les deux rendus.</p>
+<p><a href="https://github.com/bdubois-builds/mont-saint-michel-3d" target="_blank" rel="noopener">Mont-Saint-Michel — La Traversée</a>, restitution adaptée, CC BY 4.0. Photogrammétrie de Drones-Center pour le Centre des monuments nationaux, CC BY 4.0. Relief et LiDAR © IGN. Cartographie © contributeurs d’OpenStreetMap, ODbL. Matériaux Poly Haven. Crédits complets et base cartographique dans le dossier Blender. Chaque photographie est reproduite sous la licence indiquée.</p>
+</details>
+</main>
+<dialog id="grand"><p id="titreGrand"></p><button id="fermer">Fermer ×</button><img id="imageGrand" alt=""></dialog>
+<script>
+const catalogue=__EPREUVES__, images=__IMAGES__;
+const $=id=>document.getElementById(id), parId=new Map(catalogue.map(x=>[x.id,x]));
+let serie=catalogue,mode='tous',filtre=false;
+const select=$('vues'),theme=$('partie'),album=$('galerie'),range=$('glissiere');
+theme.add(new Option('Tous les secteurs',''));
+for(const t of new Set(catalogue.map(x=>x.theme)))theme.add(new Option(t,t));
+function texte(id,t){$(id).textContent=t}
+function menu(pref){
+ serie=catalogue.filter(x=>(!theme.value||x.theme===theme.value)&&(!filtre||x.photo));
+ if(!serie.length){theme.value='';return menu(pref)}
+ select.replaceChildren(...serie.map(x=>new Option(x.titre,x.id)));
+ if(serie.some(x=>x.id===pref))select.value=pref;
+ montrer()
+}
+function lien(label,url){
+ if(!url||!/^https?:\/\//.test(url))return document.createTextNode(label);
+ const a=document.createElement('a');a.href=url;a.textContent=label;a.target='_blank';a.rel='noopener noreferrer';return a
+}
+function cadre(label,cle,classe){
+ const f=document.createElement('figure'),cap=document.createElement('figcaption'),i=new Image(),plus=document.createElement('span');
+ f.className=classe;cap.textContent=label;plus.textContent='+';cap.append(plus);i.src=images[cle];i.alt=label+' · '+parId.get(select.value).titre;
+ i.tabIndex=0;i.setAttribute('role','button');i.onclick=e=>{const g=$('imageGrand'),apres=f.querySelector('.dessus');
+ const cible=apres && e.offsetX>i.offsetWidth*Number(range.value)/100 ? apres:i;
+ g.className='';g.src=cible.src;g.alt=cible.alt;texte('titreGrand',cible.alt);$('grand').showModal()};
+ i.onkeydown=e=>{if(e.key==='Enter')i.click()};f.append(cap,i);album.append(f);return f
+}
+function montrer(){
+ const d=parId.get(select.value),p=d.photo,m=d.meta;
+ if(!d)return;
+ const effectif=mode==='duo'&&!p?'tous':mode;
+ for(const b of document.querySelectorAll('[data-mode]')){
+  b.setAttribute('aria-pressed',String(b.dataset.mode===effectif));b.hidden=b.dataset.mode==='duo'&&!p
+ }
+ texte('numero',(serie.indexOf(d)+1)+' / '+serie.length);
+ texte('rubrique',d.theme);texte('titre',d.titre);texte('constat',d.texte);texte('credit','');
+ texte('legenderef',p?'Référence':'Vue de contrôle');
+ texte('indication',p?(p.note||'Perspective rapprochée pour comparer les volumes et les matériaux.'):'Aucun cliché suffisamment proche pour ce cadrage. Comparaison entre les deux états de la scène.');
+ if(p)$('credit').append(lien(p.author+' · '+decode(p.title),p.page_url),' · ',lien(p.license,p.license_url));
+ album.replaceChildren();range.hidden=effectif!=='glisse';range.value=50;range.oninput();
+ if(effectif==='glisse'){
+  const f=cadre('Avant   /   Révision',d.avant,'final');
+  const i=new Image();i.className='dessus';i.src=images[d.apres];i.alt='Après correction';const trait=document.createElement('span');trait.className='barre';f.append(i,trait)
+ }else{
+  if(p)cadre('Référence',p.sha256,'reference');
+  if(effectif!=='duo')cadre('Avant · branches réunies',d.avant,'');
+  cadre('Après · révision',d.apres,'final')
+ }
+ album.className=['','solo','double','triple'][album.children.length];
+ texte('technique',m.camera+'  ·  '+m.taille.join(' × ')+' px  ·  '+m.echantillons+' échantillons  ·  '+(m.projection==='PANO'?'Fisheye ':'')+m.focale.toFixed(1).replace('.',',')+' mm  ·  Exposition '+m.exposition.toFixed(2).replace('.',',')+' IL');
+ try{history.replaceState(null,'','#'+d.id)}catch(e){}
+}
+function decode(t){try{return decodeURIComponent(t).replaceAll('_',' ')}catch(e){return t}}
+function pas(i){select.selectedIndex=(select.selectedIndex+i+serie.length)%serie.length;montrer()}
+$('prec').onclick=()=>pas(-1);$('suiv').onclick=()=>pas(1);select.onchange=montrer;theme.onchange=()=>menu();
+$('photos').onclick=()=>{filtre=!filtre;$('photos').setAttribute('aria-pressed',String(filtre));
+ for(const op of theme.options)op.disabled=filtre&&!!op.value&&!catalogue.some(v=>v.theme===op.value&&v.photo);menu(select.value)};
+for(const b of document.querySelectorAll('[data-mode]'))b.onclick=()=>{mode=b.dataset.mode;montrer()};
+range.oninput=()=>album.style.setProperty('--x',range.value+'%');$('imageGrand').onclick=()=>$('imageGrand').classList.toggle('zoom');$('fermer').onclick=()=>$('grand').close();
+document.onkeydown=e=>{if($('grand').open||['INPUT','SELECT'].includes(e.target.tagName))return;if(e.key==='ArrowRight')pas(1);if(e.key==='ArrowLeft')pas(-1)};
+texte('compte',catalogue.length+' cadrages, dont '+catalogue.filter(x=>x.photo).length+' avec référence photographique ou document d’archive.');
+menu(location.hash.slice(1)||'Portail');
+</script>
+</html>

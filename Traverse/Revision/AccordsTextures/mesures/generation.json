@@ -1,0 +1,170 @@
+{
+  "scene": "Traverse-Textures.blend",
+  "sha256": "e708a58b0590c67171187bd5505f113df9c0f6b2e2b2e64ed5fe3946bb01ca4d",
+  "rendus": {
+    "apres/21-Arcature.png": {
+      "sha256": "95c6e4b0f98528054e7ba92672f5614217b66eb1b83ed380e18b0830e0be0431",
+      "cadre": "29c172310cdc393419bc8b01f8e357330569463845b7cee94f9ca17f9af2872a"
+    },
+    "apres/19-Beffroi.png": {
+      "sha256": "bca6923760f4b7add865d5b98d5690c4de1c1af706941ffbb12173c5358dbc37",
+      "cadre": "93548ff2460d7a2b76300ee9f77e3dbbe28de819bd3591387d6ce4894b3922b4"
+    },
+    "apres/20-Clocher.png": {
+      "sha256": "8d26baa00f152b635e2c6f2bf9b629d9e6eb0dc69f4780aa33d67f548a6c4298",
+      "cadre": "547d082bc815e372f759682c22318089e07dbf3984c3d570d831e3829ef10874"
+    },
+    "apres/27-Rue-nord.png": {
+      "sha256": "b416fde8635aa61c88fb1dae902931d2dbf3df6128296863dbb9da143b1603e0",
+      "cadre": "2042d5d657534db3443f2c2b50894046c8b6359e09298fe08e2103a17c212a6e"
+    },
+    "apres/25-Réfectoire.png": {
+      "sha256": "4c7d3d9eb4642dae8b237968305d8c378596e5e99ae240534fe20c1a1232e59e",
+      "cadre": "a9ebf24503c7b82d0d6451d441036216671fdd63308083001c7bc2cf42e73889"
+    },
+    "apres/26-Lancettes.png": {
+      "sha256": "f7fb95f6ceaca1305b8ee245099f691c57649b6339ef83994f2aa22b4f97413d",
+      "cadre": "87e4d32c8b502610e8e049e472e47191dd74fad3db7312ae1a9b3ac31bb190c0"
+    },
+    "apres/31-Nord.png": {
+      "sha256": "7a801d0cf68fabf853439803fc18746aaa8e261bd322591c961260ba5b56fc6d",
+      "cadre": "712d7b8f508bf78f3fc57a67031b2016ce4395d34e7082e3690d79388a13a437"
+    },
+    "apres/32-Retour-ouest.png": {
+      "sha256": "abfbe7a192db3943eb594679d3e20cc6cab773b418ccd96ebb6a5f06518c1040",
+      "cadre": "1fd6c241a4b4bd082fe916573f04b012bcb5af45e3f61cbf2ca96738cce8af76"
+    },
+    "apres/34-Baie.png": {
+      "sha256": "1186715038901fd8aea4afee477ee1d4e478b37c545d3ded5244096058233075",
+      "cadre": "627d1eac931e08f2443f0eb9a8c62f1cad2476dbfb3259eb608e71dc895a61e2"
+    },
+    "apres/28-Ardoises.png": {
+      "sha256": "dd1c84c4143d7a56e727136c5296765905f289aa645eac8a267f5be270b10b12",
+      "cadre": "649b602e40080d463653e45aeaf18e841d66146141cb8b05b8c29d0749539395"
+    },
+    "apres/29-Chevet.png": {
+      "sha256": "b95a78e9d261d250abb7f94f8638bb5559a8fdbb17f2c072910f471239c60ee0",
+      "cadre": "5f5e8ea20033af8680e5dfd8cd4b72a509f559d227bf96aa60fa9e92d1872466"
+    },
+    "apres/13-Triplet.png": {
+      "sha256": "11de60623576872475c53be044304c83290b52f7bec99064d96b9731479c828d",
+      "cadre": "e6e297ec8eac2123f610c9d8aca4b942e8ccc5ea2ca1022a42da38fc1a30abd6"
+    },
+    "apres/01-Soutien.png": {
+      "sha256": "336caa8ced85c032b096931c0ab127984f40723ffd4bb383e4fddb3a3ddda1d6",
+      "cadre": "9ab9299b1063e6344764a8defffb3e1eed8a3bde9a750280e560cf07ba27d56a"
+    },
+    "apres/04-Terrasse.png": {
+      "sha256": "adfb599b62eaccb411af93cf7f69ce42179427a04368900d4bef34cded6ec5eb",
+      "cadre": "34a7ce7dc650e111e5fd42848b3dc37043347072fb0d9d1db53ab7b98a5cab18"
+    },
+    "apres/07-Logis.png": {
+      "sha256": "d571d1d34f806cbf76013880df31e1a232890f4042347592d6752e28f7fcdb28",
+      "cadre": "8b7203fd8f3c798b6a5b16555e9f615f8c6552566e448b93ef67f35c99c1802e"
+    },
+    "apres/16-Pignon.png": {
+      "sha256": "28e9b0318bf632cd43378aae6eb917b81d9f6b8ab9355a027b5626aebcfb8b97",
+      "cadre": "bbf5bd5d4ddb1388b1755a677e8d3ad1c234b798dbd97da71f195f9051e38533"
+    },
+    "apres/11-Voussures.png": {
+      "sha256": "c46b1bc958cab57d4057966a58ded6db830998331b034ef40b49656fdefe5ece",
+      "cadre": "2b887c0e3d36da5d4cdd744e466d750ac3aace4fe1b05b0610323c951492c192"
+    },
+    "apres/03-Passage.png": {
+      "sha256": "04882e8ab620ded5c8e3f82feaa1485427be1db2c4d2e4eb3d9fc72ea10a6ba0",
+      "cadre": "bbf233facb4b554238019846d849456488571de29e64cda9b14d0d340251bd31"
+    },
+    "apres/02-Contreplongee.png": {
+      "sha256": "498e9b74ca99c3d2a88640bc059fc1b3fd49d6d9cb87b51839d756ecc7e9dd66",
+      "cadre": "a51ae70f5e42dbb09d5242156cf5a8619ac503187125800449b11887cb441c0c"
+    },
+    "apres/09-Alignement.png": {
+      "sha256": "9f657307b761b3a89d92b4330d8cc1dee8353c9d83d2c01d3bbb6dc36bd17ac9",
+      "cadre": "b2176b257c1120243cd4048378c51cee3dc3362588c5baf5e91dfcd4dc160453"
+    },
+    "apres/14-Ouest.png": {
+      "sha256": "ec3f5a97d97dc0eadba1609c7bc26bef908fef641e913934e3339361f2497dd9",
+      "cadre": "942a8da0873bd307b42a1168dec327bd7f538edb563a051859b3d0950334f43a"
+    },
+    "apres/15-Jardin.png": {
+      "sha256": "52d68c5f8a151bd5d00aa3107be99e2a8bddce0790a222a9cb91d6687c31e122",
+      "cadre": "f1a669d69d202ad081e79a23d42bfc01d47455af9870d5638cb23fc41f866003"
+    },
+    "apres/08-Retour.png": {
+      "sha256": "01231db1edae06839bbc3ea9f031b10efb366c1bbbd6945e453723ece9ca32d6",
+      "cadre": "b78a58dc0949c7769ca2b4351fb4340b6f9f0e6d54360e7f1ff685647dc5cfb2"
+    },
+    "apres/05-Etage.png": {
+      "sha256": "0ff251219602d45014ed7afadbd5840dab566d867761f2fb57f0de191b625059",
+      "cadre": "951536ea7a852552f6df4a99512cc47764009831a01cdea3797a3e6d6d005498"
+    },
+    "apres/06-Socle.png": {
+      "sha256": "3d726a9380d9b1f5cc6d53b92abea4a94424c9b5793ccabe4228e89e856f2350",
+      "cadre": "c895e325d72bd1fd44a42ab968f42df3b9a5475d43c4e81623215046b765d205"
+    },
+    "apres/10-Portail.png": {
+      "sha256": "55b29b9408ec69b95db2a265f4c556c54c9a72080cec0e9ce60b900f4627d16b",
+      "cadre": "bbbf4a580f6adaca63cad0df47c961117ade31475bb1229e73432e85202ad549"
+    },
+    "apres/12-Degré.png": {
+      "sha256": "c36a0c7f8037fe69902bffa79b295eadef9925fcb70d398a27e32d63eeb78c4d",
+      "cadre": "e93eb0a27d3c37087ea7db9f96970f998208873b79b4a7e14692880309cb862b"
+    },
+    "apres/17-Ébrasement.png": {
+      "sha256": "07ec70371db8480a197ed11b3929aa9a8801b0b68ea7ae723e6ea5a6a3cc887a",
+      "cadre": "80653877042fb78191288512659204546908a826ca441321bdb4b5af496a97c1"
+    },
+    "apres/18-Recul.png": {
+      "sha256": "ace81e384247f6a1e15e2b8462c00042bf70576f5e5fba80e15035f2a2fff5d4",
+      "cadre": "cdef94026025cf586a02a796802b28a42d35a326594c3d2524bfcf6943a33876"
+    },
+    "apres/22-Degré-haut.png": {
+      "sha256": "0d4ffbd48bdb816fbc762ce590806d284998afda84ef97725a0a3e251c3dbc28",
+      "cadre": "c7b07b81a05ac65258e96d96e5964390129b09c58f14e7c9f8fa316a81a5140a"
+    },
+    "apres/23-Sud.png": {
+      "sha256": "9e3ee4bb8fbb8923b99bb4669aabed838357c6d7f2c865a1d63b6514f52b1f82",
+      "cadre": "698e325d1a6d6889b1598ef5ee75ed6a6fc17ac059ddaa0964db5bca67f93e3b"
+    },
+    "apres/24-Calage.png": {
+      "sha256": "5ee72f998b7c2a64d80ecc431b10ac5becbc300e2ff3d9792ebe6321860d6bbc",
+      "cadre": "edf27af77afe741d848606f56ae954c300a42d48cb7ce8242981ebb823472b33"
+    },
+    "apres/30-Culées.png": {
+      "sha256": "fd328b3e1b1b752378f3ac6a9c421f1ba8b48352dc157523325e7e888ffdf42e",
+      "cadre": "3ea381bd46abaa4e63195124d6ec64f92b0571569417c060fa5d9fd168061251"
+    },
+    "apres/33-Flèche.png": {
+      "sha256": "dde221467382dbbe1f2aefe715736f74b5d208d61450754f1a15d4adf80ba119",
+      "cadre": "0e1a837109c6d8582ac8a4ff1030d51a23c3635178149d1e025c44d105e9299d"
+    },
+    "details/27-Rue-nord.png": {
+      "sha256": "d2cd0143121fd03f71b7926eadf3e35eab8950ebcc2be4c5dae46dd75b700ba5",
+      "cadre": "ced300b57b2ca6dd79ec2396fb8b30aaef0545fdfe2dd6ff109d6d84880e36f0"
+    },
+    "details/13-Triplet.png": {
+      "sha256": "84564d9108927f11c4de76cc110977146390f3f9975f6240c38a59cacb78f0e4",
+      "cadre": "a7d7f1bea4f91d29c8b426ba821af680f912645202421ffe97d886dcf399cc10"
+    },
+    "details/29-Chevet.png": {
+      "sha256": "6dbe416c2024edd4e8243f09daab33a26fae4a82acca6c64c511ad03e1821d6c",
+      "cadre": "52bacd016e7ecf47178a2a46c5ac2b955638f3ab960f4c45fd2e4dfa9d6d759b"
+    },
+    "soleil/13-Triplet.png": {
+      "sha256": "722a380902d3757b1608b7b7ddd0cc4a7235745d37b340442db966c362422f33",
+      "cadre": "e6e297ec8eac2123f610c9d8aca4b942e8ccc5ea2ca1022a42da38fc1a30abd6"
+    },
+    "soleil/16-Pignon.png": {
+      "sha256": "240e9f930ec6d90ab9016a28b4a07aab694d3443656bf6da4ade5dd5362a5386",
+      "cadre": "bbf5bd5d4ddb1388b1755a677e8d3ad1c234b798dbd97da71f195f9051e38533"
+    },
+    "soleil/19-Beffroi.png": {
+      "sha256": "d1a651e2f6c8dcec73a784ad2ef469cc7ef8f52314a34c4c83ca329f9fb138fb",
+      "cadre": "93548ff2460d7a2b76300ee9f77e3dbbe28de819bd3591387d6ce4894b3922b4"
+    },
+    "soleil/21-Arcature.png": {
+      "sha256": "0a97e40f86326790a0aad1e0d8f93a9ae6347d32670d528211002cbfb568de9d",
+      "cadre": "29c172310cdc393419bc8b01f8e357330569463845b7cee94f9ca17f9af2872a"
+    }
+  }
+}

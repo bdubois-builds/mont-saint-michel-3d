@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Façades de l’abbaye · Mont-Saint-Michel</title>
+<style>
+*{box-sizing:border-box} :root{--bg:#f5f3ec;--ink:#172d34;--br:#d5d5cb;--d:#12262d;--soft:#5d6e70;--iv:#fffef9;--accent:#9a481d}
+body{margin:0;color:var(--ink);background:var(--bg);font:14px/1.45 Arial,sans-serif}a{color:inherit;text-decoration:underline;text-underline-offset:3px}button,input,select{font:inherit;color:inherit}button,select{cursor:pointer}button{background:transparent;border:0;padding:0;transition:background .14s,color .14s}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #3e9fbd;outline-offset:2px}button:hover{background:#e6e6dc}small,h3{font-size:10px;text-transform:uppercase;letter-spacing:.15em;font-weight:700}header,.line,nav,.tool,#marque,.bar{display:flex;align-items:center;gap:12px}
+header{justify-content:space-between;background:var(--d);color:var(--bg);height:72px;padding:0 32px}
+#marque{gap:17px}svg{display:block}#marque svg{color:#dfbd79;width:33px}#marque span{font:normal 27px/1.22 Georgia,serif}#marque small{color:#d8b775;display:block;font-size:9px;letter-spacing:.22em}
+header button{color:#f3e7cd;border:1px solid #668186;padding:8px 15px;border-radius:40px;font-size:13px} header button:hover{background:#30464d}
+#base{display:grid;grid-template-columns:266px minmax(0,1fr);max-width:1760px;margin:auto}
+aside{height:calc(100dvh - 72px);position:sticky;top:0;border-right:1px solid var(--br);display:flex;flex-direction:column}
+#filtre{padding:19px 16px 13px;border-bottom:1px solid var(--br)}.line{justify-content:space-between}
+select{border:1px solid #bac3bf;padding:8px 9px;border-radius:5px;max-width:100%;background:var(--iv)}
+#liste{overflow:auto;scrollbar-width:thin;padding:6px 9px 20px;flex:1}#liste button{display:grid;grid-template-columns:57px 1fr;align-items:center;gap:11px;width:100%;text-align:left;border-radius:5px;font-size:13px;line-height:1.24;padding:8px 9px;margin:2px 0}#liste small{display:block;color:var(--soft);letter-spacing:.09em;font-size:9px;margin-bottom:4px}
+#liste button[aria-current=true]{background:#dbe6e3;box-shadow:inset 3px 0 #216b73;color:#0e3d42}
+#liste img{width:57px;height:46px;object-fit:cover;border-radius:2px}
+main{min-width:0;padding:22px clamp(17px,3vw,55px) 24px}
+#sect{color:var(--accent)}h1,h2{font:normal clamp(26px,2.6vw,42px)/1.13 Georgia,serif;letter-spacing:-.022em;margin:4px 0 0}nav{gap:7px}nav button,.tool button,.bar button,.x{height:36px;border-radius:5px;border:1px solid #bfc6be;padding:0 13px;background:#fafaf6}nav button,.x{width:39px;padding:0;font-size:20px}nav span{font-size:13px;font-variant-numeric:tabular-nums;margin-right:6px}
+.tool{gap:4px;flex-wrap:wrap;margin:16px 0 12px}.tool button{background:none;border:1px solid transparent;font-size:13px;padding:0 11px}.tool button:hover{background:#e7e6dd}.tool button[aria-pressed=true]{color:white;background:#244851}.tool .big{margin-left:auto;border-color:var(--br)}
+#stage{background:#0e191f;position:relative;color:#fff;border-radius:6px;display:flex;gap:1px;justify-content:center;overflow:hidden;height:clamp(330px,calc(100dvh - 382px),825px)}
+figure{position:relative;margin:0;min-width:0;flex:1;overflow:hidden}figure+figure{border-left:1px solid #3d494e}figure img{position:absolute;width:100%;height:100%;object-fit:contain;inset:0;user-select:none;pointer-events:none}
+figure .etiquette{position:absolute;z-index:3;left:11px;top:11px;padding:6px 10px;font-weight:600;letter-spacing:.08em;border-radius:3px;text-transform:uppercase;font-size:10px;background:#09181dcd;pointer-events:none}figure .etiquette.fin{left:auto;right:11px;background:#dfbd83;color:#12262d}
+#clap{position:absolute;inset:0;cursor:ew-resize;touch-action:pan-y}
+#trait{position:absolute;inset:0 auto 0 50%;width:2px;background:white;box-shadow:0 0 4px #0008;pointer-events:none}#trait b{position:absolute;left:1px;top:50%;transform:translate(-50%,-50%);width:35px;border-radius:50%;background:#fff;color:#18353b;line-height:35px;text-align:center;font-size:17px;box-shadow:0 0 10px #0004}
+.bar{margin-top:12px;justify-content:center;min-height:30px;font-size:12px;color:#465e62;flex-wrap:wrap}
+.bar input{width:min(54%,560px);accent-color:#286571;cursor:ew-resize}.bar button{height:28px;padding:0 10px}.bar button.on{background:var(--ink);color:white}
+#legende{display:grid;grid-template-columns:1fr auto;gap:23px;border-top:1px solid var(--br);padding-top:13px;margin-top:13px}
+#note{font:17px/1.42 Georgia,serif;max-width:66ch}#infos{font-variant-numeric:tabular-nums;text-align:right;color:var(--soft);font-size:12px}#credits{font-size:12px;color:#536468;margin-top:6px}
+dialog{color:var(--ink);background:var(--iv);max-width:min(640px,94vw);max-height:90dvh;border:none;border-radius:8px;padding:24px 30px;line-height:1.6}dialog::backdrop{background:#0c1c21c9}dialog h2{font-size:28px}dialog h3{color:var(--accent);margin:20px 0 0}dialog p{margin:5px 0}
+#grande{max-width:98vw;width:96vw;height:95dvh;max-height:96dvh;padding:12px;overflow:hidden;background:#10242b;color:#f5f5f1}#defile{overflow:auto;height:calc(100% - 55px);margin-top:10px;background:#0b171c;text-align:center}#zoom{height:100%;width:100%;object-fit:contain;cursor:zoom-in}#grande button{color:white;background:#334a52}
+
+@media(max-width:1020px){#base{grid-template-columns:218px minmax(0,1fr)}#liste button{grid-template-columns:43px 1fr;gap:8px}#liste img{width:43px;height:42px}#filtre{padding:14px 9px}main{padding:20px 15px}#note{font-size:16px}.tool button{padding:0 7px}#legende{gap:12px}}
+@media(max-width:790px){header{height:66px;padding:0 14px}#marque span{font-size:22px}#marque{gap:9px}#marque svg{width:25px}#base{display:block}aside{height:auto;border-right:none;position:relative;display:block}#filtre{display:flex;padding:5px 12px}#filtre select{font-size:13px;padding:4px 8px}#liste{display:flex;overflow-x:auto;gap:4px;padding:5px 7px}#liste button{min-width:175px;margin:0;font-size:12px;padding:6px 8px}main{padding:10px 12px 24px}#stage{height:clamp(258px,39dvh,575px)}#legende{display:block}#infos{text-align:left;margin-top:10px}nav span{display:none}h1{font-size:24px}.tool{margin-top:12px}.tool button{height:33px}.bar{font-size:11px;gap:8px}.tool .big{margin-left:0}#stage.plus{display:grid;height:auto;grid-template-columns:1fr}#stage.plus figure{height:38dvh;border-top:1px solid #536269}#grande .line{flex-wrap:wrap;gap:4px}#grande #defile{height:calc(100% - 87px)}#detailtitre{font-size:12px;max-width:100px}#grande button{padding:0 7px}}
+@media(max-width:420px){#marque span{font-size:19px}#marque small{font-size:8px}header button{font-size:12px;padding:7px 10px}.line{gap:6px}h1{font-size:22px}.tool button{font-size:12px}nav button{width:34px;height:34px}#marque svg{width:22px}}
+:root{color-scheme:light}
+nav{flex-shrink:0}
+button:disabled{cursor:default;opacity:.55}
+input:focus-visible{outline:3px solid #3e9fbd;outline-offset:4px}
+#filtre select{min-width:0;flex:1}
+#nb,#rang{white-space:nowrap}
+#liste{position:relative}
+#liste button:focus-visible{outline-offset:-3px}
+#liste small{line-height:1.35}
+#stage{isolation:isolate}
+#stage figure{background:radial-gradient(ellipse,#1b2d34 0%,#0d1c21 92%)}
+#clap{position:absolute}
+#trait{top:var(--marge,0px);bottom:var(--marge,0px)}
+#trait b{font:20px/36px Arial}
+#barre button{border-color:#c7cbc4}
+#outils .big{display:inline-flex;align-items:center;gap:7px;padding:0 12px;border-color:#bfc6be}
+#outils .big::before{content:'⤢';font:18px/1 Arial}
+#barre button:hover,#outils .big:hover,main nav button:hover,.x:hover{background:#e1e6e1}
+#legende{margin-top:14px}
+#infos{font-size:12px;line-height:1.65}
+#credits{margin-top:8px}
+#credits a{color:#235961}
+#credits a:hover{color:var(--accent)}
+#aide code{display:block;overflow-wrap:anywhere;font-size:12px;color:#435c61}
+#aide h3:first-of-type{margin-top:15px}
+#grande[open]{display:flex;flex-direction:column;gap:10px}
+#grande .line{flex-wrap:wrap;row-gap:6px}
+#grande nav{flex-wrap:nowrap;gap:4px}
+#grande button{border-color:#536d73;font-size:15px}
+#grande button:hover{background:#476571}
+#grande button[aria-pressed=true]{background:#f1d59c;color:#11282e;border-color:#f1d59c}
+#detailtitre{font:18px Georgia,serif;padding-left:4px;flex:1;min-width:125px;max-width:none}
+#grande #sources button{width:auto;padding:0 12px;font-size:13px}
+#grande #defile{height:auto;min-height:0;flex:1;margin:0;overscroll-behavior:contain;scrollbar-width:thin}
+#zoom{display:block;user-select:none}
+#zoom[draggable=false]:active{cursor:grabbing!important}
+#credits{overflow-wrap:anywhere}
+#liste button[aria-current=true] small{color:#345a5c}
+#grande #echelle{width:67px;font-size:13px}
+@media(max-width:1020px){
+ #liste button{padding:7px 5px}
+ #liste small{font-size:8px}
+ #filtre{gap:7px}
+ #filtre small{font-size:9px}
+ .tool{gap:2px}
+ .tool button{font-size:12px}
+}
+@media(max-width:790px){
+ #filtre{justify-content:flex-start;gap:14px;padding-top:8px}
+ #filtre select{max-width:190px}
+ #liste{border-bottom:1px solid var(--br)}
+ #liste button{min-width:184px;border:1px solid #d9dbd2}
+ #stage{height:clamp(195px,calc((100vw - 24px) / var(--ratio,1) + 50px),min(62dvh,570px))}
+ #stage.plus figure{height:auto;min-height:80px;border-left:none}
+ #stage.plus figure img{position:static;display:block;height:auto;max-height:61dvh}
+ #grande #detailtitre{order:3;flex-basis:100%;font-size:15px}
+ #grande button{padding:0;width:32px;height:32px}
+ #grande #sources button{padding:0 7px;width:auto}
+ #grande #echelle{width:50px}
+ .tool{margin:11px 0;gap:3px}
+ .tool button{font-size:13px}
+ #infos br{display:none}
+ #infos{display:flex;flex-wrap:wrap;gap:1px 16px}
+ #infos span{white-space:nowrap}
+}
+@media(max-width:520px){
+ #outils{display:grid;grid-template-columns:1fr 1fr 1fr;gap:3px}
+ #outils button{font-size:12px;padding:0 3px;justify-content:center;line-height:1.12}
+ #outils .big{margin:0;gap:4px}
+ #outils .big::before{font-size:15px}
+ .bar{margin-top:10px}
+ .bar input{width:48%}
+ #grande{padding:9px}
+ #grande #sources button{font-size:12px}
+}
+@media(max-width:375px){
+ #marque span{font-size:17px}
+ #marque svg{width:19px}
+ #grande nav{gap:2px}
+ #grande #sources button{padding:0 4px}
+ #grande #echelle{width:40px}
+ #grande button{width:28px}
+ #aide{padding:16px}
+ #grande[open] .line{justify-content:center}
+ .tool button{overflow-wrap:anywhere}
+}
+@media(min-width:791px){
+ #stage.triple{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr}
+ #stage.triple figure:first-child{grid-row:1/3}
+}
+@media(max-height:690px) and (min-width:791px){
+ header{height:60px}
+ aside{height:calc(100dvh - 60px)}
+ main{padding-top:12px}
+ .tool{margin:10px 0}
+ #stage{height:clamp(260px,calc(100dvh - 328px),430px)}
+}
+</style></head><body>
+<header>
+ <div id="marque">
+  <svg viewBox="0 0 40 58" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" aria-hidden="true"><path d="M2 55V20Q4 8 20 2Q36 8 38 20V55ZM6 55V26Q7 19 13 16Q19 19 20 26V55 M20 26Q21 19 27 16Q33 19 34 26V55M6 32H34M6 36H34M2 51H38"/><circle cx="20" cy="12" r="3.5"/></svg>
+  <div><small>Mont-Saint-Michel</small><span>Façades de l’abbaye</span></div>
+ </div>
+ <button id="methode" aria-haspopup="dialog">Méthode</button>
+</header>
+<div id="base">
+ <aside aria-label="Choix de la vue">
+  <div id="filtre" class="line"><select aria-label="Filtrer par lieu" id="lieu"><option value="">Tous les lieux</option></select><small id="nb"></small></div>
+  <div id="liste"></div>
+ </aside>
+ <main>
+  <div class="line">
+   <div aria-live="polite" aria-atomic="true"><small id="sect"></small><h1 id="titre"></h1></div>
+   <nav aria-label="Parcourir les vues"><span id="rang"></span><button aria-label="Vue précédente" id="prev">←</button><button aria-label="Vue suivante" id="next">→</button></nav>
+  </div>
+  <div id="outils" class="tool" role="group" aria-label="Affichage">
+   <button id="split">Avant / après</button>
+   <button id="photo">Photo et rendu</button>
+   <button id="trois">Trois vues</button>
+   <button id="initial">Avant</button>
+   <button id="seul">Après</button>
+   <button id="agrandir" class="big" aria-haspopup="dialog">Agrandir</button>
+  </div>
+  <section id="stage" aria-label="Comparaison visuelle" aria-describedby="note"></section>
+  <div id="barre" class="bar"></div>
+  <div id="legende"><div><div id="note"></div><div id="credits"></div></div><div id="infos"></div></div>
+ </main>
+</div>
+<dialog id="aide" aria-labelledby="guide">
+ <div class="line"><h2 id="guide">Lire les façades</h2><button class="x" aria-label="Fermer">×</button></div>
+ <h3>Deux états du modèle</h3>
+ <p>Les douze vues couvrent les vestiges de la terrasse ouest et la façade nord de la Merveille. Elles conservent les numéros des caméras de l’atelier.</p>
+ <p>Le rendu de gauche précède les reprises de façade. Celui de droite les intègre. Les deux images sont calculées dans Cycles à l’image 398, avec la même caméra, le même éclairage et la même exposition.</p>
+ <h3>Comparer avec le monument</h3>
+ <p>« Photo et rendu » juxtapose la référence et le modèle repris. « Trois vues » place les deux versions du modèle à côté de la photographie. Les perspectives, la lumière et le recul diffèrent. Comparez les formes, les proportions et la profondeur des baies.</p>
+ <h3>Examiner une zone</h3>
+ <p>Faites glisser le trait blanc pour révéler chaque version. Utilisez les flèches du clavier pour parcourir les vues ou ajuster le curseur lorsqu’il est sélectionné. « Agrandir » permet de passer d’un rendu à l’autre en conservant le même grossissement. Faites glisser l’image agrandie pour explorer ses bords. Le zoom agrandit les pixels disponibles.</p>
+ <h3>Empreintes des fichiers Blender</h3>
+ <p>Avant · SHA-256<code id="hash0"></code></p>
+ <p>Après · SHA-256<code id="hash1"></code></p>
+</dialog>
+<dialog id="grande" aria-labelledby="detailtitre">
+ <div class="line">
+  <span id="detailtitre"></span>
+  <nav id="sources" aria-label="Image agrandie"><button id="zphoto">Photo</button><button id="zavant">Avant</button><button id="zapres">Après</button></nav>
+  <nav aria-label="Grossissement">
+   <button id="moins" aria-label="Réduire">−</button><button id="echelle" aria-label="Réinitialiser le zoom">100 %</button>
+   <button id="plus" aria-label="Zoomer">+</button><button class="x" aria-label="Fermer">×</button>
+  </nav>
+ </div>
+ <div id="defile" tabindex="0"><img id="zoom" draggable="false" alt="Image agrandie"></div>
+</dialog>
+<noscript>Activez JavaScript pour utiliser le comparateur ou consultez le carnet PDF.</noscript>
+<script id="donnees" type="application/json">__DONNEES__</script>
+<script>
+'use strict';
+const $ = id => document.getElementById(id);
+const {vues, photos, revisions} = JSON.parse($('donnees').textContent);
+$('donnees').remove();
+const num = n => String(n).padStart(2, '0');
+const libelle = {photo:'Photo', avant:'Avant', apres:'Après'};
+const modes = ['split','photo','trois','initial','seul'];
+const menu=$('lieu'), stage=$('stage'), bar=$('barre'), list=$('liste');
+const vers = hash => vues.find(v=>v.id===Number(hash.slice(1)));
+let cur=vers(location.hash)||vues.find(v=>v.id===35)||vues[0];
+let selection=vues, mode='split', cote=50, facteur=1, observer=null;
+function creer(tag,parent,txt=''){
+ const el=document.createElement(tag);
+ el.textContent=txt;
+ parent.append(el);
+ return el;
+}
+function bouton(parent,txt,action){
+ const b=creer('button',parent,txt);
+ b.onclick=action;
+ return b;
+}
+function lien(parent,txt,url){
+ if(!/^https?:\/\//i.test(url)){parent.append(txt);return}
+ const a=creer('a',parent,txt);
+ a.href=url;
+ a.rel='noopener noreferrer';
+ a.target='_blank';
+}
+function updateList(){
+ selection=vues.filter(a=>!menu.value||a.lieu===menu.value);
+ if(!selection.includes(cur))cur=selection[0];
+ list.replaceChildren();
+ $('nb').textContent=selection.length+(selection.length===1?' vue':' vues');
+ for(const a of selection){
+  const b=bouton(list,'',()=>choix(a)), im=creer('img',b);
+  im.src=a.apres; im.alt=''; b.id='vue'+a.id;
+  const w=creer('span',b);
+  creer('small',w,num(a.id)+'   /   '+a.lieu);
+  w.append(a.titre);
+ }
+ choix(cur);
+}
+function centrerVue(){
+ const actif=$('vue'+cur.id);
+ list.scrollTop=actif.offsetTop-(list.clientHeight-actif.offsetHeight)/2;
+ list.scrollLeft=actif.offsetLeft-(list.clientWidth-actif.offsetWidth)/2;
+}
+window.addEventListener('resize',centrerVue);
+function choix(a){
+ cur=a;
+ for(const b of list.querySelectorAll('button')) b.setAttribute('aria-current',String(b.id==='vue'+a.id));
+ centrerVue();
+ $('titre').textContent=a.titre;
+ $('sect').textContent='Vue '+num(a.id)+'    /    '+a.lieu;
+ $('rang').textContent=num(selection.indexOf(a)+1)+'  /  '+num(selection.length);
+ $('note').textContent=a.notice;
+ const ref=photos[a.photo], credit=$('credits');
+ credit.replaceChildren();
+ lien(credit,'Photo '+a.photo,ref.source_url);
+ credit.append('   ·   '+ref.author+'   ·   ');
+ lien(credit,ref.license,ref.license_url);
+ const meta=a.meta, infos=$('infos');
+ infos.replaceChildren();
+ const decimal=(x,n)=>x.toFixed(n).replace('.',',');
+ creer('span',infos,'Cycles · Image 398');
+ creer('br',infos);
+ creer('span',infos,meta.taille.join(' × ')+' px   ·   '+meta.echantillons+' échantillons');
+ creer('br',infos);
+ creer('span',infos,decimal(meta.focale,1)+' mm   ·   '+decimal(meta.exposition,2)+' EV');
+ if(vers(location.hash)!==a){
+  try{history.replaceState(null,'','#'+num(a.id))}catch(e){/* Les lecteurs locaux peuvent restreindre l’historique. */}
+ }
+ montrer();
+}
+function avance(i){choix(selection[(selection.indexOf(cur)+selection.length+i)%selection.length])}
+function source(k){return k==='photo'?photos[cur.photo].url:cur[k]}
+function titre(k){return k==='photo'?'Photo '+cur.photo:libelle[k]}
+function image(parent,k){
+ const i=creer('img',parent);
+ i.src=source(k);
+ i.alt=titre(k)+' · '+cur.titre;
+ const l=creer('span',parent,titre(k));
+ l.className='etiquette'+(k==='apres'?' fin':'');
+ l.setAttribute('aria-hidden','true');
+ return i;
+}
+function panneau(k){image(creer('figure',stage),k)}
+function glisse(){
+ const p=creer('figure',stage);
+ p.id='clap';
+ image(p,'avant');
+ const calque=image(p,'apres');
+ const trait=creer('div',p);
+ trait.id='trait'; trait.setAttribute('aria-hidden','true');
+ creer('b',trait,'↔');
+ creer('span',bar,'Avant');
+ const r=creer('input',bar);
+ r.id='curseur'; r.type='range'; r.min=0; r.max=100;
+ r.setAttribute('aria-label','Part du rendu avant les reprises');
+ creer('span',bar,'Après');
+ const [x,y]=cur.meta.taille;
+ // Le curseur couvre la largeur de l’image, même lorsque des bandes l’entourent.
+ function rect(){
+  const w=p.clientWidth,h=p.clientHeight,k=Math.min(w/x,h/y);
+  return {largeur:k*x,gauche:(w-k*x)/2,haut:(h-k*y)/2};
+ }
+ function tracer(valeur){
+  const zone=rect();
+  cote=Math.round(Math.max(0,Math.min(valeur,100)));
+  r.value=cote;
+  r.setAttribute('aria-valuetext',cote+' % avant, '+(100-cote)+' % après');
+  const z=zone.gauche+zone.largeur*cote/100;
+  trait.style.left=z+'px';
+  trait.style.setProperty('--marge',zone.haut+'px');
+  calque.style.clipPath='inset(0 0 0 '+z+'px)';
+ }
+ function drag(e){
+  const zone=rect();
+  if(zone.largeur)tracer(100*(e.clientX-p.getBoundingClientRect().left-zone.gauche)/zone.largeur);
+ }
+ p.onpointerdown=e=>{if(e.button===0){p.setPointerCapture(e.pointerId);drag(e)}};
+ p.onpointermove=e=>{if(p.hasPointerCapture(e.pointerId))drag(e)};
+ r.oninput=()=>tracer(Number(r.value));
+ tracer(cote);
+ observer=new ResizeObserver(()=>tracer(cote));
+ observer.observe(p);
+}
+function montrer(){
+ if(observer){observer.disconnect(); observer=null}
+ bar.replaceChildren();
+ stage.replaceChildren();
+ for(const m of modes) $(m).setAttribute('aria-pressed',String(mode===m));
+ const ratio=cur.meta.taille[0]/cur.meta.taille[1];
+ stage.style.setProperty('--ratio',ratio);
+ stage.classList.toggle('plus',mode==='photo'||mode==='trois');
+ stage.classList.toggle('triple',mode==='trois'&&ratio>1.25);
+ if(mode==='split')glisse();
+ if(mode==='initial'||mode==='seul'){
+  panneau(mode==='initial'?'avant':'apres');
+  creer('span',bar,mode==='initial'?'Modèle avant les reprises':'Modèle après les reprises');
+ }
+ if(mode==='photo'||mode==='trois'){
+  panneau('photo');
+  if(mode==='trois')panneau('avant');
+  panneau('apres');
+  bouton(bar,'Agrandir la photo',()=>ouvre('photo'));
+  creer('span',bar,'Cadrages et expositions distincts');
+ }
+}
+function grandFormat(k){
+ for(const nom of Object.keys(libelle)) $('z'+nom).setAttribute('aria-pressed',String(nom===k));
+ $('zoom').src=source(k);
+ $('zoom').alt=titre(k)+' · '+cur.titre;
+ $('detailtitre').textContent= k==='photo'?titre(k)+' · '+photos[cur.photo].author:cur.titre;
+}
+function ouvre(k){
+ grandFormat(k);
+ $('grande').showModal();
+ agrandit(1);
+}
+function agrandit(n){
+ const d=$('defile'), z=$('zoom');
+ const x=(d.scrollLeft+d.clientWidth/2)/d.scrollWidth;
+ const y=(d.scrollTop+d.clientHeight/2)/d.scrollHeight;
+ facteur=Math.min(4,Math.max(1,n));
+ z.style.width=z.style.height=facteur*100+'%';
+ z.style.cursor=facteur===4?'zoom-out':'zoom-in';
+ $('echelle').textContent=facteur*100+' %';
+ $('moins').disabled=facteur===1;
+ $('plus').disabled=facteur===4;
+ d.scrollLeft=x*d.scrollWidth-d.clientWidth/2;
+ d.scrollTop=y*d.scrollHeight-d.clientHeight/2;
+}
+for(const k of new Set(vues.map(a=>a.lieu)))creer('option',menu,k);
+for(const m of modes) $(m).onclick=()=>{mode=m;montrer()};
+for(const nom of Object.keys(libelle)) $('z'+nom).onclick=()=>grandFormat(nom);
+for(const b of document.querySelectorAll('.x'))b.onclick=()=>b.closest('dialog').close();
+$('hash0').textContent=revisions.avant;
+$('hash1').textContent=revisions.apres;
+menu.onchange=updateList;
+$('prev').onclick=()=>avance(-1);
+$('next').onclick=()=>avance(1);
+$('methode').onclick=()=>$('aide').showModal();
+$('agrandir').onclick=()=>ouvre(mode==='initial'?'avant':'apres');
+$('plus').onclick=()=>agrandit(facteur+.5);
+$('moins').onclick=()=>agrandit(facteur-.5);
+$('echelle').onclick=()=>agrandit(1);
+// Le défilement tactile reste natif. À la souris, le glisser déplace l’image agrandie.
+let prise=null, deplace=false;
+$('zoom').onpointerdown=e=>{
+ deplace=false;
+ if(e.pointerType!=='mouse'||facteur===1||e.button!==0)return;
+ const d=$('defile');
+ prise={x:e.clientX,y:e.clientY,gauche:d.scrollLeft,haut:d.scrollTop};
+ e.currentTarget.setPointerCapture(e.pointerId);
+};
+$('zoom').onpointermove=e=>{
+ if(!prise||!e.currentTarget.hasPointerCapture(e.pointerId))return;
+ const dx=prise.x-e.clientX, dy=prise.y-e.clientY;
+ if(!deplace&&Math.hypot(dx,dy)<4)return;
+ deplace=true;
+ $('defile').scrollLeft=prise.gauche+dx;
+ $('defile').scrollTop=prise.haut+dy;
+};
+$('zoom').onlostpointercapture=()=>{prise=null};
+$('zoom').onclick=()=>{if(!deplace)agrandit(facteur===4?1:facteur+1)};
+window.addEventListener('hashchange',()=>{
+ const a=vers(location.hash);
+ if(a&&!selection.includes(a)){menu.value='';cur=a;updateList()}
+ else if(a)choix(a);
+});
+document.addEventListener('keydown',e=>{
+ if(document.querySelector('dialog[open]')||['INPUT','SELECT'].includes(e.target.tagName))return;
+ if(e.altKey||e.ctrlKey||e.metaKey||e.shiftKey)return;
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();avance(e.key==='ArrowLeft'?-1:1)}
+});
+updateList();
+</script></body></html>

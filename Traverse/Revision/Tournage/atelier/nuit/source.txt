@@ -1,0 +1,3 @@
+Le dossier complémentaire inclut ile.xz. Depuis la racine du dépôt, on peut retrouver le même fichier avec la commande suivante.
+git show 8be29f87518c5dc5c0ba16e0c24473f35b952f63:Films/Atelier/PierreLumiere/nuit/ile.xz > Traverse/Revision/Tournage/atelier/nuit/ile.xz
+SHA-256 a5e922652955677b347bc95899b16ce2948c620d56a8664642d0979e0841b4e5

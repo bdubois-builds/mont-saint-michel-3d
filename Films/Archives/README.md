@@ -1,5 +1,11 @@
 # Mont-Saint-Michel · Entre la pierre et la lumière
 
+## Vol V19 · Master image muet
+
+[**Voir la V19 et télécharger les originaux**](https://bdubois-builds.github.io/mont-saint-michel-3d/vol-v19.html) · [Maquette Blender, master et dossier de production](V19/README.md)
+
+Cette nouvelle prise de vues de 90 secondes présente les corrections du village et de l’abbaye. Le master 10 bits attend le nouveau mixage. La V18 reste la référence sonore.
+
 ## Film de référence · V18 · Le vol
 
 [Voir la vidéo](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/refs/heads/main/Films/Archives/V18/Projection-V18.mp4) · [Restaurer le film original](V18/README.md) · [Crédits](V18/Credits.md)

@@ -1,0 +1,172 @@
+{
+  "plages": {
+    "assises": {
+      "vue": 14,
+      "rectangle": [
+        150,
+        15,
+        430,
+        52
+      ],
+      "avant": {
+        "luminance": 0.139342,
+        "chroma": 33.529,
+        "bleu_moins_rouge": -33.529,
+        "moyenne_rgb": [
+          116.181,
+          100.557,
+          82.652
+        ]
+      },
+      "apres": {
+        "luminance": 0.208288,
+        "chroma": 21.096,
+        "bleu_moins_rouge": -21.096,
+        "moyenne_rgb": [
+          133.917,
+          123.577,
+          112.821
+        ]
+      }
+    },
+    "moellons": {
+      "vue": 14,
+      "rectangle": [
+        315,
+        249,
+        382,
+        421
+      ],
+      "avant": {
+        "luminance": 0.250552,
+        "chroma": 24.563,
+        "bleu_moins_rouge": -24.563,
+        "moyenne_rgb": [
+          145.573,
+          133.595,
+          121.01
+        ]
+      },
+      "apres": {
+        "luminance": 0.221679,
+        "chroma": 23.599,
+        "bleu_moins_rouge": -23.599,
+        "moyenne_rgb": [
+          137.714,
+          125.785,
+          114.115
+        ]
+      }
+    },
+    "toit du réfectoire": {
+      "vue": 25,
+      "rectangle": [
+        42,
+        5,
+        388,
+        54
+      ],
+      "avant": {
+        "luminance": 0.088457,
+        "chroma": 25.231,
+        "bleu_moins_rouge": 25.231,
+        "moyenne_rgb": [
+          75.816,
+          83.52,
+          101.047
+        ]
+      },
+      "apres": {
+        "luminance": 0.080387,
+        "chroma": 20.571,
+        "bleu_moins_rouge": 20.571,
+        "moyenne_rgb": [
+          73.734,
+          79.797,
+          94.305
+        ]
+      }
+    },
+    "front du beffroi": {
+      "vue": 19,
+      "rectangle": [
+        85,
+        1,
+        530,
+        43
+      ],
+      "avant": {
+        "luminance": 0.07257,
+        "chroma": 17.4,
+        "bleu_moins_rouge": -17.384,
+        "moyenne_rgb": [
+          79.83,
+          73.385,
+          62.446
+        ]
+      },
+      "apres": {
+        "luminance": 0.084862,
+        "chroma": 3.704,
+        "bleu_moins_rouge": -3.14,
+        "moyenne_rgb": [
+          82.025,
+          81.157,
+          78.885
+        ]
+      },
+      "temoin-nord": {
+        "luminance": 0.211356,
+        "chroma": 47.063,
+        "bleu_moins_rouge": -47.063,
+        "moyenne_rgb": [
+          141.786,
+          121.631,
+          94.723
+        ]
+      },
+      "soleil": {
+        "luminance": 0.241367,
+        "chroma": 28.649,
+        "bleu_moins_rouge": -28.649,
+        "moyenne_rgb": [
+          144.51,
+          132.083,
+          115.861
+        ]
+      }
+    },
+    "culée de gauche": {
+      "vue": 29,
+      "rectangle": [
+        45,
+        40,
+        79,
+        181
+      ],
+      "avant": {
+        "luminance": 0.106412,
+        "chroma": 23.611,
+        "bleu_moins_rouge": -23.604,
+        "moyenne_rgb": [
+          100.767,
+          89.25,
+          77.163
+        ]
+      },
+      "apres": {
+        "luminance": 0.108666,
+        "chroma": 22.806,
+        "bleu_moins_rouge": -22.729,
+        "moyenne_rgb": [
+          101.289,
+          90.262,
+          78.56
+        ]
+      }
+    }
+  },
+  "methode": "Luminance moyenne après linéarisation sRVB, pondération 0.2126 / 0.7152 / 0.0722. Chroma = moyenne de max(R,V,B) – min(R,V,B), sur 255. Coordonnées x0 y0 x1 y1 depuis le coin supérieur gauche, fin exclue.",
+  "ecart_ouest_avant": 0.11121,
+  "ecart_ouest_apres": 0.013391
+}

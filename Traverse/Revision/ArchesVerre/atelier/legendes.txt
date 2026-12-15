@@ -1,0 +1,33 @@
+Transept|La croisée et l’orgue|Au-dessus des tuyaux, comparer le rythme des fers dans les deux baies et le disque. Les vues A091 et A093 donnent deux lectures du même mur.
+Transept|Les baies romanes|Deux montants et quatre traverses par baie. Les barres horizontales s’arrêtent sur la pierre et la trame fine se poursuit dans le plein cintre.
+Transept|L’oculus sud|Cinq montants verticaux et trois horizontaux découpent le disque. Les losanges de verre varient du gris bleuté au vert d’eau.
+Transept|La verrière nord|Les deux lancettes extérieures ont perdu 25,5 cm en hauteur. Observer le départ des pointes et l’alignement des fers sous les trois oculi.
+Transept|Le pignon nord|De l’extérieur, compter les montants de chaque lancette de gauche à droite. Un, deux, deux, un. Le test au soleil montre le rôle des reflets.
+Transept|Au-dessus du cloître|Comparer le bas des montants, le retour des plombs contre la pierre et l’ombre de la feuillure. Cette caméra reprend la montée vers la flèche.
+Nef|La façade occidentale|La palette du verre soufflé s’étend aux deux jours superposés. L’ouverture de plain-pied reste celle du parcours.
+Nef|Les tribunes|Deux bandeaux encadrent les baies jumelées. Les losanges du tympan et le relief des tailloirs donnent une échelle à la pierre.
+Nef|Vers le sanctuaire|Suivre les assises romanes depuis la nef jusqu’aux ogives du chœur. La vue permet de juger la continuité du jour entre les deux parties.
+Nef|Les arcs doubleaux|Dans le bas-côté, suivre la courbe des joints au-dessus du passage. Le relevé en enfilade facilite la lecture des ressauts.
+Nef|La grande arcade|Le dessous de l’arc est divisé en deux rangs de pierre à joints décalés. Des chanfreins arrêtent la lumière sur les bords.
+Chœur|Le triforium|Les plombs des jours intermédiaires restent alignés sur les fines diagonales. Vérifier la nuance des vitres obliques.
+Chœur|Le rond-point|La pierre suit les onze grandes arcades. Les gorges des voussures arrivent sur les montants sans coupure à la naissance.
+Chœur|Sous les ogives|Des claveaux distincts épousent les moulures. Entre les grandes arcades, les assises horizontales se terminent maintenant contre la courbe.
+Chœur|Les fenêtres hautes|Les verres légèrement bleutés et les nuances paille se répartissent entre les losanges. Le jour direct est atténué.
+Chœur|Au-dessus du maître-autel|Comparer les verrières hautes et le triforium à la même exposition. La coloration varie d’un carreau à l’autre, surtout sur les côtés.
+Chœur|La chapelle axiale|Dans les parties basses, les plombs se prolongent dans la pointe des jours. Le verre conserve une teinte claire sous les nervures.
+Chevet|Les baies vues du ciel|Retrouver la trame extérieure du verre entre les contreforts, les tablettes inclinées et les deux étages des arcs-boutants.
+Réfectoire|La file des fenêtres|Au nord et au sud, cinq dessins alternent entre les trumeaux. Les pignons gardent un sixième dessin à losanges plus fins.
+Réfectoire|Les entrelacs|Regarder la différence de dessin entre les deux fenêtres. Les cames fines passent derrière les fers et suivent la pointe supérieure.
+Réfectoire|Le trèfle occidental|Trois lobes remplacent la petite baie cintrée au-dessus des trois lancettes. Le pignon extérieur, distinct de cette paroi, conserve sa composition.
+Réfectoire|Le mur de la croix|Observer les épaules des deux fenêtres, les traverses et le petit panneau en partie basse. Les moulures suivent le nouveau profil.
+Réfectoire|Le rythme côté baie|Les fers et leurs reflets doivent rester au même niveau. Vérifier en lumière oblique si la série conserve un fond sombre depuis la baie.
+Cloître|Les rinceaux|Une tige relie les feuilles de la frise. Deux moulures saillantes séparent la gorge de l’ombre portée par les boutons sculptés.
+Cloître|Les voûtains|Dans l’axe des colonnettes, les branches diagonales composent des triangles entre les deux files. Leur profil se prolonge jusqu’aux tailloirs.
+Cloître|La lisière du préau|Le contre-jour fait ressortir les retombées. Les axes et les hauteurs de passage reprennent la trame du modèle, confrontée aux figures 68 et 69.
+Chevet|Le flanc sud|Le point de vue bas montre les piles, la balustrade et le verre. Les volées supérieures se lisent mieux sur les vues 31 et 32.
+Chevet|Le flanc nord|Comparer les ressauts des piles et le dessin des fenêtres sous les arcs. La photographie montre le détail de l’étage supérieur.
+Ensemble|Depuis la baie|Dans l’axe du survol initial, contrôler les reflets du réfectoire, les quatre lancettes et les jours du chœur à distance.
+Transept|Depuis le jardin|Le cadrage estimé sur onze repères sert à comparer douze points de la verrière. Le sommet de la tour et le toit du cloître restent décalés par rapport à la photographie.
+Chevet|La volée supérieure|Le long de la courbe, distinguer les joints rayonnants des claveaux et la pente des dalles qui coiffent l’arc.
+Chevet|La retombée au mur|Le sommier prolonge les premières pierres vers la maçonnerie. Les deux étages rejoignent les trumeaux en laissant la verrière dégagée.
+Nef|Sous la voûte romane|Le regard rejoint le dessous des doubleaux. Les joints des deux rangées de pierres sont décalés sur la profondeur de l’arc.

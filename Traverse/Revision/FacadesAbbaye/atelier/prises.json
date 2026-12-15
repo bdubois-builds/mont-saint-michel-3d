@@ -1,0 +1,206 @@
+{
+  "04-Terrasse": {
+    "eye": [
+      -52,
+      -51,
+      72.5
+    ],
+    "target": [
+      -46,
+      -25.6,
+      70.1
+    ],
+    "fov": 46,
+    "aspect": 1.37,
+    "expo": 0.1,
+    "photo": "B086",
+    "format": "n"
+  },
+  "05-Etage": {
+    "eye": [
+      -43,
+      -41,
+      73.5
+    ],
+    "target": [
+      -46,
+      -25.4,
+      74.3
+    ],
+    "fov": 46,
+    "aspect": 1.53,
+    "expo": 0.1,
+    "photo": "B059",
+    "format": "g"
+  },
+  "06-Socle": {
+    "eye": [
+      -33,
+      -53,
+      72.7
+    ],
+    "target": [
+      -46,
+      -26,
+      70.6
+    ],
+    "fov": 37,
+    "aspect": 1.41,
+    "expo": 0.1,
+    "photo": "B196",
+    "format": "n"
+  },
+  "27-Rue-nord": {
+    "eye": [
+      -48,
+      68,
+      88
+    ],
+    "target": [
+      -16,
+      34,
+      78
+    ],
+    "fov": 49,
+    "expo": 0.08,
+    "aspect": 2.05,
+    "photo": "M006",
+    "format": "g"
+  },
+  "31-Nord": {
+    "eye": [
+      22,
+      125,
+      128
+    ],
+    "target": [
+      0,
+      14,
+      95
+    ],
+    "fov": 43,
+    "expo": 0.08,
+    "aspect": 2.05,
+    "photo": "M009",
+    "format": "n"
+  },
+  "35-Chevaliers": {
+    "eye": [
+      -2,
+      75,
+      72
+    ],
+    "target": [
+      -14,
+      38,
+      72.6
+    ],
+    "fov": 49,
+    "aspect": 2.13,
+    "photo": "M008",
+    "expo": 0.1,
+    "format": "g"
+  },
+  "36-Traverse": {
+    "eye": [
+      -8,
+      50,
+      74
+    ],
+    "target": [
+      -6,
+      39.36,
+      74.4
+    ],
+    "fov": 36,
+    "aspect": 1.01,
+    "photo": "M008",
+    "expo": 0.1,
+    "format": "n"
+  },
+  "37-Galerie": {
+    "eye": [
+      -20.7,
+      56,
+      69
+    ],
+    "target": [
+      -17.6,
+      38.8,
+      71.4
+    ],
+    "fov": 48,
+    "aspect": 1.18,
+    "photo": "M006",
+    "expo": 0.1,
+    "format": "g"
+  },
+  "38-Contreplongee": {
+    "eye": [
+      -5.0,
+      52.4,
+      62.85
+    ],
+    "target": [
+      -10.7,
+      39.0,
+      72.66
+    ],
+    "fov": 69,
+    "aspect": 1.76,
+    "photo": "M008",
+    "expo": 0.1,
+    "format": "n"
+  },
+  "39-Hotes": {
+    "eye": [
+      17,
+      83,
+      71.3
+    ],
+    "target": [
+      18,
+      41,
+      72.8
+    ],
+    "fov": 47,
+    "aspect": 2.21,
+    "photo": "M012",
+    "expo": 0.1,
+    "format": "g"
+  },
+  "40-Massif": {
+    "eye": [
+      18,
+      61,
+      67.6
+    ],
+    "target": [
+      15,
+      40,
+      73.6
+    ],
+    "fov": 37,
+    "aspect": 1.38,
+    "photo": "M010",
+    "expo": 0.1,
+    "format": "g"
+  },
+  "41-Lancettes": {
+    "eye": [
+      23,
+      52,
+      72
+    ],
+    "target": [
+      23.4,
+      41.3,
+      74
+    ],
+    "fov": 32,
+    "aspect": 0.86,
+    "photo": "M010",
+    "expo": 0.1,
+    "format": "n"
+  }
+}

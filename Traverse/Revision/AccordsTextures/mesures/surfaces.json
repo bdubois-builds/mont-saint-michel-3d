@@ -1,0 +1,317 @@
+{
+  "objets": 2039,
+  "faces_evaluees": 9685491,
+  "materiaux": 224,
+  "doubles_faces_et_transmission": {
+    "Chevet • granite des meneaux extérieurs": {
+      "raisons": [
+        "BSDF_TRANSPARENT"
+      ],
+      "usages": [
+        [
+          "Rond-point • meneaux et remplages extérieurs",
+          11228
+        ]
+      ]
+    },
+    "Réfectoire • grisaille • est": {
+      "raisons": [
+        "Alpha 0.48",
+        "Alpha 0.955"
+      ],
+      "usages": [
+        [
+          "Mur de la croix",
+          2
+        ]
+      ]
+    },
+    "Réfectoire • grisaille • nord": {
+      "raisons": [
+        "Alpha 0.48",
+        "Alpha 0.955"
+      ],
+      "usages": [
+        [
+          "Mur nord • réfectoire",
+          31
+        ]
+      ]
+    },
+    "Réfectoire • grisaille • ouest": {
+      "raisons": [
+        "Alpha 0.48",
+        "Alpha 0.955"
+      ],
+      "usages": [
+        [
+          "Porte du cloître",
+          4
+        ]
+      ]
+    },
+    "Réfectoire • grisaille • sud": {
+      "raisons": [
+        "Alpha 0.48",
+        "Alpha 0.955"
+      ],
+      "usages": [
+        [
+          "Mur sud et chaire • réfectoire",
+          27
+        ]
+      ]
+    },
+    "Verre en losange • chœur, triforium et chapelles": {
+      "raisons": [
+        "BSDF_TRANSPARENT"
+      ],
+      "usages": [
+        [
+          "Élévation 00 • grande arcade, triforium et verrière",
+          1733
+        ],
+        [
+          "Élévation 01 • grande arcade, triforium et verrière",
+          1576
+        ],
+        [
+          "Élévation 02 • grande arcade, triforium et verrière",
+          1144
+        ],
+        [
+          "Élévation 03 • grande arcade, triforium et verrière",
+          1143
+        ],
+        [
+          "Élévation 04 • grande arcade, triforium et verrière",
+          1142
+        ],
+        [
+          "Élévation 05 • grande arcade, triforium et verrière",
+          1145
+        ],
+        [
+          "Élévation 06 • grande arcade, triforium et verrière",
+          1142
+        ],
+        [
+          "Élévation 07 • grande arcade, triforium et verrière",
+          1143
+        ],
+        [
+          "Élévation 08 • grande arcade, triforium et verrière",
+          1144
+        ],
+        [
+          "Élévation 09 • grande arcade, triforium et verrière",
+          1576
+        ],
+        [
+          "Élévation 10 • grande arcade, triforium et verrière",
+          1733
+        ],
+        [
+          "Travée 01 • chapelles du déambulatoire",
+          887
+        ],
+        [
+          "Travée 02 • chapelles du déambulatoire",
+          839
+        ],
+        [
+          "Travée 03 • chapelles du déambulatoire",
+          1234
+        ],
+        [
+          "Travée 04 • chapelles du déambulatoire",
+          1971
+        ],
+        [
+          "Travée 05 • chapelle axiale",
+          2210
+        ],
+        [
+          "Travée 06 • chapelles du déambulatoire",
+          1971
+        ],
+        [
+          "Travée 07 • chapelles du déambulatoire",
+          1971
+        ],
+        [
+          "Travée 08 • chapelles du déambulatoire",
+          839
+        ],
+        [
+          "Travée 09 • chapelles du déambulatoire",
+          887
+        ]
+      ]
+    },
+    "Verre en losange • reflets ambrés et bleutés": {
+      "raisons": [
+        "BSDF_TRANSPARENT"
+      ],
+      "usages": [
+        [
+          "Tourelle d’escalier • fût, corniche et cône",
+          1
+        ]
+      ]
+    },
+    "Verre soufflé • grisaille et filets de plomb": {
+      "raisons": [
+        "Alpha piloté",
+        "BSDF_TRANSPARENT"
+      ],
+      "usages": [
+        [
+          "Absidioles • parement oriental",
+          1
+        ]
+      ]
+    },
+    "Verre soufflé • grisaille romane • nord": {
+      "raisons": [
+        "Alpha piloté",
+        "BSDF_TRANSPARENT"
+      ],
+      "usages": [
+        [
+          "Tripartition • arcade, tribune et fenêtre haute.004",
+          1
+        ],
+        [
+          "Bas-côté • fenêtres et voûtes d’arêtes.004",
+          1
+        ],
+        [
+          "Tripartition • arcade, tribune et fenêtre haute.005",
+          1
+        ],
+        [
+          "Bas-côté • fenêtres et voûtes d’arêtes.005",
+          1
+        ],
+        [
+          "Tripartition • arcade, tribune et fenêtre haute.006",
+          1
+        ],
+        [
+          "Bas-côté • fenêtres et voûtes d’arêtes.006",
+          1
+        ],
+        [
+          "Tripartition • arcade, tribune et fenêtre haute.007",
+          1
+        ],
+        [
+          "Bas-côté • fenêtres et voûtes d’arêtes.007",
+          1
+        ],
+        [
+          "Bras nord • quatre lancettes et trois oculi",
+          7
+        ]
+      ]
+    },
+    "Verre soufflé • grisaille romane • ouest": {
+      "raisons": [
+        "Alpha piloté",
+        "BSDF_TRANSPARENT"
+      ],
+      "usages": [
+        [
+          "Portail de la façade occidentale",
+          2
+        ],
+        [
+          "Bras sud • baie occidentale",
+          2
+        ]
+      ]
+    },
+    "Verre soufflé • grisaille romane • sud": {
+      "raisons": [
+        "Alpha piloté",
+        "BSDF_TRANSPARENT"
+      ],
+      "usages": [
+        [
+          "Tripartition • arcade, tribune et fenêtre haute",
+          1
+        ],
+        [
+          "Bas-côté • fenêtres et voûtes d’arêtes",
+          1
+        ],
+        [
+          "Tripartition • arcade, tribune et fenêtre haute.001",
+          1
+        ],
+        [
+          "Bas-côté • fenêtres et voûtes d’arêtes.001",
+          1
+        ],
+        [
+          "Tripartition • arcade, tribune et fenêtre haute.002",
+          1
+        ],
+        [
+          "Bas-côté • fenêtres et voûtes d’arêtes.002",
+          1
+        ],
+        [
+          "Tripartition • arcade, tribune et fenêtre haute.003",
+          1
+        ],
+        [
+          "Bas-côté • fenêtres et voûtes d’arêtes.003",
+          1
+        ],
+        [
+          "Bras sud • baies en plein cintre et oculus",
+          3
+        ]
+      ]
+    },
+    "Vitrage de protection • reflet discret": {
+      "raisons": [
+        "Alpha 0.046"
+      ],
+      "usages": [
+        [
+          "Les trois baies • banquettes, embrasures et pierres de taille",
+          3
+        ]
+      ]
+    }
+  },
+  "alertes": [],
+  "collections_prefixes": [
+    "Abbatiale",
+    "Abbaye",
+    "Berceau en bois",
+    "Bras nord et sud",
+    "Chapelles du chevet",
+    "Chœur •",
+    "Contre-mur nord",
+    "Déambulatoire",
+    "Frise et écoinçons",
+    "Galerie •",
+    "Galeries •",
+    "Grandes arcades",
+    "Les trois baies",
+    "L’abbaye vue",
+    "Nef • nef",
+    "Piles et faisceaux",
+    "Portails et passage du cloître",
+    "Réfectoire",
+    "Sols • granit et terre vernissée",
+    "Toitures du cloître",
+    "Tour centrale",
+    "Transept"
+  ],
+  "film_transparent": false
+}

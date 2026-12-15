@@ -1,0 +1,32 @@
+{
+  "E01": {
+    "rayons": 1943,
+    "sans_contact_avant": 0,
+    "sans_contact_apres": 0,
+    "atteignant_scan_avant": 746,
+    "cibles_de_ces_rayons_apres": {
+      "Chevet • éperon de rive E01": 745,
+      "Abbatiale": 1
+    }
+  },
+  "E02": {
+    "rayons": 1943,
+    "sans_contact_avant": 0,
+    "sans_contact_apres": 0,
+    "atteignant_scan_avant": 625,
+    "cibles_de_ces_rayons_apres": {
+      "Chevet • éperon de rive E02": 622,
+      "Abbatiale": 3
+    }
+  },
+  "E03": {
+    "rayons": 9715,
+    "sans_contact_avant": 0,
+    "sans_contact_apres": 0,
+    "atteignant_scan_avant": 1307,
+    "cibles_de_ces_rayons_apres": {
+      "Chevet • éperon et gâble de la Dentelle": 1285,
+      "Escalier de dentelle": 22
+    }
+  }
+}

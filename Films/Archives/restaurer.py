@@ -1,4 +1,4 @@
-"""Reconstitue les vidéos sans réencodage. Python 3.9+, sans dépendance externe.
+"""Reconstitue les vidéos et maquettes à l’identique. Python 3.9+, sans dépendance externe.
 
 python3 restaurer.py index.json Films
 python3 restaurer.py index.json Films --video Sous-les-ogives-4K.mp4
@@ -53,6 +53,9 @@ def restaurer(index,destination=None,choix=(),liste=False):
     videos=[v for v in videos if not choix or v['name'] in choix]
     if liste:
         for v in videos:
+            if v['name'].lower().endswith('.blend'):
+                print(f"{v['group']}/{v['name']}  Blender  {v['bytes']:,} octets")
+                continue
             print(f"{v['group']}/{v['name']}  {v['width']} × {v['height']}  {v['seconds']:g} s  {v['bytes']:,} octets")
         return
     departs=[0]

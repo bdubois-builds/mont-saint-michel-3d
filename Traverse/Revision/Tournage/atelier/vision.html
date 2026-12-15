@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Le Mont-Saint-Michel · Comparateur de tournage</title>
+<style>
+:root{color-scheme:dark;--accent:#e9bc82;--ligne:#344544}*{box-sizing:border-box}
+body{margin:0;background:#101c1d;color:#f6f1e6;font:16px/1.52 system-ui,sans-serif}
+main{margin:auto;max-width:1070px;padding:23px 28px 48px}
+header,nav,.choix,.modes,footer{display:flex;flex-wrap:wrap;align-items:center;gap:9px}
+header,footer{justify-content:space-between;color:#c3d4cd;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+header{padding-bottom:16px;border-bottom:1px solid var(--ligne)}strong{font-weight:600;color:var(--accent)}
+h1{font:normal clamp(29px,4vw,44px)/1.2 Georgia,serif;margin:18px 0 13px}
+button,select{appearance:none;color:inherit;font:inherit;font-size:14px;border:1px solid #506565;padding:8px 14px;background:#192e30;cursor:pointer;border-radius:5px}
+button[aria-pressed=true],button:hover{background:var(--accent);border-color:var(--accent);color:#102020}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid white;outline-offset:2px}
+nav{gap:6px;margin:17px 0}nav button{border-color:transparent;background:none;color:#d5ddd7}
+.choix{margin:12px 0}select{flex:1;max-width:100%;min-width:80px;appearance:auto}
+figure{position:relative;margin:0 auto;isolation:isolate;overflow:hidden}
+img{display:block;width:100%;height:auto}#apres,#trait,.glisse{position:absolute;inset:0}
+#trait{width:2px;top:0;bottom:0;background:#fff;box-shadow:0 0 3px #000b;pointer-events:none}
+#trait:after{content:'↔';font-size:24px;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);border-radius:50%;width:38px;line-height:38px;text-align:center;background:#fffbf2;color:#162223}
+.glisse{cursor:ew-resize;opacity:0;width:100%;height:100%;margin:0;touch-action:pan-y}
+figure:focus-within{outline:2px solid #fbdfa6}
+.modes{margin:13px 0}#meta{margin-left:auto;color:#b9cbc5;font-size:13px}
+p{margin:9px 0;color:#dee6df;max-width:89ch}
+footer{margin-top:20px;border-top:1px solid var(--ligne);padding-top:16px;text-transform:none;letter-spacing:0}
+@media(max-width:690px){main{padding:14px}nav button,button{padding:8px 9px;font-size:13px}#meta{margin:0}nav{gap:2px}header{font-size:10px}}
+</style></head>
+<body><main>
+<header><strong>Mont-Saint-Michel</strong><span>Épreuves de tournage · Cycles</span><span id="compte"></span></header>
+<nav aria-label="Séquence"></nav>
+<h1 id="titre"></h1>
+<div class="choix"><button id="prec" aria-label="Cadre précédent">←</button><select aria-label="Cadre"></select><button id="suiv" aria-label="Cadre suivant">→</button></div>
+<figure><img id="avant" alt="Avant correction"><img id="apres" alt="Après correction"><span id="trait"></span><input class="glisse" type="range" min="0" max="100" value="45" aria-label="Part de l’image avant correction"></figure>
+<div class="modes"><button data-r="100">Avant</button><button data-r="45">Comparer</button><button data-r="0">Après</button><span id="meta"></span></div>
+<p id="leg"></p>
+<footer><span>Faire glisser le curseur. À gauche, la version Passages. À droite, la version Tournage.</span><span>Les flèches du clavier changent de cadre.</span></footer>
+</main>
+<script>
+const donnees=DONNEES_ICI, groupes=GROUPES_ICI;
+const el=x=>document.querySelector(x), select=el('select'),slider=el('input');
+let i=0;
+groupes.forEach((g,j)=>{const b=document.createElement('button');b.textContent=g;b.onclick=()=>voir(donnees.findIndex(d=>d.g===j));el('nav').append(b)});
+function couper(x){
+slider.value=x;el('#apres').style.clipPath='inset(0 0 0 '+x+'%)';
+el('#trait').style.left=x+'%';el('#trait').hidden=x==0||x==100;
+document.querySelectorAll('.modes button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.r==x||(b.dataset.r=='45'&&x>0&&x<100)));
+}
+function voir(j){
+i=(j+donnees.length)%donnees.length;let d=donnees[i];
+el('#titre').textContent=d.t;el('#leg').textContent=d.l;el('#meta').textContent=d.m;
+el('#compte').textContent=String(i+1).padStart(2,'0')+' / '+donnees.length;
+document.querySelectorAll('nav button').forEach((b,n)=>b.setAttribute('aria-pressed',d.g===n));
+select.replaceChildren();
+donnees.forEach((a,n)=>{if(a.g===d.g)select.add(new Option(a.k+'   ·   '+a.t,n))});select.value=i;
+el('#avant').src=d.a;el('#apres').src=d.b;
+couper(Number(slider.value))
+}
+slider.oninput=()=>couper(Number(slider.value));select.onchange=()=>voir(Number(select.value));
+document.querySelectorAll('.modes button').forEach(b=>b.onclick=()=>couper(Number(b.dataset.r)));
+el('#prec').onclick=()=>voir(i-1);el('#suiv').onclick=()=>voir(i+1);
+document.onkeydown=e=>{if(e.target===slider||e.target===select)return;if(e.key==='ArrowLeft')voir(i-1);if(e.key==='ArrowRight')voir(i+1)};
+voir(0);
+</script></body></html>

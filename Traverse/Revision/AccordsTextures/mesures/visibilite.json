@@ -1,0 +1,48 @@
+{
+  "blend": "e708a58b0590c67171187bd5505f113df9c0f6b2e2b2e64ed5fe3946bb01ca4d",
+  "objets": [
+    "Beffroi • voussures et chapiteaux des triplets",
+    "Croisée • embrasures, plancher et abat-son",
+    "Tour de la croisée • Nord",
+    "Tour de la croisée • Est",
+    "Tour de la croisée • Ouest",
+    "Tour de la croisée • Sud",
+    "Tour de la croisée • registre inférieur"
+  ],
+  "triangles_signales": 0,
+  "vues": {
+    "19-Beffroi": {
+      "taille": [
+        648,
+        329
+      ],
+      "pixels_granite_profils": 54923,
+      "pixels_rapport_sup_1_5": 0,
+      "pixels_rapport_sup_3": 0,
+      "rapport_max": 1.1701856813076859,
+      "pixels": []
+    },
+    "20-Clocher": {
+      "taille": [
+        520,
+        254
+      ],
+      "pixels_granite_profils": 12481,
+      "pixels_rapport_sup_1_5": 0,
+      "pixels_rapport_sup_3": 0,
+      "rapport_max": 1.3712504305501718,
+      "pixels": []
+    },
+    "21-Arcature": {
+      "taille": [
+        648,
+        432
+      ],
+      "pixels_granite_profils": 114964,
+      "pixels_rapport_sup_1_5": 0,
+      "pixels_rapport_sup_3": 0,
+      "rapport_max": 1.1701909748140165,
+      "pixels": []
+    }
+  }
+}

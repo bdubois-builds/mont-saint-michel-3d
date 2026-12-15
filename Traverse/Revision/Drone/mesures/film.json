@@ -1,0 +1,652 @@
+{
+  "camera": "Traversée • plan-séquence",
+  "image_geometrie": 398,
+  "premiere_image": 1,
+  "derniere_image": 1721,
+  "nb_images": 1721,
+  "seuil_alerte_m": 0.15,
+  "pas_max_m": 0.09544,
+  "ouvrages": [
+    "Merveille • réfectoire et salle des Hôtes",
+    "Merveille • logis et contreforts à l’est",
+    "Pignon du réfectoire • oculus, tourelle et cheminées",
+    "Mur nord • réfectoire",
+    "Mur de la croix",
+    "Mur sud et chaire • réfectoire",
+    "Porte du cloître",
+    "Réfectoire • lits des trumeaux et corniche sud",
+    "Flèche et clocher",
+    "Merveille",
+    "Abbatiale",
+    "Châtelet et logis",
+    "Tribunes et bâtiments monastiques",
+    "Merveille • salle des Chevaliers",
+    "Merveille ouest • Chevaliers et arcades sur la mer",
+    "Merveille ouest • Pignon nord",
+    "Merveille ouest • Pignon sud",
+    "Merveille ouest • Soubassement du parvis",
+    "Merveille ouest • Portail des jardins",
+    "Tour de la croisée • Sud",
+    "Tour de la croisée • Nord",
+    "Tour de la croisée • Ouest",
+    "Tour de la croisée • Est",
+    "Tour de la croisée • registre inférieur",
+    "Bras du transept • couvertures, balustrades et pignons",
+    "Cloître • Couverture du petit pignon",
+    "Cloître • Six arcades du retour",
+    "Cloître • Jours du nord et paire de lancettes",
+    "Cloître • Couronnement des deux souches",
+    "Croisée • embrasures, plancher et abat-son",
+    "Merveille • tourelle polygonale et clocheton",
+    "Jardins • assises et contreforts",
+    "Jardins • buis en retrait de l’allée",
+    "097   Bastion de la Tour Boucle",
+    "Jardins • dalles et emmarchement est",
+    "Jardins • massifs du versant est",
+    "Courtines et mâchicoulis",
+    "Tours, échauguettes et clochetons",
+    "Murets, terrasses et garde-corps",
+    "Saint-Pierre • Nef, bas-côtés et portail",
+    "Saint-Pierre • Parvis et fenêtres jumelles",
+    "Couverture · Saint-Pierre • Nef, bas-côtés et portail",
+    "Murs nord • chapelles, transept et escalier",
+    "Pont fortifié • mâchicoulis et culées",
+    "Portail sud de l’abbatiale • trumeau et archivoltes",
+    "Reprise • parement et glacis du collatéral sud",
+    "Reprise • pignon cintré des anciennes infirmeries",
+    "Reprise • arcs et consoles face à Belle-Chaise",
+    "Bras nord • quatre lancettes et trois oculi",
+    "Transept nord • parement et porte du chemin de ronde",
+    "Transept nord • remplage, boudins et descentes",
+    "Reprise • oculus et fenêtres du transept sud",
+    "Chevet • cadres des verrières et des chapelles",
+    "Rond-point • meneaux et remplages extérieurs",
+    "Contre-mur nord • banquettes, embrasures et pierres de taille",
+    "Cloître • châssis et plombs des jours du nord",
+    "Cloître • Mer • assise sous les six arcades",
+    "Cloître • tableaux des trois baies",
+    "Âtres jumelés, hottes et plates-bandes",
+    "Les trois portes du mur sud",
+    "Salle des Hôtes • assises communes au-dessus des foyers"
+  ],
+  "refectoire": [
+    "Merveille • réfectoire et salle des Hôtes",
+    "Merveille • logis et contreforts à l’est",
+    "Pignon du réfectoire • oculus, tourelle et cheminées",
+    "Mur nord • réfectoire",
+    "Mur de la croix",
+    "Mur sud et chaire • réfectoire",
+    "Porte du cloître",
+    "Réfectoire • lits des trumeaux et corniche sud"
+  ],
+  "film": {
+    "minimum_echantillonne_m": 7.39759,
+    "image": 1,
+    "objet": "Tribunes et bâtiments monastiques",
+    "garde_minimale_segments_m": 7.3961,
+    "segments_a_revoir": []
+  },
+  "film_refectoire": {
+    "minimum_echantillonne_m": 24.24157,
+    "image": 821,
+    "objet": "Pignon du réfectoire • oculus, tourelle et cheminées",
+    "garde_minimale_segments_m": 24.23993,
+    "segments_a_revoir": []
+  },
+  "couverture": {
+    "faces": 12,
+    "minimum_film_m": 24.31448,
+    "image": 821,
+    "postes_aplomb": [
+      {
+        "nom": "Drone • 13-fleche",
+        "garde_verticale_signee_m": 86.56969,
+        "distance_oblique_min_m": 82.63361
+      },
+      {
+        "nom": "Drone • 17-tour",
+        "garde_verticale_signee_m": 25.76092,
+        "distance_oblique_min_m": 20.09901
+      },
+      {
+        "nom": "Drone • P044",
+        "garde_verticale_signee_m": -13.03925,
+        "distance_oblique_min_m": 7.73005
+      },
+      {
+        "nom": "Drone • P045",
+        "garde_verticale_signee_m": -8.95789,
+        "distance_oblique_min_m": 5.5606
+      },
+      {
+        "nom": "Drone • P052",
+        "garde_verticale_signee_m": -17.62959,
+        "distance_oblique_min_m": 14.04656
+      },
+      {
+        "nom": "Drone • P053",
+        "garde_verticale_signee_m": -17.28439,
+        "distance_oblique_min_m": 14.32374
+      },
+      {
+        "nom": "Drone • P053b",
+        "garde_verticale_signee_m": -17.40723,
+        "distance_oblique_min_m": 14.19838
+      }
+    ],
+    "postes_proches": [
+      {
+        "nom": "Drone • P045",
+        "distance_m": 5.5606
+      },
+      {
+        "nom": "Drone • 22-pignon",
+        "distance_m": 6.6964
+      },
+      {
+        "nom": "Drone • P034",
+        "distance_m": 7.35049
+      },
+      {
+        "nom": "Drone • P044",
+        "distance_m": 7.73005
+      },
+      {
+        "nom": "Drone • 03-haut",
+        "distance_m": 9.56444
+      },
+      {
+        "nom": "Drone • 18-sud",
+        "distance_m": 10.36633
+      },
+      {
+        "nom": "Drone • 28-pentes",
+        "distance_m": 12.84223
+      },
+      {
+        "nom": "Drone • P052",
+        "distance_m": 14.04656
+      }
+    ]
+  },
+  "autres_cameras_animees": [],
+  "postes_a_revoir": [],
+  "postes": [
+    {
+      "nom": "Drone • P081",
+      "garde_m": 0.40161,
+      "objet": "Courtines et mâchicoulis",
+      "garde_refectoire_m": 109.57944,
+      "objet_refectoire": "Merveille • logis et contreforts à l’est"
+    },
+    {
+      "nom": "Drone • P014",
+      "garde_m": 0.87884,
+      "objet": "Murets, terrasses et garde-corps",
+      "garde_refectoire_m": 16.86255,
+      "objet_refectoire": "Merveille • logis et contreforts à l’est"
+    },
+    {
+      "nom": "Drone • P144",
+      "garde_m": 0.98666,
+      "objet": "Murets, terrasses et garde-corps",
+      "garde_refectoire_m": 52.39779,
+      "objet_refectoire": "Merveille • logis et contreforts à l’est"
+    },
+    {
+      "nom": "Drone • P079",
+      "garde_m": 1.00143,
+      "objet": "Courtines et mâchicoulis",
+      "garde_refectoire_m": 70.18217,
+      "objet_refectoire": "Merveille • logis et contreforts à l’est"
+    },
+    {
+      "nom": "Drone • P009",
+      "garde_m": 1.15167,
+      "objet": "Tribunes et bâtiments monastiques",
+      "garde_refectoire_m": 57.2735,
+      "objet_refectoire": "Pignon du réfectoire • oculus, tourelle et cheminées"
+    },
+    {
+      "nom": "Drone • P130",
+      "garde_m": 1.1621,
+      "objet": "Jardins • buis en retrait de l’allée",
+      "garde_refectoire_m": 52.05997,
+      "objet_refectoire": "Merveille • réfectoire et salle des Hôtes"
+    },
+    {
+      "nom": "Drone • 04-degre",
+      "garde_m": 1.23411,
+      "objet": "Murs nord • chapelles, transept et escalier",
+      "garde_refectoire_m": 50.56847,
+      "objet_refectoire": "Pignon du réfectoire • oculus, tourelle et cheminées"
+    },
+    {
+      "nom": "Drone • P141",
+      "garde_m": 1.23558,
+      "objet": "Saint-Pierre • Nef, bas-côtés et portail",
+      "garde_refectoire_m": 52.18262,
+      "objet_refectoire": "Merveille • logis et contreforts à l’est"
+    },
+    {
+      "nom": "Drone • P133",
+      "garde_m": 1.25487,
+      "objet": "Murets, terrasses et garde-corps",
+      "garde_refectoire_m": 60.94136,
+      "objet_refectoire": "Merveille • réfectoire et salle des Hôtes"
+    },
+    {
+      "nom": "Drone • P132",
+      "garde_m": 1.32627,
+      "objet": "Jardins • dalles et emmarchement est",
+      "garde_refectoire_m": 31.97641,
+      "objet_refectoire": "Merveille • logis et contreforts à l’est"
+    },
+    {
+      "nom": "Drone • P072",
+      "garde_m": 1.49575,
+      "objet": "Pont fortifié • mâchicoulis et culées",
+      "garde_refectoire_m": 17.2508,
+      "objet_refectoire": "Merveille • logis et contreforts à l’est"
+    },
+    {
+      "nom": "Drone • P033",
+      "garde_m": 1.49576,
+      "objet": "Cloître • tableaux des trois baies",
+      "garde_refectoire_m": 26.50934,
+      "objet_refectoire": "Pignon du réfectoire • oculus, tourelle et cheminées"
+    },
+    {
+      "nom": "Drone • P016",
+      "garde_m": 1.56226,
+      "objet": "Tribunes et bâtiments monastiques",
+      "garde_refectoire_m": 56.4273,
+      "objet_refectoire": "Pignon du réfectoire • oculus, tourelle et cheminées"
+    },
+    {
+      "nom": "Drone • P053b",
+      "garde_m": 1.56239,
+      "objet": "Merveille • logis et contreforts à l’est",
+      "garde_refectoire_m": 1.56239,
+      "objet_refectoire": "Merveille • logis et contreforts à l’est"
+    },
+    {
+      "nom": "Drone • P134",
+      "garde_m": 1.56735,
+      "objet": "Murets, terrasses et garde-corps",
+      "garde_refectoire_m": 26.02365,
+      "objet_refectoire": "Merveille • logis et contreforts à l’est"
+    },
+    {
+      "nom": "Plan 3 • Grand Degré",
+      "garde_m": 1.58006,
+      "objet": "Murets, terrasses et garde-corps",
+      "garde_refectoire_m": 7.02546,
+      "objet_refectoire": "Merveille • logis et contreforts à l’est"
+    },
+    {
+      "nom": "Drone • P053",
+      "garde_m": 1.6301,
+      "objet": "Merveille • réfectoire et salle des Hôtes",
+      "garde_refectoire_m": 1.6301,
+      "objet_refectoire": "Merveille • réfectoire et salle des Hôtes"
+    },
+    {
+      "nom": "Drone • CloitreNord",
+      "garde_m": 1.99541,
+      "objet": "Merveille • salle des Chevaliers",
+      "garde_refectoire_m": 24.43472,
+      "objet_refectoire": "Pignon du réfectoire • oculus, tourelle et cheminées"
+    },
+    {
+      "nom": "Drone • P045",
+      "garde_m": 2.24267,
+      "objet": "Mur sud et chaire • réfectoire",
+      "garde_refectoire_m": 2.24267,
+      "objet_refectoire": "Mur sud et chaire • réfectoire"
+    },
+    {
+      "nom": "Drone • P052",
+      "garde_m": 2.24609,
+      "objet": "Merveille • réfectoire et salle des Hôtes",
+      "garde_refectoire_m": 2.24609,
+      "objet_refectoire": "Merveille • réfectoire et salle des Hôtes"
+    },
+    {
+      "nom": "Drone • 18-sud",
+      "garde_m": 2.35111,
+      "objet": "Merveille",
+      "garde_refectoire_m": 9.63472,
+      "objet_refectoire": "Réfectoire • lits des trumeaux et corniche sud"
+    },
+    {
+      "nom": "Plan 5 • Merveille",
+      "garde_m": 2.41004,
+      "objet": "Merveille ouest • Pignon sud",
+      "garde_refectoire_m": 26.44387,
+      "objet_refectoire": "Pignon du réfectoire • oculus, tourelle et cheminées"
+    },
+    {
+      "nom": "Drone • 29-escalier",
+      "garde_m": 2.44812,
+      "objet": "Tribunes et bâtiments monastiques",
+      "garde_refectoire_m": 52.31595,
+      "objet_refectoire": "Pignon du réfectoire • oculus, tourelle et cheminées"
+    },
+    {
+      "nom": "Drone • P008",
+      "garde_m": 2.6387,
+      "objet": "Tribunes et bâtiments monastiques",
+      "garde_refectoire_m": 21.97621,
+      "objet_refectoire": "Pignon du réfectoire • oculus, tourelle et cheminées"
+    },
+    {
+      "nom": "Drone • P034",
+      "garde_m": 3.201,
+      "objet": "Porte du cloître",
+      "garde_refectoire_m": 3.201,
+      "objet_refectoire": "Porte du cloître"
+    },
+    {
+      "nom": "Drone • BaiesOuest",
+      "garde_m": 3.32411,
+      "objet": "Cloître • tableaux des trois baies",
+      "garde_refectoire_m": 24.83834,
+      "objet_refectoire": "Pignon du réfectoire • oculus, tourelle et cheminées"
+    },
+    {
+      "nom": "Drone • 22-pignon",
+      "garde_m": 3.54811,
+      "objet": "Pignon du réfectoire • oculus, tourelle et cheminées",
+      "garde_refectoire_m": 3.54811,
+      "objet_refectoire": "Pignon du réfectoire • oculus, tourelle et cheminées"
+    },
+    {
+      "nom": "Plan 2 • Poste",
+      "garde_m": 3.62558,
+      "objet": "Tours, échauguettes et clochetons",
+      "garde_refectoire_m": 106.25755,
+      "objet_refectoire": "Merveille • logis et contreforts à l’est"
+    },
+    {
+      "nom": "Drone • P135",
+      "garde_m": 3.99734,
+      "objet": "Merveille ouest • Soubassement du parvis",
+      "garde_refectoire_m": 47.40799,
+      "objet_refectoire": "Pignon du réfectoire • oculus, tourelle et cheminées"
+    },
+    {
+      "nom": "Drone • P001",
+      "garde_m": 4.06651,
+      "objet": "Murets, terrasses et garde-corps",
+      "garde_refectoire_m": 25.13139,
+      "objet_refectoire": "Merveille • logis et contreforts à l’est"
+    },
+    {
+      "nom": "Drone • P044",
+      "garde_m": 5.14719,
+      "objet": "Mur sud et chaire • réfectoire",
+      "garde_refectoire_m": 5.14719,
+      "objet_refectoire": "Mur sud et chaire • réfectoire"
+    },
+    {
+      "nom": "Drone • 31-raccord",
+      "garde_m": 6.54803,
+      "objet": "Transept nord • parement et porte du chemin de ronde",
+      "garde_refectoire_m": 16.29107,
+      "objet_refectoire": "Pignon du réfectoire • oculus, tourelle et cheminées"
+    },
+    {
+      "nom": "Drone • 03-haut",
+      "garde_m": 7.77335,
+      "objet": "Transept nord • remplage, boudins et descentes",
+      "garde_refectoire_m": 9.06034,
+      "objet_refectoire": "Pignon du réfectoire • oculus, tourelle et cheminées"
+    },
+    {
+      "nom": "Drone • Preau",
+      "garde_m": 9.52411,
+      "objet": "Transept nord • remplage, boudins et descentes",
+      "garde_refectoire_m": 15.10708,
+      "objet_refectoire": "Pignon du réfectoire • oculus, tourelle et cheminées"
+    },
+    {
+      "nom": "Drone • P015",
+      "garde_m": 9.60227,
+      "objet": "Murets, terrasses et garde-corps",
+      "garde_refectoire_m": 29.51244,
+      "objet_refectoire": "Merveille • logis et contreforts à l’est"
+    },
+    {
+      "nom": "Drone • Triforium",
+      "garde_m": 9.96833,
+      "objet": "Chevet • cadres des verrières et des chapelles",
+      "garde_refectoire_m": 26.23639,
+      "objet_refectoire": "Réfectoire • lits des trumeaux et corniche sud"
+    },
+    {
+      "nom": "Drone • RondPoint",
+      "garde_m": 10.4953,
+      "objet": "Chevet • cadres des verrières et des chapelles",
+      "garde_refectoire_m": 24.63088,
+      "objet_refectoire": "Réfectoire • lits des trumeaux et corniche sud"
+    },
+    {
+      "nom": "Drone • 28-pentes",
+      "garde_m": 12.84223,
+      "objet": "Pignon du réfectoire • oculus, tourelle et cheminées",
+      "garde_refectoire_m": 12.84223,
+      "objet_refectoire": "Pignon du réfectoire • oculus, tourelle et cheminées"
+    },
+    {
+      "nom": "Drone • 25-toiture",
+      "garde_m": 13.90733,
+      "objet": "Cloître • Couronnement des deux souches",
+      "garde_refectoire_m": 23.23844,
+      "objet_refectoire": "Pignon du réfectoire • oculus, tourelle et cheminées"
+    },
+    {
+      "nom": "Drone • 30-croisee",
+      "garde_m": 13.99794,
+      "objet": "Bras du transept • couvertures, balustrades et pignons",
+      "garde_refectoire_m": 16.42692,
+      "objet_refectoire": "Pignon du réfectoire • oculus, tourelle et cheminées"
+    },
+    {
+      "nom": "Drone • 06-rose",
+      "garde_m": 14.24177,
+      "objet": "Pignon du réfectoire • oculus, tourelle et cheminées",
+      "garde_refectoire_m": 14.24177,
+      "objet_refectoire": "Pignon du réfectoire • oculus, tourelle et cheminées"
+    },
+    {
+      "nom": "Plan 6 • Grande Rue",
+      "garde_m": 15.00302,
+      "objet": "Murets, terrasses et garde-corps",
+      "garde_refectoire_m": 84.80423,
+      "objet_refectoire": "Merveille • logis et contreforts à l’est"
+    },
+    {
+      "nom": "Plan 4 • Dentelle",
+      "garde_m": 15.85572,
+      "objet": "Abbatiale",
+      "garde_refectoire_m": 51.65331,
+      "objet_refectoire": "Merveille • logis et contreforts à l’est"
+    },
+    {
+      "nom": "Drone • 17-tour",
+      "garde_m": 20.09901,
+      "objet": "Pignon du réfectoire • oculus, tourelle et cheminées",
+      "garde_refectoire_m": 20.09901,
+      "objet_refectoire": "Pignon du réfectoire • oculus, tourelle et cheminées"
+    },
+    {
+      "nom": "Drone • 05-vol",
+      "garde_m": 20.46644,
+      "objet": "Tour de la croisée • Nord",
+      "garde_refectoire_m": 32.879,
+      "objet_refectoire": "Pignon du réfectoire • oculus, tourelle et cheminées"
+    },
+    {
+      "nom": "Drone • 21-angle",
+      "garde_m": 22.1637,
+      "objet": "Merveille ouest • Pignon nord",
+      "garde_refectoire_m": 49.18508,
+      "objet_refectoire": "Pignon du réfectoire • oculus, tourelle et cheminées"
+    },
+    {
+      "nom": "Drone • 20-baies",
+      "garde_m": 22.99129,
+      "objet": "Merveille ouest • Soubassement du parvis",
+      "garde_refectoire_m": 65.24534,
+      "objet_refectoire": "Pignon du réfectoire • oculus, tourelle et cheminées"
+    },
+    {
+      "nom": "Drone • 32-tourelle",
+      "garde_m": 25.69562,
+      "objet": "Merveille • tourelle polygonale et clocheton",
+      "garde_refectoire_m": 29.2,
+      "objet_refectoire": "Merveille • logis et contreforts à l’est"
+    },
+    {
+      "nom": "Drone • 24-lancettes",
+      "garde_m": 28.41015,
+      "objet": "Merveille • réfectoire et salle des Hôtes",
+      "garde_refectoire_m": 28.41015,
+      "objet_refectoire": "Merveille • réfectoire et salle des Hôtes"
+    },
+    {
+      "nom": "Drone • 16-cloitre",
+      "garde_m": 33.45418,
+      "objet": "Merveille ouest • Pignon nord",
+      "garde_refectoire_m": 55.82916,
+      "objet_refectoire": "Pignon du réfectoire • oculus, tourelle et cheminées"
+    },
+    {
+      "nom": "Drone • 09-chevet",
+      "garde_m": 33.81711,
+      "objet": "Merveille • tourelle polygonale et clocheton",
+      "garde_refectoire_m": 41.6183,
+      "objet_refectoire": "Pignon du réfectoire • oculus, tourelle et cheminées"
+    },
+    {
+      "nom": "Drone • 02-ouest",
+      "garde_m": 35.07778,
+      "objet": "Tribunes et bâtiments monastiques",
+      "garde_refectoire_m": 101.10478,
+      "objet_refectoire": "Pignon du réfectoire • oculus, tourelle et cheminées"
+    },
+    {
+      "nom": "Drone • 13-fleche",
+      "garde_m": 37.55838,
+      "objet": "Flèche et clocher",
+      "garde_refectoire_m": 80.16986,
+      "objet_refectoire": "Pignon du réfectoire • oculus, tourelle et cheminées"
+    },
+    {
+      "nom": "Drone • 26-fleche",
+      "garde_m": 38.16143,
+      "objet": "Flèche et clocher",
+      "garde_refectoire_m": 52.62326,
+      "objet_refectoire": "Pignon du réfectoire • oculus, tourelle et cheminées"
+    },
+    {
+      "nom": "Drone • 27-mur",
+      "garde_m": 39.81557,
+      "objet": "Merveille",
+      "garde_refectoire_m": 42.76159,
+      "objet_refectoire": "Merveille • réfectoire et salle des Hôtes"
+    },
+    {
+      "nom": "Drone • 23-nordest",
+      "garde_m": 41.0449,
+      "objet": "Merveille • réfectoire et salle des Hôtes",
+      "garde_refectoire_m": 41.0449,
+      "objet_refectoire": "Merveille • réfectoire et salle des Hôtes"
+    },
+    {
+      "nom": "Drone • 19-est",
+      "garde_m": 48.28323,
+      "objet": "Châtelet et logis",
+      "garde_refectoire_m": 50.25639,
+      "objet_refectoire": "Merveille • logis et contreforts à l’est"
+    },
+    {
+      "nom": "Drone • 15-ref",
+      "garde_m": 55.24067,
+      "objet": "Murets, terrasses et garde-corps",
+      "garde_refectoire_m": 56.80655,
+      "objet_refectoire": "Merveille • réfectoire et salle des Hôtes"
+    },
+    {
+      "nom": "Drone • 11-portail",
+      "garde_m": 60.78118,
+      "objet": "Abbatiale",
+      "garde_refectoire_m": 92.81102,
+      "objet_refectoire": "Merveille • logis et contreforts à l’est"
+    },
+    {
+      "nom": "Drone • 10-est",
+      "garde_m": 63.58029,
+      "objet": "Courtines et mâchicoulis",
+      "garde_refectoire_m": 63.68017,
+      "objet_refectoire": "Merveille • logis et contreforts à l’est"
+    },
+    {
+      "nom": "Drone • P080",
+      "garde_m": 73.87702,
+      "objet": "Tours, échauguettes et clochetons",
+      "garde_refectoire_m": 190.85799,
+      "objet_refectoire": "Merveille • logis et contreforts à l’est"
+    },
+    {
+      "nom": "Drone • 07-arcs",
+      "garde_m": 77.56635,
+      "objet": "Tours, échauguettes et clochetons",
+      "garde_refectoire_m": 105.40257,
+      "objet_refectoire": "Merveille • logis et contreforts à l’est"
+    },
+    {
+      "nom": "Drone • 12-nord",
+      "garde_m": 93.29292,
+      "objet": "Merveille",
+      "garde_refectoire_m": 93.48037,
+      "objet_refectoire": "Merveille • logis et contreforts à l’est"
+    },
+    {
+      "nom": "Drone • 08-sud",
+      "garde_m": 121.25229,
+      "objet": "Tours, échauguettes et clochetons",
+      "garde_refectoire_m": 196.8914,
+      "objet_refectoire": "Merveille • logis et contreforts à l’est"
+    },
+    {
+      "nom": "Drone • 01-mer",
+      "garde_m": 146.50804,
+      "objet": "Cloître • Couronnement des deux souches",
+      "garde_refectoire_m": 147.93502,
+      "objet_refectoire": "Pignon du réfectoire • oculus, tourelle et cheminées"
+    },
+    {
+      "nom": "Drone • 14-verticale",
+      "garde_m": 218.9053,
+      "objet": "Flèche et clocher",
+      "garde_refectoire_m": 275.51651,
+      "objet_refectoire": "Pignon du réfectoire • oculus, tourelle et cheminées"
+    },
+    {
+      "nom": "Plan 7 • Baie",
+      "garde_m": 393.80249,
+      "objet": "Murets, terrasses et garde-corps",
+      "garde_refectoire_m": 515.69641,
+      "objet_refectoire": "Merveille • logis et contreforts à l’est"
+    },
+    {
+      "nom": "Plan 1 • Île",
+      "garde_m": 474.80099,
+      "objet": "Tours, échauguettes et clochetons",
+      "garde_refectoire_m": 568.05341,
+      "objet_refectoire": "Merveille • logis et contreforts à l’est"
+    }
+  ]
+}

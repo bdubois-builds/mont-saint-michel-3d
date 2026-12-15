@@ -1,0 +1,142 @@
+{
+  "37-Galerie": {
+    "avant": {
+      "sha256": "fd4c86c8710514c693586f63de28dab3ea39262eb52aea0fffa43054dbe03856",
+      "pixels": 65635,
+      "luma_mediane_p99_max": [
+        48.3,
+        74.7,
+        82.4
+      ],
+      "quasi_blancs": 0,
+      "canaux_satures": 0
+    },
+    "apres": {
+      "sha256": "873182ecb0cadf7d9b59d791ed9191e43b88d2df5946186b271f54eb997e573d",
+      "pixels": 50253,
+      "luma_mediane_p99_max": [
+        43.6,
+        68.6,
+        74.4
+      ],
+      "quasi_blancs": 0,
+      "canaux_satures": 0
+    },
+    "soleil": {
+      "sha256": "000548d6a695f538d5d43af2f8ae230e22be29086e0d77f9fbdc9929d1d7b571",
+      "pixels": 18175,
+      "luma_mediane_p99_max": [
+        71.5,
+        150.4,
+        158.3
+      ],
+      "quasi_blancs": 0,
+      "canaux_satures": 0
+    }
+  },
+  "35-Chevaliers": {
+    "avant": {
+      "sha256": "5bde25ea136339659c1ecf8e8797b4758e15e0b8c53d63b1e85a4e184747b723",
+      "pixels": 15431,
+      "luma_mediane_p99_max": [
+        48.1,
+        61.8,
+        67.5
+      ],
+      "quasi_blancs": 0,
+      "canaux_satures": 0
+    },
+    "apres": {
+      "sha256": "3599a9c2f6c50c00b52533f71d4db5d5b8c6e5e3a434b92973bff275638a0124",
+      "pixels": 16411,
+      "luma_mediane_p99_max": [
+        42.9,
+        58.8,
+        74.5
+      ],
+      "quasi_blancs": 0,
+      "canaux_satures": 0
+    },
+    "soleil": {
+      "sha256": "3311f8f0f50675ef61a187f5e60d6334e025a9600762090d59c87c5603ada730",
+      "pixels": 5852,
+      "luma_mediane_p99_max": [
+        77.2,
+        109.0,
+        115.5
+      ],
+      "quasi_blancs": 0,
+      "canaux_satures": 0
+    }
+  },
+  "41-Lancettes": {
+    "avant": {
+      "sha256": "5793f762bf36182932e1d19163fac4511ef3888371e40ca69fcd054093b28cac",
+      "pixels": 47995,
+      "luma_mediane_p99_max": [
+        49.2,
+        62.8,
+        66.9
+      ],
+      "quasi_blancs": 0,
+      "canaux_satures": 0
+    },
+    "apres": {
+      "sha256": "1bdd17f30f0a98e3f8b659aa056632a5a4c9bed596de244a38e0429186474abf",
+      "pixels": 43237,
+      "luma_mediane_p99_max": [
+        51.2,
+        67.7,
+        71.4
+      ],
+      "quasi_blancs": 0,
+      "canaux_satures": 0
+    },
+    "soleil": {
+      "sha256": "cbaade0181f3b42dc7c05dbd9cba4bb2ae2bf77f260e163aef8ed218674e736a",
+      "pixels": 26865,
+      "luma_mediane_p99_max": [
+        81.2,
+        120.8,
+        127.1
+      ],
+      "quasi_blancs": 0,
+      "canaux_satures": 0
+    }
+  },
+  "40-Massif": {
+    "avant": {
+      "sha256": "e9c02e645b2038e859f6020b0845be3ddae5a6f9aa354eb3d9aba97627b97db4",
+      "pixels": 24331,
+      "luma_mediane_p99_max": [
+        49.6,
+        60.9,
+        63.9
+      ],
+      "quasi_blancs": 0,
+      "canaux_satures": 0
+    },
+    "apres": {
+      "sha256": "dc9ff303abf2bd9b8fc8c599c1a3b970dcca86ebf362090f8f65142d051584a1",
+      "pixels": 29138,
+      "luma_mediane_p99_max": [
+        50.1,
+        65.7,
+        71.4
+      ],
+      "quasi_blancs": 0,
+      "canaux_satures": 0
+    },
+    "soleil": {
+      "sha256": "dd8c37f10c5a9c1d25a49891eebbbc1c6fe8b309849552aaa1936c881598f5f0",
+      "pixels": 11222,
+      "luma_mediane_p99_max": [
+        74.1,
+        117.7,
+        129.1
+      ],
+      "quasi_blancs": 0,
+      "canaux_satures": 0
+    }
+  }
+}

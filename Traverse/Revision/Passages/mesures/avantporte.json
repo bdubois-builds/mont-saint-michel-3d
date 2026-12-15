@@ -1,0 +1,85 @@
+{
+  "source": "Drones-Center • CMN, calage du projet raw_to_local",
+  "fenetres_manuelles": {
+    "nu_rectifie_y": {
+      "sommets": 167,
+      "q10_mediane_q90_m": [
+        34.453,
+        34.488,
+        34.509
+      ]
+    },
+    "pied_gauche_x": {
+      "sommets": 18,
+      "q10_mediane_q90_m": [
+        48.226,
+        48.252,
+        48.272
+      ]
+    },
+    "pied_droit_x": {
+      "sommets": 24,
+      "q10_mediane_q90_m": [
+        51.464,
+        51.512,
+        51.573
+      ]
+    },
+    "clef_face_z": {
+      "sommets": 8,
+      "q10_mediane_q90_m": [
+        53.761,
+        53.792,
+        53.893
+      ]
+    },
+    "clef_revers_z": {
+      "sommets": 10,
+      "q10_mediane_q90_m": [
+        55.62,
+        55.667,
+        55.761
+      ]
+    },
+    "palier_z": {
+      "sommets": 69,
+      "q10_mediane_q90_m": [
+        56.412,
+        56.462,
+        56.509
+      ]
+    },
+    "merlons_z": {
+      "sommets": 40,
+      "q10_mediane_q90_m": [
+        57.864,
+        57.923,
+        57.961
+      ]
+    }
+  },
+  "grille_bourg": {
+    "points": 1335,
+    "sous_ouvrage": 498,
+    "minimum_depuis_sol_plus_5mm": 2.078,
+    "position_minimum_m": [
+      52.0,
+      33.52,
+      50.941
+    ],
+    "anomalies": 0,
+    "exemples": []
+  },
+  "chemin_et_deports_30_cm": {
+    "points": 201,
+    "sous_ouvrage": 157,
+    "minimum_depuis_sol_plus_5mm": 3.161,
+    "position_minimum_m": [
+      49.38,
+      34.26,
+      50.586
+    ],
+    "anomalies": 0,
+    "exemples": []
+  }
+}

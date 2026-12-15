@@ -1,0 +1,374 @@
+{
+  "ordre": [
+    "avant",
+    "apres"
+  ],
+  "ensemble": {
+    "n": 3486,
+    "hors_support": 0,
+    "moyenne_absolue_m": [
+      0.3871,
+      0.0865
+    ],
+    "mediane_absolue_m": [
+      0.254,
+      0.032
+    ],
+    "p90_m": [
+      0.836,
+      0.2108
+    ],
+    "plus_de_50_cm": [
+      1029,
+      67
+    ]
+  },
+  "zone_modifiee": {
+    "n": 2478,
+    "hors_support": 0,
+    "moyenne_absolue_m": [
+      0.4826,
+      0.0731
+    ],
+    "mediane_absolue_m": [
+      0.361,
+      0.0211
+    ],
+    "p90_m": [
+      0.9433,
+      0.1481
+    ],
+    "plus_de_50_cm": [
+      972,
+      46
+    ]
+  },
+  "Chevaliers": {
+    "ensemble": {
+      "n": 1743,
+      "hors_support": 0,
+      "moyenne_absolue_m": [
+        0.5219,
+        0.1072
+      ],
+      "mediane_absolue_m": [
+        0.479,
+        0.0317
+      ],
+      "p90_m": [
+        1.0634,
+        0.2644
+      ],
+      "plus_de_50_cm": [
+        835,
+        48
+      ]
+    },
+    "travees": [
+      {
+        "n": 249,
+        "hors_support": 0,
+        "moyenne_absolue_m": [
+          0.3669,
+          0.0569
+        ],
+        "mediane_absolue_m": [
+          0.266,
+          0.018
+        ],
+        "p90_m": [
+          0.835,
+          0.1782
+        ],
+        "plus_de_50_cm": [
+          93,
+          0
+        ]
+      },
+      {
+        "n": 249,
+        "hors_support": 0,
+        "moyenne_absolue_m": [
+          0.3774,
+          0.0718
+        ],
+        "mediane_absolue_m": [
+          0.39,
+          0.015
+        ],
+        "p90_m": [
+          0.836,
+          0.2354
+        ],
+        "plus_de_50_cm": [
+          80,
+          2
+        ]
+      },
+      {
+        "n": 249,
+        "hors_support": 0,
+        "moyenne_absolue_m": [
+          0.4063,
+          0.0689
+        ],
+        "mediane_absolue_m": [
+          0.324,
+          0.021
+        ],
+        "p90_m": [
+          0.8404,
+          0.2396
+        ],
+        "plus_de_50_cm": [
+          103,
+          0
+        ]
+      },
+      {
+        "n": 249,
+        "hors_support": 0,
+        "moyenne_absolue_m": [
+          0.6842,
+          0.1955
+        ],
+        "mediane_absolue_m": [
+          0.576,
+          0.059
+        ],
+        "p90_m": [
+          1.5222,
+          0.4538
+        ],
+        "plus_de_50_cm": [
+          150,
+          23
+        ]
+      },
+      {
+        "n": 249,
+        "hors_support": 0,
+        "moyenne_absolue_m": [
+          0.7506,
+          0.0746
+        ],
+        "mediane_absolue_m": [
+          0.687,
+          0.03
+        ],
+        "p90_m": [
+          1.69,
+          0.2326
+        ],
+        "plus_de_50_cm": [
+          154,
+          1
+        ]
+      },
+      {
+        "n": 249,
+        "hors_support": 0,
+        "moyenne_absolue_m": [
+          0.7039,
+          0.2157
+        ],
+        "mediane_absolue_m": [
+          0.616,
+          0.052
+        ],
+        "p90_m": [
+          1.5504,
+          0.4102
+        ],
+        "plus_de_50_cm": [
+          156,
+          22
+        ]
+      },
+      {
+        "n": 249,
+        "hors_support": 0,
+        "moyenne_absolue_m": [
+          0.3638,
+          0.0669
+        ],
+        "mediane_absolue_m": [
+          0.229,
+          0.037
+        ],
+        "p90_m": [
+          0.808,
+          0.1868
+        ],
+        "plus_de_50_cm": [
+          99,
+          0
+        ]
+      }
+    ]
+  },
+  "Hôtes": {
+    "ensemble": {
+      "n": 1743,
+      "hors_support": 0,
+      "moyenne_absolue_m": [
+        0.2523,
+        0.0658
+      ],
+      "mediane_absolue_m": [
+        0.21,
+        0.034
+      ],
+      "p90_m": [
+        0.5234,
+        0.1758
+      ],
+      "plus_de_50_cm": [
+        194,
+        19
+      ]
+    },
+    "travees": [
+      {
+        "n": 249,
+        "hors_support": 0,
+        "moyenne_absolue_m": [
+          0.1902,
+          0.0563
+        ],
+        "mediane_absolue_m": [
+          0.206,
+          0.033
+        ],
+        "p90_m": [
+          0.362,
+          0.121
+        ],
+        "plus_de_50_cm": [
+          2,
+          0
+        ]
+      },
+      {
+        "n": 249,
+        "hors_support": 0,
+        "moyenne_absolue_m": [
+          0.2093,
+          0.0604
+        ],
+        "mediane_absolue_m": [
+          0.1925,
+          0.035
+        ],
+        "p90_m": [
+          0.3767,
+          0.121
+        ],
+        "plus_de_50_cm": [
+          4,
+          0
+        ]
+      },
+      {
+        "n": 249,
+        "hors_support": 0,
+        "moyenne_absolue_m": [
+          0.1957,
+          0.0618
+        ],
+        "mediane_absolue_m": [
+          0.182,
+          0.045
+        ],
+        "p90_m": [
+          0.32,
+          0.1232
+        ],
+        "plus_de_50_cm": [
+          4,
+          0
+        ]
+      },
+      {
+        "n": 249,
+        "hors_support": 0,
+        "moyenne_absolue_m": [
+          0.1905,
+          0.0614
+        ],
+        "mediane_absolue_m": [
+          0.184,
+          0.037
+        ],
+        "p90_m": [
+          0.3506,
+          0.1224
+        ],
+        "plus_de_50_cm": [
+          4,
+          0
+        ]
+      },
+      {
+        "n": 249,
+        "hors_support": 0,
+        "moyenne_absolue_m": [
+          0.507,
+          0.0974
+        ],
+        "mediane_absolue_m": [
+          0.431,
+          0.0601
+        ],
+        "p90_m": [
+          1.2924,
+          0.2092
+        ],
+        "plus_de_50_cm": [
+          98,
+          2
+        ]
+      },
+      {
+        "n": 249,
+        "hors_support": 0,
+        "moyenne_absolue_m": [
+          0.2331,
+          0.057
+        ],
+        "mediane_absolue_m": [
+          0.16,
+          0.0129
+        ],
+        "p90_m": [
+          0.5425,
+          0.1376
+        ],
+        "plus_de_50_cm": [
+          35,
+          6
+        ]
+      },
+      {
+        "n": 249,
+        "hors_support": 0,
+        "moyenne_absolue_m": [
+          0.2407,
+          0.0661
+        ],
+        "mediane_absolue_m": [
+          0.247,
+          0.018
+        ],
+        "p90_m": [
+          0.5905,
+          0.1832
+        ],
+        "plus_de_50_cm": [
+          47,
+          11
+        ]
+      }
+    ]
+  }
+}

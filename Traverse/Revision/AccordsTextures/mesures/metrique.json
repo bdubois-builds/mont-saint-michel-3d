@@ -1,0 +1,56 @@
+{
+  "avant": {
+    "ouest": {
+      "extremites": 8,
+      "ecart_phase_max_m": 1.1019765853881835
+    },
+    "logis": {
+      "faces": 5030,
+      "minimum": 0.6709076931279974,
+      "maximum": 1.1491221339333304,
+      "au_dela_1_5_pct": 113,
+      "joints": {
+        "autre": 114,
+        "cle": 24
+      }
+    },
+    "nord": {
+      "triangles": 2080,
+      "maximum": 1.1760037859207677,
+      "surface_etiree_facteur_1_5_pct": 0.0
+    },
+    "beffroi": {
+      "triangles": 206000,
+      "maximum": 10.923284005895036,
+      "surface_etiree_facteur_1_5_pct": 0.40130035307361334
+    },
+    "gaultier_faces_continues": null
+  },
+  "apres": {
+    "ouest": {
+      "extremites": 8,
+      "ecart_phase_max_m": 5.18798828125e-06
+    },
+    "logis": {
+      "faces": 5030,
+      "minimum": 0.9998039445750837,
+      "maximum": 1.0001584258779828,
+      "au_dela_1_5_pct": 0,
+      "joints": {
+        "continu": 132,
+        "cle": 6
+      }
+    },
+    "nord": {
+      "triangles": 2080,
+      "maximum": 1.0089347607979484,
+      "surface_etiree_facteur_1_5_pct": 0.0
+    },
+    "beffroi": {
+      "triangles": 206000,
+      "maximum": 1.3719157763153094,
+      "surface_etiree_facteur_1_5_pct": 0.0
+    },
+    "gaultier_faces_continues": 2496
+  }
+}

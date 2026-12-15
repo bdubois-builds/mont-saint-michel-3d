@@ -1,0 +1,14 @@
+Village 2023303
+Fondations 171755
+Terrasse 122251
+Abbatiale 138571
+Merveille 74590
+Seuils 23995
+Montée 81970
+Maillages examinés 3035 positions 2733080 dont caméra 6881
+OBSTACLES 126
+('Saint-Pierre • Parvis et fenêtres jumelles', 'Village') 126 [([100.24, 11.2, 23.105], (92.728, -15.652), -0.0), ([100.48, 12.4, 22.711], (93.273, -14.556), 0.115)]
+SOLS ABSENTS 136
+('absence', 'Village') 51 [([103.28, 9.92, 23.394], (95.328, -17.681), -99.0), ([103.52, 10.0, 23.289], (95.581, -17.667), -99.0)]
+('Saint-Pierre • Parvis et fenêtres jumelles', 'Village') 85 [([104.0, 9.84, 23.13], (96.002, -17.946), -0.293), ([103.6, 10.32, 23.222], (95.741, -17.379), -0.378)]
+Écarts au sol en m · médiane, 95e et max [2.79468735e-04 7.99939108e-03 9.90000000e+01]

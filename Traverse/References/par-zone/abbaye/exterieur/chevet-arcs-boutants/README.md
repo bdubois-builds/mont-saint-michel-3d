@@ -75,3 +75,7 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 - `contact_sheet.jpg` : 34 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.
 - `manifest_partie.csv` : une ligne par image (licence, URL, horodatage).
 - Les fichiers de commons/, panoramax/, video/ sont des liens physiques vers les originaux (pas de copie).
+
+## Pinacles (recherche détaillée du 14 déc. 2026)
+
+Voir [pinacles/PINACLES.md](pinacles/PINACLES.md) (synthèse, chiffres sourcés), [pinacles/lidar/](pinacles/lidar/) (pointes mesurées au LiDAR HD), [pinacles/textes/EXTRAITS_SOURCES.md](pinacles/textes/EXTRAITS_SOURCES.md) et [pinacles/A_DEMANDER_pinacles.md](pinacles/A_DEMANDER_pinacles.md).

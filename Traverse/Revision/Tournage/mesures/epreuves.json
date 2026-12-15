@@ -1,0 +1,1194 @@
+{
+ "avant/SC01-A": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "1737081f05afb01925e6d5eac9439f902a24e012f8a595101d620cb3aafa80d9"
+ },
+ "avant/SC01-B": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "d743fcbcbf1bbcdc41302c1843a4178aaeb1a0d30c888439e2c6f07e38f78149"
+ },
+ "avant/SC01-C": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "1715a424c94c2b73b019c6ac603df12310c773c98f7b275a2dd9d599180189ad"
+ },
+ "avant/SC02-A": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "0ee29972eea25e18dbd8a7a7d103ad1a573dd2b2648ae7ec889453eaea2b9066"
+ },
+ "avant/SC02-B": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "5debf74f3f09de4b28178b78b44c9110a13bb08c85a175920cfc0d2a5e7dd8ba"
+ },
+ "avant/SC02-C": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "302fa0ddeb0610e45773893a19a96813d4f2bb1b804f82d04be3dc7abb2949cf"
+ },
+ "avant/SC03-A": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "959bde07f9c0b3ee3e049b83c1a1f5c0500aa3b0f4759a67bf3b1bcb901f60da"
+ },
+ "avant/SC03-B": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "6462bcdc0deab0ed9eecd1a034c2c251ecd71422515c1d634c8b44f288519981"
+ },
+ "avant/SC03-C": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "c6fef537e22668c1f4604fb2041cb0dc02dd1fecf3f63136596fdc2e9a01fbf3"
+ },
+ "avant/SC04-A": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "0cff6b46a9de984ac0a1c544939818b05e35bb175b45575c5c584ee17ae4a593"
+ },
+ "avant/SC04-B": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "e02ee4abeceb3d7f3cb095f1111942e8174052eb3a1e4a13163b0da7008fae78"
+ },
+ "avant/SC04-C": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "936aae281bfb590c1584ada985cf228a9165956b6b204189ad4eb467211a90e8"
+ },
+ "avant/SC05-A": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "ae33d35815c080f2aa879d95f58aa3ab82399217d4ea643a011f29a357383a61"
+ },
+ "avant/SC05-B": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "b43141c1965c90857a8386ba189d62e39415454ba8e34c673348373243cd538a"
+ },
+ "avant/SC05-C": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "3eb761458b922c65e12c749be97bbfaa5d03f351e70f6c0b03a6a6f027840089"
+ },
+ "avant/SC06-A": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "bf30b476ed5d66cab7d5ecc9678c2f0eb3d73c80d12e7ac445beb365e028e74a"
+ },
+ "avant/SC06-B": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "4f34ff67c5f9379eb485607cc4ca3dd43a46887e0fc94d6118eb4c5d19a95e5e"
+ },
+ "avant/SC06-C": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "8a3de60bcedfaac3ea7f4056cf4035223668c59d37333e93c0208a247d5172cc"
+ },
+ "avant/TR-0001": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "3e8bfd39b1de07126bf1bdae332abda9902b6aa23957c4f90fe16d2499fc68d4"
+ },
+ "avant/TR-0111": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "d8ce3bbc63341ac8f7e13a32c7387fb43dae2c7f998efc0118ca3144d38d2816"
+ },
+ "avant/TR-0255": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "bbc26e5d7a3e2d47eccd50425a12a8547d28df77717216d5f6b78fcd48cbc7b0"
+ },
+ "avant/TR-0398": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "11fa9abd58936fa433a2b2025ebb6ee4684d97319c26a20e2cf2f325aef057a4"
+ },
+ "avant/TR-0490": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "26e1a71159f6c9650a4643b886a20a4c1c7e508aae9439ad1d91f26c78520faf"
+ },
+ "avant/TR-0605": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "186d20b5adb0ac0e907527195090691280373c7fe8db276ecbaa3793eee1cb58"
+ },
+ "avant/TR-0727": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "5edd6fa53f3c7b3655aa19b7bae0cdce41413de759b01aef24e9ee76f8729c10"
+ },
+ "avant/TR-0840": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "7ad5c7b1d82ed5b5d0a52dad1cc52414fbaee2235266dc08aa0f9dd7436838a1"
+ },
+ "avant/TR-0923": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "c209a3c8cd7c8128112a90715a4e6669a474d4dfc518c0cf97cc67856f179774"
+ },
+ "avant/TR-1000": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "a521ea9f899f50ee30edfb6866750d9733c778b0eccdf81aaf91d6efc9e90bbf"
+ },
+ "avant/TR-1130": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "2193f43f5af272ead5981308807eb32ac1b1b59c0088506462c4a194ffd41e68"
+ },
+ "avant/TR-1270": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "448f6e75e1606d15ba758ae3eb42f943acf88b1e2c31ef8c285e60944be42b8b"
+ },
+ "avant/TR-1410": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "169365aa3c8f44205635a5a49907869ef9f17147ee65e204c65ae54f23d42105"
+ },
+ "avant/TR-1550": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "e56e28a8dfe28a33155932554ec18cfe95d78a7a1ced09c4c412121ceb973f41"
+ },
+ "avant/TR-1721": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "181b79ca685502057b844fb64cfa5b264b8ba2b5bcc5fe462e03aa1d3f78e60d"
+ },
+ "avant/V18-01": {
+  "taille": [
+   400,
+   167
+  ],
+  "bits": 8,
+  "sha256": "df64076bb68b41eb0a12aca28e48fc39cc7875c1f2cdcfe24ffac332f0cbf63c"
+ },
+ "avant/V18-02": {
+  "taille": [
+   400,
+   167
+  ],
+  "bits": 8,
+  "sha256": "53542244154a4398cbc3606f5b638bab47ab766fc02254c4087a88ff32d57d6f"
+ },
+ "avant/V18-03": {
+  "taille": [
+   400,
+   167
+  ],
+  "bits": 8,
+  "sha256": "aef558a1537e52007c525ee02ad94e1596f82aed3834ea510a8d0ca664811d69"
+ },
+ "avant/V18-04": {
+  "taille": [
+   400,
+   167
+  ],
+  "bits": 8,
+  "sha256": "ea524165bb52481fc832682cc84354ede7fb80d273404dda503571908ae47676"
+ },
+ "avant/V18-05": {
+  "taille": [
+   400,
+   167
+  ],
+  "bits": 8,
+  "sha256": "f922c6c13e251c71f0048b119722d3576cb1d8e42b761e8ab5578b2b8462e549"
+ },
+ "avant/V18-06": {
+  "taille": [
+   400,
+   167
+  ],
+  "bits": 8,
+  "sha256": "6d70d1411fd6de7ccd34bd4ea30e7f7384e4205959612d4e9727c83d2e4392fe"
+ },
+ "avant/VM01-A": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "5c509f97763612943a9bfdee5fde40b9284329454f36ed4acba8b1464d8fabd1"
+ },
+ "avant/VM01-B": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "43f18d8b1fac47a79e87d8dfaa01f4266e5b8a546a4e68c46b9026e049f0b3a2"
+ },
+ "avant/VM01-C": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "32362b15b8b75a54ac9469d17b7651f9fee039e075020f51258ef41819e76ff7"
+ },
+ "avant/VM02-A": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "b3cf0f7f2b4d0fd4e71a5db4170f3fd5d3ecabb17ddc47b2af811720528cfc79"
+ },
+ "avant/VM02-B": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "5c639028e602974ff8692bc912e74bfe65fbfaedf2d9e82a88d8b6f3088ab816"
+ },
+ "avant/VM02-C": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "ca191c8222720844c5a6d85a345fb234dfcd786492c0b37fc17abb750436b4f3"
+ },
+ "avant/VM03-A": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "234deefdc80852bc06e3147d701f63b0135044466e33acd065b157e2e9944219"
+ },
+ "avant/VM03-B": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "531e9ade28d438aa370102cca167f64c8ecf0fe94fa95972b31b060f874f7bb4"
+ },
+ "avant/VM03-C": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "e2beac98755b1e9a9d349a8198e599f7fe23d386f8965198b5c0272864ee434e"
+ },
+ "avant/VM04-A": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "2dd1c7c6eacbbcf96c107a38056984e15318ffc950598f6774573122d9a37ffe"
+ },
+ "avant/VM04-B": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "8ef6ce8e0b9c79e9fb9a2eaa005dcac87b9f52a7c28ef45fb4d364be3517b33d"
+ },
+ "avant/VM04-C": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "b06b647e3bdee7f13cd3253d16da0a3568e7e97355bba59541bb9904d89316c5"
+ },
+ "avant/VM05-A": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "0eaf92768ce0bed06259875277a499df972b36500554d71c2a91817c90fb0631"
+ },
+ "avant/VM05-B": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "badf8b8343f8879932e716b1f7d0e078c65be0a2b47719da2ee60a07ad51cf9e"
+ },
+ "avant/VM05-C": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "8bc21cb71dfc8cf458dbe98fb752021bfaeb5eb16ef2c463cfc214bd85db4adb"
+ },
+ "avant/VM06-A": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "95bed142607b39120e100250da5821b0e0f9f8b28271fd4663d1207aa5bdb6d8"
+ },
+ "avant/VM06-B": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "7cad2fc9179149d1ef131eebb63b78842b62f7ecd95915e794a8c94bc06fc212"
+ },
+ "avant/VM06-C": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "11750ef485334e68970acd3c6cfee65c4fef9b5ba5d83f32e498ffae7d57b0d2"
+ },
+ "avant/VM07-A": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "dd1018d98409e17de06f25eb29e7ea949f29c317f213744ca7262fb1da8e0c63"
+ },
+ "avant/VM07-B": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "78d3358ed72fe086e3a54d4cb1c2936eacec724290c2e8657602ace2dcac224d"
+ },
+ "avant/VM07-C": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "dfb4d76d50badbb412d92e2d47d1f9ffd2f3aa4e90b0d0dc2784a6a8f43be440"
+ },
+ "apres/SC01-A": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "24caf16edac1691b6f00ec6cd805e499471e77e95f42ec05f471e7ba49659814"
+ },
+ "apres/SC01-B": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "04857b5b7657e7bc54ab34224418a5758a0b396e79e591d6bc1fddc530fa191f"
+ },
+ "apres/SC01-C": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "535b36f94144454849e857f93a52d922eb6e39d48e52e405121d83b2ba1b456e"
+ },
+ "apres/SC02-A": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "00c07d3400d5de56bcd2c2ba297f41834b8b51c28de2316fc0ec8c0946896d5e"
+ },
+ "apres/SC02-B": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "a7d53bb3a534030698466dca3111edfa9bb59c27d4c4bd6c3ee38c3e483b7aac"
+ },
+ "apres/SC02-C": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "1286be502cde9029a9d9f27c1969f42ac1117385de895acc8b46a50cb881b2dd"
+ },
+ "apres/SC03-A": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "46089db06de25375fa3e7b6fa40193d1c756efe72abb8889b3be61f1765ef059"
+ },
+ "apres/SC03-B": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "a564729bef52aa6609258b05b4af310edf23af4d800d0dd74708e8261c6f9ebe"
+ },
+ "apres/SC03-C": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "e7b7906b7873760430eb4835dbf7d70609bc7bc34aaea0a67651fb09e1e94172"
+ },
+ "apres/SC04-A": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "283ee094695222cc5881b45480295ffdf3e2a1cde5be90608bb8979a2addefcb"
+ },
+ "apres/SC04-B": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "91e310fc112adf22d936d14e11500d82e0286d01eb1e9024c1215da31435322f"
+ },
+ "apres/SC04-C": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "333a704be5fbefb651251fd914ffd5c730dd2c7b869dce123395fbba9b6f28f0"
+ },
+ "apres/SC05-A": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "069c8969cbe17358d8b3dfc20345631e07e76916572b2c6b57f4897524e93fc7"
+ },
+ "apres/SC05-B": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "14d81c6d9fa6c68ec2a7a6a80f86d308e8a3f1c6f0877004c263323d91556a58"
+ },
+ "apres/SC05-C": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "b9500c761116a8f3a768e047349dabc54be6bc85e6069deeda582407cf1684eb"
+ },
+ "apres/SC06-A": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "5848c06d8263697b32aff338d18d3fafb79a0efa0b2721855fe0fb6c19e8fb6f"
+ },
+ "apres/SC06-B": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "146858e584cd6f564c4b5d86845e3e298c764331c77fd32dc58462a38e8ca371"
+ },
+ "apres/SC06-C": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "6d8936c62374305089278482dddeaac2fd851776625a69cb981881b5a717b1e2"
+ },
+ "apres/TR-0001": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "22dcf86bc063e55ef4854c07884de7b8720f6a68b21f8056160301fbdf15ffe3"
+ },
+ "apres/TR-0111": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "ebfee55ed8a75534fb6f7774295fa665941d87475a5aef3334e5c65c9282fb7b"
+ },
+ "apres/TR-0255": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "98d668e297094fcf8f8a45fd6fab21b990e2252dc3967182d7c2c259ce89f7fc"
+ },
+ "apres/TR-0398": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "0c4dbaa3d4c953de3f86ae6dadb09994c9346a05ff42e9456b2ba17b0e420374"
+ },
+ "apres/TR-0490": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "818be9d562fb2b2dc85f53d11c1a30289a7b304ef40bef3707a3ad4866fa0c7e"
+ },
+ "apres/TR-0605": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "7cff13d60dccc9d5a864558fd6d43532518466b71acfe3f50f66115c48642df9"
+ },
+ "apres/TR-0727": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "1e96bfecfcdf8e7fa74087083b0ecfb805b3cc99489d18b6d96776f476b39201"
+ },
+ "apres/TR-0840": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "29741df0ece40d2427e4fc186d26ad61c23cf9de0945b6c0c0f526b60b36476f"
+ },
+ "apres/TR-0923": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "197dfbd2c2843660ec60e39bfd68863615e865f74256c13352887fa06a44835b"
+ },
+ "apres/TR-1000": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "43392d188987c9c61bf0036a6ffbc41ebe5e8754843274209dc57c8bcaf75fa8"
+ },
+ "apres/TR-1130": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "744fbf06b4c5d614c130d9a748145fb01b2515559b5ef4caa33f1ffc94167e92"
+ },
+ "apres/TR-1270": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "350c4ba2f10959975c6c890ab535e57bc7b8233ab5a95bb655452b66b67cee24"
+ },
+ "apres/TR-1410": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "7e5ff9bb0e8dd1b042808fcec1fc16d9dcf59d0008c9cf6dff7592dc6dc7639c"
+ },
+ "apres/TR-1550": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "5d9a181c9401a84457ba6ab6b6eb7924e8c7054b14020d361f9176104f7bf8c4"
+ },
+ "apres/TR-1721": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "83f53b7e8d96ac1eb3a80d7d510e7db0f9e20e504c2e64cfc30805c793e07ea6"
+ },
+ "apres/V18-01": {
+  "taille": [
+   400,
+   167
+  ],
+  "bits": 8,
+  "sha256": "e15d30bd54c176589ce98f2b682c6ae369536eb3b17b5b85a6077f804f809f40"
+ },
+ "apres/V18-02": {
+  "taille": [
+   400,
+   167
+  ],
+  "bits": 8,
+  "sha256": "fac5ede3e3c39a7117405682facdb3d3343f5dc3abef456eb55c330b0e71ffeb"
+ },
+ "apres/V18-03": {
+  "taille": [
+   400,
+   167
+  ],
+  "bits": 8,
+  "sha256": "e85572dc45be6ecf82af7cefe33248d6348874c6aa221eeb13e2a964d1ad4c36"
+ },
+ "apres/V18-04": {
+  "taille": [
+   400,
+   167
+  ],
+  "bits": 8,
+  "sha256": "6738d57f2e6ed139aff3a20d3079b9faa35b7088d83993cf18c783d0659a2341"
+ },
+ "apres/V18-05": {
+  "taille": [
+   400,
+   167
+  ],
+  "bits": 8,
+  "sha256": "ef6620a092f018c3588322e1942c58f1ff7ee67e78732f4095496a58c9374b3b"
+ },
+ "apres/V18-06": {
+  "taille": [
+   400,
+   167
+  ],
+  "bits": 8,
+  "sha256": "ac5c72f378125b5071517be8148bc66680ca738dc854f95181c3db3e15d0fc08"
+ },
+ "apres/VM01-A": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "5c4ae8727b7406a9aa325ac04779a8ccbc712783e647d6f467b477db8c288ae5"
+ },
+ "apres/VM01-B": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "2699ef307b62aefb85dcae0dd9a682afbb2aebed6d31eca07f103ccea3ce1933"
+ },
+ "apres/VM01-C": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "5a24a1a2312a89cc870bf23f93bcc25bc478e4c7cd9ccfdcaccb7ff91c0e24a5"
+ },
+ "apres/VM02-A": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "37e9ff4d625767cdf6c228227fb2528b91662b7427d2d5f038157508af921514"
+ },
+ "apres/VM02-B": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "8cf32368bab022d60829b97c19d8a40fd19308a021ed96c6dff37f2f3556edf0"
+ },
+ "apres/VM02-C": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "38246f083693a4055b6f435ae8972061d33f26d5020828ac53ed70d7e8b66e3b"
+ },
+ "apres/VM03-A": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "b36aba4560e8d9a079a798e0fe5f1e31e7b1cc476f07ab7ea7e5457909c7a2ab"
+ },
+ "apres/VM03-B": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "d01d91ad0b698f93117723b87685ace963c874f5bfb2ed9348d9b3cf26cf77be"
+ },
+ "apres/VM03-C": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "7bbd49e1bb1db7e89684358bc587d740b1f09124f93654244ea081e80294924e"
+ },
+ "apres/VM04-A": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "1f48759486c5442e6105261e77cd9ed4221501f75c883782d4b287d36c5ebfa0"
+ },
+ "apres/VM04-B": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "6d98cc644e0a08c2fcf2d7a3934bbd3ce24dec5de9334f8b6de2d1c15c4b428e"
+ },
+ "apres/VM04-C": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "11bb64d17c9dcb7032f789b4e70ab75e2428b04f44bf6ad369d9bc2049377993"
+ },
+ "apres/VM05-A": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "9987982b0cfadb445162c08181e26046736768dabbddb04197338602d864d6a4"
+ },
+ "apres/VM05-B": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "e155952365f61ed338207a5d77b2be8eef41bf4dc9c185892d767ab0b25e44aa"
+ },
+ "apres/VM05-C": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "fc57a2eb1946c9c0d59b75e18f08e4abd233e849bd7bda3b81d4cd2634e04496"
+ },
+ "apres/VM06-A": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "c52f201862eaa493cddcfb42aacf7bc8f598d91324245d0f320fbeb9cc1b9ade"
+ },
+ "apres/VM06-B": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "87994f40cfcc699761bfc7860864747dad8b968569c7e8c9b254c4cf3b7932ef"
+ },
+ "apres/VM06-C": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "7c73d03d5858bf4cdeeda3b635a87d657083425825aa4cef11d15476e4259732"
+ },
+ "apres/VM07-A": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "1284670266def00fde181eccf45a706b7adc25d6092c9ca148e0eb497a0c2fb5"
+ },
+ "apres/VM07-B": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "0f769d88ab1f82e5f678a84efca43b172b3e010d4939e5cf90ff5707406185a1"
+ },
+ "apres/VM07-C": {
+  "taille": [
+   400,
+   225
+  ],
+  "bits": 8,
+  "sha256": "2cddb0d1133de00b2fce5bede72ac69edcd006522a24f1afdcd0b5b2779fafbc"
+ },
+ "details-avant/Appui": {
+  "taille": [
+   624,
+   351
+  ],
+  "bits": 8,
+  "sha256": "43319cbc76f7ba78be776e9b41b1de20d15abe124c898b4f011e23ce200ca75a"
+ },
+ "details-avant/Palier": {
+  "taille": [
+   624,
+   351
+  ],
+  "bits": 8,
+  "sha256": "97e521a927bd454539aa48b1b7aada8f50d6cfb93f1ed72c4895b0e3f9a3a22a"
+ },
+ "details-avant/TR-0840": {
+  "taille": [
+   624,
+   351
+  ],
+  "bits": 8,
+  "sha256": "03bac4b3935962bf77edf9a35528e8dd4fcb45824329fc9f24be41e678f63e90"
+ },
+ "details-avant/VM03-580": {
+  "taille": [
+   624,
+   351
+  ],
+  "bits": 8,
+  "sha256": "e0cf750afd3b5b40d7f7465d50f696eb68fb9501254e745403538b338377600a"
+ },
+ "details-avant/VM04-769": {
+  "taille": [
+   624,
+   351
+  ],
+  "bits": 8,
+  "sha256": "e81cfb7a415b6f402aafc0701f6703af2f371cb01efedd7e721ca9d9e62cf125"
+ },
+ "details-avant/VM05-1030": {
+  "taille": [
+   624,
+   351
+  ],
+  "bits": 8,
+  "sha256": "13cdf31995c79a30dbdb7fa4ce6faa777c7474ec51b6b22d1297e0cac6bf1927"
+ },
+ "details-avant/VM05-949": {
+  "taille": [
+   624,
+   351
+  ],
+  "bits": 8,
+  "sha256": "14abdaa240559aa38581268632ccfd71d509b571d7835ccda5930527ef7cdda2"
+ },
+ "details-apres/Appui": {
+  "taille": [
+   624,
+   351
+  ],
+  "bits": 8,
+  "sha256": "0af25de60e872659ea482082844a60e771aae8386a5d3cf29c510106ba86cfc7"
+ },
+ "details-apres/Palier": {
+  "taille": [
+   624,
+   351
+  ],
+  "bits": 8,
+  "sha256": "89aa99e76819997b9a8fa71f8459646807e0bb807ee5ef8a8fa09ad0dd162508"
+ },
+ "details-apres/TR-0840": {
+  "taille": [
+   624,
+   351
+  ],
+  "bits": 8,
+  "sha256": "ad0c52f61b53237273c63520b895a980245bee92625be1234991fc9cb9bad848"
+ },
+ "details-apres/VM03-580": {
+  "taille": [
+   624,
+   351
+  ],
+  "bits": 8,
+  "sha256": "94e72bb3790ab86b404e64a093777330ed84da6a1ea619f1f6454c6dd4764ddd"
+ },
+ "details-apres/VM04-769": {
+  "taille": [
+   624,
+   351
+  ],
+  "bits": 8,
+  "sha256": "e3a61745ad2c5777ba0c5f05b9b2d111b9c324a19b15a52e98205df6a0321350"
+ },
+ "details-apres/VM05-1030": {
+  "taille": [
+   624,
+   351
+  ],
+  "bits": 8,
+  "sha256": "bc69c7f78572771d01c734765c0f20e29110f1f1a8e7556a26162845946e8bf3"
+ },
+ "details-apres/VM05-949": {
+  "taille": [
+   624,
+   351
+  ],
+  "bits": 8,
+  "sha256": "05777bbcb33d19e67c1dd8f96d947ed0495e54de9b1dfea0e80e832a2c543961"
+ },
+ "details/cadre-apres": {
+  "taille": [
+   640,
+   430
+  ],
+  "bits": 8,
+  "sha256": "dd3a895a50f30ce09a1b975f108eda36a9f440873c2b9669edbfdb102447037a"
+ },
+ "details/cadre-avant": {
+  "taille": [
+   640,
+   430
+  ],
+  "bits": 8,
+  "sha256": "5e0322d8acb06d0729c4084daa0750c94746324e40e39f8a9cfb819270a912fd"
+ },
+ "nuit/veille-0001": {
+  "taille": [
+   672,
+   282
+  ],
+  "bits": 8,
+  "sha256": "30398977ac1c22a90222e63a4b51b39579e82553cc3d20241835662e1d64bc07"
+ },
+ "nuit/veille-0145": {
+  "taille": [
+   672,
+   282
+  ],
+  "bits": 8,
+  "sha256": "0e9b68e26ab96898307623d33763d1ce1d59a561b62b5794a75343b47fa7f38b"
+ },
+ "nuit/veille-0288": {
+  "taille": [
+   672,
+   282
+  ],
+  "bits": 8,
+  "sha256": "ee06584d628c3156e537ac3091a380d001e3eca46e288fcd992e77776a1c9cf8"
+ },
+ "mouvement/VM-0336": {
+  "taille": [
+   448,
+   252
+  ],
+  "bits": 8,
+  "sha256": "c0cd4bb16a4eea649b0db31327a4b79edfbef9096939d6003686f9702da31bd2"
+ },
+ "mouvement/VM-0337": {
+  "taille": [
+   448,
+   252
+  ],
+  "bits": 8,
+  "sha256": "6b9ed1bbecdba6343058942adfe5cab09a83574e304bec42a6ea9ff0c1a0d076"
+ },
+ "mouvement/VM-0696": {
+  "taille": [
+   448,
+   252
+  ],
+  "bits": 8,
+  "sha256": "c32972e1d768d24a2cbabb9988c0bf782849276cdbc54790594b1c92487a688b"
+ },
+ "mouvement/VM-0697": {
+  "taille": [
+   448,
+   252
+  ],
+  "bits": 8,
+  "sha256": "7a8507f06651ea4ad0880a36d5a0aec17f09a7775be8c30d9b0e07ff992fb88a"
+ },
+ "mouvement/VM-1272": {
+  "taille": [
+   448,
+   252
+  ],
+  "bits": 8,
+  "sha256": "8fd06cb982a47262b5e566bad9f8682b6ea15884c1b2fc0bf79d8a7a3c7623cb"
+ },
+ "mouvement/VM-1273": {
+  "taille": [
+   448,
+   252
+  ],
+  "bits": 8,
+  "sha256": "c9c3804289d5cf40fe282ef206d4eb0f8c7daa34380a83d60e701f8e90b29e71"
+ },
+ "extraits-1080/SC03-553": {
+  "taille": [
+   368,
+   240
+  ],
+  "bits": 16,
+  "sha256": "93a205d3efd59e84c0124629fb24956ce87c5d6080869d47f466b62e4f51ff59"
+ },
+ "extraits-1080/SC06-1789": {
+  "taille": [
+   368,
+   240
+  ],
+  "bits": 16,
+  "sha256": "aa9b62d6c9cf2bf88341553a5ab6e240d24fab297546e37e57ab958a84556482"
+ },
+ "extraits-1080/VM03-589": {
+  "taille": [
+   367,
+   240
+  ],
+  "bits": 16,
+  "sha256": "d1c223e8e6ef1372d78f4da868ca7d3cafcc14932925c6255213508c1e7cab85"
+ },
+ "extraits-1080/VM07-1357": {
+  "taille": [
+   368,
+   240
+  ],
+  "bits": 16,
+  "sha256": "ffd75ed8549fdf2ab63cd84fdf14e96a73e19e2e3e705a908aab305bf44403ca"
+ }
+}

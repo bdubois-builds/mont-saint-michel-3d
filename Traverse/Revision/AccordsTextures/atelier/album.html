@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Textures de l’abbaye · Mont-Saint-Michel</title>
+<style>
+*{box-sizing:border-box} :root{--bg:#f5f3ec;--ink:#172d34;--br:#d5d5cb;--d:#12262d;--soft:#5d6e70;--iv:#fffef9;--accent:#9a481d}
+body{margin:0;color:var(--ink);background:var(--bg);font:14px/1.45 Arial,sans-serif}a{color:inherit;text-decoration:underline;text-underline-offset:3px}button,input,select{font:inherit;color:inherit}button,select{cursor:pointer}button{background:transparent;border:0;padding:0;transition:background .14s}button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #3e9fbd;outline-offset:2px}button:hover{background:#e6e6dc}small,.tag,h3{font-size:10px;text-transform:uppercase;letter-spacing:.15em;font-weight:700}header,.line,nav,.tool,#marque,.bar{display:flex;align-items:center;gap:12px}
+header{justify-content:space-between;background:var(--d);color:var(--bg);height:76px;padding:0 32px}
+#marque{gap:17px}svg{display:block}#marque svg{color:#dfbd79;width:33px}#marque span{font:normal 27px/1.22 Georgia,serif}#marque small{color:#d8b775;display:block;font-size:9px;letter-spacing:.22em}
+header button{color:#f3e7cd;border:1px solid #668186;padding:8px 15px;border-radius:40px;font-size:13px} header button:hover{background:#30464d}
+#base{display:grid;grid-template-columns:265px minmax(0,1fr);max-width:1760px;margin:auto}
+aside{height:calc(100dvh - 76px);position:sticky;top:0;border-right:1px solid var(--br);display:flex;flex-direction:column}
+#filtre{padding:19px 16px 13px;border-bottom:1px solid var(--br)}.line{justify-content:space-between}
+select{border:1px solid #bac3bf;padding:8px 9px;border-radius:5px;max-width:100%;background:var(--iv)}
+#liste{overflow:auto;scrollbar-width:thin;padding:6px 9px 20px;flex:1}#liste button{display:grid;grid-template-columns:57px 1fr;align-items:center;gap:11px;width:100%;text-align:left;border-radius:5px;font-size:13px;line-height:1.24;padding:8px 9px;margin:2px 0}#liste small{display:block;color:var(--soft);letter-spacing:.09em;font-size:9px;margin-bottom:4px}
+#liste button[aria-current=true]{background:#dbe6e3;box-shadow:inset 3px 0 #216b73;color:#0e3d42}
+#liste img{width:57px;height:46px;object-fit:cover;border-radius:2px}
+main{min-width:0;padding:22px clamp(17px,3vw,55px) 24px}
+#sect{color:var(--accent)}h1,h2{font:normal clamp(26px,2.6vw,42px)/1.13 Georgia,serif;letter-spacing:-.022em;margin:4px 0 0}nav{gap:7px}nav button,.tool button,.bar button,.x{height:36px;border-radius:5px;border:1px solid #bfc6be;padding:0 13px;background:#fafaf6}nav button,.x{width:39px;padding:0;font-size:20px}nav span{font-size:13px;font-variant-numeric:tabular-nums;margin-right:6px}
+.tool{gap:4px;flex-wrap:wrap;margin:16px 0 12px}.tool button{background:none;border:1px solid transparent;font-size:13px;padding:0 11px}.tool button:hover{background:#e7e6dd}.tool button[aria-pressed=true]{color:white;background:#244851}.tool .big{margin-left:auto;border-color:var(--br)}
+#stage{background:#0e191f;position:relative;color:#fff;border-radius:6px;display:flex;gap:1px;justify-content:center;overflow:hidden;height:clamp(330px,calc(100dvh - 422px),825px)}
+figure{position:relative;margin:0;min-width:0;flex:1;overflow:hidden}figure+figure{border-left:1px solid #3d494e}figure img,.piece{position:absolute;width:100%;height:100%;object-fit:contain;inset:0;user-select:none;pointer-events:none}
+figure label{position:absolute;z-index:3;left:11px;top:11px;padding:6px 10px;font-weight:600;letter-spacing:.08em;border-radius:3px;text-transform:uppercase;font-size:10px;background:#09181dcd;pointer-events:none}figure label.fin{left:auto;right:11px;background:#dfbd83;color:#12262d}
+#clap{position:absolute;inset:0;cursor:ew-resize;touch-action:pan-y}
+#trait{position:absolute;inset:0 auto 0 50%;width:2px;background:white;box-shadow:0 0 4px #0008;pointer-events:none}#trait b{position:absolute;left:1px;top:50%;transform:translate(-50%,-50%);width:35px;border-radius:50%;background:#fff;color:#18353b;line-height:35px;text-align:center;font-size:17px;box-shadow:0 0 10px #0004}
+.bar{margin-top:12px;justify-content:center;min-height:30px;font-size:12px;color:#465e62;flex-wrap:wrap}
+.bar input{width:min(54%,560px);accent-color:#286571;cursor:ew-resize}.bar button{height:28px;padding:0 10px}.bar button.on{background:var(--ink);color:white}
+#legende{display:grid;grid-template-columns:1fr auto;gap:23px;border-top:1px solid var(--br);padding-top:13px;margin-top:13px}
+#note{font:17px/1.42 Georgia,serif;max-width:68ch}#infos{font-variant-numeric:tabular-nums;text-align:right;color:var(--soft);font-size:12px}#credits{font-size:12px;color:#536468;margin-top:6px}
+dialog{color:var(--ink);background:var(--iv);max-width:min(640px,94vw);max-height:90dvh;border:none;border-radius:8px;padding:24px 30px;line-height:1.6}dialog::backdrop{background:#0c1c21c9}dialog h2{font-size:28px}dialog h3{color:var(--accent);margin:20px 0 0}dialog p{margin:5px 0}
+#grande{max-width:98vw;width:96vw;height:95dvh;max-height:96dvh;padding:12px;overflow:hidden;background:#10242b;color:#f5f5f1}#defile{overflow:auto;height:calc(100% - 55px);margin-top:10px;background:#0b171c;text-align:center}#zoom{height:100%;width:100%;object-fit:contain;cursor:zoom-in}#grande button{color:white;background:#334a52}
+#dessin{width:100%;height:100%;display:block}#dessin .model{stroke-width:2;fill:none;stroke-linecap:round}.mes{font-size:12px}
+@media(max-width:1020px){#base{grid-template-columns:218px minmax(0,1fr)}#liste button{grid-template-columns:43px 1fr;gap:8px}#liste img{width:43px;height:42px}#filtre{padding:14px 9px}main{padding:20px 15px}#note{font-size:16px}.tool button{padding:0 7px}#legende{gap:12px}}
+@media(max-width:790px){header{height:66px;padding:0 14px}#marque span{font-size:22px}#marque{gap:9px}#marque svg{width:25px}#base{display:block}aside{height:auto;border-right:none;position:relative;display:block}#filtre{display:flex;padding:5px 12px}#filtre select{font-size:13px;padding:4px 8px}#liste{display:flex;overflow-x:auto;gap:4px;padding:5px 7px}#liste button{min-width:175px;margin:0;font-size:12px;padding:6px 8px}main{padding:10px 12px 24px}#stage{height:clamp(258px,39dvh,575px)}#legende{display:block}#infos{text-align:left;margin-top:10px}nav span{display:none}h1{font-size:24px}.tool{margin-top:12px}.tool button{height:33px}.bar{font-size:11px;gap:8px}.tool .big{margin-left:0}#stage.plus{display:grid;height:auto;grid-template-columns:1fr}#stage.plus figure{height:38dvh;border-top:1px solid #536269}#grande .line{flex-wrap:wrap;gap:4px}#grande #defile{height:calc(100% - 87px)}#detailtitre{font-size:12px;max-width:100px}#grande button{padding:0 7px}}
+@media(max-width:420px){#marque span{font-size:19px}#marque small{font-size:8px}header button{font-size:12px;padding:7px 10px}.line{gap:6px}h1{font-size:22px}.tool button{font-size:12px}nav button{width:34px;height:34px}#marque svg{width:22px}}
+</style></head><body>
+<header><div id="marque">
+<svg viewBox="0 0 40 58" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M2 55V25Q2 10 20 2Q38 10 38 25V55Z M6 55V34Q6 28 10 26Q14 28 14 34V55 M16 55V31Q16 25 20 23Q24 25 24 31V55 M26 55V34Q26 28 30 26Q34 28 34 34V55 M6 39H34M6 47H34"/><circle cx="20" cy="14.5" r="5.5"/><circle cx="10.5" cy="20" r="3"/><circle cx="29.5" cy="20" r="3"/></svg>
+<div><small>Mont-Saint-Michel</small><span>Textures de l’abbaye</span></div></div><button id="methode">Méthode</button></header>
+<div id="base"><aside><div id="filtre" class="line"><select aria-label="Lieu" id="lieu"><option value="">Tous les lieux</option></select><small id="nb"></small></div><div id="liste" aria-label="Études"></div></aside>
+<main><div class="line"><div><small id="sect"></small><h1 id="titre"></h1></div><nav><span id="rang"></span><button aria-label="Vue précédente" id="prev">←</button><button aria-label="Vue suivante" id="next">→</button></nav></div>
+<div id="outils" class="tool"></div><section id="stage" aria-label="Épreuve visuelle"></section><div id="barre" class="bar"></div>
+<div id="legende"><div><div id="note"></div><div id="credits"></div></div><div id="infos"></div></div></main></div>
+<dialog id="aide"><div class="line"><h2>Lire les épreuves</h2><button class="x" aria-label="Fermer" onclick="this.closest('dialog').close()">×</button></div>
+<h3>À éclairage constant</h3><p>Les 34 vues comparent deux états de la scène dans Cycles à l’image 398. À gauche, la révision des arches extérieures. À droite, la reprise des textures. Les deux rendus partagent la même caméra, le même soleil et la même exposition. Faites glisser le séparateur jusque sur les bords.</p>
+<h3>Photographies</h3><p>Les clichés renseignent la taille relative des pierres, la couleur des joints et la présence de lichens. L’exposition et la perspective varient. Les noms des photographes et les licences sont indiqués sous chaque vue.</p>
+<h3>Seconde lumière</h3><p>Les vues 13, 16, 19 et 21 disposent de deux essais. « Avant / après NE » conserve le soleil au nord-est sur les deux états. « Deux soleils » change sa direction sur le modèle corrigé. La promenade garde son éclairage habituel.</p><button id="voir19">Voir le beffroi au nord-est →</button>
+<h3>Dépliage des textures</h3><p>Sur les vues 19 à 21, « Étirement UV » signale en turquoise les faces très étirées du premier modèle. Le calcul utilise un rayon par pixel sur sept objets du beffroi. Le rendu de droite reste visible sans annotation.</p>
+<h3>Précision</h3><p>Le calcul de contrôle limite les cartes à 2 048 pixels et utilise quatre ou cinq échantillons débruités. Les surfaces floues du relevé peuvent rester visibles. Pour les vues 13, 27 et 29, « Détail » affiche un nouveau rendu à 1 000 pixels et neuf échantillons. Le zoom agrandit les pixels du rendu.</p>
+<h3>Navigation</h3><p>Utiliser les flèches du clavier pour changer de vue. Le curseur sélectionné se règle avec ces mêmes flèches. Le bouton Agrandir permet de parcourir un détail à plusieurs échelles.</p></dialog>
+<dialog id="grande"><div class="line"><span id="detailtitre"></span><nav><button id="moins" aria-label="Réduire">−</button><button id="echelle" style="width:69px;font-size:13px" aria-label="Réinitialiser le zoom">100 %</button><button id="plus" aria-label="Zoomer">+</button><button class="x" aria-label="Fermer" onclick="this.closest('dialog').close()">×</button></nav></div><div id="defile"><img id="zoom" alt="Rendu agrandi"></div></dialog>
+<noscript>Activer JavaScript pour le comparateur ou consulter le carnet PDF.</noscript>
+<script id="donnees" type="application/json">__DONNEES__</script>
+<script>
+const $=id=>document.getElementById(id), E=(n,p,t)=>{const e=document.createElement(n);if(t)e.textContent=t;if(p)p.append(e);return e};
+const {vues,photos}=JSON.parse($('donnees').textContent);
+$('donnees').remove();
+const num=n=>String(n).padStart(2,'0'),btn=(p,t,f)=>{let e=E('button',p,t);e.onclick=f;return e}, link=(p,t,url)=>{let a=E('a',p,t);a.href=url;a.rel='noopener noreferrer';a.target='_blank'};
+const menu=$('lieu'),stage=$('stage'),bar=$('barre'),list=$('liste'),tool=$('outils');
+let cur=vues[12],selection=vues,mode='split',cote=50,facteur=1;
+for (const k of new Set(vues.map(a=>a.lieu)))E('option',menu,k);
+function updateList(){
+ selection=vues.filter(a=>!menu.value||a.lieu===menu.value);
+ if (!selection.includes(cur))cur=selection[0];
+ list.replaceChildren();$('nb').textContent=selection.length+(selection.length===1?' vue':' vues');
+ for(const a of selection){
+  let b=btn(list,'',()=>choix(a)), im=E('img',b);im.src=a.apres;im.alt='';b.id='vue'+a.id;
+  let w=E('span',b);E('small',w,num(a.id)+'   /   '+a.lieu);w.append(a.titre);
+ }
+ choix(cur)
+}
+function choix(a){
+ cur=a;
+ if(mode==='uv'&&!a.uv0||mode==='detail'&&!a.grand||['nord','soleil'].includes(mode)&&!a.soleil||['photo','trois'].includes(mode)&&!a.photo)mode='split';
+ list.querySelectorAll('button').forEach(b=>b.setAttribute('aria-current',String(b.id==='vue'+a.id)));
+ const actif=$('vue'+a.id);
+ if(list.scrollHeight>list.clientHeight+10)list.scrollTop=actif.offsetTop-list.offsetTop-list.clientHeight/2+actif.offsetHeight/2;
+ else list.scrollLeft=actif.offsetLeft-list.clientWidth/2+actif.offsetWidth/2;
+ $('titre').textContent=a.titre;$('sect').textContent='Étude '+num(a.id)+'    /    '+a.lieu;
+ $('rang').textContent=num(selection.indexOf(a)+1)+'  /  '+selection.length;
+ $('note').textContent=a.notice;
+ $('infos').innerHTML='Cycles · Image 398<br>'+a.meta.taille.join(' × ')+' px   ·   '+a.meta.echantillons+' échantillons<br>'+a.meta.focale.toFixed(1).replace('.',',')+' mm   ·   '+a.meta.exposition.toFixed(2).replace('.',',')+' EV';
+ montrer()
+}
+function avance(i){choix(selection[(selection.indexOf(cur)+selection.length+i)%selection.length])}
+menu.onchange=updateList;$('prev').onclick=()=>avance(-1);$('next').onclick=()=>avance(1);
+$('methode').onclick=()=>$('aide').showModal();
+$('voir19').onclick=()=>{$('aide').close();menu.value='';cur=vues[18];mode='nord';updateList()};
+document.addEventListener('keydown',e=>{
+ if(document.querySelector('dialog[open]')||['INPUT','SELECT'].includes(e.target.tagName))return;
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();avance(e.key==='ArrowLeft'?-1:1)}
+});
+function image(p,s,t,fin){
+ const i=E('img',p);i.alt=t;i.src=s;const label=E('label',p,t);if(fin)label.className='fin';return i
+}
+function panneau(s,t,fin=false){const p=E('figure',stage);image(p,s,t,fin);return p}
+function glisse(avant,apres,t1,t2){
+ const p=E('figure',stage);p.id='clap';
+ image(p,avant,t1,false);
+ const calque=image(p,apres,t2,true);
+ let trait=E('div',p);trait.id='trait';E('b',trait,'↔');
+ E('span',bar,t1);const r=E('input',bar);r.id='curseur';r.type='range';r.min=0;r.max=100;r.setAttribute('aria-label','Séparation des deux rendus');E('span',bar,t2);
+ function tracer(x){
+  cote=Math.round(Math.max(0,Math.min(x,100)));r.value=cote;
+  const d=(p.clientWidth-Math.min(p.clientWidth,p.clientHeight*cur.meta.taille[0]/cur.meta.taille[1]))/2;
+  const z=d+(p.clientWidth-2*d)*cote/100;
+  trait.style.left=z+'px';calque.style.clipPath='inset(0 0 0 '+z+'px)';
+ }
+ function drag(e){const b=p.getBoundingClientRect(),w=Math.min(b.width,b.height*cur.meta.taille[0]/cur.meta.taille[1]);tracer(100*(e.clientX-b.x-(b.width-w)/2)/w)}
+ p.onpointerdown=e=>{p.setPointerCapture(e.pointerId);drag(e)};
+ p.onpointermove=e=>{if(p.hasPointerCapture(e.pointerId))drag(e)};
+ r.oninput=()=>tracer(Number(r.value));
+ btn(bar,mode==='soleil'?'Agrandir le côté sud-ouest':'Agrandir le témoin',()=>ouvre(avant,t1));
+ tracer(cote);window.onresize=()=>tracer(cote)
+}
+function pointsUV(src,etat){
+ const [w,h]=etat.taille;
+ const d=etat.pixels.map(o=>'M'+o.join(' ')+'h1v1h-1Z').join(' ');
+ const svg='<svg xmlns="http://www.w3.org/2000/svg" width="'+w+'" height="'+h+'" viewBox="0 0 '+w+' '+h+'"><image href="'+src+'" width="'+w+'" height="'+h+'"/><path fill="#3affe0" fill-opacity=".83" d="'+d+'"/></svg>';
+ return 'data:image/svg+xml;base64,'+btoa(svg)
+}
+function montrer(){
+ tool.replaceChildren();bar.replaceChildren();stage.replaceChildren();stage.className='';window.onresize=null;
+ let a=cur,k=a.photo,ref=photos[k];
+ let credit=$('credits');credit.replaceChildren();
+ for(const [m,nom,ok]of [['split','Avant / après',true],['photo','Photo et rendu',ref],['trois','Trois vues',ref],['nord','Avant / après NE',a.soleil],['soleil','Deux soleils',a.soleil],['uv','Étirement UV',a.uv0],['seul','Après',true],['detail','Détail',a.grand]]){
+  if(!ok)continue;
+  let b=btn(tool,nom,()=>{mode=m;montrer()});b.id=m;b.setAttribute('aria-pressed',String(mode===m))
+ }
+ let agrandir=btn(tool,'Agrandir le rendu',()=>ouvre(['soleil','nord'].includes(mode)?a.soleil:mode==='detail'?a.grand:a.apres,a.titre));agrandir.className='big';
+ $('note').textContent=a.notice;
+ $('infos').innerHTML='Cycles · Image 398<br>'+a.meta.taille.join(' × ')+' px   ·   '+a.meta.echantillons+' échantillons<br>'+a.meta.focale.toFixed(1).replace('.',',')+' mm   ·   '+a.meta.exposition.toFixed(2).replace('.',',')+' EV';
+ if(mode==='nord')glisse(a['temoin-nord'],a.soleil,'Avant · NE','Après · NE');
+ if(mode==='split')glisse(a.avant,a.apres,'Avant','Après');
+ if(mode==='soleil')glisse(a.apres,a.soleil,'Sud-ouest','Nord-est');
+ if(mode==='uv'){
+  glisse(pointsUV(a.avant,a.uv0),a.apres,'Avant · UV','Après');
+  $('note').textContent='Le turquoise indique les faces dont la texture s’étire de plus de 1,5 fois dans une direction par rapport à l’autre. Faites glisser le curseur à droite pour localiser la coupe des pierres. Le contrôle porte sur le granite des arcs du beffroi isolé.';
+  $('infos').innerHTML='Pixels au-dessus du seuil<br>Avant  ·  '+a.uv0.pixels.length+' sur '+a.uv0.pixels_granite_profils.toLocaleString('fr-FR')+'<br>Après  ·  '+a.uv1.pixels.length;
+ }
+ if(mode==='detail'){
+  panneau(a.grand,'Après · Détail',true);
+  $('infos').innerHTML='Cycles · Image 398<br>'+a.large.join(' × ')+' px   ·   9 échantillons<br>Rendu de détail';
+  E('span',bar,'Nouveau calcul de la vue corrigée à 1 000 pixels')
+ }
+ if(mode==='seul'){panneau(a.apres,'Après',true);E('span',bar,'Rendu corrigé · Soleil du projet')}
+ if(mode==='photo'||mode==='trois'){
+  stage.className='plus';panneau(ref.url,'Photo '+k);
+  if(mode==='trois')panneau(a.avant,'Avant');
+  panneau(a.apres,'Après',true);
+  btn(bar,'Agrandir la photo',()=>ouvre(ref.url,ref.author));
+  E('span',bar,'Cadrages et expositions distincts');
+ }
+ if(ref){
+  link(credit,'Photo '+k,ref.source_url);credit.append('   ·   '+ref.author+'   ·   ');link(credit,ref.license,ref.license_url);
+ }else credit.append('Vue de contrôle · Rendus Blender uniquement');
+}
+function ouvre(src,t){
+ $('detailtitre').textContent=t;$('zoom').src=src;$('zoom').alt=t;$('grande').showModal();agrandit(1)
+}
+function agrandit(n){
+ const d=$('defile'),z=$('zoom'),x=(d.scrollLeft+d.clientWidth/2)/d.scrollWidth,y=(d.scrollTop+d.clientHeight/2)/d.scrollHeight;
+ facteur=Math.min(4,Math.max(1,n));z.style.width=z.style.height=facteur*100+'%';z.style.cursor=facteur===4?'zoom-out':'zoom-in';$('echelle').textContent=facteur*100+' %';
+ d.scrollLeft=x*d.scrollWidth-d.clientWidth/2;d.scrollTop=y*d.scrollHeight-d.clientHeight/2
+}
+$('plus').onclick=()=>agrandit(facteur+.5);$('moins').onclick=()=>agrandit(facteur-.5);$('echelle').onclick=()=>agrandit(1);$('zoom').onclick=()=>agrandit(facteur===4?1:facteur+1);
+const numero=Number(location.hash.slice(1));if(vues[numero-1])cur=vues[numero-1];
+updateList()
+</script></body></html>

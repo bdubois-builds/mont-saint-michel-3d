@@ -1,0 +1,61 @@
+01-mer|Les quatre captures|L’abbaye depuis la baie|Le toit d’ardoise, les 31 lancettes du réfectoire et, plus haut, le vide entre les abat-son et les cintres de la tour. Sur le témoin récent, les bandes de verre étaient déjà sombres.
+02-ouest|Les quatre captures|Les baies du cloître à l’ouest|À gauche, les deux versants rejoignent le pignon. La plaque grise sous la rive disparaît. Le reflet de la grande baie se distingue des trois ouvertures qui donnent sur le préau.
+03-haut|Les quatre captures|Du toit à la verrière nord|Le nouveau remplage suit chaque lancette. Le vitrage laisse lire les losanges et les traverses de fer. L’habillage du mur bas avait commencé avant cette passe.
+04-degre|Les quatre captures|Le portail depuis le Grand Degré|Le haut du bâtiment à gauche suit le profil courbe du toit. Le nouveau parement s’arrête au-dessus du passage. La vue 29 donne davantage de recul.
+05-vol|Les vues du drone|Au-dessus des combles|Les fenêtres hautes du clocher s’ouvrent au-dessus des lames de bois. L’angle de traversée détermine la part de ciel visible.
+06-rose|Les vues du drone|Le grand arc du transept nord|Trois oculi, quatre lancettes et deux rouleaux de moulures sous un pignon à lichens clairs. À gauche, observer les piédroits du chœur.
+07-arcs|Les vues du drone|Les arcs-boutants du chœur|Le lichen ocre se concentre sur les dessus inclinés. Les encadrements se lisent dans les intervalles entre les pinacles.
+08-sud|Les vues du drone|Les volumes de la façade sud|Contrôle de silhouette. La tour, les bas-côtés et les appuis s’observent derrière les grands volumes des logis.
+09-chevet|Les vues du drone|Les fenêtres du chevet|Les anciens aplats gris entourant les baies reçoivent un appareil de granite et des moulures. Le meneau et les deux pointes apparaissent devant le verre.
+10-est|Les vues du drone|La Merveille par l’est|La tourelle se prolonge en pierre jusqu’au clocheton. Les arcs du pignon reprennent les ouvertures du mur intérieur.
+11-portail|Les vues du drone|La cour et le portail sud|Contrôler la continuité au pied du contrefort, le pourtour des baies et l’oculus du transept sud et le profil des anciennes infirmeries.
+12-nord|Les vues du drone|Le toit et le préau|La texture de la couverture change avec la pente et l’éclairage. La vue montre aussi l’enchaînement du toit, du transept et de la tour.
+13-fleche|Les vues du drone|Au niveau de l’archange|Contrôle de la silhouette de la flèche au-dessus des nouvelles baies. L’archange et le métal de la flèche conservent le relevé de départ.
+14-verticale|Les vues du drone|Le Mont au zénith|Contrôle d’ensemble. La hauteur et la rotation du drone sont estimées. Cette vue sert à repérer les toitures et les jardins.
+15-ref|Réfectoire et cloître|La façade nord du réfectoire|Les 28 décors de départ cèdent la place à 31 ouvertures alignées sur la salle. Les contreforts dégagent le pied des baies.
+16-cloitre|Réfectoire et cloître|Le retour du cloître|La rive du pignon, les assises des cheminées et les petites ouvertures reprennent le grain du granite.
+17-tour|Transept et flèche|Les embrasures de la tour|Vue rasante sur les rouleaux et les lames de bois. Les piédroits masquent naturellement une partie de l’ouverture à cette incidence.
+18-sud|Réfectoire et cloître|Le revers du réfectoire|Les piliers et la corniche sont appareillés. Les ouvrages de la descente restent devant certaines baies au sud.
+19-est|Réfectoire et cloître|Le fût de la tourelle|Observer la jonction avec le corps bas et le verre de l’escalier en retrait, à gauche du fût.
+20-baies|Réfectoire et cloître|Les trois baies occidentales|La vue sur le préau reste ouverte. Au niveau inférieur, le verre fumé repose sur un fond sombre, la salle derrière cette façade est absente de la maquette.
+21-angle|Réfectoire et cloître|Le petit pignon en plongée|Les deux pans se rejoignent sous la pierre de rive. Les souches se terminent par deux couronnements octogonaux.
+22-pignon|Transept et flèche|Les oculi vus en plongée|Le relief des anneaux, les claveaux du grand arc et la différence de patine entre pignon et tableau se lisent à la lumière rasante.
+23-nordest|Réfectoire et cloître|Les lancettes en oblique|La profondeur des embrasures atténue la vue du verre au fur et à mesure que le regard devient rasant.
+24-lancettes|Réfectoire et cloître|Les tableaux et les appuis|Détail des embrasures nord. Le mur intérieur fournit les vitres et les fers. La façade extérieure suit leur rythme.
+25-toiture|Réfectoire et cloître|Le préau vu du ciel|Contrôle du raccord aux galeries et du volume des souches. La cour engazonnée et le dessin des galeries restent ceux de la maquette.
+26-fleche|Transept et flèche|La flèche et la tour|La patine de la partie métallique est conservée. Les modifications du clocher se trouvent à la base du cadre.
+27-mur|Réfectoire et cloître|Le mur extérieur du cloître|Observer les jours du registre supérieur et leurs tableaux. Les oculi inférieurs restent à leur emplacement.
+28-pentes|Transept et flèche|Les chapelles entre les arcs|La pierre, les appuis et les cadres reprennent les retours extérieurs du chœur, en gardant les ajours de ses baies.
+29-escalier|Transept et flèche|Les anciennes infirmeries|Deuxième cadrage de la capture 4. Le jour de comble est une niche grillée et la silhouette de la maçonnerie suit la courbe du toit.
+30-croisee|Transept et flèche|Les trois jours de la croisée|Vue dans l’axe des baies. Le ciel apparaît au-dessus des lames et à travers les ouvertures opposées. La charpente reste une interprétation.
+31-raccord|Transept et flèche|Au pied du transept|Le mur descend jusqu’aux ardoises. Le retrait au-dessous de l’appui a été rattrapé en pierre.
+32-tourelle|Réfectoire et cloître|Le clocheton est|L’ancien relevé bleuté s’arrête au-dessous du fût polygonal. Les petites arcades et la flèche de pierre suivent la silhouette observée.
+BaiesOuest|Contrôles intérieurs|La mer depuis les galeries|Contrechamp des baies occidentales. Le vitrage de protection reste en place.
+CloitreNord|Contrôles intérieurs|La galerie nord|Contrôle des arcatures depuis le cloître. Le traitement des fenêtres du dehors doit laisser passer le jour dans la galerie.
+Preau|Contrôles intérieurs|Depuis la pelouse|Les toitures et les murs du préau encadrent les façades de l’abbatiale.
+RondPoint|Contrôles intérieurs|Le chœur depuis l’intérieur|Observer la lumière diffuse et les plombs. La lumière indirecte continue d’utiliser le modèle d’éclairage intérieur.
+Triforium|Contrôles intérieurs|Les vitraux hauts|Contrôle à contre-jour des baies du chœur. Les encadrements sont rapportés sur la face extérieure.
+P001|Photographies|La tourelle depuis les degrés|Les deux matériaux du fût se rejoignent désormais en pierre. Les travaux visibles sur le cliché ne sont pas reproduits.
+P008|Photographies|Le bas-côté nord|Le relevé recouvrait le verre à quelques centimètres de sa surface. La reprise dégage la baie sous la tour.
+P009|Photographies|Le contrefort sud|La pierre du contrefort reprend la jonction du relevé au mur. Une partie du retour de Saut-Gaultier demeure devant le bas de la baie.
+P014|Photographies|Du Châtelet à la Merveille|Le fût supérieur de la tourelle est repris jusqu’aux arcades du sommet. Le point de vue est estimé à partir des deux tourelles du premier plan.
+P015|Photographies|Le pignon du réfectoire|Le couronnement de la tourelle et les deux lancettes hautes servent de repères. La cour et les échafaudages varient suivant l’époque.
+P016|Photographies|Le portail sud de la nef|Les assises qui masquaient le vitrage ont été dégagées et le pourtour rejoint la pierre du contrefort.
+P033|Photographies|Le dragon du cloître|Le fleuron générique est remplacé par un dragon ailé sculpté en volume. Le motif et le choix de la travée restent interprétés.
+P034|Photographies|Le vendangeur|Le personnage, les grappes et les sarments se détachent du fond. La travée exacte et les traits du visage restent incertains.
+P044|Photographies|La croix du réfectoire|La lancette droite était déjà dégagée sur le témoin récent. Les deux baies sont contrôlées à nouveau après la reprise du mur extérieur.
+P045|Photographies|La charpente et les lancettes|Regard vers la croix depuis le côté sud. La pièce, la charpente et le pavement servent de témoins pour la lumière intérieure.
+P052|Photographies|Les deux cheminées|Un noyau de pierre et 17 assises occupent le creux entre les deux hottes. Les foyers conservent leur place.
+P053|Photographies|La salle des Hôtes|Cadrage du premier contrôle. Le banc et la verrière verte se trouvent hors champ. La vue P053b permet de vérifier la travée voisine.
+P053b|Photographies|Les Hôtes, une travée en retrait|Le recul de la caméra retrouve la baie et le banc. La vitre est rapprochée du nu intérieur du mur pour démasquer les deux lancettes. La porte reste dans la travée suivante.
+P072|Photographies|Les arcs du Grand Degré|Quatre arcs et leurs consoles, deux niches et un retour en surplomb rythment le mur gauche. L’ouverture du fond reste sensible à la position de la caméra.
+P079|Photographies|La logette de la tour Boucle|Un toit à deux pans et une ouverture haute remplacent le volume pyramidal. La marée du rendu diffère de celle du cliché.
+P080|Photographies|La tour de la Reine depuis la grève|Le couronnement s’élève au-dessus de la courtine. La hauteur et la position des jours du retour caché sont estimées.
+P081|Photographies|La tour depuis le rempart|La maçonnerie courbe percée d’ouvertures s’observe cette fois depuis l’intérieur du chemin de ronde.
+P130|Photographies|Le socle ouest|Le repli vert du relevé devant le mur est masqué. Le soubassement rejoint les contreforts en ressauts.
+P132|Photographies|L’allée de la villa|L’escalier, les bordures et les fleurs réapparaissent. La profondeur de l’allée et les façades arrière restent approximatives.
+P133|Photographies|Le pignon depuis les jardins|Le socle maçonné se prolonge derrière le jardin. Les jours et les contreforts du pignon suivent les principaux repères du cliché.
+P134|Photographies|Le chemin du versant est|La seconde allée longe le parapet. La végétation et la borne sont interprétées, les allées ne sont pas intégrées au parcours interactif.
+P135|Photographies|L’abbaye et sa haie|Une haie taillée borde le chemin. Le dessin des buis et le volume des massifs varient avec les saisons.
+P141|Photographies|Saint-Pierre, le mur bas|Le volume en croupe couvre les deux fenêtres rectangulaires grillagées. Le portail reste fermé.
+P144|Photographies|Les marches de Saint-Pierre|Six marches se prolongent jusqu’au socle de la statue. Le petit muret isolé est retiré.

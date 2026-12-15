@@ -1,0 +1,92 @@
+{
+  "Merveille • Chevaliers • travée 1": {
+    "blocs_fermes": 176,
+    "faces": 1093,
+    "aire_min": 0.0005494917277246714
+  },
+  "Merveille • Chevaliers • travée 2": {
+    "blocs_fermes": 177,
+    "faces": 1098,
+    "aire_min": 0.0004160579410381615
+  },
+  "Merveille • Chevaliers • travée 3": {
+    "blocs_fermes": 177,
+    "faces": 1098,
+    "aire_min": 0.0004914516466669738
+  },
+  "Merveille • Chevaliers • travée 4": {
+    "blocs_fermes": 360,
+    "faces": 2250,
+    "aire_min": 0.003010241314768791
+  },
+  "Merveille • Chevaliers • travée 5": {
+    "blocs_fermes": 146,
+    "faces": 966,
+    "aire_min": 0.0028483092319220304
+  },
+  "Merveille • Chevaliers • travée 6": {
+    "blocs_fermes": 358,
+    "faces": 2255,
+    "aire_min": 0.0011757474858313799
+  },
+  "Merveille • Chevaliers • travée 7": {
+    "blocs_fermes": 176,
+    "faces": 1092,
+    "aire_min": 0.0004915139870718122
+  },
+  "Merveille • Hôtes • travée 1": {
+    "blocs_fermes": 163,
+    "faces": 1024,
+    "aire_min": 0.0002488144382368773
+  },
+  "Merveille • Hôtes • travée 2": {
+    "blocs_fermes": 163,
+    "faces": 1024,
+    "aire_min": 0.0002488144382368773
+  },
+  "Merveille • Hôtes • travée 3": {
+    "blocs_fermes": 163,
+    "faces": 1024,
+    "aire_min": 0.0002488144382368773
+  },
+  "Merveille • Hôtes • travée 4": {
+    "blocs_fermes": 163,
+    "faces": 1024,
+    "aire_min": 0.0002490515762474388
+  },
+  "Merveille • Hôtes • travée 5": {
+    "blocs_fermes": 204,
+    "faces": 1412,
+    "aire_min": 0.0002490515762474388
+  },
+  "Merveille • Hôtes • travée 6": {
+    "blocs_fermes": 163,
+    "faces": 1024,
+    "aire_min": 0.0002489922917447984
+  },
+  "Merveille • Hôtes • travée 7": {
+    "blocs_fermes": 163,
+    "faces": 1024,
+    "aire_min": 0.0002490219194442034
+  },
+  "Merveille • arcade du retour et trèfles": {
+    "blocs_fermes": 313,
+    "faces": 1990,
+    "aire_min": 0.00019032078853342682
+  },
+  "Merveille • mur des Chevaliers": {
+    "blocs_fermes": 4,
+    "faces": 24,
+    "aire_min": 0.6888046264648438
+  },
+  "Merveille • mur des Hôtes": {
+    "blocs_fermes": 1,
+    "faces": 6,
+    "aire_min": 1.07327401638031
+  },
+  "Terrasse ouest • vestiges et petits jours": {
+    "blocs_fermes": 278,
+    "faces": 8476,
+    "aire_min": 0.0001098263164749369
+  }
+}

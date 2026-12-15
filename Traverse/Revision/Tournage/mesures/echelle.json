@@ -1,0 +1,258 @@
+{
+  "auberge": {
+    "chaises": {
+      "nombre": 20,
+      "hauteur_m": [
+        0.9789,
+        0.9789
+      ],
+      "groupes_appui": 80,
+      "au_moins_un_contact_a_4mm": 80,
+      "ecart_par_appui_m": [
+        0.0,
+        0.0022
+      ],
+      "points_sur_joint_ou_hors_dalle": 11,
+      "points_testes": 640,
+      "a_relire": {}
+    },
+    "tables": {
+      "nombre": 6,
+      "hauteur_m": [
+        0.7605,
+        0.7605
+      ],
+      "groupes_appui": 24,
+      "au_moins_un_contact_a_4mm": 24,
+      "ecart_par_appui_m": [
+        0.0001,
+        0.0024
+      ],
+      "points_sur_joint_ou_hors_dalle": 14,
+      "points_testes": 336,
+      "a_relire": {}
+    }
+  },
+  "fournil": {
+    "Croissant au beurre": {
+      "nombre": 14,
+      "hauteur_m": [
+        0.0676,
+        0.0789
+      ],
+      "ecart_minimal_m": [
+        -0.0073,
+        0.0017
+      ],
+      "contact_entre_produits": [
+        "Fournil • Croissant au beurre.013"
+      ],
+      "a_relire": {}
+    },
+    "Tartelette aux pommes": {
+      "nombre": 21,
+      "hauteur_m": [
+        0.0247,
+        0.0247
+      ],
+      "ecart_minimal_m": [
+        -0.0,
+        0.001
+      ],
+      "contact_entre_produits": [],
+      "a_relire": {}
+    },
+    "Pain aux raisins": {
+      "nombre": 13,
+      "hauteur_m": [
+        0.0458,
+        0.0526
+      ],
+      "ecart_minimal_m": [
+        -0.0032,
+        0.001
+      ],
+      "contact_entre_produits": [],
+      "a_relire": {}
+    },
+    "Baguette": {
+      "nombre": 12,
+      "hauteur_m": [
+        0.5746,
+        0.7083
+      ],
+      "ecart_minimal_m": [
+        0.008,
+        0.008
+      ],
+      "contact_entre_produits": [
+        "Fournil • Baguette.011",
+        "Fournil • Baguette.010",
+        "Fournil • Baguette.009",
+        "Fournil • Baguette.008",
+        "Fournil • Baguette.007",
+        "Fournil • Baguette.006",
+        "Fournil • Baguette.005",
+        "Fournil • Baguette.004",
+        "Fournil • Baguette.003",
+        "Fournil • Baguette.002",
+        "Fournil • Baguette.001"
+      ],
+      "a_relire": {}
+    },
+    "Brioche": {
+      "nombre": 15,
+      "hauteur_m": [
+        0.0957,
+        0.1037
+      ],
+      "ecart_minimal_m": [
+        -0.0023,
+        0.002
+      ],
+      "contact_entre_produits": [
+        "Fournil • Brioche.014",
+        "Fournil • Brioche.009"
+      ],
+      "a_relire": {}
+    },
+    "Levain": {
+      "nombre": 11,
+      "hauteur_m": [
+        0.0178,
+        0.2093
+      ],
+      "ecart_minimal_m": [
+        -0.0027,
+        0.019
+      ],
+      "contact_entre_produits": [],
+      "a_relire": {
+        "Fournil • Levain.009": 0.019,
+        "Fournil • Levain.008": 0.0164
+      }
+    },
+    "Campagne": {
+      "nombre": 5,
+      "hauteur_m": [
+        0.1196,
+        0.2215
+      ],
+      "ecart_minimal_m": [
+        0.002,
+        0.0193
+      ],
+      "contact_entre_produits": [],
+      "a_relire": {
+        "Fournil • Campagne.002": 0.0135,
+        "Fournil • Campagne.001": 0.0193
+      }
+    },
+    "miche": {
+      "nombre": 2,
+      "hauteur_m": [
+        0.1002,
+        0.1008
+      ],
+      "ecart_minimal_m": [
+        -0.018,
+        -0.0075
+      ],
+      "contact_entre_produits": [],
+      "a_relire": {
+        "Fournil • miche • 26": -0.018
+      }
+    },
+    "pains-varies": {
+      "nombre": 1,
+      "hauteur_m": [
+        0.1282,
+        0.1282
+      ],
+      "ecart_minimal_m": [
+        -0.018,
+        -0.018
+      ],
+      "contact_entre_produits": [],
+      "a_relire": {
+        "Fournil • pains-varies • 25": -0.018
+      }
+    },
+    "bannetons": {
+      "nombre": 1,
+      "hauteur_m": [
+        0.3212,
+        0.3212
+      ],
+      "ecart_minimal_m": [
+        -0.0,
+        -0.0
+      ],
+      "contact_entre_produits": [],
+      "a_relire": {}
+    },
+    "sac-farine": {
+      "nombre": 2,
+      "hauteur_m": [
+        0.6695,
+        0.6841
+      ],
+      "ecart_minimal_m": [
+        -0.0053,
+        0.0002
+      ],
+      "contact_entre_produits": [],
+      "a_relire": {}
+    },
+    "pelle": {
+      "nombre": 1,
+      "hauteur_m": [
+        1.86,
+        1.86
+      ],
+      "ecart_minimal_m": [
+        0.0021,
+        0.0021
+      ],
+      "contact_entre_produits": [],
+      "a_relire": {}
+    }
+  },
+  "abbatiale": {
+    "Nef • banc": {
+      "nombre": 38,
+      "hauteur_m": [
+        0.4572,
+        0.4572
+      ]
+    },
+    "Croisée • banc": {
+      "nombre": 14,
+      "hauteur_m": [
+        0.4572,
+        0.4572
+      ]
+    },
+    "Croisillon méridional • banc": {
+      "nombre": 4,
+      "hauteur_m": [
+        0.4572,
+        0.4572
+      ]
+    },
+    "Chœur • banc": {
+      "nombre": 4,
+      "hauteur_m": [
+        1.024,
+        1.024
+      ]
+    }
+  },
+  "rue": {
+    "nombre": 15,
+    "hauteur_m": [
+      0.95,
+      1.0
+    ]
+  }
+}

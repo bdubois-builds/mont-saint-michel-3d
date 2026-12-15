@@ -1,0 +1,453 @@
+{
+  "photographies": {
+    "AlSepPhoenix": {
+      "titre": "Mont Saint-Michel - Abbaye - Chevet.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Mont_Saint-Michel_-_Abbaye_-_Chevet.jpg",
+      "licence": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "sha256": "0df1991554eaa049c35c8c9fc66d0f3538b46286bcc29befa3e088cc45828219",
+      "taille": [
+        1280,
+        851
+      ]
+    },
+    "Zairon": {
+      "titre": "Le Mont-Saint-Michel Abbaye de Mont-Saint-Michel Abbatiale Chor 1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Le_Mont-Saint-Michel_Abbaye_de_Mont-Saint-Michel_Abbatiale_Chor_1.jpg",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sha256": "1355ece4e27fe49f183c7a01e3d84e2288a9d20b7990ba9bb77cf559289b32f7",
+      "taille": [
+        800,
+        598
+      ]
+    }
+  },
+  "images": {
+    "AlSepPhoenix": {
+      "fichier": "Chevet.jpg",
+      "sha256": "0df1991554eaa049c35c8c9fc66d0f3538b46286bcc29befa3e088cc45828219",
+      "taille": [
+        1280,
+        851
+      ]
+    },
+    "Zairon": {
+      "fichier": "abbatiale-exterieur-fleche_010.jpg",
+      "sha256": "1355ece4e27fe49f183c7a01e3d84e2288a9d20b7990ba9bb77cf559289b32f7",
+      "taille": [
+        800,
+        598
+      ]
+    },
+    "avant": {
+      "fichier": "13-AlSepPhoenix.png",
+      "sha256": "2e52dec6acf17a902e85b76898588dc0c4dc3017848df67af258bbf2991df6b5",
+      "taille": [
+        1280,
+        851
+      ]
+    },
+    "apres": {
+      "fichier": "13-AlSepPhoenix.png",
+      "sha256": "c144b931684a03a163fb912315174efaf0d350ac1f42ede5962991007ef4486a",
+      "taille": [
+        1280,
+        851
+      ]
+    }
+  },
+  "groupes": {
+    "Piles": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5"
+    ],
+    "Mur haut": [
+      "M1",
+      "M2",
+      "M3"
+    ],
+    "Contours": [
+      "J1",
+      "A1",
+      "A2"
+    ]
+  },
+  "polygones": [
+    {
+      "id": "T",
+      "nom": "Beffroi, au-dessus des arcades",
+      "AlSepPhoenix": [
+        92,
+        125,
+        172,
+        139
+      ],
+      "Zairon": [
+        37,
+        88,
+        91,
+        100
+      ],
+      "rendus": [
+        92,
+        125,
+        172,
+        139
+      ]
+    },
+    {
+      "id": "P1",
+      "nom": "Fût E01, sous la pointe",
+      "AlSepPhoenix": [
+        407,
+        357,
+        423,
+        399
+      ],
+      "Zairon": [
+        242,
+        238,
+        253,
+        261
+      ],
+      "rendus": [
+        386,
+        357,
+        405,
+        399
+      ]
+    },
+    {
+      "id": "P2",
+      "nom": "Fût E02, sous la pointe",
+      "AlSepPhoenix": [
+        521,
+        356,
+        537,
+        399
+      ],
+      "Zairon": [
+        310,
+        238,
+        324,
+        262
+      ],
+      "rendus": [
+        499,
+        356,
+        516,
+        399
+      ]
+    },
+    {
+      "id": "P3",
+      "nom": "Tour E03, souche haute",
+      "AlSepPhoenix": [
+        619,
+        380,
+        685,
+        415
+      ],
+      "Zairon": [
+        383,
+        257,
+        420,
+        280
+      ],
+      "rendus": [
+        615,
+        380,
+        682,
+        415
+      ]
+    },
+    {
+      "id": "P4",
+      "nom": "Culée E04, derrière le jour",
+      "AlSepPhoenix": [
+        781,
+        457,
+        791,
+        515
+      ],
+      "Zairon": [
+        487,
+        316,
+        497,
+        352
+      ],
+      "rendus": [
+        784,
+        457,
+        797,
+        515
+      ]
+    },
+    {
+      "id": "P5",
+      "nom": "Culée E05, au droit du jour",
+      "AlSepPhoenix": [
+        879,
+        481,
+        887,
+        550
+      ],
+      "Zairon": [
+        548,
+        324,
+        558,
+        365
+      ],
+      "rendus": [
+        876,
+        481,
+        891,
+        550
+      ]
+    },
+    {
+      "id": "M1",
+      "nom": "Parement au-dessus de la première ogive",
+      "AlSepPhoenix": [
+        313,
+        347,
+        360,
+        366
+      ],
+      "Zairon": [
+        195,
+        230,
+        217,
+        239
+      ],
+      "rendus": [
+        313,
+        347,
+        360,
+        366
+      ]
+    },
+    {
+      "id": "M2",
+      "nom": "Parement au-dessus de la deuxième ogive",
+      "AlSepPhoenix": [
+        435,
+        346,
+        480,
+        364
+      ],
+      "Zairon": [
+        265,
+        229,
+        300,
+        238
+      ],
+      "rendus": [
+        435,
+        346,
+        480,
+        364
+      ]
+    },
+    {
+      "id": "M3",
+      "nom": "Parement au-dessus de la troisième ogive",
+      "AlSepPhoenix": [
+        550,
+        344,
+        572,
+        363
+      ],
+      "Zairon": [
+        338,
+        227,
+        353,
+        236
+      ],
+      "rendus": [
+        544,
+        344,
+        567,
+        363
+      ]
+    },
+    {
+      "id": "J1",
+      "nom": "Piédroit gauche de la première baie",
+      "AlSepPhoenix": [
+        298,
+        426,
+        307,
+        509
+      ],
+      "Zairon": [
+        186,
+        282,
+        192,
+        341
+      ],
+      "rendus": [
+        298,
+        438,
+        307,
+        509
+      ]
+    },
+    {
+      "id": "A1",
+      "nom": "Voussure gauche de la première ogive",
+      "AlSepPhoenix": [
+        [
+          307,
+          422
+        ],
+        [
+          310,
+          407
+        ],
+        [
+          321,
+          392
+        ],
+        [
+          337,
+          379
+        ],
+        [
+          347,
+          373
+        ],
+        [
+          349,
+          378
+        ],
+        [
+          338,
+          386
+        ],
+        [
+          326,
+          396
+        ],
+        [
+          317,
+          409
+        ],
+        [
+          312,
+          423
+        ]
+      ],
+      "Zairon": [
+        [
+          193,
+          279
+        ],
+        [
+          195,
+          267
+        ],
+        [
+          201,
+          257
+        ],
+        [
+          210,
+          249
+        ],
+        [
+          217,
+          245
+        ],
+        [
+          219,
+          248
+        ],
+        [
+          212,
+          253
+        ],
+        [
+          205,
+          260
+        ],
+        [
+          199,
+          269
+        ],
+        [
+          197,
+          279
+        ]
+      ],
+      "rendus": [
+        [
+          310,
+          444
+        ],
+        [
+          316,
+          430
+        ],
+        [
+          325,
+          418
+        ],
+        [
+          336,
+          408
+        ],
+        [
+          349,
+          400
+        ],
+        [
+          350,
+          405
+        ],
+        [
+          339,
+          412
+        ],
+        [
+          329,
+          422
+        ],
+        [
+          320,
+          433
+        ],
+        [
+          315,
+          446
+        ]
+      ]
+    },
+    {
+      "id": "A2",
+      "nom": "Bandeau au-dessus des ajours entre E04 et E05",
+      "AlSepPhoenix": [
+        834,
+        459,
+        852,
+        467
+      ],
+      "Zairon": [
+        517,
+        304,
+        537,
+        310
+      ],
+      "rendus": [
+        830,
+        463,
+        852,
+        476
+      ]
+    }
+  ]
+}

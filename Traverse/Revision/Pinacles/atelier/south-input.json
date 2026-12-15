@@ -1,0 +1,211 @@
+{
+  "photo": "Mont Saint-Michel - Abbaye - Chevet.jpg",
+  "url": "https://commons.wikimedia.org/wiki/File:Mont_Saint-Michel_-_Abbaye_-_Chevet.jpg",
+  "author": "AlSepPhoenix",
+  "licence": "CC BY 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "sha256": "0df1991554eaa049c35c8c9fc66d0f3538b46286bcc29befa3e088cc45828219",
+  "size": [
+    1280,
+    851
+  ],
+  "description": "Image resized on Commons. Approximate image pixels, from the upper left. Tip positions in the baseline Patine chevet local coordinate system. Labels I, M, E mark clerestory, middle and outer piers respectively. R marks chapel parapet. E01 and E02 overlap I01 and I02. Their pixels are approximate. No independent control points.",
+  "sources": [
+    "Traverse/Historique/Patine/scripts/chevet.py, PIERS and buttress()",
+    "Traverse/Revision/Abbaye360/pinacles.py, AXES transformed via arcs_boutants.py to Patine coordinates."
+  ],
+  "points": [
+    {
+      "point": "E01",
+      "xyz": [
+        10.52,
+        -13.75,
+        107.56
+      ],
+      "uv": [
+        397.5,
+        220
+      ]
+    },
+    {
+      "point": "E02",
+      "xyz": [
+        14.56,
+        -13.6,
+        107.54
+      ],
+      "uv": [
+        514,
+        224
+      ]
+    },
+    {
+      "point": "E03",
+      "xyz": [
+        19.22,
+        -12.39,
+        112.79
+      ],
+      "uv": [
+        639.5,
+        89
+      ]
+    },
+    {
+      "point": "E04",
+      "xyz": [
+        24.58,
+        -8.47,
+        107.7
+      ],
+      "uv": [
+        789,
+        249.5
+      ]
+    },
+    {
+      "point": "E05",
+      "xyz": [
+        27.64,
+        -2.7,
+        107.17
+      ],
+      "uv": [
+        872.5,
+        301.5
+      ]
+    },
+    {
+      "point": "M04",
+      "xyz": [
+        22.237113305534947,
+        -6.191554196934774,
+        106.24
+      ],
+      "uv": [
+        726.5,
+        303
+      ]
+    },
+    {
+      "point": "R01",
+      "xyz": [
+        22.422243492959335,
+        -13.782772294662019,
+        96.316
+      ],
+      "uv": [
+        741,
+        521
+      ]
+    },
+    {
+      "point": "R02",
+      "xyz": [
+        24.72010852237734,
+        -12.303746836267946,
+        96.316
+      ],
+      "uv": [
+        805.5,
+        529
+      ]
+    },
+    {
+      "point": "R03",
+      "xyz": [
+        28.296872147779002,
+        -8.264073338569949,
+        96.316
+      ],
+      "uv": [
+        902,
+        553
+      ]
+    },
+    {
+      "point": "R04",
+      "xyz": [
+        29.607421256611904,
+        -5.903170749868481,
+        96.316
+      ],
+      "uv": [
+        936,
+        567
+      ]
+    },
+    {
+      "point": "R05",
+      "xyz": [
+        31.74009727182054,
+        -2.585446678437313,
+        96.316
+      ],
+      "uv": [
+        993,
+        586.5
+      ]
+    },
+    {
+      "point": "R06",
+      "xyz": [
+        33.58360107446281,
+        -0.5801552458411724,
+        96.316
+      ],
+      "uv": [
+        1041,
+        598.5
+      ]
+    },
+    {
+      "point": "R08",
+      "xyz": [
+        31.50642849852915,
+        3.9128453205720013,
+        96.316
+      ],
+      "uv": [
+        980,
+        624.5
+      ]
+    },
+    {
+      "point": "E07",
+      "xyz": [
+        23.95,
+        9.53,
+        107.27
+      ],
+      "uv": [
+        768.5,
+        381
+      ]
+    },
+    {
+      "point": "I01",
+      "xyz": [
+        10.28,
+        -5.26,
+        109.98
+      ],
+      "uv": [
+        398,
+        220
+      ]
+    },
+    {
+      "point": "I02",
+      "xyz": [
+        14.2,
+        -5.12,
+        109.98
+      ],
+      "uv": [
+        505,
+        218
+      ]
+    }
+  ]
+}

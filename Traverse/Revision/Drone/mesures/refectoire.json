@@ -1,0 +1,1774 @@
+{
+  "pixels": {
+    "044": {
+      "pixel": [
+        190,
+        250
+      ],
+      "resolution": [
+        276,
+        416
+      ],
+      "objet": "Mur de la croix",
+      "triangle": 8266,
+      "matiere": "Réfectoire • grisaille • est",
+      "xyz_monde": [
+        37.47822189331055,
+        33.030662536621094,
+        81.49763488769531
+      ],
+      "distance_m": 15.614659309387207,
+      "avance_sur_plan_verre_m": 1.4343261725002776e-06
+    },
+    "045": {
+      "pixel": [
+        232,
+        166
+      ],
+      "resolution": [
+        416,
+        312
+      ],
+      "objet": "Mur de la croix",
+      "triangle": 8266,
+      "matiere": "Réfectoire • grisaille • est",
+      "xyz_monde": [
+        37.476356506347656,
+        33.048828125,
+        81.40029907226562
+      ],
+      "distance_m": 26.85616111755371,
+      "avance_sur_plan_verre_m": 1.4343261725002776e-06
+    }
+  },
+  "fenetres": [
+    {
+      "mur": "Est",
+      "face": 2757,
+      "centre_boite_locale": [
+        51.829,
+        6.525,
+        5.1985
+      ],
+      "pas_m": 0.01,
+      "probes_polygone": 52145,
+      "probes_hors_cadre": 43856,
+      "interieur": {
+        "verre": 43856
+      },
+      "exterieur": {
+        "verre": 43847,
+        "Mur de la croix": 9
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • est": 43856
+      },
+      "materiaux_exterieur": {
+        "Réfectoire • grisaille • est": 43847,
+        "Noues de plomb oxydées": 9
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": null
+    },
+    {
+      "mur": "Est",
+      "face": 3968,
+      "centre_boite_locale": [
+        51.829,
+        0.475,
+        5.1985
+      ],
+      "pas_m": 0.01,
+      "probes_polygone": 52145,
+      "probes_hors_cadre": 43856,
+      "interieur": {
+        "verre": 43856
+      },
+      "exterieur": {
+        "verre": 43847,
+        "Mur de la croix": 9
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • est": 43856
+      },
+      "materiaux_exterieur": {
+        "Réfectoire • grisaille • est": 43847,
+        "Noues de plomb oxydées": 9
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": null
+    },
+    {
+      "mur": "Nord",
+      "face": 2171,
+      "centre_boite_locale": [
+        17.976,
+        10.101,
+        3.7415
+      ],
+      "pas_m": 0.04,
+      "probes_polygone": 779,
+      "probes_hors_cadre": 655,
+      "interieur": {
+        "verre": 655
+      },
+      "exterieur": {
+        "verre": 655
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • nord": 655
+      },
+      "materiaux_exterieur": {
+        "Réfectoire • grisaille • nord": 655
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": null
+    },
+    {
+      "mur": "Nord",
+      "face": 3743,
+      "centre_boite_locale": [
+        19.0479,
+        10.101,
+        3.7415
+      ],
+      "pas_m": 0.04,
+      "probes_polygone": 779,
+      "probes_hors_cadre": 657,
+      "interieur": {
+        "verre": 657
+      },
+      "exterieur": {
+        "verre": 657
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • nord": 657
+      },
+      "materiaux_exterieur": {
+        "Réfectoire • grisaille • nord": 657
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": null
+    },
+    {
+      "mur": "Nord",
+      "face": 5315,
+      "centre_boite_locale": [
+        20.1198,
+        10.101,
+        3.7415
+      ],
+      "pas_m": 0.04,
+      "probes_polygone": 779,
+      "probes_hors_cadre": 657,
+      "interieur": {
+        "verre": 657
+      },
+      "exterieur": {
+        "verre": 657
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • nord": 657
+      },
+      "materiaux_exterieur": {
+        "Réfectoire • grisaille • nord": 657
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": null
+    },
+    {
+      "mur": "Nord",
+      "face": 6887,
+      "centre_boite_locale": [
+        21.1918,
+        10.101,
+        3.7415
+      ],
+      "pas_m": 0.04,
+      "probes_polygone": 779,
+      "probes_hors_cadre": 651,
+      "interieur": {
+        "verre": 651
+      },
+      "exterieur": {
+        "verre": 651
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • nord": 651
+      },
+      "materiaux_exterieur": {
+        "Réfectoire • grisaille • nord": 651
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": null
+    },
+    {
+      "mur": "Nord",
+      "face": 8459,
+      "centre_boite_locale": [
+        22.2637,
+        10.101,
+        3.7415
+      ],
+      "pas_m": 0.04,
+      "probes_polygone": 779,
+      "probes_hors_cadre": 657,
+      "interieur": {
+        "verre": 657
+      },
+      "exterieur": {
+        "verre": 657
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • nord": 657
+      },
+      "materiaux_exterieur": {
+        "Réfectoire • grisaille • nord": 657
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": null
+    },
+    {
+      "mur": "Nord",
+      "face": 10031,
+      "centre_boite_locale": [
+        23.3356,
+        10.101,
+        3.7415
+      ],
+      "pas_m": 0.04,
+      "probes_polygone": 779,
+      "probes_hors_cadre": 657,
+      "interieur": {
+        "verre": 657
+      },
+      "exterieur": {
+        "verre": 657
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • nord": 657
+      },
+      "materiaux_exterieur": {
+        "Réfectoire • grisaille • nord": 657
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": null
+    },
+    {
+      "mur": "Nord",
+      "face": 11603,
+      "centre_boite_locale": [
+        24.4076,
+        10.101,
+        3.7415
+      ],
+      "pas_m": 0.04,
+      "probes_polygone": 779,
+      "probes_hors_cadre": 657,
+      "interieur": {
+        "verre": 657
+      },
+      "exterieur": {
+        "verre": 657
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • nord": 657
+      },
+      "materiaux_exterieur": {
+        "Réfectoire • grisaille • nord": 657
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": null
+    },
+    {
+      "mur": "Nord",
+      "face": 13175,
+      "centre_boite_locale": [
+        25.4795,
+        10.101,
+        3.7415
+      ],
+      "pas_m": 0.04,
+      "probes_polygone": 779,
+      "probes_hors_cadre": 657,
+      "interieur": {
+        "verre": 657
+      },
+      "exterieur": {
+        "verre": 657
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • nord": 657
+      },
+      "materiaux_exterieur": {
+        "Réfectoire • grisaille • nord": 657
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": null
+    },
+    {
+      "mur": "Nord",
+      "face": 14747,
+      "centre_boite_locale": [
+        26.5515,
+        10.101,
+        3.7415
+      ],
+      "pas_m": 0.04,
+      "probes_polygone": 779,
+      "probes_hors_cadre": 656,
+      "interieur": {
+        "verre": 656
+      },
+      "exterieur": {
+        "verre": 656
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • nord": 656
+      },
+      "materiaux_exterieur": {
+        "Réfectoire • grisaille • nord": 656
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": null
+    },
+    {
+      "mur": "Nord",
+      "face": 16319,
+      "centre_boite_locale": [
+        27.6234,
+        10.101,
+        3.7415
+      ],
+      "pas_m": 0.04,
+      "probes_polygone": 779,
+      "probes_hors_cadre": 644,
+      "interieur": {
+        "verre": 644
+      },
+      "exterieur": {
+        "verre": 644
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • nord": 644
+      },
+      "materiaux_exterieur": {
+        "Réfectoire • grisaille • nord": 644
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": null
+    },
+    {
+      "mur": "Nord",
+      "face": 17891,
+      "centre_boite_locale": [
+        28.6953,
+        10.101,
+        3.7415
+      ],
+      "pas_m": 0.04,
+      "probes_polygone": 779,
+      "probes_hors_cadre": 657,
+      "interieur": {
+        "verre": 657
+      },
+      "exterieur": {
+        "verre": 657
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • nord": 657
+      },
+      "materiaux_exterieur": {
+        "Réfectoire • grisaille • nord": 657
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": null
+    },
+    {
+      "mur": "Nord",
+      "face": 19463,
+      "centre_boite_locale": [
+        29.7673,
+        10.101,
+        3.7415
+      ],
+      "pas_m": 0.04,
+      "probes_polygone": 779,
+      "probes_hors_cadre": 657,
+      "interieur": {
+        "verre": 657
+      },
+      "exterieur": {
+        "verre": 657
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • nord": 657
+      },
+      "materiaux_exterieur": {
+        "Réfectoire • grisaille • nord": 657
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": null
+    },
+    {
+      "mur": "Nord",
+      "face": 21035,
+      "centre_boite_locale": [
+        30.8392,
+        10.101,
+        3.7415
+      ],
+      "pas_m": 0.04,
+      "probes_polygone": 779,
+      "probes_hors_cadre": 657,
+      "interieur": {
+        "verre": 657
+      },
+      "exterieur": {
+        "verre": 657
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • nord": 657
+      },
+      "materiaux_exterieur": {
+        "Réfectoire • grisaille • nord": 657
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": null
+    },
+    {
+      "mur": "Nord",
+      "face": 22607,
+      "centre_boite_locale": [
+        31.9111,
+        10.101,
+        3.7415
+      ],
+      "pas_m": 0.04,
+      "probes_polygone": 779,
+      "probes_hors_cadre": 652,
+      "interieur": {
+        "verre": 652
+      },
+      "exterieur": {
+        "verre": 652
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • nord": 652
+      },
+      "materiaux_exterieur": {
+        "Réfectoire • grisaille • nord": 652
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": null
+    },
+    {
+      "mur": "Nord",
+      "face": 24179,
+      "centre_boite_locale": [
+        32.9831,
+        10.101,
+        3.7415
+      ],
+      "pas_m": 0.04,
+      "probes_polygone": 779,
+      "probes_hors_cadre": 654,
+      "interieur": {
+        "verre": 654
+      },
+      "exterieur": {
+        "verre": 654
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • nord": 654
+      },
+      "materiaux_exterieur": {
+        "Réfectoire • grisaille • nord": 654
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": null
+    },
+    {
+      "mur": "Nord",
+      "face": 25751,
+      "centre_boite_locale": [
+        34.055,
+        10.101,
+        3.7415
+      ],
+      "pas_m": 0.04,
+      "probes_polygone": 779,
+      "probes_hors_cadre": 657,
+      "interieur": {
+        "verre": 657
+      },
+      "exterieur": {
+        "verre": 657
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • nord": 657
+      },
+      "materiaux_exterieur": {
+        "Réfectoire • grisaille • nord": 657
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": null
+    },
+    {
+      "mur": "Nord",
+      "face": 27323,
+      "centre_boite_locale": [
+        35.1269,
+        10.101,
+        3.7415
+      ],
+      "pas_m": 0.04,
+      "probes_polygone": 779,
+      "probes_hors_cadre": 657,
+      "interieur": {
+        "verre": 657
+      },
+      "exterieur": {
+        "verre": 657
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • nord": 657
+      },
+      "materiaux_exterieur": {
+        "Réfectoire • grisaille • nord": 657
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": null
+    },
+    {
+      "mur": "Nord",
+      "face": 28895,
+      "centre_boite_locale": [
+        36.1989,
+        10.101,
+        3.7415
+      ],
+      "pas_m": 0.04,
+      "probes_polygone": 779,
+      "probes_hors_cadre": 654,
+      "interieur": {
+        "verre": 654
+      },
+      "exterieur": {
+        "verre": 654
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • nord": 654
+      },
+      "materiaux_exterieur": {
+        "Réfectoire • grisaille • nord": 654
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": null
+    },
+    {
+      "mur": "Nord",
+      "face": 30467,
+      "centre_boite_locale": [
+        37.2708,
+        10.101,
+        3.7415
+      ],
+      "pas_m": 0.04,
+      "probes_polygone": 779,
+      "probes_hors_cadre": 657,
+      "interieur": {
+        "verre": 657
+      },
+      "exterieur": {
+        "verre": 657
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • nord": 657
+      },
+      "materiaux_exterieur": {
+        "Réfectoire • grisaille • nord": 657
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": null
+    },
+    {
+      "mur": "Nord",
+      "face": 32039,
+      "centre_boite_locale": [
+        38.3427,
+        10.101,
+        3.7415
+      ],
+      "pas_m": 0.04,
+      "probes_polygone": 779,
+      "probes_hors_cadre": 657,
+      "interieur": {
+        "verre": 657
+      },
+      "exterieur": {
+        "verre": 657
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • nord": 657
+      },
+      "materiaux_exterieur": {
+        "Réfectoire • grisaille • nord": 657
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": null
+    },
+    {
+      "mur": "Nord",
+      "face": 33611,
+      "centre_boite_locale": [
+        39.4147,
+        10.101,
+        3.7415
+      ],
+      "pas_m": 0.04,
+      "probes_polygone": 779,
+      "probes_hors_cadre": 654,
+      "interieur": {
+        "verre": 654
+      },
+      "exterieur": {
+        "verre": 654
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • nord": 654
+      },
+      "materiaux_exterieur": {
+        "Réfectoire • grisaille • nord": 654
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": null
+    },
+    {
+      "mur": "Nord",
+      "face": 35183,
+      "centre_boite_locale": [
+        40.4866,
+        10.101,
+        3.7415
+      ],
+      "pas_m": 0.04,
+      "probes_polygone": 779,
+      "probes_hors_cadre": 653,
+      "interieur": {
+        "verre": 653
+      },
+      "exterieur": {
+        "verre": 653
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • nord": 653
+      },
+      "materiaux_exterieur": {
+        "Réfectoire • grisaille • nord": 653
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": null
+    },
+    {
+      "mur": "Nord",
+      "face": 36755,
+      "centre_boite_locale": [
+        41.5585,
+        10.101,
+        3.7415
+      ],
+      "pas_m": 0.04,
+      "probes_polygone": 779,
+      "probes_hors_cadre": 657,
+      "interieur": {
+        "verre": 657
+      },
+      "exterieur": {
+        "verre": 657
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • nord": 657
+      },
+      "materiaux_exterieur": {
+        "Réfectoire • grisaille • nord": 657
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": null
+    },
+    {
+      "mur": "Nord",
+      "face": 38327,
+      "centre_boite_locale": [
+        42.6305,
+        10.101,
+        3.7415
+      ],
+      "pas_m": 0.04,
+      "probes_polygone": 779,
+      "probes_hors_cadre": 657,
+      "interieur": {
+        "verre": 657
+      },
+      "exterieur": {
+        "verre": 657
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • nord": 657
+      },
+      "materiaux_exterieur": {
+        "Réfectoire • grisaille • nord": 657
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": null
+    },
+    {
+      "mur": "Nord",
+      "face": 39899,
+      "centre_boite_locale": [
+        43.7024,
+        10.101,
+        3.7415
+      ],
+      "pas_m": 0.04,
+      "probes_polygone": 779,
+      "probes_hors_cadre": 657,
+      "interieur": {
+        "verre": 657
+      },
+      "exterieur": {
+        "verre": 657
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • nord": 657
+      },
+      "materiaux_exterieur": {
+        "Réfectoire • grisaille • nord": 657
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": null
+    },
+    {
+      "mur": "Nord",
+      "face": 41471,
+      "centre_boite_locale": [
+        44.7744,
+        10.101,
+        3.7415
+      ],
+      "pas_m": 0.04,
+      "probes_polygone": 779,
+      "probes_hors_cadre": 657,
+      "interieur": {
+        "verre": 657
+      },
+      "exterieur": {
+        "verre": 657
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • nord": 657
+      },
+      "materiaux_exterieur": {
+        "Réfectoire • grisaille • nord": 657
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": null
+    },
+    {
+      "mur": "Nord",
+      "face": 43043,
+      "centre_boite_locale": [
+        45.8463,
+        10.101,
+        3.7415
+      ],
+      "pas_m": 0.04,
+      "probes_polygone": 779,
+      "probes_hors_cadre": 657,
+      "interieur": {
+        "verre": 657
+      },
+      "exterieur": {
+        "verre": 657
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • nord": 657
+      },
+      "materiaux_exterieur": {
+        "Réfectoire • grisaille • nord": 657
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": null
+    },
+    {
+      "mur": "Nord",
+      "face": 44615,
+      "centre_boite_locale": [
+        46.9182,
+        10.101,
+        3.7415
+      ],
+      "pas_m": 0.04,
+      "probes_polygone": 779,
+      "probes_hors_cadre": 657,
+      "interieur": {
+        "verre": 657
+      },
+      "exterieur": {
+        "verre": 657
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • nord": 657
+      },
+      "materiaux_exterieur": {
+        "Réfectoire • grisaille • nord": 657
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": null
+    },
+    {
+      "mur": "Nord",
+      "face": 46187,
+      "centre_boite_locale": [
+        47.9902,
+        10.101,
+        3.7415
+      ],
+      "pas_m": 0.04,
+      "probes_polygone": 779,
+      "probes_hors_cadre": 655,
+      "interieur": {
+        "verre": 655
+      },
+      "exterieur": {
+        "verre": 655
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • nord": 655
+      },
+      "materiaux_exterieur": {
+        "Réfectoire • grisaille • nord": 655
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": null
+    },
+    {
+      "mur": "Nord",
+      "face": 47759,
+      "centre_boite_locale": [
+        49.0621,
+        10.101,
+        3.7415
+      ],
+      "pas_m": 0.04,
+      "probes_polygone": 779,
+      "probes_hors_cadre": 657,
+      "interieur": {
+        "verre": 657
+      },
+      "exterieur": {
+        "verre": 657
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • nord": 657
+      },
+      "materiaux_exterieur": {
+        "Réfectoire • grisaille • nord": 657
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": null
+    },
+    {
+      "mur": "Nord",
+      "face": 49331,
+      "centre_boite_locale": [
+        50.134,
+        10.101,
+        3.7415
+      ],
+      "pas_m": 0.04,
+      "probes_polygone": 779,
+      "probes_hors_cadre": 657,
+      "interieur": {
+        "verre": 657
+      },
+      "exterieur": {
+        "verre": 657
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • nord": 657
+      },
+      "materiaux_exterieur": {
+        "Réfectoire • grisaille • nord": 657
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": null
+    },
+    {
+      "mur": "Sud",
+      "face": 3429,
+      "centre_boite_locale": [
+        50.1374,
+        -3.101,
+        3.7415
+      ],
+      "pas_m": 0.04,
+      "probes_polygone": 779,
+      "probes_hors_cadre": 657,
+      "interieur": {
+        "verre": 657
+      },
+      "exterieur": {
+        "verre": 657
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • sud": 657
+      },
+      "materiaux_exterieur": {
+        "Réfectoire • grisaille • sud": 657
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": null
+    },
+    {
+      "mur": "Sud",
+      "face": 5001,
+      "centre_boite_locale": [
+        49.0722,
+        -3.101,
+        3.7415
+      ],
+      "pas_m": 0.04,
+      "probes_polygone": 779,
+      "probes_hors_cadre": 656,
+      "interieur": {
+        "verre": 656
+      },
+      "exterieur": {
+        "verre": 656
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • sud": 656
+      },
+      "materiaux_exterieur": {
+        "Réfectoire • grisaille • sud": 656
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": null
+    },
+    {
+      "mur": "Sud",
+      "face": 6573,
+      "centre_boite_locale": [
+        48.007,
+        -3.101,
+        3.7415
+      ],
+      "pas_m": 0.04,
+      "probes_polygone": 779,
+      "probes_hors_cadre": 657,
+      "interieur": {
+        "verre": 657
+      },
+      "exterieur": {
+        "verre": 657
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • sud": 657
+      },
+      "materiaux_exterieur": {
+        "Réfectoire • grisaille • sud": 657
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": null
+    },
+    {
+      "mur": "Sud",
+      "face": 8145,
+      "centre_boite_locale": [
+        46.9419,
+        -3.101,
+        3.7415
+      ],
+      "pas_m": 0.04,
+      "probes_polygone": 779,
+      "probes_hors_cadre": 657,
+      "interieur": {
+        "verre": 657
+      },
+      "exterieur": {
+        "verre": 657
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • sud": 657
+      },
+      "materiaux_exterieur": {
+        "Réfectoire • grisaille • sud": 657
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": null
+    },
+    {
+      "mur": "Sud",
+      "face": 9717,
+      "centre_boite_locale": [
+        45.8767,
+        -3.101,
+        3.7415
+      ],
+      "pas_m": 0.04,
+      "probes_polygone": 779,
+      "probes_hors_cadre": 657,
+      "interieur": {
+        "verre": 657
+      },
+      "exterieur": {
+        "Merveille": 28,
+        "verre": 629
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • sud": 657
+      },
+      "materiaux_exterieur": {
+        "Abbaye • ardoises du relevé": 28,
+        "Réfectoire • grisaille • sud": 629
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": 0.254086
+    },
+    {
+      "mur": "Sud",
+      "face": 11289,
+      "centre_boite_locale": [
+        44.8115,
+        -3.101,
+        3.7415
+      ],
+      "pas_m": 0.04,
+      "probes_polygone": 779,
+      "probes_hors_cadre": 653,
+      "interieur": {
+        "verre": 653
+      },
+      "exterieur": {
+        "Merveille": 39,
+        "verre": 614
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • sud": 653
+      },
+      "materiaux_exterieur": {
+        "Abbaye • ardoises du relevé": 39,
+        "Réfectoire • grisaille • sud": 614
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": 0.156698
+    },
+    {
+      "mur": "Sud",
+      "face": 12861,
+      "centre_boite_locale": [
+        43.7463,
+        -3.101,
+        3.7415
+      ],
+      "pas_m": 0.04,
+      "probes_polygone": 779,
+      "probes_hors_cadre": 657,
+      "interieur": {
+        "verre": 657
+      },
+      "exterieur": {
+        "Merveille": 25,
+        "verre": 632
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • sud": 657
+      },
+      "materiaux_exterieur": {
+        "Abbaye • ardoises du relevé": 25,
+        "Réfectoire • grisaille • sud": 632
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": 0.34241
+    },
+    {
+      "mur": "Sud",
+      "face": 14433,
+      "centre_boite_locale": [
+        42.6811,
+        -3.101,
+        3.7415
+      ],
+      "pas_m": 0.04,
+      "probes_polygone": 779,
+      "probes_hors_cadre": 657,
+      "interieur": {
+        "verre": 657
+      },
+      "exterieur": {
+        "Merveille": 25,
+        "verre": 632
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • sud": 657
+      },
+      "materiaux_exterieur": {
+        "Abbaye • ardoises du relevé": 25,
+        "Réfectoire • grisaille • sud": 632
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": 0.328278
+    },
+    {
+      "mur": "Sud",
+      "face": 16000,
+      "centre_boite_locale": [
+        41.6159,
+        -3.101,
+        4.086
+      ],
+      "pas_m": 0.04,
+      "probes_polygone": 624,
+      "probes_hors_cadre": 539,
+      "interieur": {
+        "verre": 539
+      },
+      "exterieur": {
+        "verre": 538,
+        "Mur sud et chaire • réfectoire": 1
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • sud": 539
+      },
+      "materiaux_exterieur": {
+        "Réfectoire • grisaille • sud": 538,
+        "Noues de plomb oxydées": 1
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": null
+    },
+    {
+      "mur": "Sud",
+      "face": 17519,
+      "centre_boite_locale": [
+        40.5507,
+        -3.101,
+        4.086
+      ],
+      "pas_m": 0.04,
+      "probes_polygone": 624,
+      "probes_hors_cadre": 539,
+      "interieur": {
+        "verre": 539
+      },
+      "exterieur": {
+        "verre": 538,
+        "Mur sud et chaire • réfectoire": 1
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • sud": 539
+      },
+      "materiaux_exterieur": {
+        "Réfectoire • grisaille • sud": 538,
+        "Noues de plomb oxydées": 1
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": null
+    },
+    {
+      "mur": "Sud",
+      "face": 19043,
+      "centre_boite_locale": [
+        39.4856,
+        -3.101,
+        3.7415
+      ],
+      "pas_m": 0.04,
+      "probes_polygone": 779,
+      "probes_hors_cadre": 654,
+      "interieur": {
+        "verre": 654
+      },
+      "exterieur": {
+        "Merveille": 25,
+        "verre": 629
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • sud": 654
+      },
+      "materiaux_exterieur": {
+        "Abbaye • ardoises du relevé": 25,
+        "Réfectoire • grisaille • sud": 629
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": 0.264861
+    },
+    {
+      "mur": "Sud",
+      "face": 20615,
+      "centre_boite_locale": [
+        38.4204,
+        -3.101,
+        3.7415
+      ],
+      "pas_m": 0.04,
+      "probes_polygone": 779,
+      "probes_hors_cadre": 650,
+      "interieur": {
+        "verre": 650
+      },
+      "exterieur": {
+        "Merveille": 19,
+        "verre": 631
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • sud": 650
+      },
+      "materiaux_exterieur": {
+        "Abbaye • ardoises du relevé": 19,
+        "Réfectoire • grisaille • sud": 631
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": 0.252859
+    },
+    {
+      "mur": "Sud",
+      "face": 22187,
+      "centre_boite_locale": [
+        37.3552,
+        -3.101,
+        3.7415
+      ],
+      "pas_m": 0.04,
+      "probes_polygone": 779,
+      "probes_hors_cadre": 652,
+      "interieur": {
+        "verre": 652
+      },
+      "exterieur": {
+        "Merveille": 16,
+        "verre": 636
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • sud": 652
+      },
+      "materiaux_exterieur": {
+        "Abbaye • ardoises du relevé": 16,
+        "Réfectoire • grisaille • sud": 636
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": 0.333325
+    },
+    {
+      "mur": "Sud",
+      "face": 23759,
+      "centre_boite_locale": [
+        36.29,
+        -3.101,
+        3.7415
+      ],
+      "pas_m": 0.04,
+      "probes_polygone": 779,
+      "probes_hors_cadre": 657,
+      "interieur": {
+        "verre": 657
+      },
+      "exterieur": {
+        "Merveille": 34,
+        "verre": 623
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • sud": 657
+      },
+      "materiaux_exterieur": {
+        "Abbaye • ardoises du relevé": 34,
+        "Réfectoire • grisaille • sud": 623
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": 0.140189
+    },
+    {
+      "mur": "Sud",
+      "face": 25331,
+      "centre_boite_locale": [
+        35.2248,
+        -3.101,
+        3.7415
+      ],
+      "pas_m": 0.04,
+      "probes_polygone": 779,
+      "probes_hors_cadre": 657,
+      "interieur": {
+        "verre": 657
+      },
+      "exterieur": {
+        "Merveille": 16,
+        "verre": 641
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • sud": 657
+      },
+      "materiaux_exterieur": {
+        "Abbaye • ardoises du relevé": 16,
+        "Réfectoire • grisaille • sud": 641
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": 0.307245
+    },
+    {
+      "mur": "Sud",
+      "face": 26903,
+      "centre_boite_locale": [
+        34.1596,
+        -3.101,
+        3.7415
+      ],
+      "pas_m": 0.04,
+      "probes_polygone": 779,
+      "probes_hors_cadre": 657,
+      "interieur": {
+        "verre": 657
+      },
+      "exterieur": {
+        "Merveille": 255,
+        "verre": 402
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • sud": 657
+      },
+      "materiaux_exterieur": {
+        "Abbaye • ardoises du relevé": 17,
+        "Village  •  Pierre taillée": 238,
+        "Réfectoire • grisaille • sud": 402
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": 0.174376
+    },
+    {
+      "mur": "Sud",
+      "face": 28475,
+      "centre_boite_locale": [
+        33.0944,
+        -3.101,
+        3.7415
+      ],
+      "pas_m": 0.04,
+      "probes_polygone": 779,
+      "probes_hors_cadre": 652,
+      "interieur": {
+        "verre": 652
+      },
+      "exterieur": {
+        "Merveille": 79,
+        "verre": 573
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • sud": 652
+      },
+      "materiaux_exterieur": {
+        "Abbaye • ardoises du relevé": 22,
+        "Village  •  Pierre taillée": 53,
+        "Réfectoire • grisaille • sud": 573,
+        "Granite, ardoise et jardins   ·   04": 4
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": 0.127492
+    },
+    {
+      "mur": "Sud",
+      "face": 30047,
+      "centre_boite_locale": [
+        32.0293,
+        -3.101,
+        3.7415
+      ],
+      "pas_m": 0.04,
+      "probes_polygone": 779,
+      "probes_hors_cadre": 657,
+      "interieur": {
+        "verre": 657
+      },
+      "exterieur": {
+        "Descente • murs, lumière et ferronneries": 369,
+        "verre": 288
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • sud": 657
+      },
+      "materiaux_exterieur": {
+        "Assises brunes • granit et veinures": 11,
+        "Joints • chaux et sable": 358,
+        "Réfectoire • grisaille • sud": 288
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": null
+    },
+    {
+      "mur": "Sud",
+      "face": 31619,
+      "centre_boite_locale": [
+        30.9641,
+        -3.101,
+        3.7415
+      ],
+      "pas_m": 0.04,
+      "probes_polygone": 779,
+      "probes_hors_cadre": 656,
+      "interieur": {
+        "verre": 656
+      },
+      "exterieur": {
+        "Descente • murs, lumière et ferronneries": 390,
+        "verre": 266
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • sud": 656
+      },
+      "materiaux_exterieur": {
+        "Assises brunes • granit et veinures": 385,
+        "Joints • chaux et sable": 5,
+        "Réfectoire • grisaille • sud": 266
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": null
+    },
+    {
+      "mur": "Sud",
+      "face": 33191,
+      "centre_boite_locale": [
+        29.8989,
+        -3.101,
+        3.7415
+      ],
+      "pas_m": 0.04,
+      "probes_polygone": 779,
+      "probes_hors_cadre": 656,
+      "interieur": {
+        "verre": 656
+      },
+      "exterieur": {
+        "Descente • murs, lumière et ferronneries": 391,
+        "verre": 265
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • sud": 656
+      },
+      "materiaux_exterieur": {
+        "Assises brunes • granit et veinures": 364,
+        "Joints • chaux et sable": 27,
+        "Réfectoire • grisaille • sud": 265
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": null
+    },
+    {
+      "mur": "Sud",
+      "face": 34763,
+      "centre_boite_locale": [
+        28.8337,
+        -3.101,
+        3.7415
+      ],
+      "pas_m": 0.04,
+      "probes_polygone": 779,
+      "probes_hors_cadre": 651,
+      "interieur": {
+        "verre": 651
+      },
+      "exterieur": {
+        "Descente • murs, lumière et ferronneries": 385,
+        "verre": 266
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • sud": 651
+      },
+      "materiaux_exterieur": {
+        "Assises brunes • granit et veinures": 363,
+        "Joints • chaux et sable": 22,
+        "Réfectoire • grisaille • sud": 266
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": null
+    },
+    {
+      "mur": "Sud",
+      "face": 36335,
+      "centre_boite_locale": [
+        27.7685,
+        -3.101,
+        3.7415
+      ],
+      "pas_m": 0.04,
+      "probes_polygone": 779,
+      "probes_hors_cadre": 657,
+      "interieur": {
+        "verre": 657
+      },
+      "exterieur": {
+        "Descente • murs, lumière et ferronneries": 391,
+        "verre": 266
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • sud": 657
+      },
+      "materiaux_exterieur": {
+        "Assises brunes • granit et veinures": 383,
+        "Joints • chaux et sable": 8,
+        "Réfectoire • grisaille • sud": 266
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": null
+    },
+    {
+      "mur": "Sud",
+      "face": 37907,
+      "centre_boite_locale": [
+        26.7033,
+        -3.101,
+        3.7415
+      ],
+      "pas_m": 0.04,
+      "probes_polygone": 779,
+      "probes_hors_cadre": 657,
+      "interieur": {
+        "verre": 657
+      },
+      "exterieur": {
+        "Descente • murs, lumière et ferronneries": 391,
+        "verre": 266
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • sud": 657
+      },
+      "materiaux_exterieur": {
+        "Assises brunes • granit et veinures": 377,
+        "Joints • chaux et sable": 14,
+        "Réfectoire • grisaille • sud": 266
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": null
+    },
+    {
+      "mur": "Sud",
+      "face": 39479,
+      "centre_boite_locale": [
+        25.6381,
+        -3.101,
+        3.7415
+      ],
+      "pas_m": 0.04,
+      "probes_polygone": 779,
+      "probes_hors_cadre": 657,
+      "interieur": {
+        "verre": 657
+      },
+      "exterieur": {
+        "Descente • murs, lumière et ferronneries": 391,
+        "verre": 266
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • sud": 657
+      },
+      "materiaux_exterieur": {
+        "Assises brunes • granit et veinures": 378,
+        "Joints • chaux et sable": 13,
+        "Réfectoire • grisaille • sud": 266
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": null
+    },
+    {
+      "mur": "Sud",
+      "face": 41051,
+      "centre_boite_locale": [
+        24.573,
+        -3.101,
+        3.7415
+      ],
+      "pas_m": 0.04,
+      "probes_polygone": 779,
+      "probes_hors_cadre": 657,
+      "interieur": {
+        "verre": 657
+      },
+      "exterieur": {
+        "Descente • murs, lumière et ferronneries": 391,
+        "verre": 266
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • sud": 657
+      },
+      "materiaux_exterieur": {
+        "Assises brunes • granit et veinures": 370,
+        "Joints • chaux et sable": 21,
+        "Réfectoire • grisaille • sud": 266
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": null
+    },
+    {
+      "mur": "Sud",
+      "face": 42623,
+      "centre_boite_locale": [
+        23.5078,
+        -3.101,
+        3.7415
+      ],
+      "pas_m": 0.04,
+      "probes_polygone": 779,
+      "probes_hors_cadre": 648,
+      "interieur": {
+        "verre": 648
+      },
+      "exterieur": {
+        "Descente • murs, lumière et ferronneries": 391,
+        "verre": 257
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • sud": 648
+      },
+      "materiaux_exterieur": {
+        "Assises brunes • granit et veinures": 375,
+        "Joints • chaux et sable": 13,
+        "Fer patiné": 3,
+        "Réfectoire • grisaille • sud": 257
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": null
+    },
+    {
+      "mur": "Sud",
+      "face": 44195,
+      "centre_boite_locale": [
+        22.4426,
+        -3.101,
+        3.7415
+      ],
+      "pas_m": 0.04,
+      "probes_polygone": 779,
+      "probes_hors_cadre": 657,
+      "interieur": {
+        "verre": 657
+      },
+      "exterieur": {
+        "Descente • murs, lumière et ferronneries": 391,
+        "verre": 266
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • sud": 657
+      },
+      "materiaux_exterieur": {
+        "Assises brunes • granit et veinures": 365,
+        "Joints • chaux et sable": 26,
+        "Réfectoire • grisaille • sud": 266
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": null
+    },
+    {
+      "mur": "Ouest",
+      "face": 4561,
+      "centre_boite_locale": [
+        16.752,
+        2.676,
+        7.874
+      ],
+      "pas_m": 0.04,
+      "probes_polygone": 912,
+      "probes_hors_cadre": 802,
+      "interieur": {
+        "verre": 802
+      },
+      "exterieur": {
+        "Pignon du réfectoire • oculus, tourelle et cheminées": 802
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • ouest": 802
+      },
+      "materiaux_exterieur": {
+        "Moellons du transept • croûtes et lichens": 802
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": null
+    },
+    {
+      "mur": "Ouest",
+      "face": 5434,
+      "centre_boite_locale": [
+        16.752,
+        3.5,
+        7.874
+      ],
+      "pas_m": 0.04,
+      "probes_polygone": 912,
+      "probes_hors_cadre": 802,
+      "interieur": {
+        "verre": 802
+      },
+      "exterieur": {
+        "Pignon du réfectoire • oculus, tourelle et cheminées": 802
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • ouest": 802
+      },
+      "materiaux_exterieur": {
+        "Moellons du transept • croûtes et lichens": 802
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": null
+    },
+    {
+      "mur": "Ouest",
+      "face": 6307,
+      "centre_boite_locale": [
+        16.752,
+        4.324,
+        7.874
+      ],
+      "pas_m": 0.04,
+      "probes_polygone": 912,
+      "probes_hors_cadre": 802,
+      "interieur": {
+        "verre": 802
+      },
+      "exterieur": {
+        "Pignon du réfectoire • oculus, tourelle et cheminées": 802
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • ouest": 802
+      },
+      "materiaux_exterieur": {
+        "Moellons du transept • croûtes et lichens": 802
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": null
+    },
+    {
+      "mur": "Ouest",
+      "face": 7726,
+      "centre_boite_locale": [
+        16.75,
+        3.5,
+        9.586
+      ],
+      "pas_m": 0.04,
+      "probes_polygone": 196,
+      "probes_hors_cadre": 191,
+      "interieur": {
+        "verre": 191
+      },
+      "exterieur": {
+        "Pignon du réfectoire • oculus, tourelle et cheminées": 191
+      },
+      "materiaux_interieur": {
+        "Réfectoire • grisaille • ouest": 191
+      },
+      "materiaux_exterieur": {
+        "Moellons du transept • croûtes et lichens": 191
+      },
+      "intrusion_max_m": 0.0,
+      "distance_releve_exterieur_min_m": null
+    }
+  ]
+}

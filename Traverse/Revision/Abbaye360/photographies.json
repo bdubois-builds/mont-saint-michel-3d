@@ -1,0 +1,172 @@
+{
+  "ArcadeNord": {
+    "path": "Traverse/References/par-zone/abbaye/interieur/eglise-nef/commons/abbatiale-interieur_011.jpg",
+    "author": "Parsifall",
+    "title": "Abbaye du Mont-Saint-Michel 03.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Abbaye_du_Mont-Saint-Michel_03.jpg",
+    "note": "Vue oblique de la nef. Comparer les rouleaux en plein cintre, les piles composées et les fenêtres du bas-côté. La travée exacte reste incertaine.",
+    "sha256": "71d388a545f1f75a6f05df32dab4cabb739d1d1667b25e0f449db909dac64a2b"
+  },
+  "TribuneNord": {
+    "path": "Traverse/References/par-zone/abbaye/interieur/eglise-nef/commons/abbatiale-interieur_016.jpg",
+    "author": "Hyppolyte de Saint-Rambert",
+    "title": "Abbatiale de Mont Saint-Michel hdsr IMG 3786.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Abbatiale_de_Mont_Saint-Michel_hdsr_IMG_3786.jpg",
+    "note": "Deux paires de baies par travée sous les fenêtres hautes. Le cliché oblique montre les chapiteaux et la profondeur des ouvertures.",
+    "sha256": "0f82d64d643630b9dbf94355b6c11a88870306c26b7285120b1bc5765e96af64"
+  },
+  "ArcadeSud": {
+    "path": "Traverse/References/par-zone/abbaye/interieur/eglise-nef/commons/abbatiale-interieur_088.jpg",
+    "author": "Jorge Láscar from Melbourne, Australia",
+    "title": "Gothic church-abbey - Mont St Michel (32109273673).jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Gothic_church-abbey_-_Mont_St_Michel_(32109273673).jpg",
+    "note": "Bas-côté sud vers le chœur. La porte extérieure à droite situe les travées. L’échafaudage occupe le bord opposé.",
+    "sha256": "8b203ad606616e22c805712007730b4d1dc468ca73d9cce184d58a1f07486aae"
+  },
+  "RondPoint": {
+    "path": "Traverse/References/par-zone/abbaye/interieur/choeur-deambulatoire/commons/abbatiale-interieur_077.jpg",
+    "author": "Zairon",
+    "title": "Le Mont-Saint-Michel Abbaye de Mont-Saint-Michel Abbatiale Innen Chor 5.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Le_Mont-Saint-Michel_Abbaye_de_Mont-Saint-Michel_Abbatiale_Innen_Chor_5.jpg",
+    "note": "Le chœur de face depuis la nef. Suivre les arcs brisés et les faisceaux de colonnettes derrière l’autel. La caméra se rapproche du côté nord.",
+    "sha256": "20a3c023157601c9204cf8863cd9ab6d6bf3ffb91291c2fa4fb51c13f72d04b3"
+  },
+  "Triforium": {
+    "path": "Traverse/References/par-zone/abbaye/interieur/eglise-nef/commons/abbatiale-interieur_041.jpg",
+    "author": "Hyppolyte de Saint-Rambert",
+    "title": "Abbatiale de Mont Saint-Michel hdsr IMG 3797.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Abbatiale_de_Mont_Saint-Michel_hdsr_IMG_3797.jpg",
+    "note": "Vue rapprochée de la galerie du chœur. La balustrade ajourée et les meneaux se détachent devant les verrières.",
+    "sha256": "87260787b89813c158778162e6ff16aa2d3af182e28ed295f393bc91ef2cad92"
+  },
+  "Colonnettes": {
+    "path": "Traverse/References/par-zone/abbaye/interieur/cloitre/commons/merveille-cloitre_002.jpg",
+    "author": "DanceWithNyanko",
+    "title": "Mont Saint-Michel Circuit.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Mont_Saint-Michel_Circuit.jpg",
+    "note": "Vue oblique du cloître. Comparer les deux rangées décalées de fûts sombres, leurs bases, les arcs et les écoinçons sculptés.",
+    "sha256": "15d2ad64b3a234aba636bc2d75376bbf2c50ca2bf9309feb7deb223989ac837e"
+  },
+  "GalerieOuest": {
+    "path": "Traverse/References/par-zone/abbaye/interieur/cloitre/commons/merveille-cloitre_022.jpg",
+    "author": "Tanya Dedyukhina",
+    "title": "Ле Мон-Сен-Мишель - panoramio (17).jpg",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "page_url": "https://commons.wikimedia.org/wiki/File:%D0%9B%D0%B5_%D0%9C%D0%BE%D0%BD-%D0%A1%D0%B5%D0%BD-%D0%9C%D0%B8%D1%88%D0%B5%D0%BB%D1%8C_-_panoramio_(17).jpg",
+    "note": "Deux des ouvertures de la galerie ouest vues face à la baie. Le contre-jour dessine les supports intermédiaires.",
+    "sha256": "b1643fa28c541b3ca6a39c0b8756f80c22c31d4000fdb4d8fd28f93c6e907a5f"
+  },
+  "Chevet": {
+    "path": "Traverse/References/par-zone/abbaye/exterieur/vues-generales-abbaye/commons/abbaye-exterieur-divers_040.jpg",
+    "author": "Deniz ESNAULT",
+    "title": "Abbaye du Mont St Michel by Deniz.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Abbaye_du_Mont_St_Michel_by_Deniz.jpg",
+    "note": "Le chevet depuis le bas du bourg. Les toits et les murs cachent le pied des arcs. Seuls les pinacles et leur alignement avec la flèche sont comparables.",
+    "sha256": "4db07f74e3b69cf10df10717f27e335e12deb2cd4c67de3fe54ff703973dbba0"
+  },
+  "BoutantsNord": {
+    "path": "Traverse/References/par-zone/abbaye/exterieur/transept-nord/commons/abbatiale-exterieur-fleche_030.jpg",
+    "author": "Zairon",
+    "title": "Le Mont-Saint-Michel Abbaye de Mont-Saint-Michel Abbatiale & Cloître 4.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Le_Mont-Saint-Michel_Abbaye_de_Mont-Saint-Michel_Abbatiale_%26_Clo%C3%AEtre_4.jpg",
+    "note": "Depuis le cloître, les culées et les pinacles du côté nord se détachent à gauche du pignon. Le bras du transept masque la naissance des arcs.",
+    "sha256": "e750edf24132df33b830102fb4547e64c5da7b5aafad154138b0ffa4de2d06df"
+  },
+  "BoutantsSud": {
+    "path": "Traverse/References/par-zone/abbaye/exterieur/transept-nord/commons/abbatiale-exterieur-fleche_010.jpg",
+    "author": "Zairon",
+    "title": "Le Mont-Saint-Michel Abbaye de Mont-Saint-Michel Abbatiale Chor 1.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Le_Mont-Saint-Michel_Abbaye_de_Mont-Saint-Michel_Abbatiale_Chor_1.jpg",
+    "note": "Profil du chevet côté sud, au-dessus des logis. Deux volées d’arcs superposées relient le chœur aux culées surmontées de pinacles.",
+    "sha256": "cde10cdea2a4d10e9fa2338f2a9d153df9e3c61142219810978680f750618ca5"
+  },
+  "GaleriesMer": {
+    "path": "Traverse/References/par-zone/abbaye/exterieur/merveille-faces/commons/merveille-exterieur_006.jpg",
+    "author": "AlSepPhoenix",
+    "title": "Mont Saint-Michel - Abbaye - Merveille Façade (03).jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Mont_Saint-Michel_-_Abbaye_-_Merveille_Fa%C3%A7ade_(03).jpg",
+    "note": "Façade nord de la Merveille depuis le pied des contreforts. Comparer les encorbellements et le rythme des percements en partie haute.",
+    "sha256": "6d54804ee94bf847321dcce6dd3ddd6ec8cb290044385ce584af5f4e23347a41"
+  },
+  "Porte": {
+    "path": "Traverse/References/par-zone/abbaye/exterieur/facade-ouest-terrasse/commons/terrasse-ouest-facade_026.jpg",
+    "author": "Zairon",
+    "title": "Le Mont-Saint-Michel Abbaye de Mont-Saint-Michel Abbatiale Fassade 8.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Le_Mont-Saint-Michel_Abbaye_de_Mont-Saint-Michel_Abbatiale_Fassade_8.jpg",
+    "note": "Portail occidental dans l’axe du parvis. Le fronton, la baie centrale et les deux portes latérales sont visibles de face.",
+    "sha256": "100aa391aa44dc3981fc08a8e1720f0582288ab5561e425e0d9a887b1db0dbd7"
+  },
+  "Oculus": {
+    "path": "Traverse/References/par-zone/abbaye/interieur/transept-croisee/commons/abbatiale-interieur_093.jpg",
+    "author": "Ptyx",
+    "title": "2019 09 abbatiale mt st michel transept sud.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page_url": "https://commons.wikimedia.org/wiki/File:2019_09_abbatiale_mt_st_michel_transept_sud.jpg",
+    "note": "Le regard suit les deux baies et les tuyaux de l’orgue jusqu’au disque vitré. Le cliché montre toute la surface quadrillée de l’oculus.",
+    "sha256": "5d17e25f1bbba9aa11f94cc0dd86df73ecf92aa452acf8c8a5d0037e683eed56"
+  },
+  "CloitreNord": {
+    "path": "Traverse/References/par-zone/abbaye/interieur/cloitre/commons/merveille-cloitre_001.jpg",
+    "author": "Jorge Láscar from Melbourne, Australia",
+    "title": "The cloister - Mont St Michel (32078864974).jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page_url": "https://commons.wikimedia.org/wiki/File:The_cloister_-_Mont_St_Michel_(32078864974).jpg",
+    "note": "Les petits jours du cloître occupent le fond des arcatures aveugles. Comparer les châssis, la taille des percements et la lumière du verre.",
+    "sha256": "01e03da66998a9c072b6f0f7ddca04dfb7175f97257a49ea14067f9d870a9785"
+  },
+  "Deambulation": {
+    "path": "Traverse/References/par-zone/abbaye/interieur/cloitre/commons/merveille-cloitre_040.jpg",
+    "author": "Ikmo-ned",
+    "title": "FranceNormandieLeMontSaintMichelCloitreGalerie.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page_url": "https://commons.wikimedia.org/wiki/File:FranceNormandieLeMontSaintMichelCloitreGalerie.jpg",
+    "note": "Les galeries sont couvertes d’un berceau de bois. Le cliché est pris dans l’axe du passage, le rendu depuis le jardin.",
+    "sha256": "4956d7911ea33903afbd9df0017314387b7fc574a60f8e93b43403bcb2e57ff0"
+  },
+  "ChapellesSud": {
+    "path": "Traverse/References/par-zone/abbaye/exterieur/chevet-arcs-boutants/commons/abbatiale-exterieur-fleche_009.jpg",
+    "author": "AlSepPhoenix",
+    "title": "Mont Saint-Michel - Abbaye - Chevet.jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Mont_Saint-Michel_-_Abbaye_-_Chevet.jpg",
+    "note": "Comparer les petits pinacles de la couronne basse et les hauts pinacles des arcs-boutants. Les logis masquent une partie des terrasses.",
+    "sha256": "77029062b897efd26bd9cfa47e621390b8e87dd791736037ebe799540b4c2eaf"
+  },
+  "SphereNef": {
+    "path": "Traverse/References/par-zone/abbaye/interieur/eglise-nef/commons/abbatiale-interieur_089.jpg",
+    "title": "Mont-Saint-Michel 2008 PD 57.JPG",
+    "author": "Kamel15",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Mont-Saint-Michel_2008_PD_57.JPG",
+    "note": "Depuis la nef, les deux baies du revers de la façade occidentale se détachent nettement sur le mur. La porte est fermée sur le cliché et ouverte dans le modèle.",
+    "sha256": "453dcf1fef453ccda623e5e83568fc72c5b37a09ad6ce346a247d8d3aeeb103d"
+  }
+}

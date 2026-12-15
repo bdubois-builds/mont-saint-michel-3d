@@ -1,0 +1,362 @@
+{
+  "debut": 23900,
+  "fin_exclue": 30500,
+  "positions": 6600,
+  "abscisse_horizontale_m": 138.957,
+  "pas_horizontal_max_m": 0.025185,
+  "pas_vertical_max_m": 0.227,
+  "altitudes_relatives_m": [
+    0.28,
+    0.53,
+    1.17,
+    1.63,
+    1.88
+  ],
+  "garde_m": 0.3,
+  "appuis_distants_de_m": 0.15,
+  "marche_m": 0.245,
+  "tete_m": 1.9,
+  "portee_laterale_m": 2.0,
+  "triangles": {
+    "Murets, terrasses et garde-corps": 16785,
+    "Pavés et marches • réseau public": 9409,
+    "Avant-porte • assises du parapet": 156,
+    "Avant-porte • claveaux et piédroits": 880,
+    "Avant-porte • courtine et passage": 704,
+    "Montée • 01 • mur de la Grande Rue": 64132,
+    "Montée • 02 • coude et jardin": 119944,
+    "Montée • 03 • dernier lit des jardins": 57344,
+    "Montée • 04 • perron à deux niveaux": 27826,
+    "Montée • 04 • retour du jardin": 8314,
+    "Montée • 05 • aile du soutènement": 14864,
+    "Montée • 05 • escalier du palier": 32602,
+    "Montée • 05 • portillon ouvert et grille à lames": 588,
+    "Montée • 05 • rive de la première volée": 23096,
+    "Montée • 06 • parapet du Châtelet": 124226,
+    "Montée • 06 • retour sur le palier": 3598,
+    "Montée • grille du haut de la Grande Rue": 520,
+    "Montée • hortensias du jardin": 78156,
+    "Montée • main courante du palier haut": 3988,
+    "Montée • main courante du ressaut": 12312,
+    "Montée • maison 088, essentes sur la Grande Rue": 15564,
+    "Montée • retour du giron au jardin": 44
+  },
+  "maillages_ajoutes": [
+    "Avant-porte • assises du parapet",
+    "Avant-porte • claveaux et piédroits",
+    "Avant-porte • courtine et passage",
+    "Montée • 01 • mur de la Grande Rue",
+    "Montée • 02 • coude et jardin",
+    "Montée • 03 • dernier lit des jardins",
+    "Montée • 04 • perron à deux niveaux",
+    "Montée • 04 • retour du jardin",
+    "Montée • 05 • aile du soutènement",
+    "Montée • 05 • escalier du palier",
+    "Montée • 05 • portillon ouvert et grille à lames",
+    "Montée • 05 • rive de la première volée",
+    "Montée • 06 • parapet du Châtelet",
+    "Montée • 06 • retour sur le palier",
+    "Montée • grille du haut de la Grande Rue",
+    "Montée • hortensias du jardin",
+    "Montée • main courante du palier haut",
+    "Montée • main courante du ressaut",
+    "Montée • maison 088, essentes sur la Grande Rue",
+    "Montée • retour du giron au jardin"
+  ],
+  "hors_zone_ou_vides": [],
+  "murets": {
+    "lateraux": {
+      "gauche_0.28": {
+        "min_m": 0.958285,
+        "indice": 26183,
+        "impacts": 3002,
+        "sous_garde": 0
+      },
+      "gauche_0.53": {
+        "min_m": 0.958285,
+        "indice": 26183,
+        "impacts": 2993,
+        "sous_garde": 0
+      },
+      "gauche_1.17": {
+        "min_m": 1.13783,
+        "indice": 24038,
+        "impacts": 351,
+        "sous_garde": 0
+      },
+      "gauche_1.63": {
+        "min_m": 1.13783,
+        "indice": 24038,
+        "impacts": 324,
+        "sous_garde": 0
+      },
+      "gauche_1.88": {
+        "min_m": 1.13783,
+        "indice": 24038,
+        "impacts": 299,
+        "sous_garde": 0
+      },
+      "droite_0.28": {
+        "min_m": 1.370662,
+        "indice": 29060,
+        "impacts": 1963,
+        "sous_garde": 0
+      },
+      "droite_0.53": {
+        "min_m": 1.370662,
+        "indice": 29060,
+        "impacts": 1956,
+        "sous_garde": 0
+      },
+      "droite_1.17": {
+        "min_m": 1.33407,
+        "indice": 29057,
+        "impacts": 1681,
+        "sous_garde": 0
+      },
+      "droite_1.63": {
+        "min_m": 1.328592,
+        "indice": 29064,
+        "impacts": 1601,
+        "sous_garde": 0
+      },
+      "droite_1.88": {
+        "min_m": 1.329559,
+        "indice": 29073,
+        "impacts": 1571,
+        "sous_garde": 0
+      }
+    },
+    "stations_bloquees": 0,
+    "gabarits_coupes": 0,
+    "liaisons_coupees": 0,
+    "exemples_gabarits": [],
+    "exemples_liaisons": [],
+    "objets_gabarit": [],
+    "segments_coupes": 0,
+    "alertes": 0,
+    "indices_stations": [],
+    "indices_segments": []
+  },
+  "pavage": {
+    "lateraux": {
+      "gauche_0.28": {
+        "min_m": 0.650884,
+        "indice": 29344,
+        "impacts": 308,
+        "sous_garde": 0
+      },
+      "gauche_0.53": {
+        "min_m": 1.278694,
+        "indice": 24275,
+        "impacts": 160,
+        "sous_garde": 0
+      },
+      "gauche_1.17": {
+        "min_m": 1.464564,
+        "indice": 24220,
+        "impacts": 109,
+        "sous_garde": 0
+      },
+      "gauche_1.63": {
+        "min_m": 1.536721,
+        "indice": 24178,
+        "impacts": 57,
+        "sous_garde": 0
+      },
+      "gauche_1.88": {
+        "min_m": 1.577741,
+        "indice": 24171,
+        "impacts": 50,
+        "sous_garde": 0
+      },
+      "droite_0.28": {
+        "min_m": 0.616134,
+        "indice": 27972,
+        "impacts": 1013,
+        "sous_garde": 0
+      },
+      "droite_0.53": {
+        "min_m": 1.439402,
+        "indice": 27667,
+        "impacts": 915,
+        "sous_garde": 0
+      },
+      "droite_1.17": {
+        "min_m": 1.439402,
+        "indice": 27667,
+        "impacts": 824,
+        "sous_garde": 0
+      },
+      "droite_1.63": {
+        "min_m": 1.439402,
+        "indice": 27667,
+        "impacts": 755,
+        "sous_garde": 0
+      },
+      "droite_1.88": {
+        "min_m": 1.439402,
+        "indice": 27667,
+        "impacts": 697,
+        "sous_garde": 0
+      }
+    },
+    "stations_bloquees": 0,
+    "gabarits_coupes": 0,
+    "liaisons_coupees": 0,
+    "exemples_gabarits": [],
+    "exemples_liaisons": [],
+    "objets_gabarit": [],
+    "segments_coupes": 0,
+    "alertes": 0,
+    "indices_stations": [],
+    "indices_segments": []
+  },
+  "ajouts": {
+    "lateraux": {
+      "gauche_0.28": {
+        "min_m": 0.800831,
+        "indice": 26186,
+        "impacts": 4619,
+        "sous_garde": 0
+      },
+      "gauche_0.53": {
+        "min_m": 0.804845,
+        "indice": 26180,
+        "impacts": 4620,
+        "sous_garde": 0
+      },
+      "gauche_1.17": {
+        "min_m": 0.790478,
+        "indice": 26176,
+        "impacts": 2679,
+        "sous_garde": 0
+      },
+      "gauche_1.63": {
+        "min_m": 0.80244,
+        "indice": 26178,
+        "impacts": 1779,
+        "sous_garde": 0
+      },
+      "gauche_1.88": {
+        "min_m": 0.791771,
+        "indice": 26180,
+        "impacts": 1655,
+        "sous_garde": 0
+      },
+      "droite_0.28": {
+        "min_m": 1.362599,
+        "indice": 29620,
+        "impacts": 178,
+        "sous_garde": 0
+      },
+      "droite_0.53": {
+        "min_m": 1.360245,
+        "indice": 29609,
+        "impacts": 179,
+        "sous_garde": 0
+      },
+      "droite_1.17": {
+        "min_m": 1.363547,
+        "indice": 29624,
+        "impacts": 165,
+        "sous_garde": 0
+      },
+      "droite_1.63": {
+        "min_m": 1.365734,
+        "indice": 29609,
+        "impacts": 163,
+        "sous_garde": 0
+      },
+      "droite_1.88": {
+        "min_m": 1.372918,
+        "indice": 29623,
+        "impacts": 138,
+        "sous_garde": 0
+      }
+    },
+    "stations_bloquees": 0,
+    "gabarits_coupes": 0,
+    "liaisons_coupees": 0,
+    "exemples_gabarits": [],
+    "exemples_liaisons": [],
+    "objets_gabarit": [],
+    "segments_coupes": 0,
+    "alertes": 0,
+    "indices_stations": [],
+    "indices_segments": []
+  },
+  "appuis": {
+    "-0.15": {
+      "absents": 0,
+      "absents_pavage": 0,
+      "indices_absents": [],
+      "ecarts_abs_m_q50_q95_max": [
+        0.011036,
+        0.028002,
+        0.215999
+      ],
+      "ecarts_pavage_m_q50_q95_max": [
+        0.011052,
+        0.028002,
+        0.215999
+      ],
+      "releves_plus_1mm": 24,
+      "relevement_max_m": 0.02
+    },
+    "+0.00": {
+      "absents": 0,
+      "absents_pavage": 0,
+      "indices_absents": [],
+      "ecarts_abs_m_q50_q95_max": [
+        0.011036,
+        0.021417,
+        0.193551
+      ],
+      "ecarts_pavage_m_q50_q95_max": [
+        0.011052,
+        0.021417,
+        0.193551
+      ],
+      "releves_plus_1mm": 23,
+      "relevement_max_m": 0.018527
+    },
+    "+0.15": {
+      "absents": 0,
+      "absents_pavage": 0,
+      "indices_absents": [],
+      "ecarts_abs_m_q50_q95_max": [
+        0.010955,
+        0.025497,
+        0.237149
+      ],
+      "ecarts_pavage_m_q50_q95_max": [
+        0.010991,
+        0.025497,
+        0.237149
+      ],
+      "releves_plus_1mm": 22,
+      "relevement_max_m": 0.017055
+    }
+  },
+  "grille_limites_xyz_m": [
+    [
+      43.06,
+      5.672,
+      14.948
+    ],
+    [
+      114.168,
+      71.0,
+      58.7
+    ]
+  ],
+  "grille_ajouts": {
+    "pas_m": 0.08,
+    "positions": 121849,
+    "obstacles": 0,
+    "premieres_faces_par_objet": {},
+    "exemples_xyz": []
+  },
+  "conforme": true
+}

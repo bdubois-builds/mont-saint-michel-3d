@@ -1,0 +1,602 @@
+{
+  "01-Soutien": {
+    "avant": {
+      "sha256": "1c45f62124ff3c615169e92c99f13dc7df3589649152837a9ef05c1b0f86e48f",
+      "magenta": 0,
+      "luminance_moyenne": 118.25,
+      "ecart_type": 37.36,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "336caa8ced85c032b096931c0ab127984f40723ffd4bb383e4fddb3a3ddda1d6",
+      "magenta": 0,
+      "luminance_moyenne": 119.91,
+      "ecart_type": 37.15,
+      "pixels_tres_clairs": 0
+    }
+  },
+  "02-Contreplongee": {
+    "avant": {
+      "sha256": "829828c265943a3557bd2655ba203d88dd942062acef1d31ea111c20741aa850",
+      "magenta": 0,
+      "luminance_moyenne": 116.91,
+      "ecart_type": 41.86,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "498e9b74ca99c3d2a88640bc059fc1b3fd49d6d9cb87b51839d756ecc7e9dd66",
+      "magenta": 0,
+      "luminance_moyenne": 118.07,
+      "ecart_type": 41.88,
+      "pixels_tres_clairs": 0
+    }
+  },
+  "03-Passage": {
+    "avant": {
+      "sha256": "d1c9ef8925bd61bca3d89c78d898a5437a5b54099428288594171516f3316387",
+      "magenta": 0,
+      "luminance_moyenne": 114.25,
+      "ecart_type": 39.78,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "04882e8ab620ded5c8e3f82feaa1485427be1db2c4d2e4eb3d9fc72ea10a6ba0",
+      "magenta": 0,
+      "luminance_moyenne": 114.47,
+      "ecart_type": 40.57,
+      "pixels_tres_clairs": 0
+    }
+  },
+  "04-Terrasse": {
+    "avant": {
+      "sha256": "b65947592952f7423c8cfd6a7ffd5c26943c2dd73e63116dd472968623c1b5c5",
+      "magenta": 0,
+      "luminance_moyenne": 117.32,
+      "ecart_type": 40.59,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "adfb599b62eaccb411af93cf7f69ce42179427a04368900d4bef34cded6ec5eb",
+      "magenta": 0,
+      "luminance_moyenne": 118.55,
+      "ecart_type": 39.94,
+      "pixels_tres_clairs": 0
+    }
+  },
+  "05-Etage": {
+    "avant": {
+      "sha256": "d689916ea35f1333bbe0b4f4c30bb663055339a88e29280c4ca8b8a896861236",
+      "magenta": 0,
+      "luminance_moyenne": 117.82,
+      "ecart_type": 38.46,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "0ff251219602d45014ed7afadbd5840dab566d867761f2fb57f0de191b625059",
+      "magenta": 0,
+      "luminance_moyenne": 119.97,
+      "ecart_type": 37.67,
+      "pixels_tres_clairs": 0
+    }
+  },
+  "06-Socle": {
+    "avant": {
+      "sha256": "a518a832ec3d52c304ea87be93f6821c3f93c89da84f7a020ec1662fedc99ed6",
+      "magenta": 0,
+      "luminance_moyenne": 115.45,
+      "ecart_type": 43.08,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "3d726a9380d9b1f5cc6d53b92abea4a94424c9b5793ccabe4228e89e856f2350",
+      "magenta": 0,
+      "luminance_moyenne": 116.91,
+      "ecart_type": 42.35,
+      "pixels_tres_clairs": 0
+    }
+  },
+  "07-Logis": {
+    "avant": {
+      "sha256": "681d5d239574df28f003a4a26383819a453668c737ff07ef30ca57f6940aa1f8",
+      "magenta": 0,
+      "luminance_moyenne": 85.73,
+      "ecart_type": 28.07,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "d571d1d34f806cbf76013880df31e1a232890f4042347592d6752e28f7fcdb28",
+      "magenta": 0,
+      "luminance_moyenne": 86.32,
+      "ecart_type": 27.57,
+      "pixels_tres_clairs": 0
+    }
+  },
+  "08-Retour": {
+    "avant": {
+      "sha256": "f9f42453c9988f15caad16fe00c9befb6c38be5f0e119ecef60074aadcf9165c",
+      "magenta": 0,
+      "luminance_moyenne": 87.54,
+      "ecart_type": 35.2,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "01231db1edae06839bbc3ea9f031b10efb366c1bbbd6945e453723ece9ca32d6",
+      "magenta": 0,
+      "luminance_moyenne": 88.36,
+      "ecart_type": 34.65,
+      "pixels_tres_clairs": 0
+    }
+  },
+  "09-Alignement": {
+    "avant": {
+      "sha256": "996f464de31e4798f14a531252c6a33738a136a56f9978d5eac64f39faef2a0d",
+      "magenta": 0,
+      "luminance_moyenne": 94.64,
+      "ecart_type": 31.07,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "9f657307b761b3a89d92b4330d8cc1dee8353c9d83d2c01d3bbb6dc36bd17ac9",
+      "magenta": 0,
+      "luminance_moyenne": 95.19,
+      "ecart_type": 30.85,
+      "pixels_tres_clairs": 0
+    }
+  },
+  "10-Portail": {
+    "avant": {
+      "sha256": "c0497b0f11bb27da9f545200d10a15d74b6d1a54ff021dfce8c06da5701ce724",
+      "magenta": 0,
+      "luminance_moyenne": 80.43,
+      "ecart_type": 35.22,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "55b29b9408ec69b95db2a265f4c556c54c9a72080cec0e9ce60b900f4627d16b",
+      "magenta": 0,
+      "luminance_moyenne": 80.81,
+      "ecart_type": 35.53,
+      "pixels_tres_clairs": 0
+    }
+  },
+  "11-Voussures": {
+    "avant": {
+      "sha256": "6b71f5a2a8c434ae9b089d1c3bc5930a92e5e6123376606a9aeaaf05ba160ff0",
+      "magenta": 0,
+      "luminance_moyenne": 81.7,
+      "ecart_type": 36.25,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "c46b1bc958cab57d4057966a58ded6db830998331b034ef40b49656fdefe5ece",
+      "magenta": 0,
+      "luminance_moyenne": 83.45,
+      "ecart_type": 36.8,
+      "pixels_tres_clairs": 0
+    }
+  },
+  "12-Degré": {
+    "avant": {
+      "sha256": "1443744185613998b779ea184ebc9f3145b923379d013d909490aa76142c0af4",
+      "magenta": 0,
+      "luminance_moyenne": 94.78,
+      "ecart_type": 52.83,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "c36a0c7f8037fe69902bffa79b295eadef9925fcb70d398a27e32d63eeb78c4d",
+      "magenta": 0,
+      "luminance_moyenne": 94.93,
+      "ecart_type": 52.83,
+      "pixels_tres_clairs": 0
+    }
+  },
+  "13-Triplet": {
+    "avant": {
+      "sha256": "0701ea389b7b8f97b25a5659e3adca4203073bdff86160f0d8705d5e224be838",
+      "magenta": 0,
+      "luminance_moyenne": 91.35,
+      "ecart_type": 31.43,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "11de60623576872475c53be044304c83290b52f7bec99064d96b9731479c828d",
+      "magenta": 0,
+      "luminance_moyenne": 104.5,
+      "ecart_type": 34.71,
+      "pixels_tres_clairs": 0
+    },
+    "temoin-nord": {
+      "sha256": "0fa6c8b0246916726ee8a2e44c87ffea7eeca436c95da6339a3974ae0b04ea1a",
+      "magenta": 0,
+      "luminance_moyenne": 65.39,
+      "ecart_type": 19.72,
+      "pixels_tres_clairs": 0
+    },
+    "soleil": {
+      "sha256": "722a380902d3757b1608b7b7ddd0cc4a7235745d37b340442db966c362422f33",
+      "magenta": 0,
+      "luminance_moyenne": 76.09,
+      "ecart_type": 20.37,
+      "pixels_tres_clairs": 0
+    }
+  },
+  "14-Ouest": {
+    "avant": {
+      "sha256": "7d203478f868131d9900831f882f61ce203170e9bdf0bbce4aa93a0b026fa42e",
+      "magenta": 0,
+      "luminance_moyenne": 100.81,
+      "ecart_type": 30.97,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "ec3f5a97d97dc0eadba1609c7bc26bef908fef641e913934e3339361f2497dd9",
+      "magenta": 0,
+      "luminance_moyenne": 106.97,
+      "ecart_type": 31.85,
+      "pixels_tres_clairs": 0
+    }
+  },
+  "15-Jardin": {
+    "avant": {
+      "sha256": "7b972c7cdf9d4691947764ce7f42714ffb670e1a55c46ba50f00ec3ffa1af8ea",
+      "magenta": 0,
+      "luminance_moyenne": 90.43,
+      "ecart_type": 34.03,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "52d68c5f8a151bd5d00aa3107be99e2a8bddce0790a222a9cb91d6687c31e122",
+      "magenta": 0,
+      "luminance_moyenne": 99.4,
+      "ecart_type": 36.41,
+      "pixels_tres_clairs": 0
+    }
+  },
+  "16-Pignon": {
+    "avant": {
+      "sha256": "88bad4924367b9f1e304d09b51735cb9d95cfc12dbb913baca42b114d3db2b6a",
+      "magenta": 0,
+      "luminance_moyenne": 56.09,
+      "ecart_type": 30.75,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "28e9b0318bf632cd43378aae6eb917b81d9f6b8ab9355a027b5626aebcfb8b97",
+      "magenta": 0,
+      "luminance_moyenne": 52.7,
+      "ecart_type": 29.18,
+      "pixels_tres_clairs": 0
+    },
+    "temoin-nord": {
+      "sha256": "6c712b5c8d504bbfc92614238bba64a1807f7e904f29a4f50fbd67f27928fd02",
+      "magenta": 0,
+      "luminance_moyenne": 85.95,
+      "ecart_type": 44.13,
+      "pixels_tres_clairs": 0
+    },
+    "soleil": {
+      "sha256": "240e9f930ec6d90ab9016a28b4a07aab694d3443656bf6da4ade5dd5362a5386",
+      "magenta": 0,
+      "luminance_moyenne": 81.78,
+      "ecart_type": 41.21,
+      "pixels_tres_clairs": 0
+    }
+  },
+  "17-Ébrasement": {
+    "avant": {
+      "sha256": "d71c9c834acea27d0f6764a5dea9e37e5d7c452c1e3ad01e02cde458aa5d4117",
+      "magenta": 0,
+      "luminance_moyenne": 58.25,
+      "ecart_type": 36.37,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "07ec70371db8480a197ed11b3929aa9a8801b0b68ea7ae723e6ea5a6a3cc887a",
+      "magenta": 0,
+      "luminance_moyenne": 54.59,
+      "ecart_type": 34.66,
+      "pixels_tres_clairs": 0
+    }
+  },
+  "18-Recul": {
+    "avant": {
+      "sha256": "bb98e812003b4093774e94d952e7d1096a4122e4745cae8bb708746b8c5d3f06",
+      "magenta": 0,
+      "luminance_moyenne": 102.98,
+      "ecart_type": 74.79,
+      "pixels_tres_clairs": 1003
+    },
+    "apres": {
+      "sha256": "ace81e384247f6a1e15e2b8462c00042bf70576f5e5fba80e15035f2a2fff5d4",
+      "magenta": 0,
+      "luminance_moyenne": 102.28,
+      "ecart_type": 75.11,
+      "pixels_tres_clairs": 1004
+    }
+  },
+  "19-Beffroi": {
+    "avant": {
+      "sha256": "6fe7f45854bff96f997d6f405edd31bc9598f567fa30a8b89f73ba5eae60bf28",
+      "magenta": 0,
+      "luminance_moyenne": 68.12,
+      "ecart_type": 54.86,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "bca6923760f4b7add865d5b98d5690c4de1c1af706941ffbb12173c5358dbc37",
+      "magenta": 0,
+      "luminance_moyenne": 71.81,
+      "ecart_type": 53.77,
+      "pixels_tres_clairs": 0
+    },
+    "temoin-nord": {
+      "sha256": "8c04f103134eaef34655f42d3935c09a6198c8c28aa0ec4b34c86b8389d6bd70",
+      "magenta": 0,
+      "luminance_moyenne": 96.53,
+      "ecart_type": 55.64,
+      "pixels_tres_clairs": 0
+    },
+    "soleil": {
+      "sha256": "d1a651e2f6c8dcec73a784ad2ef469cc7ef8f52314a34c4c83ca329f9fb138fb",
+      "magenta": 0,
+      "luminance_moyenne": 101.62,
+      "ecart_type": 54.96,
+      "pixels_tres_clairs": 0
+    }
+  },
+  "20-Clocher": {
+    "avant": {
+      "sha256": "d299dccc2f7d88435d1d1c91ae618329a5ce4e1de9e808259eab7246b72b201d",
+      "magenta": 0,
+      "luminance_moyenne": 98.46,
+      "ecart_type": 66.39,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "8d26baa00f152b635e2c6f2bf9b629d9e6eb0dc69f4780aa33d67f548a6c4298",
+      "magenta": 0,
+      "luminance_moyenne": 101.49,
+      "ecart_type": 64.56,
+      "pixels_tres_clairs": 0
+    }
+  },
+  "21-Arcature": {
+    "avant": {
+      "sha256": "388d6348e053142aade3442aa6465c7510411de4be98a6e6bb8d4ffdbf264455",
+      "magenta": 0,
+      "luminance_moyenne": 45.6,
+      "ecart_type": 37.59,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "95c6e4b0f98528054e7ba92672f5614217b66eb1b83ed380e18b0830e0be0431",
+      "magenta": 0,
+      "luminance_moyenne": 49.91,
+      "ecart_type": 37.87,
+      "pixels_tres_clairs": 0
+    },
+    "temoin-nord": {
+      "sha256": "c857498756377e4cc80d7846e253443f51f691f006478535c8ab1256c912bf21",
+      "magenta": 0,
+      "luminance_moyenne": 66.83,
+      "ecart_type": 52.94,
+      "pixels_tres_clairs": 0
+    },
+    "soleil": {
+      "sha256": "0a97e40f86326790a0aad1e0d8f93a9ae6347d32670d528211002cbfb568de9d",
+      "magenta": 0,
+      "luminance_moyenne": 72.33,
+      "ecart_type": 54.19,
+      "pixels_tres_clairs": 0
+    }
+  },
+  "22-Degré-haut": {
+    "avant": {
+      "sha256": "4a366704a392aba72159b7277fbb16368c196c8cc1ff5a1d44271b8e91dd7f8c",
+      "magenta": 0,
+      "luminance_moyenne": 117.02,
+      "ecart_type": 38.51,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "0d4ffbd48bdb816fbc762ce590806d284998afda84ef97725a0a3e251c3dbc28",
+      "magenta": 0,
+      "luminance_moyenne": 117.88,
+      "ecart_type": 38.34,
+      "pixels_tres_clairs": 0
+    }
+  },
+  "23-Sud": {
+    "avant": {
+      "sha256": "fd930982b6ef6d556e14e1d55fc85adca2e140356e9aa0d6afe310917d1fcff6",
+      "magenta": 0,
+      "luminance_moyenne": 132.28,
+      "ecart_type": 51.25,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "9e3ee4bb8fbb8923b99bb4669aabed838357c6d7f2c865a1d63b6514f52b1f82",
+      "magenta": 0,
+      "luminance_moyenne": 133.1,
+      "ecart_type": 50.81,
+      "pixels_tres_clairs": 0
+    }
+  },
+  "24-Calage": {
+    "avant": {
+      "sha256": "08a6c8d61f23d31710072edf29def816ab0b91e2ed7115062caa18620100eb20",
+      "magenta": 0,
+      "luminance_moyenne": 121.06,
+      "ecart_type": 45.91,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "5ee72f998b7c2a64d80ecc431b10ac5becbc300e2ff3d9792ebe6321860d6bbc",
+      "magenta": 0,
+      "luminance_moyenne": 121.94,
+      "ecart_type": 45.7,
+      "pixels_tres_clairs": 0
+    }
+  },
+  "25-Réfectoire": {
+    "avant": {
+      "sha256": "93f4641dab376ff7de1b25c467c70d0a5dd0610e5112f934bdfd580bb12d2f52",
+      "magenta": 0,
+      "luminance_moyenne": 70.21,
+      "ecart_type": 22.52,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "4c7d3d9eb4642dae8b237968305d8c378596e5e99ae240534fe20c1a1232e59e",
+      "magenta": 0,
+      "luminance_moyenne": 75.91,
+      "ecart_type": 21.75,
+      "pixels_tres_clairs": 0
+    }
+  },
+  "26-Lancettes": {
+    "avant": {
+      "sha256": "183eb35354cf10d237be384c4fca3e8904afbb762eeb8f3ac4b0f497e0c3437a",
+      "magenta": 0,
+      "luminance_moyenne": 72.82,
+      "ecart_type": 20.64,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "f7fb95f6ceaca1305b8ee245099f691c57649b6339ef83994f2aa22b4f97413d",
+      "magenta": 0,
+      "luminance_moyenne": 80.57,
+      "ecart_type": 23.04,
+      "pixels_tres_clairs": 0
+    }
+  },
+  "27-Rue-nord": {
+    "avant": {
+      "sha256": "030ac8d204f80107833b48d4ffd38f5de2c2d27b5163cd6532410e592480dba5",
+      "magenta": 0,
+      "luminance_moyenne": 64.7,
+      "ecart_type": 26.7,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "b416fde8635aa61c88fb1dae902931d2dbf3df6128296863dbb9da143b1603e0",
+      "magenta": 0,
+      "luminance_moyenne": 70.97,
+      "ecart_type": 27.09,
+      "pixels_tres_clairs": 0
+    }
+  },
+  "28-Ardoises": {
+    "avant": {
+      "sha256": "cfc271f16ddb0cf1b4040ecea97a9c22e86c8d635768f1edfea3dfcb58e17bb4",
+      "magenta": 0,
+      "luminance_moyenne": 73.26,
+      "ecart_type": 34.22,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "dd1c84c4143d7a56e727136c5296765905f289aa645eac8a267f5be270b10b12",
+      "magenta": 0,
+      "luminance_moyenne": 73.3,
+      "ecart_type": 33.56,
+      "pixels_tres_clairs": 0
+    }
+  },
+  "29-Chevet": {
+    "avant": {
+      "sha256": "e97aa4ea1d5c48b3f5a3dd839e53e483f141921640d7ed470baa0505178e6276",
+      "magenta": 0,
+      "luminance_moyenne": 83.49,
+      "ecart_type": 24.05,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "b95a78e9d261d250abb7f94f8638bb5559a8fdbb17f2c072910f471239c60ee0",
+      "magenta": 0,
+      "luminance_moyenne": 87.06,
+      "ecart_type": 23.01,
+      "pixels_tres_clairs": 0
+    }
+  },
+  "30-Culées": {
+    "avant": {
+      "sha256": "ba6573f8677f25e797625003f0a7f64ba91294de8e993a3d17ff8f1a4c367972",
+      "magenta": 0,
+      "luminance_moyenne": 99.2,
+      "ecart_type": 43.86,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "fd328b3e1b1b752378f3ac6a9c421f1ba8b48352dc157523325e7e888ffdf42e",
+      "magenta": 0,
+      "luminance_moyenne": 102.7,
+      "ecart_type": 42.85,
+      "pixels_tres_clairs": 0
+    }
+  },
+  "31-Nord": {
+    "avant": {
+      "sha256": "547c5dae9532bcb6432e44d5fd90b4fd48e2771c6af54cb1ba6030ebbfdd9628",
+      "magenta": 0,
+      "luminance_moyenne": 114.12,
+      "ecart_type": 52.49,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "7a801d0cf68fabf853439803fc18746aaa8e261bd322591c961260ba5b56fc6d",
+      "magenta": 0,
+      "luminance_moyenne": 114.68,
+      "ecart_type": 52.26,
+      "pixels_tres_clairs": 0
+    }
+  },
+  "32-Retour-ouest": {
+    "avant": {
+      "sha256": "5339b4a103341d813fbabaf60e757f3e94b7bf77ba229948c1c53eb0134edbcb",
+      "magenta": 0,
+      "luminance_moyenne": 78.3,
+      "ecart_type": 33.9,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "abfbe7a192db3943eb594679d3e20cc6cab773b418ccd96ebb6a5f06518c1040",
+      "magenta": 0,
+      "luminance_moyenne": 85.04,
+      "ecart_type": 36.04,
+      "pixels_tres_clairs": 0
+    }
+  },
+  "33-Flèche": {
+    "avant": {
+      "sha256": "c66f28c66a683865ffa7ba0d860ccf22b7b14dd37e043b755766b5ffb20077bc",
+      "magenta": 0,
+      "luminance_moyenne": 150.3,
+      "ecart_type": 47.44,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "dde221467382dbbe1f2aefe715736f74b5d208d61450754f1a15d4adf80ba119",
+      "magenta": 0,
+      "luminance_moyenne": 150.71,
+      "ecart_type": 46.87,
+      "pixels_tres_clairs": 0
+    }
+  },
+  "34-Baie": {
+    "avant": {
+      "sha256": "658589221d2c7df2742b40904377a13a29cf080627038324517b897fe13a0fef",
+      "magenta": 0,
+      "luminance_moyenne": 114.66,
+      "ecart_type": 51.86,
+      "pixels_tres_clairs": 0
+    },
+    "apres": {
+      "sha256": "1186715038901fd8aea4afee477ee1d4e478b37c545d3ded5244096058233075",
+      "magenta": 0,
+      "luminance_moyenne": 116.32,
+      "ecart_type": 50.56,
+      "pixels_tres_clairs": 0
+    }
+  }
+}

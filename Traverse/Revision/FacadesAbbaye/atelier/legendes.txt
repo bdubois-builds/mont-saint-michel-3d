@@ -1,0 +1,12 @@
+Terrasse ouest|Deux étages d’arcades|Suivez la crête du mur entre les deux grands arcs du bas et les ouvertures en retrait à l’étage.
+Terrasse ouest|Les petits jours|Sous l’arc de droite, observez les deux petites ouvertures et les pierres qui les séparent.
+Terrasse ouest|Le retour du socle|La vue oblique montre l’épaisseur du mur à droite et sa rencontre avec le dessus des arcades.
+Merveille|Le retour ouest|Depuis l’angle de la façade, suivez la succession des contreforts jusqu’au réfectoire.
+Merveille|Le front nord de l’abbaye|Repérez le cloître et le toit du réfectoire au premier plan. Les baies reprises se trouvent sous le bord de l’image.
+Chevaliers|Les baies de la salle des Chevaliers|Sur les sept fenêtres rondes du premier modèle, deux gardent leur forme. Les cinq autres ont une base droite et quatre d’entre elles épousent les conduits des cheminées.
+Chevaliers|Du cercle au plein cintre|Observez le bas de la grande baie. Sous son appui, les deux fenêtres étroites partagent un montant de pierre.
+Chevaliers|Les petits arcs de la galerie|Cherchez les deux rangées d’arcatures de chaque côté du mur plein. Leurs fonds restent dans l’ombre.
+Chevaliers|Les appuis en contre-plongée|Suivez le dessous des appuis pour repérer le retrait des ouvertures entre les contreforts.
+Hôtes|Sous le réfectoire|Comparez les paires de lancettes de la salle des Hôtes. Repérez les cadres rouge sombre des fenêtres basses.
+Hôtes|Le massif en saillie|Sous la baie centrale, suivez la pente du glacis et son raccord avec les deux contreforts.
+Hôtes|Les lancettes jumelées|Agrandissez le rendu pour examiner les losanges des plombs et la jonction des deux petits arcs avec le meneau.

@@ -1,0 +1,23 @@
+{
+  "calage": {
+    "ameliores": 10,
+    "moins_proches": 2,
+    "moyenne_avant": 5.836373205327611,
+    "moyenne_apres": 4.027160836126448
+  },
+  "oblique": {
+    "ameliores": 10,
+    "moins_proches": 2,
+    "moyenne_avant": 3.1670652744619012,
+    "moyenne_apres": 1.092544856339572
+  },
+  "transept_sondes_par_face": 88663,
+  "verre": {
+    "vues": 6,
+    "pixels_par_eclairage": 247994,
+    "quasi_blancs": {
+      "maquette": 0,
+      "nord_est": 0
+    }
+  }
+}

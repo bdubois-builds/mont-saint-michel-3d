@@ -1,0 +1,236 @@
+{
+  "soleil": {
+    "original": {
+      "direction": [
+        -0.4298229217529297,
+        -0.5111289620399475,
+        0.7443113327026367
+      ],
+      "energie": 3.6500000953674316,
+      "taille_angulaire": 0.03999999910593033,
+      "couleur": [
+        1.0,
+        0.8309999704360962,
+        0.656000018119812
+      ]
+    },
+    "nord_est": {
+      "direction": [
+        0.4240241050720215,
+        0.7344312071800232,
+        0.5299192070960999
+      ],
+      "energie": 3.6500000953674316,
+      "taille_angulaire": 0.03999999910593033,
+      "couleur": [
+        1.0,
+        0.8309999704360962,
+        0.656000018119812
+      ]
+    }
+  },
+  "verre": {
+    "01-mer": {
+      "pixels": 2192,
+      "panneaux": 31,
+      "maquette": {
+        "sha256": "34a68e79c05d4877250300d2578708f5b02325c008ffc80ee8c9a8f31ed18fd2",
+        "moyenne": 31.12,
+        "p05_p50_p95_p99": [
+          20.45,
+          27.91,
+          50.3,
+          58.1
+        ],
+        "minimum": 4,
+        "maximum": 68,
+        "presque_blancs": 0
+      },
+      "nord_est": {
+        "sha256": "2a4277ce15b83bf1d2e40fcdb5bdcd2c08a0fea9f90f05308d45111da9c810bb",
+        "moyenne": 49.65,
+        "p05_p50_p95_p99": [
+          29.59,
+          44.09,
+          89.2,
+          108.82
+        ],
+        "minimum": 14,
+        "maximum": 132,
+        "presque_blancs": 0
+      }
+    },
+    "24-lancettes": {
+      "pixels": 36228,
+      "panneaux": 18,
+      "maquette": {
+        "sha256": "2e3591926384672c527ac495e7f7d771f6fa7e717052b53885d2ef9cad1be767",
+        "moyenne": 36.81,
+        "p05_p50_p95_p99": [
+          26.66,
+          31.53,
+          66.82,
+          70.1
+        ],
+        "minimum": 8,
+        "maximum": 99,
+        "presque_blancs": 0
+      },
+      "nord_est": {
+        "sha256": "bdd4c035ebd89ebc67e92f808be99d5b4af1f5639c5d93ce104e7a37178e2353",
+        "moyenne": 48.82,
+        "p05_p50_p95_p99": [
+          29.16,
+          48.03,
+          82.67,
+          95.76
+        ],
+        "minimum": 7,
+        "maximum": 132,
+        "presque_blancs": 0
+      }
+    },
+    "03-haut": {
+      "pixels": 82839,
+      "panneaux": 4,
+      "maquette": {
+        "sha256": "3c1768a43a1f0ccd3ccb13b6a3bcdbf4f199538d78e73396406a7e72594b1594",
+        "moyenne": 34.53,
+        "p05_p50_p95_p99": [
+          21.51,
+          34.8,
+          46.66,
+          50.8
+        ],
+        "minimum": 4,
+        "maximum": 80,
+        "presque_blancs": 0
+      },
+      "nord_est": {
+        "sha256": "0d2fce5affc8e7dbf553bfda17657ce1687530de3cdf6b8dfba89f745320c9d6",
+        "moyenne": 58.43,
+        "p05_p50_p95_p99": [
+          26.51,
+          56.71,
+          101.63,
+          121.1
+        ],
+        "minimum": 4,
+        "maximum": 150,
+        "presque_blancs": 0
+      }
+    },
+    "19-est": {
+      "pixels": 2570,
+      "panneaux": 2,
+      "maquette": {
+        "sha256": "8ecc7ff28753415e19a1b903abda721604b2ed86d1553e76ec205c36830dd944",
+        "moyenne": 28.44,
+        "p05_p50_p95_p99": [
+          22.81,
+          27.38,
+          40.72,
+          53.75
+        ],
+        "minimum": 10,
+        "maximum": 76,
+        "presque_blancs": 0
+      },
+      "nord_est": {
+        "sha256": "526d8ff426538738098394fbf0ecaee3b8cb51a43957a35cfb1ff59be4b5ebcc",
+        "moyenne": 32.0,
+        "p05_p50_p95_p99": [
+          24.45,
+          29.6,
+          54.62,
+          71.66
+        ],
+        "minimum": 10,
+        "maximum": 147,
+        "presque_blancs": 0
+      }
+    }
+  },
+  "chevet": {
+    "avant": {
+      "ecoincon": [
+        77.12,
+        77.81,
+        69.24
+      ],
+      "arc": [
+        82.87,
+        71.02,
+        58.04
+      ]
+    },
+    "mesures/etape": {
+      "ecoincon": [
+        213.03,
+        169.42,
+        126.09
+      ],
+      "arc": [
+        91.23,
+        78.65,
+        65.35
+      ]
+    },
+    "apres": {
+      "ecoincon": [
+        88.75,
+        67.89,
+        36.05
+      ],
+      "arc": [
+        97.69,
+        84.4,
+        70.38
+      ]
+    }
+  },
+  "contrechamps": {
+    "BaiesOuest": {
+      "moyenne_avant": 69.1,
+      "moyenne_apres": 68.78,
+      "ecart_absolu_moyen": 0.87,
+      "ecart_absolu_p95": 1.93
+    },
+    "CloitreNord": {
+      "moyenne_avant": 66.99,
+      "moyenne_apres": 67.11,
+      "ecart_absolu_moyen": 0.66,
+      "ecart_absolu_p95": 1.93
+    },
+    "Preau": {
+      "moyenne_avant": 76.27,
+      "moyenne_apres": 76.2,
+      "ecart_absolu_moyen": 0.27,
+      "ecart_absolu_p95": 1.0
+    },
+    "RondPoint": {
+      "moyenne_avant": 109.94,
+      "moyenne_apres": 109.59,
+      "ecart_absolu_moyen": 1.4,
+      "ecart_absolu_p95": 3.93
+    },
+    "Triforium": {
+      "moyenne_avant": 146.6,
+      "moyenne_apres": 146.05,
+      "ecart_absolu_moyen": 1.23,
+      "ecart_absolu_p95": 3.5
+    },
+    "P044": {
+      "moyenne_avant": 53.75,
+      "moyenne_apres": 56.33,
+      "ecart_absolu_moyen": 3.04,
+      "ecart_absolu_p95": 7.21
+    },
+    "P045": {
+      "moyenne_avant": 60.06,
+      "moyenne_apres": 66.06,
+      "ecart_absolu_moyen": 6.44,
+      "ecart_absolu_p95": 18.57
+    }
+  }
+}
