@@ -30,3 +30,11 @@
 - **Plans redessinés Commons** (`plans/wcp*`) : licence de la page Commons, indiquée par ligne.
 - Aucune image YouTube ni aucune image POP / MPP n'a été ajoutée.
 <!-- ENRICH-INT-END -->
+
+<!-- PUSH-FULL-BEGIN -->
+## Mise en ligne du 15 décembre 2026
+- Les 411 plans et planches que les inventaires marquaient `in_git = oui` sans qu'ils soient dans le dépôt ont été ajoutés (Corroyer 1877, Gout 1910, plans Commons, orthophotos IGN), avec les fichiers de géoréférencement `.jgw` et `.prj` des orthophotos IGN.
+- Les photos Commons et Panoramax déjà versionnées en vignettes de 800 px ont été remplacées par les copies locales en plus haute résolution. Les licences et les crédits restent ceux de `manifest.csv`.
+- Les images de la base Mémoire (POP / MPP) ne sont pas ajoutées : elles sont © Ministère de la Culture. Seul l'index des notices est dans `documents/pop-memoire/`.
+- Les images tirées de vidéos YouTube, les images Commons extraites de vidéos et les planches `contact_sheet.jpg` qui en contiennent restent hors du dépôt.
+<!-- PUSH-FULL-END -->
