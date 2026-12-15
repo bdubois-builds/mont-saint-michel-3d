@@ -2,17 +2,24 @@
 
 [![Le treuil du Saut-Gaultier dans la salle de la Roue](Roue/Rendus/Vue-01.jpg)](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/2871ebfd33aca0e43b5d98c92825ce6aa20ea2f4/Films/Archives/Interieurs/Roue-Film/Roue-15s.mp4)
 
-## Parcourir les trois salles
+## La maquette réunifiée
 
-Les trois décors autonomes s’ouvrent dans **Blender 4.5 LTS**. Les séquences de la Roue et des Chevaliers sont des films indépendants de 15 secondes, muets, à 24 images par seconde. Le Promenoir est présenté en images fixes.
+[**Master Blender · 797 Mo**](https://bdubois-builds.github.io/mont-saint-michel-3d/master-saint-martin.html) · [Récupération et contrôles](Master-Mont/README.md) · [Inventaire des salles](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/65b8c9fc01176f420e4bcd1aadc5344e29ebcbc6/Films/Archives/Interieurs/Saint-Martin/Inventaire-3D.xlsx)
+
+Dans la scène 00, les quatre salles sont implantées dans le Mont et partagent leurs matériaux et géométries avec les scènes isolées 10 à 13. Les raccords de circulation restent partiels.
+
+## Parcourir les quatre salles
+
+Les quatre décors autonomes s’ouvrent dans **Blender 4.5 LTS**. Les séquences de la Roue et des Chevaliers sont des films indépendants de 15 secondes, muets, à 24 images par seconde. Le Promenoir et Saint-Martin sont livrés avec des vues fixes et des caméras animées dans Blender.
 
 | Salle | Décor et atelier | Visite | Documents |
 |---|---|---|---|
+| Crypte Saint-Martin | [Scène Blender](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/65b8c9fc01176f420e4bcd1aadc5344e29ebcbc6/Films/Archives/Interieurs/Saint-Martin/Crypte-Saint-Martin.blend) · [Atelier ZIP](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/65b8c9fc01176f420e4bcd1aadc5344e29ebcbc6/Films/Archives/Interieurs/Saint-Martin-Atelier.zip) | [Douze rendus](Saint-Martin/Rendus) · 15 s dans Blender | [Carnet](Saint-Martin/Carnet-Saint-Martin.pdf) · [Plan et coupes](Saint-Martin/Plan-et-coupes.pdf) |
 | Salle de la Roue | [Scène Blender](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/2871ebfd33aca0e43b5d98c92825ce6aa20ea2f4/Films/Archives/Interieurs/Roue/Salle-de-la-Roue.blend) · [Dossier ZIP](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/2871ebfd33aca0e43b5d98c92825ce6aa20ea2f4/Films/Archives/Interieurs/Salle-de-la-Roue.zip) | [Film](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/2871ebfd33aca0e43b5d98c92825ce6aa20ea2f4/Films/Archives/Interieurs/Roue-Film/Roue-15s.mp4) · [Galerie hors ligne](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/2871ebfd33aca0e43b5d98c92825ce6aa20ea2f4/Films/Archives/Interieurs/Roue/Galerie.html) | [Carnet](Roue/Carnet-de-la-Roue.pdf) · [Notice](Roue/LIRE-MOI.md) |
 | Promenoir des moines | [Scène Blender](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/2871ebfd33aca0e43b5d98c92825ce6aa20ea2f4/Films/Archives/Interieurs/Promenoir/Promenoir-des-moines.blend) · [Dossier ZIP](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/2871ebfd33aca0e43b5d98c92825ce6aa20ea2f4/Films/Archives/Interieurs/Promenoir-des-moines.zip) | [Vues](Promenoir/Rendus) · [Cadrages](Promenoir/Cadrages) | [Carnet](Promenoir/Carnet-du-promenoir.pdf) · [Notice](Promenoir/LIRE-MOI.md) |
 | Salle des Chevaliers | [Scène Blender](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/2871ebfd33aca0e43b5d98c92825ce6aa20ea2f4/Films/Archives/Interieurs/Chevaliers/Salle-des-Chevaliers.blend) · [Dossier ZIP](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/2871ebfd33aca0e43b5d98c92825ce6aa20ea2f4/Films/Archives/Interieurs/Salle-des-Chevaliers-Atelier.zip) | [Film](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/2871ebfd33aca0e43b5d98c92825ce6aa20ea2f4/Films/Archives/Interieurs/Chevaliers-Film/Chevaliers-15s.mp4) · [Verrière avant et après](Chevaliers-Film/Verriere-avant-apres.jpg) | [Carnet](Chevaliers/Salle-des-Chevaliers.pdf) · [Notice](Chevaliers/LIRE-MOI.md) |
 
-[L’inventaire actualisé des salles](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/2871ebfd33aca0e43b5d98c92825ce6aa20ea2f4/Films/Archives/Interieurs/Roue/Inventaire-3D.xlsx) inclut les trois modules. Le [plan](Mont-Saint-Michel-Plan-3D.pdf), la [vue d’ensemble](Mont-Saint-Michel-Vue-ensemble.png) et le [premier inventaire](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/2871ebfd33aca0e43b5d98c92825ce6aa20ea2f4/Films/Archives/Interieurs/Mont-Saint-Michel-Inventaire-3D.xlsx) documentent l’état antérieur.
+[L’inventaire antérieur de la Roue](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/2871ebfd33aca0e43b5d98c92825ce6aa20ea2f4/Films/Archives/Interieurs/Roue/Inventaire-3D.xlsx) documente les trois premiers modules. Le [plan](Mont-Saint-Michel-Plan-3D.pdf), la [vue d’ensemble](Mont-Saint-Michel-Vue-ensemble.png) et le [premier inventaire](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/2871ebfd33aca0e43b5d98c92825ce6aa20ea2f4/Films/Archives/Interieurs/Mont-Saint-Michel-Inventaire-3D.xlsx) documentent l’état antérieur.
 
 ## Reprendre le montage
 
@@ -36,14 +43,15 @@ python3 telecharger.py v20
 python3 telecharger.py tout
 ```
 
-L’outil utilise les blocs locaux s’ils sont présents ou les télécharge depuis GitHub. Il contrôle le SHA-256 de l’index, de chaque bloc et du MP4 reconstitué. Il conserve tout fichier déjà présent. Dans une copie complète du dépôt, exécuter les deux commandes suivantes depuis `Films/Archives/Interieurs` pour reconstituer les MP4 à leur place puis contrôler les 274 originaux.
+L’outil utilise les blocs locaux s’ils sont présents ou les télécharge depuis GitHub. Il contrôle le SHA-256 de l’index, de chaque bloc et du MP4 reconstitué. Il conserve tout fichier déjà présent. Dans une copie complète du dépôt, exécuter les commandes suivantes depuis `Films/Archives/Interieurs` pour reconstituer les MP4 à leur place et le master dans son dossier, puis vérifier les empreintes.
 
 ```sh
 python3 telecharger.py tout --classer
+python3 Master-Mont/telecharger.py --dossier Master-Mont
 sha256sum -c SHA256SUMS.txt
 ```
 
-## Situer les salles dans le Mont
+## Retrouver les implantations antérieures dans la V19
 
 Les fichiers `Chevaliers/Mont-et-Chevaliers.blend`, `Promenoir/Implantation.blend` et `Roue/Implantation.blend` utilisent la [maquette de tournage V19](../V19/README.md). Depuis le dossier `Films/Archives/Interieurs`, préparer son emplacement avec les commandes suivantes.
 

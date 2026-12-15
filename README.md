@@ -4,6 +4,12 @@ Depuis la baie jusqu’à la crypte des Gros Piliers, cette reconstruction indé
 
 [Site de téléchargement](https://bdubois-builds.github.io/mont-saint-michel-3d/) · [Atelier de montage, plan par plan](https://bdubois-builds.github.io/mont-saint-michel-3d/atelier.html) · [Tous les fichiers de la version 1.0](https://github.com/bdubois-builds/mont-saint-michel-3d/releases/tag/v1.0.0) · [Guide pour Claude et prompt de réalisation](CLAUDE.md) · [Crédits et licences](Credits.md)
 
+## Master Blender · La crypte Saint-Martin
+
+[**Télécharger le master autonome · 797 Mo**](https://bdubois-builds.github.io/mont-saint-michel-3d/master-saint-martin.html) · [Crypte seule](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/65b8c9fc01176f420e4bcd1aadc5344e29ebcbc6/Films/Archives/Interieurs/Saint-Martin/Crypte-Saint-Martin.blend) · [Atelier et douze rendus](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/65b8c9fc01176f420e4bcd1aadc5344e29ebcbc6/Films/Archives/Interieurs/Saint-Martin-Atelier.zip) · [Inventaire](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/65b8c9fc01176f420e4bcd1aadc5344e29ebcbc6/Films/Archives/Interieurs/Saint-Martin/Inventaire-3D.xlsx)
+
+Le [master Blender 4.5 LTS](Films/Archives/Interieurs/Master-Mont/README.md) réunit le Mont, les corrections V20 et V21, la salle des Chevaliers, le Promenoir, la Roue et la crypte Saint-Martin. La scène 00 rassemble les décors. Pour entrer dans la crypte, choisir **10 • Saint-Martin • Vues**. Les nouvelles salles ont chacune leurs caméras. Les liaisons à pied restent partielles.
+
 ## Les intérieurs de l’abbaye · V20 et V21
 
 [**Films, salles et fichiers Blender**](Films/Archives/Interieurs/README.md) · [La salle de la Roue, 15 s](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/2871ebfd33aca0e43b5d98c92825ce6aa20ea2f4/Films/Archives/Interieurs/Roue-Film/Roue-15s.mp4) · [La salle des Chevaliers, 15 s](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/2871ebfd33aca0e43b5d98c92825ce6aa20ea2f4/Films/Archives/Interieurs/Chevaliers-Film/Chevaliers-15s.mp4) · [Le réfectoire et la crypte, 25 s](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/2871ebfd33aca0e43b5d98c92825ce6aa20ea2f4/Films/Archives/Interieurs/Rayons/Mont-Saint-Michel-V21-Decouverte.mp4)
@@ -30,7 +36,8 @@ Les scripts de la tour et du transept sont disponibles pour les essais dans une 
 
 | Objectif | Téléchargement |
 |---|---|
-| Explorer et modifier l’architecture | [Maquette Blender](https://github.com/bdubois-builds/mont-saint-michel-3d/releases/download/v1.0.0/Maquette-Blender.zip). Extraire l’archive et ouvrir `Traverse/Traverse.blend` dans Blender 4.5 LTS. Le dossier `scripts` reste à côté de la scène pour la visite guidée. |
+| Explorer et modifier la maquette réunifiée | [Master Blender avec Saint-Martin](https://bdubois-builds.github.io/mont-saint-michel-3d/master-saint-martin.html) |
+| Retrouver la première édition | [Maquette Blender](https://github.com/bdubois-builds/mont-saint-michel-3d/releases/download/v1.0.0/Maquette-Blender.zip). Extraire l’archive et ouvrir `Traverse/Traverse.blend` dans Blender 4.5 LTS. Le dossier `scripts` reste à côté de la scène pour la visite guidée. |
 | Reprendre l’expérience sous Unreal | [Projet Unreal](https://github.com/bdubois-builds/mont-saint-michel-3d/releases/download/v1.0.0/Projet-Unreal.zip), centré sur le parvis et l’abbatiale. Ouvrir `Projet-Unreal/TraverseUE/TraverseUE.uproject` avec un éditeur compatible. Les essais du projet ont utilisé Unreal Engine 5.8.4. |
 | Modifier les trajectoires ou filmer sous un autre angle | [Bibliothèque des 13 caméras éditables](https://github.com/bdubois-builds/mont-saint-michel-3d/releases/download/v1.0.0/Cameras-des-deux-films.blend), avec les focales et les marqueurs. Associer les caméras à la maquette architecturale. |
 | Raconter une autre histoire avec les images déjà rendues | 33 rushes de montage muets, en ProRes 422 10 bits. Les deux timelines modifiables [Sous le chœur](Films/Montage/Sous-le-choeur.otio) et [Vol sacré — ambiances](Films/Montage/Vol-sacre-ambiances.otio) sont au format OpenTimelineIO. Les feuilles FFconcat et les 33 manifestes accompagnent les plans. [Repères des 13 plans](CLAUDE.md) |

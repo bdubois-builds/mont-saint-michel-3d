@@ -1,0 +1,57 @@
+Read blend: "/workspace/Master-Mont/Mont-Saint-Michel-Master.blend"
+Master Mont-Saint-Michel-Master.blend • 797499560 octets • Blender 4.5.17 LTS
+Objets dans la scène principale 6396 • scènes 12 • matériaux 1018
+Éléments de la scène principale {'CAMERA': 550, 'MESH': 4213, 'LIGHT': 498, 'EMPTY': 1112, 'FONT': 22, 'CURVES': 1}
+Bibliothèques externes 0
+Images intégrées 337 • fichiers image manquants 0
+Chemins enregistrés, provenance et données empaquetées comprises 11
+Info: No missing files
+00 • Le Mont • master • 6396 objets • caméra Traversée • plan-séquence • 1 à 1721
+01 • Vol • 2088 poses • 6397 objets • caméra V19 • Entre la pierre et la lumière • 1 à 2088
+02 • Hôtes • 15 s • 6400 objets • caméra 01 • Les deux vaisseaux • 1 à 360
+03 • Réfectoire et Gros Piliers • 25 s • 6401 objets • caméra 01 • Le berceau de chêne • 1 à 600
+10 • Saint-Martin • 15 s • 59 objets • caméra SM • Découverte du sanctuaire • 1 à 360
+10 • Saint-Martin • Vues • 56 objets • caméra SM 01 • Vers le sanctuaire • 1 à 250
+11 • Roue • 15 s • 76 objets • caméra 01 • Le long de la fosse • 1 à 360
+11 • Roue • Vues • 73 objets • caméra R. 01 • Le treuil du Saut-Gaultier • 1 à 250
+12 • Promenoir • 15 s • 117 objets • caméra 01 • La nef du nord • 1 à 360
+12 • Promenoir • Vues • 114 objets • caméra Pm. 01 • Entre les deux nefs • 1 à 250
+13 • Chevaliers • 15 s • 236 objets • caméra I • La traversée • 1 à 360
+13 • Chevaliers • Vues • 236 objets • caméra Ch. 01 • La cheminée et le grand jour • 1 à 360
+Salle des Chevaliers • 232 objets • 162 maillages de la salle dans le master
+Promenoir des moines • 114 objets • 61 maillages de la salle dans le master
+Salle de la Roue • 73 objets • 35 maillages de la salle dans le master
+Crypte Saint-Martin • 56 objets • 24 maillages de la salle dans le master
+Reprises de la façade, des Hôtes, de la grisaille et de la lisière vérifiées {'haies': 307, 'variations': 555, 'rejets': 415}
+Rails du poulain, arase du parvis et mur des Chevaliers présents.
+SM • Grisaille • jour -2.61 • jour réfléchi sur la chaux aux trois inclinaisons
+SM • Grisaille • jour 1.62 • jour réfléchi sur la chaux aux trois inclinaisons
+SM • Grisaille • jour 3.1 • jour réfléchi sur la chaux aux trois inclinaisons
+SM • Grisaille • jour 0.02 • jour réfléchi sur la chaux aux trois inclinaisons
+SM • Grisaille • abside • jour réfléchi sur la chaux aux trois inclinaisons
+Sous la voûte • x -0.5 m • intrados 7.855 m
+Sous la voûte • x 0.5 m • intrados 7.755 m
+Sous la voûte • x 1.5 m • intrados 7.858 m
+Sous la voûte • x 2.5 m • intrados 7.858 m
+Sous la voûte • x 3.5 m • intrados 6.365 m
+Sous la voûte • x 4.5 m • intrados 6.26 m
+Sous la voûte • x 5.5 m • intrados 6.117 m
+Axes contrôlés dans le master 3276 • dont retour du palier ouest 7 • obstacles inattendus ou points sans contact {}
+Toutes les sorties sont relatives au dossier de la maquette.
+Vérification terminée.
+Ouverture sous un nouveau nom • 12 scènes • 6396 objets
+Chemins enregistrés, provenance comprise 65
+Autres références .blend 0 []
+Images incorporées 337
+Info: No missing files
+Bibliothèques Blender liées 0
+Scène vérifiée 10 • Saint-Martin • Vues SM 01 • Vers le sanctuaire
+Scène vérifiée 11 • Roue • Vues R. 01 • Le treuil du Saut-Gaultier
+Scène vérifiée 12 • Promenoir • Vues Pm. 01 • Entre les deux nefs
+Scène vérifiée 13 • Chevaliers • Vues Ch. 01 • La cheminée et le grand jour
+Réouverture terminée.
+Volume local avec décor, éléments conservés 84
+Illustration du raccord SM 04 • Revers occidental
+Illustration du raccord SM 01 • Vers le sanctuaire
+Illustration du raccord SM 06 • Plombs et verre soufflé
+Illustration du raccord SM 10 • Le jour méridional
