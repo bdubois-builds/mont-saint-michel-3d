@@ -1,0 +1,37 @@
+{
+  "baies_ordre": "sud.json",
+  "grille_par_baie_hauteur_largeur": [
+    192,
+    48
+  ],
+  "points_au_dela_de_deux_metres": [
+    6391,
+    6202,
+    6218,
+    6594,
+    6626,
+    6561,
+    6632,
+    6683,
+    5902,
+    5494,
+    1284,
+    6577,
+    0,
+    203,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "baies_avec_soleil_direct": 13
+}
