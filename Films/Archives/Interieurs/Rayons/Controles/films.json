@@ -1,0 +1,57 @@
+{
+  "Mont-Saint-Michel-V21-Refectoire.mp4": {
+    "codec_name": "hevc",
+    "width": 2560,
+    "height": 1072,
+    "pix_fmt": "yuv420p10le",
+    "avg_frame_rate": "24/1",
+    "duration": "15.000000",
+    "nb_frames": "360",
+    "color_space": "bt709",
+    "sha256": "1c2ca364b93e98a0943519d448c634ab0d1719a6d2c45511e0acde9b4b944e12",
+    "octets": 50667219
+  },
+  "Mont-Saint-Michel-V21-Crypte.mp4": {
+    "codec_name": "hevc",
+    "width": 2560,
+    "height": 1072,
+    "pix_fmt": "yuv420p10le",
+    "avg_frame_rate": "24/1",
+    "duration": "10.000000",
+    "nb_frames": "240",
+    "color_space": "bt709",
+    "sha256": "0b18c41005756fd84cf568d5ccfec2989cac1ba9cbdb87c92e3e99a3a914f779",
+    "octets": 27502933
+  },
+  "Mont-Saint-Michel-V21-Decouverte.mp4": {
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 804,
+    "pix_fmt": "yuv420p",
+    "avg_frame_rate": "24/1",
+    "duration": "25.000000",
+    "nb_frames": "600",
+    "color_space": "bt709",
+    "sha256": "2726823bd61fe64932cbbfd3134504d59e897561a752a28d1ca050a6039e1029",
+    "octets": 21083351
+  },
+  "controle_montage": {
+    "images_verifiees": 3120,
+    "images_differentes": 0,
+    "insertion_crypte": 1944,
+    "insertion_refectoire": 2616,
+    "retour_cloitre": 2976
+  },
+  "Mont-Saint-Michel-V21-Contemplation.mp4": {
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 804,
+    "pix_fmt": "yuv420p",
+    "avg_frame_rate": "24/1",
+    "duration": "130.000000",
+    "nb_frames": "3120",
+    "color_space": "bt709",
+    "sha256": "590618c0dec595fa647ea51f80b09bf53ea4d10bf8f52d38f090397e18d52453",
+    "octets": 105287777
+  }
+}

@@ -1,0 +1,226 @@
+{
+  "version": 1,
+  "files": {
+    "v20": {
+      "name": "Mont-Saint-Michel-V20-Master.mp4",
+      "path": "Nuances/Mont-Saint-Michel-V20-Master.mp4",
+      "bytes": 234075978,
+      "blocks": [
+        {
+          "name": "Blocs/b2749f500825c9aa550de23807320b3715c6d89795db0d9a45b2d944396fc983.bin",
+          "sha256": "b2749f500825c9aa550de23807320b3715c6d89795db0d9a45b2d944396fc983",
+          "bytes": 8388608
+        },
+        {
+          "name": "Blocs/363151bfe5e17a8f9e0b00f163b73e3cdc93a535a89cf2eae28ebfe1ad3d8877.bin",
+          "sha256": "363151bfe5e17a8f9e0b00f163b73e3cdc93a535a89cf2eae28ebfe1ad3d8877",
+          "bytes": 8388608
+        },
+        {
+          "name": "Blocs/62ab45ffaa5aeedfdd3c007a7c4d4e1d765765810d64cd80229518b2fb3bd6b6.bin",
+          "sha256": "62ab45ffaa5aeedfdd3c007a7c4d4e1d765765810d64cd80229518b2fb3bd6b6",
+          "bytes": 8388608
+        },
+        {
+          "name": "Blocs/0e551d9267e34d86abe8de85e1d353b62d19a7efca7ffacf61a6e9858b3c08a6.bin",
+          "sha256": "0e551d9267e34d86abe8de85e1d353b62d19a7efca7ffacf61a6e9858b3c08a6",
+          "bytes": 8388608
+        },
+        {
+          "name": "Blocs/19517d3e122d5df938be5f973a1b69e9872b4fd5a0b0f25277e03a06267c3684.bin",
+          "sha256": "19517d3e122d5df938be5f973a1b69e9872b4fd5a0b0f25277e03a06267c3684",
+          "bytes": 8388608
+        },
+        {
+          "name": "Blocs/7f7508a934fc3337eb76475bd909553ed24e75fdc93f5f392b55d3fda30b6779.bin",
+          "sha256": "7f7508a934fc3337eb76475bd909553ed24e75fdc93f5f392b55d3fda30b6779",
+          "bytes": 8388608
+        },
+        {
+          "name": "Blocs/7cb20bacd1bcda877799d5464c434f0f020f438ce8c6407a0a381c7e45085cf1.bin",
+          "sha256": "7cb20bacd1bcda877799d5464c434f0f020f438ce8c6407a0a381c7e45085cf1",
+          "bytes": 8388608
+        },
+        {
+          "name": "Blocs/3401bab3e1bde7d53c49e6770822198a7a4c56c232241a4036fcab2c8b71277c.bin",
+          "sha256": "3401bab3e1bde7d53c49e6770822198a7a4c56c232241a4036fcab2c8b71277c",
+          "bytes": 8388608
+        },
+        {
+          "name": "Blocs/15584a567698a84977f17acfa6b92787a2ff8a1a144c8a9c74350d8c54e5616d.bin",
+          "sha256": "15584a567698a84977f17acfa6b92787a2ff8a1a144c8a9c74350d8c54e5616d",
+          "bytes": 8388608
+        },
+        {
+          "name": "Blocs/915d225f42c99b511ee9167697514902c5360eb751cec595558fc9247fe1eac4.bin",
+          "sha256": "915d225f42c99b511ee9167697514902c5360eb751cec595558fc9247fe1eac4",
+          "bytes": 8388608
+        },
+        {
+          "name": "Blocs/b33a3c38e8be39f5c4bf907fbaefa8ba067ad9ef833c0c8a9ae577482c5af805.bin",
+          "sha256": "b33a3c38e8be39f5c4bf907fbaefa8ba067ad9ef833c0c8a9ae577482c5af805",
+          "bytes": 8388608
+        },
+        {
+          "name": "Blocs/ef224099946bf93a4104484636bdc07e33ed9848f037287f7f4cde1ef0565265.bin",
+          "sha256": "ef224099946bf93a4104484636bdc07e33ed9848f037287f7f4cde1ef0565265",
+          "bytes": 8388608
+        },
+        {
+          "name": "Blocs/d4096e7c1d8357e48e41824bd7eb54ad20dfdb1daf0f4139cd068c815c93e2de.bin",
+          "sha256": "d4096e7c1d8357e48e41824bd7eb54ad20dfdb1daf0f4139cd068c815c93e2de",
+          "bytes": 8388608
+        },
+        {
+          "name": "Blocs/6e6a994ed2d0c28fbdf3637dfe337a9af675465679baca96175cacccdd0ae44c.bin",
+          "sha256": "6e6a994ed2d0c28fbdf3637dfe337a9af675465679baca96175cacccdd0ae44c",
+          "bytes": 8388608
+        },
+        {
+          "name": "Blocs/e6a2c2790de3a459c048e7e64380d6f6eae39419a403fb3abd0aafaa99b440e0.bin",
+          "sha256": "e6a2c2790de3a459c048e7e64380d6f6eae39419a403fb3abd0aafaa99b440e0",
+          "bytes": 8388608
+        },
+        {
+          "name": "Blocs/45b85e3bbe1381cc94db68650a28c5655087db9bb17042b2725eef1d116e5327.bin",
+          "sha256": "45b85e3bbe1381cc94db68650a28c5655087db9bb17042b2725eef1d116e5327",
+          "bytes": 8388608
+        },
+        {
+          "name": "Blocs/0de0aba062e51647418d8160e8735a73149f3271bc4506e60659fe87c024092e.bin",
+          "sha256": "0de0aba062e51647418d8160e8735a73149f3271bc4506e60659fe87c024092e",
+          "bytes": 8388608
+        },
+        {
+          "name": "Blocs/626c7a6d0a89fbd6ae92f60da410bd2f3dd8d2d6ea5394415613f691c2309f53.bin",
+          "sha256": "626c7a6d0a89fbd6ae92f60da410bd2f3dd8d2d6ea5394415613f691c2309f53",
+          "bytes": 8388608
+        },
+        {
+          "name": "Blocs/1d354ccf6cb73fe2e911503903daa777d5db5b3bc0998ff8011d520f955c9e81.bin",
+          "sha256": "1d354ccf6cb73fe2e911503903daa777d5db5b3bc0998ff8011d520f955c9e81",
+          "bytes": 8388608
+        },
+        {
+          "name": "Blocs/a59113f275b1586a60ecaa308725d7ead6df18c0d79f66c974147123aadc9cde.bin",
+          "sha256": "a59113f275b1586a60ecaa308725d7ead6df18c0d79f66c974147123aadc9cde",
+          "bytes": 8388608
+        },
+        {
+          "name": "Blocs/ca2bebc493bd3934f4c9284dc766dd46abb819126261e2081f1dcb55139bec65.bin",
+          "sha256": "ca2bebc493bd3934f4c9284dc766dd46abb819126261e2081f1dcb55139bec65",
+          "bytes": 8388608
+        },
+        {
+          "name": "Blocs/5e8d8959fabfe10f0ef36e9b5a0fecda0e260e3ff078f6ea9a593c2c23fbad02.bin",
+          "sha256": "5e8d8959fabfe10f0ef36e9b5a0fecda0e260e3ff078f6ea9a593c2c23fbad02",
+          "bytes": 8388608
+        },
+        {
+          "name": "Blocs/fcff8b4d5f4cd3cd2a768c91ed3badec16b8f6e2d2566f5d73afc2c7c61cfd35.bin",
+          "sha256": "fcff8b4d5f4cd3cd2a768c91ed3badec16b8f6e2d2566f5d73afc2c7c61cfd35",
+          "bytes": 8388608
+        },
+        {
+          "name": "Blocs/a13daeb6faa278fcfb1b359ee535eb629441e7523795f4361b752fa4a3ce03db.bin",
+          "sha256": "a13daeb6faa278fcfb1b359ee535eb629441e7523795f4361b752fa4a3ce03db",
+          "bytes": 8388608
+        },
+        {
+          "name": "Blocs/8e14a5035ba31d8f0aeacb9f1285010b348fc24b639f2dfecce4363f838218a4.bin",
+          "sha256": "8e14a5035ba31d8f0aeacb9f1285010b348fc24b639f2dfecce4363f838218a4",
+          "bytes": 8388608
+        },
+        {
+          "name": "Blocs/66e68a9aae74bb20ece9c2dc513722dc51e5613930437915af77628699fbfcdd.bin",
+          "sha256": "66e68a9aae74bb20ece9c2dc513722dc51e5613930437915af77628699fbfcdd",
+          "bytes": 8388608
+        },
+        {
+          "name": "Blocs/a59e5a7ffe206f468c0e7932ce9019a005cd25d7b236c2a4094e05a187bf3af1.bin",
+          "sha256": "a59e5a7ffe206f468c0e7932ce9019a005cd25d7b236c2a4094e05a187bf3af1",
+          "bytes": 8388608
+        },
+        {
+          "name": "Blocs/886db64099018d7cd002537e4341dc87b07eeb071ff6d8df972714411e21264c.bin",
+          "sha256": "886db64099018d7cd002537e4341dc87b07eeb071ff6d8df972714411e21264c",
+          "bytes": 7583562
+        }
+      ],
+      "sha256": "64bb25454c3132eb80ce16b562e8eeee211732558ca41044b49e5cecbf941867"
+    },
+    "v21": {
+      "name": "Mont-Saint-Michel-V21-Contemplation.mp4",
+      "path": "Rayons/Mont-Saint-Michel-V21-Contemplation.mp4",
+      "bytes": 105287777,
+      "blocks": [
+        {
+          "name": "Blocs/8589132db663c119639b48c9e842f568b87ecd07bcd8ce58f019376a5cd67d20.bin",
+          "sha256": "8589132db663c119639b48c9e842f568b87ecd07bcd8ce58f019376a5cd67d20",
+          "bytes": 8388608
+        },
+        {
+          "name": "Blocs/f070ae3d9908d27b4189f722cfffba56f7d86ddaade2a7e1c43302b126bc0973.bin",
+          "sha256": "f070ae3d9908d27b4189f722cfffba56f7d86ddaade2a7e1c43302b126bc0973",
+          "bytes": 8388608
+        },
+        {
+          "name": "Blocs/4c4688e585725d53fe0220d84c9b2c03ac479475a44c5feca732b52fb8e59577.bin",
+          "sha256": "4c4688e585725d53fe0220d84c9b2c03ac479475a44c5feca732b52fb8e59577",
+          "bytes": 8388608
+        },
+        {
+          "name": "Blocs/a85c5b0196fce141f42d90fb6edb548c420a80a03269afa639a667e0984ebfda.bin",
+          "sha256": "a85c5b0196fce141f42d90fb6edb548c420a80a03269afa639a667e0984ebfda",
+          "bytes": 8388608
+        },
+        {
+          "name": "Blocs/8115d5f72e79ab8928fa69d5cc879d6a1926b608cfebd467035b30461a034bcf.bin",
+          "sha256": "8115d5f72e79ab8928fa69d5cc879d6a1926b608cfebd467035b30461a034bcf",
+          "bytes": 8388608
+        },
+        {
+          "name": "Blocs/ee5fc228c52ca6581fe911ce126886f7fccbd8f01bb79c602984ff9641c6022c.bin",
+          "sha256": "ee5fc228c52ca6581fe911ce126886f7fccbd8f01bb79c602984ff9641c6022c",
+          "bytes": 8388608
+        },
+        {
+          "name": "Blocs/b494b82ff576b161e499a40d2bb29d6e6ae55446aca25acedb8841dab2c332e9.bin",
+          "sha256": "b494b82ff576b161e499a40d2bb29d6e6ae55446aca25acedb8841dab2c332e9",
+          "bytes": 8388608
+        },
+        {
+          "name": "Blocs/9f8477599b06adf0079571dc2e8753919cb861cd7194b202883fe8675d9d8cc4.bin",
+          "sha256": "9f8477599b06adf0079571dc2e8753919cb861cd7194b202883fe8675d9d8cc4",
+          "bytes": 8388608
+        },
+        {
+          "name": "Blocs/e93079debd8c6256c5e79efc8cd3f961a63e1e50fa9c548621e7fe20733bfadc.bin",
+          "sha256": "e93079debd8c6256c5e79efc8cd3f961a63e1e50fa9c548621e7fe20733bfadc",
+          "bytes": 8388608
+        },
+        {
+          "name": "Blocs/64ac248148f38a91eb493beab80299aef46bf95363ec8e722e8e13839753d3ac.bin",
+          "sha256": "64ac248148f38a91eb493beab80299aef46bf95363ec8e722e8e13839753d3ac",
+          "bytes": 8388608
+        },
+        {
+          "name": "Blocs/463c113b848be1aff5ce59a922c08cf68131fff606843d53aa537fd17b3e27e0.bin",
+          "sha256": "463c113b848be1aff5ce59a922c08cf68131fff606843d53aa537fd17b3e27e0",
+          "bytes": 8388608
+        },
+        {
+          "name": "Blocs/2b379c3316290bcd7de0ad0ab797275da65cf4bee48a41fff6d74185a4530a94.bin",
+          "sha256": "2b379c3316290bcd7de0ad0ab797275da65cf4bee48a41fff6d74185a4530a94",
+          "bytes": 8388608
+        },
+        {
+          "name": "Blocs/13d58602b52b1070b34c66e0d431cde0ef7f9310b30520fb581b78f1d0f54ce6.bin",
+          "sha256": "13d58602b52b1070b34c66e0d431cde0ef7f9310b30520fb581b78f1d0f54ce6",
+          "bytes": 4624481
+        }
+      ],
+      "sha256": "590618c0dec595fa647ea51f80b09bf53ea4d10bf8f52d38f090397e18d52453"
+    }
+  }
+}

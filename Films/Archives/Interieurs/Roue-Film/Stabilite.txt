@@ -1,0 +1,6 @@
+Suivi de la luminance du master aux coordonnées reprojetées du décor
+73597 paires de points sur 357 transitions internes. Échelle de 0 à 255.
+001–144 • maximum du décalage médian 0.19 • écart absolu médian du plan 0.40 • médiane la plus élevée 0.53 à l’image 97
+145–240 • maximum du décalage médian 0.30 • écart absolu médian du plan 0.80 • médiane la plus élevée 1.05 à l’image 178
+241–360 • maximum du décalage médian 0.14 • écart absolu médian du plan 0.41 • médiane la plus élevée 0.54 à l’image 310
+Les reflets, le changement de perspective, les arêtes et la compression contribuent aux écarts. Le contrôle porte sur une grille de points visibles.

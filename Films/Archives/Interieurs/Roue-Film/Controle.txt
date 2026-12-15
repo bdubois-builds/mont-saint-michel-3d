@@ -1,0 +1,11 @@
+Roue-Master-10bits.mp4  •  2560 × 1072 hevc yuv420p10le BT.709 • 360 images en 15 secondes à 24 i/s
+Horodatage continu. Aucune répétition consécutive. Coupes à 6 s et 10 s sur des images clés.
+    1 – 144  •  Luma moyenne 113.9/255  •  Saut maximal de luma moyenne 0.154  •  Pixels ≥ 250  0.0000 %  •  Pixels ≤ 4  0.1332 %
+  145 – 240  •  Luma moyenne 136.1/255  •  Saut maximal de luma moyenne 0.321  •  Pixels ≥ 250  0.0000 %  •  Pixels ≤ 4  0.1166 %
+  241 – 360  •  Luma moyenne 72.7/255  •  Saut maximal de luma moyenne 0.149  •  Pixels ≥ 250  0.0000 %  •  Pixels ≤ 4  0.0112 %
+Roue-15s.mp4  •  1920 × 804 h264 yuv420p BT.709 • 360 images en 15 secondes à 24 i/s
+Horodatage continu. Aucune répétition consécutive. Coupes à 6 s et 10 s sur des images clés.
+    1 – 144  •  Luma moyenne 114.1/255  •  Saut maximal de luma moyenne 0.355  •  Pixels ≥ 250  0.0000 %  •  Pixels ≤ 4  0.1295 %
+  145 – 240  •  Luma moyenne 136.2/255  •  Saut maximal de luma moyenne 0.308  •  Pixels ≥ 250  0.0000 %  •  Pixels ≤ 4  0.1109 %
+  241 – 360  •  Luma moyenne 72.8/255  •  Saut maximal de luma moyenne 0.371  •  Pixels ≥ 250  0.0000 %  •  Pixels ≤ 4  0.0105 %
+Écart moyen entre les versions à 480 × 201  0.598 / 255

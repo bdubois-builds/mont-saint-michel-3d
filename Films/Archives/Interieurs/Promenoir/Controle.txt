@@ -1,0 +1,25 @@
+Promenoir des moines • Blender 4.5.17 LTS • fichier autonome
+Scène initiale Le Promenoir des moines • caméra Pm. 01 • Entre les deux nefs
+Images fixes 2400 × 1500 • 256 échantillons maximum
+61 maillages • 251848 faces avant modificateurs • 22 matériaux
+5 supports libres, 12 croisées, 12 caméras fixes et 40 sources exclues des reflets et des rayons de transmission.
+Jour 1 • 20/20 sondes atteignent le verre, les autres touchent les fers ou la pierre.
+Jour 2 • 16/20 sondes atteignent le verre, les autres touchent les fers ou la pierre.
+Jour 3 • 16/20 sondes atteignent le verre, les autres touchent les fers ou la pierre.
+Jour 4 • 16/20 sondes atteignent le verre, les autres touchent les fers ou la pierre.
+Échantillonnage depuis 14 points • 40320 rayons de contrôle • 0 sorties sans intersection.
+Parcours • 360 images à 24 i/s • 2560 × 1072
+Pm. 01 • Entre les deux nefs • visée de l’axe central Sud • travée 4 • chaux sur maçonnerie
+Pm. 02 • Vers les deux portes • visée de l’axe central 03 • fût monolithe, astragale et base à griffes
+Images 001–144 • 01 • La nef du nord • 1.128 m de distance minimale aux surfaces • visée centrale ≥ 12.873 m • avance ≤ 0.46 m/s
+Images 145–240 • 02 • La corbeille • 1.365 m de distance minimale aux surfaces • visée centrale ≥ 1.779 m • avance ≤ 0.29 m/s
+Images 241–360 • 03 • Des ocres à la lumière • 0.930 m de distance minimale aux surfaces • visée centrale ≥ 7.795 m • avance ≤ 0.86 m/s
+Contrôles terminés. Les sondes mesurent le maillage et la trajectoire. Elles ne certifient pas les dimensions historiques.
+
+Nombre de sommets en retrait 58
+Implantation 6252 objets
+Raccord rouvert Implantation • Promenoir et Chevaliers • 6252 objets • caméra Pm. 09 • Depuis la galerie
+Référence //../Chevaliers/Mont-et-Chevaliers.blend
+Référence //Promenoir-des-moines.blend
+Référence //../Tournage/Traverse-Tournage.blend
+Contrôle des dépendances réussi.

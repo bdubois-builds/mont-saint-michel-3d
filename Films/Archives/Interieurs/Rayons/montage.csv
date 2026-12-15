@@ -1,0 +1,14 @@
+version,source,plan,debut_image_incluse,fin_image_exclue,debut_24p,fin_24p
+Découverte,Réfectoire,Le berceau de chêne,0,144,00:00:00:00,00:00:06:00
+Découverte,Réfectoire,La grisaille,144,240,00:00:06:00,00:00:10:00
+Découverte,Réfectoire,La chaire du lecteur,240,360,00:00:10:00,00:00:15:00
+Découverte,Crypte,Le déambulatoire,360,480,00:00:15:00,00:00:20:00
+Découverte,Crypte,Les Gros Piliers,480,600,00:00:20:00,00:00:25:00
+V21,V20,Du reflet à la nef,0,1944,00:00:00:00,00:01:21:00
+V21,Crypte,Le déambulatoire,1944,2064,00:01:21:00,00:01:26:00
+V21,Crypte,Les Gros Piliers,2064,2184,00:01:26:00,00:01:31:00
+V21,V20,Salle des Hôtes,2184,2616,00:01:31:00,00:01:49:00
+V21,Réfectoire,Le berceau de chêne,2616,2760,00:01:49:00,00:01:55:00
+V21,Réfectoire,La grisaille,2760,2856,00:01:55:00,00:01:59:00
+V21,Réfectoire,La chaire du lecteur,2856,2976,00:01:59:00,00:02:04:00
+V21,V20,Cloître et générique,2976,3120,00:02:04:00,00:02:10:00

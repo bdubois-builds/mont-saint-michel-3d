@@ -1,0 +1,57 @@
+# Les intérieurs du Mont-Saint-Michel
+
+[![Le treuil du Saut-Gaultier dans la salle de la Roue](Roue/Rendus/Vue-01.jpg)](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/2871ebfd33aca0e43b5d98c92825ce6aa20ea2f4/Films/Archives/Interieurs/Roue-Film/Roue-15s.mp4)
+
+## Parcourir les trois salles
+
+Les trois décors autonomes s’ouvrent dans **Blender 4.5 LTS**. Les séquences de la Roue et des Chevaliers sont des films indépendants de 15 secondes, muets, à 24 images par seconde. Le Promenoir est présenté en images fixes.
+
+| Salle | Décor et atelier | Visite | Documents |
+|---|---|---|---|
+| Salle de la Roue | [Scène Blender](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/2871ebfd33aca0e43b5d98c92825ce6aa20ea2f4/Films/Archives/Interieurs/Roue/Salle-de-la-Roue.blend) · [Dossier ZIP](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/2871ebfd33aca0e43b5d98c92825ce6aa20ea2f4/Films/Archives/Interieurs/Salle-de-la-Roue.zip) | [Film](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/2871ebfd33aca0e43b5d98c92825ce6aa20ea2f4/Films/Archives/Interieurs/Roue-Film/Roue-15s.mp4) · [Galerie hors ligne](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/2871ebfd33aca0e43b5d98c92825ce6aa20ea2f4/Films/Archives/Interieurs/Roue/Galerie.html) | [Carnet](Roue/Carnet-de-la-Roue.pdf) · [Notice](Roue/LIRE-MOI.md) |
+| Promenoir des moines | [Scène Blender](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/2871ebfd33aca0e43b5d98c92825ce6aa20ea2f4/Films/Archives/Interieurs/Promenoir/Promenoir-des-moines.blend) · [Dossier ZIP](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/2871ebfd33aca0e43b5d98c92825ce6aa20ea2f4/Films/Archives/Interieurs/Promenoir-des-moines.zip) | [Vues](Promenoir/Rendus) · [Cadrages](Promenoir/Cadrages) | [Carnet](Promenoir/Carnet-du-promenoir.pdf) · [Notice](Promenoir/LIRE-MOI.md) |
+| Salle des Chevaliers | [Scène Blender](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/2871ebfd33aca0e43b5d98c92825ce6aa20ea2f4/Films/Archives/Interieurs/Chevaliers/Salle-des-Chevaliers.blend) · [Dossier ZIP](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/2871ebfd33aca0e43b5d98c92825ce6aa20ea2f4/Films/Archives/Interieurs/Salle-des-Chevaliers-Atelier.zip) | [Film](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/2871ebfd33aca0e43b5d98c92825ce6aa20ea2f4/Films/Archives/Interieurs/Chevaliers-Film/Chevaliers-15s.mp4) · [Verrière avant et après](Chevaliers-Film/Verriere-avant-apres.jpg) | [Carnet](Chevaliers/Salle-des-Chevaliers.pdf) · [Notice](Chevaliers/LIRE-MOI.md) |
+
+[L’inventaire actualisé des salles](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/2871ebfd33aca0e43b5d98c92825ce6aa20ea2f4/Films/Archives/Interieurs/Roue/Inventaire-3D.xlsx) inclut les trois modules. Le [plan](Mont-Saint-Michel-Plan-3D.pdf), la [vue d’ensemble](Mont-Saint-Michel-Vue-ensemble.png) et le [premier inventaire](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/2871ebfd33aca0e43b5d98c92825ce6aa20ea2f4/Films/Archives/Interieurs/Mont-Saint-Michel-Inventaire-3D.xlsx) documentent l’état antérieur.
+
+## Reprendre le montage
+
+| Séquence | Master 10 bits | Scène animée | Tournage |
+|---|---|---|---|
+| La Roue | [HEVC](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/2871ebfd33aca0e43b5d98c92825ce6aa20ea2f4/Films/Archives/Interieurs/Roue-Film/Roue-Master-10bits.mp4) | [Trois plans](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/2871ebfd33aca0e43b5d98c92825ce6aa20ea2f4/Films/Archives/Interieurs/Roue-Film/Roue-15s.blend) | [Atelier](Roue-Film/LIRE-MOI.md) · [Carnet](Roue-Film/Carnet-du-film.pdf) |
+| Les Chevaliers | [HEVC](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/2871ebfd33aca0e43b5d98c92825ce6aa20ea2f4/Films/Archives/Interieurs/Chevaliers-Film/Chevaliers-Master-10bits.mp4) | [Trois plans](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/2871ebfd33aca0e43b5d98c92825ce6aa20ea2f4/Films/Archives/Interieurs/Chevaliers-Film/Chevaliers-15s.blend) | [Atelier](Chevaliers-Film/LIRE-MOI.md) · [Carnet](Chevaliers-Film/La-lumiere-des-verrieres.pdf) |
+
+| Version | Visionnage | Plans séparés | Atelier |
+|---|---|---|---|
+| V21 | [Découverte, 25 s](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/2871ebfd33aca0e43b5d98c92825ce6aa20ea2f4/Films/Archives/Interieurs/Rayons/Mont-Saint-Michel-V21-Decouverte.mp4) · [Contemplation, 2 min 10](#retrouver-les-deux-grands-fichiers) | [Réfectoire](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/2871ebfd33aca0e43b5d98c92825ce6aa20ea2f4/Films/Archives/Interieurs/Rayons/Mont-Saint-Michel-V21-Refectoire.mp4) · [Crypte des Gros Piliers](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/2871ebfd33aca0e43b5d98c92825ce6aa20ea2f4/Films/Archives/Interieurs/Rayons/Mont-Saint-Michel-V21-Crypte.mp4) | [Caméras et lumière](Rayons/README.md) · [ZIP](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/2871ebfd33aca0e43b5d98c92825ce6aa20ea2f4/Films/Archives/Interieurs/Rayons/Mont-Saint-Michel-V21-Atelier.zip) |
+| V20 | [Contemplation, 1 min 45](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/2871ebfd33aca0e43b5d98c92825ce6aa20ea2f4/Films/Archives/Interieurs/Nuances/Mont-Saint-Michel-V20-Contemplation.mp4) · [Master, 1 min 30](#retrouver-les-deux-grands-fichiers) | [Salle des Hôtes](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/2871ebfd33aca0e43b5d98c92825ce6aa20ea2f4/Films/Archives/Interieurs/Nuances/Mont-Saint-Michel-V20-Salle-des-Hotes.mp4) · [Comparaison du vol](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/2871ebfd33aca0e43b5d98c92825ce6aa20ea2f4/Films/Archives/Interieurs/Nuances/Mont-Saint-Michel-V20-Comparaison.mp4) | [Caméras et lumière](Nuances/README.md) · [ZIP](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/2871ebfd33aca0e43b5d98c92825ce6aa20ea2f4/Films/Archives/Interieurs/Nuances/Mont-Saint-Michel-V20-Atelier.zip) · [Loupe](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/2871ebfd33aca0e43b5d98c92825ce6aa20ea2f4/Films/Archives/Interieurs/Nuances/Mont-Saint-Michel-V20-Loupe.html) |
+
+## Retrouver les deux grands fichiers
+
+Le master V20 et le montage long V21 dépassent chacun 100 Mio. [Enregistrer telecharger.py](telecharger.py) avec le bouton de téléchargement de GitHub et lancer une des commandes suivantes dans le dossier de destination. Python 3.9 ou ultérieur suffit.
+
+```sh
+python3 telecharger.py v21
+python3 telecharger.py v20
+python3 telecharger.py tout
+```
+
+L’outil utilise les blocs locaux s’ils sont présents ou les télécharge depuis GitHub. Il contrôle le SHA-256 de l’index, de chaque bloc et du MP4 reconstitué. Il conserve tout fichier déjà présent. Dans une copie complète du dépôt, exécuter les deux commandes suivantes depuis `Films/Archives/Interieurs` pour reconstituer les MP4 à leur place puis contrôler les 274 originaux.
+
+```sh
+python3 telecharger.py tout --classer
+sha256sum -c SHA256SUMS.txt
+```
+
+## Situer les salles dans le Mont
+
+Les fichiers `Chevaliers/Mont-et-Chevaliers.blend`, `Promenoir/Implantation.blend` et `Roue/Implantation.blend` utilisent la [maquette de tournage V19](../V19/README.md). Depuis le dossier `Films/Archives/Interieurs`, préparer son emplacement avec les commandes suivantes.
+
+```sh
+mkdir -p Tournage
+(cd Tournage && python3 ../../V19/telecharger.py modele)
+```
+
+Conserver `Tournage/Traverse-Tournage.blend` à côté des trois dossiers de salles. Pour les caméras seules de V20 et V21, suivre les notices de Nuances et de Rayons. La régénération de certains carnets utilise les [références du dépôt](../../../Traverse/References/par-zone/INDEX.md) sous le chemin local `Mont-Saint-Michel/Traverse/References`.
+
+Les crédits, les licences, les références photographiques et les contrôles sont conservés dans les dossiers de chaque étape.

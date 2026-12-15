@@ -1,0 +1,41 @@
+Salle-des-Chevaliers.blend 227 objets, dont 227 dans la salle. Bibliothèques []
+25 clefs. Sous-face contrôlée à 6,96 m.
+Sept baies nord dégagées.
+Le meneau masque le vitrage aux trois visées rasantes.
+Dallage contrôlé en 512 points. Seuil et dix hauteurs de marche vérifiés.
+Ch. 01 • La cheminée et le grand jour Nord • Merveille • appareil et claveaux 10.9
+Ch. 02 • Le grand jour Ouest • Grand jour • huisseries et plombs 26.96
+Ch. 03 • Depuis la galerie Pile libre • rang 2 / axe 3 9.4
+Ch. 04 • La hotte orientale Chevaliers • Cheminée 1 • Hotte et conduit 6.65
+Ch. 05 • Les croisées Nef 2 • travée 4 • arcs et ogives 7.21
+Ch. 06 • Les marches Galerie sud • balustrade et main courante 13.09
+Ch. 07 • Les crochets Pile libre • rang 1 / axe 3 2.6
+Ch. 08 • Le mur oriental Est • Vers les Hôtes • appareil et claveaux 25.68
+Ch. 09 • La lancette Ouest • Grand jour • verrières 22.09
+Ch. 10 • Sur le bas-côté Ouest • Grand jour • appareil et claveaux 24.97
+Ch. 11 • Les petits culots Chevaliers • Cheminée 1 • Hotte et conduit 5.06
+Ch. 12 • La galerie oblique Est • Vers les Hôtes • appareil et claveaux 20.51
+Ch. 13 • Les nervures Nef 1 • travée 4 • voûtains 10.39
+Contrôle terminé.
+Mont-et-Chevaliers.blend 6138 objets, dont 227 dans la salle. Bibliothèques ['//../Tournage/Traverse-Tournage.blend']
+25 clefs. Sous-face contrôlée à 6,96 m.
+Sept baies nord dégagées.
+Le meneau masque le vitrage aux trois visées rasantes.
+Dallage contrôlé en 512 points. Seuil et dix hauteurs de marche vérifiés.
+Ch. 01 • La cheminée et le grand jour Nord • Merveille • appareil et claveaux 10.9
+Ch. 02 • Le grand jour Ouest • Grand jour • huisseries et plombs 26.96
+Ch. 03 • Depuis la galerie Pile libre • rang 2 / axe 3 9.4
+Ch. 04 • La hotte orientale Chevaliers • Cheminée 1 • Hotte et conduit 6.65
+Ch. 05 • Les croisées Nef 2 • travée 4 • arcs et ogives 7.21
+Ch. 06 • Les marches Galerie sud • balustrade et main courante 13.09
+Ch. 07 • Les crochets Pile libre • rang 1 / axe 3 2.6
+Ch. 08 • Le mur oriental Est • Vers les Hôtes • appareil et claveaux 25.68
+Ch. 09 • La lancette Ouest • Grand jour • verrières 22.09
+Ch. 10 • Sur le bas-côté Ouest • Grand jour • appareil et claveaux 24.97
+Ch. 11 • Les petits culots Chevaliers • Cheminée 1 • Hotte et conduit 5.06
+Ch. 12 • La galerie oblique Est • Vers les Hôtes • appareil et claveaux 20.51
+Ch. 13 • Les nervures Nef 1 • travée 4 • voûtains 10.39
+Contrôle terminé.
+
+Essai du mode d’incorporation au fichier de tournage en mémoire, sans sauvegarde du film
+Vérification en mémoire 6138 objets et aucune bibliothèque liée.

@@ -1,0 +1,104 @@
+{
+  "unite": "RVB en 8 bits sur réduction 320 × 134. Le delta est la moyenne des variations absolues entre deux images successives. Les empreintes MD5 des images décodées sont calculées en pleine résolution yuv420p10le.",
+  "images_master": 2160,
+  "images_identiques_v19": 1908,
+  "derniere_identique_ouverture": 371,
+  "premiere_identique_suite": 624,
+  "six_secondes_apres_reflet": {
+    "debut_inclus": 352,
+    "fin_exclue": 496,
+    "images": 144,
+    "moyenne_min": 153.652,
+    "moyenne_max": 164.426,
+    "delta_max": 6.3456,
+    "delta_max_v19": 6.458,
+    "plus_grand_ecart_moyenne_avec_v19": 0.667
+  },
+  "passage": {
+    "debut_inclus": 372,
+    "fin_exclue": 624,
+    "images": 252,
+    "moyenne_min": 146.957,
+    "moyenne_max": 162.08,
+    "delta_max": 6.3456,
+    "delta_max_v19": 6.458,
+    "plus_grand_ecart_moyenne_avec_v19": 0.667
+  },
+  "raccords": [
+    {
+      "image": 371,
+      "delta_V19": 1.5373,
+      "delta_V20": 1.5373
+    },
+    {
+      "image": 372,
+      "delta_V19": 1.6035,
+      "delta_V20": 1.6137
+    },
+    {
+      "image": 373,
+      "delta_V19": 1.5288,
+      "delta_V20": 1.5262
+    },
+    {
+      "image": 622,
+      "delta_V19": 3.6078,
+      "delta_V20": 3.5868
+    },
+    {
+      "image": 623,
+      "delta_V19": 3.7106,
+      "delta_V20": 3.6991
+    },
+    {
+      "image": 624,
+      "delta_V19": 3.8132,
+      "delta_V20": 3.8133
+    },
+    {
+      "image": 625,
+      "delta_V19": 4.2635,
+      "delta_V20": 4.2635
+    }
+  ],
+  "Mont-Saint-Michel-V20-Comparaison.mp4": {
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 956,
+    "pix_fmt": "yuv420p",
+    "color_space": "bt709",
+    "nb_frames": "216",
+    "duration": "9.000000",
+    "sha256": "4c0e28c7cd7ac8029ec2b36a3381025482e7fa35248f66b18daff63bcf3a3083"
+  },
+  "Mont-Saint-Michel-V20-Contemplation.mp4": {
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 804,
+    "pix_fmt": "yuv420p",
+    "color_space": "bt709",
+    "nb_frames": "2520",
+    "duration": "105.000000",
+    "sha256": "c4caa16d2c1f23f2ec58fd62dd6ccd936f2fa50d44bc37bed6613391c497fbd5"
+  },
+  "Mont-Saint-Michel-V20-Master.mp4": {
+    "codec_name": "hevc",
+    "width": 2560,
+    "height": 1072,
+    "pix_fmt": "yuv420p10le",
+    "color_space": "bt709",
+    "nb_frames": "2160",
+    "duration": "90.000000",
+    "sha256": "64bb25454c3132eb80ce16b562e8eeee211732558ca41044b49e5cecbf941867"
+  },
+  "Mont-Saint-Michel-V20-Salle-des-Hotes.mp4": {
+    "codec_name": "hevc",
+    "width": 2560,
+    "height": 1072,
+    "pix_fmt": "yuv420p10le",
+    "color_space": "bt709",
+    "nb_frames": "360",
+    "duration": "15.000000",
+    "sha256": "e52d3c0f8b7ab6097bb2b677bf4c3e40dc7cd11d9abe81a3541fa569da00fdcb"
+  }
+}

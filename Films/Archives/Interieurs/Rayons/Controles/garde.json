@@ -1,0 +1,32 @@
+{
+  "Le berceau de chêne": {
+    "nombre": 144,
+    "garde_min_m": 1.3703385591506958,
+    "rayon_proche_m": 0.06029780775978098,
+    "image_min": 0
+  },
+  "La grisaille": {
+    "nombre": 96,
+    "garde_min_m": 1.7644834518432617,
+    "rayon_proche_m": 0.046470487390892594,
+    "image_min": 144
+  },
+  "La chaire du lecteur": {
+    "nombre": 120,
+    "garde_min_m": 0.803960382938385,
+    "rayon_proche_m": 0.056162121436939334,
+    "image_min": 240
+  },
+  "Le déambulatoire": {
+    "nombre": 120,
+    "garde_min_m": 1.1281479597091675,
+    "rayon_proche_m": 0.05864689718725166,
+    "image_min": 360
+  },
+  "Les Gros Piliers": {
+    "nombre": 120,
+    "garde_min_m": 1.042327880859375,
+    "rayon_proche_m": 0.05953864810052886,
+    "image_min": 480
+  }
+}

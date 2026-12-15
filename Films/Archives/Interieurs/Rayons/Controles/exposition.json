@@ -1,0 +1,77 @@
+{
+  "Le berceau de chêne": {
+    "moyenne_RVB_sur_255_min_max": [
+      80.401,
+      84.306
+    ],
+    "fraction_RVB_250_255_min_max": [
+      0.0,
+      0.0
+    ],
+    "fraction_RVB_0_5_min_max": [
+      0.0,
+      0.0
+    ],
+    "delta_intraplan_max_sur_255": 6.2857
+  },
+  "La grisaille": {
+    "moyenne_RVB_sur_255_min_max": [
+      98.941,
+      106.9
+    ],
+    "fraction_RVB_250_255_min_max": [
+      0.0,
+      0.0
+    ],
+    "fraction_RVB_0_5_min_max": [
+      0.0,
+      0.0
+    ],
+    "delta_intraplan_max_sur_255": 7.8495
+  },
+  "La chaire du lecteur": {
+    "moyenne_RVB_sur_255_min_max": [
+      94.569,
+      99.939
+    ],
+    "fraction_RVB_250_255_min_max": [
+      0.0,
+      0.00226
+    ],
+    "fraction_RVB_0_5_min_max": [
+      0.0,
+      0.0
+    ],
+    "delta_intraplan_max_sur_255": 6.4504
+  },
+  "Le déambulatoire": {
+    "moyenne_RVB_sur_255_min_max": [
+      66.888,
+      95.949
+    ],
+    "fraction_RVB_250_255_min_max": [
+      0.0,
+      7.3e-05
+    ],
+    "fraction_RVB_0_5_min_max": [
+      0.0,
+      0.0
+    ],
+    "delta_intraplan_max_sur_255": 6.0675
+  },
+  "Les Gros Piliers": {
+    "moyenne_RVB_sur_255_min_max": [
+      94.56,
+      113.829
+    ],
+    "fraction_RVB_250_255_min_max": [
+      0.0,
+      0.0
+    ],
+    "fraction_RVB_0_5_min_max": [
+      0.0,
+      0.0
+    ],
+    "delta_intraplan_max_sur_255": 4.6518
+  }
+}
