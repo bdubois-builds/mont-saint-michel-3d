@@ -4,6 +4,10 @@ Depuis la baie jusqu’à la crypte des Gros Piliers, cette reconstruction indé
 
 [Site de téléchargement](https://bdubois-builds.github.io/mont-saint-michel-3d/) · [Atelier de montage, plan par plan](https://bdubois-builds.github.io/mont-saint-michel-3d/atelier.html) · [Tous les fichiers de la version 1.0](https://github.com/bdubois-builds/mont-saint-michel-3d/releases/tag/v1.0.0) · [Guide pour Claude et prompt de réalisation](CLAUDE.md) · [Crédits et licences](Credits.md)
 
+## Les intérieurs de l’abbaye · V20 et V21
+
+[**Films, salles et fichiers Blender**](Films/Archives/Interieurs/README.md) · [La salle de la Roue, 15 s](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/2871ebfd33aca0e43b5d98c92825ce6aa20ea2f4/Films/Archives/Interieurs/Roue-Film/Roue-15s.mp4) · [La salle des Chevaliers, 15 s](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/2871ebfd33aca0e43b5d98c92825ce6aa20ea2f4/Films/Archives/Interieurs/Chevaliers-Film/Chevaliers-15s.mp4) · [Le réfectoire et la crypte, 25 s](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/2871ebfd33aca0e43b5d98c92825ce6aa20ea2f4/Films/Archives/Interieurs/Rayons/Mont-Saint-Michel-V21-Decouverte.mp4)
+
 ## Vol V19 · Master image muet
 
 [**Voir la V19 et télécharger les originaux**](https://bdubois-builds.github.io/mont-saint-michel-3d/vol-v19.html) · [Maquette Blender, master et dossier de production](Films/Archives/V19/README.md)
