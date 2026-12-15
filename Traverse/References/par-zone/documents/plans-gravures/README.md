@@ -80,3 +80,8 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 
 119 images POP Mémoire sont listées dans « manifest_partie.csv » (source « pop-memoire » ; 58 en rôle primaire, 21 à confirmer). Les fichiers ne sont pas copiés ici : ils sont dans « ../../documents/pop-memoire/images/ » (nom = référence de la notice, par exemple « APMH00114933.jpg »). Crédit : © Ministère de la Culture (France), Médiathèque du patrimoine et de la photographie, publiées avec l'accord du ministère.
 <!-- POP-20261215-END -->
+
+## Ajouts du 15 décembre 2026 (soir)
+
+- `plans/gallicahd_*` : 21 originaux pleine définition (5 000 à 12 000 px) de scans de la BnF (Gallica). Ce sont **les copies Wikimedia Commons** de ces scans : Gallica renvoie une page Cloudflare (HTTP 403, captcha) aux téléchargements scripts. On y trouve l'album Corroyer / Delmaet et Durandelle (1876, vues 09 à 20), les plans de Desquesmes (1833), le plan de Labé (1757), les plans de Sagot, ceux de Gautier et Sauvestre, et la planche 43 de l'Atlas des principales villes maritimes. Les vues 01 à 08 et 21 à 26 de l'album sont écartées (couvertures, pages blanches et lettre manuscrite), de même que trois cartes de la baie où le Mont est très petit (btv1b8493236s, btv1b84935807, btv1b53012816b).
+- `plans/gout1910_v02_*` : les planches XIII à XXI de Gout (1910, tome 2), qui manquaient. Elles se trouvaient bien dans le scan Internet Archive lemontsaintmiche02gout, mais n'avaient pas été extraites. On y ajoute les figures 240, 281, 283 et 299, la coupe transversale de 1875 et le plan et la coupe de la plate-forme ouest. Les images viennent des pages pleine résolution d'Internet Archive (environ 2 750 × 4 200 px), et les doubles pages sont recomposées (environ 5 500 × 4 230 px).

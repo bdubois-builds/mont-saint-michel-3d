@@ -13,3 +13,9 @@ Notices et images de la base Mémoire de POP (Ministère de la Culture), recherc
 Une seule notice retenue n'a pas d'image : AP76N00341 (Projets de restauration : plans et coupes des bâtiments). Le fichier image que POP diffuse pour cette notice est une page d'erreur du ministère, pas une image ; il n'a donc pas été gardé.
 
 Ces images sont © Ministère de la Culture (France), Médiathèque du patrimoine et de la photographie, diffusion GrandPalaisRmn Photo. Elles sont publiées ici dans le cadre du projet open source mené avec le ministère, qui a donné son accord pour les mettre en ligne. Le crédit reste celui du ministère.
+
+## Ajout du 15 décembre 2026 (soir) : notices non retenues revues
+
+Les 145 notices de la commune Le Mont-Saint-Michel qui n'avaient pas été retenues ont été revues une à une. 107 images ont été ajoutées dans `images/` (le dossier compte maintenant 446 images POP). Elles sont ajoutées à la fin de `notices_complementaires.csv` (niveau `A2`, colonne `rooms` = partie du Mont) et indexées dans `manifest.csv` et dans le `manifest_partie.csv` de chaque partie. Elles couvrent la façade nord et les faces est et sud de l'abbaye, les vues d'ensemble du Mont sur ses quatre côtés, la forêt des pinacles, la tour centrale, les plans et élévations des remparts, le plan-relief, les tours (Roi, Arcade, Boucle, Gabriel), la porte du Roy, le Châtelet et l'escalier du Gouffre, le Grand Degré, ainsi que les façades et escaliers du village (logis Saint-Pierre, Vieux Logis, la Sirène, logis Tiphaine).
+
+`notices_non_retenues_revues.csv` donne les 38 notices écartées et la raison : statues, sépultures, fragments, détails intérieurs, portraits, vues lointaines avec animaux ou personnages, photos d'art, textes de légende. On y trouve aussi APLLV000820, dont l'image POP est une fiche manuscrite, et APMDP051232, retenue mais non téléchargée parce que POP a renvoyé une erreur HTTP 403 deux fois.

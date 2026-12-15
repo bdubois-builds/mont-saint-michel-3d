@@ -13,7 +13,7 @@ Généré le 9 déc. 2026 (heure de New York). Contenu : 1560 photos Commons cla
 5. **Ne te fie pas à un classement marqué « à confirmer » / « ? » sans l'avoir regardé.** « Verdict » = nombre de photos (Commons + Panoramax) classées sans doute : **bon** ≥ 12, **partiel** 2–11, **aucun** ≤ 1 (les images de vidéos sont comptées à part et ne suffisent pas pour un verdict « bon »).
 6. Repère : Blender, 1 unité = 1 m, origine Lambert-93 (367 760 ; 6 846 810), Z NGF-IGN69, +Y = nord. Les images YouTube sont versées avec l'accord de chaque chaîne (voir `LICENCES.md`) : garde le crédit de la chaîne et cite l'URL + horodatage.
 7. Ne modélise pas depuis le LiDAR seul : il donne hauteurs, emprises, pentes et volumes (toitures, rochers), pas les murs ni le décor (voir la section LiDAR).
-8. **Images POP Mémoire** (ministère de la Culture, source `pop-memoire`) : 339 images, rangées une seule fois dans `documents/pop-memoire/images/<REF>.jpg` (non copiées dans les dossiers des parties). Chacune a une ou plusieurs lignes dans `manifest.csv` et dans le `manifest_partie.csv` de sa partie (`part` = la partie, `title` = légende de la notice, `page_url` = notice POP, `library_path` = fichier). Un `flag` « à confirmer » signale une légende ou un thème POP trop général pour trancher la salle. Plans, coupes et maquettes figurent aussi dans `documents/plans-gravures`. Crédit : © Ministère de la Culture, publiées avec son accord.
+8. **Images POP Mémoire** (ministère de la Culture, source `pop-memoire`) : 446 images, rangées une seule fois dans `documents/pop-memoire/images/<REF>.jpg` (non copiées dans les dossiers des parties). Chacune a une ou plusieurs lignes dans `manifest.csv` et dans le `manifest_partie.csv` de sa partie (`part` = la partie, `title` = légende de la notice, `page_url` = notice POP, `library_path` = fichier). Un `flag` « à confirmer » signale une légende ou un thème POP trop général pour trancher la salle. Plans, coupes et maquettes figurent aussi dans `documents/plans-gravures`. Crédit : © Ministère de la Culture, publiées avec son accord.
 
 ## Arbre des parties (verdict · photos sûres / photos · images de vidéo)
 
@@ -270,3 +270,5 @@ Sept nouveaux dossiers sous abbaye/interieur/ (chacun avec README, manifest, pla
 
 Avant/après : photos = images Commons (hors images de vidéos) ; plans = plans, coupes, planches et pages de livres (Corroyer, Gout, Commons). Un même plan peut figurer dans plusieurs dossiers (liens, rôle « secondaire »).
 <!-- ENRICH-INT-END -->
+
+(15 déc. 2026, soir) Ajouts : 107 images POP de plus (446 au total), les planches XIII à XXI de Gout 1910 et 21 originaux pleine définition de scans Gallica, copiés depuis Wikimedia Commons (source `commons-gallica-hd`, fichiers `gallicahd_*`). Voir `documents/plans-gravures/README.md` et `documents/pop-memoire/README.md`.
