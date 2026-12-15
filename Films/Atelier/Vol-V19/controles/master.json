@@ -1,0 +1,122 @@
+{
+  "fichier": "Mont-Saint-Michel-V19-Master.mp4",
+  "sha256": "65869ccf5578b30faf5439022c89a8c89113fa3a34550050f5dca3ce23ba9f1e",
+  "octets": 235499172,
+  "flux": {
+    "codec_name": "hevc",
+    "codec_tag_string": "hvc1",
+    "width": 2560,
+    "height": 1072,
+    "pix_fmt": "yuv420p10le",
+    "duration": "90.000000",
+    "nb_frames": "2160",
+    "color_space": "bt709",
+    "r_frame_rate": "24/1",
+    "start_time": "0.000000"
+  },
+  "audio": false,
+  "images_decodees": 2160,
+  "controle": "Décodage intégral, mesure de luma sur 384 × 160. Image 0 à 2159. Mesures de continuité hors fondus, carton et coupes.",
+  "repetitions_identiques": [],
+  "noirs": [],
+  "blancs": [],
+  "plus_grands_ecarts": [
+    [
+      1746,
+      -23.384
+    ],
+    [
+      1643,
+      20.868
+    ],
+    [
+      1482,
+      20.191
+    ],
+    [
+      1642,
+      19.397
+    ],
+    [
+      1438,
+      18.553
+    ],
+    [
+      1277,
+      18.077
+    ],
+    [
+      1750,
+      16.894
+    ],
+    [
+      1473,
+      -15.981
+    ],
+    [
+      1437,
+      15.899
+    ],
+    [
+      1314,
+      -14.231
+    ]
+  ],
+  "plus_grands_mouvements": [
+    [
+      1482,
+      47.041
+    ],
+    [
+      1483,
+      40.672
+    ],
+    [
+      1481,
+      39.632
+    ],
+    [
+      1746,
+      37.862
+    ],
+    [
+      869,
+      37.664
+    ],
+    [
+      1435,
+      36.831
+    ],
+    [
+      1484,
+      36.249
+    ],
+    [
+      1437,
+      36.11
+    ],
+    [
+      1744,
+      36.006
+    ],
+    [
+      1745,
+      35.859
+    ]
+  ],
+  "coupes": [
+    [
+      877,
+      -2.79
+    ],
+    [
+      1944,
+      -57.473
+    ],
+    [
+      2016,
+      -17.033
+    ]
+  ],
+  "taux_clair_max": 0.005940755208333333
+}

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Entre la pierre et la lumière · Comparaison des deux vols</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#11191e;color:#f4efe5;font:16px/1.5 system-ui,sans-serif;--or:#f1c589}
+main{max-width:1500px;width:94%;margin:clamp(14px,4vh,56px) auto}
+header,.ligne,nav,footer{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px}
+header{border-bottom:1px solid #455057;padding-bottom:16px} .mot{font-size:11px;text-transform:uppercase;letter-spacing:.2em;color:var(--or);font-weight:600}
+h1,h2{font:normal clamp(24px,3vw,45px)/1.2 Georgia,serif;margin:.12em 0 0}
+h2{font-size:clamp(24px,2.3vw,36px)}
+p{margin:6px 0;color:#d9dfe1}button,select{border:1px solid #637078;border-radius:4px;background:#1b262d;color:inherit;font:inherit;padding:8px 12px;cursor:pointer}
+button:hover,button[aria-pressed=true]{background:var(--or);color:#10161a;border-color:var(--or)}
+select{max-width:100%}nav{margin:1.5em 0 1em}nav div{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+#cadre{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+figure{margin:0;display:flex;flex-flow:column-reverse;align-self:start}img{display:block;width:100%;aspect-ratio:2.39;object-fit:contain;background:black}
+figcaption{font-size:13px;color:#c8d3da;padding:0 0 .6em}
+figcaption b{color:var(--or);font-variant-numeric:tabular-nums;margin-right:.4em}
+#cadre[data-c="18"],#cadre[data-c="19"]{grid-template-columns:1fr}
+#cadre[data-c="18"] #neuf,#cadre[data-c="19"] #ancien{display:none}
+#cadre:not([data-c="2"]) img{max-height:56vh}
+#curseur{width:100%;margin:1.6em 0 1em;accent-color:var(--or);cursor:pointer}
+time{font:normal 17px ui-monospace,monospace;color:var(--or)}
+footer{font-size:13px;border-top:1px solid #455057;margin-top:2em;padding-top:1em;color:#b9c5ca}
+a{color:var(--or)}
+@media(max-width:790px){#cadre{grid-template-columns:1fr;gap:1em}nav,header{align-items:flex-start}nav{margin:14px 0}button,select{font-size:14px}#cadre:not([data-c="2"]) img{max-height:none}}
+</style>
+<main>
+<header><div><div class="mot">Le Mont-Saint-Michel &nbsp; / &nbsp; Carnet de vol</div><h1>Entre la pierre et la lumière</h1></div><div>Deux vols · 24 i/s · 90 secondes</div></header>
+<nav><div><select aria-label="Séquence" id="scene"></select><button id="avant" aria-label="Précédente">←</button><button id="apres" aria-label="Suivante">→</button></div>
+<div id="modes"><button data-m="2" aria-pressed="true">Côte à côte</button><button data-m="18" aria-pressed="false">V18</button><button data-m="19" aria-pressed="false">V19</button></div></nav>
+<div id="cadre" data-c="2">
+<figure id="ancien"><img id="v18" alt=""><figcaption><b>V18</b> Projection de référence</figcaption></figure>
+<figure id="neuf"><img id="v19" alt=""><figcaption><b>V19</b> Nouveau rendu Blender</figcaption></figure>
+</div>
+<input type="range" min="0" value="0" step="1" id="curseur" aria-label="Repère du vol">
+<div class="ligne"><h2 id="lieu"></h2><time id="tc"></time></div><p id="note" aria-live="polite"></p>
+<footer><span>Les extraits correspondent au même instant de montage. Les cadrages peuvent différer.</span>
+<span>Flèches pour avancer ou reculer · Barre d’espace pour alterner</span></footer>
+<footer><span>Projet Mont-Saint-Michel 3D, bdubois-builds · Drones-Center pour le CMN, 2022 · CC BY 4.0 · IGN · © contributeurs OpenStreetMap, ODbL · Poly Haven</span></footer>
+</main>
+<script>
+const plans=/*DONNEES*/;
+const e=id=>document.getElementById(id),pad=n=>String(n).padStart(2,'0');
+let ix=0;
+function montrer(n){
+ ix=(n+plans.length)%plans.length;
+ const o=plans[ix];e('scene').selectedIndex=ix;e('curseur').value=ix;
+ for (let id of ['v18','v19']){e(id).src=o[id];e(id).alt=o.nom+' · '+id.toUpperCase()}
+ e('lieu').textContent=o.nom;e('tc').textContent='00:'+pad(Math.floor(o.i/1440))+':'+pad(Math.floor(o.i/24)%60)+':'+pad(o.i%24)+'  /  '+o.i;
+ e('note').textContent=o.note
+}
+plans.forEach((p,n)=>e('scene').add(new Option(pad(n+1)+'   '+p.nom,n)))
+e('curseur').max=plans.length-1;e('curseur').oninput=x=>montrer(+x.target.value)
+e('scene').onchange=x=>montrer(+x.target.value)
+e('avant').onclick=()=>montrer(ix-1);e('apres').onclick=()=>montrer(ix+1)
+function mode(m){e('cadre').dataset.c=m;for(const b of e('modes').children)b.setAttribute('aria-pressed',b.dataset.m===m)}
+for(const b of e('modes').children)b.onclick=()=>mode(b.dataset.m)
+document.onkeydown=x=>{
+ if(['SELECT','INPUT'].includes(x.target.tagName))return
+ if(x.key==='ArrowRight')montrer(ix+1)
+ if(x.key==='ArrowLeft')montrer(ix-1)
+ if(x.key===' '&&x.target.tagName!=='BUTTON'){x.preventDefault();mode(e('cadre').dataset.c==='19'?'18':'19')}
+};montrer(0)
+</script></html>
