@@ -21,6 +21,14 @@ Les quatre décors autonomes s’ouvrent dans **Blender 4.5 LTS**. Les séquence
 
 [L’inventaire antérieur de la Roue](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/2871ebfd33aca0e43b5d98c92825ce6aa20ea2f4/Films/Archives/Interieurs/Roue/Inventaire-3D.xlsx) documente les trois premiers modules. Le [plan](Mont-Saint-Michel-Plan-3D.pdf), la [vue d’ensemble](Mont-Saint-Michel-Vue-ensemble.png) et le [premier inventaire](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/2871ebfd33aca0e43b5d98c92825ce6aa20ea2f4/Films/Archives/Interieurs/Mont-Saint-Michel-Inventaire-3D.xlsx) documentent l’état antérieur.
 
+## Contemplation · V21 avec musique
+
+[**Télécharger le film complet**](https://github.com/bdubois-builds/mont-saint-michel-3d/releases/download/interieurs-v21/Mont-Saint-Michel-V21-Musique.mp4) · 2 min 10 · MP4, 110 Mo
+
+Le film conserve les 3 120 images du montage long. *Mille ans de lumière* accompagne le vol, la descente dans la crypte des Gros Piliers et la traversée des salles jusqu’au cloître. La musique est en stéréo, sans narration.
+
+[Crédits musicaux](../../Audio/Vol-V19/README.md#crédits-musicaux) · [Plans et raccords](Rayons/montage.csv) · [Version muette](#retrouver-les-deux-grands-fichiers)
+
 ## Reprendre le montage
 
 | Séquence | Master 10 bits | Scène animée | Tournage |
