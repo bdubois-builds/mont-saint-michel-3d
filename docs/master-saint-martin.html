@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Le Mont et la crypte Saint-Martin · Master Blender</title>
+<meta name="description" content="Télécharger le Mont-Saint-Michel avec la crypte Saint-Martin, la Roue, le Promenoir et la salle des Chevaliers. Master autonome Blender 4.5 LTS et rendus.">
+<link rel="stylesheet" href="style.css">
+<style>
+main.wrap { max-width: 1240px; padding-block: clamp(30px,6vw,80px) }
+.vue { display:grid; grid-template-columns: 1fr 1.35fr; gap: clamp(28px,5vw,70px); align-items:center }
+h1 { font-size:clamp(2.6rem,4.9vw,4.7rem); letter-spacing:-.05em }
+main p,main button { margin-top:1.2rem }
+main img { width:100%; height:auto; display:block }
+figure figcaption { display:block; margin-top:.75rem; font-size:.88rem; color:var(--sub) }
+button { font:600 1rem var(--sans); text-align:left; color:var(--paper); background:var(--ink);
+  cursor:pointer; border:0; padding:1.1rem 1.25rem; width:100%; line-height:1.4 }
+button span { float:right }
+button:hover { background:#34534b }
+button:focus-visible { outline:3px solid var(--accent); outline-offset:3px }
+button:disabled { cursor:progress; opacity:.7 }
+progress { width:100%; accent-color:var(--ink) }
+output,.note { display:block; font-size:.9rem; color:var(--sub); margin-top:.7rem }
+section { border-top:1px solid var(--rule); margin-top:3.5rem; padding-top:2rem }
+section h2 { font-size:clamp(1.75rem,3vw,2.4rem); line-height:1.18 }
+.liens { display:flex; flex-wrap:wrap; gap:1rem 2rem; font-weight:600 }
+code { overflow-wrap:anywhere }
+@media(max-width:820px) { .vue { grid-template-columns:1fr } button span { float:none; display:block } }
+</style>
+</head>
+<body>
+<header class="wrap masthead">
+<a class="wordmark" href="index.html">Le Mont <i>en 3D</i></a>
+<a href="https://github.com/bdubois-builds/mont-saint-michel-3d/tree/main/Films/Archives/Interieurs/Master-Mont">Atelier Blender</a>
+</header>
+<main class="wrap">
+<div class="vue">
+<div>
+<p class="overline">Blender 4.5 LTS · 12 scènes</p>
+<h1>Le Mont et la crypte <em>Saint-Martin</em></h1>
+<p>La maquette réunit la baie, le village et l’abbaye. Elle intègre la crypte Saint-Martin, la salle de la Roue, le Promenoir et la salle des Chevaliers. Les images sont incorporées au fichier.</p>
+<button type="button" id="master" aria-describedby="etat">Télécharger le master <span>797 Mo ↓</span></button>
+<progress hidden aria-label="Blocs vérifiés" max="115" value="0"></progress>
+<output id="etat" role="status">Sur ordinateur, garder cet onglet ouvert pendant le transfert des 958 Mo de données. Le navigateur reconstitue et vérifie un seul fichier .blend.</output>
+<noscript><p>Le bouton utilise JavaScript. La version Python est disponible ci-dessous.</p></noscript>
+</div>
+<figure>
+<img src="https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/65b8c9fc01176f420e4bcd1aadc5344e29ebcbc6/Films/Archives/Interieurs/Saint-Martin/Rendus/Vue-01.jpg" alt="Cinq marches sur la gauche et, au centre de l’abside voûtée, la baie derrière l’autel" width="1504" height="940">
+<figcaption>La crypte sous le bras sud du transept · Rendu Cycles</figcaption>
+</figure>
+</div>
+<section>
+<h2>Explorer la crypte</h2>
+<p>Dans le master, ouvrir la scène « 10 • Saint-Martin • Vues » et lancer le rendu avec F12. La variante de 15 secondes contient trois mouvements de caméra. Les couloirs entre les nouvelles salles restent partiels.</p>
+<p class="liens">
+<a href="https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/65b8c9fc01176f420e4bcd1aadc5344e29ebcbc6/Films/Archives/Interieurs/Saint-Martin/Crypte-Saint-Martin.blend">Crypte seule · 8 Mo</a>
+<a href="https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/65b8c9fc01176f420e4bcd1aadc5344e29ebcbc6/Films/Archives/Interieurs/Saint-Martin-Atelier.zip">Atelier et douze rendus · ZIP</a>
+<a href="https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/65b8c9fc01176f420e4bcd1aadc5344e29ebcbc6/Films/Archives/Interieurs/Saint-Martin/Carnet-Saint-Martin.pdf">Carnet photographique</a>
+<a href="https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/65b8c9fc01176f420e4bcd1aadc5344e29ebcbc6/Films/Archives/Interieurs/Saint-Martin/Plan-et-coupes.pdf">Plan et coupes</a>
+<a href="https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/65b8c9fc01176f420e4bcd1aadc5344e29ebcbc6/Films/Archives/Interieurs/Saint-Martin/Inventaire-3D.xlsx">Inventaire 3D</a>
+</p>
+</section>
+<section>
+<h2>Télécharger avec Python</h2>
+<p>Si la mémoire du navigateur est limitée, enregistrer <a href="https://github.com/bdubois-builds/mont-saint-michel-3d/blob/main/Films/Archives/Interieurs/Master-Mont/telecharger.py">telecharger.py</a> avec le bouton de téléchargement de GitHub et exécuter <code>python3 telecharger.py</code> depuis le dossier de destination. Python 3.9 ou supérieur suffit.</p>
+<p class="note">SHA-256 du master<br><code>caf60ee384c77b035e218daa5956cf900497fd2d90d470c750ef041c49018ff3</code></p>
+<p class="note"><a href="https://github.com/bdubois-builds/mont-saint-michel-3d/blob/main/Films/Archives/Interieurs/Master-Mont/Credits-modele.md">Crédits et licences</a> · La Traversée · Drones-Center pour le CMN · IGN · © contributeurs OpenStreetMap</p>
+</section>
+</main>
+<script>
+const base = 'https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/65b8c9fc01176f420e4bcd1aadc5344e29ebcbc6/Films/Archives/';
+const indexSHA = '7a7d7ec27cb082920da3e724ffc8ddf360acbe64e76fa5fdb285aad0dd535d75';
+const masterSHA = 'caf60ee384c77b035e218daa5956cf900497fd2d90d470c750ef041c49018ff3';
+const bouton = document.querySelector('#master');
+const etat = document.querySelector('#etat');
+const barre = document.querySelector('progress');
+
+async function sha256(octets) {
+  const h = await crypto.subtle.digest('SHA-256', octets);
+  return Array.from(new Uint8Array(h), x => x.toString(16).padStart(2, '0')).join('');
+}
+
+async function lire(nom, somme, taille, signal) {
+  for (let i = 0; i < 4; i++) {
+    try {
+      const r = await fetch(base + nom, {signal, cache: i ? 'reload' : 'default'});
+      if (!r.ok) throw Error('HTTP ' + r.status);
+      const data = new Uint8Array(await r.arrayBuffer());
+      if ((taille && data.length !== taille) || await sha256(data) !== somme) throw Error('Intégrité');
+      return data;
+    } catch (e) {
+      if (signal.aborted || i === 3) throw e;
+      await new Promise(done => setTimeout(done, 1000 * (2 ** i)));
+    }
+  }
+}
+
+async function assembler(signal) {
+  const json = await lire('Master-Saint-Martin.json', indexSHA, 0, signal);
+  const {blocks, files: [f]} = JSON.parse(new TextDecoder().decode(json));
+  const pieces = blocks.map(() => []);
+  const bornes = [0];
+  for (const b of blocks) bornes.push(bornes[bornes.length-1] + b.bytes);
+  let dst = 0;
+  for (let [pos, n] of f.ranges) {
+    let i = bornes.findIndex(x => x > pos) - 1;
+    while (n > 0) {
+      const k = Math.min(n, bornes[i+1] - pos);
+      if (!(k > 0)) throw Error('Plage incorrecte');
+      pieces[i].push([pos - bornes[i], dst, k]);
+      dst += k; pos += k; n -= k; i++;
+    }
+  }
+  if (dst !== f.bytes || f.sha256 !== masterSHA) throw Error('Longueur incorrecte');
+  const sortie = new Uint8Array(f.bytes);
+  let prochain = 0, finis = 0;
+  barre.max = blocks.length;
+  async function recevoir() {
+    while (prochain < blocks.length && !signal.aborted) {
+      const i = prochain++;
+      const b = blocks[i];
+      const data = await lire(b.name, b.sha256, b.bytes, signal);
+      for (const [src, dest, n] of pieces[i]) sortie.set(data.subarray(src, src+n), dest);
+      barre.value = ++finis;
+      etat.textContent = 'Blocs vérifiés · ' + finis + ' / ' + blocks.length;
+    }
+  }
+  await Promise.all(Array.from({length: 4}, recevoir));
+  etat.textContent = 'Vérification de la maquette complète…';
+  if (await sha256(sortie) !== masterSHA) throw Error('Intégrité finale');
+  return {nom: f.name, donnees: sortie};
+}
+
+bouton.addEventListener('click', async () => {
+  const controle = new AbortController();
+  bouton.disabled = true;
+  barre.hidden = false;
+  barre.value = 0;
+  etat.textContent = 'Vérification de l’index…';
+  try {
+    const {nom, donnees} = await assembler(controle.signal);
+    const url = URL.createObjectURL(new Blob([donnees], {type:'application/octet-stream'}));
+    const a = document.createElement('a');
+    a.href = url; a.download = nom; document.body.append(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 120000);
+    etat.textContent = 'Master vérifié. Le téléchargement de ' + nom + ' est lancé.';
+  } catch (e) {
+    controle.abort();
+    etat.textContent = 'Le téléchargement a été interrompu. Réessayer ou utiliser la version Python ci-dessous.';
+  } finally {
+    bouton.disabled = false;
+    barre.hidden = true;
+  }
+});
+</script>
+</body>
+</html>

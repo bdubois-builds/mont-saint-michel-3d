@@ -1,0 +1,6 @@
+# Conserver les octets des deux dossiers vérifiés, y compris sur Windows.
+Saint-Martin/** -text
+Master-Mont/** -text
+Saint-Martin/*.pdf binary
+Master-Mont/Blocs/*.bin binary
+Saint-Martin-Atelier.zip binary
