@@ -1,0 +1,33 @@
+image_base_zero,temps_24p,echantillon_48k_base_zero,type,repere
+0,00:00:00:00,0,Image,Reflet et ouverture
+324,00:00:13:12,648000,Image,Début du fondu de la mer
+352,00:00:14:16,704000,Image,Orbite
+378,00:00:15:18,756000,Musique,Archet
+515,00:00:21:11,1030000,Musique,Pierre I
+587,00:00:24:11,1174000,Musique,Pierre II
+664,00:00:27:16,1328000,Musique,Pierre III
+816,00:00:34:00,1632000,Image,Approche du triplet
+840,00:00:35:00,1680000,Musique,Chœur
+877,00:00:36:13,1754000,Image,Coupe à travers le verre de protection
+957,00:00:39:21,1914000,Image,Transept nord
+1080,00:00:45:00,2160000,Image,Archange
+1104,00:00:46:00,2208000,Musique,Silence
+1128,00:00:47:00,2256000,Musique,Douze piles
+1152,00:00:48:00,2304000,Image,Plongée
+1272,00:00:53:00,2544000,Musique,Reprise
+1279,00:00:53:07,2558000,Image,Grande Rue
+1368,00:00:57:00,2736000,Image,Marches
+1417,00:00:59:01,2834000,Image,Châtelet
+1474,00:01:01:10,2948000,Image,Salle des Gardes
+1560,00:01:05:00,3120000,Image,Grand Degré
+1656,00:01:09:00,3312000,Musique,Ré majeur
+1680,00:01:10:00,3360000,Image,Terrasse de l’Ouest
+1750,00:01:12:22,3500000,Image,Entrée dans la nef
+1752,00:01:13:00,3504000,Musique,Tutti
+1848,00:01:17:00,3696000,Image,Baies du chœur
+1922,00:01:20:02,3844000,Image,Voûtes
+1944,00:01:21:00,3888000,Image,Coupe sous les ogives
+2016,00:01:24:00,4032000,Image,Coupe sur le couchant
+2040,00:01:25:00,4080000,Musique,Cloche
+2073,00:01:26:09,4146000,Image,Fondu vers le noir
+2088,00:01:27:00,4176000,Image,Carton

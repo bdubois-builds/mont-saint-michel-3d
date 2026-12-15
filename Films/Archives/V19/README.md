@@ -4,7 +4,9 @@
 
 [![Vue du chevet et de la baie extraite du film V19](../../../docs/vol-v19.jpg)](https://bdubois-builds.github.io/mont-saint-michel-3d/vol-v19.html)
 
-La V19 reprend le vol de la V18 sur la maquette révisée. Les deux originaux et la copie légère sont **muets**, en attendant le mixage. Tous commencent à l’image zéro et durent 90 secondes à 24 images par seconde, soit 2 160 images en SDR BT.709. Pour le montage, utiliser le master.
+La V19 reprend le vol de la V18 sur la maquette révisée. Les deux originaux et la copie légère sont **muets**. Tous commencent à l’image zéro et durent 90 secondes à 24 images par seconde, soit 2 160 images en SDR BT.709. Pour le montage, utiliser le master.
+
+**Musique · Mille ans de lumière** — Aligner le [WAV stéréo 24 bits à 48 kHz](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/refs/heads/main/Films/Audio/Vol-V19/Mille-ans-Vol-V19.wav) sur la première image du master. [Mix 5.1, écoute et 32 repères](../../Audio/Vol-V19/README.md) · [Montage OpenTimelineIO](../../Montage/Vol-V19.otio)
 
 | Fichier | Format | Taille |
 | --- | --- | ---: |

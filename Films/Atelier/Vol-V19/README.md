@@ -4,7 +4,7 @@ Le film dure **90 secondes à 24 images par seconde**, avec un premier photogram
 
 ## Raccord au mix
 
-Le premier échantillon d’un mix continu de 90 secondes doit tomber sur le premier photogramme. À 48 kHz, une image correspond exactement à 2 000 échantillons. La fin exclusive tombe à 4 320 000 échantillons par canal. La V19 garde la durée et les repères de narration de la projection V18. Le fichier `Repere-voix-V18.srt` est un repère historique. Il n’est pas incrusté dans le film. La synchronisation au nouveau mix reste à vérifier à sa réception.
+Le premier échantillon d’un mix continu de 90 secondes doit tomber sur le premier photogramme. À 48 kHz, une image correspond exactement à 2 000 échantillons. La fin exclusive tombe à 4 320 000 échantillons par canal. La V19 garde la durée et les repères de narration de la projection V18. Le fichier `Repere-voix-V18.srt` est un repère historique. Il n’est pas incrusté dans le film. Le [mix V19 de *Mille ans de lumière*](../../Audio/Vol-V19/README.md) reprend ce calage. Le [montage OpenTimelineIO](../../Montage/Vol-V19.otio) associe le master au WAV stéréo dès l’image zéro.
 
 Le tableau `reperes.csv` indique les événements visuels. Les positions de caméra commencent à 0 dans les JSON et à 1 dans Blender. Les images 0 à 2087 correspondent aux 87 secondes de vol. Les images 2088 à 2159 reproduisent le carton redessiné en P052.
 

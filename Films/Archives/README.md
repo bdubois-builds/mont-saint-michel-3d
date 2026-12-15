@@ -4,7 +4,7 @@
 
 [**Voir la V19 et télécharger les originaux**](https://bdubois-builds.github.io/mont-saint-michel-3d/vol-v19.html) · [Maquette Blender, master et dossier de production](V19/README.md)
 
-Cette nouvelle prise de vues de 90 secondes présente les corrections du village et de l’abbaye. Le master 10 bits attend le nouveau mixage. La V18 reste la référence sonore.
+Cette nouvelle prise de vues de 90 secondes présente les corrections du village et de l’abbaye. Le master 10 bits reste muet. Pour le sonoriser, placer le [WAV stéréo de *Mille ans de lumière*](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/refs/heads/main/Films/Audio/Vol-V19/Mille-ans-Vol-V19.wav) à l’image zéro. [Mix 5.1, écoute et repères de montage](../Audio/Vol-V19/README.md)
 
 ## Film de référence · V18 · Le vol
 

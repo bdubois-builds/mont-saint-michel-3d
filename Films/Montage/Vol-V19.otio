@@ -1,0 +1,779 @@
+{
+  "OTIO_SCHEMA": "Timeline.1",
+  "metadata": {},
+  "name": "Mille ans de lumière · Vol V19",
+  "global_start_time": {
+    "OTIO_SCHEMA": "RationalTime.1",
+    "rate": 24.0,
+    "value": 0.0
+  },
+  "tracks": {
+    "OTIO_SCHEMA": "Stack.1",
+    "metadata": {},
+    "name": "tracks",
+    "source_range": null,
+    "effects": [],
+    "markers": [],
+    "enabled": true,
+    "color": null,
+    "children": [
+      {
+        "OTIO_SCHEMA": "Track.1",
+        "metadata": {},
+        "name": "V1 · Vol V19",
+        "source_range": null,
+        "effects": [],
+        "markers": [],
+        "enabled": true,
+        "color": null,
+        "children": [
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {},
+            "name": "Mont-Saint-Michel-V19-Master.mp4",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 24,
+                "value": 0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 24,
+                "value": 2160
+              }
+            },
+            "effects": [],
+            "markers": [
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "Reflet et ouverture",
+                "color": "CYAN",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 1
+                  }
+                },
+                "comment": ""
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "Début du fondu de la mer",
+                "color": "CYAN",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 324
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 1
+                  }
+                },
+                "comment": ""
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "Orbite",
+                "color": "CYAN",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 352
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 1
+                  }
+                },
+                "comment": ""
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "Archet",
+                "color": "ORANGE",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 378
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 1
+                  }
+                },
+                "comment": ""
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "Pierre I",
+                "color": "ORANGE",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 515
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 1
+                  }
+                },
+                "comment": ""
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "Pierre II",
+                "color": "ORANGE",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 587
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 1
+                  }
+                },
+                "comment": ""
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "Pierre III",
+                "color": "ORANGE",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 664
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 1
+                  }
+                },
+                "comment": ""
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "Approche du triplet",
+                "color": "CYAN",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 816
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 1
+                  }
+                },
+                "comment": ""
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "Chœur",
+                "color": "ORANGE",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 840
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 1
+                  }
+                },
+                "comment": ""
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "Coupe à travers le verre de protection",
+                "color": "CYAN",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 877
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 1
+                  }
+                },
+                "comment": ""
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "Transept nord",
+                "color": "CYAN",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 957
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 1
+                  }
+                },
+                "comment": ""
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "Archange",
+                "color": "CYAN",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 1080
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 1
+                  }
+                },
+                "comment": ""
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "Silence",
+                "color": "ORANGE",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 1104
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 1
+                  }
+                },
+                "comment": ""
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "Douze piles",
+                "color": "ORANGE",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 1128
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 1
+                  }
+                },
+                "comment": ""
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "Plongée",
+                "color": "CYAN",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 1152
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 1
+                  }
+                },
+                "comment": ""
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "Reprise",
+                "color": "ORANGE",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 1272
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 1
+                  }
+                },
+                "comment": ""
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "Grande Rue",
+                "color": "CYAN",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 1279
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 1
+                  }
+                },
+                "comment": ""
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "Marches",
+                "color": "CYAN",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 1368
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 1
+                  }
+                },
+                "comment": ""
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "Châtelet",
+                "color": "CYAN",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 1417
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 1
+                  }
+                },
+                "comment": ""
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "Salle des Gardes",
+                "color": "CYAN",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 1474
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 1
+                  }
+                },
+                "comment": ""
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "Grand Degré",
+                "color": "CYAN",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 1560
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 1
+                  }
+                },
+                "comment": ""
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "Ré majeur",
+                "color": "ORANGE",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 1656
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 1
+                  }
+                },
+                "comment": ""
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "Terrasse de l’Ouest",
+                "color": "CYAN",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 1680
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 1
+                  }
+                },
+                "comment": ""
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "Entrée dans la nef",
+                "color": "CYAN",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 1750
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 1
+                  }
+                },
+                "comment": ""
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "Tutti",
+                "color": "ORANGE",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 1752
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 1
+                  }
+                },
+                "comment": ""
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "Baies du chœur",
+                "color": "CYAN",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 1848
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 1
+                  }
+                },
+                "comment": ""
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "Voûtes",
+                "color": "CYAN",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 1922
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 1
+                  }
+                },
+                "comment": ""
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "Coupe sous les ogives",
+                "color": "CYAN",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 1944
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 1
+                  }
+                },
+                "comment": ""
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "Coupe sur le couchant",
+                "color": "CYAN",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 2016
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 1
+                  }
+                },
+                "comment": ""
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "Cloche",
+                "color": "ORANGE",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 2040
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 1
+                  }
+                },
+                "comment": ""
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "Fondu vers le noir",
+                "color": "CYAN",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 2073
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 1
+                  }
+                },
+                "comment": ""
+              },
+              {
+                "OTIO_SCHEMA": "Marker.2",
+                "metadata": {},
+                "name": "Carton",
+                "color": "CYAN",
+                "marked_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 2088
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 1
+                  }
+                },
+                "comment": ""
+              }
+            ],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 24,
+                    "value": 2160
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "../Archives/V19/Mont-Saint-Michel-V19-Master.mp4"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          }
+        ],
+        "kind": "Video"
+      },
+      {
+        "OTIO_SCHEMA": "Track.1",
+        "metadata": {},
+        "name": "A1 · Mille ans de lumière",
+        "source_range": null,
+        "effects": [],
+        "markers": [],
+        "enabled": true,
+        "color": null,
+        "children": [
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "metadata": {},
+            "name": "Mille-ans-Vol-V19.wav",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 48000,
+                "value": 0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 48000,
+                "value": 4320000
+              }
+            },
+            "effects": [],
+            "markers": [],
+            "enabled": true,
+            "color": null,
+            "media_references": {
+              "DEFAULT_MEDIA": {
+                "OTIO_SCHEMA": "ExternalReference.1",
+                "metadata": {},
+                "name": "",
+                "available_range": {
+                  "OTIO_SCHEMA": "TimeRange.1",
+                  "start_time": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 48000,
+                    "value": 0
+                  },
+                  "duration": {
+                    "OTIO_SCHEMA": "RationalTime.1",
+                    "rate": 48000,
+                    "value": 4320000
+                  }
+                },
+                "available_image_bounds": null,
+                "target_url": "../Audio/Vol-V19/Mille-ans-Vol-V19.wav"
+              }
+            },
+            "active_media_reference_key": "DEFAULT_MEDIA"
+          }
+        ],
+        "kind": "Audio"
+      }
+    ]
+  }
+}
