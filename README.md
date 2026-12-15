@@ -4,6 +4,12 @@ Depuis la baie jusqu’à la crypte des Gros Piliers, cette reconstruction indé
 
 [Site de téléchargement](https://bdubois-builds.github.io/mont-saint-michel-3d/) · [Atelier de montage, plan par plan](https://bdubois-builds.github.io/mont-saint-michel-3d/atelier.html) · [Tous les fichiers de la version 1.0](https://github.com/bdubois-builds/mont-saint-michel-3d/releases/tag/v1.0.0) · [Guide pour Claude et prompt de réalisation](CLAUDE.md) · [Crédits et licences](Credits.md)
 
+## Vol V19 · Master image muet
+
+[**Voir la V19 et télécharger les originaux**](https://bdubois-builds.github.io/mont-saint-michel-3d/vol-v19.html) · [Maquette Blender, master et dossier de production](Films/Archives/V19/README.md)
+
+Cette nouvelle prise de vues de 90 secondes présente les corrections du village et de l’abbaye. Le master 10 bits attend le nouveau mixage. La V18 reste la référence sonore.
+
 ## Film de référence · Entre la pierre et la lumière
 
 [**Voir la V18 · Le vol**](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/refs/heads/main/Films/Archives/V18/Projection-V18.mp4) · [Télécharger la copie originale](Films/Archives/V18/README.md) · [Crédits du film](Films/Archives/V18/Credits.md)
