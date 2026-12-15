@@ -1,0 +1,28 @@
+Chevaliers-Master-10bits.mp4 2560 × 1072 hevc yuv420p10le bt709 • 360 images • 15 s à 24 i/s
+Les deux plus grandes variations correspondent aux coupes à 6 s et 11 s.
+  Images   1 – 144  •  Luma moyenne 65.0/255  •  Moyenne des écarts 5.15  •  Saut maximal de luma 0.66  •  Pixels ≥ 250  0.000 %
+  Images 145 – 264  •  Luma moyenne 70.8/255  •  Moyenne des écarts 9.57  •  Saut maximal de luma 0.26  •  Pixels ≥ 250  0.000 %
+  Images 265 – 360  •  Luma moyenne 49.3/255  •  Moyenne des écarts 5.77  •  Saut maximal de luma 0.18  •  Pixels ≥ 250  0.000 %
+Chevaliers-15s.mp4 1920 × 804 h264 yuv420p bt709 • 360 images • 15 s à 24 i/s
+Les deux plus grandes variations correspondent aux coupes à 6 s et 11 s.
+  Images   1 – 144  •  Luma moyenne 65.1/255  •  Moyenne des écarts 5.23  •  Saut maximal de luma 0.71  •  Pixels ≥ 250  0.000 %
+  Images 145 – 264  •  Luma moyenne 70.9/255  •  Moyenne des écarts 9.68  •  Saut maximal de luma 0.40  •  Pixels ≥ 250  0.000 %
+  Images 265 – 360  •  Luma moyenne 49.4/255  •  Moyenne des écarts 5.84  •  Saut maximal de luma 0.36  •  Pixels ≥ 250  0.000 %
+Écart moyen de luminosité entre les deux versions réduites à 480 × 201  0.57 / 255
+
+Travelling • 144 images, 180 carreaux suivis dans la partie basse de la baie ouest.
+Luma médiane des centres de carreaux  228.0 à 229.0 / 255, écart maximal entre deux images  1.0.
+Médianes des centres par image et par carreau  221.0 à 235.0 / 255.
+
+Chevaliers-15s.blend • Blender 4.5.17 LTS • aucune dépendance externe
+Moteur CYCLES • 2560 × 1072 • 24 images/s
+40 lampes de surface invisibles à travers le verre et dans ses reflets
+Chevaliers • Verre soufflé • baie • Transmission Weight 0.984, IOR 1.508, Roughness 0.093, Emission Strength 0.0
+Chevaliers • Verre soufflé • couchant • Transmission Weight 0.984, IOR 1.508, Roughness 0.093, Emission Strength 0.0
+Image 1 • I • La traversée 21.8 mm
+Image 144 • I • La traversée 21.8 mm
+Image 145 • II • Les ogives 18.95 mm
+Image 264 • II • Les ogives 18.95 mm
+Image 265 • III • La galerie 16.7 mm
+Image 360 • III • La galerie 16.7 mm
+Durée 15.0 s

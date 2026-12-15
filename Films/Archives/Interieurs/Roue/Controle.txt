@@ -1,0 +1,25 @@
+Read blend: "/workspace/Roue/Salle-de-la-Roue.blend"
+Salle de la Roue • Blender 4.5.17 LTS • fichier autonome
+Scène initiale La salle de la Roue • caméra R. 01 • Le treuil du Saut-Gaultier
+Images fixes 2400 × 1500 • 256 échantillons maximum
+35 maillages • 202174 faces avant modificateurs • 27 matériaux
+3 berceaux, 12 caméras fixes et 22 sources exclues du champ, des reflets et des rayons de transmission.
+Jeu minimal échantillonné à la périphérie du tambour, parmi 2160 points, 0.029 m.
+Balayage depuis 12 points • 21600 directions • 209 sorties vers les baies • 0 autres sorties.
+R. 01 • Le treuil du Saut-Gaultier • recul local 0.502 m • visée Tambour • 120 planches jointives
+R. 02 • À travers le cintre • recul local 0.272 m • visée Bâti • traverse haute, poteaux et semelles
+R. 03 • Le câble et la jante • recul local 0.971 m • visée Chanvre • trois torons continus sur neuf tours
+R. 04 • La porte basse • recul local 0.4 m • visée Mur nord • porte basse et lunette
+R. 05 • Le traîneau à galets • recul local 0.415 m • visée Revers du treuil • grande arcade du palier
+R. 06 • Le pas des planches • recul local 0.171 m • visée Rayonnage • deux flancs de seize rayons alternés
+R. 07 • La corde et le palier • recul local 0.499 m • visée Chanvre • trois torons continus sur neuf tours
+R. 08 • Sous le berceau • recul local 0.873 m • visée Berceau • grande roue
+R. 09 • La galerie ouest • recul local 0.663 m • visée Côté corde • arcade et débouché
+R. 10 • Au nord de la fosse • recul local 0.237 m • visée Rayonnage • deux flancs de seize rayons alternés
+R. 11 • Au seuil du poulain • recul local 0.456 m • visée Tambour • 120 planches jointives
+R. 12 • Le bâti dans son arche • recul local 0.864 m • visée Paliers • liens, mortaises et têtes forgées
+Parcours • 360 images à 24 i/s • 2560 × 1072
+Images 001–144 • 01 • Le long de la fosse • 0.358 m de distance minimale aux surfaces • visée centrale ≥ 2.277 m • avance ≤ 0.39 m/s
+Images 145–240 • 02 • Trois torons • 0.519 m de distance minimale aux surfaces • visée centrale ≥ 1.858 m • avance ≤ 0.22 m/s
+Images 241–360 • 03 • Au revers du treuil • 0.350 m de distance minimale aux surfaces • visée centrale ≥ 2.578 m • avance ≤ 0.41 m/s
+Contrôles terminés. Les sondes mesurent le maillage et la trajectoire. Elles ne certifient pas les dimensions historiques.

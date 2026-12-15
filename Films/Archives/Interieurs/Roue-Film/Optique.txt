@@ -1,0 +1,31 @@
+Roue • Parcours 15 s • Blender 4.5.17 LTS • données intégrées
+Trois plans à 24 images par seconde. Contrôle des sources en espace 3D.
+Le Poulain • ciel diffus • aucun croisement détecté
+Lumière sur le tambour • aucun croisement détecté
+Baie latérale • aucun croisement détecté
+Baie latérale.001 • aucun croisement détecté
+Éclaircie du matin • aucun croisement détecté
+Le jour sur les dalles du passage • aucun croisement détecté
+Liseré sur le revers du câble • aucun croisement détecté
+Portillon nord • lumière rasante • aucun croisement détecté
+Le revers dans la travée • aucun croisement détecté
+En retrait des rayons • aucun croisement détecté
+Rebond sur le seuil • aucun croisement détecté
+Rayons du revers • aucun croisement détecté
+Au revers de la roue • aucun croisement détecté
+Enfilade • lanterne • aucun croisement détecté
+Enfilade • passage • aucun croisement détecté
+Voûte • retour est • aucun croisement détecté
+Fond de la fosse • aucun croisement détecté
+Seuil ouest • aucun croisement détecté
+Galerie ouest • aucun croisement détecté
+Reflet des dalles • aucun croisement détecté
+Jour sur la joue opposée • aucun croisement détecté
+Rasant sur les fils • aucun croisement détecté
+Surfaces contrôlées 22
+Images 001–144 • 01 • Le long de la fosse • déplacement de 1.626 m • 0.158 à 0.387 m/s
+Images 145–240 • 02 • Trois torons • déplacement de 0.607 m • 0.089 à 0.218 m/s
+Mise au point au centre du cadre de 2.145 à 1.859 m • 15 rayons par image
+Écart absolu à la distance médiane des impacts sur le chanvre, moyenne de 8.4 mm et maximum de 26.7 mm.
+Images 241–360 • 03 • Au revers du treuil • déplacement de 1.423 m • 0.167 à 0.408 m/s
+Read blend: "/workspace/Roue-Film/Roue-15s.blend"

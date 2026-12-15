@@ -1,0 +1,11 @@
+Relecture du raccord 6324 objets • caméra R. 01 • Le treuil du Saut-Gaultier
+Bibliothèque //../Chevaliers/Mont-et-Chevaliers.blend
+Bibliothèque //../Promenoir/Promenoir-des-moines.blend
+Bibliothèque //Salle-de-la-Roue.blend
+Bibliothèque //../Tournage/Traverse-Tournage.blend
+Faces neutralisées par le premier modificateur 1863
+Faces du décor encore présentes dans le volume contrôlé 0
+Écart transversal de la voie à son sommet 0.001 m • écart altimétrique depuis le seuil -0.507 m.
+Raccord des deux rails • 8 sommets en contact • écart maximal 0.008 mm
+Hauteur des deux longrines en bout après prolongement +0,002 m au-dessus du seuil.
+Les trois modules et les références relatives sont chargés.
