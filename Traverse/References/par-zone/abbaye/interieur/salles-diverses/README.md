@@ -93,3 +93,11 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 - `contact_sheet.jpg` : 36 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.
 - `manifest_partie.csv` : une ligne par image (licence, URL, horodatage).
 - Les fichiers de commons/, panoramax/, video/ sont des liens physiques vers les originaux (pas de copie).
+
+<!-- ENRICH-20261215-BEGIN -->
+## Enrichissement du 15 déc. 2026
+
+Ajouts : 3 photos Commons, 0 plans/planches (avant : 38 photos Commons, 17 plans/planches ; les images de vidéos ne sont pas comptées). Voir contact_sheet_ajouts_2026-12-15.jpg et les lignes wce*, wcp*, gout1910_v0*, corroyer1877_p* de manifest_partie.csv.
+
+
+<!-- ENRICH-20261215-END -->

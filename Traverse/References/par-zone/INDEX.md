@@ -240,3 +240,31 @@ Vue d'ensemble : site/vues-aeriennes/lidar/lidar_overview_topdown.png. Scripts e
 ## Reconstruire
 
 Scripts dans tools/ : classify.py (règles + corrections visuelles), link.py (liens physiques), build_docs.py (README, planches, manifests), build_index.py (ce fichier). Les classements « visuel » ont été faits sur planches contact ; tous les autres viennent des tags du manifest Commons, du titre ou de plages horaires de vidéo.
+
+<!-- ENRICH-INT-BEGIN -->
+## Enrichissement des salles intérieures (15 déc. 2026)
+
+Sept nouveaux dossiers sous abbaye/interieur/ (chacun avec README, manifest, planche contact) : tribunes-abbatiale, logis-abbatiaux, cellier, escalier-nord-sud, chapelle-saint-etienne, cachots, notre-dame-des-trente-cierges. Dix dossiers existants complétés (crypte-notre-dame-sous-terre, crypte-saint-martin, aumonerie-citerne, promenoir-des-moines, grande-roue-poulain, eglise-nef, refectoire, salle-des-chevaliers, salle-des-hotes, salles-diverses). Détail, sources, lacunes : documents/INTERIEURS_ENRICHISSEMENT_2026-12-15.md.
+
+| Salle (dossier) | Avant : photos / plans | Après : photos / plans |
+|---|---|---|
+| tribunes-abbatiale | nouveau dossier (éléments épars ailleurs) | 14 / 9 |
+| logis-abbatiaux | nouveau dossier (éléments épars ailleurs) | 1 / 19 |
+| cellier | nouveau dossier (éléments épars ailleurs) | 4 / 6 |
+| escalier-nord-sud | nouveau dossier (éléments épars ailleurs) | 8 / 6 |
+| chapelle-saint-etienne | nouveau dossier (éléments épars ailleurs) | 22 / 7 |
+| cachots | nouveau dossier (éléments épars ailleurs) | 16 / 0 |
+| notre-dame-des-trente-cierges | nouveau dossier (éléments épars ailleurs) | 14 / 0 |
+| crypte-notre-dame-sous-terre | 10 / 1 | 23 / 4 |
+| crypte-saint-martin | 16 / 0 | 24 / 4 |
+| aumonerie-citerne | 11 / 4 | 26 / 8 |
+| promenoir-des-moines | 10 / 7 | 20 / 10 |
+| grande-roue-poulain | 8 / 0 | 52 / 0 |
+| eglise-nef | 66 / 13 | 66 / 17 |
+| refectoire | 36 / 8 | 38 / 9 |
+| salle-des-chevaliers | 35 / 8 | 37 / 8 |
+| salle-des-hotes | 35 / 3 | 36 / 3 |
+| salles-diverses | 38 / 17 | 41 / 17 |
+
+Avant/après : photos = images Commons (hors images de vidéos) ; plans = plans, coupes, planches et pages de livres (Corroyer, Gout, Commons). Un même plan peut figurer dans plusieurs dossiers (liens, rôle « secondaire »).
+<!-- ENRICH-INT-END -->
