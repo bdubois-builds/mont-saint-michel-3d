@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pierre et passages · La Traversée du Mont</title>
+<style>
+:root{--fond:#f5f3eb;--ink:#172f33;--second:#536765;--filet:#cfcec3;--ocre:#8f4d2b}
+*{box-sizing:border-box}body{margin:0;background:var(--fond);color:var(--ink);font:15px/1.52 system-ui,sans-serif}
+main{width:min(1440px,93%);margin:auto}header,nav,.rangee,.outils,#sens,.groupes,footer{display:flex;align-items:center;justify-content:space-between;gap:12px}header{padding:19px 0 15px;border-bottom:1px solid var(--filet)}
+.sigle,.meta,small,.etiquette,.section{font:600 11px/1.4 system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase} .sigle{display:flex;align-items:center;gap:14px;font-size:12px}
+.meta,.section{color:var(--ocre)}svg{width:38px;height:36px}nav{padding:17px 0;gap:24px}button,select{font:inherit;color:inherit;background:none;cursor:pointer;border:0;min-height:38px;border-radius:4px}select{max-width:min(100%,285px);font-size:15px;padding:6px 32px 6px 10px;border:1px solid #b9bcb4}
+button{padding:8px 13px;font-weight:550;font-size:14px;line-height:1.2}
+button:hover{background:#e3e4da}button[aria-pressed=true]{background:var(--ink);color:white}
+button:focus-visible,select:focus-visible,.cadre:focus-within{outline:3px solid #c48655;outline-offset:3px}
+button[hidden],*[hidden]{display:none!important}.groupes{gap:5px;justify-content:flex-start}.groupes button{border:1px solid var(--filet)}#sens{gap:7px}#sens button{padding:4px;border:1px solid var(--filet);font-size:20px;width:42px;line-height:1}
+article{display:grid;grid-template-columns:minmax(0,1fr) clamp(272px,23vw,355px);border-top:1px solid var(--filet);border-bottom:1px solid var(--filet)}
+.figure{display:flex;flex-direction:column;min-width:0;background:#122427;color:white}
+.outils{justify-content:flex-start;flex-wrap:wrap;gap:3px;padding:12px 16px;color:#c9d3cf}
+.outils button{font-weight:500;min-height:34px;padding:6px 11px;font-size:13px}.outils button:hover{background:#345053}.outils button[aria-pressed=true]{color:#132f31;background:var(--fond)}#zoom{margin-left:auto;font-size:19px}
+#ecran{flex:1;display:flex;position:relative;justify-content:center;align-items:center;min-height:0;background:#0b191c}
+.cadre{position:relative;overflow:hidden;max-width:100%;width:100%;touch-action:pan-y}
+.cadre img{display:block;position:absolute;inset:0;width:100%;height:100%;pointer-events:none;object-fit:contain;user-select:none}#avant{clip-path:inset(0 calc(100% - var(--p)) 0 0)}#barre{position:absolute;top:0;bottom:0;left:var(--p);width:2px;background:white;pointer-events:none;box-shadow:0 0 3px #0007}
+#barre b{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);font:600 19px/1 system-ui;text-align:center;color:#123539;background:#fff;border-radius:50%;padding:9px 9px 12px;width:40px;height:40px;box-shadow:0 2px 10px #0004}
+#curseur{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}
+.etiquette{position:absolute;top:16px;padding:5px 10px;border-radius:2px;background:#122427d9;color:white;font-size:10px;pointer-events:none}#gauche{left:16px}#droite{right:16px}
+#note{min-height:43px;color:#d3ded7;font-size:13px;padding:11px 19px}#note a{color:inherit}
+aside{padding:clamp(20px,2.2vw,36px);padding-right:2px;display:flex;flex-direction:column;align-items:start;gap:14px}
+h1{font:normal clamp(33px,3.15vw,49px)/1.03 Georgia,serif;letter-spacing:-.034em;margin:0}
+p{margin:0}#texte{font-size:clamp(15px,1.16vw,17px);line-height:1.53}#chiffre{color:#58645e;font-size:12px;font-variant-numeric:tabular-nums}
+#ref{position:relative;margin-top:auto;display:block;padding:0;border-radius:0;text-align:left;border-top:1px solid var(--filet);width:100%}
+#ref small{display:block;margin:17px 0 10px;color:var(--ocre)}#ref img{display:block;width:100%;height:clamp(104px,16vh,175px);object-fit:cover}#ref span{font-weight:400;display:block;color:var(--second);font-size:12px;line-height:1.45;margin-top:7px}
+#atlas{display:flex;gap:10px;overflow-x:auto;padding:17px 3px;scrollbar-width:thin}#atlas button{flex:1;min-width:72px;padding:0;position:relative;height:60px;overflow:hidden;border-radius:2px;opacity:.78}#atlas button:hover,#atlas button[aria-pressed=true]{opacity:1}
+#atlas button[aria-pressed=true]{outline:2px solid var(--ocre);outline-offset:2px}#atlas img{width:100%;height:100%;object-fit:cover}#atlas span{position:absolute;left:0;bottom:0;padding:3px 5px;color:white;background:#11282bd4;font-size:10px}
+details{margin-top:7px;border-top:1px solid var(--filet);font-size:14px;color:var(--second);padding:15px 0}summary{font-weight:600;cursor:pointer;color:var(--ink)}details p{max-width:920px;margin:.75em 0}a{color:inherit;text-underline-offset:3px}
+footer{font-size:12px;color:var(--second);padding:0 0 22px}.plein{position:fixed;inset:0;z-index:10}.fige{overflow:hidden}
+@media(max-width:950px){.sigle{letter-spacing:.08em}nav{gap:8px}nav button{font-size:13px;padding:6px 9px}article{display:block}aside{display:grid;grid-template-columns:1fr 25%;padding:18px 0;gap:10px 20px}aside>*{grid-column:1}#ref{grid-column:2;grid-row:1/5;border:0;margin:0}#ref small{margin-top:0}.meta{font-size:10px}#ref img{height:125px}}
+@media(max-width:720px){main{width:94%}header{padding:10px 0}.sigle{font-size:10px;gap:8px}.sigle svg{width:26px}.meta{letter-spacing:.08em;font-size:9px;max-width:100px;text-align:right}nav{flex-direction:column;align-items:stretch;padding:10px 0}.groupes button{flex:1;white-space:nowrap;font-size:12px;padding:6px 4px}.groupes{gap:4px}#sens select{min-width:0;flex:1;max-width:none;font-size:14px}aside{display:flex;gap:8px}h1{font-size:34px}#ref{display:grid;grid-template-columns:32% 1fr;align-items:end;gap:5px 12px;margin-top:7px;text-align:left}#ref img{grid-column:1;grid-row:1/3;height:76px}#ref small{grid-column:2;margin:0}#ref span{grid-column:2;align-self:start;margin:0}.outils{padding:6px 4px;gap:0}.outils button{font-size:12px;padding:5px 6px;min-height:37px}#note{font-size:12px;padding:9px 11px;min-height:35px}#zoom{padding:3px 7px}.etiquette{top:8px;font-size:8px;padding:3px 6px}#gauche{left:8px}#droite{right:8px}footer{display:block}footer span{display:block;margin-bottom:4px}.figure:not(.plein){margin:0 -3.2%}#barre b{width:32px;height:32px;font-size:16px;padding:6px}}
+</style>
+<main>
+<header><div class="sigle"><svg viewBox="0 0 46 44" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M1 41h44M4 41V29h4v-8l3-11 3 11v8h3V17h12v12h3v-8l3-11 3 11v8h4v12M19 17l3-8 1-8 1 8 3 8M18 41V29q0-4 5-8 5 4 5 8v12M8 21h6m18 0h6M11 29v8m24-8v8"/></svg>La Traversée · Mont-Saint-Michel</div><div class="meta">Pierre et passages</div></header>
+<nav><div class="groupes" aria-label="Secteurs"><button data-i="0">Chevet</button><button data-i="6">Projection V18</button><button data-i="12">À pied</button></div>
+<div id="sens"><button id="prec" aria-label="Vue précédente">←</button><select id="liste" aria-label="Point de vue"></select><button id="suiv" aria-label="Vue suivante">→</button></div></nav>
+<article>
+<div class="figure" id="figure"><div class="outils"><button data-mode="mix">Comparer</button><button data-mode="avant">Avant</button><button data-mode="apres">Après</button><button data-mode="source">Photo</button><button data-mode="film" id="v18">V18</button><button id="zoom" title="Agrandir ou réduire" aria-label="Agrandir">⛶</button></div>
+<div id="ecran"><div id="cadre" class="cadre"><img id="base" alt=""><img id="avant" alt=""><span id="gauche" class="etiquette">Avant</span><span id="droite" class="etiquette">Après</span><div id="barre"><b>‹ ›</b></div><input type="range" value="40" min="0" max="100" aria-label="Part de l'image avant correction" id="curseur"></div></div>
+<div id="note"></div></div>
+<aside aria-live="polite"><div id="index" class="section"></div><h1 id="titre"></h1><p id="texte"></p><div id="chiffre"></div><button id="ref"><small>Photo du site</small><img id="vignette" alt=""><span id="credit"></span></button></aside>
+</article>
+<div id="atlas" aria-label="Les 17 vues"></div>
+<details><summary>Comment lire ces images</summary>
+<p>Les deux rendus de chaque paire utilisent la même caméra, la même exposition et le même instant de la Traversée. Faites glisser le curseur pour comparer. Les flèches du clavier changent de vue. Quand le curseur a le focus, elles règlent sa position.</p>
+<p>Les six vues de la projection suivent le montage de 53,292 à 59,042 secondes. Les cadrages sont reconstitués. Le bouton V18 montre le photogramme original avec son flou de mouvement. La photo du site indique le parti architectural depuis un point de vue parfois différent. La lumière réelle varie avec la météo et l’heure.</p>
+<p>Rendus Cycles de contrôle à 5–7 échantillons, débruités. Le calage des maçonneries provient du relevé de Drones-Center pour le Centre des monuments nationaux, 2022. Les joints, la patine, les sculptures et les plantations sont interprétés. Le portillon ouvert et la rampe latérale préservent l’itinéraire virtuel.</p>
+</details>
+<footer><span>La Traversée · Extérieurs d’après Drones-Center / CMN · CC BY 4.0</span><span>Relief © IGN · © contributeurs OpenStreetMap · Ciel et textures Poly Haven</span></footer>
+</main>
+<script>
+const vues=__VUES__, fichiers=__FICHIERS__, el=id=>document.getElementById(id), tous=s=>[...document.querySelectorAll(s)]
+let id=0,mode='mix',plein=false,ratio=1.5
+function deux(n){return (n<10?'0':'')+n}
+function taille(){
+ const w=el('ecran').clientWidth
+ const h=plein?el('ecran').clientHeight:Math.max(320,innerHeight*.635)
+ const x=Math.min(w,h*ratio)
+ el('cadre').style.width=x+'px'
+ el('cadre').style.height=x/ratio+'px'
+}
+function glisser(){
+ const v=el('curseur').value
+ el('cadre').style.setProperty('--p',v+'%')
+ el('gauche').hidden=v<22||mode!='mix'
+ el('droite').hidden=v>78||mode!='mix'
+ el('curseur').setAttribute('aria-valuetext',v+' % avant')
+}
+function lien(txt,url){
+ const a=document.createElement('a')
+ a.textContent=txt;a.href=url;a.target='_blank';a.rel='noopener noreferrer'
+ return a
+}
+function voir(m){
+ const v=vues[id],c=v.credit
+ mode=m==='film'&&!v.frame?'mix':m
+ const duo=mode==='mix',img=el('base')
+ el('v18').hidden=!v.frame
+ for(const b of tous('[data-mode]'))b.setAttribute('aria-pressed',b.dataset.mode===mode)
+ for(const k of ['avant','barre','curseur'])el(k).hidden=!duo
+ el('avant').src=fichiers[v.avant]
+ el('avant').alt='Avant correction'
+ const lib={mix:'Faites glisser le curseur pour comparer',avant:'Avant · La Traversée / Pinacles',apres:'Après · La Traversée / Passages',source:'Photo du site',film:'Film V18 · '+v.temps+' s · image '+v.frame}
+ const cle=duo?'apres':mode
+ img.alt=v.titre+' · '+lib[cle]
+ img.onload=()=>{ratio=img.naturalWidth/img.naturalHeight;taille()}
+ ratio=v.format[0]/v.format[1]
+ img.src=fichiers[v[cle]]
+ const n=el('note')
+ n.textContent=lib[mode]
+ if(mode==='source')n.append(' · ',lien(c[0],c[3]),' · ',lien(c[1],c[2]),' · Cadrage indépendant')
+ if(duo&&v.frame)n.append(' · '+v.temps+' s')
+ glisser();taille()
+}
+function ouvrir(i){
+ id=(i+vues.length)%vues.length
+ const v=vues[id]
+ el('liste').value=id
+ el('index').textContent=deux(id+1)+' / '+vues.length+'    ·    '+(id<6?'Le chevet':id<12?'Le vol':'À pied')
+ el('titre').textContent=v.titre
+ el('texte').textContent=v.leg
+ el('chiffre').textContent='Cycles  /  '+v.format.join(' × ')+' px  /  '+v.k
+ el('vignette').src=fichiers[v.source]
+ el('credit').textContent=v.credit[0]+' · '+v.credit[1]
+ const actif=id<6?0:id<12?6:12
+ for(const b of tous('[data-i]'))b.setAttribute('aria-pressed',+b.dataset.i===actif)
+ const r=el('atlas')
+ for(const b of r.children)b.setAttribute('aria-pressed',b===r.children[id])
+ r.scrollLeft=r.children[id].offsetLeft-r.offsetLeft-r.clientWidth/2+r.children[id].clientWidth/2
+ voir(mode)
+}
+function agrandir(){
+ plein=!plein
+ document.body.classList.toggle('fige',plein)
+ el('figure').classList.toggle('plein',plein)
+ el('zoom').textContent=plein?'×':'⛶'
+ el('zoom').setAttribute('aria-label',plein?'Réduire':'Agrandir')
+ taille()
+}
+vues.forEach((v,i)=>{
+ const nom=deux(i+1)+' · '+v.titre
+ el('liste').add(new Option(nom,i))
+ const b=document.createElement('button'), image=document.createElement('img'),label=document.createElement('span')
+ image.src=fichiers[v.apres];image.alt=''
+ label.textContent=deux(i+1);b.title=nom;b.setAttribute('aria-label',nom)
+ b.append(image,label);b.onclick=()=>ouvrir(i);el('atlas').append(b)
+})
+el('liste').onchange=e=>ouvrir(+e.target.value)
+el('curseur').oninput=glisser
+el('prec').onclick=()=>ouvrir(id-1)
+el('suiv').onclick=()=>ouvrir(id+1)
+el('ref').onclick=()=>voir(mode==='source'?'mix':'source')
+el('zoom').onclick=agrandir
+for(const b of tous('[data-mode]'))b.onclick=()=>voir(b.dataset.mode)
+for(const b of tous('[data-i]'))b.onclick=()=>{mode='mix';ouvrir(+b.dataset.i)}
+window.addEventListener('resize',taille)
+document.addEventListener('keydown',e=>{
+ if(e.key==='Escape'&&plein)agrandir()
+ if(e.target.matches('input,select')||e.altKey||e.ctrlKey||e.metaKey)return
+ if(e.key==='ArrowRight'||e.key==='ArrowLeft'){
+  e.preventDefault();ouvrir(id+(e.key==='ArrowRight'?1:-1))
+ }
+})
+ouvrir(0)
+</script></html>

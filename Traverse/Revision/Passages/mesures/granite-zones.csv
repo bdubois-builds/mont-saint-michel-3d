@@ -1,0 +1,49 @@
+vue,zone,description,pixels,R,V,B,L,a,b,b_q25,b_q75,b_coeur
+AlSepPhoenix,T,"Beffroi, au-dessus des arcades",1120,171.0,138.0,104.0,59.788,7.619,22.616,21.277,24.358,22.758
+AlSepPhoenix,P1,"Fût E01, sous la pointe",672,205.0,169.0,129.0,71.556,7.064,25.335,23.973,26.961,25.184
+AlSepPhoenix,P2,"Fût E02, sous la pointe",688,207.0,172.0,132.0,72.418,6.812,24.998,23.396,27.485,24.727
+AlSepPhoenix,P3,"Tour E03, souche haute",2310,144.0,115.0,94.0,50.685,7.821,18.788,15.045,25.478,18.186
+AlSepPhoenix,P4,"Culée E04, derrière le jour",580,167.0,133.0,96.0,57.883,7.869,24.48,22.17,25.782,25.039
+AlSepPhoenix,P5,"Culée E05, au droit du jour",552,199.0,160.5,118.0,68.589,8.016,27.643,26.33,28.399,27.704
+AlSepPhoenix,M1,Parement au-dessus de la première ogive,893,172.0,137.0,104.0,59.756,8.602,24.028,23.038,24.981,24.055
+AlSepPhoenix,M2,Parement au-dessus de la deuxième ogive,810,82.0,72.0,70.0,31.503,3.979,2.364,1.858,2.949,2.423
+AlSepPhoenix,M3,Parement au-dessus de la troisième ogive,418,46.0,46.0,52.0,19.221,1.661,-3.281,-3.661,-3.059,-3.276
+AlSepPhoenix,J1,Piédroit gauche de la première baie,747,76.0,68.0,67.0,29.701,3.454,1.204,-0.001,3.901,1.17
+AlSepPhoenix,A1,Voussure gauche de la première ogive,395,176.0,140.0,103.0,60.581,8.382,25.086,20.969,28.473,25.619
+AlSepPhoenix,A2,Bandeau au-dessus des ajours entre E04 et E05,144,153.0,118.0,69.0,52.033,8.182,33.255,27.684,34.747,34.112
+Zairon,T,"Beffroi, au-dessus des arcades",648,81.0,65.0,48.0,28.83,3.062,12.873,11.376,15.282,12.781
+Zairon,P1,"Fût E01, sous la pointe",253,143.0,122.0,100.0,52.466,4.774,16.857,10.693,21.453,18.823
+Zairon,P2,"Fût E02, sous la pointe",336,118.0,98.0,87.0,43.281,5.238,11.042,6.15,19.609,11.247
+Zairon,P3,"Tour E03, souche haute",851,113.0,93.0,81.0,40.922,7.185,11.141,8.039,14.047,10.979
+Zairon,P4,"Culée E04, derrière le jour",360,62.0,51.0,47.0,22.408,4.242,3.145,2.555,7.142,3.102
+Zairon,P5,"Culée E05, au droit du jour",410,51.0,39.0,37.0,17.157,4.71,3.122,0.958,4.58,3.263
+Zairon,M1,Parement au-dessus de la première ogive,198,107.0,79.5,61.0,36.339,9.217,14.89,13.479,16.377,14.89
+Zairon,M2,Parement au-dessus de la deuxième ogive,315,77.0,56.0,49.0,25.669,7.791,7.165,5.748,9.588,7.193
+Zairon,M3,Parement au-dessus de la troisième ogive,135,51.0,42.0,42.0,18.057,4.266,2.853,0.964,4.237,2.291
+Zairon,J1,Piédroit gauche de la première baie,354,62.0,53.5,54.0,23.16,4.21,2.88,0.719,6.408,2.923
+Zairon,A1,Voussure gauche de la première ogive,179,106.0,88.0,77.0,38.955,6.397,8.159,5.639,10.89,8.145
+Zairon,A2,Bandeau au-dessus des ajours entre E04 et E05,120,53.0,38.0,27.0,16.752,3.291,4.493,2.69,9.336,4.671
+avant,T,"Beffroi, au-dessus des arcades",1120,132.0,127.0,123.0,53.542,0.924,3.175,2.487,4.056,3.232
+avant,P1,"Fût E01, sous la pointe",798,152.0,140.0,128.5,58.94,2.051,7.125,5.703,8.317,7.262
+avant,P2,"Fût E02, sous la pointe",731,169.0,158.0,147.0,65.721,1.917,6.976,6.256,7.56,6.984
+avant,P3,"Tour E03, souche haute",2345,144.0,134.0,120.0,56.344,1.793,8.621,6.677,10.224,8.625
+avant,P4,"Culée E04, derrière le jour",754,112.0,105.0,103.0,44.98,1.753,2.123,1.297,2.922,2.17
+avant,P5,"Culée E05, au droit du jour",1035,129.0,116.0,105.0,49.593,3.068,7.343,6.464,8.212,7.343
+avant,M1,Parement au-dessus de la première ogive,893,128.0,106.0,84.0,46.376,4.969,14.775,13.712,16.907,14.658
+avant,M2,Parement au-dessus de la deuxième ogive,810,134.0,112.0,87.0,48.653,4.647,16.825,15.617,18.258,16.825
+avant,M3,Parement au-dessus de la troisième ogive,437,122.0,101.0,79.0,44.465,4.492,15.484,14.058,17.36,15.419
+avant,J1,Piédroit gauche de la première baie,639,138.0,118.0,95.0,50.905,3.524,14.765,12.739,16.84,15.017
+avant,A1,Voussure gauche de la première ogive,292,156.0,139.0,118.5,58.814,3.693,13.165,11.774,14.532,13.283
+avant,A2,Bandeau au-dessus des ajours entre E04 et E05,286,157.0,143.0,129.0,60.247,3.013,8.97,8.225,9.646,8.917
+apres,T,"Beffroi, au-dessus des arcades",1120,132.0,127.0,123.0,53.539,0.922,3.171,2.476,4.044,3.2
+apres,P1,"Fût E01, sous la pointe",798,152.0,140.0,128.5,58.961,2.06,7.141,5.667,8.289,7.261
+apres,P2,"Fût E02, sous la pointe",731,169.0,158.0,147.0,65.745,1.912,6.976,6.268,7.564,7.0
+apres,P3,"Tour E03, souche haute",2345,161.0,146.0,129.0,61.532,1.806,8.586,6.148,9.805,8.579
+apres,P4,"Culée E04, derrière le jour",754,112.0,106.0,103.0,45.26,1.561,1.965,1.247,2.66,1.983
+apres,P5,"Culée E05, au droit du jour",1035,129.0,116.0,105.0,49.618,3.047,7.343,6.461,8.213,7.332
+apres,M1,Parement au-dessus de la première ogive,893,122.0,109.0,99.0,46.968,3.207,7.355,6.824,7.89,7.345
+apres,M2,Parement au-dessus de la deuxième ogive,810,127.0,115.0,106.0,49.352,2.711,7.086,6.655,7.367,7.096
+apres,M3,Parement au-dessus de la troisième ogive,437,118.0,105.0,91.0,45.235,3.054,9.172,8.616,9.729,9.149
+apres,J1,Piédroit gauche de la première baie,639,133.0,122.0,111.0,51.873,2.055,6.954,4.129,7.847,7.029
+apres,A1,Voussure gauche de la première ogive,292,153.0,141.0,128.0,59.25,2.491,8.401,7.147,9.617,8.802
+apres,A2,Bandeau au-dessus des ajours entre E04 et E05,286,157.0,143.0,129.0,60.247,2.879,8.791,8.09,9.607,8.783

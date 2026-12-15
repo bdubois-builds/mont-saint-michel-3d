@@ -1,0 +1,38 @@
+{
+  "volumes_m3": {
+    "Montée • grille du haut de la Grande Rue": 0.007098603418782294,
+    "Montée • retour du giron au jardin": 0.04199397220398571
+  },
+  "jardin": {
+    "points_praticables": 105,
+    "ecart_max_m": 0.000362396240234375
+  },
+  "fonte": {
+    "points_praticables": 281,
+    "ecart_max_m": 0.016689300537109375
+  },
+  "coupe": [
+    {
+      "x": 71.26,
+      "y": 65.26,
+      "avant": 33.154266357421875,
+      "apres": 33.154266357421875
+    },
+    {
+      "x": 71.53,
+      "y": 65.26,
+      "avant": 32.75395584106445,
+      "apres": 32.92599868774414
+    },
+    {
+      "x": 71.75,
+      "y": 65.26,
+      "avant": 32.74226760864258,
+      "apres": 32.74226760864258
+    }
+  ],
+  "lit_grille": {
+    "rayons": 16384,
+    "marge_min_m": 0.0011037157211575277
+  }
+}

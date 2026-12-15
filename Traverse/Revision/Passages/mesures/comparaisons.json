@@ -1,0 +1,564 @@
+[
+  {
+    "vue": "13-AlSepPhoenix",
+    "avant": "2e52dec6acf17a902e85b76898588dc0c4dc3017848df67af258bbf2991df6b5",
+    "apres": "c144b931684a03a163fb912315174efaf0d350ac1f42ede5962991007ef4486a",
+    "camera_identique": true,
+    "camera": "Relecture • 13-AlSepPhoenix",
+    "position": [
+      105.92124938964844,
+      -333.2805480957031,
+      17.02019500732422
+    ],
+    "rotation": [
+      0.6125618815422058,
+      0.7798203229904175,
+      0.10810043662786484,
+      0.07044568657875061
+    ],
+    "projection": "PERSP",
+    "focale": 273.5762939453125,
+    "decalage": [
+      0.0,
+      0.0
+    ],
+    "exposition": 0.20000000298023224,
+    "taille": [
+      1280,
+      851
+    ],
+    "echantillons": 7,
+    "temoin": "references/Chevet.jpg",
+    "sha_photo": "0df1991554eaa049c35c8c9fc66d0f3538b46286bcc29befa3e088cc45828219"
+  },
+  {
+    "vue": "D1-Oculus",
+    "avant": "481756cb7a3530969723741085ca0c9b9c52e6e422f023710c1c75e30c70f05b",
+    "apres": "555aea275a727d1faf3e3f2bdbeead59ac341bc31b1a1161daf1f199a9d2e42d",
+    "camera_identique": true,
+    "camera": "Relecture • D1-Oculus",
+    "position": [
+      105.92124938964844,
+      -333.2805480957031,
+      17.02019500732422
+    ],
+    "rotation": [
+      0.6125618815422058,
+      0.7798203229904175,
+      0.10810043662786484,
+      0.07044568657875061
+    ],
+    "projection": "PERSP",
+    "focale": 1000.5076293945312,
+    "decalage": [
+      -1.4657143354415894,
+      -0.26428571343421936
+    ],
+    "exposition": 0.20000000298023224,
+    "taille": [
+      990,
+      750
+    ],
+    "echantillons": 6,
+    "temoin": "references/Chevet.jpg",
+    "sha_photo": "0df1991554eaa049c35c8c9fc66d0f3538b46286bcc29befa3e088cc45828219"
+  },
+  {
+    "vue": "08-Dentelle",
+    "avant": "e443f3ef4710538b77e73b7a2d30bd2fdb4f834c7254a9cd43c6dc73d0d97e97",
+    "apres": "8e445922825faf094f50e54b06231579a4fd37ee08e42a8f04b07cc78fde82e3",
+    "camera_identique": true,
+    "camera": "Relecture • 08-Dentelle",
+    "position": [
+      29.0,
+      -23.0,
+      96.69999694824219
+    ],
+    "rotation": [
+      0.6864751577377319,
+      0.6903045177459717,
+      0.16205261647701263,
+      0.161153644323349
+    ],
+    "projection": "PERSP",
+    "focale": 72.19405364990234,
+    "decalage": [
+      0.0,
+      0.0
+    ],
+    "exposition": 0.20000000298023224,
+    "taille": [
+      848,
+      657
+    ],
+    "echantillons": 6,
+    "temoin": "references/abbatiale-exterieur-fleche_010.jpg",
+    "sha_photo": "1355ece4e27fe49f183c7a01e3d84e2288a9d20b7990ba9bb77cf559289b32f7"
+  },
+  {
+    "vue": "05-Sud",
+    "avant": "e82b0b4e78fa1e88a7faba6d51bd9ba755f20393496198a59551312ac461bd85",
+    "apres": "af395918361a380d71a419d0fa8568b15bd6513d0b800c9c29c2754577a078aa",
+    "camera_identique": true,
+    "camera": "Relecture • 05-Sud",
+    "position": [
+      47.0,
+      -114.0,
+      92.0
+    ],
+    "rotation": [
+      0.6706339716911316,
+      0.7289252877235413,
+      0.10122046619653702,
+      0.09312596917152405
+    ],
+    "projection": "PERSP",
+    "focale": 110.5241470336914,
+    "decalage": [
+      0.0,
+      0.0
+    ],
+    "exposition": 0.20000000298023224,
+    "taille": [
+      990,
+      553
+    ],
+    "echantillons": 6,
+    "temoin": "references/Chevet.jpg",
+    "sha_photo": "0df1991554eaa049c35c8c9fc66d0f3538b46286bcc29befa3e088cc45828219"
+  },
+  {
+    "vue": "07-Chevet",
+    "avant": "f041727060ad253ce1efba38cd8e9710d47e666aad16f61557fe1083c7bf6487",
+    "apres": "76437300fa8a2de1d25dbd8c9fb8563497633639e034d118766431e99add91ad",
+    "camera_identique": true,
+    "camera": "Relecture • 07-Chevet",
+    "position": [
+      61.79999923706055,
+      27.399999618530273,
+      98.0999984741211
+    ],
+    "rotation": [
+      0.3574555516242981,
+      0.37581971287727356,
+      0.6195061206817627,
+      0.5892344117164612
+    ],
+    "projection": "PERSP",
+    "focale": 41.39716720581055,
+    "decalage": [
+      0.0,
+      0.0
+    ],
+    "exposition": 0.20000000298023224,
+    "taille": [
+      990,
+      697
+    ],
+    "echantillons": 6,
+    "temoin": "references/abbatiale-exterieur-fleche_010.jpg",
+    "sha_photo": "1355ece4e27fe49f183c7a01e3d84e2288a9d20b7990ba9bb77cf559289b32f7"
+  },
+  {
+    "vue": "09-Ogives",
+    "avant": "2746057ecf0b71b25ec1e212fd55b46c44feffe6e32332b77daff862b4129fed",
+    "apres": "6d9774a4e9eb7aa727a6bf63e51595efe44c054517c8ee51362e3583b0285b7d",
+    "camera_identique": true,
+    "camera": "Relecture • 09-Ogives",
+    "position": [
+      8.0,
+      -10.0,
+      96.0
+    ],
+    "rotation": [
+      0.5727845430374146,
+      0.7888854146003723,
+      -0.18017682433128357,
+      -0.13082069158554077
+    ],
+    "projection": "PERSP",
+    "focale": 40.42866134643555,
+    "decalage": [
+      0.0,
+      0.0
+    ],
+    "exposition": 0.20000000298023224,
+    "taille": [
+      848,
+      657
+    ],
+    "echantillons": 6,
+    "temoin": "references/abbatiale-exterieur-fleche_010.jpg",
+    "sha_photo": "1355ece4e27fe49f183c7a01e3d84e2288a9d20b7990ba9bb77cf559289b32f7"
+  },
+  {
+    "vue": "01-Arrivee",
+    "avant": "5d9c2ef2a2563462a0b0ff8a82d05a1f417e288dfafacd0ca95aa08f6d29e88f",
+    "apres": "2e6d14714dc34a047c0ea2f4bbcfaf547f78968e2c0b828644019039bc1d4e5d",
+    "camera_identique": true,
+    "camera": "Relecture • 01-Arrivee",
+    "position": [
+      106.47000122070312,
+      14.800000190734863,
+      25.739999771118164
+    ],
+    "rotation": [
+      0.775540828704834,
+      0.6142796874046326,
+      0.07705701887607574,
+      0.12352747470140457
+    ],
+    "projection": "PERSP",
+    "focale": 15.5,
+    "decalage": [
+      0.0,
+      0.0
+    ],
+    "exposition": 0.6899999976158142,
+    "taille": [
+      1000,
+      418
+    ],
+    "echantillons": 6,
+    "temoin": "references/photos/1546.jpg",
+    "sha_photo": "505fde469252fc65f31854e1bcf14907190395143bbbd7a074a87b8e91491784",
+    "trame": 1279,
+    "temps_s": 53.291666666666664,
+    "sha_v18": "2571b1fb8552d1f29c1ced3d12f8854ad543bb9d8b326f5b240da18365cbfe77"
+  },
+  {
+    "vue": "02-Ruelle",
+    "avant": "fca58d6e55d03655f51d735250a7e519857c07d02d64403adfc704ca7048978e",
+    "apres": "c49b85d07f870a999f57715a66399a45d31f97c7bd755e205a60f436a21493ce",
+    "camera_identique": true,
+    "camera": "Relecture • 02-Ruelle",
+    "position": [
+      102.75399780273438,
+      24.209999084472656,
+      25.09000015258789
+    ],
+    "rotation": [
+      0.6489303112030029,
+      0.7380025386810303,
+      0.13631442189216614,
+      0.1251404732465744
+    ],
+    "projection": "PERSP",
+    "focale": 16.239999771118164,
+    "decalage": [
+      0.0,
+      0.0
+    ],
+    "exposition": 0.6899999976158142,
+    "taille": [
+      1000,
+      418
+    ],
+    "echantillons": 6,
+    "temoin": "references/photos/1533.jpg",
+    "sha_photo": "7a1afd74f882dd202c788eab35b53a5983796110264cf2089b8c9c3405579c1d",
+    "trame": 1300,
+    "temps_s": 54.166666666666664,
+    "sha_v18": "12a1f70d95607577e195b71afa104307b36fce8c43353681e759eb6d4007cb89"
+  },
+  {
+    "vue": "03-Coude",
+    "avant": "7e8cbacb9840e45e0f04bf05678ebdeb08aeeb013d2267a53788ba042acde55b",
+    "apres": "b3e4aeb8804d7307ceb15ec1686015a34dee5f04bcd6d4ba997a39f5a0e84301",
+    "camera_identique": true,
+    "camera": "Relecture • 03-Coude",
+    "position": [
+      89.2249984741211,
+      46.7599983215332,
+      29.857999801635742
+    ],
+    "rotation": [
+      0.5913527011871338,
+      0.7214331030845642,
+      0.27685999870300293,
+      0.23061828315258026
+    ],
+    "projection": "PERSP",
+    "focale": 16.0,
+    "decalage": [
+      0.0,
+      0.0
+    ],
+    "exposition": 0.6899999976158142,
+    "taille": [
+      1000,
+      418
+    ],
+    "echantillons": 6,
+    "temoin": "references/photos/1552.jpg",
+    "sha_photo": "5f0d20c0e355c94f7ba0a813bfcf84a4968f9c7e61f9cf4b11e0d38c3862b341",
+    "trame": 1339,
+    "temps_s": 55.791666666666664,
+    "sha_v18": "be4a3f0ae74b3a397efe068c080c6217dc7445cbd13ebe1d9ef201f5b73ebff6"
+  },
+  {
+    "vue": "04-Jardin",
+    "avant": "6f456afa4e27419bf21bb92b0566de3654d6dd43402af86630d3f952d9272342",
+    "apres": "619ec24f276a727ea9bca0fd58ca4c3c44d23861e98917a4ab8828b258739dc6",
+    "camera_identique": true,
+    "camera": "Relecture • 04-Jardin",
+    "position": [
+      73.02999877929688,
+      63.5,
+      35.257999420166016
+    ],
+    "rotation": [
+      0.4934835433959961,
+      0.6632949113845825,
+      0.44462427496910095,
+      0.34470728039741516
+    ],
+    "projection": "PERSP",
+    "focale": 15.300000190734863,
+    "decalage": [
+      0.0,
+      0.0
+    ],
+    "exposition": 0.6899999976158142,
+    "taille": [
+      1000,
+      418
+    ],
+    "echantillons": 6,
+    "temoin": "references/photos/1536.jpg",
+    "sha_photo": "55f307a5953990e2b6e28f6953230faf95adfeed5a8fb085e81bcd5b5e8a2e6e",
+    "trame": 1368,
+    "temps_s": 57.0,
+    "sha_v18": "09f54e1981b04901bc4e98a6e579bb5bedbe0302fb2e259dcbeda62073b7c215"
+  },
+  {
+    "vue": "05-Palier",
+    "avant": "517ebd90a9fdf20d8d4472770c56419229febd5996c94e36f4a5766277f0e043",
+    "apres": "6c6d8bb8ee2b3b00f64f718ede83158e4188f94f819d9eeb5c94da5a832790b3",
+    "camera_identique": true,
+    "camera": "Relecture • 05-Palier",
+    "position": [
+      66.9800033569336,
+      66.41000366210938,
+      37.369998931884766
+    ],
+    "rotation": [
+      0.4045388996601105,
+      0.5475931763648987,
+      0.5848638415336609,
+      0.4409356713294983
+    ],
+    "projection": "PERSP",
+    "focale": 16.040000915527344,
+    "decalage": [
+      0.0,
+      0.0
+    ],
+    "exposition": 0.6899999976158142,
+    "taille": [
+      1000,
+      418
+    ],
+    "echantillons": 6,
+    "temoin": "references/photos/1537.jpg",
+    "sha_photo": "85bef87a180003f835a92060d636d011522b5ec19d8497cbf7524bffb433a114",
+    "trame": 1379,
+    "temps_s": 57.458333333333336,
+    "sha_v18": "354a17e330fa019405ce7843d2cb336167effed3fd0fc8f714ddf92f9f4db16e"
+  },
+  {
+    "vue": "06-Chatelet",
+    "avant": "776d4b8d0485c3cc1eb7c0eb49e809f1bbf0398196fbc851fa89107e2d9cebbc",
+    "apres": "cd2b72a3ee8ed1ee59f4a66c3c6dfc70287d215c260d8f160c4166f07eb3b83b",
+    "camera_identique": true,
+    "camera": "Relecture • 06-Chatelet",
+    "position": [
+      49.95500183105469,
+      52.119998931884766,
+      45.310001373291016
+    ],
+    "rotation": [
+      0.0069981226697564125,
+      0.007345701567828655,
+      0.8252286911010742,
+      0.5647076368331909
+    ],
+    "projection": "PERSP",
+    "focale": 15.9399995803833,
+    "decalage": [
+      0.0,
+      0.0
+    ],
+    "exposition": 0.6899999976158142,
+    "taille": [
+      1000,
+      418
+    ],
+    "echantillons": 6,
+    "temoin": "references/photos/1012.jpg",
+    "sha_photo": "da9d6436bcdb0eede63813df52fe442037a9fea085dafca7efe6c0de67789a19",
+    "trame": 1417,
+    "temps_s": 59.041666666666664,
+    "sha_v18": "5d7b90ed0a9f78610b1e73172c831b63e8731efed2131240280be9a7f1010253"
+  },
+  {
+    "vue": "S1-Pavage",
+    "avant": "d4979529cba514e9552c440f5f36d13db2568c0a603b99ee90daf049c842cbf5",
+    "apres": "07b615c26a81eff6d405bcd2a02eda57231a7310d5a68980afac8c6fc6b99206",
+    "camera_identique": true,
+    "camera": "Relecture • S1-Pavage",
+    "position": [
+      102.55000305175781,
+      23.979999542236328,
+      23.8700008392334
+    ],
+    "rotation": [
+      0.7488537430763245,
+      0.6395807862281799,
+      0.11277700215578079,
+      0.13204509019851685
+    ],
+    "projection": "PERSP",
+    "focale": 18.316932678222656,
+    "decalage": [
+      0.0,
+      0.0
+    ],
+    "exposition": 0.5799999833106995,
+    "taille": [
+      840,
+      560
+    ],
+    "echantillons": 5,
+    "temoin": "references/photos/1533.jpg",
+    "sha_photo": "7a1afd74f882dd202c788eab35b53a5983796110264cf2089b8c9c3405579c1d"
+  },
+  {
+    "vue": "S2-Jardin",
+    "avant": "dc524859518610b36ba41ab493059505d0dcecd1ddebf54678d136e6b00d71ba",
+    "apres": "b5388d6f522e823bc99bfd2ecdbfb855e024ad8d66e0079329ceaed30c78a5fa",
+    "camera_identique": true,
+    "camera": "Relecture • S2-Jardin",
+    "position": [
+      77.7699966430664,
+      59.04999923706055,
+      32.41999816894531
+    ],
+    "rotation": [
+      0.6193894147872925,
+      0.725213348865509,
+      0.22865669429302216,
+      0.19529081881046295
+    ],
+    "projection": "PERSP",
+    "focale": 18.316932678222656,
+    "decalage": [
+      0.0,
+      0.0
+    ],
+    "exposition": 0.5799999833106995,
+    "taille": [
+      840,
+      560
+    ],
+    "echantillons": 5,
+    "temoin": "references/photos/1553.jpg",
+    "sha_photo": "305e93628fd85205adad139b9b0124b8dc46fdd41fe9388016156938fdd068b6"
+  },
+  {
+    "vue": "S3-Portillon",
+    "avant": "66281b71638e885d141d4cdbb02e67fb126ebc188ca5e4be49ba2284c6f87985",
+    "apres": "dd4bf8a963ef35992836559e196b270f4a7202b045c891f8127aabcf2d1f6b28",
+    "camera_identique": true,
+    "camera": "Relecture • S3-Portillon",
+    "position": [
+      68.33000183105469,
+      66.31999969482422,
+      36.400001525878906
+    ],
+    "rotation": [
+      0.3044177293777466,
+      0.3044177293777466,
+      0.6382240056991577,
+      0.6382240056991577
+    ],
+    "projection": "PERSP",
+    "focale": 18.316932678222656,
+    "decalage": [
+      0.0,
+      0.0
+    ],
+    "exposition": 0.5799999833106995,
+    "taille": [
+      840,
+      560
+    ],
+    "echantillons": 5,
+    "temoin": "references/photos/1556.jpg",
+    "sha_photo": "54d389c322bf88502f62707ed5f2b67f167d76e08f75933cbb88ee4e94bc057c"
+  },
+  {
+    "vue": "S4-Volee",
+    "avant": "af5359135612b2ef7501eff898f3e4cdb91e2ce20f3b840e18869fd8fee784ee",
+    "apres": "2482d6a7f314f71407b29a28f4fdbb59a37fa297a2f936c4d729829c98476ba9",
+    "camera_identique": true,
+    "camera": "Relecture • S4-Volee",
+    "position": [
+      50.220001220703125,
+      60.599998474121094,
+      41.380001068115234
+    ],
+    "rotation": [
+      0.05966508388519287,
+      0.07500918209552765,
+      -0.7790046334266663,
+      -0.6196495294570923
+    ],
+    "projection": "PERSP",
+    "focale": 18.316932678222656,
+    "decalage": [
+      0.0,
+      0.0
+    ],
+    "exposition": 0.5799999833106995,
+    "taille": [
+      840,
+      560
+    ],
+    "echantillons": 5,
+    "temoin": "references/photos/1442.jpg",
+    "sha_photo": "919e8eab698c6e18e96a65a4df87c62bb8bee0501694673602641403bc067fa3"
+  },
+  {
+    "vue": "D2-Porte",
+    "avant": "a5e7be9d1018a34652c5165090d91274b915c5acff75a2f298e2b06efae89081",
+    "apres": "8ba30e21a96ed0242802db2008025b59decf6beedc121b5ed1ad4a0644992dd7",
+    "camera_identique": true,
+    "camera": "Relecture • D2-Porte",
+    "position": [
+      49.779998779296875,
+      40.25,
+      50.15999984741211
+    ],
+    "rotation": [
+      0.0021571952383965254,
+      0.003749055089429021,
+      -0.8667543530464172,
+      -0.4987165033817291
+    ],
+    "projection": "PERSP",
+    "focale": 19.643552780151367,
+    "decalage": [
+      0.0,
+      0.0
+    ],
+    "exposition": 0.6100000143051147,
+    "taille": [
+      990,
+      818
+    ],
+    "echantillons": 6,
+    "temoin": "references/photos/1016.jpg",
+    "sha_photo": "5299456353d8717b3bdccf987a2a22b250a046bc81ebbdd1ba57734a50292b83"
+  }
+]

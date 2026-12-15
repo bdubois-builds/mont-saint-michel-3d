@@ -1,0 +1,91 @@
+{
+  "taille": [
+    1280,
+    851
+  ],
+  "bandes": {
+    "gauche": [
+      [
+        42,
+        509,
+        50,
+        541
+      ],
+      [
+        28,
+        509,
+        36,
+        541
+      ]
+    ],
+    "droite": [
+      [
+        145,
+        495,
+        153,
+        541
+      ],
+      [
+        158,
+        495,
+        166,
+        541
+      ]
+    ],
+    "bas droit": [
+      [
+        165,
+        604,
+        191,
+        611
+      ],
+      [
+        165,
+        590,
+        191,
+        597
+      ]
+    ]
+  },
+  "ordre": [
+    "reprise autour des baies",
+    "maçonnerie voisine"
+  ],
+  "mesure": "Médiane de L* dans chaque bande, puis reprise moins maçonnerie voisine. Le contrôle cœur retranche un pixel à chaque bord.",
+  "camera": {
+    "camera": "Relecture • 13-AlSepPhoenix",
+    "position": [
+      105.92124938964844,
+      -333.2805480957031,
+      17.02019500732422
+    ],
+    "rotation": [
+      0.6125618815422058,
+      0.7798203229904175,
+      0.10810043662786484,
+      0.07044568657875061
+    ],
+    "projection": "PERSP",
+    "focale": 273.5762939453125,
+    "decalage": [
+      0.0,
+      0.0
+    ],
+    "exposition": 0.20000000298023224,
+    "taille": [
+      1280,
+      851
+    ],
+    "echantillons": 7
+  },
+  "avant": {
+    "ecart_L": 20.68,
+    "ecart_L_coeur": 21.072,
+    "ecart_b": 9.787
+  },
+  "apres": {
+    "ecart_L": 0.754,
+    "ecart_L_coeur": 1.693,
+    "ecart_b": 0.494
+  }
+}

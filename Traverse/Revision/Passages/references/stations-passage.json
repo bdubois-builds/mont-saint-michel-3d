@@ -1,0 +1,319 @@
+{
+  "1545": {
+    "fichier": "Traverse/Construction/Rue/zones/haut/vues-haut.json",
+    "pose": {
+      "key": "t117f",
+      "pid": "e28f872e-521b-492a-ae61-959b60bfd7a7",
+      "gx": 110.28,
+      "gy": 9.22,
+      "x": 109.62,
+      "y": 9.0,
+      "z": 19.63,
+      "az": 312,
+      "d": 0.7,
+      "rue": "Grande Rue",
+      "fish": 17.7,
+      "pitch": -4.0
+    }
+  },
+  "1546": {
+    "fichier": "Traverse/Construction/Rue/zones/haut/vues-haut.json",
+    "pose": {
+      "key": "t119f",
+      "pid": "991ca510-da37-44ff-ae2c-34935125cb7f",
+      "gx": 104.52,
+      "gy": 19.5,
+      "x": 104.49,
+      "y": 19.35,
+      "z": 21.51,
+      "az": 328,
+      "d": 0.1,
+      "rue": "Grande Rue",
+      "fish": 17.7,
+      "pitch": -4.0
+    }
+  },
+  "1533": {
+    "fichier": "Traverse/Construction/Rue/vues_panoramax.json",
+    "pose": {
+      "key": "t120",
+      "photo": "de9dcec2-7799-4236-b687-3848df6e22f0",
+      "x": 102.55,
+      "y": 23.98,
+      "z": 22.32,
+      "az": 332,
+      "pitch": -4.0,
+      "fish": 17.7,
+      "ecart_gps_m": 0.4,
+      "voie": "Grande Rue"
+    }
+  },
+  "1548": {
+    "fichier": "Traverse/Construction/Rue/zones/haut/vues-haut.json",
+    "pose": {
+      "key": "t121f",
+      "pid": "e915d354-74e5-4d39-b826-f9673412267f",
+      "gx": 101.39,
+      "gy": 29.74,
+      "x": 100.66,
+      "y": 29.57,
+      "z": 22.98,
+      "az": 319,
+      "d": 0.8,
+      "rue": "Grande Rue",
+      "fish": 17.7,
+      "pitch": -4.0
+    }
+  },
+  "1534": {
+    "fichier": "Traverse/Construction/Rue/vues_panoramax.json",
+    "pose": {
+      "key": "t123",
+      "photo": "2281ff15-65be-463e-92e8-4cfeee7d41a2",
+      "x": 96.56,
+      "y": 37.87,
+      "z": 24.37,
+      "az": 302,
+      "pitch": -4.0,
+      "fish": 17.7,
+      "ecart_gps_m": 0.8,
+      "voie": "Grande Rue"
+    }
+  },
+  "1550": {
+    "fichier": "Traverse/Construction/Rue/zones/haut/vues-haut.json",
+    "pose": {
+      "key": "t124f",
+      "pid": "7aa9a3c9-9ea1-433f-bdb4-eb09d385b330",
+      "gx": 94.26,
+      "gy": 41.46,
+      "x": 94.24,
+      "y": 41.49,
+      "z": 25.46,
+      "az": 341,
+      "d": 0.0,
+      "rue": "Grande Rue",
+      "fish": 17.7,
+      "pitch": -4.0
+    }
+  },
+  "1551": {
+    "fichier": "Traverse/Construction/Rue/zones/haut/vues-haut.json",
+    "pose": {
+      "key": "t125f",
+      "pid": "319526ef-dfb9-4ed0-be37-bd83dfe72326",
+      "gx": 93.84,
+      "gy": 44.19,
+      "x": 92.91,
+      "y": 43.13,
+      "z": 25.74,
+      "az": 313,
+      "d": 1.4,
+      "rue": "Grande Rue",
+      "fish": 17.7,
+      "pitch": -4.0
+    }
+  },
+  "1552": {
+    "fichier": "Traverse/Construction/Rue/zones/haut/vues-haut.json",
+    "pose": {
+      "key": "t127f",
+      "pid": "a24002aa-ad03-4a35-82f9-743b934e255c",
+      "gx": 90.64,
+      "gy": 49.59,
+      "x": 88.55,
+      "y": 47.3,
+      "z": 27.39,
+      "az": 310,
+      "d": 3.1,
+      "rue": "Grande Rue",
+      "fish": 17.7,
+      "pitch": -4.0
+    }
+  },
+  "1553": {
+    "fichier": "Traverse/Construction/Rue/zones/haut/vues-haut.json",
+    "pose": {
+      "key": "t128f",
+      "pid": "077bdcd7-b773-428f-b172-b09f3329b3df",
+      "gx": 84.17,
+      "gy": 58.95,
+      "x": 80.18,
+      "y": 55.9,
+      "z": 30.22,
+      "az": 298,
+      "d": 5.0,
+      "rue": "Grande Rue",
+      "fish": 17.7,
+      "pitch": -4.0
+    }
+  },
+  "1554": {
+    "fichier": "Traverse/Construction/Rue/zones/haut/vues-haut.json",
+    "pose": {
+      "key": "t129f",
+      "pid": "edc4dfa6-6220-4682-882e-3bfb880687ad",
+      "gx": 81.1,
+      "gy": 61.73,
+      "x": 77.77,
+      "y": 59.05,
+      "z": 30.87,
+      "az": 291,
+      "d": 4.3,
+      "rue": "Grande Rue",
+      "fish": 17.7,
+      "pitch": -4.0
+    }
+  },
+  "1555": {
+    "fichier": "Traverse/Construction/Rue/zones/haut/vues-haut.json",
+    "pose": {
+      "key": "t130f",
+      "pid": "599a88d9-a302-43e7-8e7f-f7107801a009",
+      "gx": 77.41,
+      "gy": 64.18,
+      "x": 75.13,
+      "y": 62.49,
+      "z": 31.82,
+      "az": 291,
+      "d": 2.8,
+      "rue": "Grande Rue",
+      "fish": 17.7,
+      "pitch": -4.0
+    }
+  },
+  "1536": {
+    "fichier": "Traverse/Construction/Rue/vues_panoramax.json",
+    "pose": {
+      "key": "t131",
+      "photo": "a8037ee8-ecde-42c6-808b-d86e18c4e714",
+      "x": 72.86,
+      "y": 65.55,
+      "z": 32.69,
+      "az": 281,
+      "pitch": -4.0,
+      "fish": 17.7,
+      "ecart_gps_m": 1.5,
+      "voie": "Grande Rue"
+    }
+  },
+  "1556": {
+    "fichier": "Traverse/Construction/Rue/zones/haut/vues-haut.json",
+    "pose": {
+      "key": "t133f",
+      "pid": "f831496b-1e1c-4e1b-a410-06679044dc92",
+      "gx": 68.06,
+      "gy": 67.11,
+      "x": 68.33,
+      "y": 66.32,
+      "z": 34.85,
+      "az": 256,
+      "d": 0.8,
+      "rue": "Grande Rue",
+      "fish": 17.7,
+      "pitch": -4.0
+    }
+  },
+  "1537": {
+    "fichier": "Traverse/Construction/Rue/vues_panoramax.json",
+    "pose": {
+      "key": "t134",
+      "photo": "3d8b6ee6-719c-4d35-9bbd-7346a5e07d71",
+      "x": 64.39,
+      "y": 64.97,
+      "z": 36.06,
+      "az": 259,
+      "pitch": -4.0,
+      "fish": 17.7,
+      "ecart_gps_m": 1.0,
+      "voie": "Grande Rue"
+    }
+  },
+  "1557": {
+    "fichier": "Traverse/Construction/Rue/zones/haut/vues-haut.json",
+    "pose": {
+      "key": "t135f",
+      "pid": "e540c6c9-92d2-43cb-b30e-714ade973bcc",
+      "gx": 61.11,
+      "gy": 65.25,
+      "x": 61.24,
+      "y": 64.24,
+      "z": 37.25,
+      "az": 263,
+      "d": 1.0,
+      "rue": "Grande Rue",
+      "fish": 17.7,
+      "pitch": -4.0
+    }
+  },
+  "1190": {
+    "fichier": "Traverse/Construction/Rue/zones/remparts/vues-remparts.json",
+    "pose": {
+      "key": "t166",
+      "x": 58.49,
+      "y": 60.99,
+      "z": 38.28,
+      "az": 341,
+      "pitch": -4,
+      "fish": 17.7,
+      "pid": "c39179fb-98f4-4725-962a-960bf6daa21b",
+      "src": "thosam"
+    }
+  },
+  "1182": {
+    "fichier": "Traverse/Construction/Rue/zones/remparts/vues-remparts.json",
+    "pose": {
+      "key": "t138",
+      "x": 54.25,
+      "y": 60.15,
+      "z": 39.56,
+      "az": 170,
+      "pitch": -4,
+      "fish": 17.7,
+      "pid": "3f8586af-c45b-4a4b-a362-b810cc276e6a",
+      "src": "thosam"
+    }
+  },
+  "1189": {
+    "fichier": "Traverse/Construction/Rue/zones/remparts/vues-remparts.json",
+    "pose": {
+      "key": "t164",
+      "x": 53.87,
+      "y": 49.84,
+      "z": 41.51,
+      "az": 4,
+      "pitch": -4,
+      "fish": 17.7,
+      "pid": "02fbc89b-f0a8-4b71-8c02-de09b62cbef0",
+      "src": "thosam"
+    }
+  },
+  "1183": {
+    "fichier": "Traverse/Construction/Rue/zones/remparts/vues-remparts.json",
+    "pose": {
+      "key": "t141",
+      "x": 54.26,
+      "y": 44.73,
+      "z": 42.54,
+      "az": 146,
+      "pitch": -4,
+      "fish": 17.7,
+      "pid": "096b6735-ec44-4c83-a398-a4956fdc3a9f",
+      "src": "thosam"
+    }
+  },
+  "1188": {
+    "fichier": "Traverse/Construction/Rue/zones/remparts/vues-remparts.json",
+    "pose": {
+      "key": "t161",
+      "x": 57.01,
+      "y": 29.97,
+      "z": 44.3,
+      "az": 349,
+      "pitch": -4,
+      "fish": 17.7,
+      "pid": "406dd68a-266e-4f61-9871-196e3fe67a00",
+      "src": "thosam"
+    }
+  }
+}

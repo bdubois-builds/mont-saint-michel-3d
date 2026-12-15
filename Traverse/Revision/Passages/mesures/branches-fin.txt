@@ -1,0 +1,15 @@
+b58c1d15c3fd5083a8d333a04caac7343a713bd6	refs/heads/film/archives-montage
+db1ad656e6bcc55062256897ab6d447d63a44b30	refs/heads/film/archives-v16
+921c5019351a6419e149944125a0e6ad4ffe68e6	refs/heads/film/archives-v17
+8be29f87518c5dc5c0ba16e0c24473f35b952f63	refs/heads/film/archives-v18
+f0bd39a4659012071a6d898d8f1465695708f535	refs/heads/fix/fleche-cloitre
+ea08238042af1363ee2c57b07826a3bdb834ed94	refs/heads/fix/mur-tour-360
+fbae0de2d133d5e4a7d322cd567a9358fc913a62	refs/heads/main
+3bc787dd3e7abf622205caa7ab0fc43d6a4fd0ff	refs/heads/pilot/tourelle-escalier
+9c10f135f342b193250aa4532757080eabd9d236	refs/heads/references/par-zone
+671753af704cd33098d928ce187bba39703cd67d	refs/heads/references/photo-benchmark
+adde956ce0a8cf862423f6f9b4c0da56f5341514	refs/heads/rue-fidelite-photos
+671753af704cd33098d928ce187bba39703cd67d	refs/pull/1/head
+f0bd39a4659012071a6d898d8f1465695708f535	refs/pull/2/head
+ea08238042af1363ee2c57b07826a3bdb834ed94	refs/pull/3/head
+3bc787dd3e7abf622205caa7ab0fc43d6a4fd0ff	refs/pull/4/head
