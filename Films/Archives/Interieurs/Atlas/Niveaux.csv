@@ -1,0 +1,9 @@
+﻿Coupe,Bâtiment,Intervalle,Pixel initial,Pixel final,px par m,Archives (m),Modèle (m),Archives moins modèle (m)
+C58,Est,Bas au milieu,1572,1309,34.5,7.623,7.57,0.053
+C58,Est,Milieu en haut,1309,985,34.5,9.391,9.0,0.391
+C59,Ouest,Bas au milieu,1553,1249,34.9,8.711,8.56,0.151
+C59,Ouest,Milieu en haut,1249,975,34.9,7.851,8.01,-0.159
+G134E,Est,Bas au milieu,2734,2231,68.2,7.375,7.57,-0.195
+G134E,Est,Milieu en haut,2231,1611,68.2,9.091,9.0,0.091
+G134O,Ouest,Bas au milieu,2799,2208,68.2,8.666,8.56,0.106
+G134O,Ouest,Milieu en haut,2208,1641,68.2,8.314,8.01,0.304

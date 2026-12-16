@@ -1,0 +1,22 @@
+Recalcul de 150 décalages depuis les matrices · 32 appuis, 110 témoins, 8 exclus au pli.
+B · 0/81 impacts
+Avant-salle · 6/81 impacts
+Chevaliers · 81/81 impacts
+Descente V04–05 · 2 725 contrôles, hauteur libre minimale mesurée de 2,61 m.
+Abbatiale · 2540 polylignes DXF en mètres conformes aux intersections JSON.
+Bas · 1570 polylignes DXF en mètres conformes aux intersections JSON.
+Cellier · 727 polylignes DXF en mètres conformes aux intersections JSON.
+Chevaliers · 4694 polylignes DXF en mètres conformes aux intersections JSON.
+Cloitre · 2233 polylignes DXF en mètres conformes aux intersections JSON.
+Est · 2378 polylignes DXF en mètres conformes aux intersections JSON.
+Haut · 10163 polylignes DXF en mètres conformes aux intersections JSON.
+Hotes · 3043 polylignes DXF en mètres conformes aux intersections JSON.
+Merveille · 2634 polylignes DXF en mètres conformes aux intersections JSON.
+Milieu · 4998 polylignes DXF en mètres conformes aux intersections JSON.
+Ouest · 2631 polylignes DXF en mètres conformes aux intersections JSON.
+Profil-V04 · 278 polylignes DXF en mètres conformes aux intersections JSON.
+Transept · 3682 polylignes DXF en mètres conformes aux intersections JSON.
+Atlas · 15 pages A3 paysage, 25 liens HTTPS contrôlés sur leur structure.
+Registre · 11 feuilles, réouverture réussie.
+Empreintes SHA-256 des 24 fichiers documentaires vérifiées.
+Lecteur autonome · 12 planches, 150 repères, sélection du portail, calques, 243 sondes et liens directs contrôlés dans un DOM simulé.

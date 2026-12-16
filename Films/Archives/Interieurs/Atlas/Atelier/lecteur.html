@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Le Mont-Saint-Michel · Atlas comparé</title>
+<style>
+*{box-sizing:border-box}body{--vert:#163e3c;--roux:#9f4824;margin:0;background:#f6f4ed;color:var(--vert);font:15px system-ui,sans-serif}
+main{max-width:1600px;margin:auto;padding:22px 3.7vw 25px}a{color:inherit;text-underline-offset:4px}b{font-weight:620}
+header,footer,.rang,.barre,nav,.liens{display:flex;align-items:center;gap:14px;justify-content:space-between;flex-wrap:wrap}
+nav,.liens{justify-content:flex-start}header,footer{border-bottom:1px solid #c2c9bd;padding-bottom:17px}
+footer{border-top:1px solid #c2c9bd;border-bottom:0;margin-top:18px;padding-top:16px;font-size:13px}
+.mark,small{font-weight:700;text-transform:uppercase;font-size:11px;letter-spacing:.142em;color:var(--roux)}
+header nav{font-size:13px}h1,h2{font:normal clamp(30px,3.1vw,51px)/1.1 Georgia,serif;letter-spacing:-.025em;margin:20px 0}
+h2{font-size:26px;margin:8px 0 10px}section{display:grid;grid-template-columns:minmax(0,1fr) 324px;gap:23px}
+#carte{position:relative;overflow:hidden;background:#ede9dc;border:1px solid #c7c7b7;height:clamp(520px,67vh,850px)}
+canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}
+button,select{font:inherit;min-height:37px;border:1px solid #a6b9af;background:#fffef8;color:var(--vert);border-radius:4px;cursor:pointer;padding:6px 12px}
+button:hover,button:focus-visible,button[aria-pressed="true"]{background:var(--vert);color:white}
+.barre{margin-bottom:15px}.barre nav{gap:6px}.zoom{display:flex;gap:5px;position:absolute;top:14px;right:12px}.zoom button{box-shadow:0 2px 5px #28363014;font-size:16px}
+#echelle{position:absolute;bottom:12px;left:14px;padding:5px 11px;background:#fffef5ed;color:#234;font-size:12px;pointer-events:none}
+#jauge{height:7px;border:1.5px solid;border-top:0;margin:4px 0}
+aside{align-self:start}select{width:100%;margin:7px 0 12px;font-size:14px}p{line-height:1.5;margin:8px 0 14px}
+hr{height:1px;background:#c4c9be;border:0;margin:14px 0}
+input{accent-color:var(--vert)}input[type=range]{width:100%;margin:9px 0}input[type=checkbox]{margin:0 6px 0 0;width:16px;height:16px;vertical-align:middle}
+.mini,.leg{font-size:13px;line-height:1.5;color:#425957}.leg{display:flex;gap:10px 17px;flex-wrap:wrap;margin-top:9px}
+.leg i{display:inline-block;height:10px;width:10px;border-radius:50%;margin-right:5px}.ligne{display:flex;gap:15px;flex-wrap:wrap;margin-top:7px}
+#note{font-size:14px;background:#e6ebe2;padding:11px 14px;border-left:3px solid #34736c}
+#remarque{color:var(--roux);font-size:13px;min-height:24px;margin-top:7px}
+a:focus-visible,input:focus-visible,canvas:focus-visible{outline:3px solid #d9793d}
+@media(max-width:930px){section{grid-template-columns:1fr;gap:12px}#carte{height:52vh;min-height:343px}button{padding:6px 10px}aside{display:flex;flex-direction:column}.barre{gap:9px}#note{margin:4px 0}hr{margin:9px 0}.leg{margin-bottom:0}h1{margin:16px 0}}
+</style></head><body>
+<main>
+<header><span class="mark">Mont-Saint-Michel &nbsp; / &nbsp; Atelier de restitution</span><nav><a href="%%RAW%%Atlas.pdf">Atlas PDF</a><a href="%%GH%%/DXF">Plans DXF</a><a href="%%RAW%%Controles.csv">Mesures CSV</a></nav></header>
+<h1>Les plans anciens et la maquette</h1>
+<div class="barre"><nav id="familles" aria-label="Niveaux"><button data-n="0">Cloître</button><button data-n="2">Étage intermédiaire</button><button data-n="5">Soubassements</button><button data-n="8">Coupes</button></nav>
+<nav><button id="tout">Vue générale</button><button id="degre">Descente</button><button id="nord">Trente-Cierges</button></nav></div>
+<section><div>
+<div id="carte"><canvas id="plan" tabindex="0" aria-label="Superposition du plan et de la coupe de Blender. Flèches pour déplacer, plus et moins pour zoomer."></canvas>
+<div class="zoom"><button id="moins" aria-label="Réduire">−</button><button id="zero" aria-label="Recentrer">Centrer</button><button id="plus" aria-label="Agrandir">+</button></div>
+<div id="echelle"><span id="metre"></span><div id="jauge"></div></div></div>
+<div class="leg"><span><i style="background:#2a2922"></i>Archive</span><span><i style="background:#007671"></i>Maquette</span><span><i style="background:#135685"></i>Appui de calage</span><span><i style="background:#cc5415"></i>Point de contrôle</span></div>
+<div class="mini" id="remarque" aria-live="polite"></div></div>
+<aside>
+<label for="choix"><small>Choisir une planche</small></label><select id="choix"></select>
+<div class="rang"><label for="dosage">Archive</label><label for="dosage">Blender</label></div><input id="dosage" type="range" min="0" max="100" value="54" aria-label="Fondu de l’archive à la maquette">
+<div class="ligne"><label><input type="checkbox" checked id="points">Repères</label><label><input type="checkbox" id="facades">Enveloppe</label></div>
+<label id="profondeur" style="display:block;margin-top:12px" class="mini"><input id="cote" type="checkbox"> <span id="cotelib"></span></label><hr><small id="no"></small><h2 id="titre"></h2><div id="source" class="mini"></div>
+<p id="texte"></p><div aria-live="polite" id="note"></div>
+<p class="mini" id="meth"></p>
+<a id="lien" class="mini" target="_blank" rel="noopener">Ouvrir la source complète ↗</a>
+</aside></section>
+<footer><span>Scène 00 du master 27 · Repère des Hôtes · Mesures en mètres</span><span>Les écarts de superposition restent à vérifier sur place.</span></footer>
+</main><script>
+'use strict';
+const [fiches,dessins]=%%DATA%%;
+const el=x=>document.getElementById(x),pl=el('plan'),ctx=pl.getContext('2d'),choix=el('choix');
+let i=0,f,archive,cx,cy,s=1,w,h,pm,selection=null,glisse=null,start=null,trace=[];
+const ecran=([x,y])=>[(x-cx)*pm+w*.5,(cy-y)*pm+h*.5];
+const fr=x=>x.toFixed(2).replace('.',',');
+function cadre([a,b,c,d]){cx=(a+c)/2;cy=(b+d)/2;s=1;taille=[c-a,d-b];dessiner()}
+let taille=[75,33];
+function chemin(q,col,ep){
+ ctx.strokeStyle=col;ctx.lineWidth=ep;ctx.beginPath();
+ q.forEach(r=>{r.forEach((p,j)=>{let [x,y]=ecran(p);if(j)ctx.lineTo(x,y);else ctx.moveTo(x,y)})});ctx.stroke()
+}
+function disque(x,y,c,r){ctx.fillStyle=c;ctx.strokeStyle='#fffaf0';ctx.lineWidth=1.25;ctx.beginPath();ctx.arc(x,y,r,0,2*Math.PI);ctx.fill();ctx.stroke()}
+function dessiner(){
+ if(!f)return;
+ const d=Math.min(window.devicePixelRatio||1,2);
+ w=pl.clientWidth;h=pl.clientHeight;pl.width=w*d;pl.height=h*d;
+ ctx.setTransform(d,0,0,d,0,0);ctx.fillStyle='#f7f4eb';ctx.fillRect(0,0,w,h);
+ pm=.94*s*Math.min(w/taille[0],h/taille[1]);let val=+el('dosage').value/100;
+ if(archive.naturalWidth&&val<1){
+  const [a,b,c]=f.coins.map(ecran);ctx.save();ctx.globalAlpha=1-val*.99;
+  ctx.transform(b[0]-a[0],b[1]-a[1],c[0]-a[0],c[1]-a[1],...a);ctx.drawImage(archive,0,0,1,1);ctx.restore()
+ }
+ const localplan=el('cote').checked;
+ el('cotelib').textContent='Coupe basse · Z actuel '+f.alt[localplan?1:0]+' m HT';
+ let m=dessins[localplan?f.focal:f.geo];
+ ctx.globalAlpha=Math.min(1,val*1.85);
+ if(el('facades').checked)chemin(m.Enveloppe||[],'#8c7966',.84);
+ for(const k of ['Architecture','Galerie'])chemin(m[k]||[],'#006964',Math.min(2.2,.84+pm*.017));
+ ctx.globalAlpha=1;trace=[];
+ if(f.pli.length){ctx.setLineDash([6,5]);chemin([f.pli],'#8f4c27',1.8);ctx.setLineDash([])}
+ if(el('points').checked){
+  f.points.forEach((p,j)=>{
+   let [x,y]=ecran(p),[u,v]=ecran(p.slice(2));trace.push([x,y,j]);
+   let c=p[4]==='appui'?'#135685':p[4]==='pli'?'#848075':'#c54910';
+   ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(u,v);ctx.strokeStyle=c;ctx.lineWidth=1.8;ctx.stroke();
+   disque(u,v,c,selection===j?6:3.7);if(pm>17)disque(x,y,'#03615c',2.6);
+   if(selection===j){ctx.beginPath();ctx.arc(x,y,12,0,2*Math.PI);ctx.strokeStyle=c;ctx.stroke()}
+  });
+  if(f.trajet.length){
+   chemin([f.trajet],'#a64520',2.1)
+   f.trajet.forEach((pt,j)=>{
+    let [x,y]=ecran(pt);disque(x,y,'#163e3c',9);ctx.textAlign='center';ctx.font='bold 11px system-ui';ctx.fillStyle='#fff';ctx.fillText(j?'B':'A',x,y+4)
+   })
+  }
+  if(pm>9)f.sondes.forEach(([a,b,touche])=>{
+   let [x,y]=ecran([a,b]);ctx.fillStyle=touche?'#006964':'#c54910';
+   let r=Math.max(1,Math.min(5,.085*pm));ctx.beginPath();ctx.arc(x,y,r,0,2*Math.PI);ctx.fill()
+  });
+  f.rep.forEach(([a,b,id])=>{let [x,y]=ecran([a,b]);if(f.sondes.length&&pm>9)y+=(id==='T'?1:-1)*(1.8*pm+11);disque(x,y,'#933d26',11);ctx.textAlign='center';ctx.font='bold 13px system-ui';ctx.fillStyle='#fff';ctx.fillText(id,x,y+4)})
+ }
+ let bar=[.5,1,2,5,10,20,50].filter(q=>q*pm<=134).pop()||.5;
+ el('jauge').style.width=bar*pm+'px';el('metre').textContent=String(bar).replace('.',',')+' m';
+}
+function voir(n,special=false){
+ i=n;f=fiches[n];el('cote').checked=n<2;el('profondeur').style.display=n<8?'block':'none';selection=null;choix.value=String(n);
+ el('no').textContent='Planche '+String(n+1).padStart(2,'0')+' / '+fiches.length;
+ el('titre').textContent=f.nom;el('source').textContent=f.sous;el('lien').href=f.source;el('texte').textContent=f.texte;el('meth').textContent=f.methode;
+ el('remarque').textContent=f.pli.length?'La ligne brisée signale la coupure entre les pages. Les points gris sont exclus du bilan.':'Glisser pour parcourir le dessin. Utiliser la molette ou les boutons pour zoomer.';
+ el('note').textContent=special==='descente'?'A · Abbatiale. B · Galerie sud du cloître. Dans Blender, les dix hauteurs descendent de 1,72 m. Sur les cinq lignes centrales testées, la plus petite hauteur libre mesurée atteint 2,61 m. Voir l’atlas page 13.':special?'B · Chapelle, aucun impact sur 81 sondes. V · Avant-salle, 6 impacts au bord du vestibule. T · Chevaliers, 81 impacts. Vert pour un contact, rouille pour un vide.':f.points.length?'Sélectionner un point pour lire l’écart après superposition.':'Le sol intermédiaire sert de référence verticale. Comparer les hauteurs entre sols.';
+ archive=new Image();archive.onload=dessiner;
+ document.querySelectorAll('[data-n]').forEach(b=>b.setAttribute('aria-pressed',Number(b.dataset.n)===(i<2?0:i<5?2:i<8?5:8)));
+ archive.src=f.image;cadre(special==='descente'?[-10,-24,11,-4]:special?[-11,-23,21,9]:f.cadre);
+ try{history.replaceState(null,'','#'+(special==='descente'?'Descente':special?'Trente-Cierges':f.id))}catch(e){/* fichier hors ligne */}
+}
+function zoom(k,x=w/2,y=h/2){let z=Math.max(.5,Math.min(16,s*k));cx+=(x-w/2)*(1-s/z)/pm;cy-=(y-h/2)*(1-s/z)/pm;s=z;dessiner()}
+function local(e){let r=pl.getBoundingClientRect();return [e.clientX-r.left,e.clientY-r.top]}
+pl.onpointerdown=e=>{pl.setPointerCapture(e.pointerId);start=glisse=local(e)};
+pl.onpointermove=e=>{if(!glisse)return;let p=local(e);cx-=(p[0]-glisse[0])/pm;cy+=(p[1]-glisse[1])/pm;glisse=p;dessiner()};
+pl.onpointerup=e=>{
+ let [x,y]=local(e);glisse=null;
+ if(!start||Math.hypot(start[0]-x,start[1]-y)>6)return;
+ let q=trace.map(([a,b,j])=>{let [u,v]=ecran(f.points[j].slice(2));return [Math.min(Math.hypot(a-x,b-y),Math.hypot(u-x,v-y)),j]}).sort((a,b)=>a[0]-b[0])[0];
+ if(q&&q[0]<15){selection=q[1];let a=f.points[selection];el('note').textContent=a[5]+' · '+a[6]+' · '+a[4]+' · '+a[7]+' m. '+(a[4]==='pli'?'Valeur exclue du bilan.':'ΔX '+fr(a[2]-a[0])+' m, ΔY '+fr(a[3]-a[1])+' m.');dessiner()}
+};
+pl.onpointercancel=()=>glisse=null;
+pl.onwheel=e=>{e.preventDefault();zoom(Math.exp(-e.deltaY*.0016),...local(e))};
+pl.onkeydown=e=>{if(e.key==='+'||e.key==='-')zoom(e.key==='+'?1.4:1/1.4);else if(e.key.startsWith('Arrow')){
+ e.preventDefault();cx+=(Number(e.key==='ArrowRight')-Number(e.key==='ArrowLeft'))*40/pm;cy+=(Number(e.key==='ArrowUp')-Number(e.key==='ArrowDown'))*40/pm;dessiner()}};
+fiches.forEach((a,n)=>choix.add(new Option(a.id+'  ·  '+a.nom,n)));
+choix.onchange=()=>voir(+choix.value);document.querySelectorAll('[data-n]').forEach(b=>b.onclick=()=>voir(+b.dataset.n));
+el('dosage').oninput=dessiner;el('cote').onchange=el('points').onchange=el('facades').onchange=dessiner;
+el('plus').onclick=()=>zoom(1.5);el('moins').onclick=()=>zoom(1/1.5);el('zero').onclick=()=>cadre(f.cadre);el('tout').onclick=()=>{el('cote').checked=false;cadre(f.global0)};
+el('degre').onclick=()=>{el('points').checked=true;voir(0,'descente')};
+el('nord').onclick=()=>{el('points').checked=true;voir(2,true)};
+window.onresize=dessiner;
+function hash(){let k=location.hash.slice(1);if(k==='Descente')voir(0,'descente');else if(k==='Trente-Cierges')voir(2,true);else voir(Math.max(0,fiches.findIndex(g=>g.id===k)))}
+window.onhashchange=hash;hash();
+</script></body></html>
