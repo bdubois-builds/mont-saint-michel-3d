@@ -1,5 +1,11 @@
 # Le Mont-Saint-Michel en 3D
 
+## Du promenoir aux Trente-Cierges
+
+[**Parcourir les huit coupes**](https://bdubois-builds.github.io/mont-saint-michel-3d/raccord-trente-cierges.html) · [Caméra Blender de 42 s](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Raccord-TC/Traversee.blend) · [Écorché](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Raccord-TC/Coupe-D.blend) · [Carnet A3](Films/Archives/Interieurs/Raccord-TC/Raccord-Trente-Cierges.pdf) · [Fiche de relevé](Films/Archives/Interieurs/Raccord-TC/Fiche-de-releve.pdf) · [Dossier complet](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Raccord-TC-Atelier.zip)
+
+Une variante autonome relie les scènes 27 et 28. Les [plans et mesures](Films/Archives/Interieurs/Raccord-TC/LIRE-MOI.md) confrontent la position de la colonne et les niveaux aux dessins de Corroyer et de Gout. Le master conserve la disposition antérieure.
+
 ## Notre-Dame des Trente-Cierges · scène 28
 
 [**Visiter la chapelle et comparer les plans**](https://bdubois-builds.github.io/mont-saint-michel-3d/visite-trente-cierges.html) · [Blender autonome](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Trente-Cierges/Visite-Trente-Cierges.blend) · [Carnet de restitution](Films/Archives/Interieurs/Trente-Cierges/Carnet-Trente-Cierges.pdf) · [Dossier de travail](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Trente-Cierges-Atelier.zip)
