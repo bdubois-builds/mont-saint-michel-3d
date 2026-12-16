@@ -94,3 +94,22 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 
 7 images POP Mémoire sont listées dans « manifest_partie.csv » (source « pop-memoire » ; 7 en rôle primaire, 1 à confirmer). Les fichiers ne sont pas copiés ici : ils sont dans « ../../documents/pop-memoire/images/ » (nom = référence de la notice, par exemple « APMH00321511.jpg »). Crédit : © Ministère de la Culture (France), Médiathèque du patrimoine et de la photographie, publiées avec l'accord du ministère.
 <!-- POP-20261215-END -->
+
+<!-- AJOUT-20261216-PONT3-BEGIN -->
+## Ajout du 16 décembre 2026 : gravures, dessins et photos anciennes de histoirepontorson.eu
+
+8 image(s) ajoutée(s) à cette partie, indexée(s) dans manifest.csv et manifest_partie.csv :
+
+| Rôle | Source | Titre | Fichier | Taille |
+|---|---|---|---|---|
+| primaire | pontorson-ad50 | Mont Saint-Michel – Le Château (septembre 1872) [1 Fi 5-1149] | plans/ad50_1-fi-5-1149_le-chateau-1872.jpg | 2740×3720 |
+| primaire | pontorson-ad50 | Le Château – Mont Saint-Michel (septembre 1872) [1 Fi 5-1150] | plans/ad50_1-fi-5-1150_le-chateau-1872-b.jpg | 2696×2098 |
+| primaire | pontorson-ad50 | Entrée du château du Mont Saint-Michel (septembre 1872) [1 Fi 5-1153] | plans/ad50_1-fi-5-1153_entree-du-chateau-1872.jpg | 2734×3650 |
+| primaire | pontorson-ad50 | Le château – Mont Saint-Michel vu du côté de la forêt (septembre 1872) [1 Fi 5-1154] | plans/ad50_1-fi-5-1154_chateau-vu-du-cote-de-la-foret-1872.jpg | 2842×3765 |
+| secondaire | pontorson-ad50 | Les vestiges du grand degré extérieur et le châtelet (1872-1888) [28 Fi 120] | plans/ad50_28-fi-120_vestiges-grand-degre-et-chatelet.jpg | 3936×5477 |
+| primaire | pontorson-ad50 | Le châtelet du Mont Saint-Michel (1872-1888) [28 Fi 198] | plans/ad50_28-fi-198_chatelet.jpg | 3960×5375 |
+| primaire | pontorson-ad50 | Le châtelet du Mont Saint-Michel (1871) [28 Fi 36] | plans/ad50_28-fi-36_chatelet-1871.jpg | 3898×4924 |
+| primaire | pontorson-bm-grenoble | Mont-Saint-Michel – La grande porte (1890-1926) [Pv 9×18 Ferrand Oprime.255] | plans/bmgrenoble_pv-9x18-ferrand-oprime-255_grande-porte-1890-1926.jpg | 1629×1435 |
+
+Fichiers originaux sans suffixe, téléchargés depuis histoirepontorson.eu (reproductions de documents des Archives départementales de la Manche, de la BnF, des bibliothèques municipales de Grenoble, Rouen et du Havre, de l’IGN, des Archives nationales et d’une collection privée). Les conditions de réutilisation de ces reproductions n’ont pas été vérifiées. Trois images sont la même image qu’une image POP déjà présente, en plus haute définition : 1 Fi 5-523 (Bouet, extérieur de l’abside) pour AP07R06572 (508×750), 1 Fi 5-533 (côté Est) pour AP07R06365 (750×506) et 28 Fi 89 (terrasse de l’ouest) pour AP66N00024 (674×512). Sur la planche de Bouet 1 Fi 5-525, le dessin de droite est le même que AP07R06570 (541×750) ; le dessin de gauche (porte d’entrée de l’abbaye) est nouveau. Non ajoutés : 1 Fi 5-1215 (3820×2863), copie plus petite et coloriée de la gravure de Jollain 1 Fi 5-426 (7231×5540) ajoutée ici ; 1 Fi 6-544, image de confrérie de saint Michel terrassant le dragon, qui ne montre pas le monument ; 5 Fi 88, lithographie des « Vues pittoresques de la Manche » qui montre Pontorson et non le Mont.
+<!-- AJOUT-20261216-PONT3-END -->

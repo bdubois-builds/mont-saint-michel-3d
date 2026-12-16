@@ -96,3 +96,18 @@ Source : LiDAR HD IGN, dalle 0367-6847 (mission 25LHDEE, 4 mars 2026, Licence Ou
 - `contact_sheet.jpg` : 36 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.
 - `manifest_partie.csv` : une ligne par image (licence, URL, horodatage).
 - Les fichiers de commons/, panoramax/, video/ sont des liens physiques vers les originaux (pas de copie).
+
+<!-- AJOUT-20261216-PONT3-BEGIN -->
+## Ajout du 16 décembre 2026 : gravures, dessins et photos anciennes de histoirepontorson.eu
+
+4 image(s) ajoutée(s) à cette partie, indexée(s) dans manifest.csv et manifest_partie.csv :
+
+| Rôle | Source | Titre | Fichier | Taille |
+|---|---|---|---|---|
+| primaire | pontorson-ad50 | Album photos familiaux Adrien Javary, Saint-Malo et le Mont-Saint-Michel [06] : tour et maisons du village (1875-1900) [1 Num 2009 / 69 à 127] | plans/ad50_1-num-2009-69-127_javary-saint-malo-06-tour-et-maisons.jpg | 2036×2863 |
+| primaire | pontorson-ad50 | Album photos familiaux Adrien Javary, Saint-Malo et le Mont-Saint-Michel [07] : escalier sous voûte (1875-1900) [1 Num 2009 / 69 à 127] | plans/ad50_1-num-2009-69-127_javary-saint-malo-07-escalier-voute.jpg | 2000×3029 |
+| primaire | pontorson-bnf | Mont-Saint-Michel – La fille devant une pompe à eau, photographie de presse, agence Rol (22/09/1922) [EI-13 (944)] | plans/bnf_ei-13-944_rol-1922-fille-pompe-a-eau.jpg | 5757×8180 |
+| primaire | pontorson-ad50 | Une rue du Mont Saint-Michel (1872-1888) [28 Fi 181] | plans/ad50_28-fi-181_une-rue-du-mont.jpg | 2416×3250 |
+
+Fichiers originaux sans suffixe, téléchargés depuis histoirepontorson.eu (reproductions de documents des Archives départementales de la Manche, de la BnF, des bibliothèques municipales de Grenoble, Rouen et du Havre, de l’IGN, des Archives nationales et d’une collection privée). Les conditions de réutilisation de ces reproductions n’ont pas été vérifiées. Trois images sont la même image qu’une image POP déjà présente, en plus haute définition : 1 Fi 5-523 (Bouet, extérieur de l’abside) pour AP07R06572 (508×750), 1 Fi 5-533 (côté Est) pour AP07R06365 (750×506) et 28 Fi 89 (terrasse de l’ouest) pour AP66N00024 (674×512). Sur la planche de Bouet 1 Fi 5-525, le dessin de droite est le même que AP07R06570 (541×750) ; le dessin de gauche (porte d’entrée de l’abbaye) est nouveau. Non ajoutés : 1 Fi 5-1215 (3820×2863), copie plus petite et coloriée de la gravure de Jollain 1 Fi 5-426 (7231×5540) ajoutée ici ; 1 Fi 6-544, image de confrérie de saint Michel terrassant le dragon, qui ne montre pas le monument ; 5 Fi 88, lithographie des « Vues pittoresques de la Manche » qui montre Pontorson et non le Mont.
+<!-- AJOUT-20261216-PONT3-END -->

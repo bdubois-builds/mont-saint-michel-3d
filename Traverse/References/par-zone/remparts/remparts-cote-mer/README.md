@@ -93,3 +93,20 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 
 Les plans des Archives départementales de la Manche et l'estampe de Belot sont des reproductions publiées par histoirepontorson.eu (fichier original sans suffixe). Les fichiers POP restent dans `documents/pop-memoire/images/`.
 <!-- AJOUT-20261215-NUIT-END -->
+
+<!-- AJOUT-20261216-PONT3-BEGIN -->
+## Ajout du 16 décembre 2026 : gravures, dessins et photos anciennes de histoirepontorson.eu
+
+6 image(s) ajoutée(s) à cette partie, indexée(s) dans manifest.csv et manifest_partie.csv :
+
+| Rôle | Source | Titre | Fichier | Taille |
+|---|---|---|---|---|
+| primaire | pontorson-ad50 | Les remparts entre la tour de l’Arcade et la tour de la Liberté (affouillements au pied des murailles) (1885) [28 Fi 155] | plans/ad50_28-fi-155_remparts-arcade-liberte-affouillements-1885.jpg | 3975×3306 |
+| primaire | pontorson-ad50 | Les remparts du bastion de la tour Boucle à la tour du Nord (1872-1888) [28 Fi 187] | plans/ad50_28-fi-187_remparts-bastion-boucle-tour-du-nord.jpg | 3932×3081 |
+| primaire | pontorson-ad50 | Les courtines et la tour Claudine vues de l’entrée du ravelin (en arrière-plan, Tombelaine) (1872-1888) [28 Fi 234] | plans/ad50_28-fi-234_courtines-tour-claudine-entree-ravelin.jpg | 3901×2870 |
+| primaire | pontorson-ad50 | Les remparts de la porte de l’Avancée à la tour du Roi (1872-1888) [28 Fi 54] | plans/ad50_28-fi-54_remparts-porte-avancee-tour-du-roi.jpg | 3956×3073 |
+| primaire | pontorson-bm-grenoble | Mont-Saint-Michel – La tour du moulin (1890-1926) [Pv 9×18 Ferrand Oprime.254] | plans/bmgrenoble_pv-9x18-ferrand-oprime-254_tour-du-moulin-1890-1926.jpg | 1629×1435 |
+| primaire | pontorson-bm-grenoble | Mont-Saint-Michel – Vue sur les remparts et la passerelle (1890-1914) [Pv 8×16 Duchemin O prime.231] | plans/bmgrenoble_pv-8x16-duchemin-o-prime-231_1890-1914-remparts-et-passerelle.jpg | 1180×1140 |
+
+Fichiers originaux sans suffixe, téléchargés depuis histoirepontorson.eu (reproductions de documents des Archives départementales de la Manche, de la BnF, des bibliothèques municipales de Grenoble, Rouen et du Havre, de l’IGN, des Archives nationales et d’une collection privée). Les conditions de réutilisation de ces reproductions n’ont pas été vérifiées. Trois images sont la même image qu’une image POP déjà présente, en plus haute définition : 1 Fi 5-523 (Bouet, extérieur de l’abside) pour AP07R06572 (508×750), 1 Fi 5-533 (côté Est) pour AP07R06365 (750×506) et 28 Fi 89 (terrasse de l’ouest) pour AP66N00024 (674×512). Sur la planche de Bouet 1 Fi 5-525, le dessin de droite est le même que AP07R06570 (541×750) ; le dessin de gauche (porte d’entrée de l’abbaye) est nouveau. Non ajoutés : 1 Fi 5-1215 (3820×2863), copie plus petite et coloriée de la gravure de Jollain 1 Fi 5-426 (7231×5540) ajoutée ici ; 1 Fi 6-544, image de confrérie de saint Michel terrassant le dragon, qui ne montre pas le monument ; 5 Fi 88, lithographie des « Vues pittoresques de la Manche » qui montre Pontorson et non le Mont.
+<!-- AJOUT-20261216-PONT3-END -->

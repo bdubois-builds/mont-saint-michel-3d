@@ -75,3 +75,24 @@ Source : LiDAR HD IGN, dalle 0367-6847 (mission 25LHDEE, 4 mars 2026, Licence Ou
 - `contact_sheet.jpg` : 36 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.
 - `manifest_partie.csv` : une ligne par image (licence, URL, horodatage).
 - Les fichiers de commons/, panoramax/, video/ sont des liens physiques vers les originaux (pas de copie).
+
+<!-- AJOUT-20261216-PONT3-BEGIN -->
+## Ajout du 16 décembre 2026 : gravures, dessins et photos anciennes de histoirepontorson.eu
+
+10 image(s) ajoutée(s) à cette partie, indexée(s) dans manifest.csv et manifest_partie.csv :
+
+| Rôle | Source | Titre | Fichier | Taille |
+|---|---|---|---|---|
+| primaire | pontorson-ad50 | Mont Saint-Michel – La grande rue (septembre 1872) [1 Fi 5-1152] | plans/ad50_1-fi-5-1152_grande-rue-1872.jpg | 2758×3724 |
+| primaire | pontorson-ad50 | Dispute d’un seau dans la Grande Rue – Dubouchet père et fils (fin XIXe siècle) [1 Fi 5-536] | plans/ad50_1-fi-5-536_dispute-seau-grande-rue-dubouchet.jpg | 2864×4490 |
+| primaire | pontorson-bnf | Mont-Saint-Michel – Rue principale avec du monde, photographie de presse, agence Rol (22/09/1922) [EI-13 (944)] | plans/bnf_ei-13-944_rol-1922-rue-principale-avec-du-monde.jpg | 5690×8224 |
+| primaire | pontorson-bnf | Mont-Saint-Michel – Rue principale, hôtel Poulard, photographie de presse, agence Rol (22/09/1922) [EI-13 (944)] | plans/bnf_ei-13-944_rol-1922-rue-principale-hotel-poulard.jpg | 5769×8252 |
+| primaire | pontorson-bnf | Mont-Saint-Michel – Rue principale, photographie de presse, agence Rol (22/09/1922) [EI-13 (944)] | plans/bnf_ei-13-944_rol-1922-rue-principale.jpg | 5793×8192 |
+| primaire | pontorson-bnf | Mont-Saint-Michel – Rue principale et porte, photographie de presse, agence Rol (22/09/1922) [EI-13 (944)] | plans/bnf_ei-13-944_rol-1922-rue-principale-et-porte.jpg | 5805×8228 |
+| primaire | pontorson-ad50 | La grande rue de la ville (1872-1888) [28 Fi 179] | plans/ad50_28-fi-179_grande-rue-de-la-ville.jpg | 2506×3095 |
+| primaire | pontorson-ad50 | La grande rue (à droite, la maison de la Sirène), Neurdein (1872-1888) [28 Fi 57] | plans/ad50_28-fi-57_grande-rue-maison-de-la-sirene-neurdein.jpg | 3934×5059 |
+| primaire | pontorson-bm-grenoble | Mont-Saint-Michel – Rue principale (1890-1914) [Pv 8×16 Duchemin O prime.231] | plans/bmgrenoble_pv-8x16-duchemin-o-prime-231_1890-1914-rue-principale.jpg | 1218×1140 |
+| secondaire | pontorson-collection-privee | Mont-Saint-Michel – Hôtel Poulard | plans/collprivee_hotel-poulard.jpg | 1046×1656 |
+
+Fichiers originaux sans suffixe, téléchargés depuis histoirepontorson.eu (reproductions de documents des Archives départementales de la Manche, de la BnF, des bibliothèques municipales de Grenoble, Rouen et du Havre, de l’IGN, des Archives nationales et d’une collection privée). Les conditions de réutilisation de ces reproductions n’ont pas été vérifiées. Trois images sont la même image qu’une image POP déjà présente, en plus haute définition : 1 Fi 5-523 (Bouet, extérieur de l’abside) pour AP07R06572 (508×750), 1 Fi 5-533 (côté Est) pour AP07R06365 (750×506) et 28 Fi 89 (terrasse de l’ouest) pour AP66N00024 (674×512). Sur la planche de Bouet 1 Fi 5-525, le dessin de droite est le même que AP07R06570 (541×750) ; le dessin de gauche (porte d’entrée de l’abbaye) est nouveau. Non ajoutés : 1 Fi 5-1215 (3820×2863), copie plus petite et coloriée de la gravure de Jollain 1 Fi 5-426 (7231×5540) ajoutée ici ; 1 Fi 6-544, image de confrérie de saint Michel terrassant le dragon, qui ne montre pas le monument ; 5 Fi 88, lithographie des « Vues pittoresques de la Manche » qui montre Pontorson et non le Mont.
+<!-- AJOUT-20261216-PONT3-END -->

@@ -123,3 +123,39 @@ Les plans des Archives départementales de la Manche et l'estampe de Belot sont 
 
 Fichiers originaux sans suffixe, téléchargés depuis histoirepontorson.eu. Les plans de Desquesmes (1833), de Sagot (1850) et de Jaussaud dit Labé (1757) publiés sur ce site n'ont pas été ajoutés : le dépôt a déjà leurs originaux pleine définition (gallicahd_*), plus grands.
 <!-- AJOUT-20261215-NUIT2-END -->
+
+<!-- AJOUT-20261216-PONT3-BEGIN -->
+## Ajout du 16 décembre 2026 : gravures, dessins et photos anciennes de histoirepontorson.eu
+
+25 image(s) ajoutée(s) à cette partie, indexée(s) dans manifest.csv et manifest_partie.csv :
+
+| Rôle | Source | Titre | Fichier | Taille |
+|---|---|---|---|---|
+| secondaire | pontorson-ad50 | Le Mont Saint-Michel, bourg et abbaye d’hommes, ordre de Saint-Benoist, près de la côte de la Basse-Normandie (1690-1700) [1 Fi 5-1198] | plans/ad50_1-fi-5-1198_bourg-et-abbaye-1690-1700.jpg | 3436×2065 |
+| secondaire | pontorson-ad50 | Vue du Mont Saint-Michel, prise de Tombelaine (1843) [1 Fi 5-427] | plans/ad50_1-fi-5-427_vue-prise-de-tombelaine-1843.jpg | 3776×2783 |
+| secondaire | pontorson-ad50 | Mont Saint-Michel – Vue de la Merveille, G. Bouet (vers 1847), n° 4 [1 Fi 5-521] | plans/ad50_1-fi-5-521_bouet-vue-de-la-merveille.jpg | 2875×3631 |
+| secondaire | pontorson-ad50 | Mont Saint-Michel – Extérieur de l’abside, G. Bouet (vers 1847) [1 Fi 5-523] | plans/ad50_1-fi-5-523_bouet-exterieur-de-l-abside.jpg | 2696×3859 |
+| secondaire | pontorson-ad50 | Mont Saint-Michel – Porte d’entrée de l’abbaye ; escalier des contreforts, G. Bouet (vers 1847), n° 3 (planche de deux dessins) [1 Fi 5-525] | plans/ad50_1-fi-5-525_bouet-porte-entree-abbaye-escalier-contreforts.jpg | 3044×1875 |
+| secondaire | pontorson-ad50 | Mont Saint-Michel – Porte du Boulevard ; porte de la Herse, G. Bouet (vers 1847), n° 2 (planche de deux dessins) [1 Fi 5-528] | plans/ad50_1-fi-5-528_bouet-porte-du-boulevard-porte-de-la-herse.jpg | 2465×1507 |
+| secondaire | pontorson-ad50 | Dispute d’un seau dans la Grande Rue – Dubouchet père et fils (fin XIXe siècle) [1 Fi 5-536] | plans/ad50_1-fi-5-536_dispute-seau-grande-rue-dubouchet.jpg | 2864×4490 |
+| secondaire | pontorson-ad50 | L’Illustration – Maquette en relief du Mont-Saint-Michel exécutée vers 1700 par un moine de l’abbaye et conservée au musée des Invalides [1 Fi 5-557] | plans/ad50_1-fi-5-557_illustration-maquette-relief-vers-1700.jpg | 3000×2211 |
+| secondaire | pontorson-ad50 | Le Mont Saint-Michel – François Masurais (1874) [1 Fi 5-564] | plans/ad50_1-fi-5-564_masurais-1874.jpg | 3088×3969 |
+| primaire | pontorson-ad50 | Croquis d’architecture – Chaire extérieure du Mont-Saint-Michel, tour du Guet, porte de la Herse – Adrien Chancel (1884) [1 Fi 5-683] | plans/ad50_1-fi-5-683_chancel-croquis-chaire-exterieure-tour-guet-porte-herse.jpg | 3910×2528 |
+| secondaire | pontorson-ad50 | Mémoires de la Société des antiquaires de Normandie – Vue du Mont Saint-Michel – N. Périaux (1827) [1 Fi 5-989] | plans/ad50_1-fi-5-989_periaux-1827.jpg | 2803×2116 |
+| secondaire | pontorson-bnf | Base des piliers dans la crypte, dessin de 1842 [EST RESERVE VE-26 (H)] | plans/bnf_est-reserve-ve-26-h_dessin-1842-base-piliers-crypte.jpg | 2966×1406 |
+| secondaire | pontorson-bm-rouen | Collection de dessins de Louis Deglatigny – Mont-Saint-Michel, Jean-Jacques Champin (01) : le Mont et ses abords [Est. T. Degl. 163-2] | plans/bmrouen_est-t-degl-163-2_champin-01.jpg | 4395×2899 |
+| secondaire | pontorson-bm-rouen | Collection de dessins de Louis Deglatigny – Entrée du Mont-Saint-Michel, Jean-Jacques Champin (02) [Est. T. Degl. 164] | plans/bmrouen_est-t-degl-164_champin-02-entree.jpg | 3636×2899 |
+| secondaire | pontorson-bm-rouen | Collection de dessins de Louis Deglatigny – Mont-Saint-Michel (chapelle Saint-Aubert et vue sur l’île Tombelaine), Jean-Jacques Champin (03) [Est. T. Degl. 165] | plans/bmrouen_est-t-degl-165_champin-03-chapelle-saint-aubert-tombelaine.jpg | 4391×2871 |
+| secondaire | pontorson-bm-rouen | Collection de dessins de Louis Deglatigny – Mont-Saint-Michel (façade), Jean-Jacques Champin (04) [Est. T. Degl. 163-1] | plans/bmrouen_est-t-degl-163-1_champin-04-facade.jpg | 4473×3015 |
+| secondaire | pontorson-bnf | Fonts baptismaux, église du couvent, dessin de 1842 [EST RESERVE VE-26 (H)] | plans/bnf_est-reserve-ve-26-h_dessin-1842-fonts-baptismaux-eglise-couvent.jpg | 1934×2251 |
+| secondaire | pontorson-archives-nationales | Gravure du Mont-Saint-Michel (1842), Archives nationales, bibliothèque historique, Normandie, deuxième partie [MI 233] | plans/an_mi-233_gravure-1842.jpg | 2800×1926 |
+| secondaire | pontorson-bnf | L’abbaye du Mont-Saint-Michel restaurée, vue prise de la route de Pontorson, eau-forte et pointe sèche, 2e état, Octave de Rochebrune (juillet 1887) [BOITE FOL-EF-392 (C)] | plans/bnf_boite-fol-ef-392-c_rochebrune-abbaye-restauree-route-de-pontorson-1887.jpg | 3469×2458 |
+| secondaire | pontorson-ad50 | Le Mont Saint-Michel, Gérard Jollain (vers 1670) [1 Fi 5-426] | plans/ad50_1-fi-5-426_jollain-vers-1670.jpg | 7231×5540 |
+| secondaire | pontorson-bnf | Le Mont Saint-Michel, estampe, 2e état, Gustave Doré [FOL-DC-298 (S)] | plans/bnf_fol-dc-298-s_dore-estampe-2e-etat.jpg | 5767×3754 |
+| secondaire | pontorson-bnf | L’église et le cimetière du Mont-Saint-Michel, dessin de 1842 [EST RESERVE VE-26 (H)] | plans/bnf_est-reserve-ve-26-h_dessin-1842-eglise-et-cimetiere.jpg | 2273×1923 |
+| secondaire | pontorson-bnf | Mont-Saint-Michel, escalier des cachots, dessin de 1842 [EST RESERVE VE-26 (H)] | plans/bnf_est-reserve-ve-26-h_dessin-1842-escalier-des-cachots.jpg | 2522×1824 |
+| secondaire | pontorson-bnf | Mont-Saint-Michel, Johan Peeters (1624-1678), graveur [GE SH 19 PF 38 DIV 7 P 21 D] | plans/bnf_ge-sh-19-pf-38-div-7-p-21-d_peeters-vue.jpg | 4840×2078 |
+| secondaire | pontorson-bnf | Mont-Saint-Michel – Vue de l’abbaye, dessin du XVIIIe siècle [EST RESERVE VE-26 (H)] | plans/bnf_est-reserve-ve-26-h_dessin-18e-vue-de-l-abbaye.jpg | 2670×1969 |
+
+Fichiers originaux sans suffixe, téléchargés depuis histoirepontorson.eu (reproductions de documents des Archives départementales de la Manche, de la BnF, des bibliothèques municipales de Grenoble, Rouen et du Havre, de l’IGN, des Archives nationales et d’une collection privée). Les conditions de réutilisation de ces reproductions n’ont pas été vérifiées. Trois images sont la même image qu’une image POP déjà présente, en plus haute définition : 1 Fi 5-523 (Bouet, extérieur de l’abside) pour AP07R06572 (508×750), 1 Fi 5-533 (côté Est) pour AP07R06365 (750×506) et 28 Fi 89 (terrasse de l’ouest) pour AP66N00024 (674×512). Sur la planche de Bouet 1 Fi 5-525, le dessin de droite est le même que AP07R06570 (541×750) ; le dessin de gauche (porte d’entrée de l’abbaye) est nouveau. Non ajoutés : 1 Fi 5-1215 (3820×2863), copie plus petite et coloriée de la gravure de Jollain 1 Fi 5-426 (7231×5540) ajoutée ici ; 1 Fi 6-544, image de confrérie de saint Michel terrassant le dragon, qui ne montre pas le monument ; 5 Fi 88, lithographie des « Vues pittoresques de la Manche » qui montre Pontorson et non le Mont.
+<!-- AJOUT-20261216-PONT3-END -->
