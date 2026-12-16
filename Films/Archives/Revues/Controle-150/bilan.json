@@ -1,0 +1,162 @@
+{
+  "ensemble": {
+    "effectif": 150,
+    "diagnostic": {
+      "partiel": 65,
+      "proche": 31,
+      "non comparable": 37,
+      "écart": 17
+    },
+    "calage": {
+      "approché": 46,
+      "bon": 67,
+      "repérage": 37
+    },
+    "causes": {
+      "matières": 18,
+      "détails": 25,
+      "structure": 32,
+      "cadrage": 8,
+      "environnement": 21,
+      "indéterminé": 15,
+      "lumière": 11,
+      "hors modèle": 20
+    }
+  },
+  "groupes": {
+    "Abbaye · extérieur": {
+      "effectif": 19,
+      "diagnostic": {
+        "partiel": 10,
+        "proche": 2,
+        "non comparable": 4,
+        "écart": 3
+      },
+      "calage": {
+        "approché": 8,
+        "bon": 7,
+        "repérage": 4
+      },
+      "causes": {
+        "matières": 6,
+        "détails": 2,
+        "structure": 4,
+        "cadrage": 1,
+        "environnement": 2,
+        "indéterminé": 2,
+        "lumière": 2
+      }
+    },
+    "Abbaye · intérieur": {
+      "effectif": 42,
+      "diagnostic": {
+        "non comparable": 14,
+        "proche": 13,
+        "partiel": 12,
+        "écart": 3
+      },
+      "calage": {
+        "repérage": 14,
+        "bon": 23,
+        "approché": 5
+      },
+      "causes": {
+        "hors modèle": 11,
+        "matières": 7,
+        "environnement": 3,
+        "lumière": 5,
+        "cadrage": 2,
+        "détails": 7,
+        "structure": 4,
+        "indéterminé": 3
+      }
+    },
+    "Portes et Grand Degré": {
+      "effectif": 14,
+      "diagnostic": {
+        "partiel": 8,
+        "non comparable": 4,
+        "proche": 1,
+        "écart": 1
+      },
+      "calage": {
+        "bon": 6,
+        "repérage": 4,
+        "approché": 4
+      },
+      "causes": {
+        "détails": 5,
+        "indéterminé": 2,
+        "matières": 1,
+        "hors modèle": 2,
+        "structure": 4
+      }
+    },
+    "Remparts": {
+      "effectif": 7,
+      "diagnostic": {
+        "non comparable": 1,
+        "proche": 1,
+        "partiel": 2,
+        "écart": 3
+      },
+      "calage": {
+        "repérage": 1,
+        "bon": 4,
+        "approché": 2
+      },
+      "causes": {
+        "indéterminé": 1,
+        "environnement": 1,
+        "structure": 5
+      }
+    },
+    "Baie et site": {
+      "effectif": 35,
+      "diagnostic": {
+        "non comparable": 4,
+        "partiel": 22,
+        "proche": 9
+      },
+      "calage": {
+        "repérage": 4,
+        "approché": 17,
+        "bon": 14
+      },
+      "causes": {
+        "indéterminé": 2,
+        "environnement": 14,
+        "structure": 6,
+        "lumière": 4,
+        "cadrage": 4,
+        "hors modèle": 2,
+        "détails": 2,
+        "matières": 1
+      }
+    },
+    "Village": {
+      "effectif": 33,
+      "diagnostic": {
+        "proche": 5,
+        "non comparable": 10,
+        "partiel": 11,
+        "écart": 7
+      },
+      "calage": {
+        "bon": 13,
+        "repérage": 10,
+        "approché": 10
+      },
+      "causes": {
+        "environnement": 1,
+        "hors modèle": 5,
+        "matières": 3,
+        "indéterminé": 5,
+        "détails": 9,
+        "structure": 9,
+        "cadrage": 1
+      }
+    }
+  },
+  "pixels_magenta": 0
+}
