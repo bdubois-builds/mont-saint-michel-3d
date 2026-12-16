@@ -39,6 +39,7 @@ LIENS = [{'name': 'Interieurs/Aquilon/Aquilon-et-Promenoir.blend',
  {'name': 'Interieurs/Cloitre/Mont-Saint-Michel-Cloitre.blend',
   'bytes': 1270308,
   'sha256': '6829de1a55f5de01bd595fc632f2ed39a6a0afd9291be59fb6e32e275b8561dc'}]
+LIENS.append({'name': 'Interieurs/Trente-Cierges/Mont-Saint-Michel-Trente-Cierges.blend', 'bytes': 9738946, 'sha256': 'd8ab44e7cbcfc368df98f6fc3358f6527309a21c17b99a66c3ceed54d9bcab03', 'revision': 'fdc60315c3fb72dd5995d14f04d104e8b6ede625'})
 FICHIER = 'Mont-Saint-Michel-Notre-Dame.blend'
 
 def somme(f):
@@ -52,7 +53,7 @@ def lire(b):
     chemin = LOCAL / b['name']
     for tentative in range(4):
         try:
-            with (chemin.open('rb') if chemin.is_file() else urlopen(BASE + quote(b['name']), timeout=90)) as s:
+            with (chemin.open('rb') if chemin.is_file() else urlopen(BASE.replace(COMMIT, b.get("revision", COMMIT)) + quote(b['name']), timeout=90)) as s:
                 data = s.read(b['bytes'] + 1)
             if len(data) != b['bytes'] or hashlib.sha256(data).hexdigest() != b['sha256']:
                 raise ValueError('Données altérées ou incomplètes — ' + b['name'])

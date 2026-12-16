@@ -1,4 +1,12 @@
-# Du cloître à l’Aumônerie
+# Notre-Dame des Trente-Cierges
+
+[**Visite et comparaison des plans**](https://bdubois-builds.github.io/mont-saint-michel-3d/visite-trente-cierges.html) · [Scène 28 autonome](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Trente-Cierges/Visite-Trente-Cierges.blend) · [Carnet](Trente-Cierges/Carnet-Trente-Cierges.pdf) · [Plans et coupes](Trente-Cierges/Plan-et-coupes.pdf) · [ZIP](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Trente-Cierges-Atelier.zip)
+
+[![Le chevet de la chapelle](Trente-Cierges/Rendus/TC-01.jpg)](https://bdubois-builds.github.io/mont-saint-michel-3d/visite-trente-cierges.html)
+
+La scène 28 explore une branche du promenoir en 32 secondes. Le lecteur autonome réunit dix vues fixes, six dessins et trois fonds d’archives. Les [hypothèses de calage](Trente-Cierges/LIRE-MOI.md) précisent les écarts à vérifier dans la petite salle. Les données du comparateur de l’atlas décrivent l’état antérieur de la scène 00.
+
+## Du cloître à l’Aumônerie
 
 [**Visiter en ligne**](https://bdubois-builds.github.io/mont-saint-michel-3d/visite-cloitre.html) · [Scène 27 autonome pour Blender 4.5 LTS](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Cloitre/Visite-du-Cloitre.blend) · [Carnet de restitution](Cloitre/Carnet-Cloitre.pdf) · [Fichiers de travail](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Cloitre-Atelier.zip) · [Inventaire](Cloitre/Inventaire-3D.xlsx)
 
@@ -30,6 +38,7 @@ L’[étude de la scène 00](Atlas/LIRE-MOI.md) confronte trois niveaux de la ma
 | [Cryptes](Cryptes/LIRE-MOI.md) | [PDF](Cryptes/Carnet-Cryptes.pdf) | Dans le carnet | [Visite](https://bdubois-builds.github.io/mont-saint-michel-3d/visite-cryptes.html) · [Atelier](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Cryptes-Atelier.zip) |
 | [Salle des Hôtes](Hotes/LIRE-MOI.md) | [PDF](Hotes/Carnet-Hotes.pdf) | Dans le carnet | [Visite](https://bdubois-builds.github.io/mont-saint-michel-3d/visite-hotes.html) · [Atelier](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Hotes-Atelier.zip) |
 | [Réfectoire et escalier](Refectoire/LIRE-MOI.md) | [PDF](Refectoire/Carnet-Refectoire.pdf) | Dans le carnet | [Visite](https://bdubois-builds.github.io/mont-saint-michel-3d/visite-refectoire.html) · [Atelier](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Refectoire-Atelier.zip) |
+| [Chapelle et avant-salle des Trente-Cierges](Trente-Cierges/LIRE-MOI.md) | [PDF](Trente-Cierges/Carnet-Trente-Cierges.pdf) | [A3](Trente-Cierges/Plan-et-coupes.pdf) · [DXF](Trente-Cierges/Plans) | [Visite](https://bdubois-builds.github.io/mont-saint-michel-3d/visite-trente-cierges.html) · [Atelier](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Trente-Cierges-Atelier.zip) |
 | [Cloître et seuil du réfectoire](Cloitre/LIRE-MOI.md) | [PDF](Cloitre/Carnet-Cloitre.pdf) | [A3](Cloitre/Plan-et-coupes.pdf) · [DXF](Cloitre/Plans) | [Visite](https://bdubois-builds.github.io/mont-saint-michel-3d/visite-cloitre.html) · [Atelier](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Cloitre-Atelier.zip) |
 
 [Lecture des planches de Paul Gout](Notre-Dame-sous-Terre-Lecture-Gout.pdf) · [Essai de caméra](Notre-Dame-sous-Terre-Essai-camera.zip) · [Plan général initial](Mont-Saint-Michel-Plan-3D.pdf) · [Revues et visites extérieures](../Revues/README.md)
@@ -45,7 +54,7 @@ python3 restaurer_visite.py
 python3 restaurer_visite.py --verifier
 ```
 
-Ouvrir **Cloitre/Mont-Saint-Michel-Cloitre.blend** et conserver l’arborescence. La scène 00 réunit les décors. La scène 27 lance la visite. Les versions antérieures restent disponibles dans leurs scènes. Pour retrouver en plus les masters complets Saint-Martin, Saint-Étienne, Aumônerie et Cellier, ajouter `--historique` à la première commande et prévoir 4,5 Go au total. Les [plages binaires](../Masters-visites.json) réutilisent les blocs inchangés de V19 et de Saint-Martin.
+Ouvrir **Trente-Cierges/Mont-Saint-Michel-Trente-Cierges.blend** et conserver l’arborescence. La scène 00 réunit les décors. La scène 28 ouvre la chapelle. La scène 27 lance la visite du cloître à l’Aumônerie. Les versions antérieures restent disponibles dans leurs scènes. Pour retrouver en plus les masters complets Saint-Martin, Saint-Étienne, Aumônerie et Cellier, ajouter `--historique` à la première commande et prévoir 4,5 Go au total. Les [plages binaires](../Masters-visites.json) réutilisent les blocs inchangés de V19 et de Saint-Martin.
 
 ## Reprendre une restitution
 
