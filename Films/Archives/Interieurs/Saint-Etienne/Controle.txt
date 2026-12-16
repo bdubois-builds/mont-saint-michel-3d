@@ -1,0 +1,33 @@
+Lecture de Chapelle-Saint-Etienne.blend
+Blender 4.5.17 LTS • 126 objets • 54 matériaux
+Bibliothèques externes 0
+Lampes exclues des réflexions et transmissions 43
+Panneaux de verre sans émission 4
+Origine du repère en mètres (-38.6066, -24.6003, 68.743)
+Polygones avant modificateurs 560071 • maillages contrôlés 68
+Dégagement minimal des douze vues fixes 0.351 m
+Sonde (1.501, 0.0, 3.677) direction (0, 0, 1) • SE • Clefs et culs-de-lampe tournés • (1.501, -0.0, 5.898)
+Sonde (4.619, 0.0, 3.677) direction (0, 0, 1) • SE • Clefs et culs-de-lampe tournés • (4.619, -0.0, 5.898)
+Sonde (7.772, 0.0, 3.677) direction (0, 0, 1) • SE • Clefs et culs-de-lampe tournés • (7.772, -0.0, 5.898)
+Sonde (10.879, 0.0, 3.677) direction (0, 0, 1) • SE • Clefs et culs-de-lampe tournés • (10.879, -0.0, 5.898)
+Traversée sud • 1.444 SE • Vitrages traversants • quatre jours au midi
+Traversée sud • 4.486 SE • Vitrages traversants • quatre jours au midi
+Traversée sud • 7.38 SE • Vitrages traversants • quatre jours au midi
+Traversée sud • 11.546 SE • Vitrages traversants • quatre jours au midi
+Sonde (11.347, -1.685, 2.244) direction (0, 0, -1) • SE • Sept marches, repos et arc biaise vers le treuil • (11.347, -1.685, 0.167)
+Sonde (11.607999999999999, -1.685, 2.244) direction (0, 0, -1) • SE • Sept marches, repos et arc biaise vers le treuil • (11.608, -1.685, 0.333)
+Sonde (11.869, -1.685, 2.244) direction (0, 0, -1) • SE • Sept marches, repos et arc biaise vers le treuil • (11.869, -1.685, 0.5)
+Sonde (12.129999999999999, -1.685, 2.244) direction (0, 0, -1) • SE • Sept marches, repos et arc biaise vers le treuil • (12.13, -1.685, 0.667)
+Sonde (12.391, -1.685, 2.244) direction (0, 0, -1) • SE • Sept marches, repos et arc biaise vers le treuil • (12.391, -1.685, 0.834)
+Sonde (12.652, -1.685, 2.244) direction (0, 0, -1) • SE • Sept marches, repos et arc biaise vers le treuil • (12.652, -1.685, 0.992)
+Sonde (12.913, -1.685, 2.244) direction (0, 0, -1) • SE • Sept marches, repos et arc biaise vers le treuil • (12.913, -1.685, 1.167)
+Dégagement au-dessus du portillon -0.58 16.889 Côté corde • arcade et débouché
+Dégagement au-dessus du portillon -0.35 16.908 Côté corde • arcade et débouché
+Dégagement au-dessus du portillon 0.0 21.859 Revers du treuil • grande arcade du palier
+Dégagement au-dessus du portillon 0.35 17.08 Arc doubleau • ouest 2
+Dégagement au-dessus du portillon 0.58 17.136 Arc doubleau • ouest 2
+Sondes de cadrage en contact avec le décor 19200 sur 19200 • ouvertures directes sur le monde 0
+Les quatre travées • images 1 à 144 • marge minimale 0.832 m
+La Pietà • images 145 à 240 • marge minimale 1.421 m
+De la croix au treuil • images 241 à 360 • marge minimale 0.771 m
+Contrôle terminé.
