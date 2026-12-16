@@ -4,3 +4,17 @@ Master-Mont/** -text
 Saint-Martin/*.pdf binary
 Master-Mont/Blocs/*.bin binary
 Saint-Martin-Atelier.zip binary
+
+# Restitutions vérifiées sur les octets originaux
+Saint-Etienne/** -text
+Aumonerie/** -text
+Cellier/** -text
+Notre-Dame-sous-Terre/** -text
+Aquilon/** -text
+Degre-nord-sud/** -text
+Merveille/** -text
+Cryptes/** -text
+Hotes/** -text
+Blocs-visites/*.bin binary
+*.zip binary
+*.blend binary

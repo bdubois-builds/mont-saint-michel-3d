@@ -1,5 +1,9 @@
 # Les intérieurs du Mont-Saint-Michel
 
+## Des Hôtes à l’Aumônerie · scène 25
+
+[**Visite interactive**](https://bdubois-builds.github.io/mont-saint-michel-3d/visite-hotes.html) · [Maquette autonome](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Hotes/Visite-des-Hotes.blend) · [Carnets, plans et restauration du master](Restitutions.md) · [Études extérieures](../Revues/README.md)
+
 [![Le treuil du Saut-Gaultier dans la salle de la Roue](Roue/Rendus/Vue-01.jpg)](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/2871ebfd33aca0e43b5d98c92825ce6aa20ea2f4/Films/Archives/Interieurs/Roue-Film/Roue-15s.mp4)
 
 ## La maquette réunifiée
