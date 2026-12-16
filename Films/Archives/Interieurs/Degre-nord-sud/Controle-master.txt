@@ -1,0 +1,27 @@
+Read blend: "/workspace/Degre-nord-sud/Mont-Saint-Michel-Galerie.blend"
+Info: Read library: '/workspace/Aquilon/Aquilon-et-Promenoir.blend', '//../Aquilon/Aquilon-et-Promenoir.blend', parent '<direct>'
+Info: Read library: '/workspace/Degre-nord-sud/Galerie-nord-sud.blend', '//Galerie-nord-sud.blend', parent '<direct>'
+Info: Read library: '/workspace/Aquilon/Mont-Saint-Michel-Aquilon.blend', '//../Aquilon/Mont-Saint-Michel-Aquilon.blend', parent '<direct>'
+Info: Read library: '/workspace/Mont-Saint-Michel-Notre-Dame.blend', '//../Mont-Saint-Michel-Notre-Dame.blend', parent '<direct>'
+Blender 4.5.17 LTS 26 scènes
+Liens [('//../Aquilon/Aquilon-et-Promenoir.blend', False), ('//Galerie-nord-sud.blend', False), ('//../Aquilon/Mont-Saint-Michel-Aquilon.blend', False), ('//../Mont-Saint-Michel-Notre-Dame.blend', False)]
+Ressources manquantes 0 []
+Scène 22 • De la Roue à l’Aquilon • 112 s 415 objets
+Secteur contrôlé 2034598 triangles
+Caméra 2688 images. Distance 107.16 m. Vitesse maxi 1.397 m/s, image 1500
+Rotation max. 31.462 °/s, image 1845
+Hauteur libre minimale (2.0394701957702637, 'Ouest • portes jumelles', 'Ouest • huisseries et deux battants ouverts', 1372, (-0.13, -1.968, 1.484)) 
+Ressaut maximal (0.181510329246521, 'AQ • Quatorze hauteurs • trémie du promenoir', 2022, (21.804, -2.166, 1.414)) 
+Hauteurs optiques (1.1919219493865967, 'SE • Sept marches, repos et arc biaise vers le treuil', 107, (15.507, -30.112, 0.252)) (1.648752212524414, 'NS • Volée centrale', 1046, (-3.091, -11.414, 0.411)) 
+Objet le plus proche en visée (1.5749914646148682, 'Ouest • portes jumelles', 1295)
+Contrôles 8064 paires de rayons au sol et au plafond. 0 types d’écarts
+Scène 00 • Le Mont • master 6713 objets
+Secteur contrôlé 2060846 triangles
+Caméra 2688 images. Distance 107.16 m. Vitesse maxi 1.397 m/s, image 1500
+Rotation max. 31.462 °/s, image 1845
+Hauteur libre minimale (2.0394701957702637, 'Ouest • portes jumelles', 'Ouest • huisseries et deux battants ouverts', 1372, (-0.13, -1.968, 1.484)) 
+Ressaut maximal (0.181510329246521, 'AQ • Quatorze hauteurs • trémie du promenoir', 2022, (21.804, -2.166, 1.414)) 
+Hauteurs optiques (1.1919219493865967, 'SE • Sept marches, repos et arc biaise vers le treuil', 107, (15.507, -30.112, 0.252)) (1.648752212524414, 'NS • Volée centrale', 1046, (-3.091, -11.414, 0.411)) 
+Objet le plus proche en visée (1.5749914646148682, 'Ouest • portes jumelles', 1295)
+Contrôles 8064 paires de rayons au sol et au plafond. 0 types d’écarts
+Validité des deux parcours True True
