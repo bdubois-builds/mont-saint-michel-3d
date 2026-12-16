@@ -1,0 +1,39 @@
+Read blend: "/workspace/Notre-Dame-sous-Terre/Notre-Dame-sous-Terre.blend"
+Blender 4.5.17 LTS • 84 objets • 20 matériaux
+Bibliothèques externes 0
+Lampes exclues des réflexions et transmissions 34
+Panneaux de verre sans émission 1
+Origine du repère en mètres (-46.2779, -12.5902, 70.17)
+Polygones avant modificateurs 414647 • maillages contrôlés 37
+Dégagement minimal des douze vues fixes 0.669 m
+Clef ND • Berceau nord <Vector (10.4600, 2.2250, 7.1220)>
+Clef ND • Berceau sud <Vector (10.2400, -2.2040, 7.0580)>
+Clef ND • Berceau ouest <Vector (2.3500, -1.8760, 6.2225)>
+Clef ND • Berceau couloir nord <Vector (3.1500, 3.3320, 4.4374)>
+Passage transversal 10.079 ND • Long pan N <Vector (10.0790, 3.9095, 1.8250)>
+Intrados ND • Deux grandes arcades de briques <Vector (10.0790, -0.0000, 4.0590)>
+Passage transversal 14.285499999999999 ND • Long pan N <Vector (14.2855, 3.9275, 1.8250)>
+Intrados ND • Deux grandes arcades de briques <Vector (14.2855, 0.0000, 4.0255)>
+Autel ND • Autel nord <Vector (17.0390, 2.3930, 1.1360)>
+Fond du chœur ND • Image peinte du chœur nord <Vector (18.0940, 2.3930, 1.9550)>
+Autel ND • Autel sud <Vector (17.1080, -2.4180, 1.1360)>
+Fond du chœur ND • Granodiorite • affleurement au chevet <Vector (18.6324, -2.4180, 1.9550)>
+Verrière S 11.786 ND • Jour S 11.8 <Vector (11.7860, -5.0520, 4.3260)>
+Verrière S 11.786 ND • Jour S 11.8 <Vector (11.7860, -5.0520, 4.7540)>
+Verrière S 15.682 ND • Jour S 15.7 <Vector (15.6820, -5.0520, 4.5950)>
+Verrière S 15.682 ND • Jour S 15.7 <Vector (15.6820, -5.0520, 5.0230)>
+Verrière N 12.268 ND • Jour N 12.3 <Vector (12.2680, 5.0940, 4.4570)>
+Verrière N 12.268 ND • Jour N 12.3 <Vector (12.2680, 5.0940, 4.8850)>
+Verrière N 3.327 ND • Jour N 3.3 <Vector (3.3270, 5.4860, 2.8300)>
+Verrière N 3.327 ND • Jour N 3.3 <Vector (3.3270, 5.4860, 3.2580)>
+Fente ouest ND • Revers du massif ouest <Vector (6.7430, 1.5270, 3.1120)>
+Sondes de cadrage en contact avec le décor 19200 sur 19200 • ouvertures directes sur le monde 0
+La nef et les bancs • images 1 à 144 • marge minimale 1.024 m
+Les deux sanctuaires • images 145 à 240 • marge minimale 0.548 m
+Autel et rocher • images 241 à 360 • marge minimale 0.839 m
+Au centre du champ 145 ND • Image peinte du chœur nord <Vector (18.0940, 2.4862, 1.8120)>
+Au centre du champ 150 ND • Image peinte du chœur nord <Vector (18.0940, 2.3855, 1.8092)>
+Au centre du champ 192 ND • Mur médian • piles et percements <Vector (15.6100, 0.0269, 1.5885)>
+Au centre du champ 232 ND • Granodiorite • affleurement au chevet <Vector (18.6228, -2.3783, 1.7022)>
+Au centre du champ 240 ND • Granodiorite • affleurement au chevet <Vector (18.6054, -2.5473, 1.6960)>
+Contrôle terminé.
