@@ -1,0 +1,7 @@
+Read blend: "/workspace/Cellier/Master-lie.blend"
+Info: Read library: '/workspace/Master-Mont/Mont-Saint-Michel-Master.blend', '//../Master-Mont/Mont-Saint-Michel-Master.blend', parent '<direct>'
+Intérieur des ébrasements 160 trajets et 0 obstacles
+Saved: '/workspace/Cellier/Rendus/Facade-Nord.jpg'
+Time: 00:24.62 (Saving: 00:00.16)
+Saved: '/workspace/Cellier/Rendus/Facade-Detail.jpg'
+Time: 00:28.48 (Saving: 00:00.06)
