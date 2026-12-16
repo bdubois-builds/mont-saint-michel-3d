@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Les deux absides · Mont-Saint-Michel</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:30px max(20px,4vw) 28px;background:#f8f6f0;color:#132f38;font:16px/1.5 system-ui;max-width:1500px}
+header,footer,nav,.flex{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
+header{color:#08665f;font-weight:700;letter-spacing:.12em;font-size:.78rem;border-bottom:1px solid #bbc6c1;padding-bottom:12px}
+h1,h2,h3,p{margin:0}h1{font:normal clamp(2rem,4vw,3.2rem)/1.14 Georgia,serif;letter-spacing:-.03em;margin:24px 0 8px}
+p{max-width:84ch}nav{margin:22px 0 18px}label{cursor:pointer}button,select{background:transparent;color:inherit;border:1px solid #7b928f;padding:10px 15px;border-radius:4px;font:600 .9rem system-ui;cursor:pointer}
+button[aria-pressed=true]{color:white;background:#12373b;border-color:#12373b}button:hover,select:hover{box-shadow:0 0 0 2px #497d7440}
+button:focus-visible,select:focus-visible{outline:3px solid #bd7420;outline-offset:3px}input{accent-color:#056760}
+main{display:grid;grid-template-columns:minmax(0,2fr) minmax(288px,1fr);gap:24px}
+figure{margin:0}svg{width:100%;display:block;background:#fff}figcaption,.options{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;padding:10px 0 0;font-size:.87rem}
+figcaption{color:#53696e;font-size:.81rem;justify-content:space-between}
+.options{font-weight:600;line-height:1.9}.c{color:#005c54}.m{color:#98381c}.p{color:#285484}aside{background:white;padding:24px;align-self:start;border-top:4px solid #056760}
+h2{font:normal 1.55rem Georgia,serif;margin-bottom:16px}h3,small{font-size:.8rem;text-transform:uppercase;letter-spacing:.08em;font-weight:700}
+dl{margin:0 0 20px}dl div{display:flex;align-items:baseline;justify-content:space-between;border-bottom:1px solid #dce3df;padding:12px 0;gap:5px}dd{margin:0;font:normal 1.55rem Georgia,serif;white-space:nowrap}
+aside p,footer{font-size:.9rem;color:#385158}aside h3{margin:17px 0 4px}footer{margin:22px 0 0;border-top:1px solid #bbc6c1;padding-top:14px}footer b{color:#056760}
+@media(max-width:860px){main{grid-template-columns:1fr}nav,.flex{gap:6px}body{padding:19px}button,select{padding:9px 10px}h1{margin-top:18px}aside{padding:18px}header{letter-spacing:.05em}}
+</style>
+<header><span>LE MONT-SAINT-MICHEL &nbsp; / &nbsp; ATELIER DE RESTITUTION</span><span>TRANSEPT &nbsp; · &nbsp; CRYPTES</span></header>
+<h1>Les axes des deux absides</h1>
+<p>Suivez la courbe intérieure des Trente-Cierges et de Saint-Martin. Changez de plan et d’échelle pour voir où se place le même modèle Blender sur chaque dessin.</p>
+<nav aria-label="Comparaison"><div class="flex" id="plans"><button data-k="D148">Corroyer · 1873</button><button data-k="C16">Corroyer · 1877</button><button data-k="G392">Gout · 1910</button></div>
+<label>Échelle &nbsp;<select id="mode"><option value="local">Huit piles du chœur</option><option value="atlas">Atlas du projet</option></select></label></nav>
+<main>
+<figure><svg id="plan" viewBox="0 0 1000 600" role="img" aria-label="Plan comparé de la crypte avec les deux axes de la maquette et les courbes historiques"></svg>
+<div class="options"><label class="c"><input type="checkbox" id="arcs" checked> Courbes du plan</label><label class="m"><input type="checkbox" id="model" checked> Axes Blender</label><label class="p"><input type="checkbox" id="piles" checked> Piles témoins</label></div>
+<figcaption><span id="credit"></span><span>Nord à gauche · Est en haut</span></figcaption></figure>
+<aside aria-live="polite"><h2 id="source"></h2>
+<dl><div><dt>Variante Blender</dt><dd id="base"></dd></div><div><dt>Distance sur le plan</dt><dd id="span" class="c"></dd></div><div><dt>Écart signé</dt><dd id="delta" class="m"></dd></div></dl>
+<h3 id="scale"></h3><p id="note"></p><h3>Position des axes</h3><p id="pos"></p>
+<h3>Décision</h3><p>Conserver les axes actuels jusqu’au relevé des deux absides et des piles dans un même repère coté.</p></aside>
+</main><footer><span><b>Mesure nord–sud</b> &nbsp; La médiane du modèle repose sur 75 paires de cordes.</span><span>Variante des voûtes &nbsp; · &nbsp; Révision 67fee9c</span></footer>
+<script>
+const data=__ETUDE__, images=__IMAGES__, anchors=__ANCHORS__;
+const by=id=>document.getElementById(id), out=(id,s)=>by(id).textContent=s;
+const fr=(x,n=2)=>x.toFixed(n).replace('.',',').replace('-','−'),m=x=>fr(x)+' m';
+const label={D148:'D148 · AD50, 28 Fi 148',C16:'C16 · Figure 16',G392:'G392 · Planche XXXV'};
+const what={D148:'Édouard Corroyer · 1873',C16:'Édouard Corroyer · 1877',G392:'Paul Gout · 1910, après restauration'};
+const tag=(name,attr)=>'<'+name+' '+attr+'/>';
+let key='D148';
+function draw(){
+ const q=data.plans[key],v=data.variant,loc=by('mode').value==='local',base=v.mediane;
+ document.querySelectorAll('button[data-k]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.k===key)));
+ const [l,t,r,b]=q.roi,w=r-l,h=b-t,k=w/1000;
+ const svg=by('plan');svg.setAttribute('viewBox','0 0 '+w+' '+h);
+ let st=tag('image','width="'+w+'" height="'+h+'" href="'+images[key]+'"');
+ function line(x,y,u,z,c,n,dash='none'){
+    return tag('line','x1="'+(x-l)+'" y1="'+(y-t)+'" x2="'+(u-l)+'" y2="'+(z-t)+'" stroke="'+c+'" stroke-width="'+n*k+'" stroke-dasharray="'+dash+'"')
+ }
+ function dot(x,y,rad,c){
+    return tag('circle','cx="'+(x-l)+'" cy="'+(y-t)+'" r="'+rad*k+'" fill="'+c+'" stroke="white" stroke-width="'+1.6*k+'"')
+ }
+ if(by('piles').checked)q.piles.forEach(([x,y])=>{st+=dot(x,y,6,'#2e5d8b')});
+ const a=loc?q.Q[0][0]:1/q.ppm,d=loc?q.Q[1][0]:0,f=loc?q.T[0]:-anchors[key][0]/q.ppm+anchors[key][2];
+ q.centres.forEach(([x,y],i)=>{
+   const rad=q.rayons[i],hi=y-rad*1.62,lo=y+rad*.7;
+   if(by('arcs').checked){
+      for(const [c,n] of [['white',5],['#006259',2.8]]){
+        st+=tag('path','d="M '+(x-l-rad)+' '+(y-t)+' a '+rad+' '+rad+' 0 0 1 '+2*rad+' 0" stroke="'+c+'" stroke-width="'+n*k+'" fill="none"');
+        st+=line(x,hi,x,lo,c,n)
+      }
+      st+=dot(x,y,6.5,'#006259')
+   }
+   if(by('model').checked){
+      const X=Y=>(v.axes[i]-f-d*Y)/a;
+      st+=line(X(hi),hi,X(lo),lo,'#fff',6)+line(X(hi),hi,X(lo),lo,'#a63e1b',3.4,(9*k)+' '+(4*k))
+   }
+ });
+ svg.innerHTML=st;
+ const dist=loc?q.local:q.lecture,delta=dist-base;
+ out('source',label[key]);out('credit',what[key]);out('base',m(base));out('span',m(dist));out('delta',(delta>0?'+':'')+m(delta));
+ out('scale',fr(loc?q.local_ppm:q.ppm,3)+' pixels par mètre');
+ out('note',loc?'Une même rotation, translation et échelle mettent les huit piles en correspondance. Le résidu quadratique moyen vaut '+m(q.residu)+'.':'Le point de départ est la paire de piles au sommet du chœur. On conserve l’horizontale de la feuille et la résolution retenue par l’Atlas.');
+ const offsets=q.centres.map(([x,y],i)=>x*a+y*d+f-v.axes[i]);
+ const side=x=>m(Math.abs(x))+(x<0?' au nord':' au sud');
+ out('pos','Sur le dessin, le centre des Trente-Cierges est '+side(offsets[0])+' de celui du modèle. Celui de Saint-Martin est '+side(offsets[1])+'.');
+}
+document.querySelectorAll('button[data-k]').forEach(b=>b.onclick=()=>{key=b.dataset.k;draw()});
+document.querySelectorAll('input,select').forEach(x=>x.onchange=draw);draw();
+</script></html>

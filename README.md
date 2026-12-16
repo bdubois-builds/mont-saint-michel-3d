@@ -1,5 +1,11 @@
 # Le Mont-Saint-Michel en 3D
 
+## Les axes des absides sous le transept
+
+[**Trois planches A3**](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Absides-Transept/Absides.pdf) · [Lecteur hors ligne et atelier](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Absides-Transept-Atelier.zip) · [Calque DXF](Films/Archives/Interieurs/Absides-Transept/Plans/Absides.dxf) · [Mesures et méthode](Films/Archives/Interieurs/Absides-Transept/LIRE-MOI.md) · [Droits](Films/Archives/Interieurs/Absides-Transept/DROITS.md)
+
+Les axes des Trente-Cierges et de Saint-Martin sont distants de 28,23 m dans la variante Blender. Sur le plan de 1873, le choix des repères change le sens de la correction. La position des deux cryptes est conservée en attendant une cote indépendante.
+
 ## Les voûtes sous le transept
 
 [**Superposer les archives et le modèle**](https://bdubois-builds.github.io/mont-saint-michel-3d/confrontation-transept.html) · [Comparer les deux variantes](https://bdubois-builds.github.io/mont-saint-michel-3d/voutes-transept.html) · [Coupes A3](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Voutes-Transept/Voutes-Transept.pdf) · [Contrôle sur archives](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Confrontation-Transept/Confrontation.pdf)
@@ -114,4 +120,4 @@ Le [skill filmer-un-patrimoine-3d](.claude/skills/filmer-un-patrimoine-3d/SKILL.
 
 ## Réutiliser et distribuer
 
-Le code original est sous GPL-3.0-or-later. Les apports artistiques originaux et la documentation, hors [apports réservés des études sur les voûtes](Films/Archives/Interieurs/Voutes-Transept/DROITS.md), sont sous CC BY 4.0, dans la mesure des droits détenus. La cartographie dérivée d’OpenStreetMap est disponible sous ODbL. La photogrammétrie, les données IGN et les matières de Poly Haven conservent leurs licences respectives. Les téléchargements de cette édition sont gratuits. [Texte de la GPL](LICENSE) · [Attributions et conditions par composant](Credits.md)
+Le code original est sous GPL-3.0-or-later. Les apports artistiques originaux et la documentation, hors [apports réservés du contrôle des absides](Films/Archives/Interieurs/Absides-Transept/DROITS.md) et [des études sur les voûtes](Films/Archives/Interieurs/Voutes-Transept/DROITS.md), sont sous CC BY 4.0, dans la mesure des droits détenus. La cartographie dérivée d’OpenStreetMap est disponible sous ODbL. La photogrammétrie, les données IGN et les matières de Poly Haven conservent leurs licences respectives. Les téléchargements de cette édition sont gratuits. [Texte de la GPL](LICENSE) · [Attributions et conditions par composant](Credits.md)
