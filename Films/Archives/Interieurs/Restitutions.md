@@ -1,3 +1,11 @@
+# Les voûtes sous le transept
+
+[**Superposer les archives et le modèle**](https://bdubois-builds.github.io/mont-saint-michel-3d/confrontation-transept.html) · [Comparer les deux variantes](https://bdubois-builds.github.io/mont-saint-michel-3d/voutes-transept.html) · [Coupes A3](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Voutes-Transept/Voutes-Transept.pdf) · [Contrôle sur archives](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Confrontation-Transept/Confrontation.pdf)
+
+Le dallage supérieur reste en place. La variante reprend les voûtes des Trente-Cierges et de Saint-Martin, le support des deux bras, les marches et les seuils. Le dessin de Corroyer de 1875 donne des hauteurs d’étage proches de la variante, à 4 cm au nord et à 11 cm au sud. Une coupe cotée indépendante reste nécessaire pour valider ces niveaux. Le master de référence est conservé.
+
+[Blender et atelier](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Voutes-Transept-Atelier.zip) · [Installation et neuf bibliothèques](Voutes-Transept/LIRE-MOI.md) · [Méthode de comparaison](Confrontation-Transept/LIRE-MOI.md) · [Mesures et scripts](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Confrontation-Transept-Atelier.zip) · [Droits des nouveaux apports](Voutes-Transept/DROITS.md)
+
 # Les deux cryptes en visite
 
 [**Suivre les parcours**](https://bdubois-builds.github.io/mont-saint-michel-3d/variante-cryptes.html) · [Carnet A3](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Variante-Cryptes/Variante-Cryptes.pdf) · [Dossier Blender](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Variante-Cryptes-Atelier.zip) · [Installation et mesures](Variante-Cryptes/LIRE-MOI.md)

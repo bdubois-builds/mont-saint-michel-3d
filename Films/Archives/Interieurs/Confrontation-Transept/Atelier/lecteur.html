@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Les voûtes du transept · Le Mont-Saint-Michel</title>
+<style>
+:root{--ink:#142f38;--vert:#006257;--red:#a44021;--line:#c6cdc7;--paper:#f7f6f1}
+*{box-sizing:border-box}body{background:var(--paper);font:15px/1.45 system-ui,sans-serif;color:var(--ink);margin:0}main{max-width:1450px;padding:24px 3vw 32px;margin:auto}header,.row,nav,.actions,.opt{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{padding-bottom:14px;border-bottom:1px solid var(--line)}small,summary{font-size:11px;text-transform:uppercase;color:var(--vert);letter-spacing:.1em;font-weight:750}header small:first-child:before{content:"";display:inline-block;background:var(--red);width:25px;height:3px;vertical-align:middle;margin:0 10px 3px 0}h1,h2{font:normal clamp(29px,3vw,46px)/1.14 Georgia,serif;margin:18px 0}h2{font-size:26px;margin:0 0 12px}.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,27%);gap:2vw}button,select{background:white;color:var(--ink);font:inherit;font-size:14px;min-height:41px;padding:8px 14px;border:1px solid var(--line);border-radius:4px;cursor:pointer}button:hover,button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #cf7b30;outline-offset:2px}nav{gap:4px}aside{background:white;padding:21px}figure{margin:0}#stage{background:#ddd8cc;margin:12px 0 8px;overflow:hidden}svg{display:block;width:100%;max-height:58vh;background:#e7e4dc}input{accent-color:var(--vert)}.opt{font-size:14px;gap:9px}input[type=range]{width:112px;margin:0}label{display:inline-flex;align-items:center;gap:7px;min-height:34px}.opt label:nth-child(2){color:var(--red)}.opt label:nth-child(2) input{accent-color:var(--red)}.opt label:first-child{color:var(--vert)}.opt output{min-width:47px;text-align:right}.line{border-top:1px solid var(--line);margin:17px 0}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{padding:9px 0;text-align:right;font-size:14px}th:first-child,td:first-child{text-align:left}th{font-size:12px;color:var(--vert);font-weight:680}tr{border-bottom:1px solid #dce1df}td:nth-child(2){color:var(--red)}b{color:var(--vert)}p,figcaption{font-size:14px;color:#445e62}p{margin:13px 0 2px}figcaption{margin-top:12px}summary{cursor:pointer;padding:8px 0}details{margin-top:18px;border-top:1px solid var(--line);padding-top:8px}.pair{margin:12px 0;background:#e8f2ed;color:var(--vert);padding:10px 13px}strong{font-size:21px;font-family:Georgia,serif;font-weight:normal}
+@media(max-width:900px){.layout{display:block}aside{margin-top:18px}main{padding:16px}button,select{font-size:13px;padding:6px 9px}header{gap:4px}small{font-size:10px}.actions{gap:7px}th,td{font-size:13px}.opt{gap:3px 8px}.opt label:last-child{width:100%}.opt input[type=range]{flex:1}.row{gap:6px}}
+</style></head><body><main>
+<header><small>Mont-Saint-Michel &nbsp; / &nbsp; Abbaye</small><small>Restitution &nbsp; · &nbsp; Étude des niveaux</small></header>
+<div class="row"><h1>Les voûtes du transept</h1><label>Coupe
+<select id="sheet" aria-label="Dessin d’archive"><option value="G341">1875 · Tirage publié par Gout</option><option value="T478">Vers 1873 · Archives de la Manche</option></select></label></div>
+<div class="layout"><section>
+<div class="actions"><nav aria-label="Cadrage"><button data-view="all" aria-pressed="true">Ensemble</button><button data-view="TC" aria-pressed="false">Trente-Cierges</button><button data-view="SM" aria-pressed="false">Saint-Martin</button></nav>
+<label>Profil
+<select id="profil" aria-label="Section Blender"><option value="-2.0">Ouest · 2 m</option><option value="0.002">Axe · Doubleau</option><option value="2.0">Est · 2 m</option></select></label></div>
+<figure><div id="stage">
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Coupe nord-sud avec projection des maillages Blender">
+<image id="photo" x="0" y="0" preserveAspectRatio="none"/>
+<g id="projection"><g id="trait" fill="none" stroke-linejoin="round" stroke-linecap="round"><path id="lit"/><path id="arc"/><path id="bloc"/></g><use href="#trait" stroke="white" stroke-width="0.067"/><use href="#trait" stroke="#00574d" stroke-width="0.024"/></g>
+<g id="mesures"></g></svg></div>
+<div class="opt"><label><input id="show3d" type="checkbox" checked>Coupe Blender</label><label><input id="showM" type="checkbox" checked>Repères du dessin</label>
+<label>Opacité 3D<input id="opacity" type="range" min="0" max="100" value="90"><output id="value">90 %</output></label></div>
+<figcaption id="source"></figcaption></figure>
+</section>
+<aside><h2 id="title">Du sol au transept</h2>
+<div id="info" aria-live="polite"></div>
+<div class="line"></div><small>Lecture des traits</small>
+<p>Les deux barres rouges marquent les sols. Le point indique le premier contour de la voûte. La distance entre ce point et le sol haut comprend toute la maçonnerie intermédiaire.</p>
+<p>Seuls le plancher et les maillages étudiés sont projetés. Une vue de la travée voisine sur le même fond sert à comparer les hauteurs.</p>
+<div class="line"></div><small>Portée du contrôle</small><p>Les deux dessins sont de Corroyer. La variante reste à confronter à une coupe cotée indépendante ou à un relevé sur place.</p>
+</aside></div>
+<details><summary>Comment lire cette superposition</summary>
+<p>Le nord se trouve à gauche et le sud à droite. La feuille AD50 1 Fi 5-478 fournit la règle de 30 m. Le dessin de 1875 est enregistré sur les silhouettes de l’église haute, en laissant de côté les deux sols et les cryptes. Une seule rotation et une seule échelle sont utilisées pour les deux bras. Les réglages de cadrage et d’opacité ne changent aucune mesure.</p>
+<p>Chaque ligne compare la distance entre les sols pour le profil choisi. Les valeurs de synthèse du carnet sont les moyennes des sections ouest et est. La coupe axiale traverse les arcs doubleaux à 2 mm de l’axe. Les différences de quelques centimètres restent inférieures à la précision de lecture des scans.</p>
+<p>Extraits des Archives de la Manche, 1 Fi 5-478, via histoirepontorson.eu, et de Paul Gout, tome II, p. 341, édition de 1910. Édouard Corroyer, domaine public. Les droits antérieurs et ceux des tiers restent applicables. Voir DROITS.md dans le dossier de la variante.</p>
+</details></main>
+<script>
+const db=/*DATA*/;
+const $=id=>document.getElementById(id), svg=document.querySelector('svg'), boutons=[...document.querySelectorAll('button')];
+let view='all';
+const fmt=n=>Number(n).toFixed(2).replace('.',',')+' m';
+function draw(){
+ const id=$('sheet').value,t=db.sheets[id],s=$('profil').value,zoom=view!=='all';
+ const [u,v,a,b]=t.p;
+ const im=$('photo');
+ if(im.getAttribute('data-id')!==id){im.setAttribute('href','data:image/jpeg;base64,'+t.img);im.setAttribute('data-id',id);im.setAttribute('width',t.w);im.setAttribute('height',t.h)}
+ let box=[0,0,t.w,t.h];
+ if(zoom){
+   const [x,y]=t.ctrl[view].pts[0],w=a*16,h=a*11.3;
+   box=[Math.max(0,Math.min(t.w-w,x-w/2)),Math.min(t.h-h,y-1.6*a),w,h];
+ }
+ svg.setAttribute('viewBox',box.join(' '));svg.style.aspectRatio=box[2]+'/'+box[3];
+ $('projection').setAttribute('transform','matrix('+[a,b,-b,a,u,v].join(' ')+')');
+ ['lit','arc','bloc'].forEach((p,i)=>$(p).setAttribute('d',db.paths[s][i]));
+ const dim=zoom?1:1.65;
+ const z=zoom?[view]:['TC','SM'];
+ const mes=z.map(k=>{
+   const [[x,y],[cx,cy],[xx,yy]]=t.ctrl[k].pts,r=dim;
+   let p='M'+x+','+y+'V'+yy+'M'+(x-4)+','+y+'h8M'+(x-4)+','+yy+'h8';
+   return '<path d="'+p+'" stroke="white" stroke-width="'+r*1.6+'"/><path d="'+p+'" stroke="#a44021" stroke-width="'+r*0.85+'"/><circle cx="'+cx+'" cy="'+cy+'" r="'+r*1.6+'" stroke="white" stroke-width="0.5" fill="#a44021"/>';
+ });
+ $('mesures').innerHTML=mes.join('');
+ svg.querySelectorAll('use').forEach((el,i)=>el.setAttribute('stroke-width',dim*[.065,.029][i]));
+ const lines=z.map(k=>{
+  const r=db.mes.find(v=>v.zone===k&&v.E===s);
+  return '<tr><td>'+(k==='TC'?'Nord':'Sud')+'</td><td>'+t.ctrl[k].m+' m</td><td>'+fmt(r.hauteur_etage)+'</td><td>'+fmt(r.hauteur_libre)+'</td></tr>'
+ });
+ $('info').innerHTML='<table><tr><th>Bras</th><th>Dessin</th><th>Blender</th><th>Sous voûte</th></tr>'+lines.join('')+'</table><p>Les deux premières mesures vont du sol de la crypte au dallage du transept. La dernière donne la hauteur libre dans Blender.</p>';
+ $('source').textContent=id==='G341'?'Dessin de 1875 reproduit par Paul Gout en 1910. Calage par l’église haute. Un pixel correspond à environ 8 cm.':'Coupe AD50 1 Fi 5-478, vers 1873. Elle a servi à construire la variante. Un pixel correspond à environ 9 cm.';
+ update();
+}
+function update(){
+ $('projection').style.display=$('show3d').checked?'':'none';$('mesures').style.display=$('showM').checked?'':'none';$('projection').style.opacity=$('opacity').value/100;$('value').textContent=$('opacity').value+' %'
+}
+boutons.forEach(el=>el.onclick=()=>{view=el.dataset.view;boutons.forEach(b=>b.setAttribute('aria-pressed',String(el===b)));draw()});
+['sheet','profil'].forEach(i=>$(i).onchange=draw);['show3d','showM','opacity'].forEach(i=>$(i).oninput=update);draw();
+</script></body></html>
