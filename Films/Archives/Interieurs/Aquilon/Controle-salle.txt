@@ -1,0 +1,23 @@
+Read blend: "/workspace/Aquilon/Aquilon-et-Promenoir.blend"
+Blender 4.5.17 LTS bibliothèques 0 images 0
+[('18 • Aquilon • Traversée 32 s', 205), ('18 • Aquilon • Vues', 204)]
+Géométrie de l’Aquilon 10709 éléments
+Faces 503709
+AQ 01 • Les deux nefs 7.21 AQ • Fût monolithe 2
+AQ 02 • À la montée 11.29 AQ • Volée médiane • neuf hauteurs
+AQ 03 • Les degrés et la rampe 10.15 AQ • Volée médiane • neuf hauteurs
+AQ 04 • Sous les doubleaux 14.98 AQ • Mur est et retour de la cage d’escalier
+AQ 05 • Volutes et tailloirs 2.04 AQ • Corbeille à volutes 2
+AQ 06 • Les jours du nord 6.38 AQ • Parement nord • reprises sur les deux baies de la sall
+AQ 07 • Porte occidentale 6.82 AQ • Plein cintre occidental • piédroits et embrasure
+AQ 08 • Du seuil bas à la salle 12.91 AQ • Grandes arcades • axe des colonnes
+AQ 09 • À la grille rabattue 15.55 AQ • Dalles à joints décalés
+AQ 10 • Le repos sous la voûte 12.63 AQ • Dalles à joints décalés
+AQ 11 • Au niveau des dalles 12.99 AQ • Pignon ouest et porte basse
+AQ 12 • Les reins de la voûte 3.44 AQ • Doubleaux • ligne 3
+AQ 13 • Le grand jour depuis les marches 9.94 AQ • Retombées engagées
+Référence 18 • Aquilon • Traversée 32 s
+Hauteur minimale sur trois lignes 2.153 (224, 16.9833, -2.436, 'AQ • Volée médiane • neuf hauteurs', 'AQ • Berceau rampant sous le promenoir')
+Sol 2304 / 2304 points. Zénith sans retour 0
+Dégagement minimal dans l’axe optique 2.279 m. Avance maximale 1.157 m/s
+Écarts {} []

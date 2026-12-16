@@ -1,0 +1,48 @@
+Read blend: "/workspace/Cellier/Cellier.blend"
+Blender 4.5.17 LTS • 135 objets • 44 matériaux
+Bibliothèques externes 0
+Lampes exclues des réflexions et transmissions 24
+Panneaux de verre sans émission 4
+Origine du repère en mètres (0.0, 39.98, 61.79)
+Polygones avant modificateurs 171311 • maillages contrôlés 97
+Dégagement minimal des douze vues fixes 0.529 m
+Travée -25.25 -12.63 • hauteur 8.022 m
+Travée -25.25 -8.52 • hauteur 8.027 m
+Travée -25.25 -3.9 • hauteur 8.023 m
+Travée -21.41 -12.63 • hauteur 8.026 m
+Travée -21.41 -8.52 • hauteur 8.024 m
+Travée -21.41 -3.9 • hauteur 8.028 m
+Travée -17.57 -12.63 • hauteur 8.024 m
+Travée -17.57 -8.52 • hauteur 8.024 m
+Travée -17.57 -3.9 • hauteur 8.022 m
+Travée -13.71 -12.63 • hauteur 8.025 m
+Travée -13.71 -8.52 • hauteur 8.024 m
+Travée -13.71 -3.9 • hauteur 8.028 m
+Travée -9.86 -12.63 • hauteur 8.026 m
+Travée -9.86 -8.52 • hauteur 8.024 m
+Travée -9.86 -3.9 • hauteur 8.024 m
+Travée -6.01 -12.63 • hauteur 8.024 m
+Travée -6.01 -8.52 • hauteur 8.023 m
+Travée -6.01 -3.9 • hauteur 8.028 m
+Travée -2.75 -12.63 • hauteur 8.024 m
+Travée -2.75 -8.52 • hauteur 8.023 m
+Travée -2.75 -3.9 • hauteur 8.025 m
+Jour nord -25.25 à 3.281 m • CL • Vitrages • cinq lancettes • derrière libre
+Jour nord -25.25 à 5.164 m • CL • Vitrages • cinq lancettes • derrière libre
+Jour nord -21.41 à 3.281 m • CL • Vitrages • cinq lancettes • derrière libre
+Jour nord -21.41 à 5.164 m • CL • Vitrages • cinq lancettes • derrière libre
+Jour nord -13.71 à 3.281 m • CL • Vitrages • cinq lancettes • derrière libre
+Jour nord -13.71 à 5.164 m • CL • Vitrages • cinq lancettes • derrière libre
+Jour nord -9.86 à 3.281 m • CL • Vitrages • cinq lancettes • derrière libre
+Jour nord -9.86 à 5.164 m • CL • Vitrages • cinq lancettes • derrière libre
+Jour nord -6.01 à 3.281 m • CL • Vitrages • cinq lancettes • derrière libre
+Jour nord -6.01 à 5.164 m • CL • Vitrages • cinq lancettes • derrière libre
+Vers l’Aumônerie à 0.31 m • AU • Est 8 • coussiège et appui <Vector (34.7394, -6.7095, 0.3100)>
+Vers l’Aumônerie à 1.599 m • AU • Est 8 • embrasure et voussure <Vector (34.9527, -6.7095, 1.5990)>
+Vers l’Aumônerie à 2.055 m • AU • Est 8 • embrasure et voussure <Vector (34.9527, -6.7095, 2.0550)>
+Contrôlé • 21 clefs et sols, 12 piles, 5 jours à deux hauteurs, 5 marches, 3 hauteurs du passage.
+Sondes de cadrage en contact avec le décor 19200 sur 19200 • ouvertures directes sur le monde 0
+Au centre des piles • images 1 à 144 • marge minimale 1.526 m
+Les embrasures • images 145 à 240 • marge minimale 0.911 m
+Vers l’Aumônerie • images 241 à 360 • marge minimale 0.864 m
+Contrôle terminé.

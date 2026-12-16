@@ -1,0 +1,44 @@
+Essai autonome du master en stockage temporaire. Fichier produit avec assembler.py --autonome, contrôlé puis écarté de la livraison.
+Master 00 • Le Mont • master 6693 objets 24 scènes
+Bibliothèques relatives []
+Ressources introuvables 0 []
+Images empaquetées 339
+00 • Le Mont • master 6693 Traversée • plan-séquence
+01 • Vol • 2088 poses 6694 V19 • Entre la pierre et la lumière
+02 • Hôtes • 15 s 6697 01 • Les deux vaisseaux
+03 • Réfectoire et Gros Piliers • 25 s 6698 01 • Le berceau de chêne
+10 • Saint-Martin • 15 s 59 SM • Découverte du sanctuaire
+10 • Saint-Martin • Vues 56 SM 01 • Vers le sanctuaire
+11 • Roue • 15 s 140 01 • Le long de la fosse
+11 • Roue • Vues 137 R. 01 • Le treuil du Saut-Gaultier
+12 • Promenoir • 15 s 117 01 • La nef du nord
+12 • Promenoir • Vues 114 Pm. 01 • Entre les deux nefs
+13 • Chevaliers • 15 s 236 I • La traversée
+13 • Chevaliers • Vues 236 Ch. 01 • La cheminée et le grand jour
+14 • Saint-Étienne • 15 s 141 SE • Les quatre travées
+14 • Saint-Étienne • Vues 138 SE 01 • Les quatre travées
+15 • Aumônerie • 15 s 126 AU • La file des piles
+15 • Aumônerie • Vues 123 AU 01 • Lumière sur les deux nefs
+16 • Cellier • 15 s 138 CL • Au centre des piles
+16 • Cellier • Vues 135 CL 01 • Les trois nefs
+17 • Notre-Dame-sous-Terre • 15 s 87 ND • La nef et les bancs
+17 • Notre-Dame-sous-Terre • Vues 84 ND 01 • La nef sud
+18 • Aquilon • Traversée 32 s 205 AQ • Du promenoir à la porte basse
+18 • Aquilon • Vues 204 AQ 01 • Les deux nefs
+19 • Du Cellier à l’Aumônerie • 9 s 192 19 • Du Cellier à l’Aumônerie • 9 s
+20 • De Saint-Étienne à la Roue • 10 s 140 20 • De Saint-Étienne à la Roue • 10 s
+Suivi du seuil 19 216 poses sur le trajet mesuré.
+Suivi du seuil 20 240 poses sur le trajet mesuré.
+Parcours Promenoir – Aquilon – galerie AQ • Repère du dallage (-49.489, 1.535, 63.99)
+Géométrie du secteur 974931 triangles
+Points conformes 2304 / 2304 écart de sol maximal 0.1815 hauteur minimale 2.1529 (224, 16.983, -2.436, 'AQ • Volée médiane • neuf hauteurs', 'AQ • Berceau rampant sous le promenoir')
+Anomalies {}
+Parcours Cellier – Aumônerie CL • Repère du Cellier (0.0, 39.98, 61.79)
+Géométrie du secteur 16445 triangles
+Points conformes 573 / 573 écart de sol maximal 0.0491 hauteur minimale 2.6683 (74, -1.202, -6.421, 'CL • Revers ouvert', 'CL • Tableaux des deux portes')
+Anomalies {}
+Parcours Saint-Étienne – Roue SE • Repère de la chapelle (-38.607, -24.6, 68.743)
+Géométrie du secteur 110517 triangles
+Points conformes 753 / 753 écart de sol maximal 0.1747 hauteur minimale 2.0891 (191, 14.158, -1.969, 'SE • Sept marches, repos et arc biaise vers le treuil', 'SE • Roue • face occidentale percée')
+Anomalies {}
+Traversées contrôlées 3 sur 3

@@ -1,0 +1,54 @@
+Read blend: "/workspace/Mont-Saint-Michel-Notre-Dame.blend"
+Fichier Mont-Saint-Michel-Notre-Dame.blend • 827082465 octets
+Blender 4.5.17 LTS • 20 scènes
+Bibliothèques 0 []
+Images intégrées 339 • manquantes []
+00 • Le Mont • master • 6636 objets • Traversée • plan-séquence 1 1721
+01 • Vol • 2088 poses • 6637 objets • V19 • Entre la pierre et la lumière 1 2088
+02 • Hôtes • 15 s • 6640 objets • 01 • Les deux vaisseaux 1 360
+03 • Réfectoire et Gros Piliers • 25 s • 6641 objets • 01 • Le berceau de chêne 1 600
+10 • Saint-Martin • 15 s • 59 objets • SM • Découverte du sanctuaire 1 360
+10 • Saint-Martin • Vues • 56 objets • SM 01 • Vers le sanctuaire 1 250
+11 • Roue • 15 s • 140 objets • 01 • Le long de la fosse 1 360
+11 • Roue • Vues • 137 objets • R. 01 • Le treuil du Saut-Gaultier 1 250
+12 • Promenoir • 15 s • 117 objets • 01 • La nef du nord 1 360
+12 • Promenoir • Vues • 114 objets • Pm. 01 • Entre les deux nefs 1 250
+13 • Chevaliers • 15 s • 236 objets • I • La traversée 1 360
+13 • Chevaliers • Vues • 236 objets • Ch. 01 • La cheminée et le grand jour 1 360
+14 • Saint-Étienne • 15 s • 141 objets • SE • Les quatre travées 1 360
+14 • Saint-Étienne • Vues • 138 objets • SE 01 • Les quatre travées 1 250
+15 • Aumônerie • 15 s • 126 objets • AU • La file des piles 1 360
+15 • Aumônerie • Vues • 123 objets • AU 01 • Lumière sur les deux nefs 1 250
+16 • Cellier • 15 s • 138 objets • CL • Au centre des piles 1 360
+16 • Cellier • Vues • 135 objets • CL 01 • Les trois nefs 1 250
+17 • Notre-Dame-sous-Terre • 15 s • 87 objets • ND • La nef et les bancs 1 360
+17 • Notre-Dame-sous-Terre • Vues • 84 objets • ND 01 • La nef sud 1 250
+Notre-Dame-sous-Terre • objets partagés 50
+Maillages tiers recoupant le volume utile 0
+Clef ND • Berceau nord <Vector (10.4600, 2.2250, 7.1220)>
+Clef ND • Berceau sud <Vector (10.2400, -2.2040, 7.0580)>
+Clef ND • Berceau ouest <Vector (2.3500, -1.8760, 6.2225)>
+Clef ND • Berceau couloir nord <Vector (3.1500, 3.3320, 4.4374)>
+Passage transversal 10.079 ND • Long pan N <Vector (10.0790, 3.9095, 1.8250)>
+Intrados ND • Deux grandes arcades de briques <Vector (10.0790, -0.0000, 4.0590)>
+Passage transversal 14.285499999999999 ND • Long pan N <Vector (14.2855, 3.9275, 1.8250)>
+Intrados ND • Deux grandes arcades de briques <Vector (14.2855, 0.0000, 4.0255)>
+Autel ND • Autel nord <Vector (17.0390, 2.3930, 1.1360)>
+Fond du chœur ND • Image peinte du chœur nord <Vector (18.0940, 2.3930, 1.9550)>
+Autel ND • Autel sud <Vector (17.1080, -2.4180, 1.1360)>
+Fond du chœur ND • Granodiorite • affleurement au chevet <Vector (18.6324, -2.4180, 1.9550)>
+Verrière S 11.786 ND • Jour S 11.8 <Vector (11.7860, -5.0520, 4.3260)>
+Verrière S 11.786 ND • Jour S 11.8 <Vector (11.7860, -5.0520, 4.7540)>
+Verrière S 15.682 ND • Jour S 15.7 <Vector (15.6820, -5.0520, 4.5950)>
+Verrière S 15.682 ND • Jour S 15.7 <Vector (15.6820, -5.0520, 5.0230)>
+Verrière N 12.268 ND • Jour N 12.3 <Vector (12.2680, 5.0940, 4.4570)>
+Verrière N 12.268 ND • Jour N 12.3 <Vector (12.2680, 5.0940, 4.8850)>
+Verrière N 3.327 ND • Jour N 3.3 <Vector (3.3270, 5.4860, 2.8300)>
+Verrière N 3.327 ND • Jour N 3.3 <Vector (3.3270, 5.4860, 3.2580)>
+Fente ouest ND • Revers du massif ouest <Vector (6.7430, 1.5270, 3.1120)>
+Au centre du champ 145 ND • Image peinte du chœur nord <Vector (18.0940, 2.4862, 1.8120)>
+Au centre du champ 150 ND • Image peinte du chœur nord <Vector (18.0940, 2.3855, 1.8092)>
+Au centre du champ 192 ND • Mur médian • piles et percements <Vector (15.6100, 0.0269, 1.5885)>
+Au centre du champ 232 ND • Granodiorite • affleurement au chevet <Vector (18.6228, -2.3783, 1.7022)>
+Au centre du champ 240 ND • Granodiorite • affleurement au chevet <Vector (18.6054, -2.5473, 1.6960)>
+Réouverture, géométrie et raccord contrôlés.

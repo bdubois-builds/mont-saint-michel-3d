@@ -1,0 +1,46 @@
+Read blend: "/workspace/Hotes/Visite-des-Hotes.blend"
+Bibliothèques liées 0 Images externes []
+Écart absolu maximal avec les poses du master (m ou rad) 4.999999987376214e-07
+Soleils [('MV • Éclaircie', 12.600000381469727)]
+Scène 25 • Des Hôtes à l’Aumônerie Objets 1003
+Rendu CYCLES 2560 1440 100 24 PNG 16 192 True True
+Marqueurs [('Gros Piliers', 1585), ('Salle des Hôtes', 1), ('Les lancettes du midi', 145), ('Croisée des vaisseaux', 361), ('Les foyers', 553), ('Les volées jumelles', 697), ('Première marche', 783), ('Le palier', 937), ('Deux doubleaux', 1033), ('La porte nord du bas-chœur', 1139), ('Entre les colonnes', 1249), ('Au bord du déambulatoire', 1393)]
+HT • Verrière claire du midi Transmission 0.247
+HT • Émeraude du midi Transmission 0.315
+Passage devant le battant, x = 20.4 Profondeur minimale sur vingt rayons (3.12320613861084, 'Marches • trois volées et paliers')
+Passage devant le battant, x = 23.11 Profondeur minimale sur vingt rayons (3.12320613861084, 'Marches • trois volées et paliers')
+Passage devant le battant, x = 25.5 Profondeur minimale sur vingt rayons (3.0442137718200684, 'HT • Degré oriental et son palier')
+Cotes médianes des marches et niveaux des dalles aux deux extrémités [0.002, 0.169, 0.344, 0.518, 0.692, 0.867, 1.041, 1.215, 1.389, 1.564, 1.738, 1.912, 2.087, 2.261, 2.435, 2.437]
+Départ de la salle des Hôtes, images 1 à 1608
+Scène 25 • Des Hôtes à l’Aumônerie 1003 objets
+Secteur contrôlé 1599518 triangles
+Caméra 1608 images. Distance 74.46 m. Vitesse maxi 1.584 m/s, image 706
+Rotation max. 28.795 °/s, image 1456
+Dégagement radial minimal sur seize directions et quatre hauteurs (0.2969281077384949, 'Dix piles, deux colonnes et supports des chapelles', 1581, 0.361, (19.633, -38.655, 2.944))
+Hauteur libre minimale (2.2348395586013794, 'Marches • trois volées et paliers', 'HT • Les trois portes du mur sud', 843, (4.864, -13.33, 1.581)) 
+Ressaut maximal (0.16579151153564453, 'Marches • trois volées et paliers', 878, (5.124, -14.595, 2.2)) 
+Hauteurs optiques (1.3825644254684448, 'Marches • trois volées et paliers', 795, (4.866, -11.656, 0.735)) (1.6027919054031372, 'Marches • trois volées et paliers', 877, (5.386, -14.559, 2.181)) 
+Objet le plus proche en visée (1.4836297035217285, 'Crochets et feuillages • colonnes de la salle', 683)
+Contrôles 4824 paires de rayons au sol et au plafond. 0 types d’écarts
+Scène 24, images 1 à 1848
+Scène 25 • Des Hôtes à l’Aumônerie 1003 objets
+Secteur contrôlé 1821306 triangles
+Caméra 1848 images. Distance 70.58 m. Vitesse maxi 1.568 m/s, image 47
+Rotation max. 42.99 °/s, image 971
+Dégagement radial minimal sur seize directions et quatre hauteurs (0.2978596091270447, 'Dix piles, deux colonnes et supports des chapelles', 1, 0.361, (19.655, -38.68, 2.944))
+Hauteur libre minimale (2.044176459312439, 'Pavement • dalles à joints décalés', 'Mur nord • porte basse et lunette', 1584, (-20.587, -56.648, 0.984)) 
+Ressaut maximal (0.1730715036392212, 'CR • Quinze marches de descente et repos bas', 1329, (-13.876, -52.053, 3.286)) 
+Hauteurs optiques (1.249467134475708, 'CR • Quinze marches de descente et repos bas', 1424, (-17.367, -52.889, 1.277)) (1.596703290939331, 'CR • Quinze marches de descente et repos bas', 1347, (-14.504, -52.126, 3.042)) 
+Objet le plus proche en visée (0.7259760499000549, 'Arc doubleau • ouest 2', 1767)
+Contrôles 5544 paires de rayons au sol et au plafond. 0 types d’écarts
+Images 1825 à 6912, numéros de la scène 23
+Scène 25 • Des Hôtes à l’Aumônerie 1003 objets
+Secteur contrôlé 3469557 triangles
+Caméra 5088 images. Distance 196.05 m. Vitesse maxi 1.543 m/s, image 1659
+Rotation max. 38.142 °/s, image 3838
+Hauteur libre minimale (2.0394705533981323, 'Ouest • portes jumelles', 'Ouest • huisseries et deux battants ouverts', 1372, (-53.0, -35.082, 1.484)) 
+Ressaut maximal (0.2019106149673462, 'MV • Vis • granit taillé des marches', 2980, (-30.728, -2.796, 1.346)) 
+Hauteurs optiques (1.1919066905975342, 'SE • Sept marches, repos et arc biaise vers le treuil', 107, (-32.942, -59.966, 0.252)) (1.6487380266189575, 'NS • Volée centrale', 1046, (-54.343, -44.889, 0.411)) 
+Objet le plus proche en visée (0.9134947657585144, 'MV • Cintres aux deux issues', 3835)
+Contrôles 15264 paires de rayons au sol et au plafond. 0 types d’écarts
+Visite autonome validée

@@ -1,0 +1,16 @@
+Read blend: "/workspace/Degre-nord-sud/Galerie-nord-sud.blend"
+Blender 4.5.17 LTS 21 • Galerie nord-sud • Vues
+Bibliothèques externes 0
+Objets {'EMPTY': 1, 'MESH': 21, 'LIGHT': 41, 'CAMERA': 10}
+98360 faces avant modificateurs. Maillages valides.
+NS 01 • Le grand degré 22.0 mm
+NS 02 • Les deux jours 24.0 mm
+NS 03 • À la rencontre des deux galeries 18.5 mm
+NS 04 • Les premières marches 19.0 mm
+NS 05 • La porte au repos 19.5 mm
+NS 06 • Le retour du midi 18.75 mm
+NS 07 • Au ras des marches 21.0 mm
+NS 08 • La fenêtre du nord 21.0 mm
+NS 09 • Les jours superposés 23.0 mm
+NS 10 • Le petit berceau 19.0 mm
+Cycles 192 AgX 2400 × 1500

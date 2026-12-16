@@ -1,0 +1,28 @@
+Read blend: "/workspace/Merveille/Mont-Saint-Michel-Merveille.blend"
+Info: Read library: '/workspace/Aquilon/Aquilon-et-Promenoir.blend', '//../Aquilon/Aquilon-et-Promenoir.blend', parent '<direct>'
+Info: Read library: '/workspace/Degre-nord-sud/Galerie-nord-sud.blend', '//../Degre-nord-sud/Galerie-nord-sud.blend', parent '<direct>'
+Info: Read library: '/workspace/Aquilon/Mont-Saint-Michel-Aquilon.blend', '//../Aquilon/Mont-Saint-Michel-Aquilon.blend', parent '<direct>'
+Info: Read library: '/workspace/Degre-nord-sud/Mont-Saint-Michel-Galerie.blend', '//../Degre-nord-sud/Mont-Saint-Michel-Galerie.blend', parent '<direct>'
+Info: Read library: '/workspace/Mont-Saint-Michel-Notre-Dame.blend', '//../Mont-Saint-Michel-Notre-Dame.blend', parent '/workspace/Degre-nord-sud/Mont-Saint-Michel-Galerie.blend'
+Blender 4.5.17 LTS 27 scènes
+Liens [('//../Aquilon/Aquilon-et-Promenoir.blend', False), ('//../Degre-nord-sud/Galerie-nord-sud.blend', False), ('//../Aquilon/Mont-Saint-Michel-Aquilon.blend', False), ('//../Degre-nord-sud/Mont-Saint-Michel-Galerie.blend', False), ('//../Mont-Saint-Michel-Notre-Dame.blend', False)]
+Ressources manquantes 0 []
+Scène 23 • De la Roue à l’Aumônerie 888 objets
+Secteur contrôlé 5083971 triangles
+Caméra 5088 images. Distance 196.05 m. Vitesse maxi 1.543 m/s, image 1659
+Rotation max. 38.142 °/s, image 3838
+Hauteur libre minimale (2.0394705533981323, 'Ouest • portes jumelles', 'Ouest • huisseries et deux battants ouverts', 1372, (-53.0, -35.082, 1.484)) 
+Ressaut maximal (0.2019106149673462, 'MV • Vis • granit taillé des marches', 2980, (-30.728, -2.796, 1.346)) 
+Hauteurs optiques (1.1919066905975342, 'SE • Sept marches, repos et arc biaise vers le treuil', 107, (-32.942, -59.966, 0.252)) (1.6487380266189575, 'NS • Volée centrale', 1046, (-54.343, -44.889, 0.411)) 
+Objet le plus proche en visée (0.9134947657585144, 'MV • Cintres aux deux issues', 3835)
+Contrôles 15264 paires de rayons au sol et au plafond. 0 types d’écarts
+Scène 00 • Le Mont • master 6726 objets
+Secteur contrôlé 5253489 triangles
+Caméra 5088 images. Distance 196.05 m. Vitesse maxi 1.543 m/s, image 1659
+Rotation max. 38.142 °/s, image 3838
+Hauteur libre minimale (2.0394705533981323, 'Ouest • portes jumelles', 'Ouest • huisseries et deux battants ouverts', 1372, (-53.0, -35.082, 1.484)) 
+Ressaut maximal (0.2019106149673462, 'MV • Vis • granit taillé des marches', 2980, (-30.728, -2.796, 1.346)) 
+Hauteurs optiques (1.1919066905975342, 'SE • Sept marches, repos et arc biaise vers le treuil', 107, (-32.942, -59.966, 0.252)) (1.6487380266189575, 'NS • Volée centrale', 1046, (-54.343, -44.889, 0.411)) 
+Objet le plus proche en visée (0.9134947657585144, 'MV • Cintres aux deux issues', 3835)
+Contrôles 15264 paires de rayons au sol et au plafond. 0 types d’écarts
+Validité des deux parcours True True

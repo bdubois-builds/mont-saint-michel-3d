@@ -1,0 +1,32 @@
+Lecture de Master-lie.blend
+Bibliothèque résolue par chemin relatif.
+Fichier Master-lie.blend • 12783898 octets
+Blender 4.5.17 LTS • 14 scènes
+Bibliothèques 1 ['//../Master-Mont/Mont-Saint-Michel-Master.blend']
+Images intégrées 338 • manquantes []
+00 • Le Mont • master • 6460 objets • Traversée • plan-séquence 1 1721
+01 • Vol • 2088 poses • 6461 objets • V19 • Entre la pierre et la lumière 1 2088
+02 • Hôtes • 15 s • 6464 objets • 01 • Les deux vaisseaux 1 360
+03 • Réfectoire et Gros Piliers • 25 s • 6465 objets • 01 • Le berceau de chêne 1 600
+10 • Saint-Martin • 15 s • 59 objets • SM • Découverte du sanctuaire 1 360
+10 • Saint-Martin • Vues • 56 objets • SM 01 • Vers le sanctuaire 1 250
+11 • Roue • 15 s • 140 objets • 01 • Le long de la fosse 1 360
+11 • Roue • Vues • 137 objets • R. 01 • Le treuil du Saut-Gaultier 1 250
+12 • Promenoir • 15 s • 117 objets • 01 • La nef du nord 1 360
+12 • Promenoir • Vues • 114 objets • Pm. 01 • Entre les deux nefs 1 250
+13 • Chevaliers • 15 s • 236 objets • I • La traversée 1 360
+13 • Chevaliers • Vues • 236 objets • Ch. 01 • La cheminée et le grand jour 1 360
+14 • Saint-Étienne • 15 s • 141 objets • SE • Les quatre travées 1 360
+14 • Saint-Étienne • Vues • 138 objets • SE 01 • Les quatre travées 1 250
+Inspection des volumes environnants, hors chapelle elle-même
+Maillages tiers recoupant le volume utile 0
+Sonde (1.501, 0, 3.58) SE • Clefs et culs-de-lampe tournés (1.501, -0.0, 5.898)
+Sonde (4.619, 0, 3.58) SE • Clefs et culs-de-lampe tournés (4.619, -0.0, 5.898)
+Sonde (7.772, 0, 3.58) SE • Clefs et culs-de-lampe tournés (7.772, -0.0, 5.898)
+Sonde (10.879, 0, 3.58) SE • Clefs et culs-de-lampe tournés (10.879, -0.0, 5.898)
+Sonde (1.444, -1, 2.49) SE • Vitrages traversants • quatre jours au midi (1.444, -3.186, 2.49)
+Sonde (4.486, -1, 2.49) SE • Vitrages traversants • quatre jours au midi (4.486, -3.186, 2.49)
+Sonde (7.38, -1, 2.49) SE • Vitrages traversants • quatre jours au midi (7.38, -3.186, 2.49)
+Sonde (11.546, -1, 2.49) SE • Vitrages traversants • quatre jours au midi (11.546, -3.186, 2.49)
+Sonde (11.241, -1.685, 2.36) Revers du treuil • grande arcade du palier (21.859, -1.685, 2.36)
+Réouverture et raccord terminés

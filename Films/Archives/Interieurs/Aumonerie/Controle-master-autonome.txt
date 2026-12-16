@@ -1,0 +1,55 @@
+Read blend: "/dev/shm/Mont-Saint-Michel-avec-Aumonerie.blend"
+Fichier Mont-Saint-Michel-avec-Aumonerie.blend • 811198888 octets
+Blender 4.5.17 LTS • 16 scènes
+Bibliothèques 0 []
+Images intégrées 338 • manquantes []
+00 • Le Mont • master • 6527 objets • Traversée • plan-séquence 1 1721
+01 • Vol • 2088 poses • 6528 objets • V19 • Entre la pierre et la lumière 1 2088
+02 • Hôtes • 15 s • 6531 objets • 01 • Les deux vaisseaux 1 360
+03 • Réfectoire et Gros Piliers • 25 s • 6532 objets • 01 • Le berceau de chêne 1 600
+10 • Saint-Martin • 15 s • 59 objets • SM • Découverte du sanctuaire 1 360
+10 • Saint-Martin • Vues • 56 objets • SM 01 • Vers le sanctuaire 1 250
+11 • Roue • 15 s • 140 objets • 01 • Le long de la fosse 1 360
+11 • Roue • Vues • 137 objets • R. 01 • Le treuil du Saut-Gaultier 1 250
+12 • Promenoir • 15 s • 117 objets • 01 • La nef du nord 1 360
+12 • Promenoir • Vues • 114 objets • Pm. 01 • Entre les deux nefs 1 250
+13 • Chevaliers • 15 s • 236 objets • I • La traversée 1 360
+13 • Chevaliers • Vues • 236 objets • Ch. 01 • La cheminée et le grand jour 1 360
+14 • Saint-Étienne • 15 s • 141 objets • SE • Les quatre travées 1 360
+14 • Saint-Étienne • Vues • 138 objets • SE 01 • Les quatre travées 1 250
+15 • Aumônerie • 15 s • 126 objets • AU • La file des piles 1 360
+15 • Aumônerie • Vues • 123 objets • AU 01 • Lumière sur les deux nefs 1 250
+Inspection des volumes environnants, hors Aumônerie
+Maillages tiers recoupant le volume utile 0
+Travée 2.49 sud • hauteur 6.997 m
+Travée 2.49 nord • hauteur 6.998 m
+Travée 7.5 sud • hauteur 6.996 m
+Travée 7.5 nord • hauteur 6.997 m
+Travée 12.5 sud • hauteur 6.994 m
+Travée 12.5 nord • hauteur 6.998 m
+Travée 17.45 sud • hauteur 6.994 m
+Travée 17.45 nord • hauteur 6.994 m
+Travée 22.43 sud • hauteur 6.995 m
+Travée 22.43 nord • hauteur 6.996 m
+Travée 27.33 sud • hauteur 6.998 m
+Travée 27.33 nord • hauteur 6.998 m
+Travée 32.06 sud • hauteur 6.995 m
+Travée 32.06 nord • hauteur 6.998 m
+Jour N 2.49 à 2.271 m • AU • Vitrages traversants • huit fenêtres • derrière libre
+Jour N 2.49 à 4.383 m • AU • Vitrages traversants • huit fenêtres • derrière libre
+Jour N 7.58 à 2.271 m • AU • Vitrages traversants • huit fenêtres • derrière libre
+Jour N 7.58 à 4.383 m • AU • Vitrages traversants • huit fenêtres • derrière libre
+Jour N 17.61 à 2.271 m • AU • Vitrages traversants • huit fenêtres • derrière libre
+Jour N 17.61 à 4.383 m • AU • Vitrages traversants • huit fenêtres • derrière libre
+Jour N 22.64 à 2.271 m • AU • Vitrages traversants • huit fenêtres • derrière libre
+Jour N 22.64 à 4.383 m • AU • Vitrages traversants • huit fenêtres • derrière libre
+Jour N 27.59 à 2.271 m • AU • Vitrages traversants • huit fenêtres • derrière libre
+Jour N 27.59 à 4.383 m • AU • Vitrages traversants • huit fenêtres • derrière libre
+Jour N 32.08 à 2.271 m • AU • Vitrages traversants • huit fenêtres • derrière libre
+Jour N 32.08 à 4.383 m • AU • Vitrages traversants • huit fenêtres • derrière libre
+Jour E -2.54 à 2.271 m • AU • Vitrages traversants • huit fenêtres • derrière libre
+Jour E -2.54 à 4.383 m • AU • Vitrages traversants • huit fenêtres • derrière libre
+Jour E 2.72 à 2.271 m • AU • Vitrages traversants • huit fenêtres • derrière libre
+Jour E 2.72 à 4.383 m • AU • Vitrages traversants • huit fenêtres • derrière libre
+Contrôlé • 14 clefs, 6 colonnes, 16 panneaux, 9 marches
+Réouverture et raccord terminés

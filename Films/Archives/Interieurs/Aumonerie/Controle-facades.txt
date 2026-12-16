@@ -1,0 +1,14 @@
+Intérieur des ébrasements 128 trajets et 0 obstacles
+Pignon est, caméra de contrôle fixe, 760 × 526, deux réglages de lumière. Valeurs sur le JPEG affiché, sans interprétation photométrique.
+Comparaison/Pignon-avec-appoints.jpg
+    panneau haut, à gauche • médiane en niveaux de gris 156 / 255 • zone 219 148 254 222
+    panneau haut, à droite • médiane en niveaux de gris 192 / 255 • zone 516 150 545 227
+    panneau bas, à gauche • médiane en niveaux de gris 141 / 255 • zone 214 264 251 344
+    panneau bas, à droite • médiane en niveaux de gris 185 / 255 • zone 513 267 545 349
+    maçonnerie centrale • médiane en niveaux de gris 89 / 255 • zone 300 146 425 345
+Rendus/Facade-Est.jpg
+    panneau haut, à gauche • médiane en niveaux de gris 58 / 255 • zone 219 148 254 222
+    panneau haut, à droite • médiane en niveaux de gris 60 / 255 • zone 516 150 545 227
+    panneau bas, à gauche • médiane en niveaux de gris 58 / 255 • zone 214 264 251 344
+    panneau bas, à droite • médiane en niveaux de gris 61 / 255 • zone 513 267 545 349
+    maçonnerie centrale • médiane en niveaux de gris 89 / 255 • zone 300 146 425 345
