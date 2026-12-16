@@ -1,8 +1,8 @@
 # Le Mont-Saint-Michel en 3D
 
-## Des Hôtes à l’Aumônerie · scène 25
+## Du réfectoire à l’Aumônerie · scène 26
 
-[**Visite interactive**](https://bdubois-builds.github.io/mont-saint-michel-3d/visite-hotes.html) · [Maquette autonome](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Hotes/Visite-des-Hotes.blend) · [Carnets, plans et restauration du master](Films/Archives/Interieurs/Restitutions.md) · [Études extérieures](Films/Archives/Interieurs/../Revues/README.md)
+[**Visite interactive**](https://bdubois-builds.github.io/mont-saint-michel-3d/visite-refectoire.html) · [Maquette autonome](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Refectoire/Visite-du-Refectoire.blend) · [Carnets, plans et restauration du master](Films/Archives/Interieurs/Restitutions.md) · [Études extérieures](Films/Archives/Interieurs/../Revues/README.md)
 
 Depuis la baie jusqu’à la crypte des Gros Piliers, cette reconstruction indépendante propose une visite à taille humaine dans Blender et un atelier de cinéma réutilisable. Le modèle associe un scan extérieur de Drones-Center, le relief de l’IGN, la voirie d’OpenStreetMap et des décors modélisés pour les plans au sol.
 

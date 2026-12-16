@@ -7,7 +7,7 @@ from urllib.request import urlopen
 from http.client import HTTPException
 import argparse, hashlib, json, os, tempfile, time
 
-COMMIT = '6dae8d37e77f998502a030ecc2cb86744fe6fef2'
+COMMIT = 'd32ae6e0b733edc95c75f4284dec485e35a601e5'
 BASE = 'https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/' + COMMIT + '/Films/Archives/'
 RACINE = Path(__file__).resolve().parent
 LOCAL = RACINE.parent if RACINE.name == 'Interieurs' else RACINE
@@ -32,7 +32,10 @@ LIENS = [{'name': 'Interieurs/Aquilon/Aquilon-et-Promenoir.blend',
   'sha256': '55bda6a3e7fdbaf369c691a3c2698362714c06a7c21ee86e2361d693f7d8d948'},
  {'name': 'Interieurs/Hotes/Mont-Saint-Michel-Hotes.blend',
   'bytes': 2782480,
-  'sha256': '865fa9ff726f56fe0d49f1e83a345137e6ce3c0bc93ed47acc68f85563866500'}]
+  'sha256': '865fa9ff726f56fe0d49f1e83a345137e6ce3c0bc93ed47acc68f85563866500'},
+ {'name': 'Interieurs/Refectoire/Mont-Saint-Michel-Refectoire.blend',
+  'bytes': 1208693,
+  'sha256': '338bd147beabe02b3ad460eca7108a30015034d574078dba8cc548149174a54f'}]
 FICHIER = 'Mont-Saint-Michel-Notre-Dame.blend'
 
 def somme(f):

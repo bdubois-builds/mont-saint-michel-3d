@@ -15,6 +15,7 @@ Degre-nord-sud/** -text
 Merveille/** -text
 Cryptes/** -text
 Hotes/** -text
+Refectoire/** -text
 Blocs-visites/*.bin binary
 *.zip binary
 *.blend binary
