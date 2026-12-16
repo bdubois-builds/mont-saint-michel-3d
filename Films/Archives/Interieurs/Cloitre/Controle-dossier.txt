@@ -1,0 +1,10 @@
+Commandes JS validées avec DOM simulé. 7 étapes, 105 repères, zoom, curseur, comparaison et diaporama.
+Profil de visite vérifié au départ, au raccord et à la fin.
+Coupe B–B, 271 hauteurs testées et retour dans la traversée.
+Caméra, distances en mètres [39.996860025950255, 470.9037514565695]
+12000 positions sur sept plans. 10704 poses de la scène 26, 8496 poses de la scène 25, 6912 poses de la scène 24 et 5088 de la scène 23 conservées.
+Registre cohérent, 20 liaisons, 10 références et 8 photographies
+Lecteur, légendes et 105 vues vérifiés. Répartition 17 + 19 + 20 + 19 + 30.
+Photographie H031 et calage des Hôtes conservés.
+Carnet de 9 pages et 14 liens vérifiés
+Deux feuilles A3, trois dessins DXF en mètres et tableau des 22 mesures vérifiés
