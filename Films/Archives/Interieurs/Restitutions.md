@@ -10,6 +10,12 @@ La visite en ligne associe des vues fixes à des coupes du modèle. Pour un usag
 
 [Mesurer le portail](https://bdubois-builds.github.io/mont-saint-michel-3d/visite-cloitre.html#portail) · [Plan et coupes A3](Cloitre/Plan-et-coupes.pdf) · [Trois dessins DXF et 22 mesures](Cloitre/Plans) · [Examiner le raccord](Cloitre/LIRE-MOI.md) · [Reproduire les contrôles et les rendus](Cloitre/Atelier/REPRODUIRE.md)
 
+## Plans anciens et coupes du master
+
+[**Superposer les plans**](https://bdubois-builds.github.io/mont-saint-michel-3d/atlas.html) · [Atlas A3 de 15 pages](Atlas/Atlas.pdf) · [Registre des mesures](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Atlas/Registre.xlsx) · [13 dessins DXF](Atlas/DXF) · [Dossier autonome](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Atlas-Atelier.zip) · [Reproduire l’étude](Atlas/Atelier/REPRODUIRE.md)
+
+L’[étude de la scène 00](Atlas/LIRE-MOI.md) confronte trois niveaux de la maquette aux documents de Corroyer et de Gout. La [descente entre l’abbatiale et le cloître](https://bdubois-builds.github.io/mont-saint-michel-3d/atlas.html#Descente) est sondée sur la bande centrale. La [chapelle des Trente-Cierges et son avant-salle](https://bdubois-builds.github.io/mont-saint-michel-3d/atlas.html#Trente-Cierges) figurent en priorité dans les [restitutions à étudier](Atlas/Priorites.csv). La géométrie du master et ses caméras restent inchangées.
+
 ## Carnets et plans
 
 | Restitution | Carnet | Plans et coupes | Voir le travail |

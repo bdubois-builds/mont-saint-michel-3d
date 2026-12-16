@@ -1,0 +1,9 @@
+﻿Plan,Appuis,Témoins retenus,Écart médian (m),Écart maximal (m),Erreur quadratique sur appuis (m),px par mètre,Méthode
+C15,4,17.0,0.901,1.482,0.225,11.64,Échelle graphique
+C16,4,23.0,0.754,1.716,0.291,11.9,Échelle graphique
+C17,4,9.0,0.753,1.099,0.373,12.12,Échelle graphique
+G388,4,8.0,0.242,0.521,0.158,13.7,Échelle graphique
+G392,4,11.0,0.585,0.756,0.125,13.6,Échelle graphique
+D136,4,14.0,0.064,1.103,0.039,30.964,Échelle ajustée
+D148,4,19.0,0.283,1.717,0.049,30.599,Échelle ajustée
+D137,4,9.0,0.329,1.301,0.149,30.736,Échelle ajustée

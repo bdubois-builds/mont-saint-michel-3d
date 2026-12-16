@@ -2,6 +2,8 @@
 
 ## Du cloître à l’Aumônerie · scène 27
 
+[**Comparer les plans historiques et Blender**](https://bdubois-builds.github.io/mont-saint-michel-3d/atlas.html) · [Atlas de 15 pages](Films/Archives/Interieurs/Atlas/Atlas.pdf) · [13 dessins DXF et contrôles](Films/Archives/Interieurs/Atlas/LIRE-MOI.md)
+
 [**Visite interactive**](https://bdubois-builds.github.io/mont-saint-michel-3d/visite-cloitre.html) · [Maquette autonome](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Cloitre/Visite-du-Cloitre.blend) · [Carnets, plans et restauration du master](Films/Archives/Interieurs/Restitutions.md) · [Études extérieures](Films/Archives/Interieurs/../Revues/README.md)
 
 Depuis la baie jusqu’à la crypte des Gros Piliers, cette reconstruction indépendante propose une visite à taille humaine dans Blender et un atelier de cinéma réutilisable. Le modèle associe un scan extérieur de Drones-Center, le relief de l’IGN, la voirie d’OpenStreetMap et des décors modélisés pour les plans au sol.
