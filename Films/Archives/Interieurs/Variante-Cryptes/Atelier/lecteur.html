@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="fr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Les deux cryptes • Le Mont-Saint-Michel</title>
+<style>
+*{box-sizing:border-box}body{--encre:#173336;--taupe:#536463;--sep:#c7c9be;--or:#ae502b;--vert:#056861;margin:0;color:var(--encre);background:#f7f5ee;font:15px/1.55 system-ui,sans-serif}main{max-width:1510px;margin:auto;padding:0 4vw 35px}header,nav,.between,.meta,.choix,.fig,footer,.keys{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}header{padding:22px 0 18px;border-bottom:1px solid var(--sep)}.stamp,.k{font-weight:700;font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:var(--vert)}.stamp:before{content:"";display:inline-block;width:24px;height:3px;background:var(--or);vertical-align:middle;margin-right:12px}a{color:var(--vert);text-decoration-thickness:1px;text-underline-offset:4px}nav{font-size:13px;gap:24px}.choix{gap:0;border:1px solid var(--vert)}button{background:transparent;font:inherit;cursor:pointer;border:0;color:var(--encre)}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #ce6d1d;outline-offset:4px}.choix button{font-weight:600;padding:11px 18px;font-size:14px}.choix button[aria-pressed=true]{background:var(--vert);color:white}h1,h2,h3{font-family:Georgia,serif;font-weight:400;line-height:1.12}h1{margin:0;font-size:clamp(35px,4.1vw,62px);letter-spacing:-.035em}.intro{margin:28px 0 22px}.pitch{margin:6px 0 0;font-size:14px;color:var(--taupe)}.lead{display:grid;grid-template-columns:minmax(0,1.21fr) minmax(0,1fr);gap:clamp(20px,3.1vw,46px);align-items:start}.view{position:relative;background:#182729;aspect-ratio:16/9}.view button{padding:0;display:block;width:100%;height:100%;position:absolute;cursor:zoom-in}.view img{display:block;width:100%;height:100%;object-fit:cover}.view .k{position:absolute;left:15px;top:14px;background:#132f36ea;color:#fff;padding:5px 9px;font-size:10px;pointer-events:none}.fig{margin:12px 0 13px;gap:4px}.fig strong{font-family:Georgia,serif;font-weight:400;font-size:21px}.fig span,.fine{font-size:12px;color:var(--taupe)}#mini{display:grid;grid-template-columns:repeat(var(--count),minmax(0,1fr));gap:7px}#mini button{padding:0;border-bottom:3px solid transparent;font-variant-numeric:tabular-nums;font-size:12px;color:var(--taupe)}#mini img{display:block;width:100%;margin-bottom:4px}#mini button[aria-pressed=true]{border-color:var(--or);color:var(--or);font-weight:700}h2{font-size:28px;margin:0}label{display:inline-flex;align-items:center;gap:5px;cursor:pointer;font-size:13px}input{accent-color:var(--vert)}svg{width:100%;display:block}#plan{background:#fffef9;border:1px solid #e5e2d8;margin:14px 0 9px;cursor:crosshair}.layers{display:flex;gap:8px 16px;flex-wrap:wrap;font-size:12px;color:var(--taupe)}.layers span:before{content:"";display:inline-block;vertical-align:middle;margin-right:6px;background:var(--color);width:17px;height:3px}.keys{margin:17px 0 4px;border-top:1px solid var(--sep);padding-top:13px}.keys strong{font-size:15px;font-variant-numeric:tabular-nums}.keys small{display:block;color:var(--taupe);font-size:12px}#range{display:block;width:100%;height:22px;margin:6px 0 2px;cursor:pointer}.meta{font-size:12px;color:var(--taupe);font-variant-numeric:tabular-nums}.prof{margin:28px 0 0;padding:20px 0;border-top:1px solid var(--sep);display:grid;grid-template-columns:1.15fr 2fr;gap:35px;align-items:center}.prof p{margin:9px 0;color:var(--taupe);font-size:14px}.prof svg{cursor:crosshair}footer{border-top:1px solid var(--sep);padding:15px 0;font-size:12px;color:var(--taupe)}dialog{border:0;padding:0;background:#141918;color:white;max-width:94vw}dialog img{display:block;max-width:93vw;max-height:82vh}dialog button{display:block;color:white;margin:5px 8px 5px auto;padding:7px}dialog::backdrop{background:#132328de}
+@media(max-width:930px){.lead,.prof{grid-template-columns:1fr}.prof{gap:9px}nav{gap:14px}.pitch{font-size:14px}.choix{margin-top:5px}.choix button{font-size:13px;padding:10px 15px}.meta{gap:5px}.fig strong{font-size:19px}.intro{margin:22px 0 18px}header{padding:17px 0}h2{font-size:24px}.keys{gap:7px}.keys small{font-size:11px}.keys strong{font-size:14px}#mini{gap:4px}.between{gap:8px}#plan{margin-top:8px}}@media(max-width:410px){.choix button{padding:10px 9px}.layers{gap:7px 12px}.stamp{letter-spacing:.105em}.k{letter-spacing:.08em}.keys small{font-size:10px}nav{font-size:12px}}
+</style></head>
+<body><main>
+<header><div class="stamp">Le Mont-Saint-Michel &nbsp; / &nbsp; L’abbaye</div><nav><a href="@PDF@">Carnet A3</a><a href="@ZIP@">Atelier Blender</a><a href="@REF@">Plans d’archives</a></nav></header>
+<div class="between intro"><div><h1>Les deux cryptes</h1><p class="pitch">Une variante du master pour éprouver les passages sous le transept.</p></div>
+<div class="choix" aria-label="Choisir un parcours"><button id="nord" aria-pressed="true">Trente-Cierges</button><button id="sud" aria-pressed="false">Saint-Martin</button></div></div>
+<div class="lead"><section aria-label="Rendus de la caméra">
+<div class="view"><button id="large" title="Agrandir le rendu" aria-label="Agrandir le rendu"><img id="photo" alt=""></button><span class="k" id="pose"></span></div>
+<div class="fig"><strong id="titre"></strong><span id="distance"></span></div><div id="mini"></div>
+</section>
+<section><div class="between"><h2 id="traj"></h2><label><input type="checkbox" id="initial"> Ancien tracé</label></div>
+<svg id="plan" viewBox="0 0 660 320" role="img" aria-label="Coupe en plan avec position et direction de la caméra"></svg>
+<div class="layers"><span style="--color:#233c40">Existant</span><span style="--color:#08756a">Chapelle déplacée</span><span style="--color:#af502c">Raccord</span><span id="ancien" style="--color:#a69386" hidden>Origine</span></div>
+<div class="keys" aria-live="polite"><div><small>Image</small><strong id="f"></strong></div><div><small>Niveau du sol</small><strong id="z"></strong></div><div><small>Hauteur caméra</small><strong id="h"></strong></div><div><small>Surface proche</small><strong id="m"></strong></div></div>
+<input id="range" type="range" step="1" aria-label="Image du parcours">
+<div class="meta"><span id="start"></span><span>Glisser pour avancer</span><span id="end"></span></div>
+</section></div>
+<section class="prof"><div><div class="k">Coupe le long du parcours</div><h2 id="soustitre"></h2><p id="texte"></p><span class="fine">Le curseur suit chaque position mesurée. Le triangle indique la direction du regard. L’image de synthèse reste celle de la vue calculée la plus proche.</span></div>
+<div><svg id="profil" viewBox="0 0 825 184" role="img" aria-label="Sol, caméra et premier plafond rencontré le long du parcours"></svg><div class="layers"><span style="--color:#08756a">Sol</span><span style="--color:#af502c">Caméra</span><span style="--color:#233c40">Sous-face</span></div></div></section>
+<footer><span>Variante de travail • Altitudes internes à la maquette • Distances en mètres</span><span>Projet Mont-Saint-Michel 3D &nbsp; / &nbsp; bdubois-builds</span></footer>
+</main><dialog id="zoom"><img id="plein" alt=""><button id="fermer">Fermer ×</button></dialog>
+<script>
+const db=@DATA@;
+const el=id=>document.getElementById(id),put=(id,t)=>el(id).textContent=t;
+const m=(v,n=2)=>v.toFixed(n).replace('.',',')+' m';
+const fmt=v=>v.toLocaleString('fr-FR');
+let d,route,px,py,pz,sx,sy,ind,choix;
+function trait(z,color,width=1,plus=''){return '<path fill="none" stroke="'+color+'" stroke-width="'+width+'" stroke-linejoin="round" d="'+z.map(l=>'M'+l.map(a=>a.map(v=>v.toFixed(2)).join(' ')).join('L')).join('')+'" '+plus+'/>'}
+const texte=(x,y,t,color='#526465')=>'<text x="'+x+'" y="'+y+'" fill="'+color+'" font-size="15">'+t+'</text>';
+function carte(){
+ const n=choix===28, [x,y,k]=n?[-4.5,14.38,22.6]:[-1.75,-13.57,17.6];
+ px=i=>330+k*(i-x);py=i=>160-k*(i-y);
+ const poly=l=>l.map(q=>q.map(([u,v])=>[px(u),py(v)]));
+ let out='';
+ for(let i=-20;i<22;i+=2)out+=trait([[[0,py(i)],[660,py(i)]],[[px(i),0],[px(i),320]]],'#e4e6dd',.75);
+ if(el('initial').checked)out+=trait(poly(d.avant),'#a69386',1.25)+trait(poly([d.passe]),'#9d8170',1.7,'stroke-dasharray="6 4"');
+ el('ancien').hidden=!el('initial').checked;
+ for(const [key,color] of [['acces','#203c40'],['chapelle','#08756a'],['greffe','#af502c']])out+=trait(poly(d.plan[key]),color,1.16);
+ const piste=poly([route.map(v=>v.slice(1,3))]);
+ out+=trait(piste,'#fffdf6',4.3)+trait(piste,'#af502c',2.3,'stroke-dasharray="6 3"');
+ out+=trait([[[24,283],[24,289],[24+5*k,289],[24+5*k,283]],[[626,55],[626,25],[620,35],[626,25],[632,35]]],'#233c40',1.7)+texte(24,307,'5 m')+texte(620,19,'N');
+ for(const q of d.images){const r=route[q[0]-route[0][0]];out+='<circle cx="'+px(r[1])+'" cy="'+py(r[2])+'" r="4" fill="#fffdf6" stroke="#af502c" stroke-width="2"/>'}
+ el('plan').innerHTML=out+'<g id="ici"><path id="visee" d="M5 -3 L26 -15 L26 15 L5 3 Z" stroke="#a93814" stroke-width="1" fill="#cf632e" fill-opacity=".22"/><circle r="12" fill="#bd542a" opacity=".2"/><circle r="6" fill="#a93814" stroke="white" stroke-width="2"/></g>';
+}
+function profil(){
+ const ini=69;
+ sx=s=>46+758*s/route.at(-1)[7];sy=z=>158-13.45*(z-ini);
+ let p='';
+ for(let a=70;a<=80;a+=2)p+=trait([[[45,sy(a)],[804,sy(a)]]],'#cbd3cd',1)+texte(9,sy(a)+5,a);
+ for(let a=0;a<=route.at(-1)[7];a+=5)p+=texte(sx(a)-7,179,a+' m');
+ for(const [k,c] of [[4,'#08756a'],[5,'#233c40'],[3,'#af502c']])p+=trait([route.map(r=>[sx(r[7]),sy(k===3?r[3]:r[3]+(k===4?-1:1)*r[k])])],c,2.3);
+ el('profil').innerHTML=p+'<line id="regle" y1="3" y2="160" stroke="#ae502b" stroke-width="1.6"/><circle id="cible" r="5" stroke="white" stroke-width="1.5" fill="#af502c"/>';
+}
+function aller(i){
+ ind=Math.max(0,Math.min(route.length-1,i));const v=route[ind],f=v[0];
+ el('range').value=f;put('f',fmt(f));put('z',m(v[3]-v[4]));put('h',m(v[4]));put('m',m(v[6]));
+ el('ici').setAttribute('transform','translate('+px(v[1])+' '+py(v[2])+')');
+ el('visee').setAttribute('transform','rotate('+Math.atan2(-v[9],v[8])*180/Math.PI+')');
+ for(const a of ['x1','x2'])el('regle').setAttribute(a,sx(v[7]));
+ el('cible').setAttribute('cx',sx(v[7]));el('cible').setAttribute('cy',sy(v[3]));
+ let [j,n,img]=d.images.reduce((a,b)=>Math.abs(a[0]-f)<=Math.abs(b[0]-f)?a:b);
+ if(el('photo').dataset.src!=j){el('photo').src=img;el('photo').dataset.src=j;el('photo').alt=n;}
+ put('titre',n);put('pose','Cycles   /   Image '+fmt(j));put('distance',j===f?'Vue à la position choisie':'Vue à '+fmt(Math.abs(j-f))+' images du curseur');
+ for(const b of el('mini').children)b.setAttribute('aria-pressed',b.value==j);
+}
+function ouvrir(j){
+ choix=j;d=db[j];route=d.route;const n=j===28;
+ el('nord').setAttribute('aria-pressed',n);el('sud').setAttribute('aria-pressed',!n);
+ put('traj',n?'Du vestibule à l’autel':'Des Gros Piliers à la Roue');
+ put('soustitre',n?'Neuf marches sous le berceau':'Deux paliers allongés');
+ put('texte',n?'Le sol des Trente-Cierges monte de 1,44 m. La volée proposée suit le décalage de la porte vers le nord. Il reste au moins 2,76 m au-dessus des marches sur l’axe sondé.':'Saint-Martin se décale de 2,09 m vers le sud, à niveau constant. Les paliers prolongent le passage des deux côtés de la chapelle. Les trois volées de 5, 9 et 15 marches sont conservées.');
+ el('range').min=route[0][0];el('range').max=route.at(-1)[0];put('start','Image '+fmt(route[0][0]));put('end',fmt(route.at(-1)[0]));
+ el('mini').style.setProperty('--count',d.images.length);
+ el('mini').replaceChildren();
+ for(const [i,nom,img] of d.images){const b=document.createElement('button');b.value=i;b.title=nom;b.setAttribute('aria-label',nom+' • image '+i);b.innerHTML='<img alt="" src="'+img+'">'+fmt(i);b.onclick=()=>aller(i-route[0][0]);el('mini').append(b)}
+ carte();profil();aller((n?275:838)-route[0][0]);
+}
+el('initial').onchange=()=>{carte();aller(ind)};
+el('range').oninput=e=>aller(+e.target.value-route[0][0]);
+el('nord').onclick=()=>ouvrir(28);el('sud').onclick=()=>ouvrir(24);
+for(const id of ['plan','profil'])el(id).onclick=e=>{const p=new DOMPoint(e.clientX,e.clientY).matrixTransform(el(id).getScreenCTM().inverse());let min=Infinity,k=0;route.forEach((r,i)=>{let a=id==='plan'?Math.hypot(px(r[1])-p.x,py(r[2])-p.y):Math.abs(sx(r[7])-p.x);if(a<min){k=i;min=a}});aller(k)};
+el('large').onclick=()=>{el('plein').src=el('photo').src;el('plein').alt=el('photo').alt;el('zoom').showModal()};
+el('fermer').onclick=()=>el('zoom').close();ouvrir(28);
+</script></body></html>
