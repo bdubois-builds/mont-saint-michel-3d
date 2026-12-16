@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="fr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light"><title>Du cloître à l’Aumônerie · Mont-Saint-Michel</title>
+<style>
+*{box-sizing:border-box}
+:root{--fond:#f8f6ef;--ink:#143a36;--vert:#155c52;--or:#9a4725;--bord:#c6d0c5;--second:#50625d}
+body{margin:0;background:var(--fond);color:var(--ink);font:16px/1.48 system-ui,-apple-system,sans-serif}
+main{margin:auto;width:min(94%,1440px);padding:26px 0 32px}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:400;line-height:1.11}
+h1{font-size:clamp(32px,3.7vw,61px);letter-spacing:-.04em}
+h2{font-size:clamp(25px,2.2vw,37px);margin:13px 0 5px;letter-spacing:-.02em}
+h3{font-size:clamp(21px,1.9vw,29px)}
+button,a{color:inherit}
+button{cursor:pointer;background:transparent;border:none;font:inherit;padding:0}
+button:disabled{cursor:auto;opacity:.32}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--or);outline-offset:3px}
+button:enabled:hover{color:var(--or)}
+button,svg{touch-action:manipulation}
+.ligne,.titre,.marque,.stat,.boutons,footer{display:flex;justify-content:space-between;align-items:center;gap:14px}
+.entete,.petit,footer{font-weight:650;font-size:11px;letter-spacing:.13em;text-transform:uppercase}
+.entete{border-bottom:1px solid var(--bord);padding-bottom:12px}
+.marque{gap:10px}.marque svg{width:46px;height:29px}
+.ocre,.petit{color:var(--or)}
+.titre{padding:20px 0;align-items:flex-end}
+.stat{gap:23px;font-size:14px;color:var(--second);text-align:right;white-space:nowrap}
+.stat b{font:23px Georgia,serif;display:block;color:var(--ink)}
+nav{display:flex;align-items:stretch;border-block:1px solid var(--bord);margin-bottom:22px;overflow-x:auto;scrollbar-width:thin}
+nav button{flex:1 0 auto;padding:13px 18px;font-size:14px;font-weight:650}
+nav span{margin-right:5px;font:italic 16px Georgia;color:var(--or)}
+nav button[aria-pressed=true],nav button[aria-pressed=true]:hover{background:var(--ink);color:white}
+nav button[aria-pressed=true] span{color:#f1bc8e}
+.grille{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:clamp(18px,2.7vw,43px)}
+#zoom{width:100%;display:block;position:relative;background:#122520;cursor:zoom-in}
+#zoom img{display:block;width:100%;aspect-ratio:16/9;object-fit:contain}
+#zoom svg{position:absolute;top:14px;right:14px;background:#132f2ece;color:white;width:35px;height:35px;padding:8px}
+#zoom:hover svg{background:var(--or)}
+.meta,#bas{font:12px/1.5 ui-monospace,monospace;font-variant-numeric:tabular-nums;color:var(--second)}
+.meta{margin:9px 0 12px}
+.boutons{gap:10px;justify-content:flex-start}
+.boutons button{height:38px;min-width:42px;border:1px solid var(--bord);font:20px/1.1 system-ui}
+.boutons button#lecture{font:600 13px system-ui;padding:0 11px;color:white;background:var(--ink);min-width:111px;border-color:var(--ink)}
+#lecture:hover{background:var(--vert)}
+#rail{flex:auto;min-width:50px;margin:0;accent-color:var(--or);cursor:pointer}
+#num{white-space:nowrap;font-size:13px;font-weight:600}
+#legende{max-width:76ch;color:var(--second);min-height:50px}
+aside{border-left:1px solid var(--bord);padding-left:clamp(16px,2.35vw,41px)}
+aside h3{margin:7px 0 16px}
+#carte{display:block;width:100%;background:#eeeee4;border:1px solid #dadecf}
+#carte .station{cursor:pointer}#carte .station:hover circle:first-of-type{fill:var(--or);r:6}
+#lise{pointer-events:none}
+#bas{padding:10px 0 11px;border-bottom:1px solid var(--bord)}
+.leg{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:12px;color:var(--second);margin-top:13px}
+.leg i{display:inline-block;width:20px;height:4px;vertical-align:middle;background:#a54c24;margin:0 6px 2px 0}
+.leg span+span i{background:#8caca4}
+.instruction,details{color:var(--second);font-size:13px;line-height:1.55}
+.instruction{margin:10px 0 0}
+.film{display:flex;gap:9px;overflow-x:auto;position:relative;padding:6px 4px 11px;margin:22px 0 14px;scrollbar-width:thin}
+.film button{flex:0 0 114px;position:relative;min-height:64px;background:#1c322f;opacity:.78}
+.film img{width:114px;display:block;height:64px;object-fit:cover}
+.film button[aria-pressed=true],.film button:hover{opacity:1;outline:2px solid var(--or);outline-offset:2px}
+.film span{font:11px monospace;position:absolute;bottom:2px;left:4px;color:white;background:#152d29cc;padding:1px 5px}
+summary{color:var(--ink);font-weight:650;cursor:pointer}
+details p{max-width:95ch;margin:9px 0}
+a{color:var(--vert)}
+footer{border-top:1px solid var(--bord);padding-top:15px;margin-top:20px;font-size:10px;letter-spacing:.08em;flex-wrap:wrap;color:var(--second)}
+dialog{background:#12231f;border:0;margin:auto;color:#fff;padding:12px;max-width:97vw}
+dialog::backdrop{background:#0f1d1ae6}
+dialog img{display:block;margin:auto;max-height:79vh;width:min(88vw,150vh);object-fit:contain}
+dialog .ligne{padding:8px 4px 0;font-size:14px}
+dialog button{font-size:20px;padding:3px 12px}
+@media(max-width:910px){.stat{gap:12px;font-size:12px}.stat b{font-size:18px}.grille{grid-template-columns:1fr}aside{padding:0;border:none}#carte{max-height:460px}nav{margin-bottom:14px}.film{margin-block:14px}}
+@media(max-width:650px){main{padding-top:14px;width:92%}.entete,.petit{font-size:10px}.entete .ocre{display:none}.titre{display:block;padding:16px 0}.stat{justify-content:flex-start;text-align:left;margin-top:8px}.stat b{display:inline;font:600 12px system-ui}.meta{font-size:10px;gap:7px;flex-wrap:wrap}.boutons{gap:6px}.boutons button{min-width:32px}.boutons button#lecture{min-width:84px;font-size:12px;padding:0 4px}#num{font-size:11px}#legende{font-size:15px}.film img{width:95px;height:54px}.film button{flex-basis:95px;min-height:54px}#bas{font-size:11px}nav button{padding:12px 13px}.ligne{flex-wrap:wrap}}
+
+#ouvrir{display:block;font-size:14px;font-weight:600;border-bottom:1px solid #9b826b;padding:3px 0;color:var(--or);margin:12px 0 1px}
+#superpose{background:var(--fond);color:var(--ink);width:min(95vw,840px,102vh);padding:14px 20px 16px;max-height:96vh;overflow:auto}
+#superpose h2{font-size:clamp(20px,3vw,30px);margin:0}
+#superpose .ligne{padding:0 0 8px}
+#superpose #croix{font-size:26px}
+#duo{position:relative;display:block;--part:50%;cursor:ew-resize;touch-action:pan-y;user-select:none}
+#duo img{display:block;width:100%;height:100%;max-height:none;pointer-events:none}
+#duo #modele{position:absolute;left:0;top:0;clip-path:inset(0 0 0 var(--part))}
+#duo::after{position:absolute;content:"";width:2px;left:var(--part);top:0;height:100%;background:var(--fond);box-shadow:0 0 7px #19201e80}
+#separateur{accent-color:var(--or);width:100%;margin:15px 0 6px}
+#superpose .provenance{font-size:12px;color:var(--second);line-height:1.5}
+#superpose .petit{font-size:11px}
+#denivele{border-top:1px solid var(--bord);margin-top:15px;padding:12px 0 0}
+#profil{display:block;width:100%;cursor:crosshair;touch-action:pan-y}
+#altprofil{font:12px/1.5 ui-monospace,monospace;color:var(--second)}
+#denivele p{margin:2px 0 0;font-size:12px;color:var(--second)}
+#profil:focus-visible{outline:2px solid var(--or)}
+#section{width:min(92vw,850px);max-height:94vh;overflow:auto;background:var(--fond);color:var(--ink);padding:10px 26px 24px}
+#section .lecture{display:grid;grid-template-columns:.94fr 1fr;gap:26px;align-items:center}
+#section svg{width:100%;max-height:66vh}
+#section h2{font:normal clamp(24px,3vw,35px) Georgia,serif;margin:5px 0 10px}
+#section p{color:var(--second);font-size:15px;line-height:1.48}
+#section .infonote{font-size:12.5px}
+#section .releve{border-block:1px solid var(--bord);display:flex;justify-content:space-between;align-items:center;padding:10px 0;margin:18px 0}
+#section output{font:normal 34px Georgia,serif;color:var(--or)}
+#section label{font-size:14px}
+#regle{margin:14px 0 1px;accent-color:var(--or);width:100%}
+#section .lienmesure,.lienmesure{display:block;text-align:left;padding:4px 0;border-bottom:1px solid var(--or);font-size:15px;color:var(--or);margin:10px 0 0;font-weight:600}
+@media(max-width:660px){#section .lecture{grid-template-columns:1fr;gap:8px}#section svg{max-height:34vh}#section{padding:6px 16px 16px}#section p{margin:6px 0}#section .releve{margin:6px 0}}
+</style></head>
+<body><main>
+<header class="ligne entete"><span class="marque"><svg viewBox="0 0 51 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 30H50M2 30V17Q2 9 10 3Q18 9 18 17V30M18 17Q18 8 26 1Q34 8 34 17V30M34 17Q34 9 42 3Q50 9 50 17V30"/><path stroke="#aa5731" d="M21 30V18Q21 11 26 6Q31 11 31 18V30"/></svg>Mont-Saint-Michel &nbsp; / &nbsp; L’abbaye</span><span class="ocre">Carnet de visite &nbsp; · &nbsp; Scène 27</span></header>
+<div class="titre"><h1>Du cloître à l’Aumônerie</h1>
+<div class="stat"><span><b>471 m</b> de parcours</span><span><b>8 min 20 s</b> dans Blender</span><span><b>105</b> vues fixes</span></div></div>
+<nav aria-label="Les sept étapes">%%NAV%%</nav>
+<div class="grille"><section>
+<button id="zoom" aria-label="Agrandir le rendu"><img id="photo" alt=""><svg viewBox="0 0 22 22" stroke="currentColor" fill="none" stroke-width="1.6" aria-hidden="true"><path d="M2 8V2H8M14 2H20V8M20 14V20H14M8 20H2V14"/></svg></button>
+<div class="ligne meta"><span id="info"></span><span id="provenance"></span></div>
+<div class="boutons"><button id="lecture" aria-pressed="false">Diaporama</button><button id="avant" aria-label="Vue précédente">←</button><input id="rail" type="range" min="1" max="105" value="1" aria-label="Choisir la vue"><button id="apres" aria-label="Vue suivante">→</button><span id="num"></span></div>
+<div aria-live="polite"><h2 id="titre"></h2><p id="legende"></p></div>
+<div id="denivele">
+<div class="ligne"><span class="petit">Profil de la visite</span><span id="altprofil"></span></div>
+<svg id="profil" role="slider" aria-label="Altitude de la caméra au fil de la visite" aria-valuemin="1" aria-valuemax="105" tabindex="0" viewBox="0 0 740 82">
+  <path d="M10 12H730 M10 41H730 M10 70H730" fill="none" stroke="#c6d0c5" stroke-width=".8" stroke-dasharray="3 4"/>
+  <path d="%%PROFIL%%V74H10Z" fill="#e1e9df"/>
+  <path d="%%PROFIL%%" fill="none" stroke="#38635e" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <line id="jalon" x1="10" x2="10" y1="5" y2="74" stroke="#9a4725" stroke-width="1.7"/>
+  <circle id="niveau" cx="10" cy="11" r="5.25" fill="#a54c24" stroke="#fffdf7" stroke-width="2"/>
+</svg>
+<p>Choisis un point du profil pour rejoindre la vue la plus proche dans le temps.</p>
+</div>
+</section><aside>
+<div id="etape" class="petit"></div><h3 id="zone"></h3>
+<svg id="carte" viewBox="0 0 548 428" aria-label="Coupe de la maquette, tracé de la visite et direction du regard">
+%%PLANS%%
+<g id="lise"><path d="M0 0L-28 -31Q0 -48 28 -31Z" fill="#c65f27" opacity=".33"/><path d="M0 -22V0" stroke="#aa431a" stroke-width="3"/><circle r="8.7" fill="#ac4b1d" stroke="white" stroke-width="2.5"/></g>
+</svg>
+<div id="bas" class="ligne"><span id="alt"></span><span id="distance"></span></div>
+<div class="leg"><span><i></i>Chemin parcouru</span><span><i></i>Suite de l’étape</span></div>
+<p class="instruction">Choisis un point du plan ou utilise les flèches du clavier. L’éventail montre la direction du regard. L’altitude de la caméra est celle de la maquette.</p>
+<button class="lienmesure" id="lirecoupe" aria-haspopup="dialog">Mesurer l’ouverture du portail ↗</button>
+<button id="ouvrir" aria-haspopup="dialog">Comparer les trois portes à la photographie ↗</button>
+</aside></div>
+<div class="film" id="bande" role="group" aria-label="Photogrammes"></div>
+<details><summary>Lire les plans et les repères de temps</summary>
+<p>Les sept plans sont des coupes simplifiées des maillages. Ils suivent les changements de niveau et séparent la salle des Chevaliers du Cellier. Chaque plan a sa propre échelle. Le détail des escaliers et le berceau du passage des Hôtes sont interprétés.</p>
+<p>Le diaporama avance toutes les quatre secondes. Le temps sous l’image indique la position dans Blender en minutes, secondes et images à 24 images par seconde. Les 17 premières vues viennent de la scène 27. Les 88 suivantes proviennent des scènes 26, 25, 24 et 23 aux mêmes positions. Les rebonds de lumière peuvent différer au voisinage des raccords.</p>
+<p>Le plan de <a href="https://archive.org/details/lemontsaintmiche02gout">Paul Gout</a> et la figure 16 d’<a href="https://archive.org/details/descriptiondelab00corr">Édouard Corroyer</a> éclairent les liaisons. Les photographies H017 et H031 de Jorge Láscar documentent la disposition des trois portes. Le premier plan suit la pente des deux volées hautes. Au palier commun, la carte passe au niveau des Hôtes. Les 52 hauteurs sont mesurées dans la maquette.</p>
+</details>
+<footer><span>Mont-Saint-Michel 3D &nbsp; / &nbsp; La Traversée &nbsp; · &nbsp; CC BY 4.0</span><span>Blender Cycles &nbsp; / &nbsp; 12 000 poses de caméra</span></footer>
+</main>
+<dialog id="grand"><img id="imageGrand" alt=""><div class="ligne"><span id="nomGrand"></span><span><button id="gavant" aria-label="Vue précédente">←</button><button id="gapres" aria-label="Vue suivante">→</button><button id="fermer" aria-label="Fermer">×</button></span></div></dialog>
+<dialog id="superpose" aria-labelledby="duotitre">
+<div class="ligne"><h2 id="duotitre">Les trois portes du mur sud</h2><button id="croix" aria-label="Fermer">×</button></div>
+<div id="duo"><img id="reference" src="%%REFERENCE%%" draggable="false" alt="Photographie des trois accès par Jorge Láscar"><img id="modele" src="%%CALAGE%%" draggable="false" alt="Rendu des trois portes dans la scène 25"></div>
+<input id="separateur" type="range" min="0" max="100" value="50" aria-label="Part de la photographie dans la comparaison">
+<div class="ligne petit"><span>Photographie · H031</span><span>Blender · 25</span></div>
+<p class="provenance">Déplace le curseur pour comparer les seuils et les retombées. L’écart médian est de 17,4 pixels sur 18 repères pointés à la main dans l’image de 800 pixels de large. Le fût au premier plan à droite reste visible dans le rendu. Le cadrage est estimé.</p>
+<p class="provenance"><a href="%%NOTICE%%">Jorge Láscar, Wikimedia Commons</a> · <a href="%%LICENCE%%">CC BY 2.0</a> &nbsp; / &nbsp; Contrôle Blender hors parcours</p>
+</dialog>
+<dialog id="section" aria-labelledby="coupetitre">
+ <div class="ligne"><span class="petit">Cloître &nbsp; / &nbsp; Portail du réfectoire</span><button id="quitter" aria-label="Fermer la coupe">×</button></div>
+ <div class="lecture">
+  <svg viewBox="0 0 360 485" aria-label="Coupe verticale du portail et largeur entre les parements" role="img">
+   <path d="M10 439H350M180 44V449" fill="none" stroke="#83a299" stroke-width="1.2" stroke-dasharray="5 6"/>
+   <path d="%%COUPEBB%%" fill="none" stroke="#254d49" stroke-width="1.3" stroke-linejoin="round"/>
+   <g id="mesure" fill="#a54c24"><path id="traverse" fill="none" stroke="#a54c24" stroke-width="2.7"/><circle id="gauche" r="4"/><circle id="droite" r="4"/></g>
+   <path d="M113 459v6H247v-6M180 465v-6" stroke="#254d49" fill="none" stroke-width="2"/><text x="180" y="481" font-size="13" text-anchor="middle" fill="#254d49">1 m</text>
+  </svg>
+  <div><h2 id="coupetitre">Sous l’arc brisé</h2>
+   <p>En montant la ligne de mesure, observe comment l’ouverture se resserre au-dessus des piédroits.</p>
+   <div class="releve"><span class="petit">Largeur libre</span><output id="largeur" for="regle" aria-live="polite"></output></div>
+   <label for="regle" class="ligne"><span>Hauteur au-dessus du sol</span><strong id="hauteur"></strong></label>
+   <input id="regle" type="range" min="5" max="275" step="1" value="120">
+   <div class="ligne petit"><span>5 cm</span><span>2,75 m</span></div>
+   <p class="infonote">Coupe B–B du modèle à X = 15,45 m dans le repère des Hôtes. Les valeurs sont arrondies au centimètre. Les joints peuvent créer de petits écarts. Le relevé historique reste à confronter à cette géométrie.</p>
+   <button id="dans" class="lienmesure">Voir l’embrasure dans la visite →</button>
+  </div>
+ </div>
+</dialog>
+
+<script>
+'use strict';
+const views=%%IMAGES%%;
+const titres=%%ETAPES%%;
+const el=v=>document.getElementById(v), buttons=Array.from(document.querySelectorAll('[data-act]'));
+const rail=el('rail'),bande=el('bande'),grand=el('grand');
+let index=0,timer=0,precedent=-1;
+function pause(){
+ clearInterval(timer);timer=0;el('lecture').textContent='Diaporama';el('lecture').setAttribute('aria-pressed','false');
+}
+function setVue(j,auto=false){
+ if(!auto)pause();
+ index=Math.max(0,Math.min(j,views.length-1));
+ const v=views[index],k=v.act;
+ rail.value=index+1;rail.setAttribute('aria-valuetext',v.title);
+ for(const n of ['photo','imageGrand']){el(n).src=v.image;el(n).alt=v.title}
+ el('nomGrand').textContent=v.time+'  ·  '+v.title;
+ el('info').textContent=v.time+'   /   Image '+v.id.toLocaleString('fr-FR');
+ el('num').textContent=(index+1)+' / '+views.length;
+ el('provenance').textContent=v.src===27?'Cycles   ·   Scène 27':'Archive   ·   Scène '+v.src+'   /   '+v.origin.toLocaleString('fr-FR');
+ el('titre').textContent=v.title;el('legende').textContent=v.note;
+ el('etape').textContent='Étape 0'+(k+1)+'  /  07';el('zone').textContent=titres[k];
+ el('alt').textContent='Optique à '+v.altitude.toFixed(2).replace('.',',')+' m';
+ el('distance').textContent=v.metres.toFixed(1).replace('.',',')+' m parcourus';
+ const x=10+720*(v.id-1)/11999;
+ el('jalon').setAttribute('x1',x);el('jalon').setAttribute('x2',x);
+ el('niveau').setAttribute('cx',x);el('niveau').setAttribute('cy',12+(80-v.altitude)*3.4);
+ el('profil').setAttribute('aria-valuenow',index+1);
+ el('profil').setAttribute('aria-valuetext',v.time+' '+v.title);
+ el('altprofil').textContent=v.altitude.toFixed(2).replace('.',',')+' m';
+ el('lise').setAttribute('transform','translate('+v.point.join(' ')+') rotate('+v.yaw+')');
+ if(precedent!==k){
+   if(precedent!==-1)el('plan'+precedent).style.display='none';
+   el('plan'+k).style.display='';
+   buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===k)));
+   const b=buttons[k],nav=b.parentNode;
+   nav.scrollLeft=b.offsetLeft-nav.offsetLeft-(nav.clientWidth-b.clientWidth)/2;
+   precedent=k;
+ }
+ el('parcours'+k).setAttribute('d',v.rail);
+ for(const n of ['avant','gavant'])el(n).disabled=index===0;
+ for(const n of ['apres','gapres'])el(n).disabled=index===views.length-1;
+ Array.from(bande.children).forEach((b,i)=>b.setAttribute('aria-pressed',String(i===index)));
+ const b=bande.children[index];bande.scrollLeft=b.offsetLeft-(bande.clientWidth-b.clientWidth)/2;
+ if(index===views.length-1)pause();
+}
+views.forEach((v,i)=>{
+ const b=document.createElement('button'),im=document.createElement('img'),t=document.createElement('span');
+ b.title=v.title;b.setAttribute('aria-label',v.title+' · '+v.time);t.textContent=v.time.slice(0,5);im.alt='';im.src=v.image;
+ b.append(im,t);b.onclick=()=>setVue(i);bande.appendChild(b);
+});
+buttons.forEach((b,k)=>b.onclick=()=>setVue(views.findIndex(v=>v.act===k)));
+document.querySelectorAll('[data-n]').forEach(e=>e.onclick=()=>setVue(views.findIndex(v=>v.id===Number(e.dataset.n))));
+for(const n of ['avant','gavant'])el(n).onclick=()=>setVue(index-1);
+for(const n of ['apres','gapres'])el(n).onclick=()=>setVue(index+1);
+rail.oninput=()=>setVue(+rail.value-1);
+const profil=el('profil');
+function pointer(e){
+ const b=profil.getBoundingClientRect(),t=1+11999*((e.clientX-b.left)*740/b.width-10)/720;
+ let best=0;
+ for(let j=1;j<views.length;j++)if(Math.abs(views[j].id-t)<Math.abs(views[best].id-t))best=j;
+ setVue(best);
+}
+profil.onpointerdown=e=>{profil.setPointerCapture(e.pointerId);pointer(e)};
+profil.onpointermove=e=>{if(profil.hasPointerCapture(e.pointerId))pointer(e)};
+profil.onkeydown=e=>{
+ const cible={Home:0,End:views.length-1,ArrowLeft:index-1,ArrowRight:index+1,ArrowUp:index+1,ArrowDown:index-1}[e.key];
+ if(cible!==undefined){e.preventDefault();e.stopPropagation();setVue(cible)}
+};
+el('lecture').onclick=()=>{
+ if(timer){pause();return}
+ if(index===views.length-1)setVue(0);
+ el('lecture').textContent='Pause';el('lecture').setAttribute('aria-pressed','true');
+ timer=setInterval(()=>setVue(index+1,true),4000);
+};
+el('zoom').onclick=()=>{pause();grand.showModal()};
+el('fermer').onclick=()=>grand.close();
+grand.onclick=e=>{if(e.target===grand)grand.close()};
+document.addEventListener('keydown',e=>{
+ if(el("section").open||el("superpose").open||e.target===rail||e.altKey||e.ctrlKey||e.metaKey)return;
+ if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();setVue(index+(e.key==='ArrowRight'?1:-1))}
+});
+document.addEventListener('visibilitychange',()=>{if(document.hidden)pause()});
+const duo=el('duo'),glissiere=el('separateur'),comparaison=el('superpose');
+function afficherPart(){
+ duo.style.setProperty('--part',glissiere.value+'%');
+ glissiere.setAttribute('aria-valuetext',glissiere.value+' % de la photographie');
+}
+function separer(e){
+ const b=duo.getBoundingClientRect();
+ glissiere.value=Math.round(Math.max(0,Math.min(1,(e.clientX-b.left)/b.width))*100);
+ afficherPart();
+}
+duo.onpointerdown=e=>{duo.setPointerCapture(e.pointerId);separer(e)};
+duo.onpointermove=e=>{if(duo.hasPointerCapture(e.pointerId))separer(e)};
+glissiere.oninput=afficherPart;
+function ouvrir(){pause();comparaison.showModal();glissiere.focus()}
+el('ouvrir').onclick=ouvrir;
+el('croix').onclick=()=>comparaison.close();
+afficherPart();setVue(0);
+if(location.hash==='#comparaison')ouvrir();
+const mesures=%%MESURES%%;
+const fenetre=el('section'),regle=el('regle');
+function mesurer(){
+ const n=Number(regle.value),[g,d,w]=mesures[n-5];
+ const metres=x=>x.toFixed(2).replace('.',',')+' m';
+ el('hauteur').textContent=metres(n/100);
+ el('largeur').textContent=metres(w);
+ regle.setAttribute('aria-valuetext',metres(n/100)+' au-dessus du sol, largeur '+metres(w));
+ el('mesure').setAttribute('transform','translate(0 '+(439-n*1.34)+')');
+ el('traverse').setAttribute('d','M'+g+' 0H'+d);
+ el('gauche').setAttribute('cx',g);el('droite').setAttribute('cx',d);
+}
+regle.oninput=mesurer;mesurer();
+el('lirecoupe').onclick=()=>{pause();fenetre.showModal();regle.focus()};
+el('quitter').onclick=()=>fenetre.close();
+el('dans').onclick=()=>{fenetre.close();setVue(views.findIndex(v=>v.id===481))};
+if(location.hash==='#portail')el('lirecoupe').onclick();
+
+</script></body></html>
