@@ -1,0 +1,168 @@
+{
+  "sommets": 506669,
+  "ecart_blender": 2.384185791015625e-07,
+  "28": {
+    "i0": 1,
+    "i1": 768,
+    "longueur": 20.361,
+    "vitesse": [
+      0.1186,
+      0.6558,
+      0.9922
+    ],
+    "angle": [
+      0.0,
+      0.1356,
+      1.0568
+    ],
+    "visite": {
+      "alertes": 0,
+      "gabarit": [
+        0.2804052233695984,
+        391,
+        0.48,
+        "VT • Dix-sept marches vers les Trente-Cierges"
+      ],
+      "minimage": 467,
+      "proche": "V • TC • Dallage de pierre, seuils et niche ouest",
+      "distance": [
+        0.4164,
+        0.9807,
+        1.6792
+      ],
+      "plancher": [
+        1.4371,
+        1.5429,
+        1.6834
+      ],
+      "cle": [
+        0.7778,
+        2.4065,
+        4.7127
+      ],
+      "libre": [
+        2.234,
+        3.8311,
+        6.3157
+      ],
+      "echappee": [
+        2.7018,
+        2.8498,
+        2.9519
+      ]
+    },
+    "master": {
+      "alertes": 0,
+      "gabarit": [
+        0.2804052233695984,
+        391,
+        0.48,
+        "VT • Dix-sept marches vers les Trente-Cierges"
+      ],
+      "minimage": 467,
+      "proche": "V • TC • Dallage de pierre, seuils et niche ouest",
+      "distance": [
+        0.4164,
+        0.9807,
+        1.6792
+      ],
+      "plancher": [
+        1.4371,
+        1.5429,
+        1.6834
+      ],
+      "cle": [
+        0.7778,
+        2.4065,
+        4.6951
+      ],
+      "libre": [
+        2.234,
+        3.8311,
+        6.2881
+      ],
+      "echappee": [
+        2.7018,
+        2.8498,
+        2.9519
+      ]
+    }
+  },
+  "24": {
+    "i0": 371,
+    "i1": 1540,
+    "longueur": 44.318,
+    "vitesse": [
+      0.3389,
+      0.9142,
+      1.4487
+    ],
+    "angle": [
+      0.0,
+      0.629,
+      2.0888
+    ],
+    "visite": {
+      "alertes": 0,
+      "gabarit": [
+        0.3170279860496521,
+        1376,
+        0.48,
+        "CR • Quinze marches de descente et repos bas"
+      ],
+      "minimage": 631,
+      "proche": "V • CR • SM • Granit • nez des assises",
+      "distance": [
+        0.6248,
+        0.8636,
+        1.4909
+      ],
+      "plancher": [
+        1.258,
+        1.4756,
+        1.5974
+      ],
+      "cle": [
+        0.753,
+        1.8448,
+        5.4819
+      ],
+      "libre": [
+        2.1933,
+        3.281,
+        6.9671
+      ]
+    },
+    "master": {
+      "alertes": 0,
+      "gabarit": [
+        0.3170279860496521,
+        1376,
+        0.48,
+        "CR • Quinze marches de descente et repos bas"
+      ],
+      "minimage": 631,
+      "proche": "V • CR • SM • Granit • nez des assises",
+      "distance": [
+        0.6248,
+        0.8636,
+        1.4909
+      ],
+      "plancher": [
+        1.258,
+        1.4756,
+        1.5974
+      ],
+      "cle": [
+        0.753,
+        1.8448,
+        5.4819
+      ],
+      "libre": [
+        2.1933,
+        3.281,
+        6.9671
+      ]
+    }
+  }
+}

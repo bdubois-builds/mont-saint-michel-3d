@@ -1,0 +1,17 @@
+feuille,zone,cote,profil,distance_px,lecture_m,blender_m,lecture_moins_blender_m,sensibilite_basse_m,sensibilite_haute_m
+T478,TC,sol_a_sol,travees,79.0,7.337461,7.33746,1e-06,6.965944,7.708978
+T478,TC,sol_a_sol,axe,79.0,7.337461,7.33825,-0.000789,6.965944,7.708978
+T478,TC,dallage_au_premier_trait,travees,10.0,0.928793,1.024535,-0.095742,0.557276,1.30031
+T478,TC,dallage_au_premier_trait,axe,10.0,0.928793,1.38762,-0.458827,0.557276,1.30031
+T478,SM,sol_a_sol,travees,87.0,8.080495,8.07771,0.002785,7.708978,8.452012
+T478,SM,sol_a_sol,axe,87.0,8.080495,8.09489,-0.014395,7.708978,8.452012
+T478,SM,dallage_au_premier_trait,travees,11.0,1.021672,1.114545,-0.092873,0.650155,1.393189
+T478,SM,dallage_au_premier_trait,axe,11.0,1.021672,1.35646,-0.334788,0.650155,1.393189
+G341,TC,sol_a_sol,travees,90.0,7.296308,7.33746,-0.041152,6.943634,7.635788
+G341,TC,sol_a_sol,axe,90.0,7.296308,7.33825,-0.041942,6.943634,7.635788
+G341,TC,dallage_au_premier_trait,travees,13.0,1.053911,1.024535,0.029376,0.726659,1.38094
+G341,TC,dallage_au_premier_trait,axe,13.0,1.053911,1.38762,-0.333709,0.726659,1.38094
+G341,SM,sol_a_sol,travees,101.0,8.188079,8.07771,0.110369,7.831774,8.529338
+G341,SM,sol_a_sol,axe,101.0,8.188079,8.09489,0.093189,7.831774,8.529338
+G341,SM,dallage_au_premier_trait,travees,14.0,1.134981,1.114545,0.020436,0.807399,1.462172
+G341,SM,dallage_au_premier_trait,axe,14.0,1.134981,1.35646,-0.221479,0.807399,1.462172

@@ -1,5 +1,13 @@
 # Le Mont-Saint-Michel en 3D
 
+## Les voûtes sous le transept
+
+[**Superposer les archives et le modèle**](https://bdubois-builds.github.io/mont-saint-michel-3d/confrontation-transept.html) · [Comparer les deux variantes](https://bdubois-builds.github.io/mont-saint-michel-3d/voutes-transept.html) · [Coupes A3](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Voutes-Transept/Voutes-Transept.pdf) · [Contrôle sur archives](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Confrontation-Transept/Confrontation.pdf)
+
+Le dallage supérieur reste en place. La variante reprend les voûtes des Trente-Cierges et de Saint-Martin, le support des deux bras, les marches et les seuils. Le dessin de Corroyer de 1875 donne des hauteurs d’étage proches de la variante, à 4 cm au nord et à 11 cm au sud. Une coupe cotée indépendante reste nécessaire pour valider ces niveaux. Le master de référence est conservé.
+
+[Blender et atelier](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Voutes-Transept-Atelier.zip) · [Installation et neuf bibliothèques](Films/Archives/Interieurs/Voutes-Transept/LIRE-MOI.md) · [Méthode de comparaison](Films/Archives/Interieurs/Confrontation-Transept/LIRE-MOI.md) · [Mesures et scripts](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Confrontation-Transept-Atelier.zip) · [Droits des nouveaux apports](Films/Archives/Interieurs/Voutes-Transept/DROITS.md)
+
 ## Les deux cryptes en visite
 
 [**Suivre les parcours**](https://bdubois-builds.github.io/mont-saint-michel-3d/variante-cryptes.html) · [Carnet A3](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Variante-Cryptes/Variante-Cryptes.pdf) · [Dossier Blender](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Variante-Cryptes-Atelier.zip) · [Installation et mesures](Films/Archives/Interieurs/Variante-Cryptes/LIRE-MOI.md)
@@ -106,4 +114,4 @@ Le [skill filmer-un-patrimoine-3d](.claude/skills/filmer-un-patrimoine-3d/SKILL.
 
 ## Réutiliser et distribuer
 
-Le code original est sous GPL-3.0-or-later. Les apports artistiques originaux et la documentation sont sous CC BY 4.0, dans la mesure des droits détenus. La cartographie dérivée d’OpenStreetMap est disponible sous ODbL. La photogrammétrie, les données IGN et les matières de Poly Haven conservent leurs licences respectives. Les téléchargements de cette édition sont gratuits. [Texte de la GPL](LICENSE) · [Attributions et conditions par composant](Credits.md)
+Le code original est sous GPL-3.0-or-later. Les apports artistiques originaux et la documentation, hors [apports réservés des études sur les voûtes](Films/Archives/Interieurs/Voutes-Transept/DROITS.md), sont sous CC BY 4.0, dans la mesure des droits détenus. La cartographie dérivée d’OpenStreetMap est disponible sous ODbL. La photogrammétrie, les données IGN et les matières de Poly Haven conservent leurs licences respectives. Les téléchargements de cette édition sont gratuits. [Texte de la GPL](LICENSE) · [Attributions et conditions par composant](Credits.md)

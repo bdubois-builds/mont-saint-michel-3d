@@ -1,0 +1,10 @@
+{
+  "blender": "4.5.17 LTS",
+  "sha256": "2543b51467df7fa342aeebd181226019e908892cf01fb67fed3a98e64f925fb7",
+  "scenes": 32,
+  "objets_scene_00": 6794,
+  "liens": 9,
+  "absents": 0,
+  "sommets": 506669,
+  "ecart_max": 2.384185791015625e-07
+}
