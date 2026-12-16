@@ -16,6 +16,7 @@ Merveille/** -text
 Cryptes/** -text
 Hotes/** -text
 Refectoire/** -text
+Cloitre/** -text
 Blocs-visites/*.bin binary
 *.zip binary
 *.blend binary

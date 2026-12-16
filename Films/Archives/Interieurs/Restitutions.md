@@ -1,12 +1,14 @@
-# Du réfectoire à l’Aumônerie
+# Du cloître à l’Aumônerie
 
-[**Visiter en ligne**](https://bdubois-builds.github.io/mont-saint-michel-3d/visite-refectoire.html) · [Scène 26 autonome pour Blender 4.5 LTS](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Refectoire/Visite-du-Refectoire.blend) · [Carnet de restitution](Refectoire/Carnet-Refectoire.pdf) · [Fichiers de travail](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Refectoire-Atelier.zip) · [Inventaire](Refectoire/Inventaire-3D.xlsx)
+[**Visiter en ligne**](https://bdubois-builds.github.io/mont-saint-michel-3d/visite-cloitre.html) · [Scène 27 autonome pour Blender 4.5 LTS](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Cloitre/Visite-du-Cloitre.blend) · [Carnet de restitution](Cloitre/Carnet-Cloitre.pdf) · [Fichiers de travail](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Cloitre-Atelier.zip) · [Inventaire](Cloitre/Inventaire-3D.xlsx)
 
-La visite en ligne associe des vues fixes à des coupes du modèle. Pour un usage hors ligne, télécharger [Parcours.html](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Refectoire/Parcours.html) et l’ouvrir dans un navigateur. La scène autonome contient le trajet animé et ses textures. Ouvrir le fichier dans Blender et lancer la lecture avec la barre d’espace. Le [registre des seuils](Refectoire/Passages.json) distingue les raccords parcourus des passages encore à étudier.
+La visite en ligne associe des vues fixes à des coupes du modèle. Pour un usage hors ligne, télécharger [Parcours.html](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Cloitre/Parcours.html) et l’ouvrir dans un navigateur. La scène autonome contient le trajet animé et ses textures. Ouvrir le fichier dans Blender et lancer la lecture avec la barre d’espace. Le [registre des seuils](Cloitre/Passages.json) distingue les raccords parcourus des passages encore à étudier.
 
-[![Vue du réfectoire et de la galerie du cloître](Refectoire/Rendus/Film-26-1.jpg)](https://bdubois-builds.github.io/mont-saint-michel-3d/visite-refectoire.html)
+[![Galerie orientale du cloître](Cloitre/Rendus/Film-27-217.jpg)](https://bdubois-builds.github.io/mont-saint-michel-3d/visite-cloitre.html)
 
-**7 min 26 s de parcours dans Blender** · 10 704 poses · 89 vues commentées sur six plans. Les 92 premières secondes suivent les trois volées du réfectoire aux Hôtes. À l’image 2 209, le mouvement reprend celui de la scène 25. [Examiner le raccord](Refectoire/LIRE-MOI.md) · [Reproduire les contrôles et les rendus](Refectoire/Atelier/REPRODUIRE.md)
+**8 min 20 s de parcours dans Blender** · 12 000 poses · 105 vues commentées sur sept plans. Les 54 premières secondes traversent la galerie orientale et le portail du réfectoire. À l’image 1 297, le trajet reprend celui de la scène 26.
+
+[Mesurer le portail](https://bdubois-builds.github.io/mont-saint-michel-3d/visite-cloitre.html#portail) · [Plan et coupes A3](Cloitre/Plan-et-coupes.pdf) · [Trois dessins DXF et 22 mesures](Cloitre/Plans) · [Examiner le raccord](Cloitre/LIRE-MOI.md) · [Reproduire les contrôles et les rendus](Cloitre/Atelier/REPRODUIRE.md)
 
 ## Carnets et plans
 
@@ -22,6 +24,7 @@ La visite en ligne associe des vues fixes à des coupes du modèle. Pour un usag
 | [Cryptes](Cryptes/LIRE-MOI.md) | [PDF](Cryptes/Carnet-Cryptes.pdf) | Dans le carnet | [Visite](https://bdubois-builds.github.io/mont-saint-michel-3d/visite-cryptes.html) · [Atelier](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Cryptes-Atelier.zip) |
 | [Salle des Hôtes](Hotes/LIRE-MOI.md) | [PDF](Hotes/Carnet-Hotes.pdf) | Dans le carnet | [Visite](https://bdubois-builds.github.io/mont-saint-michel-3d/visite-hotes.html) · [Atelier](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Hotes-Atelier.zip) |
 | [Réfectoire et escalier](Refectoire/LIRE-MOI.md) | [PDF](Refectoire/Carnet-Refectoire.pdf) | Dans le carnet | [Visite](https://bdubois-builds.github.io/mont-saint-michel-3d/visite-refectoire.html) · [Atelier](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Refectoire-Atelier.zip) |
+| [Cloître et seuil du réfectoire](Cloitre/LIRE-MOI.md) | [PDF](Cloitre/Carnet-Cloitre.pdf) | [A3](Cloitre/Plan-et-coupes.pdf) · [DXF](Cloitre/Plans) | [Visite](https://bdubois-builds.github.io/mont-saint-michel-3d/visite-cloitre.html) · [Atelier](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Cloitre-Atelier.zip) |
 
 [Lecture des planches de Paul Gout](Notre-Dame-sous-Terre-Lecture-Gout.pdf) · [Essai de caméra](Notre-Dame-sous-Terre-Essai-camera.zip) · [Plan général initial](Mont-Saint-Michel-Plan-3D.pdf) · [Revues et visites extérieures](../Revues/README.md)
 
@@ -36,7 +39,7 @@ python3 restaurer_visite.py
 python3 restaurer_visite.py --verifier
 ```
 
-Ouvrir **Refectoire/Mont-Saint-Michel-Refectoire.blend** et conserver l’arborescence. La scène 00 réunit les décors. La scène 26 lance la visite. Les versions antérieures restent disponibles dans leurs scènes. Pour retrouver en plus les masters complets Saint-Martin, Saint-Étienne, Aumônerie et Cellier, ajouter `--historique` à la première commande et prévoir 4,5 Go au total. Les [plages binaires](../Masters-visites.json) réutilisent les blocs inchangés de V19 et de Saint-Martin.
+Ouvrir **Cloitre/Mont-Saint-Michel-Cloitre.blend** et conserver l’arborescence. La scène 00 réunit les décors. La scène 27 lance la visite. Les versions antérieures restent disponibles dans leurs scènes. Pour retrouver en plus les masters complets Saint-Martin, Saint-Étienne, Aumônerie et Cellier, ajouter `--historique` à la première commande et prévoir 4,5 Go au total. Les [plages binaires](../Masters-visites.json) réutilisent les blocs inchangés de V19 et de Saint-Martin.
 
 ## Reprendre une restitution
 
