@@ -17,6 +17,7 @@ Cryptes/** -text
 Hotes/** -text
 Refectoire/** -text
 Cloitre/** -text
+Trente-Cierges/** -text
 Atlas/** -text
 Blocs-visites/*.bin binary
 *.zip binary

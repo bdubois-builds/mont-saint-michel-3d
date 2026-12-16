@@ -1,5 +1,11 @@
 # Le Mont-Saint-Michel en 3D
 
+## Notre-Dame des Trente-Cierges · scène 28
+
+[**Visiter la chapelle et comparer les plans**](https://bdubois-builds.github.io/mont-saint-michel-3d/visite-trente-cierges.html) · [Blender autonome](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Trente-Cierges/Visite-Trente-Cierges.blend) · [Carnet de restitution](Films/Archives/Interieurs/Trente-Cierges/Carnet-Trente-Cierges.pdf) · [Dossier de travail](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Trente-Cierges-Atelier.zip)
+
+Le trajet de 32 secondes part du vestibule du promenoir et passe sous les quatre voûtes de la petite salle. Le [dossier de restitution](Films/Archives/Interieurs/Trente-Cierges/LIRE-MOI.md) précise les hypothèses sur le raccord et le second jour des baies nord.
+
 ## Du cloître à l’Aumônerie · scène 27
 
 [**Comparer les plans historiques et Blender**](https://bdubois-builds.github.io/mont-saint-michel-3d/atlas.html) · [Atlas de 15 pages](Films/Archives/Interieurs/Atlas/Atlas.pdf) · [13 dessins DXF et contrôles](Films/Archives/Interieurs/Atlas/LIRE-MOI.md)

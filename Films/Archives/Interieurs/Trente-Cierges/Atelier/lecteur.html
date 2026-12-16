@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Notre-Dame des Trente-Cierges · L’abbaye du Mont-Saint-Michel</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f3eb;color:#253731;font:16px/1.5 system-ui,sans-serif}main{margin:auto;width:min(94%,1530px);padding:23px 0 45px}a{color:inherit;text-underline-offset:4px}header,nav,.bart,.outils,footer{display:flex;align-items:center;justify-content:space-between;gap:16px}header{padding-bottom:18px;border-bottom:1px solid #c9c7b9}header svg{height:38px;width:36px}.ins,.mark,small{font-size:.71rem;font-weight:650;letter-spacing:.16em;text-transform:uppercase}.ins{display:flex;align-items:center;gap:13px}nav{font-size:.86rem;gap:24px}h1,h2{font:normal clamp(2rem,3.45vw,3.5rem)/1.16 Georgia,serif;letter-spacing:-.035em;margin:.58em 0}h2{font-size:clamp(1.65rem,2.4vw,2.4rem);margin:.35em 0}small,.mark{color:#95532c}p{margin:.4em 0 1.2em}.hero{display:grid;grid-template-columns:minmax(0,2.15fr) minmax(300px,1fr);gap:3vw}.details{display:flex;flex-direction:column;justify-content:space-between}.details p{line-height:1.59;font-size:clamp(.9rem,1.1vw,1.04rem);max-width:53ch}.image{position:relative;background:#171613}img,#map,#compare{display:block;width:100%;height:auto}#vue{aspect-ratio:16/9;cursor:zoom-in}.bart{margin-top:13px}button,select{font:inherit;color:inherit;background:none;border:1px solid #a6ada2;border-radius:4px;padding:8px 13px;cursor:pointer}button:hover,select:hover{background:#e9e2d2}button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #b5652c;outline-offset:3px}.fleche{font-size:1.45rem;width:46px;height:46px;line-height:1;border-radius:50%;padding:0}.outils{gap:9px;justify-content:flex-start;flex-wrap:wrap}.vues{display:flex;gap:.5vw;margin:14px 1px}.vues button{border:0;border-radius:1px;flex:1;min-width:0;padding:0;opacity:.78}.vues img{aspect-ratio:16/10;object-fit:cover}.vues button[aria-current=true]{outline:3px solid #a2592d;outline-offset:2px;opacity:1}.leg{font-size:13px;line-height:1.4;color:#515f57}.map{margin-top:8px}.map svg{background:#eeeadf;border-radius:3px;margin:10px 0}.repere{cursor:pointer}.repere:focus{outline:0}.repere:focus circle,.repere:hover circle{stroke:#a35d29;stroke-width:4px}#mesure{border-top:1px solid #c9c7b9;margin:40px 0 0;padding:26px 0}.graph{display:grid;grid-template-columns:minmax(0,2.15fr) minmax(300px,1fr);gap:3vw;align-items:center}#compare{background:#ebe6d9;aspect-ratio:16/7}label{display:block;font-size:.85rem;margin:1em 0 .5em}input,select{width:100%;accent-color:#804227}#opacity{margin:10px 0}footer{flex-wrap:wrap;border-top:1px solid #c9c7b9;padding-top:17px;font-size:13px}dialog{border:0;max-width:min(96vw,156vh);padding:0;background:#231f1c}dialog::backdrop{background:#141511ee}dialog button{color:white;background:#10221fd6;position:absolute;right:1%;top:2%}dialog button:hover{background:#243e37}#large{max-height:90vh;object-fit:contain}
+@media(max-width:870px){main{width:min(93%,740px)}.hero,.graph{display:block}.vues{gap:6px;margin:14px 2px}.details{margin-top:20px}.details p{max-width:none}.ins{letter-spacing:.08em;font-size:.64rem;line-height:1.3}header{align-items:center}.ins span{max-width:17ch}nav{gap:12px;font-size:.77rem}.map{max-width:550px}#mesure{margin-top:25px}#compare{margin-top:18px}small{letter-spacing:.1em;font-size:.67rem}.leg{font-size:.8rem}}@media(max-width:490px){nav a:first-child{display:none}.fleche{width:40px;height:40px}.vues{gap:4px}.vues button[aria-current=true]{outline-width:2px;outline-offset:1px}.bart{gap:6px}h1{max-width:18ch}.details{margin-top:24px}}
+</style>
+<main>
+<header><div class="ins"><svg viewBox="0 0 40 42" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 40V18Q2 10 20 2Q38 10 38 18V40ZM7 40V18Q7 11 20 6Q33 11 33 18V40M7 17Q19 22 20 30Q22 22 33 17M20 30V40M15 30H25M15 38H25"/></svg><span>Abbaye du Mont-Saint-Michel</span></div><nav><a href="#mesure">Les plans</a><a href="https://github.com/bdubois-builds/mont-saint-michel-3d/blob/main/Films/Archives/Interieurs/Trente-Cierges/Carnet-Trente-Cierges.pdf">Carnet PDF</a><a href="https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Trente-Cierges/Visite-Trente-Cierges.blend">Blender ↓</a></nav></header>
+<h1>Notre-Dame des Trente-Cierges</h1>
+<div class="hero">
+<div><div class="image"><img id="vue" tabindex="0" role="button" aria-label="Agrandir le rendu" alt=""></div>
+<div class="bart"><div class="outils"><button class="fleche" id="prev" aria-label="Vue précédente">←</button><button class="fleche" id="next" aria-label="Vue suivante">→</button></div><small id="ordre"></small><button id="zoom">Agrandir</button></div>
+<div class="vues" id="vignettes"></div></div>
+<div class="details"><div aria-live="polite"><div class="mark" id="salle"></div><h2 id="titre"></h2><p id="desc"></p></div>
+<div class="map"><small>Points de vue</small><svg id="map" viewBox="0 0 560 245" aria-label="Plan de la restitution, est vers la droite"></svg><div class="leg">Choisir un point sur le plan ou utiliser les flèches du clavier pour passer d’une vue à l’autre.</div></div></div>
+</div>
+<section id="mesure">
+<small>Restitution et archives</small><h2>Des plans aux volumes</h2>
+<div class="graph"><svg id="compare" viewBox="0 0 1024 448" role="img" aria-label="Intersection du modèle et comparaison avec les archives"></svg>
+<div><label for="section">Coupe de la maquette</label><select id="section"><option value="Plan">Plan à 1,21 m du sol</option><option value="Sol">Plan bas, à 45 cm</option><option value="Colonne">Avant-salle · colonne</option><option value="Passage">Longueur du passage</option><option value="Abside">Longueur de la chapelle</option><option value="Baie">Traversée de la baie nord</option></select>
+<div id="choix"><label for="fond">Document superposé</label><select id="fond"><option value="C16">Corroyer · 1877, fig. 16</option><option value="D148">Corroyer · 1873, 28 Fi 148</option><option value="G392">Gout · 1910, pl. XXXV</option><option value="">Maquette seule</option></select>
+<label for="opacity">Visibilité de l’archive</label><input type="range" id="opacity" min="0" max="100" value="49"></div>
+<p class="leg" id="aide"></p><a class="leg" href="https://bdubois-builds.github.io/mont-saint-michel-3d/atlas.html#Trente-Cierges">Consulter l’atlas avant restitution ↗</a></div></div></section>
+<footer><span>Étude 28 · Projet Mont-Saint-Michel 3D · Rendus Blender Cycles</span><a href="https://github.com/bdubois-builds/mont-saint-michel-3d/tree/main/Films/Archives/Interieurs/Trente-Cierges">Sources, crédits et limites ↗</a></footer></main>
+<dialog id="plein"><img id="large" alt=""><button id="fermer">Fermer ×</button></dialog>
+<script>
+const data=%%TC%%;
+const $=i=>document.getElementById(i),svgNS="http://www.w3.org/2000/svg",v=data.cartes
+function el(parent,name,attrs,txt){
+ const n=document.createElementNS(svgNS,name)
+ for(const [k,t] of Object.entries(attrs))n.setAttribute(k,t)
+ if(txt)n.textContent=txt
+ parent.append(n);return n
+}
+function trait(svg,ls,pt,color,width){
+ el(svg,'path',{d:ls.map(l=>'M'+l.map(q=>pt(q).map(k=>k.toFixed(2)).join(',')).join('L')).join(''),stroke:color,'stroke-width':width,fill:'none','stroke-linejoin':'round'})
+}
+const xm=([x,y])=>[(x+5.8)*21.875,(5.2-y)*21.875]
+for(const [k,l] of data.plans.Plan[1])trait($('map'),l,xm,k==='00'?'#888a78':'#29463f',1.12)
+trait($('map'),[data.points],xm,'#a25529',2.25)
+let active=0
+const marks=v.map((e,j)=>{
+ const [x,y]=xm(e.p),a=Math.atan2(e.p[1]-e.c[1],e.c[0]-e.p[0])*180/Math.PI
+ const g=el($('map'),'g',{class:'repere',role:'button','aria-label':e.titre,tabindex:0,transform:'translate('+x+','+y+') rotate('+a+')'})
+ el(g,'path',{d:'M0,0 L45,-22 Q54,0 45,22 Z',fill:'#c96e38',opacity:0})
+ el(g,'circle',{r:9.8,stroke:'#fcf6eb','stroke-width':3})
+ const b=document.createElement('button'),im=new Image()
+ im.alt='';im.src=e.src;b.append(im);b.setAttribute('aria-label',e.titre);$('vignettes').append(b)
+ g.onclick=b.onclick=()=>aller(j)
+ g.onkeydown=ev=>{if(['Enter',' '].includes(ev.key)){ev.preventDefault();aller(j)}}
+ return [g,b]
+})
+function aller(j){
+ active=(j+v.length)%v.length
+ const e=v[active]
+ for(const id of ['vue','large']){$(id).src=e.src;$(id).alt=e.titre+' • restitution en 3D'}
+ $('ordre').textContent='Vue '+String(active+1).padStart(2,'0')+' / 10'
+ $('titre').textContent=e.titre;$('desc').textContent=e.texte
+ $('salle').textContent=(active<4?'Avant-salle':active<6?'Vers la chapelle':active<8?'Nef':'Sanctuaire')+'  ·  '+e.f.toLocaleString('fr')+' mm'
+ marks.forEach(([g,b],i)=>{g.children[1].setAttribute('fill',i===active?'#b0501c':'#294339');g.children[0].setAttribute('opacity',i===active?.58:0);b.setAttribute('aria-current',String(i===active))})
+ try{history.replaceState(null,'','#vue-'+e.id)}catch{}
+}
+$('vue').onclick=$('zoom').onclick=()=>$('plein').showModal()
+$('vue').onkeydown=e=>{if(['Enter',' '].includes(e.key)){e.preventDefault();$('zoom').onclick()}}
+$('fermer').onclick=()=>$('plein').close()
+$('prev').onclick=()=>aller(active-1);$('next').onclick=()=>aller(active+1)
+document.onkeydown=e=>{if(['INPUT','SELECT'].includes(e.target.tagName)||e.altKey||e.metaKey||e.ctrlKey)return
+ if(e.key==='ArrowLeft')aller(active-1)
+ if(e.key==='ArrowRight')aller(active+1)}
+const aide={C16:'Le trait bleu-vert suit la maquette. L’abside et le mur sud se recoupent mieux que la colonne ou les distributions du vestibule.',D148:'Le plan de 1873 montre notamment le retour au sud de la chapelle. Son prolongement reste fermé dans la restitution.',G392:'Le plan de Gout reporte la petite salle plus à l’est. Le pli de la planche et les différences de distribution compliquent le recalage.',Colonne:'Coupe à travers le fût central. Les ogives des quatre voûtes retombent sur la même corbeille.',Passage:'Le plan de coupe est droit. Le passage oblique sort de ce plan en approchant la chapelle.',Abside:'Coupe dans l’axe de l’abside, décalée au sud de la nef. Le profil de la voûte change au droit du grand doubleau.',Baie:'La lumière venue du nord passe par un large ébrasement. L’arrière-plan est une paroi de renvoi dans la maquette.'}
+function plan(){
+ const s=$('section').value,f=$('fond').value,map=$('compare'),[[axis,cut,axes,box],l]=data.plans[s],p=axis===2
+ map.replaceChildren();$('choix').hidden=!p;$('opacity').disabled=!f
+ const [a,b,c,d]=box,k=p?40:Math.min(974/(c-a),386/(d-b))
+ const pt=p?([x,y])=>[(x+5.8)*40,(5.2-y)*40]:([x,y])=>[512+(x-(a+c)/2)*k,203-(y-(b+d)/2)*k]
+ if(p&&f)el(map,'image',{id:'calque',href:data.hist[f],width:1024,height:448,opacity:$('opacity').value/100})
+ for(const [i,q] of l)trait(map,q,pt,i==='07'?'#993e12':i==='00'?'#4c5357':'#073832',1.42)
+ el(map,'rect',{x:10,y:395,width:k*2+91,height:46,fill:'#f6f3eb'})
+ el(map,'path',{d:'M25 410v15h'+k*2+'v-15',stroke:'#233e36','stroke-width':2.6,fill:'none'})
+ el(map,'text',{x:33+k*2,y:428,'font-size':20,fill:'#233e36'},'2 m')
+ $('aide').textContent=aide[p?f:s]||'Coupe horizontale du modèle. Les dimensions sont des estimations de restitution.'
+}
+$('fond').onchange=$('section').onchange=plan;$('opacity').oninput=()=>{if($('calque'))$('calque').setAttribute('opacity',$('opacity').value/100)}
+const debut=location.hash,numero=v.findIndex(e=>debut==='#vue-'+e.id)
+aller(numero<0?5:numero);plan()
+if(debut==='#mesure')$('mesure').scrollIntoView()
+</script></html>
