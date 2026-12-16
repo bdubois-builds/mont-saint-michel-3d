@@ -1,0 +1,16 @@
+Contrôle des maillages de base, sans biseaux. Repère de la salle. Rayons sur cinq axes verticaux et seize directions à quatre hauteurs, rayon de 25 cm.
+Visite-Trente-Cierges.blend 1 scènes • 0 bibliothèques
+Longueur de la trajectoire 19.231 m
+28 • Notre-Dame des Trente-Cierges • 52 objets
+768 poses • écart sol -0.012 0.0029 m • hauteur libre minimale 2.285 m
+Anomalies 0
+Mont-Saint-Michel-Trente-Cierges.blend 32 scènes • 9 bibliothèques
+Longueur de la trajectoire 19.231 m
+28 • Notre-Dame des Trente-Cierges • 52 objets
+768 poses • écart sol -0.012 0.0029 m • hauteur libre minimale 2.285 m
+Anomalies 0
+00 • Le Mont • master • 6789 objets
+768 poses • écart sol -0.012 0.0029 m • hauteur libre minimale 2.285 m
+Anomalies 0
+B 81 sondes • impacts avant, après, dont TC 0 81 81
+Avant-salle 81 sondes • impacts avant, après, dont TC 6 81 80
