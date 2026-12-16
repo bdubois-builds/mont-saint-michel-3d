@@ -63,3 +63,15 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 - `contact_sheet.jpg` : 13 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.
 - `manifest_partie.csv` : une ligne par image (licence, URL, horodatage).
 - Les fichiers de commons/, panoramax/, video/ sont des liens physiques vers les originaux (pas de copie).
+
+<!-- AJOUT-20261215-NUIT-BEGIN -->
+## Ajout du 15 décembre 2026 (nuit)
+
+1 document(s) ajouté(s) à cette partie, indexé(s) dans `manifest_partie.csv` :
+
+| Rôle | Source | Titre | Fichier | Taille |
+|---|---|---|---|---|
+| secondaire | pontorson-ad50 | Mont-Saint-Michel (Manche). Face Sud. État en 1873, Ed. Corroyer (vers 1873) [1 Fi 5-474] | `plans/ad50_1fi5-474_face-sud-etat-1873-corroyer.jpg` | 3340×2044 |
+
+Les plans des Archives départementales de la Manche et l'estampe de Belot sont des reproductions publiées par histoirepontorson.eu (fichier original sans suffixe). Les fichiers POP restent dans `documents/pop-memoire/images/`.
+<!-- AJOUT-20261215-NUIT-END -->

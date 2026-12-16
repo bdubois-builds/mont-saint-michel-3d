@@ -71,3 +71,17 @@ Ajouts : 13 photos Commons, 3 plans/planches (avant : 10 photos Commons, 1 plans
 
 18 images POP Mémoire sont listées dans « manifest_partie.csv » (source « pop-memoire » ; 14 en rôle primaire, 12 à confirmer). Les fichiers ne sont pas copiés ici : ils sont dans « ../../../documents/pop-memoire/images/ » (nom = référence de la notice, par exemple « APMH00081256.jpg »). Crédit : © Ministère de la Culture (France), Médiathèque du patrimoine et de la photographie, publiées avec l'accord du ministère.
 <!-- POP-20261215-END -->
+
+<!-- AJOUT-20261215-NUIT-BEGIN -->
+## Ajout du 15 décembre 2026 (nuit)
+
+3 document(s) ajouté(s) à cette partie, indexé(s) dans `manifest_partie.csv` :
+
+| Rôle | Source | Titre | Fichier | Taille |
+|---|---|---|---|---|
+| secondaire | pontorson-ad50 | Plan au niveau de la crypte au Mont Saint-Michel, Édouard Corroyer (1873) [28 Fi 148] | `plans/ad50_28fi148_plan-niveau-crypte-corroyer-1873.jpg` | 3816×5904 |
+| secondaire | pontorson-ad50 | Plan des substructions de l'église au niveau du promenoir et plan des substructions de l'église au niveau de la salle de l'Aquilon, Édouard Corroyer (1872-1888) [28 Fi 31] | `plans/ad50_28fi31_substructions-eglise-promenoir-aquilon-corroyer.jpg` | 3668×2592 |
+| primaire | gout-1910 | Frontispice du tome 1 : Église abbatiale du Mont-Saint-Michel en 996, restitution de l'état ancien (après dégagement des constructions postérieures au Xe siècle) (Gout, 1910) | `plans/gout1910_v01_p012_frontispice_eglise-abbatiale-restitution-etat-ancien-996.jpg` | 2913×4188 |
+
+Les plans des Archives départementales de la Manche et l'estampe de Belot sont des reproductions publiées par histoirepontorson.eu (fichier original sans suffixe). Les fichiers POP restent dans `documents/pop-memoire/images/`.
+<!-- AJOUT-20261215-NUIT-END -->

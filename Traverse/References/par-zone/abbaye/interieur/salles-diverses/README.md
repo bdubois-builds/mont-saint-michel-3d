@@ -107,3 +107,17 @@ Ajouts : 3 photos Commons, 0 plans/planches (avant : 38 photos Commons, 17 plans
 
 28 images POP Mémoire sont listées dans « manifest_partie.csv » (source « pop-memoire » ; 3 en rôle primaire, 3 à confirmer). Les fichiers ne sont pas copiés ici : ils sont dans « ../../../documents/pop-memoire/images/ » (nom = référence de la notice, par exemple « AP07R06512.jpg »). Crédit : © Ministère de la Culture (France), Médiathèque du patrimoine et de la photographie, publiées avec l'accord du ministère.
 <!-- POP-20261215-END -->
+
+<!-- AJOUT-20261215-NUIT-BEGIN -->
+## Ajout du 15 décembre 2026 (nuit)
+
+3 document(s) ajouté(s) à cette partie, indexé(s) dans `manifest_partie.csv` :
+
+| Rôle | Source | Titre | Fichier | Taille |
+|---|---|---|---|---|
+| secondaire | pontorson-ad50 | Plan au niveau de la salle des gardes au Mont Saint-Michel, Édouard Corroyer (1873) [28 Fi 136] | `plans/ad50_28fi136_plan-niveau-salle-des-gardes-corroyer-1873.jpg` | 3856×5937 |
+| secondaire | pontorson-ad50 | Plan des substructions de l'église au niveau du promenoir et plan des substructions de l'église au niveau de la salle de l'Aquilon, Édouard Corroyer (1872-1888) [28 Fi 31] | `plans/ad50_28fi31_substructions-eglise-promenoir-aquilon-corroyer.jpg` | 3668×2592 |
+| secondaire | pontorson-ad50 | Copie d'un plan général du Mont Saint-Michel de 1775, Édouard Corroyer (1885) [28 Fi 9] | `plans/ad50_28fi9_copie-plan-general-1775-corroyer-1885.jpg` | 3932×3061 |
+
+Les plans des Archives départementales de la Manche et l'estampe de Belot sont des reproductions publiées par histoirepontorson.eu (fichier original sans suffixe). Les fichiers POP restent dans `documents/pop-memoire/images/`.
+<!-- AJOUT-20261215-NUIT-END -->

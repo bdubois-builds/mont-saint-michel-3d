@@ -68,3 +68,15 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 
 3 images POP Mémoire sont listées dans « manifest_partie.csv » (source « pop-memoire » ; 3 en rôle primaire, 1 à confirmer). Les fichiers ne sont pas copiés ici : ils sont dans « ../../../documents/pop-memoire/images/ » (nom = référence de la notice, par exemple « AP43LE00230.jpg »). Crédit : © Ministère de la Culture (France), Médiathèque du patrimoine et de la photographie, publiées avec l'accord du ministère.
 <!-- POP-20261215-END -->
+
+<!-- AJOUT-20261215-NUIT-BEGIN -->
+## Ajout du 15 décembre 2026 (nuit)
+
+1 document(s) ajouté(s) à cette partie, indexé(s) dans `manifest_partie.csv` :
+
+| Rôle | Source | Titre | Fichier | Taille |
+|---|---|---|---|---|
+| secondaire | pontorson-ad50 | Plan au niveau de l'église du Mont Saint-Michel, Édouard Corroyer (1873) [28 Fi 137] | `plans/ad50_28fi137_plan-niveau-eglise-corroyer-1873.jpg` | 3864×5874 |
+
+Les plans des Archives départementales de la Manche et l'estampe de Belot sont des reproductions publiées par histoirepontorson.eu (fichier original sans suffixe). Les fichiers POP restent dans `documents/pop-memoire/images/`.
+<!-- AJOUT-20261215-NUIT-END -->

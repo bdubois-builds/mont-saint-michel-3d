@@ -88,3 +88,16 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 
 1 images POP Mémoire sont listées dans « manifest_partie.csv » (source « pop-memoire » ; 1 en rôle primaire, 1 à confirmer). Les fichiers ne sont pas copiés ici : ils sont dans « ../../../documents/pop-memoire/images/ » (nom = référence de la notice, par exemple « AP76N00342.jpg »). Crédit : © Ministère de la Culture (France), Médiathèque du patrimoine et de la photographie, publiées avec l'accord du ministère.
 <!-- POP-20261215-END -->
+
+<!-- AJOUT-20261215-NUIT-BEGIN -->
+## Ajout du 15 décembre 2026 (nuit)
+
+2 document(s) ajouté(s) à cette partie, indexé(s) dans `manifest_partie.csv` :
+
+| Rôle | Source | Titre | Fichier | Taille |
+|---|---|---|---|---|
+| secondaire | pontorson-ad50 | Plan de l'église au niveau de la grande plateforme et tombeau de Robert de Torigni (mention des découvertes faites en 1875), Édouard Corroyer (1875) [28 Fi 32] | `plans/ad50_28fi32_eglise-grande-plateforme-tombeau-robert-de-torigni-corroyer-1875.jpg` | 4792×6620 |
+| secondaire | pontorson-ad50 | Mont-Saint-Michel (Manche). Détails de la Merveille (façade Nord) et de l'entrée de l'abbaye, Ed. Corroyer (vers 1873) [1 Fi 5-477] | `plans/ad50_1fi5-477_details-merveille-facade-nord-entree-abbaye-corroyer.jpg` | 3084×2083 |
+
+Les plans des Archives départementales de la Manche et l'estampe de Belot sont des reproductions publiées par histoirepontorson.eu (fichier original sans suffixe). Les fichiers POP restent dans `documents/pop-memoire/images/`.
+<!-- AJOUT-20261215-NUIT-END -->
