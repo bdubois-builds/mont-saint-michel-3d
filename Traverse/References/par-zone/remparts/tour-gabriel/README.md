@@ -66,3 +66,15 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 - `contact_sheet.jpg` : 18 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.
 - `manifest_partie.csv` : une ligne par image (licence, URL, horodatage).
 - Les fichiers de commons/, panoramax/, video/ sont des liens physiques vers les originaux (pas de copie).
+
+<!-- AJOUT-20261215-NUIT-BEGIN -->
+## Ajout du 15 décembre 2026 (nuit)
+
+1 document(s) ajouté(s) à cette partie, indexé(s) dans `manifest_partie.csv` :
+
+| Rôle | Source | Titre | Fichier | Taille |
+|---|---|---|---|---|
+| primaire | pontorson-ad50 | Projet de restauration de la tour Gabriel pour l'installation du feu du Couesnon, Édouard Corroyer, plan et dessin (1879) [28 Fi 131] | `plans/ad50_28fi131_projet-restauration-tour-gabriel-corroyer-1879.jpg` | 4904×4449 |
+
+Les plans des Archives départementales de la Manche et l'estampe de Belot sont des reproductions publiées par histoirepontorson.eu (fichier original sans suffixe). Les fichiers POP restent dans `documents/pop-memoire/images/`.
+<!-- AJOUT-20261215-NUIT-END -->

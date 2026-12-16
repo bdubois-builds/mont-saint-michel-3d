@@ -52,3 +52,10 @@ Voir abbaye/exterieur/chevet-arcs-boutants/pinacles/A_DEMANDER_pinacles.md : nua
 - **Gout 1910, planches XIII à XXI** : autre exemplaire de scan à trouver.
 - **Archives des Monuments historiques (MPP / Charenton)** : relevés de Corroyer et dossiers de restauration pour les logis abbatiaux, tribunes et escalier nord-sud, sur demande écrite.
 <!-- ENRICH-INT-END -->
+
+## (15 déc. 2026, soir) Mise à jour
+- Gallica : toujours HTTP 403 (page Cloudflare avec captcha). Les originaux pleine définition ont été pris sur Wikimedia Commons (`gallicahd_*`).
+- Corroyer, *Plan général du Mont-Saint-Michel*, 1874 : aucune copie publique de plus de 1 046 px n'a été trouvée (Commons et L'Histoire par l'image ont la même image). L'original est aux Archives départementales de la Manche (cotes 28 Fi citées pour les plans de Corroyer de 1873 et 1877) : il faut le demander.
+- Corroyer 1877 : les dépliants des pages PDF 213 et 227 sont complets sur les feuillets suivants (214 et 228), déjà extraits (fig. 72 et 73).
+- Gout 1910 : les planches XIII à XXI ont été extraites (voir plans-gravures/README.md).
+- POP : APMDP051232 (Grand Degré, escalier d'accès) a renvoyé HTTP 403 ; à réessayer.

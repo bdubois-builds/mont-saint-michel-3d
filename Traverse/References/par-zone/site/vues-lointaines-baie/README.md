@@ -57,3 +57,18 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 - `contact_sheet.jpg` : 36 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.
 - `manifest_partie.csv` : une ligne par image (licence, URL, horodatage).
 - Les fichiers de commons/, panoramax/, video/ sont des liens physiques vers les originaux (pas de copie).
+
+<!-- AJOUT-20261215-NUIT-BEGIN -->
+## Ajout du 15 décembre 2026 (nuit)
+
+4 document(s) ajouté(s) à cette partie, indexé(s) dans `manifest_partie.csv` :
+
+| Rôle | Source | Titre | Fichier | Taille |
+|---|---|---|---|---|
+| primaire | pontorson-bnf | Le Mont Saint-Michel (au poisson), estampe, Gabriel-Belot (Belot, Gabriel, 1882-1962), graveur [BnF, Estampes, AA-3 (GABRIEL-BELOT)] | `plans/bnf_belot_mont-saint-michel-au-poisson-estampe.jpg` | 6026×5199 |
+| primaire | gout-1910 | La baie du Mont-Saint-Michel au XVIIIe siècle, extrait de la carte de Cassini (Gout, planche II) | `plans/gout1910_v01_p055_plII_baie-mont-saint-michel-xviiie-siecle-cassini.jpg` | 2817×4283 |
+| primaire | gout-1910 | Baie du Mont-Saint-Michel en 1909 (Gout, planche III) | `plans/gout1910_v01_p059_plIII_baie-mont-saint-michel-1909.jpg` | 2817×4283 |
+| primaire | gout-1910 | Cartes indiquant les atterrissements antérieurs à l'établissement des digues et les états successifs de la baie (Gout, planche IV) | `plans/gout1910_v01_p065_plIV_cartes-atterrissements-digues.jpg` | 2817×4283 |
+
+Les plans des Archives départementales de la Manche et l'estampe de Belot sont des reproductions publiées par histoirepontorson.eu (fichier original sans suffixe). Les fichiers POP restent dans `documents/pop-memoire/images/`.
+<!-- AJOUT-20261215-NUIT-END -->

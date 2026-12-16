@@ -2,7 +2,7 @@
 
 Bibliothèque de références pour les agents de modélisation : chaque dossier-feuille est **une partie du Mont** que l'on peut confier à un agent, avec ses photos, un README, un manifest (licences, URL) et, pour les lacunes, une analyse LiDAR. **Aucune modélisation n'a été faite ici.**
 
-Généré le 9 déc. 2026 (heure de New York). Contenu : 1560 photos Commons classées (sur 1 560), 91 vues de rue Panoramax, 369 images de vidéos YouTube (non versionnées). Une même image peut figurer dans 2–3 parties (rôle primaire ou secondaire) : 2331 liens au total, un seul fichier sur le disque (lien physique).
+Généré le 9 déc. 2026 (heure de New York). Contenu : 1560 photos Commons classées (sur 1 560), 91 vues de rue Panoramax, images de vidéos YouTube (versées au dépôt avec l'accord de chaque chaîne, voir `LICENCES.md`), et les images POP Mémoire du ministère de la Culture (`documents/pop-memoire/images/`, listées dans `manifest.csv`). Une même image peut figurer dans 2–3 parties (rôle primaire ou secondaire) : 2331 liens au total, un seul fichier sur le disque (lien physique).
 
 ## Comment s'en servir (agent qui reprend une partie)
 
@@ -11,8 +11,9 @@ Généré le 9 déc. 2026 (heure de New York). Contenu : 1560 photos Commons cla
 3. Les images sont dans `commons/`, `panoramax/`, `video/` (liens physiques vers `/workspace/msm-references`, `/workspace/msm-refs-par-zone/_sources/panoramax`, `/workspace/msm-video-refs` : ne pas supprimer ces dossiers sources). Pour les vues lointaines, des sous-dossiers `depuis-S`, `depuis-NO`… indiquent le secteur de la caméra.
 4. `manifest_partie.csv` (par partie) et `manifest.csv` (global) donnent pour chaque image : rôle, confiance du classement (visuel / tag / titre / plage-video), flag, source, licence, URL de la page et de l'image, URL vidéo + horodatage, GPS, secteur de prise de vue, cap.
 5. **Ne te fie pas à un classement marqué « à confirmer » / « ? » sans l'avoir regardé.** « Verdict » = nombre de photos (Commons + Panoramax) classées sans doute : **bon** ≥ 12, **partiel** 2–11, **aucun** ≤ 1 (les images de vidéos sont comptées à part et ne suffisent pas pour un verdict « bon »).
-6. Repère : Blender, 1 unité = 1 m, origine Lambert-93 (367 760 ; 6 846 810), Z NGF-IGN69, +Y = nord. Les images YouTube ne sont ni commitées ni redistribuables : cite l'URL + horodatage.
+6. Repère : Blender, 1 unité = 1 m, origine Lambert-93 (367 760 ; 6 846 810), Z NGF-IGN69, +Y = nord. Les images YouTube sont versées avec l'accord de chaque chaîne (voir `LICENCES.md`) : garde le crédit de la chaîne et cite l'URL + horodatage.
 7. Ne modélise pas depuis le LiDAR seul : il donne hauteurs, emprises, pentes et volumes (toitures, rochers), pas les murs ni le décor (voir la section LiDAR).
+8. **Images POP Mémoire** (ministère de la Culture, source `pop-memoire`) : 447 images, rangées une seule fois dans `documents/pop-memoire/images/<REF>.jpg` (non copiées dans les dossiers des parties). Chacune a une ou plusieurs lignes dans `manifest.csv` et dans le `manifest_partie.csv` de sa partie (`part` = la partie, `title` = légende de la notice, `page_url` = notice POP, `library_path` = fichier). Un `flag` « à confirmer » signale une légende ou un thème POP trop général pour trancher la salle. Plans, coupes et maquettes figurent aussi dans `documents/plans-gravures`. Crédit : © Ministère de la Culture, publiées avec son accord.
 
 ## Arbre des parties (verdict · photos sûres / photos · images de vidéo)
 
@@ -234,7 +235,8 @@ Vue d'ensemble : site/vues-aeriennes/lidar/lidar_overview_topdown.png. Scripts e
 
 - Commons : 1 560 images (CC BY / CC BY-SA / CC0 / domaine public ; 89 sont des images extraites de vidéos CC, usage interne). Auteur, licence, URL dans le manifest.
 - Panoramax : 91 vues (thosam, msm50170, amcrepin ; CC BY-SA 4.0), URL dans le manifest ; téléchargées en local (1920 px max).
-- YouTube : 369 images. **Droits réservés** : jamais dans git ; seulement URL + horodatage dans manifest.csv.
+- YouTube : images tirées de 9 vidéos, versées au dépôt avec l'accord de chaque chaîne (voir `LICENCES.md`) ; crédit de la chaîne, URL et horodatage dans manifest.csv.
+- POP Mémoire : 339 images © Ministère de la Culture (France), Médiathèque du patrimoine et de la photographie, publiées avec l'accord du ministère (voir `LICENCES.md`).
 - LiDAR : © IGN, Licence Ouverte 2.0. OSM (positions des tours) : ODbL.
 
 ## Reconstruire
@@ -268,3 +270,7 @@ Sept nouveaux dossiers sous abbaye/interieur/ (chacun avec README, manifest, pla
 
 Avant/après : photos = images Commons (hors images de vidéos) ; plans = plans, coupes, planches et pages de livres (Corroyer, Gout, Commons). Un même plan peut figurer dans plusieurs dossiers (liens, rôle « secondaire »).
 <!-- ENRICH-INT-END -->
+
+(15 déc. 2026, soir) Ajouts : 107 images POP de plus (446 au total), les planches XIII à XXI de Gout 1910 et 21 originaux pleine définition de scans Gallica, copiés depuis Wikimedia Commons (source `commons-gallica-hd`, fichiers `gallicahd_*`). Voir `documents/plans-gravures/README.md` et `documents/pop-memoire/README.md`.
+
+(15 déc. 2026, nuit) Ajouts : 17 plans de Corroyer (1872-1888) des Archives départementales de la Manche et l'estampe « Le Mont Saint-Michel (au poisson) » de Gabriel-Belot, reproductions publiées par histoirepontorson.eu (sources `pontorson-ad50` et `pontorson-bnf`, fichiers `ad50_*` et `bnf_belot_*`, de 3 000 à 6 600 px). Le plan général 28 Fi 133 (3928×5242) est la variante de 1877 du plan de 1874 déjà présent (`wc_015`, 1046×1400). S'y ajoutent 9 planches hors-texte de Gout 1910 : les frontispices des tomes 1 et 2, les cartes de la baie (planches II à IV), les carreaux émaillés (V et VI) et les peintures des chapelles Saint-Étienne (VII) et des Trente Cierges (VIII). Enfin, l'image POP APMDP051232 (Grand Degré) a été récupérée. La gravure de Nicolas de Fer (1705, 1 Fi 5-472) n'a pas été ajoutée : elle est déjà présente (`wc_017`).

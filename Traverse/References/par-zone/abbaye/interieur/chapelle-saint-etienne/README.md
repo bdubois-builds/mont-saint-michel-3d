@@ -50,3 +50,22 @@ _Sélection automatique par résolution ; à revalider à l'œil sur contact_she
 
 - contact_sheet_cc.jpg : toutes les images du dossier (sans YouTube). Légende : C = photo Commons, Pl = plan / planche, * = rôle secondaire, ? = à confirmer.
 - manifest_partie.csv : une ligne par image (auteur, licence, URL de la page et de l'image, drapeaux). manifest.csv : même contenu, format interne.
+
+<!-- POP-20261215-BEGIN -->
+## Images POP Mémoire (ministère de la Culture)
+
+13 images POP Mémoire sont listées dans « manifest_partie.csv » (source « pop-memoire » ; 13 en rôle primaire, 0 à confirmer). Les fichiers ne sont pas copiés ici : ils sont dans « ../../../documents/pop-memoire/images/ » (nom = référence de la notice, par exemple « APMH00015002.jpg »). Crédit : © Ministère de la Culture (France), Médiathèque du patrimoine et de la photographie, publiées avec l'accord du ministère.
+<!-- POP-20261215-END -->
+
+<!-- AJOUT-20261215-NUIT-BEGIN -->
+## Ajout du 15 décembre 2026 (nuit)
+
+2 document(s) ajouté(s) à cette partie, indexé(s) dans `manifest_partie.csv` :
+
+| Rôle | Source | Titre | Fichier | Taille |
+|---|---|---|---|---|
+| secondaire | pontorson-ad50 | Plan au niveau de la crypte au Mont Saint-Michel, Édouard Corroyer (1873) [28 Fi 148] | `plans/ad50_28fi148_plan-niveau-crypte-corroyer-1873.jpg` | 3816×5904 |
+| primaire | gout-1910 | Peintures de la chapelle Saint-Étienne (Gout, planche VII) | `plans/gout1910_v01_p229_plVII_peintures-chapelle-saint-etienne.jpg` | 2751×4261 |
+
+Les plans des Archives départementales de la Manche et l'estampe de Belot sont des reproductions publiées par histoirepontorson.eu (fichier original sans suffixe). Les fichiers POP restent dans `documents/pop-memoire/images/`.
+<!-- AJOUT-20261215-NUIT-END -->

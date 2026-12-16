@@ -82,3 +82,20 @@ Source : LiDAR HD IGN, dalle 0367-6847 (mission 25LHDEE, 4 mars 2026, Licence Ou
 - `contact_sheet.jpg` : 36 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.
 - `manifest_partie.csv` : une ligne par image (licence, URL, horodatage).
 - Les fichiers de commons/, panoramax/, video/ sont des liens physiques vers les originaux (pas de copie).
+
+<!-- AJOUT-20261215-NUIT-BEGIN -->
+## Ajout du 15 décembre 2026 (nuit)
+
+6 document(s) ajouté(s) à cette partie, indexé(s) dans `manifest_partie.csv` :
+
+| Rôle | Source | Titre | Fichier | Taille |
+|---|---|---|---|---|
+| primaire | pontorson-ad50 | Plan général du Mont Saint-Michel, Édouard Corroyer (1877) — variante de 1877, 3928×5242, distincte du plan de 1874 déjà présent (wc_015, 1046×1400) [28 Fi 133] | `plans/ad50_28fi133_plan-general-du-mont-saint-michel-corroyer-1877.jpg` | 3928×5242 |
+| primaire | pontorson-ad50 | État actuel, plan général du Mont Saint-Michel, Édouard Corroyer (1873) [28 Fi 135] | `plans/ad50_28fi135_etat-actuel-plan-general-corroyer-1873.jpg` | 3816×5695 |
+| secondaire | pontorson-ad50 | Plan général présentant l'abbaye et l'orphelinat, Édouard Corroyer (1872-1888) [28 Fi 7] | `plans/ad50_28fi7_plan-general-abbaye-orphelinat-corroyer.jpg` | 3948×3279 |
+| primaire | pontorson-ad50 | Copie du plan napoléonien du Mont Saint-Michel de 1814, Édouard Corroyer (1875) [28 Fi 18] | `plans/ad50_28fi18_copie-plan-napoleonien-1814-corroyer-1875.jpg` | 3787×4101 |
+| secondaire | pontorson-ad50 | Plan général des propriétés de l'État au Mont Saint-Michel, Édouard Corroyer (1885) [28 Fi 11] | `plans/ad50_28fi11_plan-general-proprietes-etat-corroyer-1885.jpg` | 5946×4030 |
+| secondaire | pontorson-ad50 | Plan général des propriétés de l'état au Mont Saint-Michel, Édouard Corroyer (1885) [28 Fi 240] | `plans/ad50_28fi240_plan-general-proprietes-etat-corroyer-1885.jpg` | 5646×3698 |
+
+Les plans des Archives départementales de la Manche et l'estampe de Belot sont des reproductions publiées par histoirepontorson.eu (fichier original sans suffixe). Les fichiers POP restent dans `documents/pop-memoire/images/`.
+<!-- AJOUT-20261215-NUIT-END -->

@@ -69,3 +69,21 @@ Ajouts : 15 photos Commons, 4 plans/planches (avant : 11 photos Commons, 4 plans
 | élévation | primaire | corroyer-1877 | Corroyer 1877, fig. 56 et 57 : colonnes de l'Aumônerie et du Réfectoire (élévations de chapiteaux et bases) | `plans/corroyer1877_p176_fig56-57_colonnes-de-l-aumonerie-et-du-refectoire.jpg` | Domaine public (publié en 1877, auteur mort en 1904) |
 
 <!-- ENRICH-20261215-END -->
+
+<!-- POP-20261215-BEGIN -->
+## Images POP Mémoire (ministère de la Culture)
+
+41 images POP Mémoire sont listées dans « manifest_partie.csv » (source « pop-memoire » ; 32 en rôle primaire, 6 à confirmer). Les fichiers ne sont pas copiés ici : ils sont dans « ../../../documents/pop-memoire/images/ » (nom = référence de la notice, par exemple « AP43LE00206.jpg »). Crédit : © Ministère de la Culture (France), Médiathèque du patrimoine et de la photographie, publiées avec l'accord du ministère.
+<!-- POP-20261215-END -->
+
+<!-- AJOUT-20261215-NUIT-BEGIN -->
+## Ajout du 15 décembre 2026 (nuit)
+
+1 document(s) ajouté(s) à cette partie, indexé(s) dans `manifest_partie.csv` :
+
+| Rôle | Source | Titre | Fichier | Taille |
+|---|---|---|---|---|
+| secondaire | pontorson-ad50 | Plan au niveau de la salle des gardes au Mont Saint-Michel, Édouard Corroyer (1873) [28 Fi 136] | `plans/ad50_28fi136_plan-niveau-salle-des-gardes-corroyer-1873.jpg` | 3856×5937 |
+
+Les plans des Archives départementales de la Manche et l'estampe de Belot sont des reproductions publiées par histoirepontorson.eu (fichier original sans suffixe). Les fichiers POP restent dans `documents/pop-memoire/images/`.
+<!-- AJOUT-20261215-NUIT-END -->
