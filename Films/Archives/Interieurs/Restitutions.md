@@ -1,3 +1,11 @@
+# Du promenoir aux Trente-Cierges
+
+[**Parcourir les huit coupes**](https://bdubois-builds.github.io/mont-saint-michel-3d/raccord-trente-cierges.html) · [Caméra Blender de 42 s](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Raccord-TC/Traversee.blend) · [Écorché](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Raccord-TC/Coupe-D.blend) · [Carnet A3](Raccord-TC/Raccord-Trente-Cierges.pdf) · [Fiche de relevé](Raccord-TC/Fiche-de-releve.pdf) · [Dossier complet](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Raccord-TC-Atelier.zip)
+
+Une variante autonome relie les scènes 27 et 28. Les [plans et mesures](Raccord-TC/LIRE-MOI.md) confrontent la position de la colonne et les niveaux aux dessins de Corroyer et de Gout. Le master conserve la disposition antérieure.
+
+[![Coupe de l’avant-salle au droit de la colonne](Raccord-TC/Rendus/Coupe-D-1.jpg)](https://bdubois-builds.github.io/mont-saint-michel-3d/raccord-trente-cierges.html)
+
 # Notre-Dame des Trente-Cierges
 
 [**Visite et comparaison des plans**](https://bdubois-builds.github.io/mont-saint-michel-3d/visite-trente-cierges.html) · [Scène 28 autonome](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Trente-Cierges/Visite-Trente-Cierges.blend) · [Carnet](Trente-Cierges/Carnet-Trente-Cierges.pdf) · [Plans et coupes](Trente-Cierges/Plan-et-coupes.pdf) · [ZIP](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Trente-Cierges-Atelier.zip)

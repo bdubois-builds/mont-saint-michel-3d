@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Du promenoir aux Trente-Cierges · Le Mont-Saint-Michel</title>
+<style>
+:root{--ink:#16343b;--muted:#4b6264;--green:#106355;--burn:#983d24;--paper:#f8f6f0;--line:#cbcebf;--light:#e7ebe5}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+main,header,footer{width:min(92%,1430px);margin:auto}
+header,footer,.row,.legend{display:flex;align-items:center;gap:1.2rem;flex-wrap:wrap;justify-content:space-between}
+header{padding:1.1rem 0;border-bottom:1px solid var(--line)}
+a{color:var(--green);text-underline-offset:4px;font-weight:560}
+a:hover{color:var(--burn)}
+header a,footer a{font-size:.875rem}
+nav{display:flex;flex-wrap:wrap;gap:8px 22px}
+.up{letter-spacing:.14em;font-size:.71rem;font-weight:720;text-transform:uppercase;color:var(--green)}
+.brand{color:var(--ink);display:flex;align-items:center;gap:.7rem}
+.brand svg{height:32px;width:45px}
+h1,h2,h3,p,figure{margin:0}
+h1,h2,h3{font:normal clamp(2.1rem,4vw,4rem)/1.12 Georgia,serif;letter-spacing:-.034em}
+h1{margin:.52rem 0 1rem}
+h2{font-size:clamp(1.7rem,2.4vw,2.48rem)}
+h3{font-size:1.6rem}
+.intro{padding:2.4rem 0 1.8rem}
+.intro p{max-width:78ch;color:var(--muted)}
+.cols{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(1rem,3.4vw,4rem);align-items:start}
+section{border-top:1px solid var(--line);padding:2rem 0}
+#plan, #coupe, #detail, #vue, #carte{width:100%;display:block;background:#fff}
+#plan{margin-top:.9rem;aspect-ratio:28/11}
+#coupe{aspect-ratio:12.5/7.5;max-height:490px}
+#carte{aspect-ratio:10/6}
+#vue,#detail{aspect-ratio:16/9;object-fit:cover}
+button,select{font:inherit;font-weight:640;cursor:pointer;background:transparent;border:1px solid #839693;color:var(--ink);padding:.47rem .8rem;min-height:42px;border-radius:4px}
+button:hover{border-color:var(--ink);background:var(--light)}
+button[aria-pressed=true],.primary{color:#fff;background:var(--green);border-color:var(--green)}
+:focus-visible{outline:3px solid #D0861B;outline-offset:3px}
+#lettres{display:grid;grid-template-columns:repeat(8,1fr);gap:6px;margin-top:1.3rem}
+#lettres button{padding:.35rem}
+.legend{justify-content:flex-start;gap:.7rem 1.3rem;color:var(--muted);margin:.75rem 0 .5rem;font-size:.84rem}
+.dot:before{display:inline-block;content:'';width:.75rem;height:.22rem;background:var(--green);margin-right:.45rem;vertical-align:middle}
+.orange:before{background:#bd6812}
+.brick:before{background:var(--burn)}
+.caption,figcaption,footer{font-size:.88rem;color:var(--muted)}
+.caption{margin-top:.6rem}
+.rule{border-bottom:1px solid var(--line);padding-bottom:.85rem;margin-bottom:1rem}
+.wrap{overflow:auto}
+table{border-collapse:collapse;width:100%;font-size:.94rem;font-variant-numeric:tabular-nums;margin:1rem 0}
+th,td{text-align:right;padding:.6rem .3rem;border-bottom:1px solid var(--line)}
+th:first-child,td:first-child{text-align:left;padding-left:0}
+th{color:var(--muted);font-size:.8rem}
+td{font-weight:620}
+#etapes{margin:.9rem 0;display:grid;grid-template-columns:repeat(11,1fr);gap:6px}
+#etapes button{padding:0;border:none;border-radius:0;aspect-ratio:1.5;display:block;min-height:0;overflow:hidden;opacity:.68}
+#etapes button[aria-pressed=true]{outline:3px solid var(--green);outline-offset:2px;opacity:1}
+#etapes img{display:block;width:100%;height:100%;object-fit:cover}
+#plein{padding:0;display:block;position:relative;cursor:zoom-in;width:100%;border:0}
+#plein span{position:absolute;right:.9rem;bottom:.9rem;background:#122831e0;color:white;font-size:.76rem;padding:.4rem .65rem}
+dialog{border:none;background:var(--ink);color:white;padding:12px;max-width:96vw}
+dialog::backdrop{background:#071418e5}
+dialog img{max-height:78vh;max-width:90vw;display:block}
+dialog button{color:white;margin-top:.6rem}
+dialog button:hover{color:var(--ink)}
+.notice{border-left:3px solid var(--burn);margin-top:1.3rem;padding-left:1rem}
+p+p{margin-top:.8rem}
+#elements{padding:1rem 0 .3rem}
+.source{display:flex;align-items:center;gap:.6rem;margin:1rem 0;flex-wrap:wrap}
+svg text{font-family:system-ui,sans-serif}
+svg .jump{cursor:pointer}
+svg .jump:hover circle{fill:var(--burn)}
+footer{padding:1.35rem 0 3rem;border-top:1px solid var(--line)}
+@media(max-width:850px){
+ .cols{grid-template-columns:1fr;gap:1.3rem}
+ .intro{padding:1.35rem 0}
+ section{padding:1.5rem 0}
+ #etapes{grid-template-columns:repeat(5,1fr)}
+ .brand{font-size:.71rem}
+ .legend{gap:.3rem .8rem}
+ .row,header{gap:.64rem}
+ th,td{font-size:.79rem;padding:.48rem .18rem}
+ h1{max-width:24ch;text-wrap:balance}
+ nav{gap:.25rem 1rem}
+}
+@media(max-width:390px){#lettres{gap:3px}select{max-width:100%}}
+</style>
+</head>
+<body>
+<header>
+<div class="up brand"><svg viewBox="0 0 48 36" focusable="false" aria-hidden="true"><path d="M2 34V22Q4 11 13 5Q22 11 24 22V34M24 22Q26 11 35 5Q44 11 46 22V34M1 24H6M42 24H47M19 22H29M20 34H28M5 34H0M43 34H48" stroke="currentColor" fill="none" stroke-width="2"/></svg>Abbaye du Mont-Saint-Michel</div>
+<nav><a href="@@ROOT@@/Raccord-Trente-Cierges.pdf">Carnet A3</a><a href="@@ROOT@@/Traversee.blend">Blender · 42 s</a><a href="@@ZIP@@">Dossier complet</a></nav>
+</header>
+<main>
+<div class="intro"><div class="up">Architecture &nbsp; / &nbsp; Étude du passage</div>
+<h1>Du promenoir aux <span style="white-space:nowrap">Trente-Cierges</span></h1>
+<p>Huit coupes suivent le passage jusqu’à la chapelle. Choisissez une lettre pour lire les cotes du modèle et voir le lieu depuis la caméra.</p>
+</div>
+<section aria-label="Parcours">
+<div class="cols">
+<div>
+<div class="row"><h2 id="titre" aria-live="polite">Avant-salle</h2><span class="up" id="numero"></span></div>
+<div id="lettres" aria-label="Coupes"></div>
+<svg id="plan" role="img" aria-label="Plan et trajet de la caméra à travers l’avant-salle. Nord en haut." viewBox="-17.3 -6.1 28 11"></svg>
+<div class="legend"><span class="dot">Coupe active</span><span class="dot orange">Trajet de la caméra</span><span>Nord en haut</span></div>
+<p class="caption" id="texte"></p>
+</div>
+<figure>
+<button id="plein" aria-label="Agrandir le rendu"><img alt="" id="vue"><span>Agrandir</span></button>
+<div id="etapes" aria-label="Onze vues fixes du trajet"></div>
+<figcaption class="row"><span id="leg"></span><span id="time"></span></figcaption>
+</figure>
+</div></section>
+<section class="cols" aria-label="Mesures">
+<div>
+<div class="row rule"><h2 id="sous">Coupe D</h2><button id="dev" aria-pressed="false">Voir le profil en long</button></div>
+<svg id="coupe" role="img" aria-label="Section géométrique cotée"></svg>
+<p class="caption" id="note"></p>
+</div>
+<div>
+<div class="up" id="axe"></div>
+<div class="wrap"><table aria-label="Dégagements en mètres"><thead><tr><th>Passage</th><th>À 1 m</th><th>À 1,90 m</th><th>Hauteur</th></tr></thead><tbody id="metres"></tbody></table></div>
+<p class="caption">Largeurs libres aux deux hauteurs indiquées, mobilier inclus. La hauteur est mesurée entre le dallage et le premier obstacle à la verticale du point de mesure.</p>
+<div id="elements"><h3>Au droit de la colonne</h3><p class="caption">L’écorché regarde vers le promenoir. À droite, la porte C débouche sous la voûte nord.</p></div>
+<img id="detail" loading="lazy" alt="Demi-volume ouest à la colonne, montrant les deux voûtes" src="@@DETAIL@@">
+<p class="caption"><a href="@@ROOT@@/Coupe-D.blend">Ouvrir l’écorché dans Blender</a></p>
+</div>
+</section>
+<section class="cols" aria-label="Comparaison des plans">
+<div>
+<div class="up">Les archives &nbsp; / &nbsp; Position du fût</div>
+<h2 style="margin:.5rem 0 1.1rem">Trois plans, une même question</h2>
+<p>Quel écart sépare la dernière pile du promenoir et la colonne de l’avant-salle ? La distance directe est de <strong>14,50 m</strong> dans Blender. Chaque feuille est ici alignée par translation sur les piles du promenoir, sans utiliser le fût pour le calage.</p>
+<div class="source"><label for="fonds">Plan</label><select id="fonds"><option value="D148">Corroyer · 1873 · 28 Fi 148</option><option value="C16">Corroyer · 1877 · fig. 16</option><option value="G392">Gout · 1910 · pl. XXXV</option></select></div>
+<p id="calcul" class="notice" aria-live="polite"></p>
+<p class="caption">Les deux dessins de Corroyer sont apparentés. Le pli du volume de Gout est proche du passage. La maquette d’ensemble conserve la colonne à son emplacement initial.</p>
+</div>
+<figure>
+<svg id="carte" role="img" aria-label="Écart entre la position de la colonne du plan choisi et celle de la maquette" viewBox="-5.6 -3.96 10 6"></svg>
+<div class="legend"><span class="dot brick">Fût selon le plan</span><span class="dot">Fût du modèle</span><span class="dot orange">Caméra initiale</span></div>
+<figcaption>Essai en déplaçant seulement le fût, de rayon 22,9 cm. La trajectoire de référence est celle de la scène 28.</figcaption>
+</figure>
+</section>
+<section class="cols">
+<div><h2>Ce qu’il reste à mesurer</h2></div>
+<div><p>Le niveau du passage reste à vérifier. La coupe du transept par Corroyer suggère une montée d’environ 2,5 m depuis les Chevaliers. Elle ne localise pas cette montée à la porte C. Le carnet distingue ce degré du passage condamné décrit par Gout.</p>
+<p><a href="@@ROOT@@/Fiche-de-releve.pdf">Fiche de relevé à remplir</a> &nbsp; · &nbsp; <a href="@@ROOT@@/Sources.csv">Références et crédits</a></p>
+<p class="caption">Onze vues fixes de Blender Cycles. Les contrôles géométriques portent sur la maquette, avant les modificateurs de rendu. Ils ne mesurent pas l’accessibilité du monument.</p></div>
+</section>
+</main>
+<footer><span>Mont-Saint-Michel · La Traversée &nbsp; / &nbsp; Scènes 00, 27 et 28</span><nav><a href="https://bdubois-builds.github.io/mont-saint-michel-3d/visite-trente-cierges.html">Visiter la chapelle</a><a href="https://github.com/bdubois-builds/mont-saint-michel-3d/tree/main/Films/Archives/Interieurs/Raccord-TC">Sources du projet</a></nav></footer>
+<dialog id="zoom"><img id="grand" alt=""><div class="row"><span id="etiquette"></span><button id="fermer">Fermer</button></div></dialog>
+<script>
+'use strict'
+const {plans,axes,arrivee,serie,calages,stations,origin}=@@DATA@@
+const $=id=>document.getElementById(id)
+const el=(type,o,p)=>{
+ const e=document.createElementNS('http://www.w3.org/2000/svg',type)
+ Object.entries(o).forEach(([k,v])=>e.setAttribute(k,String(v)))
+ p.append(e)
+ return e
+}
+const ink='#16343b',green='#106355',rust='#983d24',gold='#be6918'
+function stroke(s,p,c,w=.032,dash='none'){
+ el('path',{d:p,fill:'none',stroke:c,'stroke-width':w,'stroke-dasharray':dash,'stroke-linejoin':'round'},s)
+}
+const path=pts=>'M'+pts.map(([x,y])=>x+','+(-y)).join('L')
+const trace=(s,pts,...o)=>stroke(s,path(pts),...o)
+const line=(s,x,y,X,Y,...o)=>trace(s,[[x,y],[X,Y]],...o)
+const dot=(s,x,y,r,c,b='none',w=.035)=>el('circle',{cx:x,cy:-y,r,fill:c,stroke:b,'stroke-width':w},s)
+function text(s,x,y,t,c=ink,size=.34){
+ let a=el('text',{x,y:-y,'text-anchor':'middle','font-size':size,fill:c,'font-weight':650},s)
+ a.textContent=t;return a
+}
+function plan(s,k,width=.03){
+ s.replaceChildren()
+ const {rect,p}=plans[k]
+ let [x,y,X,Y]=rect
+ for(let u=Math.ceil(x);u<X;u++)line(s,u,y,u,Y,'#e4e7e4',.012)
+ for(let v=Math.ceil(y);v<Y;v++)line(s,x,v,X,v,'#e4e7e4',.012)
+ p.forEach((d,i)=>{if(d)stroke(s,d,[ink,green,rust][i],width)})
+}
+const n=(v,r=2)=>Number(v).toFixed(r).replace('.',',')
+const lettres='ABCDEFGH'
+let active='D',dev=false,pose=4
+function cadrer(){
+ const a=axes[active],s=$('coupe')
+ $('sous').textContent=dev?'Profil développé':'Coupe '+active
+ $('dev').textContent=dev?'Voir la coupe '+active:'Voir le profil en long'
+ $('dev').setAttribute('aria-pressed',dev)
+ s.setAttribute('viewBox',dev?'-1 -8.2 29 10':'-6.25 -6.96 12.5 7.5')
+ s.style.aspectRatio=dev?'29 / 10':'12.5 / 7.5'
+ $('note').textContent=dev?'Profil sur la ligne brisée des seuils, à échelle constante. Longueur développée de 26,73 m.':'Sud à gauche, nord à droite. Une maille vaut un mètre. Les traits verts indiquent les cotes mesurées.'
+ plan(s,dev?'Profil':active,dev? .046:.025)
+ if(dev){
+  for(let k of lettres){
+   let x=axes[k].s,c=k===active?green:ink
+   line(s,x,0,x,6.6,c,k===active? .127:.04,'.18 .09')
+   dot(s,x,7.25,.58,c)
+   text(s,x,7.03,k,'white',.65)
+  }
+  return
+ }
+ for(const m of stations[active]){
+  const [l,r,h,z]=[m.Limite_sud,m.Limite_nord,m.Hauteur_sur_sol,m.Sol].map(Number)
+  const u='AD'.includes(active)?(l+r)/2:0
+  line(s,l,1,r,1,green,.045)
+  for(const x of [l,r])line(s,x,1.1,x,.9,green,.045)
+  line(s,u,z,u,z+h,green,.03,'.11 .06')
+  for(const p of [z,z+h])dot(s,u,p,.073,green)
+  for(let [x,y,t] of [[(l+r)/2,.67,n(r-l)],[u,h*.70,n(h)]]){
+   el('rect',{x:x-.48,y:-y-.26,width:.96,height:.36,fill:'white'},s)
+   text(s,x,y,t,green,.31)
+  }
+ }
+ for(let h=0;h<=6;h+=2)text(s,-5.96,h+.09,h,ink,.27)
+}
+function choisir(k,indice){
+ active=k
+ pose=indice===undefined?axes[k].vue:indice
+ const a=axes[k],s=$('plan'),v=serie[pose]
+ $('titre').textContent=a.titre
+ $('numero').textContent='Coupe '+k+' / H'
+ $('axe').textContent='Coupe '+k+'   ·   X = '+n(a.x,3)+' m'
+ $('texte').textContent=a.note
+ $('metres').replaceChildren()
+ for(const m of stations[k]){
+  let tr=document.createElement('tr')
+  for(const val of [m.Station.includes(' · ')?m.Station.split(' · ')[1]:'Axe',n(m.Largeur_1m,3)+' m',n(m.Largeur_1m90,3)+' m',n(m.Hauteur_sur_sol,3)+' m']){
+   let td=document.createElement('td');td.textContent=val;tr.append(td)
+  }
+  $('metres').append(tr)
+ }
+ ;[...$('lettres').children].forEach((e,j)=>e.setAttribute('aria-pressed',k===lettres[j]))
+ ;[...$('etapes').children].forEach((e,j)=>e.setAttribute('aria-pressed',j===pose))
+ $('vue').src=v.url;$('vue').alt=v.titre
+ $('leg').textContent=v.titre
+ $('time').textContent='Image '+v.frame+' · '+n((v.frame-1)/24,1)+' s'
+ plan(s,'Plan',.039)
+ trace(s,arrivee,gold,.102)
+ for(let c of lettres){
+  let u=axes[c],h=y=>u.x-(y-u.y)*Math.tan(u.angle)
+  let g=el('g',{class:'jump'},s),col=c===k?green:'#66767a'
+  line(g,h(-4.45),-4.45,h(4.97),4.97,col,c===k? .118:.045,'.34 .15')
+  dot(g,h(4.97),5.26,.57,col)
+  text(g,h(4.97),5.04,c,'white',.67)
+  g.onclick=()=>choisir(c)
+ }
+ if(v.x<10.13)dot(s,v.x,v.y,.22,gold,'white',.077)
+ else trace(s,[[9.7,v.y+.24],[10.18,v.y],[9.7,v.y-.24]],gold,.084)
+ cadrer()
+ history.replaceState(null,'','#'+k+'-'+v.frame)
+}
+function comparer(){
+ const s=$('carte'),c=calages[$('fonds').value]
+ plan(s,'Plan',.018)
+ trace(s,origin,gold,.055)
+ const [x,y]=c.corrige
+ line(s,x,y,.16,.11,ink,.03,'.07 .05')
+ for(let [X,Y,h,b,t,p] of [[x,y,-3.66,2.95,$('fonds').value,rust],[.16,.11,1.78,-1.13,'Modèle',green]]){
+  dot(s,X,Y,.229,'white',p,.055);dot(s,X,Y,.044,p)
+  line(s,X,Y,h,b,p,.027)
+  el('rect',{x:h-.68,y:-b-.35,width:1.36,height:.53,fill:'white'},s)
+  text(s,h,b,t,p,.3)
+ }
+ $('calcul').textContent='Distance sur ce plan de '+n(c.portee)+' m. Le fût serait décalé de '+n(c.delta_local,3)+' m dans la maquette. '+(c.choc?'La caméra initiale le traverserait sur '+c.choc+' images.':'L’axe de la caméra passerait à 46 cm de son centre, avec une marge inférieure aux 30 cm recherchés autour du fût.')
+}
+for(let k of lettres){
+ let b=document.createElement('button');b.textContent=k;b.setAttribute('aria-label',k+' · '+axes[k].titre);b.onclick=()=>choisir(k);$('lettres').append(b)
+}
+serie.forEach((v,j)=>{
+ let b=document.createElement('button'),img=new Image()
+ img.src=v.url;img.alt=v.titre;b.append(img);b.onclick=()=>choisir(v.k,j);$('etapes').append(b)
+})
+$('dev').onclick=()=>{dev=!dev;cadrer()}
+$('fonds').onchange=comparer
+$('plein').onclick=()=>{$('grand').src=$('vue').src;$('grand').alt=$('vue').alt;$('etiquette').textContent=$('leg').textContent;$('zoom').showModal()}
+$('fermer').onclick=()=>$('zoom').close()
+const [id,fr]=location.hash.slice(1).split('-')
+const at=serie.findIndex(v=>v.frame===Number(fr)&&v.k===id)
+choisir(axes[id]&&lettres.includes(id)?id:'D',at<0?undefined:at)
+comparer()
+</script>
+</body>
+</html>

@@ -18,6 +18,7 @@ Hotes/** -text
 Refectoire/** -text
 Cloitre/** -text
 Trente-Cierges/** -text
+Raccord-TC/** -text
 Atlas/** -text
 Blocs-visites/*.bin binary
 *.zip binary
