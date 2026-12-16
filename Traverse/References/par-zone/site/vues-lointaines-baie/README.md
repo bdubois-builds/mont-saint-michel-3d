@@ -72,3 +72,17 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 
 Les plans des Archives départementales de la Manche et l'estampe de Belot sont des reproductions publiées par histoirepontorson.eu (fichier original sans suffixe). Les fichiers POP restent dans `documents/pop-memoire/images/`.
 <!-- AJOUT-20261215-NUIT-END -->
+
+<!-- AJOUT-20261215-NUIT2-BEGIN -->
+## Ajout du 15 décembre 2026 (nuit, suite) : plans anciens de histoirepontorson.eu
+
+3 document(s) ajouté(s) à cette partie, indexé(s) dans manifest_partie.csv :
+
+| Rôle | Source | Titre | Fichier | Taille |
+|---|---|---|---|---|
+| primaire | pontorson-ad50 | Plan des enclos des communes de Beauvoir, le Mont Saint-Michel, Huisnes et Ardevon, indiquant l'état de ces enclos à divers époques (1770-1803-1810) [1 Fi 5-555] | plans/ad50_1fi5-555_plan-des-enclos-beauvoir-mont-huisnes-ardevon-1770-1810.jpg | 3890×2874 |
+| primaire | pontorson-ad50 | Plan des digues construites à diverses époques par les afféagistes et habitants des communes de Huisnes, Ardevon, le Mont Saint-Michel et Beauvoir, existant au 20 octobre 1803 [1 Fi 5-556] | plans/ad50_1fi5-556_plan-des-digues-huisnes-ardevon-mont-beauvoir-1803.jpg | 3904×2913 |
+| primaire | pontorson-ad50 | Baie du Mont Saint-Michel, plan des enclos du Mont et de Beauvoir avec l'indication des digues de retraite successives depuis 1829 [1 Fi 5-583] | plans/ad50_1fi5-583_plan-des-enclos-du-mont-et-de-beauvoir-digues-depuis-1829.jpg | 3925×1834 |
+
+Fichiers originaux sans suffixe, téléchargés depuis histoirepontorson.eu. Les plans de Desquesmes (1833), de Sagot (1850) et de Jaussaud dit Labé (1757) publiés sur ce site n'ont pas été ajoutés : le dépôt a déjà leurs originaux pleine définition (gallicahd_*), plus grands.
+<!-- AJOUT-20261215-NUIT2-END -->
