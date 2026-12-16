@@ -1,5 +1,11 @@
 # Les intérieurs du Mont-Saint-Michel
 
+## Le transept et ses cryptes
+
+[**Comparer les plans**](https://bdubois-builds.github.io/mont-saint-michel-3d/transept.html) · [Carnet A3](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Transept/Transept.pdf) · [Écorché Blender](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Transept/Transept.blend) · [Fiche de terrain](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Transept/Fiche-terrain.pdf) · [Méthode et mesures](Transept/LIRE-MOI.md) · [Dossier complet](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Transept-Atelier.zip)
+
+Les deux absides sont plus rapprochées dans la maquette que sur les trois plans étudiés. La coupe de Corroyer inverse aussi l’ordre des sols. L’écorché permet de tester les hauteurs et de voir le chevauchement possible à Saint-Martin. Le master Nord et les parcours de visite restent inchangés.
+
 ## Les niveaux du flanc nord
 
 [**Suivre les escaliers**](https://bdubois-builds.github.io/mont-saint-michel-3d/niveaux-nord.html) · [Carnet A3](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Niveaux-Nord/Niveaux-Nord.pdf) · [Écorché Blender autonome](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Niveaux-Nord/Escaliers.blend) · [Fiche de terrain](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Niveaux-Nord/Fiche-terrain.pdf) · [Master et bibliothèques](Niveaux-Nord/LIRE-MOI.md) · [Dossier complet](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Niveaux-Nord-Atelier.zip)
