@@ -43,7 +43,8 @@ def rond(x,y,r,fill=ink,border=None,ep=.25):
 def fenetre(x,y,a,b):
     P.saveState();p=P.beginPath();p.rect(x*mm,(297-y-b)*mm,a*mm,b*mm);P.clipPath(p,stroke=0)
 def image(path,x,y,a,h,reg=None):
-    f=str(D/path);W,H=ImageReader(f).getSize()
+    # Donner les pixels à ReportLab pour que le nom du dossier ne change pas le PDF.
+    f=ImageReader(str(D/path));W,H=f.getSize()
     u,v,s,t=reg or (0,0,W,H);k=max(a/s,h/t);X=x+a/2-(u+s/2)*k;Y=y+h/2-(v+t/2)*k
     fenetre(x,y,a,h);P.drawImage(f,X*mm,(297-Y-H*k)*mm,k*W*mm,k*H*mm);P.restoreState()
     return lambda i,j:(X+i*k,Y+j*k)
