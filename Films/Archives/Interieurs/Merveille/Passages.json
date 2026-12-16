@@ -1,0 +1,735 @@
+{
+  "unite": "m",
+  "espace": "Coordonnées locales de chaque repère Blender, seuils ordonnés dans le sens du trajet. Cubage interprété.",
+  "passages": [
+    {
+      "id": "PM-AQ",
+      "depart": "Promenoir",
+      "arrivee": "Aquilon",
+      "etat": "Ouvert",
+      "description": "Scène 18. Palier haut à 70,35 m, sol bas à 63,99 m. Volées de 14, 9 et 13 hauteurs.",
+      "suite": "Escalier attesté. Vérifier les cotes sur un relevé.",
+      "source": "Gout p. 627, Corroyer fig. 31 et POP AP07R06521",
+      "controle": {
+        "scene": 18,
+        "repere": "AQ • Repère du dallage",
+        "seuils": [
+          [
+            21.82,
+            -2.16,
+            6.36
+          ],
+          [
+            17.965,
+            -2.16,
+            3.842
+          ],
+          [
+            13.848,
+            -1.964,
+            2.27027
+          ],
+          [
+            10.364,
+            -1.7,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "AQ-G7",
+      "depart": "Aquilon",
+      "arrivee": "Galerie 7",
+      "etat": "Restitution",
+      "description": "Dernière partie de la scène 18. Neuf hauteurs et passage sous le plein cintre.",
+      "suite": "Tracer les deux prolongements seulement après rapprochement avec les états plus récents.",
+      "source": "Gout pl. XV, XVIII et vue P17",
+      "controle": {
+        "scene": 18,
+        "repere": "AQ • Repère du dallage",
+        "seuils": [
+          [
+            2.363,
+            -1.678,
+            0
+          ],
+          [
+            0,
+            -1.678,
+            -1.53
+          ],
+          [
+            -1.95,
+            -1.678,
+            -1.53
+          ]
+        ]
+      }
+    },
+    {
+      "id": "CL-AU",
+      "depart": "Cellier",
+      "arrivee": "Aumônerie",
+      "etat": "Ouvert",
+      "description": "Scènes 19 et 23. Les deux tableaux sont dégagés dans les copies de visite. Les studios d’origine sont conservés.",
+      "suite": "Contrôler le profil du seuil et les huisseries sur place.",
+      "source": "Cellier, scène 16, et contrôle des deux tableaux",
+      "controle": {
+        "scene": 19,
+        "repere": "CL • Repère du Cellier",
+        "seuils": [
+          [
+            -3.4,
+            -6.709526,
+            0
+          ],
+          [
+            -1.424,
+            -6.709526,
+            0.042
+          ],
+          [
+            2.32,
+            -6.709526,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "SE-RO",
+      "depart": "Saint-Étienne",
+      "arrivee": "Roue",
+      "etat": "Ouvert",
+      "description": "Scène 20. Sept hauteurs sur 1,167 m, portillon rabattu et couverture du passage restaurée.",
+      "suite": "Vérifier la manœuvre du battant si une animation de porte est requise.",
+      "source": "Saint-Étienne, scènes 11 et 14",
+      "controle": {
+        "scene": 20,
+        "repere": "SE • Repère de la chapelle",
+        "seuils": [
+          [
+            11.237,
+            -1.685,
+            0
+          ],
+          [
+            13.252,
+            -1.685,
+            1.167
+          ],
+          [
+            14.518,
+            -1.685,
+            1.167
+          ]
+        ]
+      }
+    },
+    {
+      "id": "AQ-ND",
+      "depart": "Aquilon",
+      "arrivee": "Notre-Dame-sous-Terre",
+      "etat": "Lumière seule",
+      "description": "Le petit jour w figure au sud. Le niveau et l’état des reprises sont incertains.",
+      "suite": "Ne pas percer de porte directe. Examiner le retour par la galerie ouest.",
+      "source": "Gout pl. XV et texte des p. 425 à 428",
+      "controle": null
+    },
+    {
+      "id": "AQ-13",
+      "depart": "Aquilon",
+      "arrivee": "Annexe 13",
+      "etat": "Obturé",
+      "description": "Anciennes arcades au nord, reprises et baie.",
+      "suite": "Dissocier une éventuelle variante XIᵉ du parcours de visite.",
+      "source": "Gout XV, XVIII et AP07R06516",
+      "controle": null
+    },
+    {
+      "id": "SE-PM",
+      "depart": "Saint-Étienne",
+      "arrivee": "Promenoir",
+      "etat": "Ouvert en 3D",
+      "description": "Scène 22. Deux marches du seuil, douze en descente puis vingt-quatre en montée. Répartition restituée.",
+      "suite": "Vérifier les hauteurs et les deux retours latéraux sur un relevé.",
+      "source": "Gout fig. 60 et 284, plan après restauration, POP AP56P00514 et P035.",
+      "controle": {
+        "scene": 22,
+        "repere": "Promenoir • repère de la Merveille",
+        "seuils": [
+          [
+            4.355,
+            -26.052,
+            -1.607
+          ],
+          [
+            4.355,
+            -25.38,
+            -1.305
+          ],
+          [
+            4.355,
+            -24.199,
+            -1.305
+          ],
+          [
+            2.72,
+            -24.199,
+            -1.305
+          ],
+          [
+            -0.88,
+            -24.199,
+            -3.297
+          ],
+          [
+            -3.29,
+            -24.199,
+            -3.297
+          ],
+          [
+            -3.29,
+            -19.81,
+            -3.297
+          ],
+          [
+            -3.29,
+            -18.712,
+            -2.884875
+          ],
+          [
+            -3.29,
+            -16.311,
+            -2.884875
+          ],
+          [
+            -3.29,
+            -14.836,
+            -2.335375
+          ],
+          [
+            -3.29,
+            -14.45,
+            -2.335375
+          ],
+          [
+            -3.29,
+            -10.244,
+            -0.82425
+          ],
+          [
+            -3.29,
+            -9.602,
+            -0.82425
+          ],
+          [
+            -3.29,
+            -7.335,
+            0.0
+          ],
+          [
+            -3.29,
+            -2.265,
+            0
+          ],
+          [
+            -1.17,
+            -2.265,
+            0
+          ],
+          [
+            0,
+            -2.265,
+            0
+          ]
+        ],
+        "altitude_origine": 70.35
+      }
+    },
+    {
+      "id": "PM-CH",
+      "depart": "Promenoir",
+      "arrivee": "Chevaliers",
+      "etat": "Ouvert en 3D",
+      "description": "Scène 23. Vestibule oriental, montée en deux volées de 4 et 6 hauteurs, retour par la galerie sud et 10 hauteurs en descente.",
+      "suite": "Mesurer le palier et la largeur du tableau. La distribution des marches est interprétée.",
+      "source": "Gout G392, Corroyer C16, POP AP56P00514 et vues CH003 à CH031.",
+      "controle": {
+        "scene": 23,
+        "repere": "Chevaliers • repère de la Merveille",
+        "altitude_origine": 70.35,
+        "seuils": [
+          [
+            -26.97663,
+            -27.04166,
+            0
+          ],
+          [
+            -22.108,
+            -26.4,
+            0
+          ],
+          [
+            -22.108,
+            -24.875,
+            0
+          ],
+          [
+            -22.108,
+            -23.691,
+            0.744
+          ],
+          [
+            -22.108,
+            -23.228,
+            0.744
+          ],
+          [
+            -22.108,
+            -21.452,
+            1.86
+          ],
+          [
+            -22.108,
+            -20.9,
+            1.86
+          ],
+          [
+            -22.15,
+            -18.556,
+            1.86
+          ],
+          [
+            -19.54,
+            -18.556,
+            0
+          ],
+          [
+            -18.734,
+            -17.144,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "CH-CL",
+      "depart": "Chevaliers",
+      "arrivee": "Cellier",
+      "etat": "Ouvert en 3D",
+      "description": "Scène 23. Passage ouest en biais, vis de 45 hauteurs restituées, puis 5 marches vers le Cellier. Dénivelé total de 8,56 m dans le modèle.",
+      "suite": "Confirmer sens et nombre des marches, profil du noyau et position des jours. Vérifier les parements extérieurs.",
+      "source": "Corroyer C155, C15 et C16. Gout G303, G388 et G392.",
+      "controle": {
+        "scene": 23,
+        "repere": "Chevaliers • repère de la Merveille",
+        "altitude_origine": 70.35,
+        "seuils": [
+          [
+            -27.17,
+            -4.01,
+            0
+          ],
+          [
+            -28.51,
+            -4.01,
+            0
+          ],
+          [
+            -30.37742,
+            -2.5034,
+            0
+          ],
+          [
+            -30.89139,
+            -2.8274,
+            -0.17367
+          ],
+          [
+            -31.21917,
+            -2.82116,
+            -0.34733
+          ],
+          [
+            -31.51824,
+            -2.68687,
+            -0.521
+          ],
+          [
+            -31.74068,
+            -2.44604,
+            -0.69467
+          ],
+          [
+            -31.85085,
+            -2.13727,
+            -0.86833
+          ],
+          [
+            -31.83109,
+            -1.81003,
+            -1.042
+          ],
+          [
+            -31.68458,
+            -1.51675,
+            -1.21567
+          ],
+          [
+            -31.43478,
+            -1.30443,
+            -1.38933
+          ],
+          [
+            -31.12173,
+            -1.20709,
+            -1.563
+          ],
+          [
+            -30.79558,
+            -1.24032,
+            -1.73667
+          ],
+          [
+            -30.5086,
+            -1.39881,
+            -1.91033
+          ],
+          [
+            -30.30676,
+            -1.65715,
+            -2.084
+          ],
+          [
+            -30.22241,
+            -1.97395,
+            -2.25767
+          ],
+          [
+            -30.26907,
+            -2.29845,
+            -2.43133
+          ],
+          [
+            -30.43925,
+            -2.57865,
+            -2.605
+          ],
+          [
+            -30.7057,
+            -2.76966,
+            -2.77867
+          ],
+          [
+            -31.02571,
+            -2.84088,
+            -2.95233
+          ],
+          [
+            -31.34801,
+            -2.78088,
+            -3.126
+          ],
+          [
+            -31.62096,
+            -2.59928,
+            -3.29967
+          ],
+          [
+            -31.80082,
+            -2.32518,
+            -3.47333
+          ],
+          [
+            -31.85877,
+            -2.00251,
+            -3.647
+          ],
+          [
+            -31.78553,
+            -1.68296,
+            -3.82067
+          ],
+          [
+            -31.59283,
+            -1.41773,
+            -3.99433
+          ],
+          [
+            -31.31155,
+            -1.24933,
+            -4.168
+          ],
+          [
+            -30.98676,
+            -1.20473,
+            -4.34167
+          ],
+          [
+            -30.6705,
+            -1.29109,
+            -4.51533
+          ],
+          [
+            -30.41345,
+            -1.49456,
+            -4.689
+          ],
+          [
+            -30.25679,
+            -1.78255,
+            -4.86267
+          ],
+          [
+            -30.22562,
+            -2.1089,
+            -5.03633
+          ],
+          [
+            -30.32495,
+            -2.42133,
+            -5.21
+          ],
+          [
+            -30.53885,
+            -2.66977,
+            -5.38367
+          ],
+          [
+            -30.83305,
+            -2.81442,
+            -5.55733
+          ],
+          [
+            -31.16041,
+            -2.8321,
+            -5.731
+          ],
+          [
+            -31.46848,
+            -2.71997,
+            -5.90467
+          ],
+          [
+            -31.70789,
+            -2.49601,
+            -6.07833
+          ],
+          [
+            -31.84028,
+            -2.19609,
+            -6.252
+          ],
+          [
+            -31.84444,
+            -1.86828,
+            -6.42567
+          ],
+          [
+            -31.71971,
+            -1.5651,
+            -6.59933
+          ],
+          [
+            -31.48606,
+            -1.33513,
+            -6.773
+          ],
+          [
+            -31.18094,
+            -1.21522,
+            -6.94667
+          ],
+          [
+            -30.85323,
+            -1.22458,
+            -7.12033
+          ],
+          [
+            -30.55546,
+            -1.36171,
+            -7.294
+          ],
+          [
+            -30.33532,
+            -1.60465,
+            -7.46767
+          ],
+          [
+            -30.22809,
+            -1.91445,
+            -7.64133
+          ],
+          [
+            -30.37742,
+            -2.5034,
+            -7.815
+          ],
+          [
+            -28.49,
+            -3.654,
+            -7.815
+          ],
+          [
+            -27.17,
+            -3.654,
+            -8.56
+          ]
+        ]
+      }
+    },
+    {
+      "id": "CH-AU",
+      "depart": "Chevaliers",
+      "arrivee": "Aumônerie",
+      "etat": "Via le Cellier",
+      "description": "La scène 23 rejoint l’Aumônerie par le Cellier. La succession des étapes de la visite ne prouve pas la présence d’une porte directe.",
+      "suite": "Documenter séparément le tracé du circuit public actuel.",
+      "source": "CH-CL et CL-AU, itinéraire de restitution.",
+      "controle": null
+    },
+    {
+      "id": "GP-SM",
+      "depart": "Gros Piliers",
+      "arrivee": "Saint-Martin",
+      "etat": "Partiel",
+      "description": "Le trajet guidé s’arrête aux Gros Piliers.",
+      "suite": "Mesurer les paliers et les portes du transept sud.",
+      "source": "Étapes 8 et 9",
+      "controle": null
+    },
+    {
+      "id": "SM-RO",
+      "depart": "Saint-Martin",
+      "arrivee": "Roue",
+      "etat": "Partiel",
+      "description": "Le modèle de Saint-Martin s’arrête aux départs de passages.",
+      "suite": "Documenter les retours intermédiaires, sans réunir les deux volumes en ligne droite.",
+      "source": "Étapes 9 et 10",
+      "controle": null
+    },
+    {
+      "id": "V01-02",
+      "depart": "Salle des Gardes",
+      "arrivee": "Grand Degré",
+      "etat": "Existant à revoir",
+      "description": "Étapes du trajet guidé initial, non modifiées ici.",
+      "suite": "Contrôler l’enveloppe piétonne avant de relier ce tronçon aux autres visites.",
+      "source": "Trajet guidé initial",
+      "controle": null
+    },
+    {
+      "id": "V02-03",
+      "depart": "Grand Degré",
+      "arrivee": "Terrasse de l’Ouest",
+      "etat": "Existant à revoir",
+      "description": "Étapes du trajet guidé initial, non modifiées ici.",
+      "suite": "Contrôler l’enveloppe piétonne avant de relier ce tronçon aux autres visites.",
+      "source": "Trajet guidé initial",
+      "controle": null
+    },
+    {
+      "id": "V03-04",
+      "depart": "Terrasse de l’Ouest",
+      "arrivee": "Église abbatiale",
+      "etat": "Existant à revoir",
+      "description": "Étapes du trajet guidé initial, non modifiées ici.",
+      "suite": "Contrôler l’enveloppe piétonne avant de relier ce tronçon aux autres visites.",
+      "source": "Trajet guidé initial",
+      "controle": null
+    },
+    {
+      "id": "V04-05",
+      "depart": "Église abbatiale",
+      "arrivee": "Cloître",
+      "etat": "Existant à revoir",
+      "description": "Étapes du trajet guidé initial, non modifiées ici.",
+      "suite": "Contrôler l’enveloppe piétonne avant de relier ce tronçon aux autres visites.",
+      "source": "Trajet guidé initial",
+      "controle": null
+    },
+    {
+      "id": "V05-06",
+      "depart": "Cloître",
+      "arrivee": "Réfectoire",
+      "etat": "Existant à revoir",
+      "description": "Étapes du trajet guidé initial, non modifiées ici.",
+      "suite": "Contrôler l’enveloppe piétonne avant de relier ce tronçon aux autres visites.",
+      "source": "Trajet guidé initial",
+      "controle": null
+    },
+    {
+      "id": "V06-07",
+      "depart": "Réfectoire",
+      "arrivee": "Salle des Hôtes",
+      "etat": "Existant à revoir",
+      "description": "Étapes du trajet guidé initial, non modifiées ici.",
+      "suite": "Contrôler l’enveloppe piétonne avant de relier ce tronçon aux autres visites.",
+      "source": "Trajet guidé initial",
+      "controle": null
+    },
+    {
+      "id": "V07-08",
+      "depart": "Salle des Hôtes",
+      "arrivee": "Crypte des Gros Piliers",
+      "etat": "Existant à revoir",
+      "description": "Étapes du trajet guidé initial, non modifiées ici.",
+      "suite": "Contrôler l’enveloppe piétonne avant de relier ce tronçon aux autres visites.",
+      "source": "Trajet guidé initial",
+      "controle": null
+    },
+    {
+      "id": "G7P-ND",
+      "depart": "Galerie haute 7′",
+      "arrivee": "Notre-Dame-sous-Terre",
+      "etat": "Fermé",
+      "description": "Seuil en retrait au repos. Aucun passage praticable dans cette restitution.",
+      "suite": "Recaler les deux sols et identifier l’état de la porte. Le jour w est à un autre étage.",
+      "source": "Gout XVI et plan après restauration G392.",
+      "controle": null
+    }
+  ],
+  "visite": {
+    "scene": 23,
+    "repere": "Chevaliers • repère de la Merveille",
+    "nom": "De la Roue à l’Aumônerie",
+    "images": 5088,
+    "ips": 24,
+    "duree_s": 212,
+    "trajectoire": "Trajectoire.csv",
+    "ordre": [
+      {
+        "id": "SE-RO",
+        "sens": "inverse"
+      },
+      {
+        "id": "SE-PM",
+        "sens": "direct"
+      },
+      {
+        "id": "PM-CH",
+        "sens": "direct"
+      },
+      {
+        "id": "CH-CL",
+        "sens": "direct"
+      },
+      {
+        "id": "CL-AU",
+        "sens": "direct"
+      }
+    ],
+    "branche": {
+      "scene": 22,
+      "ordre": [
+        "SE-RO",
+        "SE-PM",
+        "PM-AQ",
+        "AQ-G7"
+      ],
+      "bifurcation": "Promenoir"
+    }
+  }
+}
