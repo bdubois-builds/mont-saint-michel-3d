@@ -1,0 +1,7 @@
+Caméra, distances en mètres [74.10294737817546, 340.1468814592952]
+8496 positions sur cinq plans. 6912 poses de la scène 24 et 5088 de la scène 23 conservées.
+Registre cohérent, 20 liaisons, 8 références, 2 extraits de plans et 2 photographies
+Lecteur, légendes et 70 vues vérifiés. Répartition 21 + 19 + 30.
+Comparaison des portes. Résidu médian 17.44 px, maximum 36.21 px.
+Carnet de 9 pages et 5 liens documentaires vérifiés
+Commandes JS validées avec DOM simulé. 5 étapes, 70 repères, zoom, curseur, comparaison et diaporama.
