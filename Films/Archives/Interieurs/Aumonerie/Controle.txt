@@ -1,0 +1,44 @@
+Read blend: "/workspace/Aumonerie/Aumonerie.blend"
+Blender 4.5.17 LTS • 123 objets • 21 matériaux
+Bibliothèques externes 0
+Lampes exclues des réflexions et transmissions 56
+Panneaux de verre sans émission 4
+Origine du repère en mètres (1.3159, 31.8168, 61.79)
+Polygones avant modificateurs 109563 • maillages contrôlés 54
+Dégagement minimal des douze vues fixes 0.504 m
+Travée 2.49 sud • hauteur 6.997 m
+Travée 2.49 nord • hauteur 6.998 m
+Travée 7.5 sud • hauteur 6.996 m
+Travée 7.5 nord • hauteur 6.997 m
+Travée 12.5 sud • hauteur 6.994 m
+Travée 12.5 nord • hauteur 6.998 m
+Travée 17.45 sud • hauteur 6.994 m
+Travée 17.45 nord • hauteur 6.994 m
+Travée 22.43 sud • hauteur 6.995 m
+Travée 22.43 nord • hauteur 6.996 m
+Travée 27.33 sud • hauteur 6.998 m
+Travée 27.33 nord • hauteur 6.998 m
+Travée 32.06 sud • hauteur 6.995 m
+Travée 32.06 nord • hauteur 6.998 m
+Jour N 2.49 à 2.271 m • AU • Vitrages traversants • huit fenêtres • derrière libre
+Jour N 2.49 à 4.383 m • AU • Vitrages traversants • huit fenêtres • derrière libre
+Jour N 7.58 à 2.271 m • AU • Vitrages traversants • huit fenêtres • derrière libre
+Jour N 7.58 à 4.383 m • AU • Vitrages traversants • huit fenêtres • derrière libre
+Jour N 17.61 à 2.271 m • AU • Vitrages traversants • huit fenêtres • derrière libre
+Jour N 17.61 à 4.383 m • AU • Vitrages traversants • huit fenêtres • derrière libre
+Jour N 22.64 à 2.271 m • AU • Vitrages traversants • huit fenêtres • derrière libre
+Jour N 22.64 à 4.383 m • AU • Vitrages traversants • huit fenêtres • derrière libre
+Jour N 27.59 à 2.271 m • AU • Vitrages traversants • huit fenêtres • derrière libre
+Jour N 27.59 à 4.383 m • AU • Vitrages traversants • huit fenêtres • derrière libre
+Jour N 32.08 à 2.271 m • AU • Vitrages traversants • huit fenêtres • derrière libre
+Jour N 32.08 à 4.383 m • AU • Vitrages traversants • huit fenêtres • derrière libre
+Jour E -2.54 à 2.271 m • AU • Vitrages traversants • huit fenêtres • derrière libre
+Jour E -2.54 à 4.383 m • AU • Vitrages traversants • huit fenêtres • derrière libre
+Jour E 2.72 à 2.271 m • AU • Vitrages traversants • huit fenêtres • derrière libre
+Jour E 2.72 à 4.383 m • AU • Vitrages traversants • huit fenêtres • derrière libre
+Contrôlé • 14 clefs, 6 colonnes, 16 panneaux, 9 marches
+Sondes de cadrage en contact avec le décor 19200 sur 19200 • ouvertures directes sur le monde 0
+La file des piles • images 1 à 144 • marge minimale 1.442 m
+Le jour et le plomb • images 145 à 240 • marge minimale 1.808 m
+Vers le cellier • images 241 à 360 • marge minimale 1.371 m
+Contrôle terminé.
