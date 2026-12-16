@@ -1,0 +1,16 @@
+﻿Coupe,Intervalle,De,Vers,Ligne_depart,Ligne_arrivee,Pixels_par_metre,Dessin_m,Modele_m,Dessin_moins_modele_m,Sensibilite_m
+C31,Aquilon — promenoir,AQ,PM,1719,1441,43.1,6.4501,6.36,0.0901,0.0928
+C59,Chevaliers — palier intérieur,CH,MV,1249,1186,34.9,1.8052,1.86,-0.0548,0.1146
+C58,Hôtes — palier du bas-chœur,HT,BC,1309,1227,34.5,2.3768,2.44,-0.0632,0.1159
+T478,Chevaliers — palier intermédiaire *,CH,MV,1330,1308,10.766667,2.0433,1.86,0.1833,0.3715
+T478,Chevaliers — sol nord *,CH,TC,1330,1303,10.766667,2.5077,0.0,2.5077,0.3715
+T478,Chevaliers — sol sud *,CH,SM,1330,1311,10.766667,1.7647,0.7,1.0647,0.3715
+T478,Sol sud — sol nord *,SM,TC,1311,1303,10.766667,0.743,-0.7,1.443,0.3715
+C58,Aumônerie — Hôtes,AU,HT,1572,1309,34.5,7.6232,7.57,0.0532,0.1159
+C58,Hôtes — réfectoire,HT,RF,1309,985,34.5,9.3913,9.0,0.3913,0.1159
+G134E,Aumônerie — Hôtes,AU,HT,2734,2231,68.2,7.3754,7.57,-0.1946,0.0587
+G134E,Hôtes — réfectoire,HT,RF,2231,1611,68.2,9.0909,9.0,0.0909,0.0587
+C59,Cellier — Chevaliers,CL,CH,1553,1249,34.9,8.7106,8.56,0.1506,0.1146
+C59,Chevaliers — cloître,CH,CO,1249,975,34.9,7.851,8.01,-0.159,0.1146
+G134O,Cellier — Chevaliers,CL,CH,2799,2208,68.2,8.6657,8.56,0.1057,0.0587
+G134O,Chevaliers — cloître,CH,CO,2208,1641,68.2,8.3138,8.01,0.3038,0.0587

@@ -1,0 +1,102 @@
+{
+ "27": {
+  "n": 12000,
+  "d": 462.629,
+  "minimum": 2.04268,
+  "point": 8284,
+  "decalage": 0.25,
+  "dessous": "Ouest • huisseries et deux battants ouverts",
+  "xy": [
+   -37.7021,
+   -23.64536
+  ],
+  "hauteurs": [
+   210,
+   210,
+   210,
+   213,
+   213
+  ],
+  "libre_Z": 1.1919,
+  "pas_max": 0.066,
+  "libres_axe": [
+   2.0699,
+   10.515
+  ]
+ },
+ "22": {
+  "n": 2688,
+  "d": 103.517,
+  "minimum": 2.04268,
+  "point": 1372,
+  "decalage": 0.25,
+  "dessous": "Ouest • huisseries et deux battants ouverts",
+  "xy": [
+   -37.70201,
+   -23.64535
+  ],
+  "hauteurs": [
+   90,
+   90,
+   90,
+   91,
+   90
+  ],
+  "libre_Z": 1.1919,
+  "pas_max": 0.05819,
+  "libres_axe": [
+   2.0699,
+   7.3022
+  ]
+ },
+ "04": {
+  "n": 545,
+  "d": 13.6,
+  "minimum": 2.61242,
+  "point": 87,
+  "decalage": -0.35,
+  "dessous": "Bas-côté • fenêtres et voûtes d’arêtes.007",
+  "xy": [
+   1.09209,
+   -20.21351
+  ],
+  "hauteurs": [
+   10,
+   10,
+   10,
+   10,
+   10
+  ],
+  "libre_Z": 0.7776,
+  "pas_max": 0.025,
+  "libres_axe": [
+   2.6954,
+   7.182
+  ]
+ },
+ "28": {
+  "n": 768,
+  "d": 19.223,
+  "minimum": 2.21628,
+  "point": 456,
+  "decalage": -0.25,
+  "dessous": "TC • Dallage de pierre, seuils et niche ouest",
+  "xy": [
+   4.5803,
+   -15.05001
+  ],
+  "hauteurs": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "libre_Z": 1.4568,
+  "pas_max": 0.03411,
+  "libres_axe": [
+   2.3523,
+   6.4025
+  ]
+ }
+}

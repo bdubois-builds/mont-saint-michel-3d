@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Les niveaux de l’abbaye · Mont-Saint-Michel</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f4ed;color:#17383b;font:15px/1.48 system-ui,sans-serif}main,header{width:min(94vw,1300px);margin:auto}header{display:flex;align-items:center;justify-content:space-between;padding:19px 0;border-bottom:1px solid #bfcbc3;gap:10px;flex-wrap:wrap}b,.cap{font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#285c57}header a{margin-right:16px}a{color:#06645f;text-underline-offset:4px}h1,h2{font:normal clamp(29px,4vw,54px)/1.1 Georgia,serif;margin:24px 0 12px;letter-spacing:-.035em}h2{font-size:25px;margin:4px 0 12px}p{max-width:84ch;margin:.4em 0 1em}nav,.bar,.line{display:flex;align-items:center;gap:8px;flex-wrap:wrap}nav{margin:20px 0 14px}button,select{font:inherit;font-size:14px;font-weight:550;color:#143e42;border:1px solid #afc0b9;background:none;padding:9px 12px;border-radius:4px;cursor:pointer;max-width:100%;min-height:42px}button:hover,select:hover{background:#e0eae2}button[aria-pressed=true],#play{background:#164e4a;color:white;border-color:#164e4a}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #c66c2e;outline-offset:2px}.layout{display:grid;grid-template-columns:1.75fr 1fr;gap:16px}section{min-width:0;padding:20px;background:#fff;border:1px solid #d7ddd7}.bar{justify-content:space-between}canvas{width:100%;height:315px;display:block}#profil{touch-action:none;cursor:crosshair}#plan{height:305px}#section{height:360px}.line{margin:12px 0}.line input{flex:1;min-width:80px;accent-color:#0a665e;cursor:pointer}.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:10px 0 0}output{font:normal clamp(20px,2.1vw,32px) Georgia,serif;display:block;font-variant-numeric:tabular-nums;white-space:nowrap;margin:5px 0}.key,small{font-size:13px;color:#516667}.key span{white-space:nowrap;margin-right:14px}.key span:before{content:"";width:19px;height:3px;background:currentColor;display:inline-block;vertical-align:middle;margin-right:7px}aside{border-left:3px solid #aa532e;padding:0 16px;margin:20px 0;max-width:96ch}footer{padding:20px 0 40px;color:#516667}select{background:white}#info{font:normal 23px Georgia,serif;min-height:30px}#n{color:#9b452a}#cut{margin-top:18px}#topnav{font-size:13px}#scene button{flex:1}#near{margin-left:auto}#minimum{font-size:13px;margin-top:10px}#step{max-width:100%}
+@media(max-width:860px){.layout{grid-template-columns:1fr}#plan{height:270px}#profil{height:260px}#section{height:230px}section{padding:14px}.metrics{grid-template-columns:1fr 1fr}#scene button{min-width:42%;padding:8px}nav{gap:6px}main,header{width:94vw}.cap,b{font-size:10px}header a{margin-right:10px}#near{margin:0}.bar{gap:10px}.line button{font-size:13px;padding:8px}#section{height:220px}h2{font-size:22px}}
+</style>
+<header><b>Mont-Saint-Michel &nbsp; / &nbsp; Atelier de restitution</b><div id="topnav"><a href="Niveaux-Nord.pdf">Carnet A3</a><a href="Fiche-terrain.pdf">Terrain</a><a href="Escaliers.blend">Écorché 3D</a><a href="LIRE-MOI.md">Dossier</a></div></header>
+<main>
+<h1>Les niveaux de l’abbaye</h1>
+<p>Suivez le sol sous chaque caméra et repérez les changements d’étage. Sélectionnez une volée pour agrandir le profil ou déplacez le curseur pour retrouver une image dans Blender.</p>
+<nav id="scene" aria-label="Parcours"></nav>
+<div class="layout">
+<section>
+<div class="bar"><div><b id="n"></b><div id="info"></div></div><select id="step" aria-label="Volée ou séquence"></select></div>
+<canvas id="profil" role="img" aria-label="Niveaux de la caméra, de la sous-face et du sol en fonction du chemin parcouru"></canvas>
+<div class="key"><span style="color:#08675f">Sol</span><span id="kc" style="color:#b5661d">Caméra</span><span style="color:#73888a">Sous-face</span> Distance en plan (m)</div>
+<div class="line"><button id="play">Lire</button><button id="prev" aria-label="Point précédent">−1</button><input id="pos" type="range" min="1" value="1" aria-label="Point sur le profil"><button id="next" aria-label="Point suivant">+1</button></div>
+<div class="metrics"><div><b>Distance</b><output id="dist"></output></div><div><b>Sol · Z</b><output id="sol"></output></div><div><b id="hl">Œil / sol</b><output id="oeil"></output></div><div><b>Libre · min.</b><output id="libre"></output></div></div>
+</section>
+<section><div class="bar"><h2>Plan des trajets</h2><label><input id="zoom" type="checkbox"> Détail</label></div>
+<canvas id="plan" role="img" aria-label="Tracé de la caméra en plan et position du point étudié"></canvas>
+<small>Le nord du modèle est en haut. Le trait vertical repère la coupe sélectionnée. Les cotes Z sont celles de la maquette, sans rattachement au NGF.</small><br><button id="minimum"></button>
+</section>
+</div>
+<aside id="message"></aside>
+<section id="cut"><div class="bar"><h2>Coupes transversales</h2><select id="axes" aria-label="Coupe à afficher"></select></div>
+<canvas id="section" role="img" aria-label="Coupe verticale à axes de même échelle, nord à gauche"></canvas>
+<div id="legend"></div>
+</section>
+<footer>Les minima portent sur cinq verticales par position. Elles couvrent 50 cm de largeur pour les caméras, 70 cm pour le sondage 04. Les marches sont comptées sur l’axe et vérifiées sur les lignes voisines. Les coupes proviennent de la maquette avant ajout des joints. Elles montrent les mailles avant modificateurs.</footer>
+</main>
+<script>
+'use strict';
+const data=__DATA__, $=id=>document.getElementById(id),fmt=(x,n=2)=>x.toFixed(n).replace('.',',').replace('-','−'),m=x=>fmt(x)+' m', names={'27':'27 · Cloître et Merveille','22':'22 · Vers l’Aquilon','28':'28 · Trente-Cierges','04':'04 · Entrée au cloître'},clr={'27':'#08675f','22':'#295c8c','28':'#ab4826','04':'#576478'};
+let key='27',idx=0,start=0,end,raf,ts,win,drag=false;
+const F=()=>data.r[key],opt=(text,value)=>new Option(text,value);
+function init(){
+ for(const k of ['27','22','28','04']){let b=document.createElement('button');b.textContent=names[k];b.onclick=()=>choose(k);b.id='go'+k;$('scene').append(b)}
+ for(const k of ['T','V','P','O','E','A','D'])$('axes').add(opt(k+'   ·   '+data.t[k],k));
+ $('step').onchange=region;$('zoom').onchange=paint;$('axes').onchange=paint;
+ $('pos').oninput=()=>{stop();seek(+$('pos').value-1)};
+ $('prev').onclick=()=>{stop();seek(idx-1)};$('next').onclick=()=>{stop();seek(idx+1)};
+ $('play').onclick=play;$('minimum').onclick=()=>{const j=data.h[key].point-1;$('step').value='-1';region();seek(j);$('zoom').checked=true;paint()};
+ const a=$('profil');a.onpointerdown=e=>{a.setPointerCapture(e.pointerId);drag=true;go(e)};a.onpointermove=e=>{if(drag)go(e)};a.onpointerup=a.onpointercancel=()=>drag=false;
+ window.addEventListener('resize',paint);choose('27')
+}
+function choose(k){
+ key=k;for(let j in names)$('go'+j).setAttribute('aria-pressed',j===k);
+ let el=$('step');el.replaceChildren(opt('Trajet entier',-1));
+ data.v[k].forEach(([n,a,b,count],i)=>el.add(opt(n+(count?' · '+Math.abs(count)+' marches':''),i)));
+ $('axes').value=({'28':'T','27':'V','04':'O','22':'P'})[k];$('zoom').checked=false;
+ $('kc').hidden=k==='04';$('hl').textContent=k==='04'?'Libre · axe':'Œil / sol';
+ $('minimum').textContent='Minimum du trajet · '+m(data.h[k].minimum)+' ↗';
+ region()
+}
+function region(){
+ stop();let i=+$('step').value,s=data.v[key][i];
+ start=s?Math.max(0,s[1]-20):0;end=s?Math.min(F().length-1,s[2]+19):F().length-1;
+ $('pos').min=start+1;$('pos').max=end+1;
+ if(s&&s[4])$('axes').value=s[4];
+ let line=s&&s[3]?(s[3]>0?'Montée':'Descente')+' de '+Math.abs(s[3])+' hauteurs. '+(key==='04'?'Points ':'Images ')+s[1]+' à '+s[2]+'. ':'';
+ $('message').textContent=line+data.notes[key];seek(s?s[1]-1:0)
+}
+function go(e){stop();const t=Math.max(0,Math.min(1,(e.clientX-$('profil').getBoundingClientRect().left-win[0])/win[1]));let a=start,b=end,d=F()[a][0]+t*(F()[b][0]-F()[a][0]);while(a<b){let c=(a+b)>>1;if(F()[c][0]<d)a=c+1;else b=c}seek(a)}
+function seek(n){idx=Math.min(end,Math.max(start,n));$('pos').value=idx+1;paint()}
+function stop(){if(raf)cancelAnimationFrame(raf);raf=null;$('play').textContent='Lire'}
+function play(){if(raf){stop();return}if(idx===end)seek(start);let first=idx;ts=performance.now();$('play').textContent='Pause';function next(now){let t=(now-ts)/1000;seek(first+Math.floor(t*Math.max(12,(end-start)/28)));if(idx>=end)stop();else raf=requestAnimationFrame(next)}raf=requestAnimationFrame(next)}
+function ctx(id){
+ const el=$(id),r=Math.min(2,devicePixelRatio||1),w=el.clientWidth,h=el.clientHeight;el.width=w*r;el.height=h*r;
+ let c=el.getContext('2d');c.scale(r,r);c.lineJoin='round';c.lineCap='round';
+ function path(pts,col,b=1){c.beginPath();pts.forEach(([x,y])=>c.lineTo(x,y));c.strokeStyle=col;c.lineWidth=b;c.stroke()}
+ function dot(x,y,v=4,col='#a83917'){c.fillStyle=col;c.beginPath();c.arc(x,y,v,0,7);c.fill();c.strokeStyle='white';c.lineWidth=1.7;c.stroke()}
+ function label(x,y,s,col='#425e62',align='left'){c.font='12px system-ui';c.textAlign=align;c.fillStyle=col;c.fillText(s,x,y)}
+ return{w,h,c,path,dot,label}
+}
+function paint(){
+ const P=F()[idx],v=F().slice(start,end+1);let mark=data.marks[key].filter(q=>q[0]<=idx+1).pop();
+ $('info').textContent=mark?mark[1]:'Degré de l’abbatiale';
+ $('n').textContent=(key==='04'?'Sondage':'Image')+' '+(idx+1)+' / '+F().length;
+ $('dist').textContent=m(P[0]);$('sol').textContent=m(P[4]);$('oeil').textContent=m(P[key==='04'?5:3]-P[4]);$('libre').textContent=m(P[6]);
+ {const {w,h,c,path,dot,label}=ctx('profil'),a=v[0][0],b=v[v.length-1][0],z=Math.floor(Math.min(...v.map(p=>p[4]))-.4),Z=Math.ceil(Math.max(...v.map(p=>p[5]))+.4);
+ const X=d=>44+(w-63)*(d-a)/Math.max(.001,b-a),Y=t=>h-29-(h-50)*(t-z)/(Z-z);
+ win=[44,w-63];
+ for(let j=z;j<=Z;j+=Math.max(1,Math.ceil((Z-z)/7))){path([[43,Y(j)],[w-19,Y(j)]],'#dce4e0');label(35,Y(j)+4,String(j),'#566a6b','right')}
+ label(5,14,'Z (m)');let n=w<500?3:5;
+ for(let i=0;i<=n;i++){let d=a+(b-a)*i/n;label(X(d),h-7,fmt(d,1),'#516764','center')}
+ for(let [j,t,l] of [[5,'#879897',1.1],[3,'#b5661d',1.35],[4,'#08675f',2.2]])if(j!==3||key!=='04')path(v.map(p=>[X(p[0]),Y(p[j])]),t,l);
+ const x=X(P[0]);path([[x,17],[x,h-28]],'#a4422c');for(let j of [4,5])dot(x,Y(P[j]));
+ }
+ {const {w,h,c,path,dot,label}=ctx('plan'),zoom=$('zoom').checked;
+ const e=zoom?Math.min(w,h)/15:Math.min((w-32)/95,(h-33)/70),X=t=>w*.5+(t-(zoom?P[1]:2))*e,Y=t=>h*.50-(t-(zoom?P[2]:-19))*e;
+ for(let j=-100;j<=100;j+=zoom?2:10){path([[X(j),0],[X(j),h]],'#eef0ec');path([[0,Y(j)],[w,Y(j)]],'#eef0ec')}
+ for(let k of Object.keys(names))path(data.r[k].map(p=>[X(p[1]),Y(p[2])]),'#c5d1cc',1.3);
+ path(v.map(p=>[X(p[1]),Y(p[2])]),clr[key],2.3);const k=$('axes').value,x=X(data.c.axes[k]);
+ c.setLineDash([4,3]);path([[x,23],[x,h-9]],'#9e4424');c.setLineDash([]);label(x,16,k,'#9e4424','center');
+ dot(X(P[1]),Y(P[2]),5.5);label(w-17,16,'N ↑','#375d58','center');path([[12,h-8],[12+(zoom?2:10)*e,h-8]],'#17383b',2);label(12,h-15,zoom?'2 m':'10 m')
+ }
+ cut()
+}
+let last='';
+function cut(){
+ const el=$('section'),k=$('axes').value,g=k+'_'+el.clientWidth+'_'+el.clientHeight;
+ if(last===g)return;last=g;
+ const {w,h,c,path,dot,label}=ctx('section'), [a,b,z,Z]=data.bounds[k],e=Math.min((w-40)/(b-a),(h-30)/(Z-z)),X=y=>w*.5+((a+b)/2-y)*e,Y=p=>h*.5+((z+Z)/2-p)*e;
+ c.save();c.beginPath();c.rect(X(b),Y(Z),e*(b-a),e*(Z-z));c.clip();
+ for(let j=Math.ceil(z);j<=Z;j++)path([[X(a),Y(j)],[X(b),Y(j)]],'#f0f1eb');
+ for(let [l,n,qs] of data.c.dessins[k])for(let q of qs)path(q.map(([y,t])=>[X(y),Y(t)]),l==='Architecture'?(n.match(/^(TC|SM|MV|AQ) •/)?'#187165':'#18363b'):'#a6b2b0',.8);
+ c.restore();
+ if(k==='T')for(let [y,t] of [[5.2,70.35],[-15.6,70.35],[-39.96,71.05]])dot(X(y),Y(t),3.5);
+ label(6,16,'N');label(w-16,16,'S');path([[22,h-8],[22+5*e,h-8]],'#17383b',2);label(22,h-14,'5 m');
+ $('legend').textContent='X = '+m(data.c.axes[k])+' dans le repère des Hôtes. '+data.comments[k]
+}
+init();
+</script></html>

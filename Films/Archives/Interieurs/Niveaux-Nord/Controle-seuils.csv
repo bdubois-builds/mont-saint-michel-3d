@@ -1,0 +1,132 @@
+﻿Raccord,Rang,X_HT,Y_HT,Z_prevu,Z_sol,Delta_m,Delta_abs_min_rayon_5cm_m,Sol_min_m,Sol_max_m,H_libre_m,Appui,Dessus
+PM-AQ,1,-16.0263,-20.1274,70.35,70.3389,-0.0111,0.0004,70.1665,70.3496,3.8369,"AQ • Repos, limons et blocage des marches",Sud • travée 5 • doubleaux et ogives
+PM-AQ,2,-19.8263,-20.7761,67.832,67.8177,-0.0143,0.0,67.8177,67.832,2.1911,AQ • Quatorze hauteurs • trémie du promenoir,AQ • Berceau rampant sous le promenoir
+PM-AQ,3,-23.9176,-21.2757,66.2603,66.2581,-0.0022,0.0,66.2563,66.2603,3.1096,AQ • Volée basse • treize hauteurs,AQ • Travée 4 • sud
+PM-AQ,4,-27.3964,-21.6017,63.99,64.1533,0.1633,0.0031,63.9869,64.1584,5.3282,AQ • Volée basse • treize hauteurs,AQ • Travée 3 • sud
+AQ-G7,1,-35.287,-22.9264,63.99,63.974,-0.016,0.0014,63.806,63.9914,4.9429,AQ • Lit de pose,AQ • Doubleaux • ligne 2
+AQ-G7,2,-37.6163,-23.324,62.46,62.46,-0.0,0.0,62.46,62.46,2.678,AQ • Sol du seuil bas,AQ • Plein cintre occidental • piédroits et embrasure
+AQ-G7,3,-39.5385,-23.6522,62.46,62.46,-0.0,0.0,62.46,62.46,2.6795,AQ • Sol du seuil bas,AQ • Retrait sur la galerie occidentale
+CL-AU,1,11.8651,4.8087,61.79,61.7861,-0.0039,0.0039,61.7861,61.7861,6.8074,CL • Dallage • bandes longitudinales,CL • Travée 7 • quartiers d’arêtes
+CL-AU,2,13.8411,4.8114,61.832,61.832,-0.0,0.0,61.7893,61.832,2.707,CL • Tableaux des deux portes,CL • Aumônerie • mur enduit
+CL-AU,3,17.5851,4.8165,61.79,61.7869,-0.0031,0.0027,61.7869,61.7873,6.7488,AU • Dallage • calepinage en bandes,AU • Travée 1 • quartiers d’arêtes
+SE-RO,1,-18.3798,-48.614,68.743,68.7414,-0.0016,0.0006,68.7414,68.9097,5.6113,SE • Tomettes • losanges et doubles filets,SE • Seize voûtains • chaux sur les quatre croisées
+SE-RO,2,-16.3917,-48.2863,69.91,69.91,0.0,0.0,69.91,69.91,2.1853,"SE • Sept marches, repos et arc biaise vers le treuil","SE • Sept marches, repos et arc biaise vers le treuil"
+SE-RO,3,-15.1425,-48.0804,69.91,69.91,0.0,0.0,69.9093,69.91,2.1845,"SE • Sept marches, repos et arc biaise vers le treuil",SE • Roue • face occidentale percée
+SE-PM,1,-29.2218,-46.6176,68.743,68.7429,-0.0001,0.0001,68.7424,68.7442,5.2837,SE • Tomettes • losanges et doubles filets,SE • Seize voûtains • chaux sur les quatre croisées
+SE-PM,2,-29.3349,-45.9552,69.045,69.045,0.0,0.0,69.045,69.045,3.3291,NS • SE • Galerie montante • accès et seuils,NS • SE • Joints à la chaux • enveloppe
+SE-PM,3,-29.5337,-44.791,69.045,69.0442,-0.0008,0.0008,69.0442,69.0442,3.0898,"NS • Paliers sud, nord et repos",NS • Petite galerie • moellons dans les reins
+SE-PM,4,-31.1453,-45.0662,69.045,69.0434,-0.0016,0.0005,69.0434,69.0455,2.8009,NS • Douze degrés latéraux • hypothèse 8ʹ,NS • Petite galerie • moellons dans les reins
+SE-PM,5,-34.694,-45.672,67.053,67.1977,0.1447,0.0005,67.0525,67.2106,3.6116,NS • Douze degrés latéraux • hypothèse 8ʹ,NS • Petite galerie • moellons dans les reins
+SE-PM,6,-37.0696,-46.0775,67.053,67.0536,0.0006,0.0006,67.0536,67.0536,7.2453,"NS • Paliers sud, nord et repos",NS • Grand berceau • lait de chaux érodé
+SE-PM,7,-37.8082,-41.7511,67.053,67.1679,0.1149,0.0012,67.0513,67.182,7.1511,NS • Trois premiers degrés,NS • Grand berceau • lait de chaux érodé
+SE-PM,8,-37.993,-40.6688,67.4651,67.4635,-0.0017,0.001,67.4635,67.4661,6.8486,NS • Trois premiers degrés,NS • Grand berceau • lait de chaux érodé
+SE-PM,9,-38.397,-38.302,67.4651,67.58,0.1149,0.0003,67.4654,67.5941,6.7245,NS • Quatre marches du palier,NS • Grand berceau • lait de chaux érodé
+SE-PM,10,-38.6452,-36.848,68.0146,68.013,-0.0017,0.0004,68.013,68.0142,6.2193,NS • Quatre marches du palier,NS • Grand berceau • lait de chaux érodé
+SE-PM,11,-38.7102,-36.4675,68.0146,68.1296,0.1149,0.0004,68.0142,68.1436,6.0782,NS • Volée centrale,NS • Grand berceau • lait de chaux érodé
+SE-PM,12,-39.4179,-32.3215,69.5257,69.5241,-0.0017,0.0,69.5241,69.5257,4.5868,NS • Volée centrale,NS • Grand berceau • lait de chaux érodé
+SE-PM,13,-39.526,-31.6887,69.5257,69.6407,0.115,0.0,69.5257,69.6548,4.4655,NS • Arrivée au grand jour,NS • Grand berceau • lait de chaux érodé
+SE-PM,14,-39.9074,-29.454,70.35,70.3483,-0.0017,0.0009,70.3483,70.3509,3.662,NS • Arrivée au grand jour,NS • Grand berceau • lait de chaux érodé
+SE-PM,15,-40.7606,-24.4563,70.35,70.3505,0.0005,0.0005,70.3505,70.3505,3.5894,MV • Calepinage • dalles de granit et joints,NS • Grand berceau • lait de chaux érodé
+SE-PM,16,-38.6708,-24.0995,70.35,70.3512,0.0012,0.0012,70.3512,70.3512,2.1486,MV • Calepinage • dalles de granit et joints,Ouest • portes jumelles
+SE-PM,17,-37.5175,-23.9027,70.35,70.3512,0.0012,0.0012,70.3512,70.3512,2.1487,MV • Calepinage • dalles de granit et joints,Ouest • portes jumelles
+PM-CH,1,-11.6836,-15.5557,70.35,70.3477,-0.0023,0.0023,70.3477,70.3477,3.026,MV • Calepinage • dalles de granit et joints,MV • Est • passage voûté et retour
+PM-CH,2,-6.8159,-14.9074,70.35,70.3487,-0.0013,0.0013,70.3484,70.3487,3.3533,MV • Vestibule • pierres et sol,MV • Vestibule • pierres et sol
+PM-CH,3,-6.818,-13.3824,70.35,70.5208,0.1708,0.0015,70.338,70.5289,2.6339,MV • Deux volées • 4 et 6 hauteurs,MV • Berceau rampant et voûtains
+PM-CH,4,-6.8196,-12.1984,71.094,71.0931,-0.0009,0.0004,71.0931,71.0936,2.7272,MV • Deux volées • 4 et 6 hauteurs,MV • Berceau rampant et voûtains
+PM-CH,5,-6.8202,-11.7354,71.094,71.2648,0.1708,0.0005,71.0933,71.2729,2.8159,MV • Deux volées • 4 et 6 hauteurs,MV • Berceau rampant et voûtains
+PM-CH,6,-6.8227,-9.9594,72.21,72.2091,-0.0009,0.0002,72.208,72.2098,2.7649,MV • Deux volées • 4 et 6 hauteurs,MV • Berceau rampant et voûtains
+PM-CH,7,-6.8234,-9.4074,72.21,72.21,0.0,0.0,72.21,72.21,2.4922,Galerie sud • soubassement et dallage,MV • Vestibule • pierres et sol
+PM-CH,8,-6.8686,-7.0634,72.21,72.21,0.0,0.0,72.024,72.21,5.1993,Galerie sud • volée occidentale,Nef 4 • travée 6 • voûtains
+PM-CH,9,-4.2586,-7.0599,70.35,70.536,0.186,0.0,70.35,70.536,6.4337,Galerie sud • volée occidentale,Nef 4 • travée 5 • arcs et ogives
+PM-CH,10,-3.4546,-5.6468,70.35,70.35,0.0,0.0,70.35,70.35,6.0144,Pavement • assises de granit,Nef 3 • travée 5 • arcs et ogives
+CH-CL,1,-11.9085,7.4757,70.35,70.352,0.002,0.001,70.351,70.352,2.868,Ouest • Grand jour • appareil et claveaux,Ouest • Grand jour • appareil et claveaux
+CH-CL,2,-13.2485,7.4738,70.35,70.349,-0.001,0.001,70.349,70.352,2.4997,MV • Paliers de la vis,MV • Paliers de la vis
+CH-CL,3,-15.118,8.9779,70.35,70.35,0.0,0.0,70.35,70.35,2.589,MV • Paliers de la vis,MV • Vis • noyau appareillé et collerettes
+CH-CL,4,-15.6315,8.6532,70.1763,70.17,-0.0063,0.005,70.1688,70.1713,2.769,MV • Vis • granit taillé des marches,MV • Vis • noyau appareillé et collerettes
+CH-CL,5,-15.9593,8.659,70.0027,69.9964,-0.0063,0.0051,69.9952,69.9976,2.9426,MV • Vis • granit taillé des marches,MV • Vis • noyau appareillé et collerettes
+CH-CL,6,-16.2586,8.7928,69.829,69.8227,-0.0063,0.005,69.8214,69.824,3.1163,MV • Vis • granit taillé des marches,MV • Vis • noyau appareillé et collerettes
+CH-CL,7,-16.4814,9.0334,69.6553,69.649,-0.0063,0.0051,69.6478,69.6503,3.29,MV • Vis • granit taillé des marches,MV • Vis • noyau appareillé et collerettes
+CH-CL,8,-16.5919,9.342,69.4817,69.4754,-0.0063,0.005,69.4741,69.4766,3.4636,MV • Vis • granit taillé des marches,MV • Vis • noyau appareillé et collerettes
+CH-CL,9,-16.5726,9.6692,69.308,69.3017,-0.0063,0.0051,69.3005,69.3029,3.6373,MV • Vis • granit taillé des marches,MV • Vis • noyau appareillé et collerettes
+CH-CL,10,-16.4265,9.9627,69.1343,69.128,-0.0063,0.005,69.1268,69.1293,3.811,MV • Vis • granit taillé des marches,MV • Vis • noyau appareillé et collerettes
+CH-CL,11,-16.177,10.1754,68.9607,68.9544,-0.0063,0.0051,68.9531,68.9556,3.9846,MV • Vis • granit taillé des marches,MV • Vis • noyau appareillé et collerettes
+CH-CL,12,-15.8641,10.2732,68.787,68.7807,-0.0063,0.005,68.7794,68.782,4.1583,MV • Vis • granit taillé des marches,MV • Vis • noyau appareillé et collerettes
+CH-CL,13,-15.5379,10.2404,68.6133,68.607,-0.0063,0.005,68.6058,68.6083,4.332,MV • Vis • granit taillé des marches,MV • Vis • noyau appareillé et collerettes
+CH-CL,14,-15.2507,10.0823,68.4397,68.4334,-0.0063,0.005,68.4321,68.4346,4.5056,MV • Vis • granit taillé des marches,MV • Vis • noyau appareillé et collerettes
+CH-CL,15,-15.0485,9.8242,68.266,68.2597,-0.0063,0.005,68.2584,68.2609,4.6793,MV • Vis • granit taillé des marches,MV • Vis • noyau appareillé et collerettes
+CH-CL,16,-14.9637,9.5075,68.0923,68.086,-0.0063,0.005,68.0848,68.0873,4.853,MV • Vis • granit taillé des marches,MV • Vis • noyau appareillé et collerettes
+CH-CL,17,-15.0099,9.183,67.9187,67.9124,-0.0063,0.005,67.9111,67.9136,2.2486,MV • Vis • granit taillé des marches,MV • Paliers de la vis
+CH-CL,18,-15.1797,8.9025,67.745,67.7387,-0.0063,0.005,67.7374,67.74,2.4223,MV • Vis • granit taillé des marches,MV • Paliers de la vis
+CH-CL,19,-15.4459,8.7112,67.5713,67.565,-0.0063,0.005,67.5638,67.5663,2.596,MV • Vis • granit taillé des marches,MV • Paliers de la vis
+CH-CL,20,-15.7658,8.6395,67.3977,67.3914,-0.0063,0.0051,67.3901,67.3926,2.6044,MV • Vis • granit taillé des marches,MV • Vis • granit taillé des marches
+CH-CL,21,-16.0882,8.6991,67.224,67.2177,-0.0063,0.005,67.2164,67.219,2.6044,MV • Vis • granit taillé des marches,MV • Vis • granit taillé des marches
+CH-CL,22,-16.3614,8.8803,67.0503,67.044,-0.0063,0.0051,67.0428,67.0453,2.6044,MV • Vis • granit taillé des marches,MV • Vis • granit taillé des marches
+CH-CL,23,-16.5417,9.1541,66.8767,66.8704,-0.0063,0.005,66.8691,66.8716,2.6044,MV • Vis • granit taillé des marches,MV • Vis • granit taillé des marches
+CH-CL,24,-16.6001,9.4767,66.703,66.6967,-0.0063,0.0051,66.6955,66.6979,2.6044,MV • Vis • granit taillé des marches,MV • Vis • granit taillé des marches
+CH-CL,25,-16.5273,9.7964,66.5293,66.523,-0.0063,0.005,66.5218,66.5243,2.6044,MV • Vis • granit taillé des marches,MV • Vis • granit taillé des marches
+CH-CL,26,-16.3349,10.0619,66.3557,66.3494,-0.0063,0.0051,66.3481,66.3506,2.6044,MV • Vis • granit taillé des marches,MV • Vis • granit taillé des marches
+CH-CL,27,-16.0539,10.2307,66.182,66.1757,-0.0063,0.005,66.1744,66.177,2.6044,MV • Vis • granit taillé des marches,MV • Vis • granit taillé des marches
+CH-CL,28,-15.7291,10.2757,66.0083,66.002,-0.0063,0.0051,66.0008,66.0033,2.6044,MV • Vis • granit taillé des marches,MV • Vis • granit taillé des marches
+CH-CL,29,-15.4128,10.1898,65.8347,65.8284,-0.0063,0.005,65.8271,65.8296,2.6044,MV • Vis • granit taillé des marches,MV • Vis • granit taillé des marches
+CH-CL,30,-15.1554,9.9867,65.661,65.6547,-0.0063,0.0051,65.6535,65.6559,2.6044,MV • Vis • granit taillé des marches,MV • Vis • granit taillé des marches
+CH-CL,31,-14.9984,9.6989,65.4873,65.481,-0.0063,0.005,65.4798,65.4823,2.6044,MV • Vis • granit taillé des marches,MV • Vis • granit taillé des marches
+CH-CL,32,-14.9668,9.3726,65.3137,65.3074,-0.0063,0.0051,65.3062,65.3086,2.6044,MV • Vis • granit taillé des marches,MV • Vis • granit taillé des marches
+CH-CL,33,-15.0657,9.06,65.14,65.1337,-0.0063,0.005,65.1324,65.135,2.6044,MV • Vis • granit taillé des marches,MV • Vis • granit taillé des marches
+CH-CL,34,-15.2792,8.8113,64.9663,64.96,-0.0063,0.0051,64.9588,64.9612,2.6044,MV • Vis • granit taillé des marches,MV • Vis • granit taillé des marches
+CH-CL,35,-15.5732,8.6662,64.7927,64.7864,-0.0063,0.005,64.7851,64.7876,2.6044,MV • Vis • granit taillé des marches,MV • Vis • granit taillé des marches
+CH-CL,36,-15.9006,8.6481,64.619,64.6127,-0.0063,0.0051,64.6115,64.6139,2.6044,MV • Vis • granit taillé des marches,MV • Vis • granit taillé des marches
+CH-CL,37,-16.2088,8.7598,64.4453,64.439,-0.0063,0.005,64.4378,64.4403,2.6044,MV • Vis • granit taillé des marches,MV • Vis • granit taillé des marches
+CH-CL,38,-16.4485,8.9834,64.2717,64.2654,-0.0063,0.0051,64.2642,64.2666,2.6044,MV • Vis • granit taillé des marches,MV • Vis • granit taillé des marches
+CH-CL,39,-16.5813,9.2832,64.098,64.0917,-0.0063,0.005,64.0904,64.093,2.6044,MV • Vis • granit taillé des marches,MV • Vis • granit taillé des marches
+CH-CL,40,-16.5859,9.611,63.9243,63.918,-0.0063,0.0051,63.9168,63.9192,2.6044,MV • Vis • granit taillé des marches,MV • Vis • granit taillé des marches
+CH-CL,41,-16.4616,9.9143,63.7507,63.7444,-0.0063,0.005,63.7431,63.7456,2.6044,MV • Vis • granit taillé des marches,MV • Vis • granit taillé des marches
+CH-CL,42,-16.2283,10.1446,63.577,63.5707,-0.0063,0.0051,63.5695,63.5719,2.6044,MV • Vis • granit taillé des marches,MV • Vis • granit taillé des marches
+CH-CL,43,-15.9233,10.2649,63.4033,63.397,-0.0063,0.005,63.3958,63.3983,2.6044,MV • Vis • granit taillé des marches,MV • Vis • granit taillé des marches
+CH-CL,44,-15.5956,10.256,63.2297,63.2234,-0.0063,0.0051,63.2221,63.2246,2.6044,MV • Vis • granit taillé des marches,MV • Vis • granit taillé des marches
+CH-CL,45,-15.2976,10.1193,63.056,63.0497,-0.0063,0.005,63.0484,63.051,2.6044,MV • Vis • granit taillé des marches,MV • Vis • granit taillé des marches
+CH-CL,46,-15.0771,9.8767,62.8823,62.876,-0.0063,0.0051,62.8748,62.8773,2.6044,MV • Vis • granit taillé des marches,MV • Vis • granit taillé des marches
+CH-CL,47,-14.9695,9.567,62.7087,62.7024,-0.0063,0.005,62.7011,62.7036,2.6044,MV • Vis • granit taillé des marches,MV • Vis • granit taillé des marches
+CH-CL,48,-15.118,8.9779,62.535,62.535,-0.0,0.0,62.535,62.535,2.4329,MV • Paliers de la vis,MV • Vis • granit taillé des marches
+CH-CL,49,-13.229,7.8299,62.535,62.534,-0.001,0.0,62.534,62.535,2.4782,MV • Paliers de la vis,MV • Paliers de la vis
+CH-CL,50,-11.909,7.8317,61.79,61.941,0.151,0.151,61.941,61.941,2.563,MV • CL • Vers les Chevaliers,MV • CL • Vers les Chevaliers
+GP-SM,1,22.8084,-33.1,71.81,71.8071,-0.0029,0.0029,71.777,71.8071,2.5077,CR • Dalles et claveaux • porte du bas-chœur,CR • Dalles et claveaux • porte du bas-chœur
+GP-SM,2,18.1966,-33.8602,71.808,71.8081,0.0001,0.0001,71.806,71.8081,3.2019,CR • Dalles et claveaux • porte du bas-chœur,CR • Berceau du passage sud
+GP-SM,3,18.5671,-36.1079,71.806,71.806,0.0,0.0,71.806,71.806,3.229,SM • Retours et impostes,CR • SM • Joints • corps des murs
+GP-SM,4,16.8355,-36.3933,71.81,71.81,0.0,0.0,71.81,71.81,3.201,SM • Retours et impostes,CR • SM • Joints • corps des murs
+GP-SM,5,15.5183,-36.6104,71.05,71.0474,-0.0026,0.0004,71.036,71.205,6.5916,SM • Dallage • pavés anciens,SM • Petit appareil • enduit du berceau
+SM-RO,1,10.0109,-42.8878,71.05,71.0518,0.0017,0.0017,71.036,71.189,7.2381,SM • Dallage • pavés anciens,SM • Petit appareil • enduit du berceau
+SM-RO,2,8.1263,-43.1984,71.467,71.467,0.0,0.0,71.467,71.467,3.3042,SM • Retours et impostes,SM • Petit appareil • enduit du berceau
+SM-RO,3,7.636,-43.2793,71.612,71.612,0.0,0.0,71.612,71.612,3.962,SM • Retours et impostes,CR • Clavage des berceaux
+SM-RO,4,5.926,-43.5611,72.275,72.275,0.0,0.0,72.2739,72.275,3.299,SM • Retours et impostes,CR • Clavage des berceaux
+SM-RO,5,3.1239,-44.023,72.275,72.2734,-0.0016,0.0016,72.2734,72.2734,3.3146,"CR • Seuils, dallage et piédroits",CR • Clavage des berceaux
+SM-RO,6,2.5221,-40.3723,72.275,72.2732,-0.0018,0.0018,72.2732,72.2732,3.3148,"CR • Seuils, dallage et piédroits",CR • Clavage des berceaux
+SM-RO,7,1.4703,-40.5457,72.275,72.2733,-0.0017,0.0017,72.1086,72.2733,2.6049,"CR • Seuils, dallage et piédroits",CR • Quinze marches de descente et repos bas
+SM-RO,8,-2.9836,-41.2798,69.91,69.9082,-0.0018,0.0018,69.9035,69.9082,2.5809,CR • Quinze marches de descente et repos bas,CR • Quinze marches de descente et repos bas
+SM-RO,9,-4.7399,-41.5694,69.91,69.9086,-0.0014,0.0014,69.9086,69.9086,2.7765,CR • Quinze marches de descente et repos bas,CR • Berceau rampant et deux doubleaux
+SM-RO,10,-4.7677,-42.3847,69.91,69.9103,0.0003,0.0,69.898,69.9103,2.4849,CR • Quinze marches de descente et repos bas,CR • Quinze marches de descente et repos bas
+SM-RO,11,-4.9701,-45.1535,69.91,69.9085,-0.0015,0.0015,69.9085,69.9085,2.0988,Pavement • dalles à joints décalés,Mur nord • porte basse et lunette
+V05-06,1,12.75,3.49,78.36,78.3599,-0.0001,0.0001,78.3599,78.3599,4.4621,Est • assises croisées,Couples cintrés 2
+V05-06,2,14.29,3.49,78.36,78.3606,0.0006,0.0006,78.3606,78.3606,2.7782,Est • assises croisées,"Réfectoire • banquettes, embrasures et pierres de taille"
+V05-06,3,15.45,3.49,78.365,78.3602,-0.0048,0.0,78.3602,78.365,2.7838,Passage • seuil et dallage de granit,"Réfectoire • banquettes, embrasures et pierres de taille"
+V05-06,4,16.69,3.49,78.36,78.3563,-0.0037,0.0001,78.3563,78.3655,2.7802,Assise continue,RF • Porte du cloître
+V05-06,5,18.52,3.48,78.36,78.3603,0.0003,0.0002,78.3589,78.3605,10.3897,Tapis de céramique • pointes et losanges,"Sept entraits, poinçons, sablières et lisse de faîte"
+V06-07,1,19.11,-1.89,78.36,78.374,0.014,0.014,78.374,78.374,3.136,RF • Mur sud et chaire • réfectoire,HT • Descente • trois vantaux ouverts
+V06-07,2,23.63,-4.635,78.36,78.36,0.0,0.0,78.3589,78.3612,3.85,Marches • trois volées et paliers,HT • Descente • trois vantaux ouverts
+V06-07,3,29.83,-4.635,74.91,75.0712,0.1612,0.0012,74.9113,75.0747,7.1388,Marches • trois volées et paliers,HT • Descente • trois vantaux ouverts
+V06-07,4,29.83,-7.407,74.91,74.9057,-0.0043,0.0007,74.9057,74.9117,7.3043,Marches • trois volées et paliers,HT • Descente • trois vantaux ouverts
+V06-07,5,24.25,-7.407,71.8,71.9615,0.1615,0.0008,71.8008,71.965,10.2485,Marches • trois volées et paliers,HT • Descente • trois vantaux ouverts
+V06-07,6,23.11,-4.88,71.8,71.8,0.0,0.0,71.7979,71.8,2.951,Marches • trois volées et paliers,HT • Descente • trois vantaux ouverts
+V06-07,7,23.11,0.26,69.36,69.523,0.163,0.0022,69.3577,69.5263,7.6863,Marches • trois volées et paliers,Quatorze travées • voûtains
+V07-08,1,20.4,0.26,69.36,69.523,0.163,0.0026,69.3626,69.5263,7.7196,Marches • trois volées et paliers,"Quatorze travées • clés, arcs et voussoirs"
+V07-08,2,20.4,-4.88,71.8,71.8,0.0,0.0,71.797,71.8,2.951,Marches • trois volées et paliers,HT • Descente • trois vantaux ouverts
+V07-08,3,20.4,-8.45,71.8,71.814,0.014,0.002,71.802,71.814,2.7943,HT • Rampants et plinthes des deux volées,HT • Descente • trois vantaux ouverts
+V07-08,4,21.361,-13.339,71.8,71.8016,0.0016,0.0016,71.8016,71.8016,2.9114,Passage • pierre usée,"CR • Mur occidental, déambulatoire et chapelles"
+V07-08,5,21.414,-13.666,71.81,71.8016,-0.0084,0.0084,71.8005,71.8016,2.9114,Passage • pierre usée,"CR • Mur occidental, déambulatoire et chapelles"
+PM-TC,1,-4.8076,-14.9818,70.35,70.348,-0.002,0.0019,70.348,70.3481,2.4676,TC • Dallage de l’avant-salle,MV • Vestibule • assises biaises
+PM-TC,2,-4.1797,-14.8873,70.35,70.348,-0.002,0.0009,70.348,70.3491,2.5409,TC • Dallage de l’avant-salle,TC • Dallage de l’avant-salle
+PM-TC,3,-0.2326,-14.7347,70.35,70.347,-0.003,0.001,70.347,70.352,2.8783,TC • Seuils du passage,TC • Dallage de l’avant-salle
+PM-TC,4,4.6634,-14.6225,70.35,70.352,0.002,0.002,70.352,70.3528,3.7479,"TC • Dallage de pierre, seuils et niche ouest","TC • Dallage de pierre, seuils et niche ouest"
+PM-TC,5,11.5369,-15.6362,70.35,70.3498,-0.0002,0.0002,70.3498,70.3498,6.3338,"TC • Dallage de pierre, seuils et niche ouest",TC • Pénétrations du berceau roman
+Transversale T,1,11.2,5.2,70.35,70.3505,0.0005,0.0001,70.3499,70.3505,5.5472,Pavement • assises de granit,Nef 2 • travée 1 • arcs et ogives
+Transversale T,2,11.2,-15.6,70.35,70.3515,0.0015,0.0002,70.341,70.3529,6.3891,"TC • Dallage de pierre, seuils et niche ouest",TC • Pénétrations du berceau roman
+Transversale T,3,11.2,-39.96,71.05,71.0514,0.0014,0.0007,71.036,71.0514,7.8471,SM • Dallage • pavés anciens,SM • Petit appareil • enduit du berceau
