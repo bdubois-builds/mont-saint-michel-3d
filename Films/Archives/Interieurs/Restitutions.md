@@ -1,3 +1,9 @@
+# Les axes des absides sous le transept
+
+[**Trois planches A3**](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Absides-Transept/Absides.pdf) · [Lecteur hors ligne et atelier](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Absides-Transept-Atelier.zip) · [Calque DXF](Absides-Transept/Plans/Absides.dxf) · [Mesures et méthode](Absides-Transept/LIRE-MOI.md) · [Droits](Absides-Transept/DROITS.md)
+
+Les axes des Trente-Cierges et de Saint-Martin sont distants de 28,23 m dans la variante Blender. Sur le plan de 1873, le choix des repères change le sens de la correction. La position des deux cryptes est conservée en attendant une cote indépendante.
+
 # Les voûtes sous le transept
 
 [**Superposer les archives et le modèle**](https://bdubois-builds.github.io/mont-saint-michel-3d/confrontation-transept.html) · [Comparer les deux variantes](https://bdubois-builds.github.io/mont-saint-michel-3d/voutes-transept.html) · [Coupes A3](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Voutes-Transept/Voutes-Transept.pdf) · [Contrôle sur archives](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Confrontation-Transept/Confrontation.pdf)
