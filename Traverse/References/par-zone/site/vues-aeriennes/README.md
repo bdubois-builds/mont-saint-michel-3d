@@ -99,3 +99,19 @@ Source : LiDAR HD IGN, dalle 0367-6847 (mission 25LHDEE, 4 mars 2026, Licence Ou
 
 Les plans des Archives départementales de la Manche et l'estampe de Belot sont des reproductions publiées par histoirepontorson.eu (fichier original sans suffixe). Les fichiers POP restent dans `documents/pop-memoire/images/`.
 <!-- AJOUT-20261215-NUIT-END -->
+
+<!-- AJOUT-20261215-NUIT2-BEGIN -->
+## Ajout du 15 décembre 2026 (nuit, suite) : plans anciens de histoirepontorson.eu
+
+5 document(s) ajouté(s) à cette partie, indexé(s) dans manifest_partie.csv :
+
+| Rôle | Source | Titre | Fichier | Taille |
+|---|---|---|---|---|
+| primaire | pontorson-bnf | Plan du Mont-Saint-Michel, Bellin (1764) [BnF, Cartes et plans, GE DD-2987 (1097)] | plans/bnf_bellin_plan-du-mont-saint-michel-1764.jpg | 3326×4253 |
+| primaire | pontorson-bnf | Le Mont-Saint-Michel au 17ème, plan en couleur [BnF, Cartes et plans, GE D-1305] | plans/bnf_ge-d-1305_le-mont-saint-michel-au-17eme.jpg | 5321×3951 |
+| primaire | pontorson-bnf | Plan du Mont Saint-Michel, par N. de Fer (1647-1720), cartographe [BnF, Cartes et plans, GE DD-2987 (1096)] | plans/bnf_nicolas-de-fer_plan-du-mont-saint-michel-ge-dd-2987-1096.jpg | 5226×3659 |
+| primaire | pontorson-bnf | Plan du Mont-Saint-Michel (16..-17..) [BnF, Cartes et plans, GE SH 18 PF 38 DIV 7 P 1 D] | plans/bnf_ge-sh18-pf38-div7-p1d_plan-du-mont-saint-michel-16xx-17xx.jpg | 5259×3829 |
+| secondaire | pontorson-ad50 | Mont Saint-Michel, plan général des propriétés de l'État (1903) [1 Fi 5-1173] | plans/ad50_1fi5-1173_plan-general-des-proprietes-de-l-etat-1903.jpg | 3912×2655 |
+
+Fichiers originaux sans suffixe, téléchargés depuis histoirepontorson.eu. Les plans de Desquesmes (1833), de Sagot (1850) et de Jaussaud dit Labé (1757) publiés sur ce site n'ont pas été ajoutés : le dépôt a déjà leurs originaux pleine définition (gallicahd_*), plus grands.
+<!-- AJOUT-20261215-NUIT2-END -->
