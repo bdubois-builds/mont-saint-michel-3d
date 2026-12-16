@@ -1,0 +1,8 @@
+Commandes JS validées avec DOM simulé. 6 étapes, 89 repères, zoom, curseur, comparaison et diaporama.
+Profil de visite vérifié au départ, au raccord et à la fin.
+Caméra, distances en mètres [90.76000997132412, 430.9068914306193]
+10704 positions sur six plans. 8496 poses de la scène 25, 6912 poses de la scène 24 et 5088 de la scène 23 conservées.
+Registre cohérent, 20 liaisons, 11 références, 2 extraits de plans et 5 photographies
+Lecteur, légendes et 89 vues vérifiés. Répartition 20 + 20 + 19 + 30.
+Photographie H031 et calage des Hôtes conservés.
+Carnet de 9 pages et 4 liens documentaires vérifiés

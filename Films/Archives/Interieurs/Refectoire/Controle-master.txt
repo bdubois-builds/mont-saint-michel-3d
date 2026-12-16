@@ -1,0 +1,102 @@
+Read blend: "/workspace/Refectoire/Mont-Saint-Michel-Refectoire.blend"
+Info: Read library: '/workspace/Aquilon/Aquilon-et-Promenoir.blend', '//../Aquilon/Aquilon-et-Promenoir.blend', parent '<direct>'
+Info: Read library: '/workspace/Degre-nord-sud/Galerie-nord-sud.blend', '//../Degre-nord-sud/Galerie-nord-sud.blend', parent '<direct>'
+Info: Read library: '/workspace/Aquilon/Mont-Saint-Michel-Aquilon.blend', '//../Aquilon/Mont-Saint-Michel-Aquilon.blend', parent '<direct>'
+Info: Read library: '/workspace/Cryptes/Mont-Saint-Michel-Cryptes.blend', '//../Cryptes/Mont-Saint-Michel-Cryptes.blend', parent '<direct>'
+Info: Read library: '/workspace/Degre-nord-sud/Mont-Saint-Michel-Galerie.blend', '//../Degre-nord-sud/Mont-Saint-Michel-Galerie.blend', parent '<direct>'
+Info: Read library: '/workspace/Hotes/Mont-Saint-Michel-Hotes.blend', '//../Hotes/Mont-Saint-Michel-Hotes.blend', parent '<direct>'
+Info: Read library: '/workspace/Merveille/Mont-Saint-Michel-Merveille.blend', '//../Merveille/Mont-Saint-Michel-Merveille.blend', parent '<direct>'
+Info: Read library: '/workspace/Mont-Saint-Michel-Notre-Dame.blend', '//../Mont-Saint-Michel-Notre-Dame.blend', parent '/workspace/Merveille/Mont-Saint-Michel-Merveille.blend'
+Blender 4.5.17 LTS 30 scènes
+Liens [('//../Aquilon/Aquilon-et-Promenoir.blend', False), ('//../Degre-nord-sud/Galerie-nord-sud.blend', False), ('//../Aquilon/Mont-Saint-Michel-Aquilon.blend', False), ('//../Cryptes/Mont-Saint-Michel-Cryptes.blend', False), ('//../Degre-nord-sud/Mont-Saint-Michel-Galerie.blend', False), ('//../Hotes/Mont-Saint-Michel-Hotes.blend', False), ('//../Merveille/Mont-Saint-Michel-Merveille.blend', False), ('//../Mont-Saint-Michel-Notre-Dame.blend', False)]
+Ressources manquantes 0 []
+Correspondance nodes["Background"].inputs[1].default_value écart maximal 0.0
+Correspondance view_settings.exposure écart maximal 0.0
+8496 poses de la scène 25 conservées à l’identique
+Réfectoire et retour des Hôtes, images 1 à 2232
+Scène 26 • Du réfectoire à l’Aumônerie 1631 objets
+Secteur contrôlé 2066037 triangles
+Caméra 2232 images. Distance 91.33 m. Vitesse maxi 1.333 m/s, image 189
+Rotation max. 36.632 °/s, image 1241
+Dégagement radial minimal sur seize directions et quatre hauteurs (0.5900812149047852, 'HT • Descente • trois vantaux ouverts', 1299, 0.864, (7.832, -15.961, 2.83))
+Hauteur libre minimale (2.2348791360855103, 'Marches • trois volées et paliers', 'HT • Les trois portes du mur sud', 1375, (7.574, -13.33, 1.562)) 
+Ressaut maximal (0.1657710075378418, 'Marches • trois volées et paliers', 1402, (7.837, -12.358, 1.1)) 
+Hauteurs optiques (1.3408641815185547, 'Marches • trois volées et paliers', 888, (14.24, -16.448, 6.236)) (1.609424114227295, 'Marches • trois volées et paliers', 1081, (12.981, -18.656, 5.305)) 
+Objet le plus proche en visée (1.5227912664413452, 'HT • Descente • trois vantaux ouverts', 924)
+Contrôles 6696 paires de rayons au sol et au plafond. 0 types d’écarts
+Départ de la salle des Hôtes, images 1 à 1608
+Scène 26 • Du réfectoire à l’Aumônerie 1631 objets
+Secteur contrôlé 2179206 triangles
+Caméra 1608 images. Distance 74.46 m. Vitesse maxi 1.584 m/s, image 706
+Rotation max. 28.795 °/s, image 1456
+Dégagement radial minimal sur seize directions et quatre hauteurs (0.2969281077384949, 'Dix piles, deux colonnes et supports des chapelles', 1581, 0.361, (19.633, -38.655, 2.944))
+Hauteur libre minimale (2.2348395586013794, 'Marches • trois volées et paliers', 'HT • Les trois portes du mur sud', 843, (4.864, -13.33, 1.581)) 
+Ressaut maximal (0.16579151153564453, 'Marches • trois volées et paliers', 878, (5.124, -14.595, 2.2)) 
+Hauteurs optiques (1.3825644254684448, 'Marches • trois volées et paliers', 795, (4.866, -11.656, 0.735)) (1.6027919054031372, 'Marches • trois volées et paliers', 877, (5.386, -14.559, 2.181)) 
+Objet le plus proche en visée (1.4836297035217285, 'Crochets et feuillages • colonnes de la salle', 683)
+Contrôles 4824 paires de rayons au sol et au plafond. 0 types d’écarts
+Scène 24, images 1 à 1848
+Scène 26 • Du réfectoire à l’Aumônerie 1631 objets
+Secteur contrôlé 1821306 triangles
+Caméra 1848 images. Distance 70.58 m. Vitesse maxi 1.568 m/s, image 47
+Rotation max. 42.99 °/s, image 971
+Dégagement radial minimal sur seize directions et quatre hauteurs (0.2978596091270447, 'Dix piles, deux colonnes et supports des chapelles', 1, 0.361, (19.655, -38.68, 2.944))
+Hauteur libre minimale (2.044176459312439, 'Pavement • dalles à joints décalés', 'Mur nord • porte basse et lunette', 1584, (-20.587, -56.648, 0.984)) 
+Ressaut maximal (0.1730715036392212, 'CR • Quinze marches de descente et repos bas', 1329, (-13.876, -52.053, 3.286)) 
+Hauteurs optiques (1.249467134475708, 'CR • Quinze marches de descente et repos bas', 1424, (-17.367, -52.889, 1.277)) (1.596703290939331, 'CR • Quinze marches de descente et repos bas', 1347, (-14.504, -52.126, 3.042)) 
+Objet le plus proche en visée (0.7259760499000549, 'Arc doubleau • ouest 2', 1767)
+Contrôles 5544 paires de rayons au sol et au plafond. 0 types d’écarts
+Images 1825 à 6912, numéros de la scène 23
+Scène 26 • Du réfectoire à l’Aumônerie 1631 objets
+Secteur contrôlé 3474999 triangles
+Caméra 5088 images. Distance 196.05 m. Vitesse maxi 1.543 m/s, image 1659
+Rotation max. 38.142 °/s, image 3838
+Hauteur libre minimale (2.0394705533981323, 'Ouest • portes jumelles', 'Ouest • huisseries et deux battants ouverts', 1372, (-53.0, -35.082, 1.484)) 
+Ressaut maximal (0.2019106149673462, 'MV • Vis • granit taillé des marches', 2980, (-30.728, -2.796, 1.346)) 
+Hauteurs optiques (1.1919066905975342, 'SE • Sept marches, repos et arc biaise vers le treuil', 107, (-32.942, -59.966, 0.252)) (1.6487380266189575, 'NS • Volée centrale', 1046, (-54.343, -44.889, 0.411)) 
+Objet le plus proche en visée (0.9134947657585144, 'MV • Cintres aux deux issues', 3835)
+Contrôles 15264 paires de rayons au sol et au plafond. 0 types d’écarts
+Réfectoire et retour des Hôtes, images 1 à 2232
+Scène 00 • Le Mont • master 6750 objets
+Secteur contrôlé 2158766 triangles
+Caméra 2232 images. Distance 91.33 m. Vitesse maxi 1.333 m/s, image 189
+Rotation max. 36.632 °/s, image 1241
+Dégagement radial minimal sur seize directions et quatre hauteurs (0.5900812149047852, 'HT • Descente • trois vantaux ouverts', 1299, 0.864, (7.832, -15.961, 2.83))
+Hauteur libre minimale (2.2348791360855103, 'Marches • trois volées et paliers', 'HT • Les trois portes du mur sud', 1375, (7.574, -13.33, 1.562)) 
+Ressaut maximal (0.1657710075378418, 'Marches • trois volées et paliers', 1402, (7.837, -12.358, 1.1)) 
+Hauteurs optiques (1.3408641815185547, 'Marches • trois volées et paliers', 888, (14.24, -16.448, 6.236)) (1.609424114227295, 'Marches • trois volées et paliers', 1081, (12.981, -18.656, 5.305)) 
+Objet le plus proche en visée (1.5227912664413452, 'HT • Descente • trois vantaux ouverts', 924)
+Contrôles 6696 paires de rayons au sol et au plafond. 0 types d’écarts
+Départ de la salle des Hôtes, images 1 à 1608
+Scène 00 • Le Mont • master 6750 objets
+Secteur contrôlé 2216860 triangles
+Caméra 1608 images. Distance 74.46 m. Vitesse maxi 1.584 m/s, image 706
+Rotation max. 28.795 °/s, image 1456
+Dégagement radial minimal sur seize directions et quatre hauteurs (0.2969281077384949, 'Dix piles, deux colonnes et supports des chapelles', 1581, 0.361, (19.633, -38.655, 2.944))
+Hauteur libre minimale (2.2348395586013794, 'Marches • trois volées et paliers', 'HT • Les trois portes du mur sud', 843, (4.864, -13.33, 1.581)) 
+Ressaut maximal (0.16579151153564453, 'Marches • trois volées et paliers', 878, (5.124, -14.595, 2.2)) 
+Hauteurs optiques (1.3825644254684448, 'Marches • trois volées et paliers', 795, (4.866, -11.656, 0.735)) (1.6027919054031372, 'Marches • trois volées et paliers', 877, (5.386, -14.559, 2.181)) 
+Objet le plus proche en visée (1.4836297035217285, 'Crochets et feuillages • colonnes de la salle', 683)
+Contrôles 4824 paires de rayons au sol et au plafond. 0 types d’écarts
+Scène 24, images 1 à 1848
+Scène 00 • Le Mont • master 6750 objets
+Secteur contrôlé 1957618 triangles
+Caméra 1848 images. Distance 70.58 m. Vitesse maxi 1.568 m/s, image 47
+Rotation max. 42.99 °/s, image 971
+Dégagement radial minimal sur seize directions et quatre hauteurs (0.2978596091270447, 'Dix piles, deux colonnes et supports des chapelles', 1, 0.361, (19.655, -38.68, 2.944))
+Hauteur libre minimale (2.044176459312439, 'Pavement • dalles à joints décalés', 'Mur nord • porte basse et lunette', 1584, (-20.587, -56.648, 0.984)) 
+Ressaut maximal (0.1730715036392212, 'CR • Quinze marches de descente et repos bas', 1329, (-13.876, -52.053, 3.286)) 
+Hauteurs optiques (1.249467134475708, 'CR • Quinze marches de descente et repos bas', 1424, (-17.367, -52.889, 1.277)) (1.596703290939331, 'CR • Quinze marches de descente et repos bas', 1347, (-14.504, -52.126, 3.042)) 
+Objet le plus proche en visée (0.7259760499000549, 'Arc doubleau • ouest 2', 1767)
+Contrôles 5544 paires de rayons au sol et au plafond. 0 types d’écarts
+Images 1825 à 6912, numéros de la scène 23
+Scène 00 • Le Mont • master 6750 objets
+Secteur contrôlé 3693486 triangles
+Caméra 5088 images. Distance 196.05 m. Vitesse maxi 1.543 m/s, image 1659
+Rotation max. 38.142 °/s, image 3838
+Hauteur libre minimale (2.0394705533981323, 'Ouest • portes jumelles', 'Ouest • huisseries et deux battants ouverts', 1372, (-53.0, -35.082, 1.484)) 
+Ressaut maximal (0.2019106149673462, 'MV • Vis • granit taillé des marches', 2980, (-30.728, -2.796, 1.346)) 
+Hauteurs optiques (1.1919066905975342, 'SE • Sept marches, repos et arc biaise vers le treuil', 107, (-32.942, -59.966, 0.252)) (1.6487380266189575, 'NS • Volée centrale', 1046, (-54.343, -44.889, 0.411)) 
+Objet le plus proche en visée (0.9134947657585144, 'MV • Cintres aux deux issues', 3835)
+Contrôles 15264 paires de rayons au sol et au plafond. 0 types d’écarts
+Validité des deux parcours True True
