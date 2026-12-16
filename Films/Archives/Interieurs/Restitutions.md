@@ -1,3 +1,11 @@
+# Les deux cryptes en visite
+
+[**Suivre les parcours**](https://bdubois-builds.github.io/mont-saint-michel-3d/variante-cryptes.html) · [Carnet A3](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Variante-Cryptes/Variante-Cryptes.pdf) · [Dossier Blender](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Variante-Cryptes-Atelier.zip) · [Installation et mesures](Variante-Cryptes/LIRE-MOI.md)
+
+Cette variante du master réunit les 32 scènes. Neuf marches rejoignent les Trente-Cierges. Deux paliers relient Saint-Martin aux Gros Piliers et à la Roue. Le lecteur superpose les tracés et indique la position et le regard de la caméra. Les niveaux restent à confirmer sous le transept. Le master Nord reste disponible dans son état initial.
+
+[![Le sanctuaire de Saint-Martin dans la variante](Variante-Cryptes/Rendus/24-0838.jpg)](https://bdubois-builds.github.io/mont-saint-michel-3d/variante-cryptes.html)
+
 # Le transept et ses cryptes
 
 [**Comparer les plans**](https://bdubois-builds.github.io/mont-saint-michel-3d/transept.html) · [Carnet A3](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Transept/Transept.pdf) · [Écorché Blender](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Transept/Transept.blend) · [Fiche de terrain](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Transept/Fiche-terrain.pdf) · [Méthode et mesures](Transept/LIRE-MOI.md) · [Dossier complet](https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/main/Films/Archives/Interieurs/Transept-Atelier.zip)
