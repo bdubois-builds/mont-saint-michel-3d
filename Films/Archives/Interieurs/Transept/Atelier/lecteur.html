@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Le transept et ses cryptes · Mont-Saint-Michel</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.46 system-ui,sans-serif;background:#f4f2eb;color:#18353a}main{max-width:1540px;margin:auto;padding:1.8vw 4vw 36px}a{color:#175555;text-underline-offset:4px}h1,h2{font:normal clamp(32px,4vw,60px)/1.04 Georgia,serif;letter-spacing:-.03em;margin:.22em 0 .42em}h2{font-size:28px;margin:0}header,nav,.row,#foot,.controls,.key{display:flex;align-items:center;flex-wrap:wrap;gap:12px 17px}header,#foot{justify-content:space-between}header{padding:8px 0 12px;border-bottom:1px solid #b9c4bc;font-size:14px}b,.k{font-weight:650}.k{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#11635c}nav{border-bottom:1px solid #acbbb4;gap:4px}button,select,input{accent-color:#10685f;cursor:pointer}button,select{font:inherit;color:inherit;border:1px solid #b0c2bb;border-radius:3px;background:white;padding:6px 10px;min-height:39px}button:hover{background:#e3e8df}nav button{border:0;background:transparent;border-radius:0;padding:12px 17px}button[aria-pressed=true]{background:#163c40;color:white}select{max-width:100%}.controls{padding:15px 0;font-size:14px}.controls label{display:flex;align-items:center;gap:7px}input[type=range]{width:min(145px,25vw);margin:0}#view{position:relative;border:1px solid #bcc6be;background:#fffef9}canvas{display:block;width:100%;height:clamp(370px,49vh,740px);touch-action:none;cursor:grab}canvas:active{cursor:grabbing}#tools{position:absolute;right:12px;top:12px;display:flex;gap:5px}#tools button{min-width:39px;font-size:17px;line-height:1.1}#status{position:absolute;top:13px;left:12px;color:white;background:#18353a;padding:5px 9px;font-size:14px}#explication{display:grid;grid-template-columns:1fr 1.75fr;gap:3vw;padding:19px 0}#key{font-size:14px;padding-top:9px}i{display:inline-block;width:11px;height:11px;margin-right:6px;border-radius:2px}p{margin:0 0 10px}#foot{border-top:1px solid #b9c4bc;padding-top:14px;font-size:14px}#foot a{font-weight:600}#des{max-width:70ch}small{color:#53696b}#cap{margin-left:auto;white-space:nowrap}details{margin:14px 0;max-width:88ch;font-size:15px}summary{font-weight:bold;cursor:pointer;margin-bottom:8px}[hidden]{display:none!important}#metric{font:34px Georgia;color:#963e26;white-space:nowrap;margin-top:10px}
+@media(max-width:700px){main{padding:12px}header{font-size:13px}h1{font-size:36px;margin-top:13px}nav{display:grid;grid-template-columns:1fr 1fr;gap:1px}nav button{padding:8px 4px;font-size:15px}canvas{height:330px}.controls{gap:10px}#tools{right:6px;top:7px}#tools button{font-size:15px;min-height:34px;min-width:34px}#status{top:48px}#explication{display:block;padding:14px 0}#metric{margin-bottom:12px;font-size:28px}select{font-size:15px}#cap{margin-left:0}#key{gap:4px 12px}#foot{justify-content:start}}
+</style>
+<main>
+<header><span class="k">Mont-Saint-Michel &nbsp; / &nbsp; Plans de restitution</span><span class="row"><a href="@@ROOT@@Transept.pdf">Carnet A3</a><a href="@@ROOT@@Transept.blend">Blender</a><a href="@@ZIP@@">Dossier complet</a></span></header>
+<h1>Le transept et ses cryptes</h1>
+<nav aria-label="Études"><button>01 &nbsp; Coupe</button><button>02 &nbsp; Cryptes</button><button>03 &nbsp; Église haute</button><button>04 &nbsp; Écorché 3D</button></nav>
+<div class="controls">
+<select id="doc" aria-label="Choisir le document"></select>
+<select id="cal" aria-label="Choisir le calage"><option value="local">Calage sur le chœur</option><option value="atlas">Calage de l’Atlas</option></select>
+<label id="alph">Archive <input id="op" type="range" min="0" max="100" value="68"><output id="value">68 %</output></label>
+<label id="show"><input type="checkbox" id="mesh" checked> Blender</label>
+<label id="sim"><input type="checkbox" id="move"> Essai de déplacement</label>
+</div>
+<div id="view"><canvas id="c" tabindex="0" aria-label="Plan interactif. Utiliser les flèches pour déplacer, plus et moins pour agrandir ou réduire, zéro pour recentrer."></canvas>
+<div id="tools"><button aria-label="Réduire">−</button><button aria-label="Agrandir">+</button><button aria-label="Recentrer">Cadrer</button></div>
+<span id="status" role="status">Chargement</span></div>
+<div class="key" id="key"></div>
+<div id="explication" aria-live="polite"><div><h2 id="heading"></h2><div id="metric"></div></div><div><p id="des"></p><small id="note"></small></div></div>
+<div id="foot"><div class="row"><a href="@@ROOT@@Pointes.csv">Pointés</a><a href="@@ROOT@@Raccords.csv">Seuils</a><a href="@@ROOT@@Sources.csv">Sources</a><a id="original" href="#">Original</a></div><small>Glisser pour explorer. Utiliser + ou − pour changer d’échelle.</small></div>
+<details><summary>Méthode et limites</summary>
+<p>Le nord est à gauche. Les lignes représentent les maillages fixes du master Nord. La coupe suit l’axe de la croisée. Les plans coupent à Z = 73,042 et 82,142 m dans le repère de projet. Ces altitudes ne sont pas rattachées au nivellement général de la France.</p>
+<p>Le repère local reprend le milieu des deux appuis orientaux du chœur et l’orientation de leur paire. L’Atlas s’appuie sur les Chevaliers ou le cloître. L’échelle est identique dans les deux modes. Sur le plan de Desquesmes, la distance entre les files de piles de la croisée donne l’échelle. Les largeurs comparent des points homologues dans la limite de la lecture des scans.</p>
+<p>L’essai vertical maintient le haut du dallage à 80,61 m. L’essai en plan rapproche latéralement les axes d’absides. Chaque essai isole une direction et conserve en tirets les profils de départ. Les couloirs, les autres pièces et les trajectoires restent fixes. Aucune hypothèse n’est appliquée au master.</p>
+<p>Plans de Desquesmes, Corroyer et Gout, BnF et Archives de la Manche. Modèle et dessins © Mont-Saint-Michel — La Traversée, CC BY 4.0. Les reproductions ont leurs propres crédits au registre.</p></details>
+</main><script>
+const D=@@DATA@@,T=@@LINES@@,root='@@ROOT@@',el=id=>document.getElementById(id),cv=el('c'),ctx=cv.getContext('2d'),nav=[...document.querySelectorAll('nav button')],sel=el('doc')
+const pages=[{T478:'Corroyer · Coupe du transept'},{D148:'Corroyer · 1873 · 28 Fi 148',C16:'Corroyer · 1877 · Fig. 16',G392:'Gout · 1910 · Pl. XXXV'},{D137:'Corroyer · 1873 · 28 Fi 137',C17:'Corroyer · 1877 · Fig. 17',B1:'Desquesmes · 1833'},{1:'Ensemble · Master',2:'Ensemble · Essai',3:'Saint-Martin · Master',4:'Saint-Martin · Essai'}]
+const colors={TC:'#006359',SM:'#b13e16',Dalle:'#a11637',Bati:'#0a2936',Gros:'#6f5541',Peau:'#60686b'}
+let mode=0,key='',im,ready=false,zoom=1,X=0,Y=0,start,ww,hh,factor,ox,oy
+const f=x=>x.toLocaleString('fr-FR',{minimumFractionDigits:2,maximumFractionDigits:2})
+function reset(){zoom=1;X=Y=0;draw()}
+function tab(i){mode=i;nav.forEach((b,j)=>b.setAttribute('aria-pressed',i===j));sel.replaceChildren(...Object.entries(pages[i]).map(([k,n])=>new Option(n,k)));el('mesh').checked=true;el('move').checked=false;update()}
+function update(){
+ key=sel.value;el('cal').hidden=mode===3||mode===0||key==='B1';el('sim').hidden=mode>1;el('show').hidden=el('alph').hidden=mode===3;sel.hidden=mode===0
+ const pic=root+(mode===3?'Rendus/Coupe-'+key+'.png':'Documents/'+key+'.jpg')
+ el('original').href=pic;ready=false;el('status').hidden=false;el('status').textContent='Chargement…'
+ const next=new Image();im=next
+ next.onload=()=>{if(next!==im)return;ready=true;el('status').hidden=true;draw()}
+ next.onerror=()=>{if(next===im)el('status').textContent='Document indisponible'}
+ next.src=pic;reset()
+}
+function draw(){
+ const p=D.plans[key],show=el('mesh').checked,move=show&&el('move').checked&&mode<2,cal=el('cal').value
+ const g=mode===0?D.coupes.T478.matrice:p?.[cal]
+ const dpr=Math.min(2,devicePixelRatio||1);ww=cv.clientWidth;hh=cv.clientHeight
+ cv.width=ww*dpr;cv.height=hh*dpr;ctx.scale(dpr,dpr);ctx.fillStyle='#fdfbf6';ctx.fillRect(0,0,ww,hh)
+ let cy=mode===0?81.2:0,scale=Math.min(ww/45.7,hh/(mode===0?26:19))
+ factor=scale*zoom;ox=ww/2+X;oy=hh/2+Y+cy*factor
+ const sx=x=>x*factor+ox,sy=y=>oy-y*factor
+ el('value').textContent=el('op').value+' %';el('move').disabled=!show
+ if(ready){
+    ctx.save()
+    if(mode===3){const k=Math.min(ww/im.width,hh/im.height)*zoom;ctx.drawImage(im,(ww-im.width*k)/2+X,(hh-im.height*k)/2+Y,im.width*k,im.height*k)}
+    else{const [[a,b,t],[c,d,u]]=g;ctx.transform(factor*a,-factor*c,factor*b,-factor*d,sx(t),sy(u));ctx.globalAlpha=el('op').value/100;ctx.drawImage(im,0,0)}
+    ctx.restore()
+ }
+ function line(a,b,c,d,color,width=1,ds=[]){ctx.strokeStyle=color;ctx.lineWidth=width;ctx.setLineDash(ds);ctx.beginPath();ctx.moveTo(sx(a),sy(b));ctx.lineTo(sx(c),sy(d));ctx.stroke();ctx.setLineDash([])}
+ const t=mode===0?'Axe':mode===1?'Bas':'Haut'
+ if(mode!==3&&show){
+    line(0,-11,0,112,'#667473',.9,[4,5])
+    const drawPaths=(g,L,dx,dy,ghost)=>{
+      ctx.strokeStyle=colors[g]||colors.Bati;ctx.lineWidth=Math.min(2.4,Math.max(.8,.042*factor))
+      ctx.globalAlpha=ghost?.5:g==='Peau'?.45:1;ctx.setLineDash(ghost?[4,4]:[]);ctx.beginPath()
+      for(let path of L)for(let j=0;j<path.length;j++){let [x,y]=path[j];if(!j)ctx.moveTo(sx(x+dx),sy(y+dy));else ctx.lineTo(sx(x+dx),sy(y+dy))}ctx.stroke();ctx.globalAlpha=1;ctx.setLineDash([])
+    }
+    for(const [group,name,L] of T[t]){
+      const offset=move&&(group==='TC'||group==='SM')
+      let ds=0,dz=0
+      if(offset&&mode===0)dz=D.simulations[group].hausse
+      if(offset&&mode===1){const [id,[u,v],z]=p.points[group==='TC'?0:1],[[a,b,r]]=g,[i,j]=p.originaux[group==='TC'?0:1];ds=a*i+b*j+r-z}
+      if(offset)drawPaths(group,L,0,0,true)
+      drawPaths(group,L,ds,dz,false)
+    }
+    if(p)for(let j=0;j<p.points.length;j++){
+       const [u,v]=p.originaux[j],[[a,b,r],[c,d,l]]=g,x=sx(a*u+b*v+r),y=sy(c*u+d*v+l)
+       ctx.beginPath();ctx.arc(x,y,5,0,2*Math.PI);ctx.strokeStyle='white';ctx.lineWidth=2;ctx.fillStyle='#ac2046';ctx.fill();ctx.stroke()
+    }
+ }
+ if(mode!==3){
+   let n=5;while(n*factor>ww*.29)n/=2
+   let b=hh-15;ctx.fillStyle='#ffffffeb';ctx.fillRect(8,b-26,n*factor+24,35);ctx.fillStyle='#14343a';ctx.fillRect(20,b,n*factor,2);ctx.fillRect(20,b-4,2,6);ctx.fillRect(20+n*factor-2,b-4,2,6);ctx.font='bold 12px system-ui';ctx.fillText(String(n).replace('.',',')+' m',20,b-9)
+ }
+ let H=['Sous le dallage','Les deux absides','Les bras du transept',+key>2?'Saint-Martin':'Vue depuis l’ouest'][mode]
+ let m=['1,44 m d’écart',p?.largeur?f(p.largeur)+' m sur le plan':'',p?.largeur?f(p.largeur)+' m sur le plan':'',+key%2?'État du master':'Essai de calage'][mode]
+ let desc=[
+ move?'En gardant le dallage fixe, les profils montent de 2,92 m au nord et de 1,48 m au sud. La voûte sud chevauche alors la dalle de 29 cm au maximum dans la zone testée.':'Sur le dessin, le sol nord est environ 74 cm au-dessus du sol sud. Dans Blender, il est 70 cm plus bas. Activer l’essai pour aligner chaque sol sur le profil de Corroyer.',
+ move?'Chaque abside est décalée vers son axe sur le dessin. Les traits interrompus gardent les positions de départ. Observer les portes à l’ouest des Trente-Cierges et à l’est de Saint-Martin.':'Les axes des absides sont distants de 24,16 m dans Blender. Sur les trois plans, ils sont plus éloignés. Changer le calage permet de voir comment l’écart se répartit entre les deux cryptes.',
+ 'Le modèle mesure 37,04 m entre les faces intérieures des pignons aux stations retenues. Les écarts sont plus faibles que dans les cryptes. Les transformations conservent les proportions de chaque plan.',
+ +key%2?'Les volumes colorés sont extraits du master. Les bandes claires ferment graphiquement les faces ouvertes par la coupe. Le blanc entre la voûte et la dalle représente une partie sans géométrie dans cet extrait.':'La facette rouge matérialise la pénétration dans la dalle sur le plan de coupe. L’essai porte sur les hauteurs seules. Il ne modifie aucune scène de visite.'
+ ][mode]
+ el('heading').textContent=H;el('metric').textContent=m;el('des').textContent=desc
+ el('note').textContent=mode===3?'Rendu fixe de l’écorché Blender. Les quatre vues sont accessibles dans le menu.':mode===0?'Corroyer, AD50 · 1 Fi 5-478. Deux pixels par trait donnent une sensibilité de ± 0,37 m par différence.':key==='B1'?'Desquesmes, BnF. Échelle relative déduite des quatre piles de croisée.':cal==='local'?'Origine sur les supports orientaux du chœur. Les points rouges indiquent les repères de la feuille.':'Calage de l’Atlas sur la Merveille. Les positions individuelles peuvent se décaler de plusieurs mètres.'
+ const legend=mode===2?[['#0a2936','Transept'],['#ac2046','Pointé']]:[['#006359','Trente-Cierges'],['#b13e16','Saint-Martin'],[mode===1?'#ac2046':'#0a2936',mode===1?'Pointé':'Abbatiale']]
+ el('key').innerHTML=legend.map(([k,v])=>'<span><i style="background:'+k+'"></i>'+v+'</span>').join('')+(move?'<span>┄ Position initiale</span>':'')+'<span id="cap">Nord à gauche</span>'
+}
+function mag(k){let a=Math.min(10,Math.max(.8,k*zoom));X*=a/zoom;Y*=a/zoom;zoom=a;draw()}
+nav.forEach((b,i)=>b.onclick=()=>tab(i));sel.onchange=update
+for(let id of ['cal','op','mesh','move'])el(id).oninput=draw
+const tools=[...el('tools').children];tools[0].onclick=()=>mag(1/1.45);tools[1].onclick=()=>mag(1.45);tools[2].onclick=reset
+cv.onpointerdown=e=>{start=[e.clientX-X,e.clientY-Y];cv.setPointerCapture(e.pointerId)}
+cv.onpointermove=e=>{if(!start)return;X=e.clientX-start[0];Y=e.clientY-start[1];draw()}
+cv.onlostpointercapture=cv.onpointerup=cv.onpointercancel=()=>start=null
+cv.onkeydown=e=>{if(!['ArrowLeft','ArrowRight','ArrowDown','ArrowUp','+','-','0','='].includes(e.key))return;e.preventDefault();if(e.key==='0')reset();else if(e.key.length===1)mag(e.key==='-'?1/1.35:1.35);else{X+=e.key==='ArrowRight'?-40:e.key==='ArrowLeft'?40:0;Y+=e.key==='ArrowUp'?40:e.key==='ArrowDown'?-40:0;draw()}}
+window.addEventListener('resize',draw);tab(0)
+</script></html>
