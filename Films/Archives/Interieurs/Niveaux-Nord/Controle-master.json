@@ -1,0 +1,259 @@
+{
+ "master": "80b13838f0ae7ccdb8c88c6e4c840d8ab83393f0ba32b0787e7007f2abc998d8",
+ "blender": "4.5.17 LTS",
+ "liens": [
+  "//../Aquilon/Aquilon-et-Promenoir.blend",
+  "//../Degre-nord-sud/Galerie-nord-sud.blend",
+  "//../Aquilon/Mont-Saint-Michel-Aquilon.blend",
+  "//../Cryptes/Mont-Saint-Michel-Cryptes.blend",
+  "//../Degre-nord-sud/Mont-Saint-Michel-Galerie.blend",
+  "//../Hotes/Mont-Saint-Michel-Hotes.blend",
+  "//../Merveille/Mont-Saint-Michel-Merveille.blend",
+  "//../Mont-Saint-Michel-Notre-Dame.blend",
+  "//../Refectoire/Mont-Saint-Michel-Refectoire.blend"
+ ],
+ "scenes_modifiees": [
+  "00 • Le Mont • master",
+  "01 • Vol • 2088 poses",
+  "02 • Hôtes • 15 s",
+  "03 • Réfectoire et Gros Piliers • 25 s",
+  "18 • Aquilon • Traversée 32 s",
+  "18 • Aquilon • Vues",
+  "22 • De la Roue à l’Aquilon • 112 s",
+  "23 • De la Roue à l’Aumônerie",
+  "24 • Des Gros Piliers à l’Aumônerie",
+  "25 • Des Hôtes à l’Aumônerie",
+  "26 • Du réfectoire à l’Aumônerie",
+  "27 • Du cloître à l’Aumônerie"
+ ],
+ "tests": 9620,
+ "effet": 2257,
+ "profondeur_avant": 0.11400007750771302,
+ "profondeur_apres": 0.009000058434226688,
+ "sondes_22_corrigees": [
+  [
+   2120,
+   0.25,
+   67.71799,
+   67.823
+  ],
+  [
+   2121,
+   0.25,
+   67.71799,
+   67.823
+  ],
+  [
+   2122,
+   0.25,
+   67.71799,
+   67.823
+  ],
+  [
+   2123,
+   0.25,
+   67.71799,
+   67.823
+  ],
+  [
+   2124,
+   0.25,
+   67.71799,
+   67.823
+  ]
+ ],
+ "scenes": {
+  "00 • Le Mont • master": [
+   6790,
+   1,
+   1721,
+   "Traversée • plan-séquence"
+  ],
+  "01 • Vol • 2088 poses": [
+   6739,
+   1,
+   2088,
+   "V19 • Entre la pierre et la lumière"
+  ],
+  "02 • Hôtes • 15 s": [
+   6742,
+   1,
+   360,
+   "01 • Les deux vaisseaux"
+  ],
+  "03 • Réfectoire et Gros Piliers • 25 s": [
+   6743,
+   1,
+   600,
+   "01 • Le berceau de chêne"
+  ],
+  "10 • Saint-Martin • 15 s": [
+   59,
+   1,
+   360,
+   "SM • Découverte du sanctuaire"
+  ],
+  "10 • Saint-Martin • Vues": [
+   56,
+   1,
+   250,
+   "SM 01 • Vers le sanctuaire"
+  ],
+  "11 • Roue • 15 s": [
+   140,
+   1,
+   360,
+   "01 • Le long de la fosse"
+  ],
+  "11 • Roue • Vues": [
+   137,
+   1,
+   250,
+   "R. 01 • Le treuil du Saut-Gaultier"
+  ],
+  "12 • Promenoir • 15 s": [
+   117,
+   1,
+   360,
+   "01 • La nef du nord"
+  ],
+  "12 • Promenoir • Vues": [
+   114,
+   1,
+   250,
+   "Pm. 01 • Entre les deux nefs"
+  ],
+  "13 • Chevaliers • 15 s": [
+   236,
+   1,
+   360,
+   "I • La traversée"
+  ],
+  "13 • Chevaliers • Vues": [
+   236,
+   1,
+   360,
+   "Ch. 01 • La cheminée et le grand jour"
+  ],
+  "14 • Saint-Étienne • 15 s": [
+   141,
+   1,
+   360,
+   "SE • Les quatre travées"
+  ],
+  "14 • Saint-Étienne • Vues": [
+   138,
+   1,
+   250,
+   "SE 01 • Les quatre travées"
+  ],
+  "15 • Aumônerie • 15 s": [
+   126,
+   1,
+   360,
+   "AU • La file des piles"
+  ],
+  "15 • Aumônerie • Vues": [
+   123,
+   1,
+   250,
+   "AU 01 • Lumière sur les deux nefs"
+  ],
+  "16 • Cellier • 15 s": [
+   138,
+   1,
+   360,
+   "CL • Au centre des piles"
+  ],
+  "16 • Cellier • Vues": [
+   135,
+   1,
+   250,
+   "CL 01 • Les trois nefs"
+  ],
+  "17 • Notre-Dame-sous-Terre • 15 s": [
+   87,
+   1,
+   360,
+   "ND • La nef et les bancs"
+  ],
+  "17 • Notre-Dame-sous-Terre • Vues": [
+   84,
+   1,
+   250,
+   "ND 01 • La nef sud"
+  ],
+  "18 • Aquilon • Traversée 32 s": [
+   206,
+   1,
+   768,
+   "AQ • Du promenoir à la porte basse"
+  ],
+  "18 • Aquilon • Vues": [
+   205,
+   1,
+   250,
+   "AQ 01 • Les deux nefs"
+  ],
+  "19 • Du Cellier à l’Aumônerie • 9 s": [
+   192,
+   1,
+   216,
+   "19 • Du Cellier à l’Aumônerie • 9 s"
+  ],
+  "20 • De Saint-Étienne à la Roue • 10 s": [
+   140,
+   1,
+   240,
+   "20 • De Saint-Étienne à la Roue • 10 s"
+  ],
+  "21 • Galerie nord-sud • Vues": [
+   73,
+   1,
+   250,
+   "NS 01 • Le grand degré"
+  ],
+  "22 • De la Roue à l’Aquilon • 112 s": [
+   416,
+   1,
+   2688,
+   "NS • De la Roue à l’Aquilon"
+  ],
+  "23 • De la Roue à l’Aumônerie": [
+   889,
+   1,
+   5088,
+   "MV • De la Roue à l’Aumônerie"
+  ],
+  "24 • Des Gros Piliers à l’Aumônerie": [
+   999,
+   1,
+   6912,
+   "CR • Des Gros Piliers à l’Aumônerie"
+  ],
+  "25 • Des Hôtes à l’Aumônerie": [
+   1100,
+   1,
+   8496,
+   "HT • Des Hôtes à l’Aumônerie"
+  ],
+  "26 • Du réfectoire à l’Aumônerie": [
+   1632,
+   1,
+   10704,
+   "RF • Du réfectoire à l’Aumônerie"
+  ],
+  "27 • Du cloître à l’Aumônerie": [
+   3220,
+   1,
+   12000,
+   "CL • Du cloître à l’Aumônerie"
+  ],
+  "28 • Notre-Dame des Trente-Cierges": [
+   52,
+   1,
+   768,
+   "TC • Parcours • Du vestibule à l’autel"
+  ]
+ }
+}
