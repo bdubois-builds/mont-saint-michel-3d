@@ -1,0 +1,43 @@
+{
+ "nom": "Chevet-4K.mp4",
+ "sha256": "d5060c1b4cf52af08b2e9bfd1027f56a970a5d8a77f67cdee197f2601e14054f",
+ "octets": 42888764,
+ "duree": 10,
+ "flux": {
+  "codec_name": "h264",
+  "width": 3840,
+  "height": 2160,
+  "pix_fmt": "yuv420p",
+  "color_space": "bt709",
+  "avg_frame_rate": "24/1",
+  "nb_frames": "240",
+  "disposition": {
+   "default": 1,
+   "dub": 0,
+   "original": 0,
+   "comment": 0,
+   "lyrics": 0,
+   "karaoke": 0,
+   "forced": 0,
+   "hearing_impaired": 0,
+   "visual_impaired": 0,
+   "clean_effects": 0,
+   "attached_pic": 0,
+   "timed_thumbnails": 0,
+   "non_diegetic": 0,
+   "captions": 0,
+   "descriptions": 0,
+   "metadata": 0,
+   "dependent": 0,
+   "still_image": 0,
+   "multilayer": 0
+  },
+  "tags": {
+   "language": "und",
+   "handler_name": "VideoHandler",
+   "vendor_id": "[0][0][0][0]",
+   "encoder": "Lavc63.1.102 libx264"
+  }
+ },
+ "images_verifiees": 240
+}

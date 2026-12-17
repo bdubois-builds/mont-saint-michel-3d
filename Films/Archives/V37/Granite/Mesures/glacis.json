@@ -1,0 +1,150 @@
+{
+ "image": 150,
+ "repere": "x,y depuis le coin supérieur gauche de la vue UHD",
+ "points": {
+  "2690,990": {
+   "objet": "Arcs-boutants • 02",
+   "indice": 2050,
+   "shader": "Dentelle V37 • granite et patine de versant",
+   "point": [
+    18.118553161621094,
+    -10.002586364746094,
+    100.31050109863281
+   ],
+   "normale": [
+    0.28806787729263306,
+    -0.9364628791809082,
+    0.20013545453548431
+   ],
+   "inclinaison_deg": 78.46,
+   "distance": 4.6489,
+   "z": 100.3105
+  },
+  "2690,1060": {
+   "objet": "Arcs-boutants • 02",
+   "indice": 2100,
+   "shader": "Dentelle V37 • granite et patine de versant",
+   "point": [
+    18.127866744995117,
+    -10.036819458007812,
+    100.22125244140625
+   ],
+   "normale": [
+    0.22847069799900055,
+    -0.7427176833152771,
+    0.6294217109680176
+   ],
+   "inclinaison_deg": 50.99,
+   "distance": 4.6143,
+   "z": 100.2213
+  },
+  "2690,1180": {
+   "objet": "Arcs-boutants • 02",
+   "indice": 2100,
+   "shader": "Dentelle V37 • granite et patine de versant",
+   "point": [
+    18.158369064331055,
+    -10.151983261108398,
+    100.07428741455078
+   ],
+   "normale": [
+    0.22847069799900055,
+    -0.7427176833152771,
+    0.6294217109680176
+   ],
+   "inclinaison_deg": 50.99,
+   "distance": 4.5004,
+   "z": 100.0743
+  },
+  "2690,1290": {
+   "objet": "Arcs-boutants • 02",
+   "indice": 2100,
+   "shader": "Dentelle V37 • granite et patine de versant",
+   "point": [
+    18.185016632080078,
+    -10.252595901489258,
+    99.94589233398438
+   ],
+   "normale": [
+    0.22847069799900055,
+    -0.7427176833152771,
+    0.6294217109680176
+   ],
+   "inclinaison_deg": 50.99,
+   "distance": 4.4051,
+   "z": 99.9459
+  },
+  "2690,1320": {
+   "objet": "Arcs-boutants • 02",
+   "indice": 2099,
+   "shader": "Dentelle V37 • granite et patine de versant",
+   "point": [
+    18.18719482421875,
+    -10.260284423828125,
+    99.91009521484375
+   ],
+   "normale": [
+    0.2923314869403839,
+    -0.9503176808357239,
+    0.10695037990808487
+   ],
+   "inclinaison_deg": 83.86,
+   "distance": 4.4002,
+   "z": 99.9101
+  },
+  "2690,1440": {
+   "objet": "Arcs-boutants • 02",
+   "indice": 2099,
+   "shader": "Dentelle V37 • granite et patine de versant",
+   "point": [
+    18.191789627075195,
+    -10.2750825881958,
+    99.76605224609375
+   ],
+   "normale": [
+    0.2923314869403839,
+    -0.9503176808357239,
+    0.10695037990808487
+   ],
+   "inclinaison_deg": 83.86,
+   "distance": 4.4002,
+   "z": 99.7661
+  },
+  "2470,1160": {
+   "objet": "Arcs-boutants • 02",
+   "indice": 2050,
+   "shader": "Dentelle V37 • granite et patine de versant",
+   "point": [
+    17.866235733032227,
+    -10.126922607421875,
+    100.09188842773438
+   ],
+   "normale": [
+    0.28806787729263306,
+    -0.9364628791809082,
+    0.2001354694366455
+   ],
+   "inclinaison_deg": 78.46,
+   "distance": 4.6049,
+   "z": 100.0919
+  },
+  "2950,1160": {
+   "objet": "Arcs-boutants • 02",
+   "indice": 2050,
+   "shader": "Dentelle V37 • granite et patine de versant",
+   "point": [
+    18.43640899658203,
+    -9.95052719116211,
+    100.0965805053711
+   ],
+   "normale": [
+    0.28806787729263306,
+    -0.9364628791809082,
+    0.20013545453548431
+   ],
+   "inclinaison_deg": 78.46,
+   "distance": 4.6358,
+   "z": 100.0966
+  }
+ }
+}

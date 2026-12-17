@@ -1,0 +1,113 @@
+{
+ "V36_identique_a_V37": true,
+ "details": {
+  "Arcs-boutants • 01": {
+   "aretes": 118,
+   "nombre_de_faces_par_arete": {
+    "1": 118
+   },
+   "altitudes": [
+    90.73,
+    105.91
+   ],
+   "distance_min_echantillonnee_aux_pinacles": 0.0,
+   "empreinte": "12e10d950015eb9757edc442e3dca727e68a97501b4956a61b34e470a381ff79"
+  },
+  "Arcs-boutants • 02": {
+   "aretes": 114,
+   "nombre_de_faces_par_arete": {
+    "1": 114
+   },
+   "altitudes": [
+    90.73,
+    105.91
+   ],
+   "distance_min_echantillonnee_aux_pinacles": 0.0,
+   "empreinte": "a7d09382e370733c68490f8d9c4a6c5c999b4642a52f21efea23aa77515b9fa4"
+  },
+  "Arcs-boutants • 04": {
+   "aretes": 106,
+   "nombre_de_faces_par_arete": {
+    "1": 106
+   },
+   "altitudes": [
+    90.73,
+    105.91
+   ],
+   "distance_min_echantillonnee_aux_pinacles": 0.0,
+   "empreinte": "e6ab2690c641d4c1947fce3e8c5fe574a5e4148152d4f5a102952e0e7590fc47"
+  },
+  "Arcs-boutants • 05": {
+   "aretes": 46,
+   "nombre_de_faces_par_arete": {
+    "1": 46
+   },
+   "altitudes": [
+    90.73,
+    105.9
+   ],
+   "distance_min_echantillonnee_aux_pinacles": 0.0036,
+   "empreinte": "d84437e8a006a61823bd5c33d209fe22f99b82ce214aa2bcdbdc9b06eb7ccb34"
+  },
+  "Arcs-boutants • 06": {
+   "aretes": 46,
+   "nombre_de_faces_par_arete": {
+    "1": 46
+   },
+   "altitudes": [
+    90.73,
+    105.9
+   ],
+   "distance_min_echantillonnee_aux_pinacles": 0.0055,
+   "empreinte": "bf09661b73ac5e18cc68e824b867a71c05a04be4e6073b36144b97c4e00c8b42"
+  },
+  "Arcs-boutants • 07": {
+   "aretes": 46,
+   "nombre_de_faces_par_arete": {
+    "1": 46
+   },
+   "altitudes": [
+    90.73,
+    105.9
+   ],
+   "distance_min_echantillonnee_aux_pinacles": 0.0013,
+   "empreinte": "9a2ec68fc4d192d7c958bcd2d8c091501ff6810a6b43fe413a0e861d1f4da303"
+  },
+  "Arcs-boutants • 08": {
+   "aretes": 44,
+   "nombre_de_faces_par_arete": {
+    "1": 44
+   },
+   "altitudes": [
+    91.48,
+    105.9
+   ],
+   "distance_min_echantillonnee_aux_pinacles": 0.002,
+   "empreinte": "34b910ecd54b8f475545a790f689852c69f08c67e490ceb282f88c7617db7aa1"
+  },
+  "Arcs-boutants • 09": {
+   "aretes": 86,
+   "nombre_de_faces_par_arete": {
+    "1": 86
+   },
+   "altitudes": [
+    91.48,
+    105.9
+   ],
+   "distance_min_echantillonnee_aux_pinacles": 0.0059,
+   "empreinte": "dd6dfe9b60aaacdeb7c599a426671d69e36c92ac14953f70338fcfe6616cbad1"
+  },
+  "Arcs-boutants • 10": {
+   "aretes": 108,
+   "nombre_de_faces_par_arete": {
+    "1": 108
+   },
+   "altitudes": [
+    91.48,
+    105.91
+   ],
+   "distance_min_echantillonnee_aux_pinacles": 0.0,
+   "empreinte": "2e6efe10d564c7a82fff7737f43b058e79c3b8ce4bbb001de851a176fd34c385"
+  }
+ }
+}

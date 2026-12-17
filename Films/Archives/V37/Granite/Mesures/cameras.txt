@@ -1,0 +1,2 @@
+240 visées vérifiées. Écart maximal de direction au centre (px) 0.03187240834820725
+Erreur de pointage de la vue E03 (px) 0.0004637793074833618

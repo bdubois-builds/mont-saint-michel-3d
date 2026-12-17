@@ -1,0 +1,158 @@
+{
+ "elevation": {
+  "avant": {
+   "pointe_bas": {
+    "Ydiff": 25.45,
+    "Y": 19.28,
+    "Ysans": 17.63,
+    "haut": "Pointe",
+    "bas": "Soubassement"
+   },
+   "pointe_fut": {
+    "Ydiff": 7.4,
+    "Y": 4.73,
+    "Ysans": -1.09,
+    "haut": "Pointe",
+    "bas": "Fut"
+   },
+   "pointe_support": {
+    "Ydiff": 22.16,
+    "Y": 18.43,
+    "Ysans": 19.4,
+    "haut": "Pointe",
+    "bas": "Support"
+   },
+   "au_joint": {
+    "Ydiff": 13.85,
+    "Y": 14.26,
+    "Ysans": 21.55,
+    "haut": "Fut",
+    "bas": "Appui"
+   },
+   "fleuron": {
+    "Ydiff": 4.11,
+    "Y": -39.13,
+    "Ysans": -23.86,
+    "haut": "Pointe",
+    "bas": "Fleuron"
+   },
+   "soleil": {
+    "Fleuron": 52.79,
+    "Pointe": 62.26,
+    "Couronne": 64.9,
+    "Fut": 64.35,
+    "Appui": 62.08,
+    "Soubassement": 62.78,
+    "Support": 61.94
+   }
+  },
+  "apres": {
+   "pointe_bas": {
+    "Ydiff": 8.81,
+    "Y": 4.01,
+    "Ysans": 3.6,
+    "haut": "Pointe",
+    "bas": "Soubassement"
+   },
+   "pointe_fut": {
+    "Ydiff": 8.85,
+    "Y": 6.1,
+    "Ysans": 0.01,
+    "haut": "Pointe",
+    "bas": "Fut"
+   },
+   "pointe_support": {
+    "Ydiff": 4.81,
+    "Y": 2.53,
+    "Ysans": 4.57,
+    "haut": "Pointe",
+    "bas": "Support"
+   },
+   "au_joint": {
+    "Ydiff": -5.15,
+    "Y": -3.06,
+    "Ysans": 4.3,
+    "haut": "Fut",
+    "bas": "Appui"
+   },
+   "fleuron": {
+    "Ydiff": 2.86,
+    "Y": -40.17,
+    "Ysans": -24.28,
+    "haut": "Pointe",
+    "bas": "Fleuron"
+   },
+   "soleil": {
+    "Fleuron": 52.24,
+    "Pointe": 62.27,
+    "Couronne": 64.93,
+    "Fut": 64.43,
+    "Appui": 61.73,
+    "Soubassement": 62.42,
+    "Support": 61.52
+   }
+  }
+ },
+ "geometrie": {
+  "pinacles": 40,
+  "appuis": 11,
+  "sommets_verifies_par_maillage": 83,
+  "faces_ardoise": 25,
+  "appuis_a_aretes_non_manifold": [
+   "Arcs-boutants • 01",
+   "Arcs-boutants • 02",
+   "Arcs-boutants • 04",
+   "Arcs-boutants • 05",
+   "Arcs-boutants • 06",
+   "Arcs-boutants • 07",
+   "Arcs-boutants • 08",
+   "Arcs-boutants • 09",
+   "Arcs-boutants • 10"
+  ]
+ },
+ "plans": [
+  {
+   "plan": 1,
+   "points": 73750,
+   "suivis": 72561,
+   "mediane": 1.5048,
+   "p95_median": 5.2878,
+   "pic_p95": 6.2378,
+   "image": 37
+  },
+  {
+   "plan": 2,
+   "points": 73750,
+   "suivis": 71078,
+   "mediane": 0.9259,
+   "p95_median": 3.0063,
+   "pic_p95": 3.2555,
+   "image": 97
+  },
+  {
+   "plan": 3,
+   "points": 73750,
+   "suivis": 63982,
+   "mediane": 1.1899,
+   "p95_median": 4.45,
+   "pic_p95": 5.6184,
+   "image": 154,
+   "verre": {
+    "min": 76.27857,
+    "max": 80.06167,
+    "difference_mediane": 0.3181,
+    "difference_max": 1.18595,
+    "image": 176
+   }
+  },
+  {
+   "plan": 4,
+   "points": 73750,
+   "suivis": 68849,
+   "mediane": 1.0121,
+   "p95_median": 3.309,
+   "pic_p95": 3.5769,
+   "image": 213
+  }
+ ]
+}
