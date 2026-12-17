@@ -1,0 +1,796 @@
+{
+ "Arcs-boutants • 01": {
+  "altitudes": [
+   90.73,
+   106.16
+  ],
+  "aretes_non_manifold": 118,
+  "aretes_sens_incoherent": 0,
+  "triangles_mesures": 4140,
+  "rapport_uv_sur_m2": [
+   0.99996,
+   1.0,
+   1.00003
+  ]
+ },
+ "Arcs-boutants • 02": {
+  "altitudes": [
+   90.73,
+   106.16
+  ],
+  "aretes_non_manifold": 114,
+  "aretes_sens_incoherent": 0,
+  "triangles_mesures": 4136,
+  "rapport_uv_sur_m2": [
+   0.99996,
+   1.0,
+   1.00004
+  ]
+ },
+ "Escalier de dentelle": {
+  "altitudes": [
+   90.46,
+   107.18
+  ],
+  "aretes_non_manifold": 0,
+  "aretes_sens_incoherent": 0,
+  "triangles_mesures": 4028,
+  "rapport_uv_sur_m2": [
+   0.99995,
+   1.0,
+   1.00004
+  ]
+ },
+ "Arcs-boutants • 04": {
+  "altitudes": [
+   90.73,
+   106.16
+  ],
+  "aretes_non_manifold": 106,
+  "aretes_sens_incoherent": 0,
+  "triangles_mesures": 2257,
+  "rapport_uv_sur_m2": [
+   0.99997,
+   1.0,
+   1.00004
+  ]
+ },
+ "Arcs-boutants • 05": {
+  "altitudes": [
+   90.73,
+   106.16
+  ],
+  "aretes_non_manifold": 46,
+  "aretes_sens_incoherent": 0,
+  "triangles_mesures": 2392,
+  "rapport_uv_sur_m2": [
+   0.99997,
+   1.0,
+   1.00004
+  ]
+ },
+ "Arcs-boutants • 06": {
+  "altitudes": [
+   90.73,
+   106.16
+  ],
+  "aretes_non_manifold": 46,
+  "aretes_sens_incoherent": 0,
+  "triangles_mesures": 2392,
+  "rapport_uv_sur_m2": [
+   0.99996,
+   1.0,
+   1.00004
+  ]
+ },
+ "Arcs-boutants • 07": {
+  "altitudes": [
+   90.73,
+   106.16
+  ],
+  "aretes_non_manifold": 46,
+  "aretes_sens_incoherent": 0,
+  "triangles_mesures": 2392,
+  "rapport_uv_sur_m2": [
+   0.99996,
+   1.0,
+   1.00003
+  ]
+ },
+ "Arcs-boutants • 08": {
+  "altitudes": [
+   91.48,
+   106.16
+  ],
+  "aretes_non_manifold": 44,
+  "aretes_sens_incoherent": 0,
+  "triangles_mesures": 2390,
+  "rapport_uv_sur_m2": [
+   0.99997,
+   1.0,
+   1.00003
+  ]
+ },
+ "Arcs-boutants • 09": {
+  "altitudes": [
+   91.48,
+   106.16
+  ],
+  "aretes_non_manifold": 86,
+  "aretes_sens_incoherent": 0,
+  "triangles_mesures": 4314,
+  "rapport_uv_sur_m2": [
+   0.99996,
+   1.0,
+   1.00004
+  ]
+ },
+ "Arcs-boutants • 10": {
+  "altitudes": [
+   91.48,
+   106.16
+  ],
+  "aretes_non_manifold": 108,
+  "aretes_sens_incoherent": 0,
+  "triangles_mesures": 4248,
+  "rapport_uv_sur_m2": [
+   0.99996,
+   1.0,
+   1.00003
+  ]
+ },
+ "Chevet • pinacles et corbeaux des chapelles": {
+  "altitudes": [
+   89.8,
+   91.89
+  ],
+  "aretes_non_manifold": 0,
+  "aretes_sens_incoherent": 0,
+  "triangles_mesures": 840,
+  "rapport_uv_sur_m2": [
+   0.99998,
+   1.0,
+   1.00001
+  ]
+ },
+ "Pinacle • E01": {
+  "altitudes": [
+   93.66,
+   107.57335
+  ],
+  "aretes_non_manifold": 0,
+  "aretes_sens_incoherent": 0,
+  "triangles_mesures": 1328,
+  "rapport_uv_sur_m2": [
+   0.99998,
+   1.0,
+   1.00002
+  ],
+  "support": "Arcs-boutants • 01",
+  "intersections_triangles": 921
+ },
+ "Pinacle • E02": {
+  "altitudes": [
+   93.66,
+   107.55528
+  ],
+  "aretes_non_manifold": 0,
+  "aretes_sens_incoherent": 0,
+  "triangles_mesures": 1328,
+  "rapport_uv_sur_m2": [
+   0.99998,
+   1.0,
+   1.00002
+  ],
+  "support": "Arcs-boutants • 02",
+  "intersections_triangles": 919
+ },
+ "Pinacle • E03": {
+  "altitudes": [
+   102.24,
+   112.80362
+  ],
+  "aretes_non_manifold": 0,
+  "aretes_sens_incoherent": 0,
+  "triangles_mesures": 4470,
+  "rapport_uv_sur_m2": [
+   0.99998,
+   1.0,
+   1.00002
+  ],
+  "support": "Escalier de dentelle",
+  "intersections_triangles": 433
+ },
+ "Pinacle • E04": {
+  "altitudes": [
+   93.66,
+   107.71523
+  ],
+  "aretes_non_manifold": 0,
+  "aretes_sens_incoherent": 0,
+  "triangles_mesures": 1344,
+  "rapport_uv_sur_m2": [
+   0.99998,
+   1.0,
+   1.00002
+  ],
+  "support": "Arcs-boutants • 04",
+  "intersections_triangles": 903
+ },
+ "Pinacle • E05": {
+  "altitudes": [
+   93.66,
+   107.19169
+  ],
+  "aretes_non_manifold": 0,
+  "aretes_sens_incoherent": 0,
+  "triangles_mesures": 1328,
+  "rapport_uv_sur_m2": [
+   0.99998,
+   1.0,
+   1.00002
+  ],
+  "support": "Arcs-boutants • 05",
+  "intersections_triangles": 911
+ },
+ "Pinacle • E06": {
+  "altitudes": [
+   93.66,
+   107.16859
+  ],
+  "aretes_non_manifold": 0,
+  "aretes_sens_incoherent": 0,
+  "triangles_mesures": 1312,
+  "rapport_uv_sur_m2": [
+   0.99997,
+   1.0,
+   1.00002
+  ],
+  "support": "Arcs-boutants • 06",
+  "intersections_triangles": 905
+ },
+ "Pinacle • E07": {
+  "altitudes": [
+   93.66,
+   107.29558
+  ],
+  "aretes_non_manifold": 0,
+  "aretes_sens_incoherent": 0,
+  "triangles_mesures": 1328,
+  "rapport_uv_sur_m2": [
+   0.99998,
+   1.0,
+   1.00002
+  ],
+  "support": "Arcs-boutants • 07",
+  "intersections_triangles": 907
+ },
+ "Pinacle • E08": {
+  "altitudes": [
+   93.66,
+   107.31402
+  ],
+  "aretes_non_manifold": 0,
+  "aretes_sens_incoherent": 0,
+  "triangles_mesures": 1328,
+  "rapport_uv_sur_m2": [
+   0.99998,
+   1.0,
+   1.00002
+  ],
+  "support": "Arcs-boutants • 08",
+  "intersections_triangles": 915
+ },
+ "Pinacle • E09": {
+  "altitudes": [
+   93.66,
+   107.56674
+  ],
+  "aretes_non_manifold": 0,
+  "aretes_sens_incoherent": 0,
+  "triangles_mesures": 1328,
+  "rapport_uv_sur_m2": [
+   0.99998,
+   1.0,
+   1.00001
+  ],
+  "support": "Arcs-boutants • 09",
+  "intersections_triangles": 854
+ },
+ "Pinacle • E10": {
+  "altitudes": [
+   93.66,
+   107.56637
+  ],
+  "aretes_non_manifold": 0,
+  "aretes_sens_incoherent": 0,
+  "triangles_mesures": 1340,
+  "rapport_uv_sur_m2": [
+   0.99998,
+   1.0,
+   1.00002
+  ],
+  "support": "Arcs-boutants • 10",
+  "intersections_triangles": 854
+ },
+ "Pinacle • I01": {
+  "altitudes": [
+   105.91,
+   110.04172
+  ],
+  "aretes_non_manifold": 0,
+  "aretes_sens_incoherent": 0,
+  "triangles_mesures": 298,
+  "rapport_uv_sur_m2": [
+   0.99998,
+   1.0,
+   1.00002
+  ],
+  "support": "Arcs-boutants • 01",
+  "intersections_triangles": 63
+ },
+ "Pinacle • I02": {
+  "altitudes": [
+   105.91,
+   110.0256
+  ],
+  "aretes_non_manifold": 0,
+  "aretes_sens_incoherent": 0,
+  "triangles_mesures": 298,
+  "rapport_uv_sur_m2": [
+   0.99998,
+   1.0,
+   1.00001
+  ],
+  "support": "Arcs-boutants • 02",
+  "intersections_triangles": 58
+ },
+ "Pinacle • I04": {
+  "altitudes": [
+   105.91,
+   109.96988
+  ],
+  "aretes_non_manifold": 0,
+  "aretes_sens_incoherent": 0,
+  "triangles_mesures": 298,
+  "rapport_uv_sur_m2": [
+   0.99998,
+   1.0,
+   1.00002
+  ],
+  "support": "Arcs-boutants • 04",
+  "intersections_triangles": 56
+ },
+ "Pinacle • I05": {
+  "altitudes": [
+   105.91,
+   109.99246
+  ],
+  "aretes_non_manifold": 0,
+  "aretes_sens_incoherent": 0,
+  "triangles_mesures": 298,
+  "rapport_uv_sur_m2": [
+   0.99997,
+   1.0,
+   1.00002
+  ],
+  "support": "Arcs-boutants • 05",
+  "intersections_triangles": 55
+ },
+ "Pinacle • I06": {
+  "altitudes": [
+   105.91,
+   109.92343
+  ],
+  "aretes_non_manifold": 0,
+  "aretes_sens_incoherent": 0,
+  "triangles_mesures": 298,
+  "rapport_uv_sur_m2": [
+   0.99998,
+   1.0,
+   1.00002
+  ],
+  "support": "Arcs-boutants • 06",
+  "intersections_triangles": 72
+ },
+ "Pinacle • I07": {
+  "altitudes": [
+   105.91,
+   109.92663
+  ],
+  "aretes_non_manifold": 0,
+  "aretes_sens_incoherent": 0,
+  "triangles_mesures": 298,
+  "rapport_uv_sur_m2": [
+   0.99998,
+   1.0,
+   1.00002
+  ],
+  "support": "Arcs-boutants • 07",
+  "intersections_triangles": 54
+ },
+ "Pinacle • I08": {
+  "altitudes": [
+   105.91,
+   109.9289
+  ],
+  "aretes_non_manifold": 0,
+  "aretes_sens_incoherent": 0,
+  "triangles_mesures": 298,
+  "rapport_uv_sur_m2": [
+   0.99998,
+   1.0,
+   1.00002
+  ],
+  "support": "Arcs-boutants • 08",
+  "intersections_triangles": 55
+ },
+ "Pinacle • I09": {
+  "altitudes": [
+   105.91,
+   109.92216
+  ],
+  "aretes_non_manifold": 0,
+  "aretes_sens_incoherent": 0,
+  "triangles_mesures": 298,
+  "rapport_uv_sur_m2": [
+   0.99998,
+   1.0,
+   1.00002
+  ],
+  "support": "Arcs-boutants • 09",
+  "intersections_triangles": 53
+ },
+ "Pinacle • I10": {
+  "altitudes": [
+   105.91,
+   109.90669
+  ],
+  "aretes_non_manifold": 0,
+  "aretes_sens_incoherent": 0,
+  "triangles_mesures": 298,
+  "rapport_uv_sur_m2": [
+   0.99998,
+   1.0,
+   1.00002
+  ],
+  "support": "Arcs-boutants • 10",
+  "intersections_triangles": 55
+ },
+ "Pinacle • M01": {
+  "altitudes": [
+   101.75,
+   106.05115
+  ],
+  "aretes_non_manifold": 0,
+  "aretes_sens_incoherent": 0,
+  "triangles_mesures": 622,
+  "rapport_uv_sur_m2": [
+   0.99999,
+   1.0,
+   1.00002
+  ],
+  "support": "Arcs-boutants • 01",
+  "intersections_triangles": 254
+ },
+ "Pinacle • M02": {
+  "altitudes": [
+   101.75,
+   106.06704
+  ],
+  "aretes_non_manifold": 0,
+  "aretes_sens_incoherent": 0,
+  "triangles_mesures": 622,
+  "rapport_uv_sur_m2": [
+   0.99998,
+   1.0,
+   1.00002
+  ],
+  "support": "Arcs-boutants • 02",
+  "intersections_triangles": 286
+ },
+ "Pinacle • M03+1": {
+  "altitudes": [
+   102.03,
+   106.95138
+  ],
+  "aretes_non_manifold": 0,
+  "aretes_sens_incoherent": 0,
+  "triangles_mesures": 378,
+  "rapport_uv_sur_m2": [
+   0.99998,
+   1.0,
+   1.00002
+  ],
+  "support": "Escalier de dentelle",
+  "intersections_triangles": 68
+ },
+ "Pinacle • M03-1": {
+  "altitudes": [
+   102.03,
+   106.9599
+  ],
+  "aretes_non_manifold": 0,
+  "aretes_sens_incoherent": 0,
+  "triangles_mesures": 378,
+  "rapport_uv_sur_m2": [
+   0.99998,
+   1.0,
+   1.00003
+  ],
+  "support": "Escalier de dentelle",
+  "intersections_triangles": 265
+ },
+ "Pinacle • M04": {
+  "altitudes": [
+   101.75,
+   106.26708
+  ],
+  "aretes_non_manifold": 0,
+  "aretes_sens_incoherent": 0,
+  "triangles_mesures": 638,
+  "rapport_uv_sur_m2": [
+   0.99998,
+   1.0,
+   1.00003
+  ],
+  "support": "Arcs-boutants • 04",
+  "intersections_triangles": 264
+ },
+ "Pinacle • M05": {
+  "altitudes": [
+   101.75,
+   106.16252
+  ],
+  "aretes_non_manifold": 0,
+  "aretes_sens_incoherent": 0,
+  "triangles_mesures": 622,
+  "rapport_uv_sur_m2": [
+   0.99998,
+   1.0,
+   1.00002
+  ],
+  "support": "Arcs-boutants • 05",
+  "intersections_triangles": 280
+ },
+ "Pinacle • M06": {
+  "altitudes": [
+   101.75,
+   106.24838
+  ],
+  "aretes_non_manifold": 0,
+  "aretes_sens_incoherent": 0,
+  "triangles_mesures": 638,
+  "rapport_uv_sur_m2": [
+   0.99999,
+   1.0,
+   1.00002
+  ],
+  "support": "Arcs-boutants • 06",
+  "intersections_triangles": 296
+ },
+ "Pinacle • M07": {
+  "altitudes": [
+   101.75,
+   106.161
+  ],
+  "aretes_non_manifold": 0,
+  "aretes_sens_incoherent": 0,
+  "triangles_mesures": 622,
+  "rapport_uv_sur_m2": [
+   0.99998,
+   1.0,
+   1.00002
+  ],
+  "support": "Arcs-boutants • 07",
+  "intersections_triangles": 286
+ },
+ "Pinacle • M08": {
+  "altitudes": [
+   101.75,
+   106.28184
+  ],
+  "aretes_non_manifold": 0,
+  "aretes_sens_incoherent": 0,
+  "triangles_mesures": 638,
+  "rapport_uv_sur_m2": [
+   0.99998,
+   1.0,
+   1.00002
+  ],
+  "support": "Arcs-boutants • 08",
+  "intersections_triangles": 291
+ },
+ "Pinacle • M09": {
+  "altitudes": [
+   101.75,
+   106.26913
+  ],
+  "aretes_non_manifold": 0,
+  "aretes_sens_incoherent": 0,
+  "triangles_mesures": 638,
+  "rapport_uv_sur_m2": [
+   0.99999,
+   1.0,
+   1.00002
+  ],
+  "support": "Arcs-boutants • 09",
+  "intersections_triangles": 290
+ },
+ "Pinacle • M10": {
+  "altitudes": [
+   101.75,
+   106.34036
+  ],
+  "aretes_non_manifold": 0,
+  "aretes_sens_incoherent": 0,
+  "triangles_mesures": 638,
+  "rapport_uv_sur_m2": [
+   0.99998,
+   1.0,
+   1.00002
+  ],
+  "support": "Arcs-boutants • 10",
+  "intersections_triangles": 237
+ },
+ "Pinacle • R01": {
+  "altitudes": [
+   91.801,
+   96.38278
+  ],
+  "aretes_non_manifold": 0,
+  "aretes_sens_incoherent": 0,
+  "triangles_mesures": 686,
+  "rapport_uv_sur_m2": [
+   0.99998,
+   1.0,
+   1.00002
+  ],
+  "support": "Chevet • pinacles et corbeaux des chapelles",
+  "intersections_triangles": 116
+ },
+ "Pinacle • R02": {
+  "altitudes": [
+   91.801,
+   96.40584
+  ],
+  "aretes_non_manifold": 0,
+  "aretes_sens_incoherent": 0,
+  "triangles_mesures": 686,
+  "rapport_uv_sur_m2": [
+   0.99998,
+   1.0,
+   1.00002
+  ],
+  "support": "Chevet • pinacles et corbeaux des chapelles",
+  "intersections_triangles": 109
+ },
+ "Pinacle • R03": {
+  "altitudes": [
+   91.801,
+   96.36632
+  ],
+  "aretes_non_manifold": 0,
+  "aretes_sens_incoherent": 0,
+  "triangles_mesures": 686,
+  "rapport_uv_sur_m2": [
+   0.99998,
+   1.0,
+   1.00003
+  ],
+  "support": "Chevet • pinacles et corbeaux des chapelles",
+  "intersections_triangles": 106
+ },
+ "Pinacle • R04": {
+  "altitudes": [
+   91.801,
+   96.34249
+  ],
+  "aretes_non_manifold": 0,
+  "aretes_sens_incoherent": 0,
+  "triangles_mesures": 686,
+  "rapport_uv_sur_m2": [
+   0.99997,
+   1.0,
+   1.00002
+  ],
+  "support": "Chevet • pinacles et corbeaux des chapelles",
+  "intersections_triangles": 128
+ },
+ "Pinacle • R05": {
+  "altitudes": [
+   91.801,
+   96.33901
+  ],
+  "aretes_non_manifold": 0,
+  "aretes_sens_incoherent": 0,
+  "triangles_mesures": 686,
+  "rapport_uv_sur_m2": [
+   0.99997,
+   1.0,
+   1.00002
+  ],
+  "support": "Chevet • pinacles et corbeaux des chapelles",
+  "intersections_triangles": 142
+ },
+ "Pinacle • R06": {
+  "altitudes": [
+   91.801,
+   96.33325
+  ],
+  "aretes_non_manifold": 0,
+  "aretes_sens_incoherent": 0,
+  "triangles_mesures": 686,
+  "rapport_uv_sur_m2": [
+   0.99997,
+   1.0,
+   1.00002
+  ],
+  "support": "Chevet • pinacles et corbeaux des chapelles",
+  "intersections_triangles": 112
+ },
+ "Pinacle • R07": {
+  "altitudes": [
+   91.801,
+   96.31184
+  ],
+  "aretes_non_manifold": 0,
+  "aretes_sens_incoherent": 0,
+  "triangles_mesures": 686,
+  "rapport_uv_sur_m2": [
+   0.99997,
+   1.0,
+   1.00003
+  ],
+  "support": "Chevet • pinacles et corbeaux des chapelles",
+  "intersections_triangles": 132
+ },
+ "Pinacle • R08": {
+  "altitudes": [
+   91.801,
+   96.35666
+  ],
+  "aretes_non_manifold": 0,
+  "aretes_sens_incoherent": 0,
+  "triangles_mesures": 686,
+  "rapport_uv_sur_m2": [
+   0.99998,
+   1.0,
+   1.00002
+  ],
+  "support": "Chevet • pinacles et corbeaux des chapelles",
+  "intersections_triangles": 118
+ },
+ "Pinacle • R09": {
+  "altitudes": [
+   91.799,
+   94.38006
+  ],
+  "aretes_non_manifold": 0,
+  "aretes_sens_incoherent": 0,
+  "triangles_mesures": 693,
+  "rapport_uv_sur_m2": [
+   0.99924,
+   1.0,
+   1.00002
+  ],
+  "support": "Chevet • pinacles et corbeaux des chapelles",
+  "intersections_triangles": 32
+ },
+ "Pinacle • R10": {
+  "altitudes": [
+   91.799,
+   94.37895
+  ],
+  "aretes_non_manifold": 0,
+  "aretes_sens_incoherent": 0,
+  "triangles_mesures": 709,
+  "rapport_uv_sur_m2": [
+   0.99872,
+   1.0,
+   1.00002
+  ],
+  "support": "Chevet • pinacles et corbeaux des chapelles",
+  "intersections_triangles": 33
+ }
+}

@@ -1,0 +1,432 @@
+{
+ "avant": {
+  "mont": {
+   "Lab_D65": {
+    "Fleuron": [
+     44.546,
+     1.696,
+     6.913
+    ],
+    "Pointe": [
+     57.4,
+     2.226,
+     8.609
+    ],
+    "Couronne": [
+     56.579,
+     1.907,
+     9.714
+    ],
+    "Fut": [
+     58.533,
+     2.046,
+     9.11
+    ],
+    "Appui": [
+     61.68,
+     2.142,
+     11.417
+    ],
+    "Soubassement": [
+     61.48,
+     2.934,
+     11.712
+    ],
+    "Support": [
+     61.389,
+     2.541,
+     11.571
+    ]
+   },
+   "pointe_bas": {
+    "haut": "Pointe",
+    "bas": "Soubassement",
+    "delta_L": 4.08,
+    "delta_a": 0.71,
+    "delta_b": 3.1,
+    "deltaE76": 5.17
+   },
+   "pointe_fut": {
+    "haut": "Pointe",
+    "bas": "Fut",
+    "delta_L": 1.13,
+    "delta_a": -0.18,
+    "delta_b": 0.5,
+    "deltaE76": 1.25
+   },
+   "au_joint": {
+    "haut": "Fut",
+    "bas": "Appui",
+    "delta_L": 3.15,
+    "delta_a": 0.1,
+    "delta_b": 2.31,
+    "deltaE76": 3.9
+   },
+   "fleuron": {
+    "haut": "Pointe",
+    "bas": "Fleuron",
+    "delta_L": -12.85,
+    "delta_a": -0.53,
+    "delta_b": -1.7,
+    "deltaE76": 12.98
+   }
+  },
+  "diffus": {
+   "Lab_D65": {
+    "Fleuron": [
+     51.175,
+     0.435,
+     10.576
+    ],
+    "Pointe": [
+     50.08,
+     0.857,
+     10.768
+    ],
+    "Couronne": [
+     50.477,
+     0.852,
+     10.751
+    ],
+    "Fut": [
+     51.661,
+     0.838,
+     10.701
+    ],
+    "Appui": [
+     54.913,
+     0.924,
+     14.807
+    ],
+    "Soubassement": [
+     55.395,
+     1.326,
+     14.928
+    ],
+    "Support": [
+     54.638,
+     1.49,
+     14.426
+    ]
+   },
+   "pointe_bas": {
+    "haut": "Pointe",
+    "bas": "Soubassement",
+    "delta_L": 5.31,
+    "delta_a": 0.47,
+    "delta_b": 4.16,
+    "deltaE76": 6.77
+   },
+   "pointe_fut": {
+    "haut": "Pointe",
+    "bas": "Fut",
+    "delta_L": 1.58,
+    "delta_a": -0.02,
+    "delta_b": -0.07,
+    "deltaE76": 1.58
+   },
+   "au_joint": {
+    "haut": "Fut",
+    "bas": "Appui",
+    "delta_L": 3.25,
+    "delta_a": 0.09,
+    "delta_b": 4.11,
+    "deltaE76": 5.24
+   },
+   "fleuron": {
+    "haut": "Pointe",
+    "bas": "Fleuron",
+    "delta_L": 1.1,
+    "delta_a": -0.42,
+    "delta_b": -0.19,
+    "deltaE76": 1.19
+   }
+  },
+  "ciel": {
+   "Lab_D65": {
+    "Fleuron": [
+     27.325,
+     -0.784,
+     -1.65
+    ],
+    "Pointe": [
+     33.124,
+     0.091,
+     -2.638
+    ],
+    "Couronne": [
+     30.852,
+     -0.539,
+     -2.214
+    ],
+    "Fut": [
+     33.036,
+     -0.304,
+     -2.778
+    ],
+    "Appui": [
+     37.376,
+     -0.211,
+     0.578
+    ],
+    "Soubassement": [
+     37.046,
+     0.191,
+     0.721
+    ],
+    "Support": [
+     37.346,
+     -0.421,
+     1.157
+    ]
+   },
+   "pointe_bas": {
+    "haut": "Pointe",
+    "bas": "Soubassement",
+    "delta_L": 3.92,
+    "delta_a": 0.1,
+    "delta_b": 3.36,
+    "deltaE76": 5.17
+   },
+   "pointe_fut": {
+    "haut": "Pointe",
+    "bas": "Fut",
+    "delta_L": -0.09,
+    "delta_a": -0.39,
+    "delta_b": -0.14,
+    "deltaE76": 0.43
+   },
+   "au_joint": {
+    "haut": "Fut",
+    "bas": "Appui",
+    "delta_L": 4.34,
+    "delta_a": 0.09,
+    "delta_b": 3.36,
+    "deltaE76": 5.49
+   },
+   "fleuron": {
+    "haut": "Pointe",
+    "bas": "Fleuron",
+    "delta_L": -5.8,
+    "delta_a": -0.87,
+    "delta_b": 0.99,
+    "deltaE76": 5.95
+   }
+  }
+ },
+ "apres": {
+  "mont": {
+   "Lab_D65": {
+    "Fleuron": [
+     44.141,
+     1.701,
+     6.925
+    ],
+    "Pointe": [
+     57.4,
+     2.226,
+     8.609
+    ],
+    "Couronne": [
+     56.579,
+     1.907,
+     9.714
+    ],
+    "Fut": [
+     58.917,
+     2.041,
+     9.098
+    ],
+    "Appui": [
+     58.172,
+     2.216,
+     8.586
+    ],
+    "Soubassement": [
+     58.262,
+     2.608,
+     8.726
+    ],
+    "Support": [
+     58.172,
+     2.216,
+     8.586
+    ]
+   },
+   "pointe_bas": {
+    "haut": "Pointe",
+    "bas": "Soubassement",
+    "delta_L": 0.86,
+    "delta_a": 0.38,
+    "delta_b": 0.12,
+    "deltaE76": 0.95
+   },
+   "pointe_fut": {
+    "haut": "Pointe",
+    "bas": "Fut",
+    "delta_L": 1.52,
+    "delta_a": -0.19,
+    "delta_b": 0.49,
+    "deltaE76": 1.6
+   },
+   "au_joint": {
+    "haut": "Fut",
+    "bas": "Appui",
+    "delta_L": -0.75,
+    "delta_a": 0.18,
+    "delta_b": -0.51,
+    "deltaE76": 0.92
+   },
+   "fleuron": {
+    "haut": "Pointe",
+    "bas": "Fleuron",
+    "delta_L": -13.26,
+    "delta_a": -0.53,
+    "delta_b": -1.68,
+    "deltaE76": 13.38
+   }
+  },
+  "diffus": {
+   "Lab_D65": {
+    "Fleuron": [
+     50.78,
+     0.439,
+     10.592
+    ],
+    "Pointe": [
+     50.08,
+     0.857,
+     10.768
+    ],
+    "Couronne": [
+     50.477,
+     0.852,
+     10.751
+    ],
+    "Fut": [
+     52.055,
+     0.833,
+     10.685
+    ],
+    "Appui": [
+     50.872,
+     0.847,
+     10.734
+    ],
+    "Soubassement": [
+     52.032,
+     0.671,
+     11.235
+    ],
+    "Support": [
+     51.244,
+     0.681,
+     11.269
+    ]
+   },
+   "pointe_bas": {
+    "haut": "Pointe",
+    "bas": "Soubassement",
+    "delta_L": 1.95,
+    "delta_a": -0.19,
+    "delta_b": 0.47,
+    "deltaE76": 2.02
+   },
+   "pointe_fut": {
+    "haut": "Pointe",
+    "bas": "Fut",
+    "delta_L": 1.97,
+    "delta_a": -0.02,
+    "delta_b": -0.08,
+    "deltaE76": 1.98
+   },
+   "au_joint": {
+    "haut": "Fut",
+    "bas": "Appui",
+    "delta_L": -1.18,
+    "delta_a": 0.01,
+    "delta_b": 0.05,
+    "deltaE76": 1.18
+   },
+   "fleuron": {
+    "haut": "Pointe",
+    "bas": "Fleuron",
+    "delta_L": 0.7,
+    "delta_a": -0.42,
+    "delta_b": -0.18,
+    "deltaE76": 0.83
+   }
+  },
+  "ciel": {
+   "Lab_D65": {
+    "Fleuron": [
+     27.007,
+     -0.138,
+     -2.118
+    ],
+    "Pointe": [
+     33.124,
+     0.091,
+     -2.638
+    ],
+    "Couronne": [
+     30.852,
+     -0.539,
+     -2.214
+    ],
+    "Fut": [
+     33.036,
+     -0.304,
+     -2.778
+    ],
+    "Appui": [
+     34.01,
+     0.32,
+     -3.211
+    ],
+    "Soubassement": [
+     33.977,
+     0.09,
+     -2.627
+    ],
+    "Support": [
+     33.977,
+     0.09,
+     -2.627
+    ]
+   },
+   "pointe_bas": {
+    "haut": "Pointe",
+    "bas": "Soubassement",
+    "delta_L": 0.85,
+    "delta_a": -0.0,
+    "delta_b": 0.01,
+    "deltaE76": 0.85
+   },
+   "pointe_fut": {
+    "haut": "Pointe",
+    "bas": "Fut",
+    "delta_L": -0.09,
+    "delta_a": -0.39,
+    "delta_b": -0.14,
+    "deltaE76": 0.43
+   },
+   "au_joint": {
+    "haut": "Fut",
+    "bas": "Appui",
+    "delta_L": 0.97,
+    "delta_a": 0.62,
+    "delta_b": -0.43,
+    "deltaE76": 1.23
+   },
+   "fleuron": {
+    "haut": "Pointe",
+    "bas": "Fleuron",
+    "delta_L": -6.12,
+    "delta_a": -0.23,
+    "delta_b": 0.52,
+    "deltaE76": 6.14
+   }
+  }
+ }
+}
