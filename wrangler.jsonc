@@ -1,0 +1,6 @@
+{
+  // Site statique : Cloudflare sert le dossier site/ tel quel, sans étape de construction.
+  "name": "mont-saint-michel-ar",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./site" }
+}

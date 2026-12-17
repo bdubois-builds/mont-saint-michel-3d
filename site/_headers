@@ -1,0 +1,6 @@
+/mont.usdz
+  Content-Type: model/vnd.usdz+zip
+/mont.glb
+  Content-Type: model/gltf-binary
+/draco/draco_decoder.wasm
+  Content-Type: application/wasm

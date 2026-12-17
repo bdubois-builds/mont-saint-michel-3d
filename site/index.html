@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mont-Saint-Michel sur la table</title>
+<meta name="claude:search" content="Maquette 3D du Mont-Saint-Michel à explorer du bout des doigts : on tourne autour, on zoome sur l'abbaye, la Grande Rue ou les remparts. Sur iPhone et iPad, un bouton pose la maquette en réalité augmentée sur une table, à l'échelle 1:666. Visionneuse 3D sombre, plein écran, avec vues prédéfinies.">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* une vitrine de musée la nuit : la maquette occupe tout l'écran, les commandes flottent en bas */
+  --baie:#0c161d; --ardoise:#17252f; --brume:#2a3d4a; --sable:#efe6d3; --granit:#a9b4b9; --lichen:#e6b04a;
+  --display:"Cormorant Garamond","Iowan Old Style",Georgia,serif;
+  --body:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:dark;
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:var(--baie);color:var(--sable);font-family:var(--body);font-size:15px;line-height:1.4;overflow:hidden}
+model-viewer{display:block;width:100%;height:100%;background:radial-gradient(120% 85% at 50% 58%,var(--brume) 0%,var(--ardoise) 42%,var(--baie) 100%);--poster-color:transparent;--progress-bar-color:transparent}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--lichen);outline-offset:2px}
+</style>
+</head>
+<body>
+<model-viewer id="mont"
+  src="mont.glb" ios-src="mont.usdz" poster="poster.webp"
+  alt="Maquette 3D du Mont-Saint-Michel : le rocher, le village, les remparts et l'abbaye"
+  ar ar-modes="webxr scene-viewer quick-look" ar-scale="auto" ar-placement="floor"
+  camera-controls touch-action="none" interaction-prompt="none"
+  camera-target="0m 0.085m 0m" camera-orbit="28deg 66deg 1.0m" field-of-view="30deg"
+  min-camera-orbit="auto 12deg 0.06m" max-camera-orbit="auto 89deg 2.2m" min-field-of-view="12deg" max-field-of-view="40deg"
+  interpolation-decay="90" shadow-intensity="0.85" shadow-softness="0.9" exposure="1.05" tone-mapping="neutral"
+  environment-image="neutral">
+
+  <style>
+  .tete{position:absolute;left:0;right:0;top:0;padding:calc(14px + env(safe-area-inset-top)) calc(18px + env(safe-area-inset-right)) 44px calc(18px + env(safe-area-inset-left));pointer-events:none;background:linear-gradient(to bottom,rgba(12,22,29,.9) 0%,rgba(12,22,29,.62) 55%,rgba(12,22,29,0) 100%)}
+  .tete>*{max-width:30rem}
+  .tete h1{font-family:var(--display);font-weight:600;font-size:clamp(1.7rem,6.2vw,2.5rem);line-height:1.02;margin:0;letter-spacing:.005em;text-wrap:balance;text-shadow:0 1px 14px rgba(8,14,18,.75)}
+  .tete p{margin:.35rem 0 0;color:var(--granit);font-size:.86rem;font-variant-numeric:tabular-nums;text-shadow:0 1px 10px rgba(8,14,18,.9)}
+  </style>
+  <header class="tete">
+    <h1>Le Mont-Saint-Michel</h1>
+    <p>Maquette au 1:666 · 60 cm de diamètre sur la table · 43 cm de large pour 24 cm de haut</p>
+  </header>
+
+  <style>
+  .barre{position:absolute;left:0;right:0;top:0;height:3px;background:transparent}
+  .barre i{display:block;height:100%;width:0;background:var(--lichen);transition:width .2s linear}
+  .barre.fini{opacity:0;transition:opacity .5s .2s}
+  .charge{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);padding:.5rem .9rem;border-radius:999px;background:rgba(12,22,29,.72);font-size:.85rem;color:var(--sable);font-variant-numeric:tabular-nums}
+  .charge[hidden]{display:none}
+  </style>
+  <div class="barre" id="barre" slot="progress-bar"><i></i></div>
+  <div class="charge" id="charge" role="status">Chargement de la maquette… <span id="pct">0</span> %</div>
+
+  <style>
+  .quai{position:absolute;left:0;right:0;bottom:0;display:flex;flex-direction:column;gap:10px;padding:26px calc(16px + env(safe-area-inset-right)) calc(14px + env(safe-area-inset-bottom)) calc(16px + env(safe-area-inset-left));background:linear-gradient(to top,rgba(12,22,29,.94) 0%,rgba(12,22,29,.72) 62%,rgba(12,22,29,0) 100%);pointer-events:none}
+  .quai>*{pointer-events:auto}
+  .vues{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x proximity;scroll-padding-inline:16px;scrollbar-width:none;margin:0 -16px;padding:2px 16px}
+  .vues::-webkit-scrollbar{display:none}
+  .vues button{flex:none;scroll-snap-align:start;border:1px solid rgba(239,230,211,.28);background:rgba(23,37,47,.78);border-radius:999px;padding:.5rem .95rem;font-size:.86rem;font-weight:600;min-height:40px;white-space:nowrap;backdrop-filter:blur(6px)}
+  .vues button[aria-pressed="true"]{background:var(--sable);color:var(--baie);border-color:var(--sable)}
+  .ar{display:flex;align-items:center;justify-content:center;gap:.6rem;width:100%;max-width:26rem;align-self:center;border:0;border-radius:14px;background:var(--lichen);color:#1b1407;font-weight:700;font-size:1.02rem;min-height:52px;padding:.7rem 1rem;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+  .ar[hidden]{display:none}
+  .ar svg{width:22px;height:22px;flex:none}
+  .aide{margin:0;text-align:center;color:var(--granit);font-size:.8rem;text-wrap:balance}
+  .aide a{color:var(--sable)}
+  .sansar{align-self:center;max-width:26rem;margin:0;padding:.6rem .9rem;border:1px solid rgba(239,230,211,.22);border-radius:12px;background:rgba(23,37,47,.78);font-size:.86rem;text-align:center;text-wrap:balance}
+  .sansar[hidden]{display:none}
+  .credits{margin:0;text-align:center;color:rgba(169,180,185,.78);font-size:.68rem;line-height:1.35;text-wrap:balance}
+  </style>
+  <span slot="ar-button" hidden></span>
+  <div class="quai">
+    <div class="vues" id="vues" role="group" aria-label="Points de vue">
+      <button type="button" aria-pressed="true" data-target="0m 0.085m 0m" data-orbit="28deg 66deg 1.0m" data-fov="30deg">Vue d’ensemble</button>
+      <button type="button" aria-pressed="false" data-target="-0.004m 0.15m -0.012m" data-orbit="150deg 58deg 0.46m" data-fov="26deg">L’abbaye</button>
+      <button type="button" aria-pressed="false" data-target="0m 0.205m 0m" data-orbit="35deg 74deg 0.24m" data-fov="24deg">La flèche</button>
+      <button type="button" aria-pressed="false" data-target="0m 0.105m -0.06m" data-orbit="182deg 72deg 0.4m" data-fov="26deg">La Merveille</button>
+      <button type="button" aria-pressed="false" data-target="0.14m 0.03m 0.06m" data-orbit="62deg 52deg 0.26m" data-fov="26deg">La Grande Rue</button>
+      <button type="button" aria-pressed="false" data-target="0.07m 0.022m 0.15m" data-orbit="8deg 62deg 0.24m" data-fov="26deg">L’entrée</button>
+      <button type="button" aria-pressed="false" data-target="0.175m 0.03m -0.05m" data-orbit="105deg 64deg 0.27m" data-fov="26deg">Les remparts</button>
+    </div>
+    <button class="ar" id="ar" type="button" hidden>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.8 20 7.4v9.2l-8 4.6-8-4.6V7.4z"/><path d="M4 7.4l8 4.6 8-4.6M12 12v9.2"/></svg>
+      Poser sur ma table
+    </button>
+    <p class="sansar" id="sansar" hidden>La réalité augmentée s’ouvre depuis Safari sur iPhone ou iPad. Ici, la maquette se manipule à l’écran.</p>
+    <p class="aide" id="aide">Un doigt pour tourner, deux doigts pour zoomer et déplacer.</p>
+    <p class="credits">Maquette : projet Mont-Saint-Michel 3D, bdubois-builds, CC BY 4.0. Sources : Drones-Center pour le Centre des monuments nationaux (CC BY 4.0), IGN LiDAR HD, contributeurs d’OpenStreetMap, Poly Haven.</p>
+  </div>
+</model-viewer>
+
+<script>
+// le modèle est compressé en Draco : le décodeur est servi par ce site, sans dépendance extérieure
+self.ModelViewerElement = self.ModelViewerElement || {};
+self.ModelViewerElement.dracoDecoderLocation = new URL('draco/', document.baseURI).href;
+</script>
+<script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@4.0.0/dist/model-viewer.min.js"></script>
+<script type="module">
+const mv = document.getElementById('mont');
+const barre = document.getElementById('barre'), charge = document.getElementById('charge'), pct = document.getElementById('pct');
+const sansar = document.getElementById('sansar'), aide = document.getElementById('aide');
+if (!(() => { try { const c = document.createElement('canvas'); return c.getContext('webgl2') || c.getContext('webgl'); } catch (e) { return null; } })()) charge.textContent = 'Cet appareil ne peut pas afficher la 3D (WebGL indisponible).';
+mv.addEventListener('progress', e => {
+  const p = Math.round((e.detail.totalProgress || 0) * 100);
+  barre.firstElementChild.style.width = p + '%'; pct.textContent = p;
+  if (p >= 100) { barre.classList.add('fini'); charge.hidden = true; }
+});
+mv.addEventListener('load', () => {
+  charge.hidden = true; barre.classList.add('fini');
+  majAR();
+});
+const boutonAR = document.getElementById('ar');
+const apercu = !!self.claude || /claude/i.test(location.hostname);      // aperçu intégré : pas de réalité augmentée dans ce cadre
+function majAR() {
+  const ok = !!mv.canActivateAR && !apercu;
+  boutonAR.hidden = !ok; sansar.hidden = ok;
+  if (apercu) sansar.textContent = 'Aperçu : la réalité augmentée s’ouvre depuis la page mise en ligne, dans Safari sur iPhone ou iPad. Ici, la maquette se manipule à l’écran.';
+  aide.textContent = ok ? 'En réalité augmentée : vise la table, touche pour poser, pince pour agrandir, puis tourne autour.' : 'Un doigt pour tourner, deux doigts pour zoomer et déplacer.';
+}
+boutonAR.addEventListener('click', () => mv.activateAR());
+setTimeout(() => { if (mv.loaded) majAR(); }, 4000);
+mv.addEventListener('error', () => { charge.hidden = false; charge.textContent = 'La maquette n’a pas pu se charger. Recharge la page avec une meilleure connexion.'; });
+const vues = document.getElementById('vues');
+vues.addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  for (const x of vues.children) x.setAttribute('aria-pressed', String(x === b));
+  mv.cameraTarget = b.dataset.target; mv.cameraOrbit = b.dataset.orbit; mv.fieldOfView = b.dataset.fov;
+  b.scrollIntoView({inline: 'center', block: 'nearest', behavior: 'smooth'});
+});
+mv.addEventListener('ar-status', e => {
+  if (e.detail.status === 'failed') { sansar.hidden = false; sansar.textContent = 'La réalité augmentée n’a pas pu démarrer sur cet appareil. La maquette reste manipulable à l’écran.'; }
+});
+</script>
+</body>
+</html>
