@@ -48,13 +48,13 @@ abbaye/
     grande-roue-poulain  [PARTIEL]  8/8 photos, 10 vidéo
     salles-diverses  [BON]  38/38 photos, 32 vidéo, 22 à confirmer, LACUNE
 portes-chatelet-grand-degre/
-  avancee-boulevard  [BON]  49/49 photos, 7 vidéo, 7 à confirmer
-  porte-du-roy  [BON]  17/17 photos, 0 vidéo
+  avancee-boulevard  [BON]  52/52 photos, 7 vidéo, 7 à confirmer
+  porte-du-roy  [BON]  32/32 photos, 0 vidéo
   chatelet  [BON]  22/23 photos, 19 vidéo, 20 à confirmer
   grand-degre  [BON]  24/26 photos, 23 vidéo, 25 à confirmer
   belle-chaise-salle-des-gardes  [PARTIEL]  10/10 photos, 0 vidéo
 remparts/
-  chemin-de-ronde  [BON]  80/81 photos, 75 vidéo, 1 à confirmer
+  chemin-de-ronde  [BON]  92/93 photos, 75 vidéo, 1 à confirmer
   remparts-cote-mer  [AUCUN]  0/0 photos, 22 vidéo, LACUNE
   tour-du-roi  [BON]  19/19 photos, 0 vidéo, LACUNE
   tour-de-la-liberte  [PARTIEL]  3/3 photos, 0 vidéo, LACUNE
@@ -67,12 +67,12 @@ remparts/
   tour-denis  [AUCUN]  0/0 photos, 0 vidéo, LACUNE
   enceinte-fanils  [PARTIEL]  5/5 photos, 0 vidéo
 village/
-  grande-rue  [BON]  180/180 photos, 41 vidéo
-  ruelles-escaliers  [PARTIEL]  5/5 photos, 74 vidéo, 23 à confirmer, LACUNE
-  saint-pierre-cimetiere  [BON]  86/86 photos, 11 vidéo, 11 à confirmer
-  maisons-remarquables  [BON]  43/43 photos, 0 vidéo
-  toits-du-bourg  [BON]  12/12 photos, 30 vidéo
-  jardins  [BON]  41/41 photos, 2 vidéo
+  grande-rue  [BON]  312/312 photos, 41 vidéo
+  ruelles-escaliers  [BON]  62/62 photos, 74 vidéo, 23 à confirmer (venelles nommées encore peu fournies)
+  saint-pierre-cimetiere  [BON]  122/122 photos, 11 vidéo, 11 à confirmer
+  maisons-remarquables  [BON]  126/126 photos, 0 vidéo
+  toits-du-bourg  [BON]  75/75 photos, 30 vidéo
+  jardins  [BON]  44/44 photos, 2 vidéo
   chapelle-saint-aubert  [BON]  25/25 photos, 0 vidéo
 site/
   greve-chaussee-passerelle  [BON]  65/65 photos, 27 vidéo
@@ -115,12 +115,12 @@ documents/
 | [abbaye/interieur/aumonerie-citerne](abbaye/interieur/aumonerie-citerne/README.md) | partiel | 11 | 11 | 0 | 0 |  |
 | [abbaye/interieur/grande-roue-poulain](abbaye/interieur/grande-roue-poulain/README.md) | partiel | 8 | 8 | 10 | 0 |  |
 | [abbaye/interieur/salles-diverses](abbaye/interieur/salles-diverses/README.md) | bon | 38 | 38 | 32 | 22 | oui |
-| [portes-chatelet-grand-degre/avancee-boulevard](portes-chatelet-grand-degre/avancee-boulevard/README.md) | bon | 49 | 49 | 7 | 7 |  |
-| [portes-chatelet-grand-degre/porte-du-roy](portes-chatelet-grand-degre/porte-du-roy/README.md) | bon | 17 | 17 | 0 | 0 |  |
+| [portes-chatelet-grand-degre/avancee-boulevard](portes-chatelet-grand-degre/avancee-boulevard/README.md) | bon | 52 | 52 | 7 | 7 |  |
+| [portes-chatelet-grand-degre/porte-du-roy](portes-chatelet-grand-degre/porte-du-roy/README.md) | bon | 32 | 32 | 0 | 0 |  |
 | [portes-chatelet-grand-degre/chatelet](portes-chatelet-grand-degre/chatelet/README.md) | bon | 22 | 23 | 19 | 20 |  |
 | [portes-chatelet-grand-degre/grand-degre](portes-chatelet-grand-degre/grand-degre/README.md) | bon | 24 | 26 | 23 | 25 |  |
 | [portes-chatelet-grand-degre/belle-chaise-salle-des-gardes](portes-chatelet-grand-degre/belle-chaise-salle-des-gardes/README.md) | partiel | 10 | 10 | 0 | 0 |  |
-| [remparts/chemin-de-ronde](remparts/chemin-de-ronde/README.md) | bon | 80 | 81 | 75 | 1 |  |
+| [remparts/chemin-de-ronde](remparts/chemin-de-ronde/README.md) | bon | 92 | 93 | 75 | 1 |  |
 | [remparts/remparts-cote-mer](remparts/remparts-cote-mer/README.md) | aucun | 0 | 0 | 22 | 0 | oui |
 | [remparts/tour-du-roi](remparts/tour-du-roi/README.md) | bon | 19 | 19 | 0 | 0 | oui |
 | [remparts/tour-de-la-liberte](remparts/tour-de-la-liberte/README.md) | partiel | 3 | 3 | 0 | 0 | oui |
@@ -132,12 +132,12 @@ documents/
 | [remparts/tour-de-l-arcade](remparts/tour-de-l-arcade/README.md) | partiel | 4 | 4 | 0 | 0 | oui |
 | [remparts/tour-denis](remparts/tour-denis/README.md) | aucun | 0 | 0 | 0 | 0 | oui |
 | [remparts/enceinte-fanils](remparts/enceinte-fanils/README.md) | partiel | 5 | 5 | 0 | 0 |  |
-| [village/grande-rue](village/grande-rue/README.md) | bon | 180 | 180 | 41 | 0 |  |
-| [village/ruelles-escaliers](village/ruelles-escaliers/README.md) | partiel | 5 | 5 | 74 | 23 | oui |
-| [village/saint-pierre-cimetiere](village/saint-pierre-cimetiere/README.md) | bon | 86 | 86 | 11 | 11 |  |
-| [village/maisons-remarquables](village/maisons-remarquables/README.md) | bon | 43 | 43 | 0 | 0 |  |
-| [village/toits-du-bourg](village/toits-du-bourg/README.md) | bon | 12 | 12 | 30 | 0 |  |
-| [village/jardins](village/jardins/README.md) | bon | 41 | 41 | 2 | 0 |  |
+| [village/grande-rue](village/grande-rue/README.md) | bon | 312 | 312 | 41 | 0 |  |
+| [village/ruelles-escaliers](village/ruelles-escaliers/README.md) | bon | 62 | 62 | 74 | 23 |  |
+| [village/saint-pierre-cimetiere](village/saint-pierre-cimetiere/README.md) | bon | 122 | 122 | 11 | 11 |  |
+| [village/maisons-remarquables](village/maisons-remarquables/README.md) | bon | 126 | 126 | 0 | 0 |  |
+| [village/toits-du-bourg](village/toits-du-bourg/README.md) | bon | 75 | 75 | 30 | 0 |  |
+| [village/jardins](village/jardins/README.md) | bon | 44 | 44 | 2 | 0 |  |
 | [village/chapelle-saint-aubert](village/chapelle-saint-aubert/README.md) | bon | 25 | 25 | 0 | 0 |  |
 | [site/greve-chaussee-passerelle](site/greve-chaussee-passerelle/README.md) | bon | 65 | 65 | 27 | 0 |  |
 | [site/vues-lointaines-baie](site/vues-lointaines-baie/README.md) | bon | 193 | 193 | 4 | 0 |  |
@@ -279,3 +279,25 @@ Avant/après : photos = images Commons (hors images de vidéos) ; plans = plans,
 
 (16 déc. 2026) Ajouts depuis histoirepontorson.eu, fichiers originaux sans suffixe : 159 gravures, dessins et photos anciennes du Mont-Saint-Michel (vues générales, digue et grève, village et Grande Rue, portes, Châtelet et Grand Degré, remparts et tours, cloître, terrasse de l’ouest, dessins de Bouet vers 1847, de Champin, dessins de 1842, gravures de Jollain, Doré, Peeters et Rochebrune, photos de l’agence Rol de 1922, vues aériennes IGN de 1921, albums familiaux Javary). Trois d’entre elles sont la même image qu’une image POP déjà présente, en plus haute définition : 1 Fi 5-523 Bouet (2696×3859, contre 508×750 pour AP07R06572), 1 Fi 5-533 côté Est (3952×2705, contre 750×506 pour AP07R06365) et 28 Fi 89 terrasse de l’ouest (2499×1780, contre 674×512 pour AP66N00024). Non ajoutés : 1 Fi 5-1215, copie plus petite et coloriée de la gravure de Jollain ; 1 Fi 6-544, image de confrérie qui ne montre pas le monument ; 5 Fi 88, lithographie de Pontorson. Les conditions de réutilisation des reproductions publiées par histoirepontorson.eu n’ont pas été vérifiées. Détail dans documents/plans-gravures/README.md.
 
+<!-- VILLAGE-20261217-START -->
+## Complément du 17 déc. 2026 : passe « village et ruelles »
+
+404 photos nouvelles, rangées par sous-zone dans des sous-dossiers de `commons/` et `panoramax/` de chaque partie (les fichiers déjà présents ne bougent pas). Sources : **Wikimedia Commons** (catégories du village, des rues, des maisons, de Saint-Pierre et du cimetière ; 288 images, copies réduites à 1 920 px au plus, auteur et licence dans le manifest) et **Panoramax** (séquences de rue géolocalisées ; 116 images en définition SD 1 920 px, licence CC BY-SA 4.0 ou Licence Ouverte 2.0 selon la séquence, producteur crédité). Classement par sous-zone fait à l’œil sur planches-contact, aidé pour Panoramax par la voie OpenStreetMap la plus proche du point GPS. Chaque ligne ajoutée porte le flag « ajout village 17/12/2026 ». Les lignes « à confirmer » déjà présentes ne sont pas recomptées.
+
+**Vidéos YouTube** : trois marches filmées ont été téléchargées et découpées en images (A walk around the world `s3aqcPtH8yk` et `5EMjtOt5qd8`, chaîne déjà approuvée ; Haswell Travelled `P5NASyRh_O4`, chaîne non encore approuvée), mais le tri, le filtre de netteté et le dédoublonnage n’ont pas été terminés avant la clôture : **aucune image vidéo n’a été ajoutée** pour le village. POP / Mérimée : pas de nouvel ajout dans cette passe.
+
+| Partie | Photos Commons + Panoramax avant → après | Ajoutées (Commons / Panoramax) | Sous-dossiers de sous-zone (images) |
+|---|---|---|---|
+| [village/grande-rue](village/grande-rue/README.md) — Grande Rue (par tronçon) | 180 → 312 | 132 (83 / 49) | `grande-rue-basse-entree` (9), `grande-rue-depuis-haut` (1), `grande-rue-entree-portes` (6), `grande-rue-facades` (5), `grande-rue-haute-escaliers-grand-degre` (14), `grande-rue-hotels-poulard` (7), `grande-rue-pres-escalier-de-la-poste` (3), `grande-rue-rue` (87) |
+| [village/ruelles-escaliers](village/ruelles-escaliers/README.md) — Ruelles, venelles et escaliers | 5 → 62 | 57 (20 / 37) | `chemin-des-remparts` (15), `chemin-des-remparts-interieur` (5), `escalier-tour-de-la-liberte` (2), `escaliers-truie-qui-file` (5), `impasse-tour-basse` (4), `impasse-tour-boucle` (3), `ruelle` (6), `ruelle-des-cocus` (2), `ruelles-non-nommees` (9), `venelle-de-mal-clos` (1), `venelle-du-tripot` (5) |
+| [village/saint-pierre-cimetiere](village/saint-pierre-cimetiere/README.md) — Saint-Pierre et cimetière | 86 → 122 | 36 (36 / 0) | `cimetiere` (18), `saint-pierre-abords` (7), `saint-pierre-croix` (1), `saint-pierre-exterieur` (4), `saint-pierre-statue-jeanne-darc` (6) |
+| [village/maisons-remarquables](village/maisons-remarquables/README.md) — Maisons remarquables | 43 → 126 | 83 (83 / 0) | `ancien-hotel-licorne` (2), `ancien-presbytere` (3), `auberge-saint-pierre` (3), `facades` (35), `hotel-mouton-blanc` (2), `hotel-saint-pierre` (3), `hotellerie-escu-de-bretaigne` (2), `hotellerie-sirene` (3), `immeubles-entree` (1), `logis-saint-symphorien` (2), `logis-tiphaine-exterieur` (1), `maison-adossee-remparts` (1), `maison-artichaut` (1), `maison-attenante-truie` (1), `maison-de-l-eperon` (1), `maison-dite-les-terrasses` (4), `maison-grande-rue-remparts` (1), `maison-piquerel` (2), `maison-ponceau-eudes` (2), `pot-de-cuivre` (3), `truie-qui-file` (3), `villa-bellevue` (3), `villa-saint-michel` (4) |
+| [village/toits-du-bourg](village/toits-du-bourg/README.md) — Toits du bourg | 12 → 75 | 63 (63 / 0) | `toits-du-bourg` (63) |
+| [village/jardins](village/jardins/README.md) — Jardins et terrasses | 41 → 44 | 3 (3 / 0) | `jardins-terrasses` (3) |
+| [village/chapelle-saint-aubert](village/chapelle-saint-aubert/README.md) — Chapelle Saint-Aubert | 25 → 25 | 0 (0 / 0) | — |
+| [portes-chatelet-grand-degre/avancee-boulevard](portes-chatelet-grand-degre/avancee-boulevard/README.md) — Avancée / boulevard (entrée du village) | 49 → 52 | 3 (0 / 3) | `avancee-boulevard` (3) |
+| [portes-chatelet-grand-degre/porte-du-roy](portes-chatelet-grand-degre/porte-du-roy/README.md) — Porte du Roy / boulevard (entrée du village) | 17 → 32 | 15 (0 / 15) | `porte-du-roy-boulevard` (15) |
+| [remparts/chemin-de-ronde](remparts/chemin-de-ronde/README.md) — Chemin de ronde de la Barbacane (côté village) | 81 → 93 | 12 (0 / 12) | `chemin-de-ronde-barbacane` (12) |
+
+**Encore mince** : ruelle des Cocus (2 vues Panoramax), venelle de Mal Clos (1), ruelle des Pieds Rouges (0 retenue : la seule vue GPS proche montre la baie), escalier de la Poste (vues GPS proches mais montrant la Grande Rue, rangées dans `grande-rue/panoramax/grande-rue-pres-escalier-de-la-poste/`), escalier de la tour de la Liberté (2), Logis Tiphaine extérieur (1), Maison de l’Artichaut (1), jardins (3 nouvelles), intérieur du chemin des Remparts côté maisons. Pas de nouvelles images vidéo triées.
+<!-- VILLAGE-20261217-END -->

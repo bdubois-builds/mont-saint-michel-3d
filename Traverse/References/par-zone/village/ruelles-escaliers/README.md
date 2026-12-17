@@ -111,3 +111,9 @@ Source : LiDAR HD IGN, dalle 0367-6847 (mission 25LHDEE, 4 mars 2026, Licence Ou
 
 Fichiers originaux sans suffixe, téléchargés depuis histoirepontorson.eu (reproductions de documents des Archives départementales de la Manche, de la BnF, des bibliothèques municipales de Grenoble, Rouen et du Havre, de l’IGN, des Archives nationales et d’une collection privée). Les conditions de réutilisation de ces reproductions n’ont pas été vérifiées. Trois images sont la même image qu’une image POP déjà présente, en plus haute définition : 1 Fi 5-523 (Bouet, extérieur de l’abside) pour AP07R06572 (508×750), 1 Fi 5-533 (côté Est) pour AP07R06365 (750×506) et 28 Fi 89 (terrasse de l’ouest) pour AP66N00024 (674×512). Sur la planche de Bouet 1 Fi 5-525, le dessin de droite est le même que AP07R06570 (541×750) ; le dessin de gauche (porte d’entrée de l’abbaye) est nouveau. Non ajoutés : 1 Fi 5-1215 (3820×2863), copie plus petite et coloriée de la gravure de Jollain 1 Fi 5-426 (7231×5540) ajoutée ici ; 1 Fi 6-544, image de confrérie de saint Michel terrassant le dragon, qui ne montre pas le monument ; 5 Fi 88, lithographie des « Vues pittoresques de la Manche » qui montre Pontorson et non le Mont.
 <!-- AJOUT-20261216-PONT3-END -->
+
+<!-- VILLAGE-20261217-START -->
+## Ajout du 17 déc. 2026 (passe village)
+
+57 photos ajoutées (20 Wikimedia Commons, 37 Panoramax), rangées par sous-zone : `chemin-des-remparts/` (15), `chemin-des-remparts-interieur/` (5), `escalier-tour-de-la-liberte/` (2), `escaliers-truie-qui-file/` (5), `impasse-tour-basse/` (4), `impasse-tour-boucle/` (3), `ruelle/` (6), `ruelle-des-cocus/` (2), `ruelles-non-nommees/` (9), `venelle-de-mal-clos/` (1), `venelle-du-tripot/` (5). Photos Commons + Panoramax : 5 → 62. Lignes marquées « ajout village 17/12/2026 » dans le manifest. Voir la section village de `INDEX.md`.
+<!-- VILLAGE-20261217-END -->

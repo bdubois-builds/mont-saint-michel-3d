@@ -114,3 +114,26 @@ Autres vidéos téléchargées et examinées, sans image retenue (doublons, plan
 - **Tour Denis** : démolie en 1732 ; seules la courtine et l'emplacement peuvent être montrés. Pas de vue de la tour possible.
 - **Tour Basse** : toujours rien de sûr (0 image vidéo). Lacune restante.
 - **Intérieurs peu documentés** (transept/croisée, cryptes, cachots, etc.) : pas de nouvelle image utile ; les intérieurs filmés étaient sombres ou déjà bien couverts.
+
+<!-- VILLAGE-20261217-START -->
+## 7. Complément du 17 déc. 2026 : passe « village et ruelles » (photos)
+
+404 photos de rue et de façades ajoutées au village et à ses abords, depuis Wikimedia Commons (288) et Panoramax (116), rangées par sous-zone (sous-dossiers de `commons/` et `panoramax/`). Détail par partie dans `INDEX.md`, section « passe village et ruelles ».
+
+| Partie | Photos avant | Ajoutées | Photos après |
+|---|---:|---:|---:|
+| village/grande-rue | 180 | 132 | 312 |
+| village/ruelles-escaliers | 5 | 57 | 62 |
+| village/saint-pierre-cimetiere | 86 | 36 | 122 |
+| village/maisons-remarquables | 43 | 83 | 126 |
+| village/toits-du-bourg | 12 | 63 | 75 |
+| village/jardins | 41 | 3 | 44 |
+| village/chapelle-saint-aubert | 25 | 0 | 25 |
+| portes-chatelet-grand-degre/avancee-boulevard | 49 | 3 | 52 |
+| portes-chatelet-grand-degre/porte-du-roy | 17 | 15 | 32 |
+| remparts/chemin-de-ronde | 81 | 12 | 93 |
+
+Vidéos : `s3aqcPtH8yk` et `5EMjtOt5qd8` (A walk around the world, chaîne approuvée) et `P5NASyRh_O4` (Haswell Travelled, **cleared=no**) ont été téléchargées et découpées (1 image / 2 s) hors du dépôt, mais pas encore triées : aucune image vidéo du village ajoutée, `frames.csv` inchangé.
+
+Encore mince : ruelle des Cocus (2), venelle de Mal Clos (1), ruelle des Pieds Rouges (0), escalier de la Poste (0 vue de l’escalier lui-même), escalier de la tour de la Liberté (2), Logis Tiphaine extérieur (1), Maison de l’Artichaut (1), jardins (+3).
+<!-- VILLAGE-20261217-END -->

@@ -46,3 +46,9 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 - `contact_sheet.jpg` : 36 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.
 - `manifest_partie.csv` : une ligne par image (licence, URL, horodatage).
 - Les fichiers de commons/, panoramax/, video/ sont des liens physiques vers les originaux (pas de copie).
+
+<!-- VILLAGE-20261217-START -->
+## Ajout du 17 déc. 2026 (passe village)
+
+3 photos ajoutées (3 Wikimedia Commons, 0 Panoramax), rangées par sous-zone : `jardins-terrasses/` (3). Photos Commons + Panoramax : 41 → 44. Lignes marquées « ajout village 17/12/2026 » dans le manifest. Voir la section village de `INDEX.md`.
+<!-- VILLAGE-20261217-END -->
