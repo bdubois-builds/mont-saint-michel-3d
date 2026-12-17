@@ -65,3 +65,25 @@ Photos ajoutées : 2 Wikimedia Commons, 1 POP Mémoire. Source, auteur et licenc
 
 Images de vidéos YouTube rangées dans `video/` (hors dépôt, jamais versionnées) : 8 (cleared=yes : 0, cleared=no : 8). URL, horodatage, chaîne et statut dans `documents/video-refs/frames.csv`.
 <!-- PASSE2-20261217-END -->
+
+<!-- PASSE3-20261217-START -->
+## Complément du 17 déc. 2026 (3e passe) : vues plongeantes sur les jardins (type A)
+
+15 photos Wikimedia Commons ajoutées dans `commons/vues-plongeantes/` : vues plongeantes prises depuis les hauteurs de l'abbaye ou depuis le chemin de ronde des remparts, vers les jardins en terrasses derrière les maisons (pelouses, haies, murs de soutènement). Fichiers image hors video/ et hors planches : voir `INDEX.md`. Lignes marquées « ajout 3e passe 17/12/2026 (type A) » dans les manifests, avec source, auteur et licence.
+
+- `village/jardins/commons/vues-plongeantes/cc3_1e56a5a667.jpg` : vue plongeante depuis les hauteurs de l'abbaye sur les jardins en terrasses derrière les maisons du village : pelouses, haies taillées, murs de soutènement (Wikimedia Commons, Zairon, CC BY-SA 4.0)
+- `village/jardins/commons/vues-plongeantes/cc3_e4bd0e84ba.jpg` : vue plongeante depuis les hauteurs de l'abbaye sur les jardins en terrasses et les toits du village (Wikimedia Commons, Zairon, CC BY-SA 4.0)
+- `village/jardins/commons/vues-plongeantes/cc3_5b071ffcec.jpg` : vue plongeante depuis les hauteurs de l'abbaye : jardin arboré en contrebas, maison et mur de clôture (Wikimedia Commons, Zairon, CC BY-SA 4.0)
+- `village/jardins/commons/vues-plongeantes/cc3_33b5b9d065.jpg` : vue plongeante depuis les hauteurs de l'abbaye sur les jardins en terrasses, haies et murs bas (Wikimedia Commons, Zairon, CC BY-SA 4.0)
+- `village/jardins/commons/vues-plongeantes/cc3_b3ee797aff.jpg` : vue plongeante depuis les hauteurs de l'abbaye le long du rocher : jardins en terrasses, pelouses, murs de soutènement (Wikimedia Commons, Zairon, CC BY-SA 4.0)
+- `village/jardins/commons/vues-plongeantes/cc3_bc10eafba6.jpg` : vue plongeante depuis les hauteurs de l'abbaye : jardins en terrasses derrière les maisons, rocher au premier plan (Wikimedia Commons, Zairon, CC BY-SA 4.0)
+- `village/jardins/commons/vues-plongeantes/cc3_a8fd3c9670.jpg` : vue plongeante sur un jardin clos en terrasses : murs de soutènement, arbres, végétation (Wikimedia Commons, Zairon, CC BY-SA 4.0)
+- `village/jardins/commons/vues-plongeantes/cc3_8630d24bee.jpg` : vue plongeante sur un jardin en terrasses clos de murs, pelouse et arbres, baie en arrière-plan (Wikimedia Commons, Zairon, CC BY-SA 4.0)
+- `village/jardins/commons/vues-plongeantes/cc3_f04a0d2b05.jpg` : depuis le chemin de ronde des remparts, vue plongeante sur le jardin en contrebas : haie de conifères taillés, arbustes pourpres, parapet (Wikimedia Commons, Zairon, CC BY-SA 4.0)
+- `village/jardins/commons/vues-plongeantes/cc3_957165e7ec.jpg` : vue en hauteur sur un jardin derrière les maisons : grand arbre, murs, toitures (Wikimedia Commons, MARELBU, CC BY 3.0)
+- `village/jardins/commons/vues-plongeantes/cc3_b6001e3bf2.jpg` : vue plongeante sur un jardin clos derrière les maisons : pelouse, muret, végétation, façades (Wikimedia Commons, Nikater, Public domain)
+- `village/jardins/commons/vues-plongeantes/cc3_cb1adf5ca8.jpg` : vue plongeante (verticale) sur un jardin clos derrière les maisons : pelouse, muret, plantations (Wikimedia Commons, Nikater, Public domain)
+- `village/jardins/commons/vues-plongeantes/cc3_abf4c89839.jpg` : vue plongeante sur le jardin en terrasses au pied des remparts : pelouse, murs de soutènement, escaliers, arbres (Wikimedia Commons, Crochet.david (talk), CC BY-SA 3.0)
+- `village/jardins/commons/vues-plongeantes/cc3_afd673bf1b.jpg` : vue plongeante sur un jardin en terrasses au pied du rocher et des bâtiments de l'abbaye : pelouse, murs de soutènement, petit escalier (Wikimedia Commons, Moustachioed Womanizer, CC BY-SA 3.0)
+- `village/jardins/commons/vues-plongeantes/cc3_089e8dd270.jpg` : vue en hauteur sur les jardins en terrasses entre les maisons et le rempart : pelouses, arbustes taillés, mur (Wikimedia Commons, chisloup, CC BY 3.0)
+<!-- PASSE3-20261217-END -->

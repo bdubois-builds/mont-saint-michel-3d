@@ -124,3 +124,11 @@ Fichiers originaux sans suffixe, téléchargés depuis histoirepontorson.eu (rep
 
 Images de vidéos YouTube rangées dans `video/` (hors dépôt, jamais versionnées) : 9 (cleared=yes : 0, cleared=no : 9). URL, horodatage, chaîne et statut dans `documents/video-refs/frames.csv`.
 <!-- PASSE2-20261217-END -->
+
+<!-- PASSE3-20261217-START -->
+## Complément du 17 déc. 2026 (3e passe) : vues vers le bas (type B)
+
+1 photo Wikimedia Commons ajoutée dans `commons/vues-vers-le-bas/` : vue prise en hauteur, regardant vers le bas le long du chemin au pied du rempart. Aucune vue libre prise depuis un palier et regardant vers le bas des marches n'a été confirmée sur Commons, Panoramax ou POP lors de cette passe (les escaliers y sont photographiés en montée). Ligne marquée « ajout 3e passe 17/12/2026 (type B) » dans les manifests.
+
+- `village/ruelles-escaliers/commons/vues-vers-le-bas/cc3_4278ce2836.jpg` : vue prise en hauteur, regardant vers le bas le long du chemin au pied du rempart : mur haut, végétation, promeneurs en contrebas (Wikimedia Commons, Kamel15, CC BY-SA 3.0)
+<!-- PASSE3-20261217-END -->

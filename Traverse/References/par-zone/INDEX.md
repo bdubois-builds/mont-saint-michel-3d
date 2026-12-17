@@ -325,3 +325,18 @@ Les comptes incluent les planches `contact_sheet*.jpg`, comme les chiffres de d�
 
 **Encore mince** : ruelle des Cocus, venelle de Mal Clos, ruelle des Pieds Rouges et escalier de la Poste (aucune photo libre nouvelle identifiable sur Commons, Panoramax ou POP), Logis Tiphaine extérieur (la catégorie Commons ne contient que l’intérieur du musée ; seul le jardin vient de POP), tour Basse et tour Denis (rien de nouveau), identification des tours vues de la grève à confirmer (voir la note Gout dans `remparts/tour-denis/README.md`).
 <!-- PASSE2-20261217-END -->
+
+<!-- PASSE3-20261217-START -->
+## Complément du 17 déc. 2026 (3e passe) : vues plongeantes sur les jardins et vues vers le bas
+
+16 photos nouvelles, toutes de Wikimedia Commons (licences libres : CC BY-SA 4.0, CC BY-SA 3.0, CC BY 3.0, domaine public). Doublons écartés par titre et par empreinte du fichier.
+
+| Type | Partie | Photos avant → après (hors video/) | Ajouts |
+|---|---|---|---|
+| A : vue plongeante depuis les hauteurs / remparts sur les jardins derrière les maisons | [village/jardins](village/jardins/README.md) | 50 → 65 | 15 Wikimedia Commons (`commons/vues-plongeantes/`) |
+| B : vue depuis un palier vers le bas des escaliers | [village/ruelles-escaliers](village/ruelles-escaliers/README.md) | 89 → 90 | 1 Wikimedia Commons (`commons/vues-vers-le-bas/`), vue vers le bas le long du rempart, pas depuis un palier d'escalier |
+
+Les comptes incluent les planches `contact_sheet*.jpg`. Panoramax : aucune image retenue (escaliers et rues photographiés en montée ou à plat). POP Mémoire : aucune image nouvelle retenue (escaliers vus en montée ; le jardin du Logis Tiphaine APMH0089023 est déjà présent). Aucune nouvelle image YouTube indexée pour ces deux angles.
+
+**Encore mince** : vues prises depuis un palier d'escalier et regardant vers le bas des marches (type B).
+<!-- PASSE3-20261217-END -->
