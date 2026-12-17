@@ -75,3 +75,15 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 
 Les plans des Archives départementales de la Manche et l'estampe de Belot sont des reproductions publiées par histoirepontorson.eu (fichier original sans suffixe). Les fichiers POP restent dans `documents/pop-memoire/images/`.
 <!-- AJOUT-20261215-NUIT-END -->
+
+<!-- PASSE4-20261217-BEGIN -->
+## Ajout 4e passe — 17 décembre 2026 (pinacles de l'abbaye, +5 photos Wikimedia Commons)
+
+Ajout de 5 photos libres/vérifiées dans `commons/pinacles/` (`cc4_*.jpg`, redimensionnées à 1920 px max) centrées sur les pinacles, arcs-boutants, crochets, fleurons, gargouilles, gâbles, balustrades et clochetons :
+
+- `abbaye/exterieur/toitures-vues-hautes/commons/pinacles/cc4_95368ff5b1.jpg` : toitures de l'abbatiale, pignon, tour de croisée et pointes des pinacles à l'arrière-plan (4272x2848) (Wikimedia Commons, John Samuel, CC BY-SA 4.0)
+- `abbaye/exterieur/toitures-vues-hautes/commons/pinacles/cc4_91f5e30e75.jpg` : gros plan sur un épi de faîtage / fleuron doré de la toiture de l'abbatiale (960x654) (Wikimedia Commons, Bebetta25, CC BY-SA 3.0)
+- `abbaye/exterieur/toitures-vues-hautes/commons/pinacles/cc4_97471449ab.jpg` : détail d'un épi de faîtage / fleuron sur la toiture de l'abbatiale (653x960) (Wikimedia Commons, Bebetta25, CC BY-SA 3.0)
+- `abbaye/exterieur/toitures-vues-hautes/commons/pinacles/cc4_ad975000cc.jpg` : vue depuis les hauteurs du chevet / escalier de dentelle sur un épi de faîtage, les toitures et les garde-corps (2592x1944) (Wikimedia Commons, Francesco Bandarin, CC BY-SA 3.0 igo)
+- `abbaye/exterieur/toitures-vues-hautes/commons/pinacles/cc4_4cd371ea14.jpg` : détail d'un épi de faîtage / fleuron doré et souche sur la toiture de l'abbatiale (2848x4272) (Wikimedia Commons, John Samuel, CC BY-SA 4.0)
+<!-- PASSE4-20261217-END -->

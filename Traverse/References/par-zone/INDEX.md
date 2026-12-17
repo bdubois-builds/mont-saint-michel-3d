@@ -340,3 +340,17 @@ Les comptes incluent les planches `contact_sheet*.jpg`. Panoramax : aucune image
 
 **Encore mince** : vues prises depuis un palier d'escalier et regardant vers le bas des marches (type B).
 <!-- PASSE3-20261217-END -->
+
+<!-- PASSE4-20261217-BEGIN -->
+## Ajout 4e passe — 17 décembre 2026 (pinacles de l'abbaye, +74 photos Wikimedia Commons)
+
+Collecte ciblée sur les pinacles gothiques de l'abbaye (chevet flamboyant, arcs-boutants, culées, crochets, fleurons, gâbles, gargouilles, balustrades, escalier de dentelle, flèche et tour de croisée, toitures et tourelle). Sources vérifiées : Wikimedia Commons (+74 photos retenues après dédoublonnage et tri visuel ; rangées dans `<zone>/commons/pinacles/cc4_*.jpg`), POP Mémoire (aucune nouvelle notice illustrée libre au-delà des 76 déjà présentes pour le chevet et des 16 pour la flèche), Panoramax (104 clichés autour de l'abbaye vérifiés visuellement, tous pris au niveau des rues/grève sans détail exploitable des pinacles).
+
+| Zone | Avant | Ajout | Après |
+|---|---:|---:|---:|
+| `abbaye/exterieur/chevet-arcs-boutants` | 128 | +48 | 176 |
+| `abbaye/exterieur/fleche-tour-croisee` | 112 | +18 | 130 |
+| `abbaye/exterieur/merveille-faces` | 106 | +1 | 107 |
+| `abbaye/exterieur/toitures-vues-hautes` | 31 | +5 | 36 |
+| `abbaye/exterieur/tourelle-escalier` | 15 | +2 | 17 |
+<!-- PASSE4-20261217-END -->

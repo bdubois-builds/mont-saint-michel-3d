@@ -67,3 +67,28 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 
 13 images POP Mémoire sont listées dans « manifest_partie.csv » (source « pop-memoire » ; 11 en rôle primaire, 0 à confirmer). Les fichiers ne sont pas copiés ici : ils sont dans « ../../../documents/pop-memoire/images/ » (nom = référence de la notice, par exemple « APMH00326237.jpg »). Crédit : © Ministère de la Culture (France), Médiathèque du patrimoine et de la photographie, publiées avec l'accord du ministère.
 <!-- POP-20261215-END -->
+
+<!-- PASSE4-20261217-BEGIN -->
+## Ajout 4e passe — 17 décembre 2026 (pinacles de l'abbaye, +18 photos Wikimedia Commons)
+
+Ajout de 18 photos libres/vérifiées dans `commons/pinacles/` (`cc4_*.jpg`, redimensionnées à 1920 px max) centrées sur les pinacles, arcs-boutants, crochets, fleurons, gargouilles, gâbles, balustrades et clochetons :
+
+- `abbaye/exterieur/fleche-tour-croisee/commons/pinacles/cc4_739eef2e5e.jpg` : gros plan flèche néogothique, crochets dorés et clochetons (Wikimedia Commons, Ibex73, CC BY-SA 4.0)
+- `abbaye/exterieur/fleche-tour-croisee/commons/pinacles/cc4_c30df52daf.jpg` : gros plan sommet de la flèche, crochets et statue Saint-Michel (Wikimedia Commons, Ibex73, CC BY-SA 4.0)
+- `abbaye/exterieur/fleche-tour-croisee/commons/pinacles/cc4_232ba37fb6.jpg` : tour de croisée, base de la flèche et tourelle (2848x4272) (Wikimedia Commons, John Samuel, CC BY-SA 4.0)
+- `abbaye/exterieur/fleche-tour-croisee/commons/pinacles/cc4_193696cf3e.jpg` : silhouette détaillée de la flèche et ses clochetons (2848x4272) (Wikimedia Commons, John Samuel, CC BY-SA 4.0)
+- `abbaye/exterieur/fleche-tour-croisee/commons/pinacles/cc4_4cab3dbefe.jpg` : détail tour de croisée, balustrade sommitale et base de la flèche (2848x4272) (Wikimedia Commons, John Samuel, CC BY-SA 4.0)
+- `abbaye/exterieur/fleche-tour-croisee/commons/pinacles/cc4_5405907b1b.jpg` : tour de croisée, flèche, balustrade de la nef et tourelle (4000x6000) (Wikimedia Commons, Hammondtravels, CC BY-SA 4.0)
+- `abbaye/exterieur/fleche-tour-croisee/commons/pinacles/cc4_31ebeecfe2.jpg` : gros plan partie supérieure de la flèche et crochets (2317x3090) (Wikimedia Commons, Hyppolyte de Saint-Rambert, CC BY-SA 4.0)
+- `abbaye/exterieur/fleche-tour-croisee/commons/pinacles/cc4_67b2193517.jpg` : tour de croisée, flèche et balustrade du flanc (2304x3456) (Wikimedia Commons, Crochet.david ( talk ), CC BY-SA 3.0)
+- `abbaye/exterieur/fleche-tour-croisee/commons/pinacles/cc4_4c8aa00810.jpg` : vue verticale haute résolution de la tour de croisée, tourelle et flèche (3214x5885) (Wikimedia Commons, Uwe Brodrecht, CC BY-SA 2.0)
+- `abbaye/exterieur/fleche-tour-croisee/commons/pinacles/cc4_54bc910591.jpg` : tour de croisée, flèche, balustrade de la nef et tourelle (3060x4080) (Wikimedia Commons, Francesco Falconetti, CC BY-SA 4.0)
+- `abbaye/exterieur/fleche-tour-croisee/commons/pinacles/cc4_5e16562d8a.jpg` : tour de croisée, tourelle et flèche au soleil (3000x4000) (Wikimedia Commons, KrisMiz2018, CC BY-SA 4.0)
+- `abbaye/exterieur/fleche-tour-croisee/commons/pinacles/cc4_726d32965e.jpg` : gros plan sur la flèche, ses clochetons de cuivre, crochets dorés et statue Saint-Michel (2161x3730) (Wikimedia Commons, Zairon, CC BY-SA 4.0)
+- `abbaye/exterieur/fleche-tour-croisee/commons/pinacles/cc4_37abf086b4.jpg` : tour de croisée, flèche, balustrade de la nef et tourelle (1704x2272) (Wikimedia Commons, Kamel15, CC BY-SA 3.0)
+- `abbaye/exterieur/fleche-tour-croisee/commons/pinacles/cc4_63170e4d4b.jpg` : balustrade de la nef, tour de croisée et tourelle au soleil (1600x1200) (Wikimedia Commons, Moustachioed Womanizer, CC BY-SA 3.0)
+- `abbaye/exterieur/fleche-tour-croisee/commons/pinacles/cc4_5bea8b6163.jpg` : tour de croisée, flèche et tourelle au soleil (1200x1600) (Wikimedia Commons, Moustachioed Womanizer, CC BY-SA 3.0)
+- `abbaye/exterieur/fleche-tour-croisee/commons/pinacles/cc4_9f03f0c365.jpg` : silhouette de la flèche, tour de croisée et pinacles du chevet (960x651) (Wikimedia Commons, Bebetta25, CC BY-SA 3.0)
+- `abbaye/exterieur/fleche-tour-croisee/commons/pinacles/cc4_3066191e70.jpg` : flèche, tour de croisée et rangée de pinacles du chevet (654x960) (Wikimedia Commons, Bebetta25, CC BY-SA 3.0)
+- `abbaye/exterieur/fleche-tour-croisee/commons/pinacles/cc4_fdee4da1d8.jpg` : tour de croisée, flèche, balustrade de la nef et tourelle (7360x4912) (Wikimedia Commons, Jorge Láscar from Melbourne, Australia, CC BY 2.0)
+<!-- PASSE4-20261217-END -->
