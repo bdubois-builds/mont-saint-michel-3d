@@ -1,0 +1,56 @@
+{
+  "fichier": "Mont-V33.blend",
+  "blender": "4.5.17 LTS",
+  "bibliotheques": [
+    "//../../Tournage/Traverse-Tournage.blend"
+  ],
+  "images": 338,
+  "absentes": [],
+  "objets": 44,
+  "materiaux": 42,
+  "faces": 1381799,
+  "empreinte_maillages": "ba7a5ee3657d2c801dfef88c5882064775bdec43ba67a2d27725715a5da9fad3",
+  "camera": "V27 • Du jardin au parvis",
+  "plage": [
+    1,
+    2304
+  ],
+  "cadence": 24,
+  "ecart_vol": 3.8054679407650838e-06,
+  "ecart_descente": 0.0,
+  "angles": 14,
+  "appuis": {
+    "mesures": 351,
+    "ecart_max_m": 9.725607924337965e-06
+  },
+  "masques": {
+    "Murets, terrasses et garde-corps": {
+      "avant": 47287,
+      "apres": 45297,
+      "selection": 1990
+    },
+    "Moellons • Murets, terrasses et garde-corps": {
+      "avant": 230032,
+      "apres": 225544,
+      "selection": 5082
+    }
+  },
+  "vols": {
+    "Montée": {
+      "poses": 216,
+      "segments": 215,
+      "intersections": [],
+      "minimum_plafonne_5m": 1.2084643840789795,
+      "image": 105,
+      "objet": "V33 • 20 • Têtes et chaînages des murs"
+    },
+    "Descente": {
+      "poses": 960,
+      "segments": 959,
+      "intersections": [],
+      "minimum_plafonne_5m": 5.0,
+      "image": 1,
+      "objet": ""
+    }
+  }
+}
