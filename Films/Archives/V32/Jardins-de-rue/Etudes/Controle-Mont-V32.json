@@ -1,0 +1,62 @@
+{
+  "fichier": "Mont-V32.blend",
+  "blender": "4.5.17 LTS",
+  "bibliotheques": [
+    "//../../Tournage/Traverse-Tournage.blend"
+  ],
+  "images": 338,
+  "absentes": [],
+  "objets": 22,
+  "materiaux": 50,
+  "faces": 877945,
+  "empreinte_maillages": "14196db957bd334e506fbeb9370832ee22a23ceff04d64604477cda957509fd8",
+  "camera": "V27 • Du jardin au parvis",
+  "plage": [
+    1,
+    2304
+  ],
+  "cadence": 24,
+  "ecart_vol": 3.8054679407650838e-06,
+  "ecart_descente": 0.0,
+  "angles": 12,
+  "contacts": {
+    "terre": {
+      "nombre": 4176,
+      "max_mm": 0.01221
+    },
+    "pré": {
+      "nombre": 743,
+      "max_mm": 0.00763
+    },
+    "mur 0": {
+      "nombre": 13,
+      "max_mm": 0.00786
+    },
+    "mur 1": {
+      "nombre": 24,
+      "max_mm": 0.00853
+    },
+    "mur 2": {
+      "nombre": 11,
+      "max_mm": 0.00853
+    }
+  },
+  "vols": {
+    "Montée": {
+      "poses": 216,
+      "segments": 215,
+      "intersections": [],
+      "minimum_plafonne_5m": 0.7931725978851318,
+      "image": 90,
+      "objet": "V32 • 05 • Lierre et plantes des joints 2"
+    },
+    "Descente": {
+      "poses": 960,
+      "segments": 959,
+      "intersections": [],
+      "minimum_plafonne_5m": 4.899867534637451,
+      "image": 1,
+      "objet": "V32 • 05 • Lierre et plantes des joints 1"
+    }
+  }
+}
