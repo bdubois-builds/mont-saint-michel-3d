@@ -75,3 +75,42 @@ Legend: WELL = ≥25 usable photos and several angles; PARTIAL = some photos but
 - Exact orientation/location of frames is by eye only (no GPS). Zone 13 and some drone views (north vs east) need checking against the model with camera matching before use.
 - Interiors: video frames are dim/noisy, people in frame; they help for proportions, not for stone textures. Photos stay better.
 - Still missing: the north gable and north nave flank at close range, the north wood/rock faces, Tour Denis / Liberté / Basse / Roy close-ups, Ruelle des Cocus by name, thresholds (seuils), Salle des maquettes, dortoir; the Merveille north face remains seen only obliquely.
+
+## 6. Complément du 17 déc. 2026 : nouvelles vidéos pour les zones lacunaires
+
+16 images nouvelles (27 lignes, une image pouvant servir à plusieurs parties), tirées de 6 vidéos YouTube. Les images sont rangées dans le dossier `video/` de chaque partie de `par-zone`, sur le disque seulement : **elles ne sont pas versionnées**. `frames.csv` reçoit trois colonnes, `channel`, `channel_url` et `cleared` (yes/no) ; les 369 lignes d'origine gardent leur contenu, avec `cleared = yes`. Les manifestes de chaque partie et le manifeste global reçoivent une ligne par image, avec l'URL et l'horodatage.
+
+### Vidéos utilisées
+| Vidéo | Chaîne | URL | Cleared | Images gardées |
+|---|---|---|---|---|
+| Mont Saint Michel Drone | Wanaii films | https://www.youtube.com/watch?v=iunx7YrYKek | yes (chaîne déjà approuvée) | 2 |
+| Mont Saint Michel "confinement" Lockdown 2020 from the drone. | Wanaii films | https://www.youtube.com/watch?v=dyyvHz1UdOM | yes (chaîne déjà approuvée) | 2 |
+| Mont Saint Michel Walk - World Heritage Sites (4K 60fps) | A walk around the world | https://www.youtube.com/watch?v=rkecNF7mSlM | yes (chaîne déjà approuvée) | 4 |
+| Entreprise drone France - Mont St Michel Drone | Michael GISSELERE | https://www.youtube.com/watch?v=mkwLrcguh-I | **no : new channel, not yet cleared** | 6 |
+| Inside Mont Saint-Michel's Abbey — Medieval Monastery with Hidden Rooms (4K) | Haswell Travelled | https://www.youtube.com/watch?v=je5H4lAjGsI | **no : new channel, not yet cleared** | 2 |
+
+Autres vidéos téléchargées et examinées, sans image retenue (doublons, plans trop lointains, logos, étalonnage fort ou intérieurs déjà bien couverts) : Wanaii films `J914HZgZJR4` ; A walk around the world `s3aqcPtH8yk` ; TRIBESMEN.STUDIOS `p1dhjrectJA` ; LET'S FLY ! `Z9C-CQcOOhY` ; GOTHICA `eEnNaOOyPOM` ; Mathieu Rivrin `fAs3KZ__Tg4` ; Jim-Prod `hd1-lKKtDco`. `NTK86SCh-NE` (Villages et van) n'a pas été téléchargée en entier.
+
+### Images vidéo par partie, avant / après
+| Partie | Vidéo avant | Ajoutées | Vidéo après | Ce que montrent les nouvelles images |
+|---|---:|---:|---:|---|
+| abbaye/exterieur/pignon-nord | 2 | 5 | 7 | pignon à rose vu de près en drone (iunx 0:28, 0:33) ; pignon et flanc nord (mkw 0:44, 0:48) ; pignon au fond derrière la Merveille (mkw 0:52) |
+| abbaye/exterieur/nef-flancs | 12 | 2 | 14 | flanc nord de la nef et arcs-boutants depuis le nord-est (mkw 0:44, 0:48), rôle secondaire |
+| abbaye/exterieur/merveille-faces | 4 | 4 | 8 | contreforts de la Merveille côté nord, vue rapprochée (mkw 0:50, 0:52) ; Merveille et bâtiments nord en oblique (dyyv 2:36, 2:44) |
+| site/bois-nord-rochers | 9 | 3 | 12 | bois du nord et rochers vus de la grève (mkw 0:58, 1:00) ; sentier du bois au pied des contreforts (je5 6:08) |
+| remparts/tour-du-roi | 0 | 4 | 4 | tour du Roy depuis la grève (rk 5:18, 5:50) ; partielle à 5:06 et 5:09 |
+| remparts/tour-de-l-arcade | 0 | 4 | 4 | tour de l'Arcade, toit conique et cheminées (rk 5:06, 5:09, 5:18, 5:50) |
+| remparts/tour-de-la-liberte | 0 | 2 | 2 | tour ronde à mâchicoulis au bout de la courtine (rk 5:06, 5:09) ; identification par position, à confirmer |
+| remparts/tour-denis | 0 | 2 | 2 | courtine entre l'Arcade et la Liberté, emplacement de la tour démolie en 1732 (rk 5:06, 5:09) ; la tour elle-même n'existe plus |
+| remparts/tour-basse | 0 | 0 | 0 | aucune vue sûre trouvée |
+| abbaye/interieur/grande-roue-poulain | 8 | 1 | 9 | grande roue (je5 4:32) |
+
+### État des lacunes
+- **Pignon nord / flanc nord** : mieux couvert (2 → 7 images vidéo, dont 2 vues rapprochées du pignon à rose). Le côté exact (nord ou sud) des vues iunx reste à confirmer.
+- **Faces de la Merveille côté nord** : mieux couvert (4 → 8). Les vues rapprochées mkw montrent les contreforts, mais de biais et d'en haut ; une vue de face, de front et depuis le pied manque toujours.
+- **Bois du nord et rochers** : un peu mieux (9 → 12), mais les vues de la grève sont douces et lointaines.
+- **Tour du Roy** et **tour de l'Arcade** : premières images vidéo, vues depuis la grève (0 → 4 chacune).
+- **Tour de la Liberté** : 0 → 2, petite dans l'image et identification à confirmer. Encore mince.
+- **Tour Denis** : démolie en 1732 ; seules la courtine et l'emplacement peuvent être montrés. Pas de vue de la tour possible.
+- **Tour Basse** : toujours rien de sûr (0 image vidéo). Lacune restante.
+- **Intérieurs peu documentés** (transept/croisée, cryptes, cachots, etc.) : pas de nouvelle image utile ; les intérieurs filmés étaient sombres ou déjà bien couverts.

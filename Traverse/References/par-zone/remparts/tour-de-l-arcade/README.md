@@ -11,7 +11,7 @@ Tour de l'Arcade.
 | Wikimedia Commons (CC) | 4 | dossier commons/ |
 | Commons : images extraites de vidéos CC | 0 | dossier commons/ ; usage interne, non versionné |
 | Panoramax (CC BY-SA) | 0 | dossier panoramax/ ; URL dans le manifest |
-| Images de vidéos YouTube | 0 | dossier video/ ; **jamais versionnées**, URL + horodatage dans le manifest |
+| Images de vidéos YouTube | 4 | dossier video/ ; **jamais versionnées**, URL + horodatage dans le manifest |
 
 Photos exploitables (Commons + Panoramax, hors « à confirmer ») : **4** sur 4 ; incertaines : 0.
 

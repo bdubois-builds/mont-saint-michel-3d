@@ -11,7 +11,7 @@ Bâtiments de la Merveille (face nord sur la mer, faces est/ouest), contreforts,
 | Wikimedia Commons (CC) | 44 | dossier commons/ |
 | Commons : images extraites de vidéos CC | 0 | dossier commons/ ; usage interne, non versionné |
 | Panoramax (CC BY-SA) | 0 | dossier panoramax/ ; URL dans le manifest |
-| Images de vidéos YouTube | 4 | dossier video/ ; **jamais versionnées**, URL + horodatage dans le manifest |
+| Images de vidéos YouTube | 8 | dossier video/ ; **jamais versionnées**, URL + horodatage dans le manifest |
 
 Photos exploitables (Commons + Panoramax, hors « à confirmer ») : **34** sur 44 ; incertaines : 10.
 
@@ -29,7 +29,7 @@ _Sélection automatique (rôle, confiance du classement, résolution, cap/GPS, n
 
 Secteur de la caméra par rapport au Mont (GPS Commons/Panoramax, caméra à plus de 60 m du centre ; indicatif, GPS à ±10–50 m) : N:1, NE:1, SE:2, SO:2
 
-Images vidéo (4) : orientation inconnue, déduite à l'œil ; voir la colonne flag du manifest.
+Images vidéo (8) : orientation inconnue, déduite à l'œil ; voir la colonne flag du manifest.
 
 **Secteurs sans photo GPS : E, S, O, NO**
 

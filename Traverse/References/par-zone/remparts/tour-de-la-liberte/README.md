@@ -11,7 +11,7 @@ Tour de la Liberté et son escalier.
 | Wikimedia Commons (CC) | 3 | dossier commons/ |
 | Commons : images extraites de vidéos CC | 0 | dossier commons/ ; usage interne, non versionné |
 | Panoramax (CC BY-SA) | 0 | dossier panoramax/ ; URL dans le manifest |
-| Images de vidéos YouTube | 0 | dossier video/ ; **jamais versionnées**, URL + horodatage dans le manifest |
+| Images de vidéos YouTube | 2 | dossier video/ ; **jamais versionnées**, URL + horodatage dans le manifest |
 
 Photos exploitables (Commons + Panoramax, hors « à confirmer ») : **3** sur 3 ; incertaines : 0.
 

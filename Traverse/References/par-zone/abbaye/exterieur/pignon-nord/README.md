@@ -11,7 +11,7 @@ Pignon du bras nord avec sa grande verrière/rose, rampants et pinacles. Photos 
 | Wikimedia Commons (CC) | 4 | dossier commons/ |
 | Commons : images extraites de vidéos CC | 0 | dossier commons/ ; usage interne, non versionné |
 | Panoramax (CC BY-SA) | 0 | dossier panoramax/ ; URL dans le manifest |
-| Images de vidéos YouTube | 2 | dossier video/ ; **jamais versionnées**, URL + horodatage dans le manifest |
+| Images de vidéos YouTube | 7 | dossier video/ ; **jamais versionnées**, URL + horodatage dans le manifest |
 
 Photos exploitables (Commons + Panoramax, hors « à confirmer ») : **3** sur 4 ; incertaines : 1.
 
@@ -29,7 +29,7 @@ _Sélection automatique (rôle, confiance du classement, résolution, cap/GPS, n
 
 Secteur de la caméra par rapport au Mont (GPS Commons/Panoramax, caméra à plus de 60 m du centre ; indicatif, GPS à ±10–50 m) : SE:1
 
-Images vidéo (2) : orientation inconnue, déduite à l'œil ; voir la colonne flag du manifest.
+Images vidéo (7) : orientation inconnue, déduite à l'œil ; voir la colonne flag du manifest.
 
 **Secteurs sans photo GPS : N, NE, E, S, SO, O, NO**
 

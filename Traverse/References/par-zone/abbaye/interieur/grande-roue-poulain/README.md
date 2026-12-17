@@ -11,7 +11,7 @@ Roue à tambour, rampe, ossuaire.
 | Wikimedia Commons (CC) | 8 | dossier commons/ |
 | Commons : images extraites de vidéos CC | 2 | dossier commons/ ; usage interne, non versionné |
 | Panoramax (CC BY-SA) | 0 | dossier panoramax/ ; URL dans le manifest |
-| Images de vidéos YouTube | 8 | dossier video/ ; **jamais versionnées**, URL + horodatage dans le manifest |
+| Images de vidéos YouTube | 9 | dossier video/ ; **jamais versionnées**, URL + horodatage dans le manifest |
 
 Photos exploitables (Commons + Panoramax, hors « à confirmer ») : **8** sur 8 ; incertaines : 0.
 
