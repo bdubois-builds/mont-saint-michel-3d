@@ -1,0 +1,17 @@
+{
+  "poses": 960,
+  "erreur": 3.81158038464946e-06,
+  "longueur": 170.72514070419987,
+  "vitesse_max": 5.209479425157783,
+  "objets": 1579,
+  "camera_active": "V31 • Descente de la Grande Rue",
+  "images": 267,
+  "bibliotheques": [],
+  "maillages": 86,
+  "faces": 127054,
+  "materiaux": 56,
+  "marge_min": 0.5725153088569641,
+  "image_min": 411,
+  "obstacle": "Baies   ·   Maison.026",
+  "intersections": []
+}

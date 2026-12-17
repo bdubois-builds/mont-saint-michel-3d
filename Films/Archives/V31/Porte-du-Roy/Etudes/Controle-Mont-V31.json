@@ -1,0 +1,20 @@
+{
+  "poses": 960,
+  "erreur": 3.81158038464946e-06,
+  "longueur": 170.72514070419987,
+  "vitesse_max": 5.209479425157783,
+  "ecart_vol_216": 3.8054679407650838e-06,
+  "objets": 6338,
+  "camera_active": "V27 • Du jardin au parvis",
+  "images": 338,
+  "bibliotheques": [
+    "//../../Tournage/Traverse-Tournage.blend"
+  ],
+  "maillages": 86,
+  "faces": 127054,
+  "materiaux": 56,
+  "marge_min": 0.5725153088569641,
+  "image_min": 411,
+  "obstacle": "Baies   ·   Maison.026",
+  "intersections": []
+}
