@@ -1,0 +1,341 @@
+{
+ "couleurs": [
+  {
+   "titre": "Tour de croisée",
+   "cadre": [
+    506,
+    72,
+    119,
+    21
+   ],
+   "mediane": [
+    [
+     139,
+     132,
+     118
+    ],
+    [
+     164,
+     158,
+     151
+    ]
+   ]
+  },
+  {
+   "titre": "Pignon du transept",
+   "cadre": [
+    365,
+    367,
+    43,
+    33
+   ],
+   "mediane": [
+    [
+     114,
+     105,
+     93
+    ],
+    [
+     141,
+     131,
+     122
+    ]
+   ]
+  },
+  {
+   "titre": "Pilier du chevet",
+   "cadre": [
+    753,
+    276,
+    44,
+    95
+   ],
+   "mediane": [
+    [
+     141,
+     128,
+     105
+    ],
+    [
+     158,
+     144,
+     128
+    ]
+   ]
+  },
+  {
+   "titre": "Contrefort est",
+   "cadre": [
+    994,
+    282,
+    29,
+    165
+   ],
+   "mediane": [
+    [
+     127,
+     118,
+     101
+    ],
+    [
+     144,
+     132,
+     119
+    ]
+   ]
+  },
+  {
+   "titre": "Logis sud",
+   "cadre": [
+    462,
+    775,
+    47,
+    49
+   ],
+   "mediane": [
+    [
+     127,
+     118,
+     101
+    ],
+    [
+     154,
+     143,
+     130
+    ]
+   ]
+  },
+  {
+   "titre": "Tourelle",
+   "cadre": [
+    1375,
+    586,
+    36,
+    80
+   ],
+   "mediane": [
+    [
+     127,
+     117,
+     100
+    ],
+    [
+     148,
+     135,
+     121
+    ]
+   ]
+  },
+  {
+   "titre": "Logis, pan gauche",
+   "cadre": [
+    319,
+    604,
+    104,
+    65
+   ],
+   "mediane": [
+    [
+     68,
+     69,
+     72
+    ],
+    [
+     116,
+     123,
+     137
+    ]
+   ]
+  },
+  {
+   "titre": "Logis, pan central",
+   "cadre": [
+    543,
+    651,
+    140,
+    78
+   ],
+   "mediane": [
+    [
+     67,
+     69,
+     72
+    ],
+    [
+     119,
+     124,
+     136
+    ]
+   ]
+  },
+  {
+   "titre": "Logis, pan droit",
+   "cadre": [
+    850,
+    758,
+    103,
+    70
+   ],
+   "mediane": [
+    [
+     66,
+     67,
+     70
+    ],
+    [
+     107,
+     108,
+     113
+    ]
+   ]
+  }
+ ],
+ "bleus": [
+  {
+   "zone": "Croupe ouest",
+   "plan": 1,
+   "cadre": [
+    88,
+    564,
+    92,
+    94
+   ],
+   "pixels": 8648,
+   "10": [
+    4369,
+    85
+   ],
+   "15": [
+    4173,
+    41
+   ],
+   "20": [
+    3740,
+    27
+   ]
+  },
+  {
+   "zone": "Arêtier central",
+   "plan": 1,
+   "cadre": [
+    685,
+    629,
+    108,
+    119
+   ],
+   "pixels": 12852,
+   "10": [
+    2198,
+    301
+   ],
+   "15": [
+    1908,
+    188
+   ],
+   "20": [
+    1620,
+    126
+   ]
+  },
+  {
+   "zone": "Petit versant gauche",
+   "plan": 4,
+   "cadre": [
+    85,
+    60,
+    130,
+    58
+   ],
+   "pixels": 7540,
+   "10": [
+    2856,
+    394
+   ],
+   "15": [
+    2721,
+    306
+   ],
+   "20": [
+    2553,
+    205
+   ]
+  },
+  {
+   "zone": "Retour de la tourelle",
+   "plan": 4,
+   "cadre": [
+    1100,
+    320,
+    145,
+    74
+   ],
+   "pixels": 10730,
+   "10": [
+    538,
+    19
+   ],
+   "15": [
+    249,
+    1
+   ],
+   "20": [
+    64,
+    0
+   ]
+  }
+ ],
+ "plans": [
+  {
+   "plan": 1,
+   "detectes": 41300,
+   "suivis": 41300,
+   "mediane": 1.294,
+   "p95_median": 4.224,
+   "p95_pic": 4.813,
+   "image_pic": 33,
+   "mediane_signee_max": 0.355
+  },
+  {
+   "plan": 2,
+   "detectes": 41296,
+   "suivis": 40309,
+   "mediane": 0.84,
+   "p95_median": 2.885,
+   "p95_pic": 3.537,
+   "image_pic": 116,
+   "mediane_signee_max": 0.381
+  },
+  {
+   "plan": 3,
+   "detectes": 41300,
+   "suivis": 40170,
+   "mediane": 0.98,
+   "p95_median": 3.355,
+   "p95_pic": 5.199,
+   "image_pic": 164,
+   "mediane_signee_max": 0.418
+  },
+  {
+   "plan": 4,
+   "detectes": 41300,
+   "suivis": 41300,
+   "mediane": 0.899,
+   "p95_median": 3.074,
+   "p95_pic": 3.541,
+   "image_pic": 196,
+   "mediane_signee_max": 0.204
+  }
+ ],
+ "verre": {
+  "min": 75.6992,
+  "max": 79.9479,
+  "ecart_median": 0.2836,
+  "ecart_max": 1.2132,
+  "image_pic": 124
+ },
+ "pinacles": 40,
+ "faces": {
+  "versant": 1183,
+  "granit": 3326
+ }
+}
