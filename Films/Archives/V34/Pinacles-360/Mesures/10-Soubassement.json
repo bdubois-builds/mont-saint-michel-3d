@@ -1,0 +1,31 @@
+{
+  "id": "10-Soubassement",
+  "largeur": 6144,
+  "hauteur": 3072,
+  "echantillons_max": 48,
+  "secondes": 61.97,
+  "png": "cc73043b2b64261d8a691ec5d027cad5f8e172a1a16566a724de5081cfa88010",
+  "exr": "44b9972c2c9294c63b8b564b0cd524b85e5f19d963a72f5650653eac5e0e986d",
+  "vue": {
+    "id": "10-Soubassement",
+    "title": "Au pied du chevet",
+    "eye": [
+      53,
+      -17,
+      72.8
+    ],
+    "look": [
+      24,
+      -0.2,
+      92
+    ],
+    "fov": 77,
+    "note": "Les assises des murs bas et la transition vers le chœur gothique.",
+    "pitch": 29.808,
+    "rotation": [
+      1.5707963705062866,
+      0.0,
+      1.0457288026809692
+    ]
+  }
+}

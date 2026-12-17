@@ -1,0 +1,601 @@
+{
+ "I01": {
+  "objet": "Pinacle • I01",
+  "sommet": [
+   11.59545,
+   -2.04769,
+   110.04173
+  ],
+  "zmax": 110.04172,
+  "zmin": 105.91,
+  "faces": {
+   "Arcs-boutants • pierre grise et lichens des glacis": 1026,
+   "Pinacles • Crochets exposés": 4722,
+   "Pinacles • Sous les gâbles": 64
+  }
+ },
+ "M01": {
+  "objet": "Pinacle • M01",
+  "sommet": [
+   12.75593,
+   -5.78509,
+   106.05115
+  ],
+  "zmax": 106.05115,
+  "zmin": 101.75,
+  "faces": {
+   "Arcs-boutants • pierre grise et lichens des glacis": 1052,
+   "Pinacles • Crochets exposés": 4722,
+   "Pinacles • Sous les gâbles": 64
+  }
+ },
+ "E01": {
+  "objet": "Pinacle • E01",
+  "sommet": [
+   13.99904,
+   -10.13108,
+   107.57336
+  ],
+  "zmax": 107.57335,
+  "zmin": 93.66,
+  "faces": {
+   "Arcs-boutants • pierre grise et lichens des glacis": 1390,
+   "Pinacles • Crochets exposés": 9300,
+   "Pinacles • Sous les gâbles": 64
+  }
+ },
+ "I02": {
+  "objet": "Pinacle • I02",
+  "sommet": [
+   15.31913,
+   -0.91853,
+   110.02559
+  ],
+  "zmax": 110.0256,
+  "zmin": 105.91,
+  "faces": {
+   "Arcs-boutants • pierre grise et lichens des glacis": 1026,
+   "Pinacles • Crochets exposés": 4722,
+   "Pinacles • Sous les gâbles": 64
+  }
+ },
+ "M02": {
+  "objet": "Pinacle • M02",
+  "sommet": [
+   16.45723,
+   -4.63798,
+   106.06703
+  ],
+  "zmax": 106.06704,
+  "zmin": 101.75,
+  "faces": {
+   "Arcs-boutants • pierre grise et lichens des glacis": 1052,
+   "Pinacles • Crochets exposés": 4722,
+   "Pinacles • Sous les gâbles": 64
+  }
+ },
+ "E02": {
+  "objet": "Pinacle • E02",
+  "sommet": [
+   17.86192,
+   -8.98673,
+   107.55529
+  ],
+  "zmax": 107.55528,
+  "zmin": 93.66,
+  "faces": {
+   "Arcs-boutants • pierre grise et lichens des glacis": 1390,
+   "Pinacles • Crochets exposés": 9300,
+   "Pinacles • Sous les gâbles": 64
+  }
+ },
+ "M03-1": {
+  "objet": "Pinacle • M03-1",
+  "sommet": [
+   20.80717,
+   -3.07749,
+   106.9599
+  ],
+  "zmax": 106.9599,
+  "zmin": 102.03,
+  "faces": {
+   "Arcs-boutants • pierre grise et lichens des glacis": 1084,
+   "Pinacles • Crochets exposés": 4722,
+   "Pinacles • Sous les gâbles": 64
+  }
+ },
+ "M03+1": {
+  "objet": "Pinacle • M03+1",
+  "sommet": [
+   19.2085,
+   -4.01467,
+   106.95137
+  ],
+  "zmax": 106.95138,
+  "zmin": 102.03,
+  "faces": {
+   "Arcs-boutants • pierre grise et lichens des glacis": 1084,
+   "Pinacles • Crochets exposés": 4722,
+   "Pinacles • Sous les gâbles": 64
+  }
+ },
+ "E03": {
+  "objet": "Pinacle • E03",
+  "sommet": [
+   22.03,
+   -6.65648,
+   112.8036
+  ],
+  "zmax": 112.80362,
+  "zmin": 102.24,
+  "faces": {
+   "Pinacles • Crochets exposés": 5092,
+   "Arcs-boutants • pierre grise et lichens des glacis": 2122,
+   "Pinacles • Ciel de la tour": 3902,
+   "Pinacles • Sous les gâbles": 1490
+  }
+ },
+ "I04": {
+  "objet": "Pinacle • I04",
+  "sommet": [
+   20.00667,
+   1.93909,
+   109.96986
+  ],
+  "zmax": 109.96988,
+  "zmin": 105.91,
+  "faces": {
+   "Arcs-boutants • pierre grise et lichens des glacis": 1026,
+   "Pinacles • Crochets exposés": 4722,
+   "Pinacles • Sous les gâbles": 64
+  }
+ },
+ "M04": {
+  "objet": "Pinacle • M04",
+  "sommet": [
+   23.38726,
+   0.00343,
+   106.26708
+  ],
+  "zmax": 106.26708,
+  "zmin": 101.75,
+  "faces": {
+   "Arcs-boutants • pierre grise et lichens des glacis": 1084,
+   "Pinacles • Crochets exposés": 4722,
+   "Pinacles • Sous les gâbles": 64
+  }
+ },
+ "E04": {
+  "objet": "Pinacle • E04",
+  "sommet": [
+   26.15007,
+   -1.50956,
+   107.71523
+  ],
+  "zmax": 107.71523,
+  "zmin": 93.66,
+  "faces": {
+   "Arcs-boutants • pierre grise et lichens des glacis": 1422,
+   "Pinacles • Crochets exposés": 9300,
+   "Pinacles • Sous les gâbles": 64
+  }
+ },
+ "I05": {
+  "objet": "Pinacle • I05",
+  "sommet": [
+   20.68674,
+   4.70856,
+   109.99245
+  ],
+  "zmax": 109.99246,
+  "zmin": 105.91,
+  "faces": {
+   "Arcs-boutants • pierre grise et lichens des glacis": 1026,
+   "Pinacles • Crochets exposés": 4722,
+   "Pinacles • Sous les gâbles": 64
+  }
+ },
+ "M05": {
+  "objet": "Pinacle • M05",
+  "sommet": [
+   24.56487,
+   4.8367,
+   106.16253
+  ],
+  "zmax": 106.16252,
+  "zmin": 101.75,
+  "faces": {
+   "Arcs-boutants • pierre grise et lichens des glacis": 1052,
+   "Pinacles • Crochets exposés": 4722,
+   "Pinacles • Sous les gâbles": 64
+  }
+ },
+ "E05": {
+  "objet": "Pinacle • E05",
+  "sommet": [
+   27.76344,
+   4.88377,
+   107.1917
+  ],
+  "zmax": 107.19169,
+  "zmin": 93.66,
+  "faces": {
+   "Arcs-boutants • pierre grise et lichens des glacis": 1390,
+   "Pinacles • Crochets exposés": 9300,
+   "Pinacles • Sous les gâbles": 64
+  }
+ },
+ "I06": {
+  "objet": "Pinacle • I06",
+  "sommet": [
+   19.90144,
+   7.52166,
+   109.92345
+  ],
+  "zmax": 109.92343,
+  "zmin": 105.91,
+  "faces": {
+   "Arcs-boutants • pierre grise et lichens des glacis": 1026,
+   "Pinacles • Crochets exposés": 4722,
+   "Pinacles • Sous les gâbles": 64
+  }
+ },
+ "M06": {
+  "objet": "Pinacle • M06",
+  "sommet": [
+   23.12341,
+   9.51366,
+   106.2484
+  ],
+  "zmax": 106.24838,
+  "zmin": 101.75,
+  "faces": {
+   "Arcs-boutants • pierre grise et lichens des glacis": 1084,
+   "Pinacles • Crochets exposés": 4722,
+   "Pinacles • Sous les gâbles": 64
+  }
+ },
+ "E06": {
+  "objet": "Pinacle • E06",
+  "sommet": [
+   25.86654,
+   11.15727,
+   107.16859
+  ],
+  "zmax": 107.16859,
+  "zmin": 93.66,
+  "faces": {
+   "Arcs-boutants • pierre grise et lichens des glacis": 1358,
+   "Pinacles • Crochets exposés": 9300,
+   "Pinacles • Sous les gâbles": 64
+  }
+ },
+ "I07": {
+  "objet": "Pinacle • I07",
+  "sommet": [
+   17.79633,
+   9.52448,
+   109.92663
+  ],
+  "zmax": 109.92663,
+  "zmin": 105.91,
+  "faces": {
+   "Arcs-boutants • pierre grise et lichens des glacis": 1026,
+   "Pinacles • Crochets exposés": 4722,
+   "Pinacles • Sous les gâbles": 64
+  }
+ },
+ "M07": {
+  "objet": "Pinacle • M07",
+  "sommet": [
+   19.6361,
+   12.95986,
+   106.161
+  ],
+  "zmax": 106.161,
+  "zmin": 101.75,
+  "faces": {
+   "Arcs-boutants • pierre grise et lichens des glacis": 1052,
+   "Pinacles • Crochets exposés": 4722,
+   "Pinacles • Sous les gâbles": 64
+  }
+ },
+ "E07": {
+  "objet": "Pinacle • E07",
+  "sommet": [
+   21.10519,
+   15.70598,
+   107.29559
+  ],
+  "zmax": 107.29558,
+  "zmin": 93.66,
+  "faces": {
+   "Arcs-boutants • pierre grise et lichens des glacis": 1390,
+   "Pinacles • Crochets exposés": 9300,
+   "Pinacles • Sous les gâbles": 64
+  }
+ },
+ "I08": {
+  "objet": "Pinacle • I08",
+  "sommet": [
+   14.97615,
+   10.19298,
+   109.9289
+  ],
+  "zmax": 109.9289,
+  "zmin": 105.91,
+  "faces": {
+   "Arcs-boutants • pierre grise et lichens des glacis": 1026,
+   "Pinacles • Crochets exposés": 4722,
+   "Pinacles • Sous les gâbles": 64
+  }
+ },
+ "M08": {
+  "objet": "Pinacle • M08",
+  "sommet": [
+   14.8973,
+   14.0911,
+   106.28185
+  ],
+  "zmax": 106.28184,
+  "zmin": 101.75,
+  "faces": {
+   "Arcs-boutants • pierre grise et lichens des glacis": 1084,
+   "Pinacles • Crochets exposés": 4722,
+   "Pinacles • Sous les gâbles": 64
+  }
+ },
+ "E08": {
+  "objet": "Pinacle • E08",
+  "sommet": [
+   14.86733,
+   16.71797,
+   107.31402
+  ],
+  "zmax": 107.31402,
+  "zmin": 93.66,
+  "faces": {
+   "Arcs-boutants • pierre grise et lichens des glacis": 1390,
+   "Pinacles • Crochets exposés": 9300,
+   "Pinacles • Sous les gâbles": 64
+  }
+ },
+ "I09": {
+  "objet": "Pinacle • I09",
+  "sommet": [
+   12.3871,
+   9.43673,
+   109.92216
+  ],
+  "zmax": 109.92216,
+  "zmin": 105.91,
+  "faces": {
+   "Arcs-boutants • pierre grise et lichens des glacis": 1026,
+   "Pinacles • Crochets exposés": 4722,
+   "Pinacles • Sous les gâbles": 64
+  }
+ },
+ "M09": {
+  "objet": "Pinacle • M09",
+  "sommet": [
+   11.29824,
+   13.16859,
+   106.26912
+  ],
+  "zmax": 106.26913,
+  "zmin": 101.75,
+  "faces": {
+   "Arcs-boutants • pierre grise et lichens des glacis": 1084,
+   "Pinacles • Crochets exposés": 4722,
+   "Pinacles • Sous les gâbles": 64
+  }
+ },
+ "E09": {
+  "objet": "Pinacle • E09",
+  "sommet": [
+   10.36946,
+   16.12635,
+   107.56676
+  ],
+  "zmax": 107.56674,
+  "zmin": 93.66,
+  "faces": {
+   "Arcs-boutants • pierre grise et lichens des glacis": 1486,
+   "Pinacles • Crochets exposés": 10196,
+   "Pinacles • Sous les gâbles": 64
+  }
+ },
+ "I10": {
+  "objet": "Pinacle • I10",
+  "sommet": [
+   8.57882,
+   8.30115,
+   109.90668
+  ],
+  "zmax": 109.90669,
+  "zmin": 105.91,
+  "faces": {
+   "Arcs-boutants • pierre grise et lichens des glacis": 1026,
+   "Pinacles • Crochets exposés": 4722,
+   "Pinacles • Sous les gâbles": 64
+  }
+ },
+ "M10": {
+  "objet": "Pinacle • M10",
+  "sommet": [
+   7.51069,
+   12.04483,
+   106.34035
+  ],
+  "zmax": 106.34036,
+  "zmin": 101.75,
+  "faces": {
+   "Arcs-boutants • pierre grise et lichens des glacis": 1084,
+   "Pinacles • Crochets exposés": 4722,
+   "Pinacles • Sous les gâbles": 64
+  }
+ },
+ "E10": {
+  "objet": "Pinacle • E10",
+  "sommet": [
+   6.50309,
+   14.93775,
+   107.56636
+  ],
+  "zmax": 107.56637,
+  "zmin": 93.66,
+  "faces": {
+   "Arcs-boutants • pierre grise et lichens des glacis": 1552,
+   "Pinacles • Crochets exposés": 10196,
+   "Pinacles • Sous les gâbles": 64
+  }
+ },
+ "R01": {
+  "objet": "Pinacle • R01",
+  "sommet": [
+   25.48635,
+   -7.15194,
+   96.38278
+  ],
+  "zmax": 96.38278,
+  "zmin": 91.801,
+  "faces": {
+   "Arcs-boutants • pierre grise et lichens des glacis": 1116,
+   "Pinacles • Crochets exposés": 5538,
+   "Pinacles • Sous les gâbles": 64
+  }
+ },
+ "R02": {
+  "objet": "Pinacle • R02",
+  "sommet": [
+   27.27881,
+   -5.14619,
+   96.40583
+  ],
+  "zmax": 96.40584,
+  "zmin": 91.801,
+  "faces": {
+   "Arcs-boutants • pierre grise et lichens des glacis": 1116,
+   "Pinacles • Crochets exposés": 5538,
+   "Pinacles • Sous les gâbles": 64
+  }
+ },
+ "R03": {
+  "objet": "Pinacle • R03",
+  "sommet": [
+   29.72521,
+   -0.33439,
+   96.36633
+  ],
+  "zmax": 96.36632,
+  "zmin": 91.801,
+  "faces": {
+   "Arcs-boutants • pierre grise et lichens des glacis": 1116,
+   "Pinacles • Crochets exposés": 5538,
+   "Pinacles • Sous les gâbles": 64
+  }
+ },
+ "R04": {
+  "objet": "Pinacle • R04",
+  "sommet": [
+   30.38008,
+   2.23565,
+   96.34248
+  ],
+  "zmax": 96.34249,
+  "zmin": 91.801,
+  "faces": {
+   "Arcs-boutants • pierre grise et lichens des glacis": 1084,
+   "Pinacles • Crochets exposés": 5538,
+   "Pinacles • Sous les gâbles": 64
+  }
+ },
+ "R05": {
+  "objet": "Pinacle • R05",
+  "sommet": [
+   31.63542,
+   6.0134,
+   96.339
+  ],
+  "zmax": 96.33901,
+  "zmin": 91.801,
+  "faces": {
+   "Arcs-boutants • pierre grise et lichens des glacis": 1084,
+   "Pinacles • Crochets exposés": 5538,
+   "Pinacles • Sous les gâbles": 64
+  }
+ },
+ "R06": {
+  "objet": "Pinacle • R06",
+  "sommet": [
+   32.88731,
+   8.41003,
+   96.33325
+  ],
+  "zmax": 96.33325,
+  "zmin": 91.801,
+  "faces": {
+   "Arcs-boutants • pierre grise et lichens des glacis": 1084,
+   "Pinacles • Crochets exposés": 5538,
+   "Pinacles • Sous les gâbles": 64
+  }
+ },
+ "R07": {
+  "objet": "Pinacle • R07",
+  "sommet": [
+   32.16068,
+   10.99186,
+   96.31184
+  ],
+  "zmax": 96.31184,
+  "zmin": 91.801,
+  "faces": {
+   "Arcs-boutants • pierre grise et lichens des glacis": 1084,
+   "Pinacles • Crochets exposés": 5538,
+   "Pinacles • Sous les gâbles": 64
+  }
+ },
+ "R08": {
+  "objet": "Pinacle • R08",
+  "sommet": [
+   29.77043,
+   12.16457,
+   96.35666
+  ],
+  "zmax": 96.35666,
+  "zmin": 91.801,
+  "faces": {
+   "Arcs-boutants • pierre grise et lichens des glacis": 1116,
+   "Pinacles • Crochets exposés": 5538,
+   "Pinacles • Sous les gâbles": 64
+  }
+ },
+ "R09": {
+  "objet": "Pinacle • R09",
+  "sommet": [
+   27.17608,
+   14.96597,
+   94.38006
+  ],
+  "zmax": 94.38006,
+  "zmin": 91.799,
+  "faces": {
+   "Arcs-boutants • pierre grise et lichens des glacis": 1058,
+   "Pinacles • Crochets exposés": 4024
+  }
+ },
+ "R10": {
+  "objet": "Pinacle • R10",
+  "sommet": [
+   25.04351,
+   17.18279,
+   94.37896
+  ],
+  "zmax": 94.37895,
+  "zmin": 91.799,
+  "faces": {
+   "Arcs-boutants • pierre grise et lichens des glacis": 1058,
+   "Pinacles • Crochets exposés": 4024
+  }
+ }
+}

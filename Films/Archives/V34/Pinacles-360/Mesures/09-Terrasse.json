@@ -1,0 +1,31 @@
+{
+  "id": "09-Terrasse",
+  "largeur": 6144,
+  "hauteur": 3072,
+  "echantillons_max": 48,
+  "secondes": 154.63,
+  "png": "482512b7fc60390a3991e256ef95e50c81a1e1a8ca02faa732f9801d667bc4d0",
+  "exr": "0d55ddef2d4bd4ee08dc24ac63196501cafb105f7864c786e5b9b8b540017b2c",
+  "vue": {
+    "id": "09-Terrasse",
+    "title": "La terrasse des chapelles",
+    "eye": [
+      26.05,
+      7.67,
+      92.14
+    ],
+    "look": [
+      32.4,
+      9.65,
+      93.52
+    ],
+    "fov": 86,
+    "note": "Les quatre petits pinacles R08 à R05 alignés face à la baie.",
+    "pitch": 11.721,
+    "rotation": [
+      1.5707963705062866,
+      0.0,
+      -1.2685394287109375
+    ]
+  }
+}

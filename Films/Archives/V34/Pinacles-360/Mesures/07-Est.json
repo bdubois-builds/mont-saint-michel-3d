@@ -1,0 +1,31 @@
+{
+  "id": "07-Est",
+  "largeur": 6144,
+  "hauteur": 3072,
+  "echantillons_max": 48,
+  "secondes": 70.71,
+  "png": "d833d73f5e6f55f57c29b8d7d803243750f251f880d97a1b7ccf79ff7dcc1780",
+  "exr": "727e1a48b346c335f953cc419d01026e238a026f9c4285e41a873f2815a4fbe6",
+  "vue": {
+    "id": "07-Est",
+    "title": "Les culées du chevet",
+    "eye": [
+      38,
+      5.2,
+      98.1
+    ],
+    "look": [
+      23,
+      4.1,
+      99.1
+    ],
+    "fov": 85,
+    "note": "Le passage de la pierre claire des pinacles au parement des chapelles.",
+    "pitch": 3.804,
+    "rotation": [
+      1.5707963705062866,
+      0.0,
+      1.643998622894287
+    ]
+  }
+}

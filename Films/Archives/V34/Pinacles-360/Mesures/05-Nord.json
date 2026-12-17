@@ -1,0 +1,31 @@
+{
+  "id": "05-Nord",
+  "largeur": 6144,
+  "hauteur": 3072,
+  "echantillons_max": 48,
+  "secondes": 81.3,
+  "png": "b1b328989d3dd677be3766fec040ff42be24fd9830b133a4ff8f600001ae1d5e",
+  "exr": "f7962c35281d5d19b0cf550b78d18661a64ea2c3fb703e05a884ff29e4de79a3",
+  "vue": {
+    "id": "05-Nord",
+    "title": "Les couronnes du nord",
+    "eye": [
+      13.7,
+      21.8,
+      106.25
+    ],
+    "look": [
+      14.85,
+      16.65,
+      104.6
+    ],
+    "fov": 81,
+    "note": "Les couronnes E08 et E09 sur le versant à l’ombre.",
+    "pitch": -17.364,
+    "rotation": [
+      1.5707963705062866,
+      0.0,
+      -2.921895742416382
+    ]
+  }
+}

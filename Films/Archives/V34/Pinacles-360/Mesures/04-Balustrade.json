@@ -1,0 +1,31 @@
+{
+  "id": "04-Balustrade",
+  "largeur": 6144,
+  "hauteur": 3072,
+  "echantillons_max": 48,
+  "secondes": 82.56,
+  "png": "dbe3f39a1dad253844ebd5a24e5d338c5781a282f0b7e920a11d7613225d9b51",
+  "exr": "bfeabb7a4a712159693cd161d9f6b36e608c9cec27dd0ca5c0f05080d94c1991",
+  "vue": {
+    "id": "04-Balustrade",
+    "title": "À hauteur des toitures",
+    "eye": [
+      8.7,
+      -6.52,
+      109.56
+    ],
+    "look": [
+      13.4,
+      -2.38,
+      107.65
+    ],
+    "fov": 78,
+    "note": "Les pinacles du mur haut I01 et I02 et la balustrade de toiture.",
+    "pitch": -16.959,
+    "rotation": [
+      1.5707963705062866,
+      0.0,
+      -0.8486620187759399
+    ]
+  }
+}

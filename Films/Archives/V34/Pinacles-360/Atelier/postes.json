@@ -1,0 +1,162 @@
+[
+  {
+    "id": "01-Baie",
+    "title": "Depuis la baie",
+    "eye": [
+      180,
+      -255,
+      66
+    ],
+    "look": [
+      9,
+      3,
+      77
+    ],
+    "fov": 41,
+    "note": "Le granite du bourg, les remparts et l’étagement de l’abbaye."
+  },
+  {
+    "id": "02-Survol",
+    "title": "Au-dessus du chevet",
+    "eye": [
+      43,
+      19,
+      139
+    ],
+    "look": [
+      15,
+      4,
+      102
+    ],
+    "fov": 84,
+    "note": "Les ardoises et les trois rangs de pinacles autour du chœur."
+  },
+  {
+    "id": "03-Fleuron",
+    "title": "Le fleuron de la tourelle",
+    "eye": [
+      23.67,
+      -10.48,
+      112.46
+    ],
+    "look": [
+      22.02,
+      -6.659,
+      111.05
+    ],
+    "fov": 67,
+    "note": "Les crochets et la taille du fleuron E03 devant la couverture."
+  },
+  {
+    "id": "04-Balustrade",
+    "title": "À hauteur des toitures",
+    "eye": [
+      8.7,
+      -6.52,
+      109.56
+    ],
+    "look": [
+      13.4,
+      -2.38,
+      107.65
+    ],
+    "fov": 78,
+    "note": "Les pinacles du mur haut I01 et I02 et la balustrade de toiture."
+  },
+  {
+    "id": "05-Nord",
+    "title": "Les couronnes du nord",
+    "eye": [
+      13.7,
+      21.8,
+      106.25
+    ],
+    "look": [
+      14.85,
+      16.65,
+      104.6
+    ],
+    "fov": 81,
+    "note": "Les couronnes E08 et E09 sur le versant à l’ombre."
+  },
+  {
+    "id": "06-Sud",
+    "title": "Les arcs-boutants du sud",
+    "eye": [
+      19.3,
+      -14.5,
+      100.3
+    ],
+    "look": [
+      17.5,
+      -4.6,
+      99.2
+    ],
+    "fov": 83,
+    "note": "La retombée des arcs sur les culées et les baies hautes."
+  },
+  {
+    "id": "07-Est",
+    "title": "Les culées du chevet",
+    "eye": [
+      38,
+      5.2,
+      98.1
+    ],
+    "look": [
+      23,
+      4.1,
+      99.1
+    ],
+    "fov": 85,
+    "note": "Le passage de la pierre claire des pinacles au parement des chapelles."
+  },
+  {
+    "id": "08-Dentelle",
+    "title": "La dentelle de pierre",
+    "eye": [
+      29.32,
+      9.13,
+      94.72
+    ],
+    "look": [
+      32.16,
+      10.98,
+      93.76
+    ],
+    "fov": 87,
+    "note": "La sculpture du pinacle R07 et la baie en contrebas."
+  },
+  {
+    "id": "09-Terrasse",
+    "title": "La terrasse des chapelles",
+    "eye": [
+      26.05,
+      7.67,
+      92.14
+    ],
+    "look": [
+      32.4,
+      9.65,
+      93.52
+    ],
+    "fov": 86,
+    "note": "Les quatre petits pinacles R08 à R05 alignés face à la baie."
+  },
+  {
+    "id": "10-Soubassement",
+    "title": "Au pied du chevet",
+    "eye": [
+      53,
+      -17,
+      72.8
+    ],
+    "look": [
+      24,
+      -0.2,
+      92
+    ],
+    "fov": 77,
+    "note": "Les assises des murs bas et la transition vers le chœur gothique."
+  }
+]

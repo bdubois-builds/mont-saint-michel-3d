@@ -1,0 +1,31 @@
+{
+  "id": "01-Baie",
+  "largeur": 6144,
+  "hauteur": 3072,
+  "echantillons_max": 48,
+  "secondes": 57.91,
+  "png": "9a32acfe558e7da1dc6deecc873579dfff7d1937bc6eb07bf0d5a1449823db98",
+  "exr": "79e4c265a50c1ce5c532cb0c9431cb5f2c755e13474ee4a37bb5fc1e43e14a1a",
+  "vue": {
+    "id": "01-Baie",
+    "title": "Depuis la baie",
+    "eye": [
+      180,
+      -255,
+      66
+    ],
+    "look": [
+      9,
+      3,
+      77
+    ],
+    "fov": 41,
+    "note": "Le granite du bourg, les remparts et l’étagement de l’abbaye.",
+    "pitch": 2.035,
+    "rotation": [
+      1.5707963705062866,
+      0.0,
+      0.5853144526481628
+    ]
+  }
+}
