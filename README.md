@@ -2,6 +2,8 @@
 
 Site statique : une visionneuse 3D de la maquette et, sur iPhone ou iPad, un bouton qui la pose en réalité augmentée sur une table.
 
+En ligne : https://mont-saint-michel-ar.baba025.workers.dev
+
 ## Contenu
 
 | Fichier | Rôle |
@@ -18,7 +20,7 @@ Cloudflare refuse tout fichier de plus de 25 Mio : les deux maquettes ont été 
 
 ## Mise en ligne
 
-- Avec Git : relier ce dépôt et cette branche à un Worker dans Cloudflare (Workers & Pages, importer un dépôt). Commande de déploiement : `npx wrangler deploy`. Chaque poussée sur la branche republie le site.
+- Avec Git (en place) : le Worker `mont-saint-michel-ar` est relié à la branche `web-cloudflare` de ce dépôt. Commande de déploiement : `npx wrangler deploy`. Chaque poussée sur la branche republie le site ; les autres branches ne déclenchent rien.
 - À la main : `npx wrangler deploy` depuis ce dossier, sur une machine où Wrangler est connecté au compte.
 
 ## Utilisation sur iPhone
