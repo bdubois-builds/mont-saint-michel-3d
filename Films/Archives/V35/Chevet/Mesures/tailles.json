@@ -1,0 +1,108 @@
+{
+ "parement": {
+  "faces": 15414,
+  "sommets_en_retrait": 379,
+  "motif": [
+   2.3,
+   2.3
+  ],
+  "calque": "Chevet • assises métriques"
+ },
+ "tailles": {
+  "Modillons du front sud-est": {
+   "pierres": 43,
+   "faces": 344,
+   "biseau_mm": 6.0
+  },
+  "Trente et une arcatures en retrait": {
+   "pierres": 465,
+   "faces": 3255,
+   "biseau_mm": 3.4
+  },
+  "Embrasures et traverses": {
+   "pierres": 150,
+   "faces": 900,
+   "biseau_mm": 4.3
+  },
+  "Glacis du contrefort": {
+   "pierres": 13,
+   "faces": 78,
+   "biseau_mm": 9.0
+  },
+  "Retour d’angle et consoles": {
+   "pierres": 48,
+   "faces": 368,
+   "biseau_mm": 7.0
+  },
+  "Couverture de la tourelle": {
+   "pierres": 22,
+   "faces": 2052,
+   "biseau_mm": 5.0
+  },
+  "Souches et couronnements des cheminées": {
+   "pierres": 35,
+   "faces": 566,
+   "biseau_mm": 9.0
+  },
+  "Baies du retour et archères": {
+   "pierres": 63,
+   "faces": 378,
+   "biseau_mm": 4.5
+  }
+ },
+ "lobes": {
+  "Pinacle • I01": 12,
+  "Pinacle • M01": 12,
+  "Pinacle • E01": 12,
+  "Pinacle • I02": 12,
+  "Pinacle • M02": 12,
+  "Pinacle • E02": 12,
+  "Pinacle • M03-1": 12,
+  "Pinacle • M03+1": 12,
+  "Pinacle • E03": 45,
+  "Pinacle • I04": 12,
+  "Pinacle • M04": 12,
+  "Pinacle • E04": 12,
+  "Pinacle • I05": 12,
+  "Pinacle • M05": 12,
+  "Pinacle • E05": 12,
+  "Pinacle • I06": 12,
+  "Pinacle • M06": 12,
+  "Pinacle • E06": 12,
+  "Pinacle • I07": 12,
+  "Pinacle • M07": 12,
+  "Pinacle • E07": 12,
+  "Pinacle • I08": 12,
+  "Pinacle • M08": 12,
+  "Pinacle • E08": 12,
+  "Pinacle • I09": 12,
+  "Pinacle • M09": 12,
+  "Pinacle • E09": 12,
+  "Pinacle • I10": 12,
+  "Pinacle • M10": 12,
+  "Pinacle • E10": 12,
+  "Pinacle • R01": 12,
+  "Pinacle • R02": 12,
+  "Pinacle • R03": 12,
+  "Pinacle • R04": 12,
+  "Pinacle • R05": 12,
+  "Pinacle • R06": 12,
+  "Pinacle • R07": 12,
+  "Pinacle • R08": 12,
+  "Pinacle • R09": 12,
+  "Pinacle • R10": 6
+ },
+ "vitraux": {
+  "materiau": "Verre en losange • chœur, triforium et chapelles",
+  "coefficient_du_melange_transparent": [
+   0.052,
+   0.148
+  ],
+  "ior": 1.522,
+  "metallique": [
+   0.22,
+   0
+  ],
+  "jour": 1.6699999570846558
+ }
+}

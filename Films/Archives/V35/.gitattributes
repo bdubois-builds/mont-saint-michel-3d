@@ -1,0 +1,7 @@
+** -text
+*.bin binary
+*.jpg binary
+*.blend binary
+*.zip binary
+*.pdf binary
+*.html binary
