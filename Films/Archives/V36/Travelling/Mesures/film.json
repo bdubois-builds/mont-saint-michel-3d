@@ -1,0 +1,12 @@
+{
+ "sha256": "b0353f7f116140f80d1c25fc73bec5e363dbcbf47c200900c8ea6f2ec7231da7",
+ "duree": 10,
+ "images": 240,
+ "codec": "h264",
+ "couleur": "bt709",
+ "dimensions": [
+  1536,
+  864
+ ],
+ "fps": 24
+}
