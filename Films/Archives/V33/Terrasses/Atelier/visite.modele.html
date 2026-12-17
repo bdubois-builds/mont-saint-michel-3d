@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jardins suspendus · Mont-Saint-Michel 3D</title>
+<style>
+*{box-sizing:border-box}
+:root{--pin:#18382f;--chaux:#f8f6ed;--olive:#577064;--herbe:#dcebbb;--roux:#9d4625}
+body{margin:auto;background:var(--chaux);color:var(--pin);font:15px/1.46 system-ui,sans-serif}
+header,main,footer{width:94%;max-width:1440px;margin:auto}
+header,footer,.tools,.row,.refs,nav{display:flex;justify-content:space-between;align-items:center;gap:10px}
+header{padding:19px 0;border-bottom:1px solid #b5c4ba;margin-bottom:clamp(20px,3vw,42px)}
+.logo{font:italic 29px/1 Georgia,serif}
+.kicker,small{font-size:11px;font-weight:650;letter-spacing:.12em;text-transform:uppercase}
+.kicker{color:var(--roux)}
+main{display:grid;grid-template-columns:minmax(0,2.6fr) minmax(304px,1fr);gap:clamp(22px,3.3vw,48px)}
+button,a{color:inherit;cursor:pointer}
+button{background:transparent;border:0;padding:0;color:inherit;font:inherit}
+button:focus-visible,a:focus-visible,figure:focus-within{outline:3px solid #ce712d;outline-offset:3px}
+img{display:block;width:100%;height:100%;object-fit:cover}
+figure{position:relative;background:#273b2e;aspect-ratio:16/9;margin:0;overflow:hidden;--coupe:0%}
+figure img,figure input,.trait{position:absolute;inset:0}
+#apres{clip-path:inset(0 0 0 var(--coupe))}
+.trait{left:var(--coupe);width:2px;background:white;box-shadow:0 0 12px #10191595;pointer-events:none}
+.trait::after{content:"‹  ›";white-space:pre;background:var(--chaux);font:23px/42px Georgia;text-align:center;width:42px;height:42px;position:absolute;left:1px;top:50%;transform:translate(-50%,-50%);border-radius:100%}
+input{opacity:0;margin:0;width:100%;height:100%;cursor:ew-resize;touch-action:pan-y}
+figure small{position:absolute;top:3.6%;padding:6px 10px;color:white;background:#122b24e8;pointer-events:none}
+#bv{left:2%}#av{right:2%}
+.tools{margin:12px 0 20px;flex-wrap:wrap;font-size:13px}
+.bar{display:flex;border:1px solid #84968c;border-radius:5px;overflow:hidden}
+.bar button{padding:8px 15px}
+.bar button:focus-visible{outline-offset:-4px}
+.bar [aria-pressed=true]{background:var(--pin);color:white}
+.tools span{color:var(--olive);font-size:12px}
+h1{font:normal clamp(31px,3.1vw,53px)/1.04 Georgia,serif;letter-spacing:-.026em;margin:15px 0}
+p{margin:13px 0 22px;line-height:1.57}
+nav button,.x{border:1px solid #8b9a8d;width:42px;height:42px;border-radius:50%;font-size:21px}
+nav button:hover,.x:hover{background:var(--herbe)}
+.refs{align-items:flex-start;gap:15px;margin:9px 0}
+.refs>div{flex:1;min-width:0;font-size:11px;line-height:1.6}
+.refs button{width:100%;height:clamp(93px,9vw,156px);display:block;margin-bottom:6px;background:#e3e8dc}
+.refs img{object-fit:contain}
+a{text-decoration-color:#9daea1;text-underline-offset:3px}
+#film{display:grid;grid-template-columns:repeat(7,1fr);gap:9px}
+#film button{position:relative;aspect-ratio:16/9;background:var(--pin)}
+#film button[aria-current=true]{outline:2px solid var(--roux);outline-offset:2px}
+#film span{position:absolute;bottom:0;left:0;background:var(--pin);color:white;font:12px/20px system-ui;padding:0 7px}
+#film [aria-current=true] span{background:var(--roux)}
+footer{border-top:1px solid #b5c4ba;margin-top:28px;color:#4e665c;padding:16px 0 26px;font-size:12px;flex-wrap:wrap}
+dialog{background:var(--chaux);border:0;color:inherit;max-width:94vw;max-height:94vh;padding:14px}
+dialog::backdrop{background:#0a1b15db}
+dialog img{object-fit:contain;width:80vw;height:72vh}
+dialog .row{padding-top:9px;font-size:13px}.x{flex:none}
+@media(max-width:850px){main{display:flex;flex-direction:column;gap:15px}aside{display:contents}section{display:contents}figure{order:1}.tools{order:2;margin:0}.row{order:3}.intro{order:4}#film{order:6}.sources{order:5}.refs button{height:25vw}h1,p{margin:6px 0 10px}header{margin-bottom:16px;padding:15px 0}.logo{font-size:24px}header small{font-size:9px;text-align:right;max-width:54%}.tools span{display:none}#film{grid-template-columns:repeat(4,1fr)}.bar{width:100%}.bar button{flex:1}.refs{margin-bottom:0}dialog img{height:58vh}small{font-size:10px}}
+</style>
+<header><div class="logo">Jardins suspendus</div><small>Mont-Saint-Michel &nbsp; / &nbsp; Restitution &nbsp; V.33</small></header>
+<main>
+<section>
+<figure id="scene"><img id="avant" alt=""><img id="apres" alt=""><div id="seuil" class="trait"></div><small id="bv">Avant</small><small id="av">V.33</small><input type="range" id="curseur" min="0" max="100" value="0" aria-label="Part de la vue avant les travaux"></figure>
+<div class="tools"><div class="bar"><button data-pos="100">Avant</button><button data-pos="50">Comparer</button><button data-pos="0">Après</button></div><span>Glisser sur l’image pour comparer</span></div>
+<div id="film" aria-label="Choix de la caméra"></div>
+</section>
+<aside>
+<div class="row"><small id="numero" class="kicker"></small><nav><button id="retour" aria-label="Vue précédente">←</button><button id="suite" aria-label="Vue suivante">→</button></nav></div>
+<div class="intro" aria-live="polite"><h1></h1><p id="note"></p></div>
+<div class="sources"><small>Repères photographiques du bourg</small><div class="refs"></div></div>
+</aside></main>
+<footer><span>Murs et cours du bourg · 14 cadrages Cycles · 28 photographies</span><span>Cours et plantations interprétées. Les photos gardent leurs licences.</span></footer>
+<dialog><img alt=""><div class="row"><span></span><button class="x" aria-label="Fermer">×</button></div></dialog>
+<script>
+const vues=@@VUES@@
+const el=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)],pad=i=>String(i).padStart(2,"0"),dlg=el("dialog")
+let current=0
+function coupe(p){
+  el("#scene").style.setProperty("--coupe",p+"%")
+  el("#curseur").value=p
+  el("#seuil").hidden=p===100||p===0
+  el("#bv").hidden=p<19
+  el("#av").hidden=p>81
+  all(".bar button").forEach(b=>b.setAttribute("aria-pressed",p===0?b.dataset.pos==="0":p===100?b.dataset.pos==="100":b.dataset.pos==="50"))
+}
+function lien(a,txt,url){
+ const b=document.createElement("a");b.target="_blank";b.rel="noopener noreferrer";b.textContent=txt;b.href=url;a.append(b)
+}
+function ouvrir(n){
+ current=(n+vues.length)%vues.length
+ const v=vues[current]
+ for (const k of ["avant","apres"]){const im=el("#"+k);im.src=v[k];im.alt=v.t+(k==="avant"?" avant la reprise":" après la reprise")}
+ el("h1").textContent=v.t;el("#note").textContent=v.s
+ el("#numero").textContent="Caméra "+pad(v.i)+"  /  "+v.focale.toLocaleString("fr-FR")+" mm"
+ el(".refs").replaceChildren()
+ v.refs.forEach(([ref,auteur,lic,url,droits,data,titre])=>{
+  const a=document.createElement("div"),b=document.createElement("button"),im=new Image()
+  im.src=data;im.alt="Agrandir "+ref+" · "+titre
+  b.append(im);a.append(b)
+  b.onclick=()=>{el("dialog img").src=data;el("dialog img").alt=titre;el("dialog span").textContent=ref+" · "+titre+" · "+auteur+" · "+lic;dlg.showModal()}
+  lien(a,ref+" · "+auteur,url);a.append(document.createElement("br"));lien(a,lic,droits)
+  el(".refs").append(a)
+ })
+ all("#film button").forEach((b,i)=>b.setAttribute("aria-current",i===current))
+}
+vues.forEach((v,k)=>{
+ const b=document.createElement("button"),label=document.createElement("span"),im=new Image()
+ im.src=v.apres;im.alt=v.t;label.textContent=pad(v.i);b.title=v.t;b.append(im,label);b.onclick=()=>ouvrir(k);el("#film").append(b)
+})
+el(".x").onclick=()=>dlg.close()
+el("#retour").onclick=()=>ouvrir(current-1)
+el("#suite").onclick=()=>ouvrir(current+1)
+el("#curseur").oninput=e=>coupe(+e.target.value)
+all(".bar button").forEach(b=>b.onclick=()=>coupe(+b.dataset.pos))
+document.addEventListener("keydown",e=>{
+ if(e.target.tagName==="INPUT"||dlg.open)return
+ if(e.key==="ArrowLeft"||e.key==="ArrowRight")ouvrir(current+(e.key==="ArrowLeft"?-1:1))
+})
+ouvrir(0);coupe(0)
+</script>
+</html>
