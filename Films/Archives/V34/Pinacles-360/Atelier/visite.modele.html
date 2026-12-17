@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Le Mont-Saint-Michel · Le chevet à 360°</title>
+<style>
+:root{color-scheme:dark;--paper:#faf7ef;--ink:#121616;--gold:#e7c184;--glass:#141b1dd9;--hair:#fff3;--offset:clamp(20px,3.4vw,68px)}
+*{box-sizing:border-box}body{margin:0;overflow:hidden;height:100dvh;background:#101619;color:var(--paper);font:14px 'Helvetica Neue',Arial,sans-serif;user-select:none;-webkit-user-select:none}
+button,a,input{font:inherit;color:inherit}button,a{background:none;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;border:0;padding:0;touch-action:manipulation}
+button:hover,a:hover{color:var(--gold)}button:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+#sph,#wrap,#shade{position:fixed;inset:0;width:100%;height:100%}#sph{cursor:grab;touch-action:none}#sph:active{cursor:grabbing}
+#shade{pointer-events:none;background:linear-gradient(#071016a6 0%,transparent 19%,transparent 51%,#080e105e 68%,#090e11ed 100%)}#hud{transition:opacity .16s}
+.top,footer{position:fixed;left:var(--offset);right:var(--offset);display:flex;align-items:center;gap:12px;pointer-events:none}.top>* ,footer>*{pointer-events:auto}
+.top{top:calc(23px + env(safe-area-inset-top));justify-content:space-between}.brand{display:flex;align-items:center;gap:13px;text-shadow:0 2px 12px #0009}.brand>svg{width:47px;height:51px;stroke:var(--paper)}
+.serif{font:normal 25px/1.12 'Iowan Old Style','Palatino Linotype',Georgia,serif;letter-spacing:-.035em}.small{font:600 10px/1.3 'Helvetica Neue',Arial,sans-serif;letter-spacing:.20em;text-transform:uppercase}
+.brand .small{display:block;color:var(--gold);margin-bottom:4px}.glass,.round{backdrop-filter:blur(14px);background:var(--glass);border:1px solid var(--hair);box-shadow:0 3px 14px #0001}
+.round{width:43px;height:43px;border-radius:50%}svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}.tools{display:flex;align-items:center;gap:9px}#modes{display:flex;padding:4px;border-radius:28px;gap:2px}#modes button{border-radius:25px;padding:0 16px;height:34px;font-size:13px;font-weight:500}#modes [aria-pressed=true]{color:#131a1b;background:var(--paper)}#modes button svg{margin-right:7px;width:16px}
+#side{position:fixed;right:var(--offset);top:47%;transform:translateY(-50%);display:flex;flex-direction:column;gap:8px}
+#side button{width:40px;height:40px}.zoom{border-radius:24px;display:grid;justify-items:center}.zoom button+button{border-top:1px solid var(--hair)}
+footer{bottom:calc(24px + env(safe-area-inset-bottom));align-items:stretch;flex-direction:column;gap:22px}
+#title{font-size:clamp(31px,3.35vw,62px);margin:9px 0 7px;text-wrap:balance;line-height:1.05}.bottom{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;text-shadow:0 1px 12px #0007;pointer-events:none}
+#caption{max-width:76%}#caption .small{color:var(--gold);display:flex;align-items:center;gap:14px;letter-spacing:.16em}
+#count{font-variant-numeric:tabular-nums}#alt{color:#fff}#caption .small:before{content:"";display:inline-block;width:27px;height:1px;background:currentColor}
+#desc{font-size:15px;line-height:1.35;color:#fffe}.nav{display:flex;align-items:center;gap:8px;pointer-events:auto}
+#bar{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:clamp(6px,.8vw,15px);width:100%}.t{position:relative;border-radius:5px;height:clamp(56px,5.6vw,102px);overflow:hidden;opacity:.76;background:#111;box-shadow:0 2px 5px #0006}.t img{width:100%;height:100%;object-fit:cover;display:block}
+.t[aria-current=true]{opacity:1;outline:2px solid var(--gold);outline-offset:3px}.t:hover{opacity:1}
+.t span{position:absolute;bottom:0;left:0;right:0;display:block;background:linear-gradient(#0000,#000b);color:white;padding:12px 8px 6px;text-align:left;font:600 11px/1.1 Arial;font-variant-numeric:tabular-nums}
+#sep{height:100%;position:fixed;top:0;left:50%;width:3px;transform:translateX(-50%);background:#f8f5e7;box-shadow:0 0 9px #0007;cursor:ew-resize;touch-action:none}#sep:after{position:absolute;content:"";left:-13px;top:11%;height:74%;width:29px}
+#sep>span{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);display:grid;place-items:center;width:44px;height:44px;background:var(--paper);border-radius:50%;color:#141414;box-shadow:0 1px 16px #0003}
+#sep em{font:500 11px Arial;display:block;position:absolute;top:calc(50% - 14px);background:var(--glass);padding:8px 11px;white-space:nowrap;border-radius:18px;pointer-events:none}
+#sep em:first-child{right:31px}#sep em:nth-child(2){left:31px}
+#reading{position:fixed;top:calc(50% + 31px);left:50%;transform:translateX(-50%);background:var(--glass);border:1px solid var(--hair);border-radius:6px;padding:10px 14px;font:12px/1.7 ui-monospace,monospace;white-space:nowrap;pointer-events:none}
+#reading b{display:inline-block;width:11px;height:11px;border-radius:3px;vertical-align:middle;margin-right:7px;border:1px solid #fff5}.pick #sph{cursor:crosshair}.pick #sample{background:var(--paper);color:var(--ink)}#cross{position:fixed;top:50%;left:50%;width:16px;height:16px;border:2px solid white;border-radius:100%;transform:translate(-50%,-50%);box-shadow:0 0 3px #000;pointer-events:none}#cross:after{content:"";position:absolute;inset:5px;background:#111;border-radius:20px}
+[hidden]{display:none!important}#msg{position:fixed;top:17%;left:50%;transform:translateX(-50%);background:var(--glass);font-size:13px;border-radius:18px;padding:9px 16px;pointer-events:none;line-height:1.4;text-align:center;white-space:nowrap}
+#return{display:none;position:fixed;right:20px;top:20px;opacity:.5}.clear #return{display:flex}.clear #hud{display:none}
+dialog{background:#182122;color:var(--paper);border:1px solid var(--hair);width:min(510px,91vw);border-radius:14px;padding:28px;box-shadow:0 10px 50px #0004}dialog::backdrop{background:#0006;backdrop-filter:blur(4px)}dialog h2{font-size:32px!important}dialog p{line-height:1.55;color:#eff2efcf}dialog b{color:white}dialog .small{color:var(--gold)}#closer{position:absolute;top:14px;right:14px;width:32px;height:32px}
+@media(max-width:900px){.brand>svg{width:35px}.brand .serif{font-size:21px}.brand .small{font-size:9px}.brand{gap:9px}#modes button{padding:0 10px}#modes button svg{display:none}.round{width:39px;height:39px}.tools{gap:6px}#desc{font-size:13px}#title{font-size:35px}footer{gap:17px}#bar{display:flex;overflow-x:auto;scrollbar-width:none;padding:6px 5px;gap:11px;width:calc(100% + 10px);margin-left:-5px}.t{flex:1 0 75px;height:57px}}
+@media(max-width:720px){:root{--offset:16px}.top{top:calc(10px + env(safe-area-inset-top))}.brand>svg{display:none}.brand .serif{font-size:20px}.brand .small{font-size:8px}#modes{position:fixed;top:calc(64px + env(safe-area-inset-top));left:50%;transform:translateX(-50%);white-space:nowrap}#modes button{font-size:12px;padding:0 15px;height:31px}#desc{font-size:12px}#title{font-size:29px}#caption{max-width:100%}#caption .small{font-size:9px;gap:9px}#caption .small:before{width:18px}.nav{position:absolute;right:0;top:-40px}#side{right:12px;top:45%}.zoom{display:none}#side button{width:37px;height:37px}.t{flex-basis:78px;height:52px}footer{bottom:calc(10px + env(safe-area-inset-bottom));gap:10px}#msg{width:max-content;max-width:85vw;white-space:normal;top:19%}#sep em{top:calc(50% - 50px)}#sep em:first-child{right:9px}#sep em:nth-child(2){left:9px}#reading{font-size:11px}#shade{background:linear-gradient(#071016af,transparent 25%,transparent 49%,#070d10ee)}}
+@media(max-height:540px){.top{top:9px}.brand>svg,.brand .small,#desc,.zoom,#sep em{display:none}footer{bottom:6px;gap:6px}#caption .small{font-size:8px}#title{font-size:24px;margin:4px 0}#bar{padding-top:5px;padding-bottom:5px}.t{height:41px;flex-basis:60px}.nav{position:static}.round,#side button{width:34px;height:34px}#modes{position:static;transform:none}#modes button{height:26px;padding:0 8px;font-size:11px}.brand .serif{font-size:17px}#msg{top:19%;font-size:11px}.bottom{align-items:center}}
+</style></head>
+<body>
+<div id="wrap"><canvas id="sph" role="img" aria-label="Panorama interactif du Mont-Saint-Michel"></canvas></div>
+<div id="hud">
+<div id="shade"></div>
+<div id="sep" hidden role="slider" tabindex="0" aria-label="Séparation des rendus" aria-valuemin="5" aria-valuemax="95" aria-valuenow="50"><em>Lumière</em><em>Couleur diffuse</em><span><svg viewBox="0 0 24 24"><path d="m8 7-5 5 5 5m8-10 5 5-5 5"/></svg></span></div>
+<div class="top">
+<div class="brand"><svg viewBox="0 0 50 52" aria-hidden="true" style="stroke-width:1.25"><path d="M2 46h46M4 42h4V31l4-7 3 7v10h4V25l3-4V14l3-12 3 12v7l3 4v10l4-7 4 7v7h7M19 26h12m-9-6h6M25 15v4m-3 11v5m6-5v5m-5 6v-2a2 2 0 0 1 4 0v2m-12-7 4-4m12-1 4 3M8 34h7m24 3h3v5"/></svg>
+<div><span class="small">Le chevet · Étude à 360°</span><span class="serif">Mont-Saint-Michel</span></div></div>
+<div class="tools">
+<div class="glass" id="modes" role="group" aria-label="Affichage"><button aria-pressed="true" data-mode="0">Lumière</button><button aria-pressed="false" data-mode="1">Matière</button><button aria-pressed="false" data-mode="2"><svg viewBox="0 0 24 24"><path d="M12 2v20M8 5H3v14h5m8-14h5v14h-5"/></svg>Comparer</button></div>
+<button class="round glass" id="guide" aria-label="Guide de lecture" title="Guide de lecture"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 16v-5h-1m0 5h2M12 7.4v.3"/></svg></button>
+<button class="round glass" id="dl" aria-label="Télécharger le panorama JPEG" title="Télécharger le panorama JPEG"><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></button>
+<button class="round glass" id="full" title="Vue dégagée" aria-label="Vue dégagée"><svg viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></button>
+</div></div>
+<div id="side">
+<button class="round glass" id="home" title="Cadrage initial" aria-label="Cadrage initial"><svg viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 1 7M4 4v6h6"/></svg></button>
+<button class="round glass" id="sample" title="Sonder les couleurs" aria-label="Sonder les couleurs" aria-pressed="false"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><path d="M12 2v5m0 10v5M2 12h5m10 0h5"/><circle cx="12" cy="12" r="1"/></svg></button>
+<div class="zoom glass"><button id="in" aria-label="Agrandir"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></svg></button><button id="out" aria-label="Réduire"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button></div></div>
+<div id="cross" hidden></div><div id="reading" hidden></div>
+<footer>
+<div class="bottom"><div id="caption" aria-live="polite"><div class="small"><span id="count"></span><span id="alt"></span></div><h1 class="serif" id="title"></h1><div id="desc"></div></div><div class="nav"><button id="prev" aria-label="Photo précédente" class="round glass"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button><button id="next" aria-label="Photo suivante" class="round glass"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button></div></div>
+<div id="bar" role="navigation" aria-label="Les dix stations"></div>
+</footer>
+<div id="msg" role="status">Chargement du panorama…</div></div>
+<button class="round glass" id="return" title="Afficher les commandes" aria-label="Afficher les commandes"><svg viewBox="0 0 24 24"><path d="M9 3v6H3m18 0h-6V3M3 15h6v6m6 0v-6h6"/></svg></button>
+<dialog id="help"><button class="round glass" id="closer" aria-label="Fermer"><svg viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></svg></button><div class="small">Carnet du chevet · V34</div><h2 class="serif">Lire la pierre</h2>
+<p>Fais glisser la vue pour regarder autour de toi. Pour zoomer, pince l’image ou utilise la molette. Les flèches gauche et droite changent de poste. La touche R rétablit le cadrage.</p>
+<p><b>Lumière</b> affiche le rendu Cycles à exposition constante. <b>Matière</b> montre la couleur diffuse des surfaces, sans ombres ni reflets. Le ciel et les éléments sans composante diffuse peuvent devenir noirs.</p>
+<p><b>Comparer</b> superpose les deux lectures. Déplace le curseur au centre. Le viseur mesure les valeurs RVB de l’image au milieu du cadre, sur une petite zone. Ces valeurs dépendent du traitement de chaque passe.</p>
+<p>Les cotes Z sont celles de la maquette. Chaque station est une image fixe de synthèse à 360°. Le bouton de téléchargement enregistre le JPEG de la passe affichée.</p>
+<p class="small">Blender 4.5 · Cycles · AgX · +0,20 IL</p></dialog>
+<div id="assets" hidden>__ASSETS__</div>
+<script>
+const stations=__STATIONS__;
+const $=s=>document.getElementById(s),pi=Math.PI,rad=pi/180,lim=(x,a,b)=>Math.max(a,Math.min(b,x)),num=i=>String(i).padStart(2,'0');
+let cv=$('sph'),gl=cv.getContext('webgl2',{alpha:false,antialias:false,preserveDrawingBuffer:true}),ctx,prog,tex=[],loc={},W,H,dpr;
+let ix=0,yaw=0,pitch=0,fov=75,aspect=1,split=.5,mode=0,images=[],pick=false,loaded=false,ticket=0,raf=0,announce;
+function source(i,k){const im=new Image();im.src='data:image/jpeg;base64,'+$(k+i).textContent.trim();return im}
+function startGL(){
+ const vs='#version 300 es\nin vec2 pos;out vec2 uv;void main(){uv=pos;gl_Position=vec4(pos,0.,1.);}';
+ const fs=`#version 300 es
+ precision highp float;
+ in vec2 uv;
+ out vec4 color;
+ uniform sampler2D lightMap,baseMap;
+ uniform float yaw,pitch,zoom,aspect,split;
+ uniform int mode;
+ void main(){
+   vec2 xy=uv*vec2(zoom,zoom/aspect);
+   float y=sin(pitch)+xy.y*cos(pitch),z=cos(pitch)-xy.y*sin(pitch);
+   float ang=atan(xy.x,z)+yaw;
+   vec2 st=vec2(0.5+ang/6.28318530718,0.5-atan(y,length(vec2(xy.x,z)))/3.14159265359);
+   vec4 a=texture(lightMap,st),b=texture(baseMap,st);
+   color=mode==0?a:mode==1?b:(uv.x<2.*split-1.?a:b);
+ }`;
+ prog=gl.createProgram();
+ for(const [type,code]of [[gl.VERTEX_SHADER,vs],[gl.FRAGMENT_SHADER,fs]]){
+   const sh=gl.createShader(type);gl.shaderSource(sh,code);gl.compileShader(sh);if(!gl.getShaderParameter(sh,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(sh));gl.attachShader(prog,sh);
+ }
+ gl.linkProgram(prog);if(!gl.getProgramParameter(prog,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(prog));gl.useProgram(prog);
+ const id=gl.getAttribLocation(prog,'pos');gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);gl.enableVertexAttribArray(id);gl.vertexAttribPointer(id,2,gl.FLOAT,false,0,0);
+ for(let key of ['yaw','pitch','zoom','aspect','split','mode','lightMap','baseMap'])loc[key]=gl.getUniformLocation(prog,key);
+ gl.uniform1i(loc.lightMap,0);gl.uniform1i(loc.baseMap,1);
+ for(let k=0;k<2;k++){
+  gl.activeTexture(gl.TEXTURE0+k);tex[k]=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,tex[k]);
+  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.REPEAT);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);
+  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);
+ }
+}
+let planes=[];
+function upload(){
+ planes=[];
+ for(let k=0;k<2;k++){
+  let img=images[k],limit=gl?gl.getParameter(gl.MAX_TEXTURE_SIZE):3072;
+  if(img.width>limit||!gl){let c=document.createElement('canvas');c.width=Math.min(limit,img.width);c.height=c.width/2;let g=c.getContext('2d',{willReadFrequently:true});g.drawImage(img,0,0,c.width,c.height);img=c;
+   if(!gl){planes.push({w:c.width,h:c.height,pixels:new Uint32Array(g.getImageData(0,0,c.width,c.height).data.buffer)});continue}
+  }
+  gl.activeTexture(gl.TEXTURE0+k);gl.bindTexture(gl.TEXTURE_2D,tex[k]);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,img);gl.generateMipmap(gl.TEXTURE_2D);
+ }
+}
+function cpu(zoom){
+ let tile=ctx.createImageData(W,H),v=new Uint32Array(tile.data.buffer),s=Math.sin(pitch),c=Math.cos(pitch);
+ for(let row=0;row<H;row++){
+  let h=(H-2*row-1)*zoom/W,y=s+c*h,z=c-s*h;
+  for(let col=0;col<W;col++){
+   let d=planes[mode===2?(col>=W*split?1:0):mode],x=(col*2+1-W)*zoom/W;
+   let i=Math.floor((.5+(Math.atan2(x,z)+yaw)/(2*pi))*d.w);
+   let j=lim(Math.floor((.5-Math.atan2(y,Math.sqrt(z*z+x*x))/pi)*d.h),0,d.h-1);
+   v[col+row*W]=d.pixels[(i%d.w+d.w)%d.w+j*d.w];
+  }
+ }
+ ctx.putImageData(tile,0,0);
+}
+function draw(){
+ raf=0;if(!loaded)return;let z=Math.tan(rad*fov/2);
+ if(gl){
+  gl.viewport(0,0,W,H);gl.uniform1f(loc.yaw,yaw);gl.uniform1f(loc.pitch,pitch);gl.uniform1f(loc.zoom,z);gl.uniform1f(loc.aspect,aspect);gl.uniform1f(loc.split,split);gl.uniform1i(loc.mode,mode);gl.drawArrays(gl.TRIANGLES,0,3)
+ }else cpu(z);
+ if(pick)readColor();
+}
+function paint(){if(!raf)raf=requestAnimationFrame(draw)}
+function layout(){
+ let w=cv.clientWidth,h=cv.clientHeight;aspect=w/h;dpr=Math.min(devicePixelRatio||1,2,(gl?2900:1060)/Math.max(w,h));
+ cv.width=W=Math.round(w*dpr);cv.height=H=Math.round(h*dpr);paint()
+}
+const chip=document.createElement('canvas');chip.width=chip.height=9;const sam=chip.getContext('2d',{willReadFrequently:true});
+function readColor(){
+ $('reading').innerHTML=images.map((im,i)=>{
+   const k=i?2:4;let x=Math.floor(im.width*((.5+yaw/(2*pi)+2)%1)),y=lim(Math.floor(im.height*(.5-pitch/pi)),k,im.height-k-1);
+   for(const dx of [-im.width,0,im.width])sam.drawImage(im,k-x+dx,k-y);
+   const data=sam.getImageData(0,0,k*2+1,k*2+1).data;
+   const cols=[0,1,2].map(b=>{let total=0;for(let j=b;j<data.length;j+=4)total+=data[j];return Math.round(total*4/data.length)});
+   return '<b style="background:rgb('+cols.join(',')+')"></b>'+(i?'Matière':'Lumière')+' &nbsp; '+cols.map(z=>String(z).padStart(3,'0')).join(' ')
+ }).join('<br>')
+}
+function picking(value){pick=value;$('sample').setAttribute('aria-pressed',pick);document.body.classList.toggle('pick',pick);$('reading').hidden=$('cross').hidden=!pick;if(value&&mode===2&&Math.abs(split-.5)<.05)divider(.68);paint()}
+function divider(t){split=lim(t,.05,.95);$('sep').style.left=(100*split)+'%';$('sep').setAttribute('aria-valuenow',Math.round(split*100));paint()}
+function display(n){mode=n;$('sep').hidden=n!==2;document.querySelectorAll('[data-mode]').forEach(el=>el.setAttribute('aria-pressed',+el.dataset.mode===mode));paint()}
+function tell(s,t=0){clearTimeout(announce);$('msg').textContent=s;$('msg').hidden=!s;if(t)announce=setTimeout(()=>tell(''),t)}
+function initial(){let p=stations[ix];yaw=p.view[0]*rad;pitch=p.view[1]*rad;let scale=Math.min(1,aspect/1.64);fov=lim(2*Math.atan(Math.tan(p.view[2]*rad/2)*scale)/rad,17,115);paint()}
+async function change(j){
+ const n=++ticket;ix=(j+stations.length)%stations.length;let p=stations[ix];
+ tell('Chargement du panorama…');$('dl').disabled=true;
+ let next=[source(ix,'A'),source(ix,'B')];
+ try{await Promise.all(next.map(im=>im.decode()))}catch{if(n===ticket)tell('Image illisible. Ouvrir le fichier complet depuis le disque.');return}
+ if(n!==ticket)return;
+ images=next;upload();loaded=true;initial();$('dl').disabled=false;$('title').textContent=p.title;$('desc').textContent=p.note;$('count').textContent=num(ix+1)+' / '+num(stations.length);$('alt').textContent='Z '+p.eye[2].toLocaleString('fr-FR',{minimumFractionDigits:1})+' m';
+ [...$('bar').children].forEach((el,i)=>el.setAttribute('aria-current',i===ix));let el=$('bar').children[ix];let bar=$('bar');bar.scrollLeft=el.offsetLeft-bar.offsetLeft-(bar.clientWidth-el.clientWidth)*.5;
+ tell('');document.title=p.title+' · Mont-Saint-Michel à 360°';location.hash='vue-'+num(ix+1)
+}
+function zoom(x){fov=lim(x,12,116);paint()}
+function full(){
+ let b=document.body.classList.toggle('clear');
+ if(b&&document.documentElement.requestFullscreen)document.documentElement.requestFullscreen().catch(()=>{});
+ if(!b&&document.fullscreenElement)document.exitFullscreen().catch(()=>{})
+}
+document.addEventListener('fullscreenchange',()=>{if(!document.fullscreenElement)document.body.classList.remove('clear')});
+function angle(x){return Math.atan(x*2*Math.tan(fov*rad/2)/cv.clientWidth)}
+let touches=new Map(),prevD=0;
+function distance(){let [[x,y],[u,v]]=[...touches.values()];return Math.hypot(x-u,y-v)}
+cv.onpointerdown=e=>{cv.setPointerCapture(e.pointerId);touches.set(e.pointerId,[e.clientX,e.clientY]);if(touches.size===2)prevD=distance()};
+cv.onpointermove=e=>{
+ if(!touches.has(e.pointerId))return;let [x,y]=touches.get(e.pointerId);touches.set(e.pointerId,[e.clientX,e.clientY]);
+ if(touches.size===2){let d=distance();if(prevD>0&&d>0)zoom(fov*prevD/d);prevD=d;return}
+ yaw=(yaw-angle(e.clientX-x)+2*pi)%(2*pi);pitch=lim(pitch+angle(e.clientY-y),-pi/2,pi/2);paint()
+};
+cv.onpointerup=cv.onlostpointercapture=cv.onpointercancel=e=>touches.delete(e.pointerId);
+cv.addEventListener('wheel',e=>{e.preventDefault();zoom(fov*Math.exp(lim(e.deltaY,-160,160)*.00145))},{passive:false});
+cv.ondblclick=()=>zoom(fov>44?fov*.56:fov*1.7);
+$('sep').onpointerdown=e=>{$('sep').setPointerCapture(e.pointerId);divider(e.clientX/innerWidth)};
+$('sep').onpointermove=e=>{if($('sep').hasPointerCapture(e.pointerId))divider(e.clientX/innerWidth)};
+$('prev').onclick=()=>change(ix-1);$('next').onclick=()=>change(ix+1);$('in').onclick=()=>zoom(fov*.8);$('out').onclick=()=>zoom(fov*1.25);$('home').onclick=initial;
+$('guide').onclick=()=>$('help').showModal();$('closer').onclick=()=>$('help').close();$('sample').onclick=()=>picking(!pick);
+$('full').onclick=$('return').onclick=full;
+$('dl').onclick=()=>{if(!loaded)return;let a=document.createElement('a'),k=mode===1?1:0;a.download=stations[ix].id+(k?'-diffus':'-360')+'.jpg';a.href=images[k].src;a.click()};
+document.querySelectorAll('[data-mode]').forEach(el=>el.onclick=()=>display(+el.dataset.mode));
+window.onkeydown=e=>{
+ if($('help').open)return;
+ if(e.target===$('sep')&&mode===2&&['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();divider(split+(e.key==='ArrowLeft'?-.02:.02));return}
+ if(e.ctrlKey||e.metaKey||e.altKey)return;
+ switch(e.key.toLowerCase()){
+ case 'arrowleft':change(ix-1);break;case 'arrowright':change(ix+1);break;case 'r':initial();break;case 'c':display(mode===2?0:2);break;case 'p':picking(!pick);break;
+ case 'escape':document.body.classList.remove('clear');picking(false);break;case '+':case '=':zoom(fov*.8);break;case '-':zoom(fov*1.25);break;default:return}e.preventDefault()
+};
+stations.forEach((p,i)=>{const t=document.createElement('button');t.title=p.title;t.className='t';t.setAttribute('aria-label',num(i+1)+' · '+p.title);t.innerHTML='<img alt="" draggable="false" src="data:image/jpeg;base64,'+p.thumb+'"><span>'+num(i+1)+'</span>';t.onclick=()=>change(i);$('bar').append(t)});
+if(gl)startGL();else ctx=cv.getContext('2d',{alpha:false});
+window.addEventListener('resize',layout);layout();
+const entry=stations.findIndex(p=>p.id.slice(0,2)===location.hash.slice(-2));
+change(entry>=0?entry:Math.max(0,stations.findIndex(p=>p.id.startsWith('03-'))));
+</script></body></html>
