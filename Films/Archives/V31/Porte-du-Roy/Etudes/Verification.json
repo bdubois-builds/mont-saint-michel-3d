@@ -1,0 +1,23 @@
+{
+  "photos": 22,
+  "stations": 12,
+  "Carnet-Descente": 10,
+  "Plan-Descente": 1,
+  "Deroule": 1,
+  "fraction_pixels_delta20": {
+    "Vue-001.png": 0.0279,
+    "Vue-002.png": 0.1476,
+    "Vue-004.png": 0.1297,
+    "Vue-005.png": 0.2361,
+    "Vue-008.png": 0.3108,
+    "Vue-006.png": 0.16,
+    "Vue-007.png": 0.2576,
+    "Vue-010.png": 0.3574,
+    "Vue-011.png": 0.1692,
+    "Vue-012.png": 0.033,
+    "Vue-013.png": 0.1493,
+    "Vue-015.png": 0.109
+  },
+  "images_video": 108,
+  "plus_grand_saut_luma": 4.37
+}

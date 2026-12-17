@@ -1,0 +1,72 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Grande Rue · Vers la porte du Roy</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f4ec;color:#122c30;font-family:system-ui,-apple-system,sans-serif}
+main,header>div{max-width:1460px;margin:auto;padding:0 clamp(17px,4vw,68px)}header{background:#142e33;color:#faf6e9}header>div,.bande,.choix,.num,.barre,.galerie,.ferme{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header>div{height:82px}.site{font:28px Georgia,serif}.titre{display:flex;gap:22px;align-items:baseline}
+small,.tab,.pastille,.indice,.mention{letter-spacing:1.65px;font-weight:630;font-size:11px}.titre small{color:#cfb488}
+button{cursor:pointer;background:none;font:inherit;color:inherit;border:1px solid #a39e8c;padding:9px 14px;border-radius:5px;font-size:14px}
+button:focus-visible, input:focus-visible{outline:solid 3px #cd714c;outline-offset:3px}
+button:hover{background:#e5ddca}header button,dialog button{font-weight:600;font-size:13px;color:#fff5da;border-color:#6f827e}header button:hover,dialog button:hover{background:#315351}
+.bande{padding:23px 0 18px;align-items:end}.indice{color:#954128;margin-bottom:7px;display:block}
+h1{font:normal clamp(26px,3vw,43px)/1.05 Georgia,serif;letter-spacing:-.02em;margin:0}
+.choix{gap:0;padding:3px;border-radius:6px;background:#e9e4d8;flex-shrink:0}.choix button{padding:9px 17px;border:none;color:#5f675c;font-weight:600}.choix .on{background:#fffdf8;box-shadow:0 1px 5px #27302425;color:#183438}
+.num{gap:6px}.num button{line-height:1;font-size:20px;color:#163637;background:#fcfaf6;min-width:43px;padding:9px;border-color:#c2c5b6}
+.contenu{display:grid;grid-template-columns:minmax(0,3.75fr) minmax(245px,1fr);gap:clamp(18px,2.4vw,36px);align-items:start}
+.photo{position:relative;aspect-ratio:16/9;width:100%;border-radius:7px;overflow:hidden;background:#11282c;--pos:33%}
+.photo img{display:block;position:absolute;width:100%;height:100%;inset:0}.photo #avant{clip-path:inset(0 calc(100% - var(--pos)) 0 0)}
+input{display:block;position:absolute;width:100%;height:100%;margin:0;inset:0;opacity:0;cursor:ew-resize;touch-action:pan-y}
+#trait{position:absolute;left:var(--pos);top:0;height:100%;width:2px;background:#fffce8;box-shadow:0 0 2px #000;pointer-events:none}
+#trait span{display:grid;place-items:center;height:41px;width:41px;background:#fffdf1;color:#1d3739;font-size:20px;border-radius:50%;position:absolute;top:50%;left:-19px;transform:translateY(-50%);box-shadow:0 2px 6px #0003}
+.pastille{position:absolute;left:14px;top:14px;color:#fff;background:#11282dd6;padding:8px 12px;border-radius:4px;font-size:10px}.pastille.d{left:auto;right:14px;background:#733a26eb}
+.photo:focus-within{outline:solid 2px #b8673e;outline-offset:2px}.barre{font-size:13px;color:#4a5a55;margin:10px 0 19px}.texte{margin:0;font:17px/1.53 Georgia,serif;color:#293c38}
+.barre button,aside button{padding:6px 10px}.repere{border-top:1px solid #c9c4b7;margin:19px 0 0;padding-top:13px}
+.repbutton{position:relative;display:block;width:100%;padding:0;border:none;border-radius:5px;overflow:hidden;background:#142e33}.repbutton img{width:100%;height:100%;object-fit:contain;display:block;max-height:190px}.repbutton:after{content:'+';position:absolute;right:7px;bottom:7px;padding:2px 7px;color:#152926;background:#fff9ea;border-radius:2px}
+.mention{margin:0 0 8px;color:#566d65;font-size:10px}#refname{font-size:11px;line-height:1.4;color:#586360;margin:7px 0}
+.galerie{gap:12px;align-items:stretch;padding:12px 0 17px;overflow:auto;scrollbar-color:#9aafa9 #e2e1da;border-top:1px solid #cecbbb}
+.galerie button{border:0;min-width:124px;max-width:124px;padding:0 0 4px;border-radius:3px;overflow:hidden;position:relative}
+.galerie img{display:block;width:100%;opacity:.78}.galerie button.on{border-bottom:4px solid #994123;padding:0}.galerie button.on img,.galerie button:hover img{opacity:1}
+.galerie b{position:absolute;top:5px;left:5px;background:#152926da;color:#fff;padding:2px 6px;border-radius:3px;font-size:11px}
+footer{font-size:12px;color:#596661;padding:25px 0 40px;line-height:1.6;max-width:85ch}
+dialog{padding:0;background:#142e33;color:#f4f1eb;border:none;border-radius:8px;width:min(1340px,96%);max-height:96dvh;max-width:96vw}
+dialog::backdrop{background:#112528dd}.ferme{padding:13px 20px}.ferme strong{font:20px Georgia,serif}
+dialog img,video{width:100%;display:block;max-height:70dvh;object-fit:contain;background:#0f1a1b}
+#legende{font:14px/1.45 system-ui;padding:14px 20px 18px}a{color:#eabe93}
+[hidden]{display:none!important}
+@media(max-width:950px){.contenu{display:block}.bande{flex-wrap:wrap}.barre{margin:12px 0}.repere{display:flex;align-items:center;gap:16px;border:none;padding:0;margin:11px 0}.repbutton{flex:0 0 165px}.repbutton img{max-height:94px}.mention{margin:0 0 5px}.titre small{display:none}.texte{font-size:16px}.num{margin-left:auto}.galerie{margin-top:15px}}
+@media(max-width:620px){header>div{height:65px}.site{font-size:22px}.bande{padding:18px 0 14px}.bande>div:first-child{width:100%}.choix button{padding:8px 10px;font-size:12px}.barre{font-size:12px}.barre button{font-size:12px}.pastille{font-size:8px;padding:6px;top:7px;left:6px}.pastille.d{right:6px}.galerie button{min-width:95px;max-width:95px}.num button{min-width:33px;font-size:18px}.repbutton{flex-basis:125px}.indice{font-size:10px}#trait span{width:29px;height:29px;left:-13.5px;font-size:17px}}
+#film::before{content:'';display:inline-block;margin:0 10px 0 0;width:0;height:0;border-left:9px solid #e7c68c;border-bottom:5.5px solid transparent;border-top:5.5px solid transparent}footer{max-width:114ch}#zoom::after{content:' +';font-weight:bold;color:#914526}
+</style>
+<header><div><div class="titre"><span class="site">Grande Rue</span><small>LE MONT-SAINT-MICHEL &nbsp; / &nbsp; V31</small></div><button id="film">Extrait · 4,5 s</button></div></header>
+<main><div class="bande"><div><span class="indice" id="numero"></span><h1 id="titre"></h1></div>
+<div class="choix" aria-label="Affichage"><button id="v30">V30</button><button class="on" id="vues">Comparer</button><button id="v31">V31</button></div>
+<div class="num"><button id="moins" aria-label="Vue précédente">←</button><button id="plus" aria-label="Vue suivante">→</button></div></div>
+<div class="contenu"><section><div class="photo" id="cadre"><img id="apres" alt="Rendu V31"><img id="avant" alt="Rendu V30">
+<div class="pastille" id="gauche">V30</div><div class="pastille d" id="droite">V31</div><div id="trait"><span>↔</span></div>
+<input aria-label="Fraction visible de la V30" type="range" id="niveau" min="0" max="100" value="31"></div>
+<div class="barre"><span id="aide"></span><button id="zoom">Agrandir la V31</button></div></section>
+<aside><span class="indice">LECTURE DE LA VUE</span><p class="texte" id="lecture"></p><div class="repere"><button class="repbutton" id="ref" aria-label="Agrandir la photo de référence"><img id="refimg" alt="Référence photographique"></button><div><p id="code" class="mention"></p><p id="refname"></p></div></div></aside></div>
+<nav class="galerie" id="galerie" aria-label="Les douze points de vue"></nav>
+<footer>Les flèches du clavier parcourent la rue. Le curseur compare deux calculs Cycles à cadrage et exposition identiques. Les lampes de proximité changent avec les devantures. Les photographies sont des repères visuels. Leurs notices et leurs licences s’ouvrent avec les images. Ces copies sont redimensionnées et compressées. Restitution de travail pour consultation interne.</footer></main>
+<dialog id="fen"><div class="ferme"><strong id="intitule"></strong><form method="dialog"><button>Fermer</button></form></div><img id="image" alt=""><video playsinline controls id="clip" preload="none" src="@FILM"></video><div id="legende"></div></dialog>
+<script>
+const data=@VUES,docu=@DOCS
+const $=id=>document.getElementById(id),num=n=>String(n).padStart(2,'0')
+let i=0,mode='vues',lim=31
+const boutons=data.map((d,k)=>{let b=document.createElement('button');b.title=d.t;b.setAttribute('aria-label',d.t);b.onclick=()=>page(k);b.innerHTML='<img alt="" src="'+d.v+'"><b>'+num(k+1)+'</b>';$('galerie').append(b);return b})
+function page(k){i=(k+data.length)%data.length;let d=data[i],r=docu[d.r];$('numero').textContent='STATION '+num(i+1)+' / '+data.length+'     ·     ANGLE '+num(d.n);$('titre').textContent=d.t;$('avant').src=d.a;$('apres').src=d.b;$('lecture').textContent=d.c
+$('refimg').src=r.img;$('code').textContent=d.r+'  /  '+(d.n===12?'CONTEXTE':'REPÈRE PHOTO');$('refname').textContent=r.auteur+' · '+r.licence
+boutons.forEach((b,k)=>{b.classList.toggle('on',k===i);b.setAttribute('aria-current',k===i?'step':'false')});let b=boutons[i],nav=$('galerie');nav.scrollLeft=b.offsetLeft-nav.offsetLeft-nav.clientWidth/2+b.clientWidth/2}
+function pose(v){$('cadre').style.setProperty('--pos',v+'%');$('gauche').hidden=v<14;$('droite').hidden=v>86}
+function afficher(id){mode=id;for(let m of ['v30','vues','v31']){$(m).classList.toggle('on',id===m);$(m).setAttribute('aria-pressed',m===id)}
+let deux=id==='vues';$('niveau').hidden=$('trait').hidden=!deux;pose(deux?lim:id==='v30'?100:0);$('aide').textContent=deux?'Faire glisser la séparation':'Rendu Cycles  /  '+id.toUpperCase();$('zoom').textContent='Agrandir la '+(id==='v30'?'V30':'V31')+''}
+for(let m of ['v30','vues','v31'])$(m).onclick=()=>afficher(m)
+$('moins').onclick=()=>page(i-1);$('plus').onclick=()=>page(i+1)
+$('niveau').oninput=e=>{lim=+e.target.value;pose(lim)}
+function popup(t,u,desc){$('intitule').textContent=t;$('legende').textContent=desc;$('image').hidden=!u;$('clip').hidden=!!u;if(u)$('image').src=u;$('fen').showModal()}
+$('zoom').onclick=()=>popup(data[i].t,mode==='v30'?data[i].a:data[i].b,(mode==='v30'?'V30':'V31')+'  ·  '+data[i].c)
+$('ref').onclick=()=>{let x=docu[data[i].r];popup(x.id+'  ·  Repère photographique',x.img,x.titre+' — '+x.auteur+'  ·  ');for(let [s,u] of [[x.licence,x.conditions],['Source',x.url],['Dépôt',x.depot]]){if(!u.startsWith('https://'))continue;let a=document.createElement('a');a.href=u;a.target='_blank';a.rel='noopener noreferrer';a.textContent=s;$('legende').append(a,'   ')}}
+$('film').onclick=()=>{popup('De l’auberge au coude',null,'Épreuve muette • 24 i/s. Extrait continu de la caméra de descente. La scène Blender contient le parcours de 40 secondes jusqu’à la porte du Roy.');$('clip').currentTime=0;$('clip').play().catch(()=>{})}
+$('fen').onclose=()=>$('clip').pause()
+document.addEventListener('keydown',e=>{if($('fen').open||e.target===$('niveau'))return;if(e.key==='ArrowRight')page(i+1);if(e.key==='ArrowLeft')page(i-1)})
+page(0);afficher('vues')
+</script></html>
