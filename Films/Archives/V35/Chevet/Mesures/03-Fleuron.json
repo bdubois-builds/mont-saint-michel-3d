@@ -1,0 +1,31 @@
+{
+  "id": "03-Fleuron",
+  "largeur": 6144,
+  "hauteur": 3072,
+  "echantillons_max": 48,
+  "secondes": 62.2,
+  "png": "dfb849cabae68ce0a4181cbf047974011dbea99aa23ed9e0acec89488056e78a",
+  "exr": "4b8dd4c7febcfb131b984355a091cca8b6f124c373ec97cb517a4c04f313af13",
+  "vue": {
+    "id": "03-Fleuron",
+    "title": "Le fleuron de la tourelle",
+    "eye": [
+      23.67,
+      -10.48,
+      112.46
+    ],
+    "look": [
+      22.02,
+      -6.659,
+      111.05
+    ],
+    "fov": 67,
+    "note": "Les crochets et la taille du fleuron E03 devant la couverture.",
+    "pitch": -18.715,
+    "rotation": [
+      1.5707963705062866,
+      0.0,
+      0.40763646364212036
+    ]
+  }
+}

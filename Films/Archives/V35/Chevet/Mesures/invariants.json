@@ -1,0 +1,431 @@
+{
+ "debut": 1,
+ "fin": 2304,
+ "image": 1,
+ "camera": "V27 • Du jardin au parvis",
+ "reperes": [
+  [
+   1,
+   ""
+  ],
+  [
+   131,
+   ""
+  ],
+  [
+   202,
+   ""
+  ],
+  [
+   320,
+   ""
+  ],
+  [
+   415,
+   ""
+  ],
+  [
+   509,
+   ""
+  ],
+  [
+   604,
+   ""
+  ],
+  [
+   674,
+   ""
+  ],
+  [
+   816,
+   ""
+  ],
+  [
+   911,
+   ""
+  ],
+  [
+   1029,
+   ""
+  ],
+  [
+   1147,
+   ""
+  ],
+  [
+   1265,
+   ""
+  ],
+  [
+   1383,
+   ""
+  ],
+  [
+   1525,
+   ""
+  ],
+  [
+   1667,
+   ""
+  ],
+  [
+   1785,
+   ""
+  ],
+  [
+   1927,
+   ""
+  ],
+  [
+   2116,
+   ""
+  ],
+  [
+   2304,
+   ""
+  ]
+ ],
+ "bibliotheques": [
+  [
+   "//../../Tournage/Traverse-Tournage.blend",
+   false
+  ]
+ ],
+ "images": 338,
+ "plans": "9ab2f3ff3ef492c77fe4142056ccb3b07d0b2db2f67e1423cd079b84a98e5a2e",
+ "monde": "Éclaircie • 48° || ciel Poly Haven",
+ "exposition": 1.0856959819793701,
+ "absentes": [],
+ "soleils": {
+  "Soleil • sud-est de la terrasse": [
+   [
+    0.9399999976158142,
+    0.0,
+    0.5299999713897705
+   ],
+   3.3499999046325684
+  ],
+  "Réverbération • nord": [
+   [
+    0.9881015419960022,
+    -1.0612949807864425e-07,
+    2.727085828781128
+   ],
+   0.46000000834465027
+  ],
+  "Soleil • lumière rasante": [
+   [
+    0.645771861076355,
+    9.856407956476687e-08,
+    1.5558011531829834
+   ],
+   28.200000762939453
+  ]
+ },
+ "pinacles": {
+  "Pinacle • I01": [
+   110.04171752929688,
+   [
+    11.59545,
+    -2.04769
+   ]
+  ],
+  "Pinacle • M01": [
+   106.0511474609375,
+   [
+    12.75593,
+    -5.78509
+   ]
+  ],
+  "Pinacle • E01": [
+   107.57334899902344,
+   [
+    13.99904,
+    -10.13108
+   ]
+  ],
+  "Pinacle • I02": [
+   110.02559661865234,
+   [
+    15.31913,
+    -0.91853
+   ]
+  ],
+  "Pinacle • M02": [
+   106.0670394897461,
+   [
+    16.45723,
+    -4.63798
+   ]
+  ],
+  "Pinacle • E02": [
+   107.55528259277344,
+   [
+    17.86192,
+    -8.98673
+   ]
+  ],
+  "Pinacle • M03-1": [
+   106.95989990234375,
+   [
+    20.80717,
+    -3.07749
+   ]
+  ],
+  "Pinacle • M03+1": [
+   106.95137786865234,
+   [
+    19.2085,
+    -4.01467
+   ]
+  ],
+  "Pinacle • E03": [
+   112.80361938476562,
+   [
+    22.03,
+    -6.65648
+   ]
+  ],
+  "Pinacle • I04": [
+   109.96987915039062,
+   [
+    20.00667,
+    1.93909
+   ]
+  ],
+  "Pinacle • M04": [
+   106.26708221435547,
+   [
+    23.38726,
+    0.00343
+   ]
+  ],
+  "Pinacle • E04": [
+   107.7152328491211,
+   [
+    26.15007,
+    -1.50956
+   ]
+  ],
+  "Pinacle • I05": [
+   109.99246215820312,
+   [
+    20.68674,
+    4.70856
+   ]
+  ],
+  "Pinacle • M05": [
+   106.16252136230469,
+   [
+    24.56487,
+    4.8367
+   ]
+  ],
+  "Pinacle • E05": [
+   107.19168853759766,
+   [
+    27.76344,
+    4.88377
+   ]
+  ],
+  "Pinacle • I06": [
+   109.92343139648438,
+   [
+    19.90144,
+    7.52166
+   ]
+  ],
+  "Pinacle • M06": [
+   106.24838256835938,
+   [
+    23.12341,
+    9.51366
+   ]
+  ],
+  "Pinacle • E06": [
+   107.16858673095703,
+   [
+    25.86654,
+    11.15727
+   ]
+  ],
+  "Pinacle • I07": [
+   109.92662811279297,
+   [
+    17.79633,
+    9.52448
+   ]
+  ],
+  "Pinacle • M07": [
+   106.16100311279297,
+   [
+    19.6361,
+    12.95986
+   ]
+  ],
+  "Pinacle • E07": [
+   107.29557800292969,
+   [
+    21.10519,
+    15.70598
+   ]
+  ],
+  "Pinacle • I08": [
+   109.92890167236328,
+   [
+    14.97615,
+    10.19298
+   ]
+  ],
+  "Pinacle • M08": [
+   106.2818374633789,
+   [
+    14.8973,
+    14.0911
+   ]
+  ],
+  "Pinacle • E08": [
+   107.31401824951172,
+   [
+    14.86733,
+    16.71797
+   ]
+  ],
+  "Pinacle • I09": [
+   109.92215728759766,
+   [
+    12.3871,
+    9.43673
+   ]
+  ],
+  "Pinacle • M09": [
+   106.26912689208984,
+   [
+    11.29824,
+    13.16859
+   ]
+  ],
+  "Pinacle • E09": [
+   107.56674194335938,
+   [
+    10.36946,
+    16.12635
+   ]
+  ],
+  "Pinacle • I10": [
+   109.90669250488281,
+   [
+    8.57882,
+    8.30115
+   ]
+  ],
+  "Pinacle • M10": [
+   106.34036254882812,
+   [
+    7.51069,
+    12.04483
+   ]
+  ],
+  "Pinacle • E10": [
+   107.56636810302734,
+   [
+    6.50309,
+    14.93775
+   ]
+  ],
+  "Pinacle • R01": [
+   96.38278198242188,
+   [
+    25.48635,
+    -7.15194
+   ]
+  ],
+  "Pinacle • R02": [
+   96.40583801269531,
+   [
+    27.27881,
+    -5.14619
+   ]
+  ],
+  "Pinacle • R03": [
+   96.36631774902344,
+   [
+    29.72521,
+    -0.33439
+   ]
+  ],
+  "Pinacle • R04": [
+   96.34249114990234,
+   [
+    30.38008,
+    2.23565
+   ]
+  ],
+  "Pinacle • R05": [
+   96.3390121459961,
+   [
+    31.63542,
+    6.0134
+   ]
+  ],
+  "Pinacle • R06": [
+   96.333251953125,
+   [
+    32.88731,
+    8.41003
+   ]
+  ],
+  "Pinacle • R07": [
+   96.31183624267578,
+   [
+    32.16068,
+    10.99186
+   ]
+  ],
+  "Pinacle • R08": [
+   96.35665893554688,
+   [
+    29.77043,
+    12.16457
+   ]
+  ],
+  "Pinacle • R09": [
+   94.38005828857422,
+   [
+    26.87157,
+    14.82634
+   ]
+  ],
+  "Pinacle • R10": [
+   94.37895202636719,
+   [
+    24.84891,
+    16.7233
+   ]
+  ]
+ },
+ "hors_zone": {
+  "Abbatiale": "4dc53089292f33d49194eea517c2fe38278a628efe8d99741c55bbae1aed4dcf",
+  "Logis abbatiaux • front méridional": "b7820de3d41ccc1e1d97ff35f1acac455fdcfd0f62d21767e348ce9c41c08f17",
+  "Élévation 00 • grande arcade, triforium et verrière": "7bce0972c950eac30b74aee41a02f0827e62f06a987d4365f2d8645ee14dd965",
+  "Élévation 01 • grande arcade, triforium et verrière": "ce86c9f7823b4da1468d2099837b48ae9f464c0c167549d0411f7dd1ba04ea03",
+  "Élévation 02 • grande arcade, triforium et verrière": "5ce888e4372565a0389b92f9281d0710274ab95158326cd5f0541919a0c6aab9",
+  "Élévation 03 • grande arcade, triforium et verrière": "9c5834c5d7c13029a0a98cd67f8e4d12d50ce2511951882061c0e8f847ac8625",
+  "Élévation 04 • grande arcade, triforium et verrière": "b4e197c0a03215baf8e449179c207103799d1980c9f82483a2473b379f565bce",
+  "Élévation 05 • grande arcade, triforium et verrière": "57caebb8d89dd5413abeac29b9ae00f6b1c9d18979295c0b03c4753fdc1667aa",
+  "Élévation 06 • grande arcade, triforium et verrière": "428c55e07f3101aff7ebb05d7f8c8c3544d9fc7dcf75d8ee40e391b21768dabb",
+  "Élévation 07 • grande arcade, triforium et verrière": "a5404e71c751d1b91c351111b4d52dcb2e4b75aadea81bef5e61b5f57dcb2a3e",
+  "Élévation 08 • grande arcade, triforium et verrière": "c8d876e00935e79ba281b2341ec50c6e8cf62444281e907926461b4c5148ab53",
+  "Élévation 09 • grande arcade, triforium et verrière": "4e4278a8809de4568e4476dceff694bc41edfb504990f811c6ffef896aec8efa",
+  "Élévation 10 • grande arcade, triforium et verrière": "195e9e529d402d4bf4ec27d6583ac1ad8da0c2c6ef30f697ea8ec5b65884ad6c",
+  "Travée 01 • chapelles du déambulatoire": "4d29b12b2d9c91657bb04d79dbacd7781343f56b925fb28e96c1a753f2d5e99f",
+  "Travée 02 • chapelles du déambulatoire": "cad669002ec252142dd88cf5c9f6e61bbc0958b40022b05e9e9dc3c91598ef15",
+  "Travée 03 • chapelles du déambulatoire": "a3f7f12b64e4b1a5a392634b4713751e3303ed834e61bb9d81b2cf37401b30f5",
+  "Travée 04 • chapelles du déambulatoire": "d8289e9a920d8b8e99fad3027911598663cf193e7d654151f157402a54076d84",
+  "Travée 05 • chapelle axiale": "141b9d75f24172efcc6c882c9b3ca42a31571ce80a42746de57bbfe0a6efe243",
+  "Travée 06 • chapelles du déambulatoire": "d4bf677cc0b88bce050f76ab451b96e4e60b9747b6f6a2587759242660800686",
+  "Travée 07 • chapelles du déambulatoire": "e38cdf7ed7b9ee85e444729d7c6336dd47293e472824b9b86bec8cfdfb5f284a",
+  "Travée 08 • chapelles du déambulatoire": "30ec841638dfc4d92f6ec2319f00cbf86bdcac0018693c0325fe7a9cecfacb9f",
+  "Travée 09 • chapelles du déambulatoire": "8bc2500a5b57b0611ce01cd5af18fc76899b159bcd9ee75bad7f651791782d36"
+ }
+}
