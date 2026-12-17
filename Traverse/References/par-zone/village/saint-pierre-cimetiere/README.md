@@ -90,3 +90,10 @@ Fichiers originaux sans suffixe, téléchargés depuis histoirepontorson.eu (rep
 
 36 photos ajoutées (36 Wikimedia Commons, 0 Panoramax), rangées par sous-zone : `cimetiere/` (18), `saint-pierre-abords/` (7), `saint-pierre-croix/` (1), `saint-pierre-exterieur/` (4), `saint-pierre-statue-jeanne-darc/` (6). Photos Commons + Panoramax : 86 → 122. Lignes marquées « ajout village 17/12/2026 » dans le manifest. Voir la section village de `INDEX.md`.
 <!-- VILLAGE-20261217-END -->
+
+<!-- PASSE2-20261217-START -->
+## Complément du 17 déc. 2026 (2e passe)
+
+
+Images de vidéos YouTube rangées dans `video/` (hors dépôt, jamais versionnées) : 5 (cleared=yes : 0, cleared=no : 5). URL, horodatage, chaîne et statut dans `documents/video-refs/frames.csv`.
+<!-- PASSE2-20261217-END -->

@@ -83,3 +83,13 @@ Les plans des Archives départementales de la Manche et l'estampe de Belot sont 
 
 Fichiers originaux sans suffixe, téléchargés depuis histoirepontorson.eu (reproductions de documents des Archives départementales de la Manche, de la BnF, des bibliothèques municipales de Grenoble, Rouen et du Havre, de l’IGN, des Archives nationales et d’une collection privée). Les conditions de réutilisation de ces reproductions n’ont pas été vérifiées. Trois images sont la même image qu’une image POP déjà présente, en plus haute définition : 1 Fi 5-523 (Bouet, extérieur de l’abside) pour AP07R06572 (508×750), 1 Fi 5-533 (côté Est) pour AP07R06365 (750×506) et 28 Fi 89 (terrasse de l’ouest) pour AP66N00024 (674×512). Sur la planche de Bouet 1 Fi 5-525, le dessin de droite est le même que AP07R06570 (541×750) ; le dessin de gauche (porte d’entrée de l’abbaye) est nouveau. Non ajoutés : 1 Fi 5-1215 (3820×2863), copie plus petite et coloriée de la gravure de Jollain 1 Fi 5-426 (7231×5540) ajoutée ici ; 1 Fi 6-544, image de confrérie de saint Michel terrassant le dragon, qui ne montre pas le monument ; 5 Fi 88, lithographie des « Vues pittoresques de la Manche » qui montre Pontorson et non le Mont.
 <!-- AJOUT-20261216-PONT3-END -->
+
+<!-- PASSE2-20261217-START -->
+## Complément du 17 déc. 2026 (2e passe)
+
+Photos ajoutées : 1 Wikimedia Commons. Source, auteur et licence de chacune dans `manifest_partie.csv` (repère « ajout 2e passe 17/12/2026 »).
+
+- `remparts/tour-de-l-arcade/commons/cartes-postales/cc2_7434e41260.jpg` : Carte postale ancienne : train au bout du quai devant le front sud (tour de l'Arcade à confirmer) (Wikimedia Commons, Unknown authorUnknown author, Public domain)
+
+Images de vidéos YouTube rangées dans `video/` (hors dépôt, jamais versionnées) : 1 (cleared=yes : 0, cleared=no : 1). URL, horodatage, chaîne et statut dans `documents/video-refs/frames.csv`.
+<!-- PASSE2-20261217-END -->

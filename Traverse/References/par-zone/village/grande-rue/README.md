@@ -102,3 +102,10 @@ Fichiers originaux sans suffixe, téléchargés depuis histoirepontorson.eu (rep
 
 132 photos ajoutées (83 Wikimedia Commons, 49 Panoramax), rangées par sous-zone : `grande-rue-basse-entree/` (9), `grande-rue-depuis-haut/` (1), `grande-rue-entree-portes/` (6), `grande-rue-facades/` (5), `grande-rue-haute-escaliers-grand-degre/` (14), `grande-rue-hotels-poulard/` (7), `grande-rue-pres-escalier-de-la-poste/` (3), `grande-rue-rue/` (87). Photos Commons + Panoramax : 180 → 312. Lignes marquées « ajout village 17/12/2026 » dans le manifest. Voir la section village de `INDEX.md`.
 <!-- VILLAGE-20261217-END -->
+
+<!-- PASSE2-20261217-START -->
+## Complément du 17 déc. 2026 (2e passe)
+
+
+Images de vidéos YouTube rangées dans `video/` (hors dépôt, jamais versionnées) : 3 (cleared=yes : 0, cleared=no : 3). URL, horodatage, chaîne et statut dans `documents/video-refs/frames.csv`.
+<!-- PASSE2-20261217-END -->

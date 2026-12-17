@@ -92,3 +92,15 @@ Fichiers originaux sans suffixe, téléchargés depuis histoirepontorson.eu (rep
 
 83 photos ajoutées (83 Wikimedia Commons, 0 Panoramax), rangées par sous-zone : `ancien-hotel-licorne/` (2), `ancien-presbytere/` (3), `auberge-saint-pierre/` (3), `facades/` (35), `hotel-mouton-blanc/` (2), `hotel-saint-pierre/` (3), `hotellerie-escu-de-bretaigne/` (2), `hotellerie-sirene/` (3), `immeubles-entree/` (1), `logis-saint-symphorien/` (2), `logis-tiphaine-exterieur/` (1), `maison-adossee-remparts/` (1), `maison-artichaut/` (1), `maison-attenante-truie/` (1), `maison-de-l-eperon/` (1), `maison-dite-les-terrasses/` (4), `maison-grande-rue-remparts/` (1), `maison-piquerel/` (2), `maison-ponceau-eudes/` (2), `pot-de-cuivre/` (3), `truie-qui-file/` (3), `villa-bellevue/` (3), `villa-saint-michel/` (4). Photos Commons + Panoramax : 43 → 126. Lignes marquées « ajout village 17/12/2026 » dans le manifest. Voir la section village de `INDEX.md`.
 <!-- VILLAGE-20261217-END -->
+
+<!-- PASSE2-20261217-START -->
+## Complément du 17 déc. 2026 (2e passe)
+
+Photos ajoutées : 2 POP Mémoire. Source, auteur et licence de chacune dans `manifest_partie.csv` (repère « ajout 2e passe 17/12/2026 »).
+
+- `documents/pop-memoire/images/APMH00324187.jpg` : Maison de l'Artichaut : toiture et épi vus de la digue (POP Mémoire, Diot, Martine, © Ministère de la Culture (France), Médiathèque du patrimoine et de la photographie)
+- `documents/pop-memoire/images/APMH00324188.jpg` : Maison de l'Artichaut : lucarne et épi vus de la rue (POP Mémoire, Diot, Martine, © Ministère de la Culture (France), Médiathèque du patrimoine et de la photographie)
+- Les images POP restent rangées une seule fois dans `documents/pop-memoire/images/`.
+
+Images de vidéos YouTube rangées dans `video/` (hors dépôt, jamais versionnées) : 1 (cleared=yes : 0, cleared=no : 1). URL, horodatage, chaîne et statut dans `documents/video-refs/frames.csv`.
+<!-- PASSE2-20261217-END -->

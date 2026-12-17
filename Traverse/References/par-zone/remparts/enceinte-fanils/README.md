@@ -57,3 +57,20 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 
 1 images POP Mémoire sont listées dans « manifest_partie.csv » (source « pop-memoire » ; 1 en rôle primaire, 0 à confirmer). Les fichiers ne sont pas copiés ici : ils sont dans « ../../documents/pop-memoire/images/ » (nom = référence de la notice, par exemple « AP76N00340.jpg »). Crédit : © Ministère de la Culture (France), Médiathèque du patrimoine et de la photographie, publiées avec l'accord du ministère.
 <!-- POP-20261215-END -->
+
+<!-- PASSE2-20261217-START -->
+## Complément du 17 déc. 2026 (2e passe)
+
+Photos ajoutées : 4 Wikimedia Commons, 3 Panoramax. Source, auteur et licence de chacune dans `manifest_partie.csv` (repère « ajout 2e passe 17/12/2026 »).
+
+- `remparts/enceinte-fanils/commons/enceinte/cc2_7972781563.jpg` : Enceinte des Fanils, cour intérieure côté ouest (photo ancienne, copie Commons d'un fonds Médiathèque) (Wikimedia Commons, Jean-Eugène Durand, CC BY-SA 4.0)
+- `remparts/enceinte-fanils/commons/enceinte/cc2_f43ab9b142.jpg` : Enceinte des Fanils, mur de défense nord, côté extérieur (photo ancienne, copie Commons) (Wikimedia Commons, Jean-Eugène Durand, CC BY-SA 4.0)
+- `remparts/enceinte-fanils/commons/enceinte/cc2_058f1552c4.jpg` : Enceinte des Fanils, mur de défense nord, côté intérieur (photo ancienne, copie Commons) (Wikimedia Commons, Jean-Eugène Durand, CC BY-SA 4.0)
+- `remparts/enceinte-fanils/commons/enceinte/cc2_21798ef360.jpg` : Enceinte des Fanils, mur de la montée (photo ancienne, copie Commons) (Wikimedia Commons, Jean-Eugène Durand, CC BY-SA 4.0)
+- `remparts/enceinte-fanils/panoramax/greve-sud-ouest/panoramax_25590913.jpg` : Vue depuis la grève vers le front sud-ouest et l'enceinte des Fanils (Panoramax, thosam, CC BY-SA 4.0)
+- `remparts/enceinte-fanils/panoramax/greve-sud-ouest/panoramax_3b5b1d68.jpg` : Vue depuis la grève vers l'enceinte des Fanils et la tour Gabriel (Panoramax, thosam, CC BY-SA 4.0)
+- `remparts/enceinte-fanils/panoramax/greve-sud-ouest/panoramax_4c0bf7d7.jpg` : Vue rapprochée depuis la grève vers l'enceinte des Fanils (Panoramax, thosam, CC BY-SA 4.0)
+- Les photos anciennes marquées « copie Commons » sont des copies déposées sur Wikimedia Commons : la source citée est Commons, pas le fonds d’origine.
+
+Images de vidéos YouTube rangées dans `video/` (hors dépôt, jamais versionnées) : 6 (cleared=yes : 3, cleared=no : 3). URL, horodatage, chaîne et statut dans `documents/video-refs/frames.csv`.
+<!-- PASSE2-20261217-END -->

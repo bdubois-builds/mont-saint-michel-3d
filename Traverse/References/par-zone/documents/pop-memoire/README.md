@@ -24,3 +24,7 @@ Les 145 notices de la commune Le Mont-Saint-Michel qui n'avaient pas été reten
 
 - APMDP051232 (« Escalier d'accès : vue en contre-plongée », photo de Médéric Mieusement) a été retéléchargée après un nouvel essai. Le fichier `images/APMDP051232.jpg` mesure 543×750 ; c'est bien la photo de la notice. Elle est rangée dans `portes-chatelet-grand-degre/grand-degre` et le dossier `images/` compte maintenant 447 images POP.
 - Les 15 notices complémentaires de niveau A restent sans image sur POP. Les notices APMDP003727 à APMDP003738, APMH00034817, APMH00021501 et APMH00068512 ont été relues le 15 décembre au soir : toutes sont marquées « notice non illustrée » et aucune ne donne de fichier image. Aucune copie n'a été trouvée dans le dépôt.
+
+## Ajout du 17 décembre 2026 (2e passe, zones minces)
+
+Trois notices écartées le 15 décembre sont reprises pour les zones minces du village : APMH0089023 (jardin du Logis Tiphaine, rangée dans `village/jardins`), APMH00324187 et APMH00324188 (épi de faîtage de la Maison de l’Artichaut, rangées dans `village/maisons-remarquables`). Images dans `images/`, mêmes conditions que les autres images POP. APMH000054817 (« Le menu rocher côté de la montée ») a été vérifiée et écartée : la photo montre Saint-Michel d’Aiguilhe (Le Puy), pas le Mont.

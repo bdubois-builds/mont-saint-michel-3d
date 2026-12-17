@@ -301,3 +301,27 @@ Avant/après : photos = images Commons (hors images de vidéos) ; plans = plans,
 
 **Encore mince** : ruelle des Cocus (2 vues Panoramax), venelle de Mal Clos (1), ruelle des Pieds Rouges (0 retenue : la seule vue GPS proche montre la baie), escalier de la Poste (vues GPS proches mais montrant la Grande Rue, rangées dans `grande-rue/panoramax/grande-rue-pres-escalier-de-la-poste/`), escalier de la tour de la Liberté (2), Logis Tiphaine extérieur (1), Maison de l’Artichaut (1), jardins (3 nouvelles), intérieur du chemin des Remparts côté maisons. Pas de nouvelles images vidéo triées.
 <!-- VILLAGE-20261217-END -->
+
+<!-- PASSE2-20261217-START -->
+## Complément du 17 déc. 2026 (2e passe) : zones minces
+
+35 photos nouvelles : 21 Wikimedia Commons, 11 Panoramax (grève, licence CC BY-SA 4.0), 3 POP Mémoire (rangées dans `documents/pop-memoire/images/`). Doublons écartés par titre Commons, identifiant Panoramax et référence POP.
+
+| Partie | Fichiers image avant → après (hors video/) | Ajouts |
+|---|---|---|
+| [village/jardins](village/jardins/README.md) | 48 → 50 | 2 Wikimedia Commons, 1 POP Mémoire |
+| [village/maisons-remarquables](village/maisons-remarquables/README.md) | 135 → 135 | 2 POP Mémoire |
+| [remparts/enceinte-fanils](remparts/enceinte-fanils/README.md) | 7 → 14 | 4 Wikimedia Commons, 3 Panoramax |
+| [remparts/tour-basse](remparts/tour-basse/README.md) | 10 → 10 | aucune image libre nouvelle trouvée |
+| [remparts/tour-de-la-liberte](remparts/tour-de-la-liberte/README.md) | 12 → 19 | 2 Wikimedia Commons, 5 Panoramax |
+| [remparts/tour-de-la-reine](remparts/tour-de-la-reine/README.md) | 12 → 16 | 1 Wikimedia Commons, 3 Panoramax |
+| [remparts/tour-de-l-arcade](remparts/tour-de-l-arcade/README.md) | 16 → 17 | 1 Wikimedia Commons |
+| [remparts/tour-denis](remparts/tour-denis/README.md) | 19 → 19 | aucune image libre nouvelle trouvée |
+| [site/bois-nord-rochers](site/bois-nord-rochers/README.md) | 19 → 30 | 11 Wikimedia Commons |
+
+Les comptes incluent les planches `contact_sheet*.jpg`, comme les chiffres de départ ; les images POP (dans `documents/pop-memoire/images/`) ne sont pas dans ces comptes. Les planches n’ont pas été régénérées.
+
+**Images de vidéos du village** (949 images à 1 image / 2 s, hors dépôt) : 48 retenues et rangées dans les dossiers `video/` (hors dépôt). Haswell Travelled `P5NASyRh_O4` : 43 (cleared=no) ; A walk around the world `s3aqcPtH8yk` + `5EMjtOt5qd8` : 5 (cleared=yes). `5EMjtOt5qd8` (passerelle au coucher du soleil) et `s3aqcPtH8yk` (intérieur de l’abbaye) ne montrent pas les ruelles ; seules quelques vues des Fanils et du versant nord-ouest en sont tirées. Détail dans `documents/video-refs/COVERAGE_SUMMARY.md`.
+
+**Encore mince** : ruelle des Cocus, venelle de Mal Clos, ruelle des Pieds Rouges et escalier de la Poste (aucune photo libre nouvelle identifiable sur Commons, Panoramax ou POP), Logis Tiphaine extérieur (la catégorie Commons ne contient que l’intérieur du musée ; seul le jardin vient de POP), tour Basse et tour Denis (rien de nouveau), identification des tours vues de la grève à confirmer (voir la note Gout dans `remparts/tour-denis/README.md`).
+<!-- PASSE2-20261217-END -->

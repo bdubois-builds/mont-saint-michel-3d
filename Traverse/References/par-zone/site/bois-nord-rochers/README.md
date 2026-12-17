@@ -94,3 +94,23 @@ Source : LiDAR HD IGN, dalle 0367-6847 (mission 25LHDEE, 4 mars 2026, Licence Ou
 
 Fichiers originaux sans suffixe, téléchargés depuis histoirepontorson.eu (reproductions de documents des Archives départementales de la Manche, de la BnF, des bibliothèques municipales de Grenoble, Rouen et du Havre, de l’IGN, des Archives nationales et d’une collection privée). Les conditions de réutilisation de ces reproductions n’ont pas été vérifiées. Trois images sont la même image qu’une image POP déjà présente, en plus haute définition : 1 Fi 5-523 (Bouet, extérieur de l’abside) pour AP07R06572 (508×750), 1 Fi 5-533 (côté Est) pour AP07R06365 (750×506) et 28 Fi 89 (terrasse de l’ouest) pour AP66N00024 (674×512). Sur la planche de Bouet 1 Fi 5-525, le dessin de droite est le même que AP07R06570 (541×750) ; le dessin de gauche (porte d’entrée de l’abbaye) est nouveau. Non ajoutés : 1 Fi 5-1215 (3820×2863), copie plus petite et coloriée de la gravure de Jollain 1 Fi 5-426 (7231×5540) ajoutée ici ; 1 Fi 6-544, image de confrérie de saint Michel terrassant le dragon, qui ne montre pas le monument ; 5 Fi 88, lithographie des « Vues pittoresques de la Manche » qui montre Pontorson et non le Mont.
 <!-- AJOUT-20261216-PONT3-END -->
+
+<!-- PASSE2-20261217-START -->
+## Complément du 17 déc. 2026 (2e passe)
+
+Photos ajoutées : 11 Wikimedia Commons. Source, auteur et licence de chacune dans `manifest_partie.csv` (repère « ajout 2e passe 17/12/2026 »).
+
+- `site/bois-nord-rochers/commons/arbres/cc2_3ff9f44e9d.jpg` : Arbres et murs du versant boisé (Wikimedia Commons, Georges Seguin (Okki), CC BY-SA 4.0)
+- `site/bois-nord-rochers/commons/arbres/cc2_30c0ea5e98.jpg` : Arbres en hiver vus depuis le Mont (Wikimedia Commons, John Samuel, CC BY-SA 4.0)
+- `site/bois-nord-rochers/commons/arbres/cc2_3c013b88bc.jpg` : Arbres en hiver contre le rocher et les murs (Wikimedia Commons, John Samuel, CC BY-SA 4.0)
+- `site/bois-nord-rochers/commons/arbres/cc2_3343c307be.jpg` : Arbre en hiver, silhouette complète (Wikimedia Commons, John Samuel, CC BY-SA 4.0)
+- `site/bois-nord-rochers/commons/base-merveille/cc2_5f80fb2c44.jpg` : Contreforts moussus vus d'en bas (base de la Merveille ; à confirmer) (Wikimedia Commons, Jorge Láscar from Melbourne, Australia, CC BY 2.0)
+- `site/bois-nord-rochers/commons/base-merveille/cc2_33208550dc.jpg` : Murs de l'abbaye vus d'en bas, contreforts (à confirmer) (Wikimedia Commons, Jorge Láscar from Melbourne, Australia, CC BY 2.0)
+- `site/bois-nord-rochers/commons/arbres/cc2_1e0468d135.jpg` : Grand arbre au pied d'un mur de rempart (Wikimedia Commons, Jorge Láscar from Melbourne, Australia, CC BY 2.0)
+- `site/bois-nord-rochers/commons/arbres/cc2_010439b93a.jpg` : Vue depuis le Mont : arbres du versant et baie (Wikimedia Commons, Jorge Láscar from Melbourne, Australia, CC BY 2.0)
+- `site/bois-nord-rochers/commons/fontaine-saint-aubert/cc2_b689a7e1dc.jpg` : Fontaine Saint-Aubert (photo ancienne) (Wikimedia Commons, Mormiche, CC BY-SA 4.0)
+- `site/bois-nord-rochers/commons/murs-vegetation/cc2_fc0054d337.jpg` : Murs de l'abbaye et végétation du versant (Wikimedia Commons, Jorge Láscar from Melbourne, Australia, CC BY 2.0)
+- `site/bois-nord-rochers/commons/murs-vegetation/cc2_403635cd1e.jpg` : Murs de l'abbaye, escalier et arbres (Wikimedia Commons, Jorge Láscar from Melbourne, Australia, CC BY 2.0)
+
+Images de vidéos YouTube rangées dans `video/` (hors dépôt, jamais versionnées) : 2 (cleared=yes : 2, cleared=no : 0). URL, horodatage, chaîne et statut dans `documents/video-refs/frames.csv`.
+<!-- PASSE2-20261217-END -->

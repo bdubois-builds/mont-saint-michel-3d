@@ -117,3 +117,10 @@ Fichiers originaux sans suffixe, téléchargés depuis histoirepontorson.eu (rep
 
 57 photos ajoutées (20 Wikimedia Commons, 37 Panoramax), rangées par sous-zone : `chemin-des-remparts/` (15), `chemin-des-remparts-interieur/` (5), `escalier-tour-de-la-liberte/` (2), `escaliers-truie-qui-file/` (5), `impasse-tour-basse/` (4), `impasse-tour-boucle/` (3), `ruelle/` (6), `ruelle-des-cocus/` (2), `ruelles-non-nommees/` (9), `venelle-de-mal-clos/` (1), `venelle-du-tripot/` (5). Photos Commons + Panoramax : 5 → 62. Lignes marquées « ajout village 17/12/2026 » dans le manifest. Voir la section village de `INDEX.md`.
 <!-- VILLAGE-20261217-END -->
+
+<!-- PASSE2-20261217-START -->
+## Complément du 17 déc. 2026 (2e passe)
+
+
+Images de vidéos YouTube rangées dans `video/` (hors dépôt, jamais versionnées) : 9 (cleared=yes : 0, cleared=no : 9). URL, horodatage, chaîne et statut dans `documents/video-refs/frames.csv`.
+<!-- PASSE2-20261217-END -->

@@ -109,3 +109,10 @@ Fichiers originaux sans suffixe, téléchargés depuis histoirepontorson.eu (rep
 
 12 photos ajoutées (0 Wikimedia Commons, 12 Panoramax), rangées par sous-zone : `chemin-de-ronde-barbacane/` (12). Photos Commons + Panoramax : 81 → 93. Lignes marquées « ajout village 17/12/2026 » dans le manifest. Voir la section village de `INDEX.md`.
 <!-- VILLAGE-20261217-END -->
+
+<!-- PASSE2-20261217-START -->
+## Complément du 17 déc. 2026 (2e passe)
+
+
+Images de vidéos YouTube rangées dans `video/` (hors dépôt, jamais versionnées) : 4 (cleared=yes : 0, cleared=no : 4). URL, horodatage, chaîne et statut dans `documents/video-refs/frames.csv`.
+<!-- PASSE2-20261217-END -->

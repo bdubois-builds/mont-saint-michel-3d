@@ -80,3 +80,10 @@ Fichiers originaux sans suffixe, téléchargés depuis histoirepontorson.eu (rep
 
 63 photos ajoutées (63 Wikimedia Commons, 0 Panoramax), rangées par sous-zone : `toits-du-bourg/` (63). Photos Commons + Panoramax : 12 → 75. Lignes marquées « ajout village 17/12/2026 » dans le manifest. Voir la section village de `INDEX.md`.
 <!-- VILLAGE-20261217-END -->
+
+<!-- PASSE2-20261217-START -->
+## Complément du 17 déc. 2026 (2e passe)
+
+
+Images de vidéos YouTube rangées dans `video/` (hors dépôt, jamais versionnées) : 9 (cleared=yes : 0, cleared=no : 9). URL, horodatage, chaîne et statut dans `documents/video-refs/frames.csv`.
+<!-- PASSE2-20261217-END -->

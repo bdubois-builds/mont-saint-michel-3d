@@ -137,3 +137,28 @@ Vidéos : `s3aqcPtH8yk` et `5EMjtOt5qd8` (A walk around the world, chaîne appro
 
 Encore mince : ruelle des Cocus (2), venelle de Mal Clos (1), ruelle des Pieds Rouges (0), escalier de la Poste (0 vue de l’escalier lui-même), escalier de la tour de la Liberté (2), Logis Tiphaine extérieur (1), Maison de l’Artichaut (1), jardins (+3).
 <!-- VILLAGE-20261217-END -->
+
+<!-- PASSE2-20261217-START -->
+## Village : tri des images de vidéos (17 déc. 2026, 2e passe)
+
+| Vidéo | Chaîne | Cleared | Images gardées |
+|---|---|---|---|
+| https://www.youtube.com/watch?v=P5NASyRh_O4 | Haswell Travelled | **no** | 43 |
+| https://www.youtube.com/watch?v=5EMjtOt5qd8 | A walk around the world | yes | 2 |
+| https://www.youtube.com/watch?v=s3aqcPtH8yk | A walk around the world | yes | 3 |
+
+| Zone | cleared=yes | cleared=no |
+|---|---:|---:|
+| remparts/chemin-de-ronde | 0 | 4 |
+| remparts/enceinte-fanils | 3 | 3 |
+| remparts/tour-de-l-arcade | 0 | 1 |
+| site/bois-nord-rochers | 2 | 0 |
+| village/grande-rue | 0 | 3 |
+| village/jardins | 0 | 8 |
+| village/maisons-remarquables | 0 | 1 |
+| village/ruelles-escaliers | 0 | 9 |
+| village/saint-pierre-cimetiere | 0 | 5 |
+| village/toits-du-bourg | 0 | 9 |
+
+Les images restent dans les dossiers `video/` sur le disque, hors du dépôt. `frames.csv` ne donne pour elles que l’URL, l’horodatage, la zone, la description, la chaîne, `channel_url` et `cleared`. Horodatage à ±1 s (découpe 1 image / 2 s).
+<!-- PASSE2-20261217-END -->

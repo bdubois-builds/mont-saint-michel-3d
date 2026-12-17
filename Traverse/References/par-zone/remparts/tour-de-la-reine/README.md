@@ -44,3 +44,14 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 - `contact_sheet.jpg` : 10 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.
 - `manifest_partie.csv` : une ligne par image (licence, URL, horodatage).
 - Les fichiers de commons/, panoramax/, video/ sont des liens physiques vers les originaux (pas de copie).
+
+<!-- PASSE2-20261217-START -->
+## Complément du 17 déc. 2026 (2e passe)
+
+Photos ajoutées : 1 Wikimedia Commons, 3 Panoramax. Source, auteur et licence de chacune dans `manifest_partie.csv` (repère « ajout 2e passe 17/12/2026 »).
+
+- `remparts/tour-de-la-reine/commons/front-sud-est/cc2_8a9ae3a2c6.jpg` : Remparts, enceinte de la ville côté sud-est (photo ancienne) ; tour de la Reine à confirmer (Wikimedia Commons, Séraphin-Médéric Mieusement, CC BY-SA 4.0)
+- `remparts/tour-de-la-reine/panoramax/greve-est/panoramax_9698ee61.jpg` : Front est vu de la grève vers le sud-ouest, tour de la Reine à confirmer (Panoramax, thosam, CC BY-SA 4.0)
+- `remparts/tour-de-la-reine/panoramax/greve-est/panoramax_1418e7bb.jpg` : Front est vu de la grève vers le sud-ouest, tour de la Reine à confirmer (2) (Panoramax, thosam, CC BY-SA 4.0)
+- `remparts/tour-de-la-reine/panoramax/greve-est/panoramax_804038d5.jpg` : Front est vu de la grève, courtine et tours (tour de la Reine à confirmer) (Panoramax, thosam, CC BY-SA 4.0)
+<!-- PASSE2-20261217-END -->

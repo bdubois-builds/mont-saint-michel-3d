@@ -52,3 +52,16 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 
 3 photos ajoutées (3 Wikimedia Commons, 0 Panoramax), rangées par sous-zone : `jardins-terrasses/` (3). Photos Commons + Panoramax : 41 → 44. Lignes marquées « ajout village 17/12/2026 » dans le manifest. Voir la section village de `INDEX.md`.
 <!-- VILLAGE-20261217-END -->
+
+<!-- PASSE2-20261217-START -->
+## Complément du 17 déc. 2026 (2e passe)
+
+Photos ajoutées : 2 Wikimedia Commons, 1 POP Mémoire. Source, auteur et licence de chacune dans `manifest_partie.csv` (repère « ajout 2e passe 17/12/2026 »).
+
+- `village/jardins/commons/hermitage/cc2_63d2befd3f.jpg` : Propriété de l'Hermitage, façade et jardin (Wikimedia Commons, EdouardHue, CC BY-SA 3.0)
+- `village/jardins/commons/hermitage/cc2_d2cc7d2374.jpg` : Propriété de l'Hermitage, façade côté jardin (Wikimedia Commons, Ikmo-ned, CC BY-SA 4.0)
+- `documents/pop-memoire/images/APMH0089023.jpg` : jardin du Logis Tiphaine : mur de soutènement, rocher, escalier (POP Mémoire, Briard, A., © Ministère de la Culture (France), Médiathèque du patrimoine et de la photographie)
+- Les images POP restent rangées une seule fois dans `documents/pop-memoire/images/`.
+
+Images de vidéos YouTube rangées dans `video/` (hors dépôt, jamais versionnées) : 8 (cleared=yes : 0, cleared=no : 8). URL, horodatage, chaîne et statut dans `documents/video-refs/frames.csv`.
+<!-- PASSE2-20261217-END -->
