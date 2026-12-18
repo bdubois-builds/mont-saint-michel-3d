@@ -1,0 +1,32 @@
+{
+  "avant": {
+    "profil_med_m": 6.02,
+    "mediane_signee_m": -1.67,
+    "mediane_absolue_m": 1.67,
+    "p90_absolu_m": 1.7,
+    "impacts_ajout": 0
+  },
+  "apres": {
+    "profil_med_m": 7.7182,
+    "mediane_signee_m": 0.0015,
+    "mediane_absolue_m": 0.0119,
+    "p90_absolu_m": 0.0323,
+    "impacts_ajout": 139
+  },
+  "coursive": {
+    "echos": 284,
+    "laser_m": 16.17,
+    "maquette_m": 16.1553,
+    "delta_max_m": 0.0
+  },
+  "fond": {
+    "21": {
+      "echos": 37,
+      "laser_m": 7.72
+    },
+    "22": {
+      "echos": 105,
+      "laser_m": 7.71
+    }
+  }
+}

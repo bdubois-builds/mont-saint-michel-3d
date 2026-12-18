@@ -1,0 +1,175 @@
+{
+  "camera": "V27 • Du jardin au parvis",
+  "frame": 1,
+  "anciens": 6603,
+  "Boucle": {
+    "objets": [
+      "V41 • Logis • murs de moellons",
+      "V41 • Logis • granit taillé",
+      "V41 • Logis • menuiseries",
+      "V41 • Logis • couverture d’ardoise",
+      "V41 • Logis • souches",
+      "V41 • Bastion • parapet",
+      "V41 • Bastion • chape du parapet",
+      "V41 • Bastion • linteaux des niches",
+      "V41 • Guérite de l’éperon",
+      "V41 • Guérite • couverture",
+      "V41 • Guérite • pans de bois",
+      "V41 • Guérite • chaînes d’angle",
+      "V41 • Bastion • mur",
+      "V41 • Bastion • corbeaux et chaînes"
+    ],
+    "masques": {
+      "097   Bastion de la Tour Boucle": "masqué",
+      "Baies   ·   Bastion de la Tour Boucle": "masqué",
+      "Vitrage et détails · Baies   ·   Bastion de la Tour Boucle": "masqué",
+      "Joints debout • 097   Bastion de la Tour Boucle": "masqué",
+      "Courtines et mâchicoulis": 2232,
+      "Tours, échauguettes et clochetons": 252,
+      "Couverture · 097   Bastion de la Tour Boucle": "masqué",
+      "Couverture · Baies   ·   Bastion de la Tour Boucle": "masqué",
+      "Tours de l'est • assises et embrasures": 2792,
+      "Courtines • talus de fondation": 3467,
+      "Souches de cheminée • bourg": 80,
+      "V25 • Courtines • blocage": 1588,
+      "V25 • Archères • ébrasements": 176,
+      "V25 • Couvre-murs • granit": 440,
+      "V25 • Couvre-murs • granit • arêtes": 440,
+      "V25 • Archères • piédroits et linteaux • arêtes": 704,
+      "V25 • Moellons • chemin de ronde": 10008,
+      "V25 • Moellons • parement extérieur": 10232
+    },
+    "plateforme": 17.93,
+    "faite": 28.3
+  },
+  "coupes": {
+    "Versants et grève du Mont": [
+      41,
+      111
+    ],
+    "Pavés et marches • réseau public": [
+      248,
+      661
+    ],
+    "Courtines et mâchicoulis": [
+      1033,
+      133
+    ],
+    "Tours, échauguettes et clochetons": [
+      35,
+      9
+    ],
+    "Tours de l'est • assises et embrasures": [
+      2194,
+      37
+    ],
+    "Courtines • talus de fondation": [
+      1316,
+      198
+    ],
+    "Pavés des venelles et courtines • 3": [
+      591,
+      36
+    ],
+    "Pavés des venelles et courtines • 4": [
+      36339,
+      3900
+    ],
+    "Pavés des venelles et courtines • 5": [
+      1850,
+      269
+    ],
+    "Pavés des venelles et courtines • 6": [
+      135,
+      32
+    ],
+    "V25 • Courtines • blocage": [
+      279,
+      26
+    ],
+    "V25 • Archères • ébrasements": [
+      32,
+      0
+    ],
+    "V25 • Couvre-murs • granit": [
+      231,
+      23
+    ],
+    "V25 • Couvre-murs • granit • arêtes": [
+      231,
+      23
+    ],
+    "V25 • Archères • piédroits et linteaux • arêtes": [
+      384,
+      0
+    ],
+    "V25 • Moellons • chemin de ronde": [
+      5334,
+      144
+    ],
+    "V25 • Moellons • parement extérieur": [
+      5241,
+      135
+    ],
+    "V25 • Rive • lit de pose": [
+      17,
+      12
+    ],
+    "V25 • Rive • fil d’eau • arêtes": [
+      17,
+      8
+    ],
+    "V25 • Rive • fil d’eau • arêtes.001": [
+      17,
+      8
+    ],
+    "V25 • Dalles de schiste • Est • arêtes": [
+      901,
+      603
+    ]
+  },
+  "Basse": {
+    "emprise": 126.875,
+    "creneaux": [
+      2.5732382992634184,
+      7.482315694465877,
+      12.557476654654725,
+      17.12776208599133,
+      22.023621859873717,
+      27.171441593173853
+    ],
+    "longueur_haute": 17.340229592140695,
+    "faces": 16432
+  },
+  "Liberté": {
+    "objet": "V41 • Liberté • fond de cour",
+    "aire_m2": 31.755,
+    "dalles": 124,
+    "niveau_origine": 7.708535
+  },
+  "toits": {
+    "L02 • La Nouvelle Terrasse • versant ouest": {
+      "faces": 131,
+      "appuis": 6
+    },
+    "L02 • Couverture basse de cour": {
+      "faces": 234,
+      "appuis": 8
+    },
+    "L03 • Palier et couverture de la maison 035": {
+      "faces": 254,
+      "appuis": 15
+    }
+  },
+  "L06": {
+    "centre": [
+      87.0,
+      23.373165710756926
+    ],
+    "angle_deg": -13.28806596472047,
+    "echos": 1429,
+    "faite": 43.13
+  },
+  "variante": "V41 • Remparts • Liberté, Basse, Boucle, Nord",
+  "objets": 6650
+}
