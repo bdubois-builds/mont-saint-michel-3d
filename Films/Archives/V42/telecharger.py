@@ -11,7 +11,7 @@ import urllib.error
 
 BASE = "https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/"
 BRANCHE = "etude/passage-merveille-v42"
-INDEX = "c7b8c32eaef0887a2cdddcb8ca3632859a7eb47b496e790fabbba4f9633ec36a"
+INDEX = "2f4c750e08fdabe79cdf0c7cb2e0e44bf7b44d1e71df3b0d543b2c51b4a1dbd2"
 ARCHIVE = Path(__file__).resolve().parent
 BIB = "Traverse-Tournage.blend"
 MONT = "Mont-V42.blend"
