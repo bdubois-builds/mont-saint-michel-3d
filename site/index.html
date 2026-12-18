@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#1b2430">
+<title>L’Aigle du Mont — vol au-dessus de la baie du Mont-Saint-Michel</title>
+<meta name="claude:search" content="Jeu de vol en 3D dans le navigateur : on pilote un aigle royal autour du Mont-Saint-Michel et au-dessus de sa baie. Le Mont vient d’un relevé photogrammétrique, la baie du relief et des orthophotos de l’IGN, avec une marée réglable qui transforme le Mont en île. Commandes au clavier, à la manette ou au toucher ; ciel, reflets, goélands et lumière du matin, du jour ou du soir. Simulateur de vol d’oiseau, flight sim, eagle flight.">
+<meta name="description" content="Un aigle à piloter autour du Mont-Saint-Michel, au-dessus de la baie, de ses grèves et de la marée.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M32 6l3 14 5-6v12l14 18H10L24 26V14l5 6z' fill='%23d9c7a2'/%3E%3C/svg%3E">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/"}}</script>
+<style>
+:root{--ink:#f3ede2;--muted:#c9c0b0;--panel:rgba(20,24,30,.62);--line:rgba(243,237,226,.18);--gold:#d9b878}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;background:#1b2430;color:var(--ink);font:15px/1.45 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;overflow:hidden;overscroll-behavior:none;touch-action:none;-webkit-user-select:none;user-select:none}
+canvas{display:block;position:fixed;inset:0;width:100%;height:100%}
+.sans{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+button{font:inherit;color:inherit}
+.hidden{display:none!important}
+/* loading */
+#loading{position:fixed;inset:0;display:grid;place-items:center;background:radial-gradient(120% 80% at 50% 70%,#3a4656 0,#1b2430 70%);z-index:30;transition:opacity .8s}
+#loading.done{opacity:0;pointer-events:none}
+#loading .box{width:min(420px,84vw);text-align:center}
+#loading h1{font-weight:400;letter-spacing:.06em;font-size:30px;margin:0 0 4px}
+#loading p{margin:0 0 22px;color:var(--muted);font-style:italic}
+.bar{height:2px;background:var(--line);overflow:hidden;border-radius:2px}
+.bar i{display:block;height:100%;width:0;background:var(--gold);transition:width .3s}
+#loadLabel{margin-top:10px;font-size:12px;color:var(--muted);letter-spacing:.04em}
+#loadError{margin-top:16px;color:#ffb4a0;font-size:13px}
+/* title & menus */
+.overlay{position:fixed;inset:0;display:flex;align-items:center;justify-content:flex-start;padding:max(28px,env(safe-area-inset-top)) max(28px,env(safe-area-inset-right)) max(28px,env(safe-area-inset-bottom)) max(28px,env(safe-area-inset-left));z-index:20;background:linear-gradient(90deg,rgba(15,18,24,.72) 0,rgba(15,18,24,.25) 48%,rgba(15,18,24,0) 70%)}
+.card{max-width:440px;width:100%}
+.card h1{font-weight:400;font-size:clamp(34px,6vw,54px);line-height:1.02;margin:0 0 8px;letter-spacing:.01em}
+.card h1 em{font-style:italic;color:var(--gold)}
+.card .lead{color:var(--muted);margin:0 0 22px;font-style:italic;font-size:16px}
+.primary{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:#1b2430;border:0;border-radius:999px;padding:13px 24px;font-size:17px;cursor:pointer;letter-spacing:.02em}
+.primary:hover{background:#fff}
+.ghost{background:transparent;border:1px solid var(--line);border-radius:999px;padding:9px 16px;cursor:pointer;color:var(--ink)}
+.ghost:hover{border-color:var(--muted)}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:14px}
+.settings{margin:20px 0 0;padding:16px 0 0;border-top:1px solid var(--line);display:grid;gap:14px}
+.settings label{display:grid;gap:6px;font-size:13px;color:var(--muted)}
+.settings .val{color:var(--ink);float:right}
+.seg{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;width:max-content}
+.seg button{background:none;border:0;padding:7px 14px;cursor:pointer;color:var(--muted);font-size:13px}
+.seg button.on{background:var(--ink);color:#1b2430}
+input[type=range]{width:100%;accent-color:var(--gold)}
+.keys{font-size:12.5px;color:var(--muted);display:grid;grid-template-columns:auto 1fr;gap:3px 12px;margin-top:16px}
+.keys b{color:var(--ink);font-weight:600;white-space:nowrap}
+.small{font-size:12px;color:var(--muted)}
+a{color:var(--gold)}
+.panel{max-height:calc(100vh - 40px);max-height:calc(100dvh - 40px);overflow:auto;background:var(--panel);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:18px;padding:22px}
+#credits .card{max-width:620px}
+#credits ul{padding-left:18px;margin:8px 0;font-size:13.5px;color:var(--muted)}
+#credits li{margin:4px 0}
+/* HUD */
+#hud{position:fixed;left:max(18px,env(safe-area-inset-left));top:max(14px,env(safe-area-inset-top));z-index:10;display:flex;gap:18px;font-size:12px;letter-spacing:.06em;color:rgba(243,237,226,.88);text-shadow:0 1px 8px rgba(0,0,0,.45);pointer-events:none}
+#hud b{display:block;font-size:20px;font-weight:400;letter-spacing:0;font-variant-numeric:tabular-nums}
+#topRight{position:fixed;right:max(14px,env(safe-area-inset-right));top:max(12px,env(safe-area-inset-top));z-index:12;display:flex;gap:8px}
+.icon{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:rgba(20,24,30,.38);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);display:grid;place-items:center;cursor:pointer;font-size:16px}
+#toast{position:fixed;left:50%;top:22%;transform:translateX(-50%);z-index:15;font-style:italic;font-size:19px;text-shadow:0 2px 12px rgba(0,0,0,.6);opacity:0;transition:opacity .5s;pointer-events:none;text-align:center}
+#toast.show{opacity:1}
+/* touch */
+#touch{position:fixed;inset:0;z-index:8;pointer-events:none}
+#stickZone{position:absolute;left:0;top:18%;bottom:0;width:55%;pointer-events:auto;touch-action:none}
+#stick{position:absolute;left:calc(14% - 70px);bottom:90px;top:auto;width:140px;height:140px;border-radius:50%;border:1px solid rgba(243,237,226,.35);background:rgba(20,24,30,.18);pointer-events:none;opacity:.55;transition:opacity .2s}
+#stick.on{opacity:1;bottom:auto}
+#knob{position:absolute;left:44px;top:44px;width:52px;height:52px;border-radius:50%;background:rgba(243,237,226,.75)}
+#btns{position:absolute;right:max(18px,env(safe-area-inset-right));bottom:max(26px,env(safe-area-inset-bottom));display:grid;grid-template-columns:auto auto;gap:14px;align-items:end;pointer-events:auto}
+.tbtn{width:74px;height:74px;border-radius:50%;border:1px solid rgba(243,237,226,.45);background:rgba(20,24,30,.32);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);display:grid;place-items:center;font-size:12px;letter-spacing:.05em;touch-action:none}
+.tbtn.big{width:96px;height:96px;font-size:14px}
+.tbtn.on{background:rgba(243,237,226,.8);color:#1b2430}
+#hint{position:fixed;left:50%;bottom:max(18px,env(safe-area-inset-bottom));transform:translateX(-50%);z-index:9;font-size:12.5px;color:rgba(243,237,226,.85);text-shadow:0 1px 6px rgba(0,0,0,.6);transition:opacity 1s;pointer-events:none;text-align:center;width:90%}
+@media (pointer:coarse){#hint{bottom:auto;top:calc(max(14px,env(safe-area-inset-top)) + 64px)}}
+@media (max-width:640px){.overlay{background:linear-gradient(0deg,rgba(15,18,24,.82) 0,rgba(15,18,24,.35) 55%,rgba(15,18,24,0) 80%)}.card .lead{font-size:15px}#hud b{font-size:17px}}
+</style>
+</head>
+<body>
+<div id="loading"><div class="box">
+  <h1>L’Aigle du Mont</h1>
+  <p>La baie se remplit de lumière…</p>
+  <div class="bar"><i id="loadBar"></i></div>
+  <div id="loadLabel" class="sans">Préparation</div>
+  <div id="loadError" class="sans hidden"></div>
+</div></div>
+
+<div id="title" class="overlay hidden"><div class="card panel">
+  <h1>L’Aigle <em>du Mont</em></h1>
+  <p class="lead">Survolez la baie du Mont-Saint-Michel, rasez les grèves, tournez autour de la flèche.</p>
+  <div class="row">
+    <button class="primary" id="startBtn">Prendre son envol</button>
+    <select id="spawn" class="ghost sans" aria-label="Point de départ"></select>
+  </div>
+  <div class="settings sans">
+    <label>Marée <span class="val" id="tideVal"></span><input type="range" id="tide" min="-2" max="8.2" step="0.05" value="3"></label>
+    <label>Lumière<div class="seg" id="lightSeg"><button data-v="matin">Matin</button><button data-v="jour">Jour</button><button data-v="soir">Soir</button><button data-v="nuit">Nuit</button></div></label>
+    <label>Qualité<div class="seg" id="qualSeg"><button data-v="sd">Légère</button><button data-v="hd">Haute</button></div></label>
+  </div>
+  <div class="keys sans" id="keysDesktop">
+    <b>A / D · Q / D</b><span>s’incliner, virer</span>
+    <b>W / S · Z / S</b><span>piquer, remonter</span>
+    <b>Espace</b><span>battre des ailes</span>
+    <b>Maj</b><span>replier les ailes, piqué rapide</span>
+    <b>E</b><span>freiner</span>
+    <b>C</b><span>caméra libre · <b>H</b> masquer l’affichage · <b>T</b> marée</span>
+    <b>R</b><span>repartir · <b>Échap</b> pause · <b>M</b> son</span>
+  </div>
+  <div class="keys sans hidden" id="keysTouch">
+    <b>Pouce gauche</b><span>glisser pour virer, piquer ou remonter</span>
+    <b>Battre</b><span>gagner de la vitesse et de la hauteur</span>
+    <b>Piqué</b><span>replier les ailes et plonger</span>
+  </div>
+  <div class="row sans"><button class="ghost" id="creditsBtn">Crédits et sources</button><span class="small" id="tierNote"></span></div>
+</div></div>
+
+<div id="credits" class="overlay hidden"><div class="card panel" style="max-height:88vh;overflow:auto">
+  <h1 style="font-size:30px">Crédits</h1>
+  <ul class="sans">
+    <li><b>Aigle, plumage et mécanique du vol</b> : <a href="https://github.com/nim442/cdmx-eagle" target="_blank" rel="noopener">CDMX Eagle</a>, nim442, licence MIT. Le modèle, ses textures et le gréement des ailes sont repris et affichés avec three.js.</li>
+    <li><b>Le Mont</b> : <a href="https://sketchfab.com/3d-models/1ee28153b0954635999a2c897c0fad59" target="_blank" rel="noopener">Le Mont Saint Michel</a>, Drones-Center pour le Centre des monuments nationaux, 2022, CC BY 4.0. Recalage sur le LiDAR HD, simplification et éclairage pour le web.</li>
+    <li><b>Relief et orthophotographies</b> : © IGN, RGE ALTI, LiDAR HD et BD ORTHO, Licence Ouverte 2.0 (Géoplateforme, décembre 2026).</li>
+    <li><b>Projet</b> : Le Mont-Saint-Michel en 3D, bdubois-builds, CC BY 4.0 pour les apports originaux.</li>
+    <li><b>Moteur</b> : three.js, licence MIT. Sons synthétisés dans le navigateur.</li>
+  </ul>
+  <p class="small sans">La marée, la lumière et les nuages sont mis en scène. Le niveau d’eau suit le relief mesuré : vers +7 m NGF la mer entoure le Mont, aux grandes marées.</p>
+  <div class="row"><button class="ghost sans" id="creditsClose">Retour</button></div>
+</div></div>
+
+<div id="hud" class="sans hidden">
+  <div>ALTITUDE<b id="hAlt">0 m</b></div>
+  <div>VITESSE<b id="hSpd">0 km/h</b></div>
+  <div>MARÉE<b id="hTide">+3,0 m</b></div>
+</div>
+<div id="topRight" class="sans hidden">
+  <div class="icon" id="camBtn" title="Caméra libre (C)">◎</div>
+  <div class="icon" id="muteBtn" title="Son (M)">♪</div>
+  <div class="icon" id="pauseBtn" title="Pause (Échap)">❚❚</div>
+</div>
+<div id="toast"></div>
+<div id="hint" class="sans"></div>
+<div id="touch" class="sans hidden">
+  <div id="stickZone"></div>
+  <div id="stick"><div id="knob"></div></div>
+  <div id="btns">
+    <div class="tbtn" data-hold="stoop">PIQUÉ</div>
+    <div class="tbtn big" data-hold="flap">BATTRE</div>
+  </div>
+</div>
+<script type="module" src="./js/main.js"></script>
+</body>
+</html>
