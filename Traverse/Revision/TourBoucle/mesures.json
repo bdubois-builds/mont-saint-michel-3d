@@ -1,0 +1,103 @@
+{
+ "version_de_depart": "Mont-V39.blend, sha256 8790991f39f391c8f132d29b0c880e7d8e1a3e20fc8444438c8b7f90b2507144",
+ "resultat": "Mont-V40.blend, 317 690 259 octets, sha256 1cc4d224aabaac8d9622881321b5c7885bdf056af7aeea6a249e008a60d7d6dc (non versé, se reconstruit avec tour_boucle.py)",
+ "repere": "Blender, 1 unité = 1 m, Z NGF-IGN69",
+ "releve_V39": {
+  "chemin_de_ronde_du_bastion_m": 18.0,
+  "tete_de_l_ancien_parapet_m": 19.05,
+  "epaisseur_de_l_ancien_parapet_m": 0.67,
+  "egout_de_l_ancienne_maison_m": 23.3,
+  "faitage_de_l_ancienne_maison_m": 27.3,
+  "nu_exterieur_du_mur_en_tete": [
+   [
+    135.9,
+    25.6
+   ],
+   [
+    143.45,
+    32.4
+   ],
+   [
+    144.45,
+    45.5
+   ],
+   [
+    130.9,
+    46.6
+   ],
+   [
+    122.4,
+    40.5
+   ]
+  ],
+  "emprise_OSM_du_logis": [
+   [
+    124.85,
+    34.77
+   ],
+   [
+    131.63,
+    29.68
+   ],
+   [
+    138.91,
+    34.49
+   ],
+   [
+    139.41,
+    39.16
+   ],
+   [
+    137.57,
+    41.55
+   ],
+   [
+    133.25,
+    41.88
+   ]
+  ]
+ },
+ "V40": {
+  "egout_m": 20.35,
+  "faitage_m": 26.85,
+  "pente_des_versants_deg": "54 à 59",
+  "parapet": {
+   "epaisseur_m": 1.84,
+   "saillie_sur_corbeaux_m": 0.67,
+   "hauteur_cote_ronde_m": 1.2,
+   "hauteur_cote_greve_m": 1.85,
+   "source_epaisseur": "Gout 1910, t. 2, p. 571"
+  },
+  "objets": [
+   "V40 • Logis • murs de moellons",
+   "V40 • Logis • granit taillé",
+   "V40 • Logis • menuiseries",
+   "V40 • Logis • couverture d’ardoise",
+   "V40 • Logis • souches",
+   "V40 • Bastion • parapet à canonnières",
+   "V40 • Bastion • couvertine en glacis",
+   "V40 • Bastion • encadrements des canonnières",
+   "V40 • Guérite de l’éperon",
+   "V40 • Guérite • couverture"
+  ],
+  "faces": 11001
+ },
+ "ancien_etat": {
+  "097   Bastion de la Tour Boucle": "masqué",
+  "Baies   ·   Bastion de la Tour Boucle": "masqué",
+  "Vitrage et détails · Baies   ·   Bastion de la Tour Boucle": "masqué",
+  "Joints debout • 097   Bastion de la Tour Boucle": "masqué",
+  "Tours, échauguettes et clochetons": "252 sommets retirés par le modificateur Masque",
+  "Couverture · 097   Bastion de la Tour Boucle": "masqué",
+  "Couverture · Baies   ·   Bastion de la Tour Boucle": "masqué",
+  "Souches de cheminée • bourg": "80 sommets retirés par le modificateur Masque",
+  "V25 • Courtines • blocage": "1588 sommets retirés par le modificateur Masque",
+  "V25 • Archères • ébrasements": "176 sommets retirés par le modificateur Masque",
+  "V25 • Couvre-murs • granit": "440 sommets retirés par le modificateur Masque",
+  "V25 • Couvre-murs • granit • arêtes": "440 sommets retirés par le modificateur Masque",
+  "V25 • Archères • piédroits et linteaux • arêtes": "704 sommets retirés par le modificateur Masque",
+  "V25 • Moellons • chemin de ronde": "10008 sommets retirés par le modificateur Masque",
+  "V25 • Moellons • parement extérieur": "10232 sommets retirés par le modificateur Masque"
+ },
+ "rendus": "Cycles sur processeur, scène allégée autour du bastion, 1100 px, 14 échantillons, OIDN, plafond de texture 1024 px, image 398, exposition 0,1"
+}

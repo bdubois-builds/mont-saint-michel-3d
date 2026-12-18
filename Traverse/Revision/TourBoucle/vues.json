@@ -1,0 +1,57 @@
+{
+ "18-boucle-depuis-la-ronde": {
+  "pos": [
+   113.5,
+   46.8,
+   23.9
+  ],
+  "cible": [
+   133.0,
+   37.5,
+   20.6
+  ],
+  "focale": 30
+ },
+ "17-boucle-depuis-le-sud": {
+  "pos": [
+   132.6,
+   23.4,
+   19.65
+  ],
+  "cible": [
+   134.4,
+   33.5,
+   21.0
+  ],
+  "focale": 22
+ },
+ "08-tour-boucle-haut": {
+  "pos": [
+   112,
+   52,
+   33
+  ],
+  "cible": [
+   133,
+   36,
+   17
+  ],
+  "focale": 28,
+  "ref": "tour-boucle/commons/remparts-tours_079.jpg"
+ },
+ "07-tour-boucle-greve": {
+  "pos": [
+   160,
+   78,
+   3.5
+  ],
+  "cible": [
+   132,
+   36,
+   13
+  ],
+  "focale": 28,
+  "ref": "tour-boucle/commons/remparts-tours_083.jpg",
+  "sol": 1.6
+ }
+}
