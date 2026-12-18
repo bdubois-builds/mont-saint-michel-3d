@@ -53,5 +53,70 @@
   "focale": 28,
   "ref": "tour-boucle/commons/remparts-tours_083.jpg",
   "sol": 1.6
+ },
+ "19-guerite-depuis-la-ronde": {
+  "pos": [
+   137.8,
+   43.4,
+   19.7
+  ],
+  "cible": [
+   142.6,
+   44.6,
+   20.5
+  ],
+  "focale": 24
+ },
+ "20-guerite-depuis-le-parapet": {
+  "pos": [
+   134.6,
+   47.4,
+   22.6
+  ],
+  "cible": [
+   143.0,
+   44.6,
+   20.3
+  ],
+  "focale": 30
+ },
+ "21-guerite-contre-plongee": {
+  "pos": [
+   140.3,
+   42.2,
+   19.1
+  ],
+  "cible": [
+   143.4,
+   44.9,
+   21.4
+  ],
+  "focale": 20
+ },
+ "22-guerite-depuis-le-sud": {
+  "pos": [
+   136.2,
+   21.5,
+   20.4
+  ],
+  "cible": [
+   143.6,
+   43.5,
+   20.6
+  ],
+  "focale": 60
+ },
+ "23-croupe-depuis-l-eperon": {
+  "pos": [
+   142.4,
+   39.6,
+   19.6
+  ],
+  "cible": [
+   137.6,
+   38.4,
+   21.3
+  ],
+  "focale": 18
  }
 }

@@ -1,4 +1,4 @@
-"""Tour Boucle · logis sous comble, parapet à canonnières et guérite (V40).
+"""Tour Boucle · logis sous comble, parapet à glacis et guérite de l'éperon (V40).
 
 Remplace, sans rien supprimer, la maison à deux niveaux et le muret bas du bastion :
 les objets anciens sont masqués (rendu et vue) ou retirés par un modificateur Masque réversible.
@@ -8,9 +8,11 @@ les objets anciens sont masqués (rendu et vue) ou retirés par un modificateur 
 Sources. Emprise du logis : polygone OpenStreetMap déjà présent dans la maquette. Niveaux : relevés
 dans le master V39 (chemin de ronde à 18,00 m NGF). Parapet épais de 1,84 m porté en partie par les
 corbeaux, comble à deux versants et deux croupes appuyés contre un pignon de pierre, échauguette carrée
-à l'extrémité de l'éperon : Paul Gout, 1910, t. 2, p. 570-571. Proportions des baies, des souches et de
+à l'extrémité de l'éperon, couverte de deux appentis réunis par une noue : Paul Gout, 1910, t. 2, p. 570-571. Proportions des baies, des souches et de
 la couverture : photographies Wikimedia Commons du dossier References/par-zone/remparts/tour-boucle.
-Interprété : baies du mur sud-est et de la croupe, intérieur de la guérite, largeur du chemin de ronde.
+Guérite, hauteur et glacis du parapet, embrasures, souches et volet de la croupe : photographies de référence
+de l'état actuel confiées par l'auteur du dépôt (non versées). Interprété : baies du mur sud-est, jours nord et
+est de la guérite, niveau du chemin de ronde gardé plat, largeur du chemin de ronde.
 `retirer()` rétablit l'état V39.
 """
 import bpy, bmesh, math, random, sys
@@ -27,16 +29,35 @@ R2 = (135.28, 37.505)                       # fin du faîtage, départ des croup
 # Nu extérieur du mur du bastion en tête (relevé V39), sens trigonométrique
 BASTION = [(135.90, 25.60), (143.45, 32.40), (144.45, 45.50), (130.90, 46.60), (122.40, 40.50)]
 SAILLIE, EPAISSEUR = 0.67, 1.84             # parapet : saillie sur corbeaux, épaisseur (Gout)
-H_INT, H_EXT = 1.20, 1.85                   # hauteurs du parapet côté ronde et côté grève
+H_INT, H_EXT = 2.50, 1.20                   # parapet : crête côté ronde, larmier côté grève (glacis versant vers la grève)
+G_X, G_Y, G_P = 3.36, 3.46, 1.96            # guérite : aile nord (est-ouest), aile est (nord-sud), nu des pans de bois
 ANCIENS = "Bastion de la Tour Boucle"       # objets de l'ancienne maison
 MASQUE = "V40 • Tour Boucle • ancien état masqué"
 COLLECTION = "V40 • Tour Boucle • logis, parapet et guérite"
 M_MOELLON, M_TAILLE = "Village  •  Moellons et joints de sable", "Village  •  Pierre taillée"
 M_ARDOISE, M_MUR, M_COURONNE = "Toitures du bourg • ardoise et lichens", "Estran • Murailles", "Remparts • couronnement en granit roux"
 M_BOIS, M_VITRE, M_NOIR, M_ENDUIT, M_FER = "Village  •  Bois ancien", "L’atelier • vitre", "L’atelier • noir", "L’atelier • ivoire", "L’atelier • fer"
-M_CHENE, M_BLOND, M_ROUX = M_BOIS, M_TAILLE, M_COURONNE
-M_LAUZE = "V40 • Lauzes de schiste • lichens dorés"
+M_CHENE, M_BLOND, M_ROUX, M_HOURDIS = "V40 • Chêne grisé", M_TAILLE, M_COURONNE, "V40 • Hourdis clair"
+M_LAUZE, M_PLOMB, M_COLOMBE = "V40 • Lauzes de schiste • lichens dorés", "V40 • Plomb de noue", "V40 • Colombage gris-brun"
 ECHELLE = {M_MOELLON: .541, M_TAILLE: .541, M_ARDOISE: .34, M_LAUZE: .34, M_MUR: .435, M_COURONNE: .435, M_BOIS: .541}
+
+
+def chene():
+    """Chêne laissé gris par les embruns, fil vertical ; hourdis clair du pan de bois."""
+    if bpy.data.materials.get(M_CHENE): return
+    pb = bpy.data.materials.new(M_PLOMB); pb.use_nodes = True
+    pb.node_tree.nodes["Principled BSDF"].inputs["Base Color"].default_value = (.20, .21, .22, 1)
+    pb.node_tree.nodes["Principled BSDF"].inputs["Roughness"].default_value = .55
+    for nom, sombre, clair, ech in ((M_CHENE, (.150, .138, .118, 1), (.400, .375, .330, 1), (55, 55, 2.2)), (M_COLOMBE, (.060, .054, .046, 1), (.200, .182, .155, 1), (55, 55, 2.2)), (M_HOURDIS, (.60, .57, .50, 1), (.80, .77, .69, 1), (5, 5, 5))):
+        m = bpy.data.materials.new(nom); m.use_nodes = True; t = m.node_tree; N, L = t.nodes, t.links
+        b = N["Principled BSDF"]; b.inputs["Roughness"].default_value = .9
+        co = N.new("ShaderNodeTexCoord"); mp = N.new("ShaderNodeMapping"); mp.inputs["Scale"].default_value = ech
+        br = N.new("ShaderNodeTexNoise"); br.inputs["Scale"].default_value = 3.0; br.inputs["Detail"].default_value = 6
+        r = N.new("ShaderNodeValToRGB"); r.color_ramp.elements[0].position = .35; r.color_ramp.elements[0].color = sombre
+        r.color_ramp.elements[1].position = .70; r.color_ramp.elements[1].color = clair
+        bp = N.new("ShaderNodeBump"); bp.inputs["Strength"].default_value = .3; bp.inputs["Distance"].default_value = .01
+        L.new(co.outputs["Object"], mp.inputs["Vector"]); L.new(mp.outputs["Vector"], br.inputs["Vector"]); L.new(br.outputs["Fac"], r.inputs["Fac"])
+        L.new(r.outputs["Color"], b.inputs["Base Color"]); L.new(br.outputs["Fac"], bp.inputs["Height"]); L.new(bp.outputs["Normal"], b.inputs["Normal"])
 
 
 def lauzes():
@@ -76,7 +97,7 @@ def lauzes():
     expo = n("ShaderNodeVectorMath", -1100, -1150, operation='DOT_PRODUCT'); expo.inputs[1].default_value = (.45, -.89, 0)
     L.new(geo.outputs["Normal"], expo.inputs[0])
     soleil = n("ShaderNodeMapRange", -800, -1150); soleil.inputs["From Min"].default_value = -.6; soleil.inputs["From Max"].default_value = .7
-    soleil.inputs["To Min"].default_value = .30; soleil.inputs["To Max"].default_value = .95
+    soleil.inputs["To Min"].default_value = .10; soleil.inputs["To Max"].default_value = .55
     L.new(expo.outputs["Value"], soleil.inputs["Value"])
     dose = n("ShaderNodeMath", -300, -100, operation='MULTIPLY'); L.new(masque.outputs["Value"], dose.inputs[0]); L.new(soleil.outputs["Result"], dose.inputs[1])
     lichen = n("ShaderNodeMixRGB", -100, 300); lichen.inputs["Color2"].default_value = (.42, .25, .028, 1)
@@ -208,7 +229,7 @@ def baie(M, T, B, P, u0, u1, h0, h1, genre):
     for ua, ub, za, zb in cadres:
         j = random.uniform(.008, .018)
         T.prisme([P(ua, za, j), P(ua, za, -.02), P(ub, za, -.02), P(ub, za, j)], [P(ua, zb, j), P(ua, zb, -.02), P(ub, zb, -.02), P(ub, zb, j)], M_BLOND)
-    if genre == "porte":
+    if genre in ("porte", "volet"):
         n = max(4, round((u1 - u0) / .19)); w = (u1 - u0) / n
         B.face([P(u0, z0, -r - .03), P(u1, z0, -r - .03), P(u1, z1, -r - .03), P(u0, z1, -r - .03)], M_NOIR)
         for i in range(n):                                     # planches jointives, légèrement désaffleurées
@@ -216,7 +237,7 @@ def baie(M, T, B, P, u0, u1, h0, h1, genre):
             ua, ub = u0 + i * w + g, u0 + (i + 1) * w - g
             B.prisme([P(ua, z0 + .02, s), P(ua, z0 + .02, s - .04), P(ub, z0 + .02, s - .04), P(ub, z0 + .02, s)],
                      [P(ua, z1 - .01, s), P(ua, z1 - .01, s - .04), P(ub, z1 - .01, s - .04), P(ub, z1 - .01, s)], M_CHENE)
-        for zc in (z0 + .38, z1 - .42):                        # pentures
+        for zc in ((z0 + .38, z1 - .42) if genre == "porte" else (z0 + .16, z1 - .22)):   # pentures
             B.prisme([P(u0 + .03, zc, -r + .02), P(u0 + .03, zc, -r), P(u1 - .25, zc, -r), P(u1 - .25, zc, -r + .02)],
                      [P(u0 + .03, zc + .07, -r + .02), P(u0 + .03, zc + .07, -r), P(u1 - .25, zc + .07, -r), P(u1 - .25, zc + .07, -r + .02)], M_FER)
         return
@@ -235,7 +256,7 @@ def baie(M, T, B, P, u0, u1, h0, h1, genre):
         B.prisme([P(ua, za, s), P(ua, za, s - .04), P(ub, za, s - .04), P(ub, za, s)], [P(ua, zb, s), P(ua, zb, s - .04), P(ub, zb, s - .04), P(ub, zb, s)], M_BOIS)
 
 
-def chaine(T, c, da, db, z0, z1, longs=(.56, .32)):
+def chaine(T, c, da, db, z0, z1, longs=(.56, .32), mat=None):
     """Chaîne d'angle harpée : da et db partent de l'angle c le long des deux murs."""
     na, nb = dehors(da), (-dehors(db)[0], -dehors(db)[1])
     z, i = z0, 0
@@ -245,7 +266,7 @@ def chaine(T, c, da, db, z0, z1, longs=(.56, .32)):
         la += random.uniform(-.10, .10); lb += random.uniform(-.08, .08); j = random.uniform(.003, .011)
         for d, n, l in ((da, na, la), (db, nb, lb)):
             o = (c[0] + n[0] * j - d[0] * j, c[1] + n[1] * j - d[1] * j)
-            T.boite(o, (d[0] * (l + j), d[1] * (l + j)), (-n[0] * .05, -n[1] * .05), z + .005, z + h - .005, M_ROUX)
+            T.boite(o, (d[0] * (l + j), d[1] * (l + j)), (-n[0] * .05, -n[1] * .05), z + .005, z + h - .005, mat or M_ROUX)
         z += h; i += 1
 
 
@@ -260,7 +281,8 @@ def ardoises(C, a, b, d, c, n, haut0=.27, haut1=.14):
         g0, d0 = a.lerp(d, v), b.lerp(c, v)
         g1, d1 = a.lerp(d, min(1, v1 + .35 * hh / pente)), b.lerp(c, min(1, v1 + .35 * hh / pente))
         L = (d0 - g0).length
-        if L < .12: break
+        if L < .12:
+            v = v1; continue
         x = -random.uniform(0, .2)
         while x < L - .03:
             w = random.uniform(.22, .40) * (1.20 - .45 * v)
@@ -293,7 +315,7 @@ def souche(S, T, c, d, lx, ly, z0, z1, ressaut=None):
 
 
 def logis(col):
-    random.seed(GRAINE); lauzes()
+    random.seed(GRAINE); lauzes(); chene()
     M, T, B, C, S = (Maille("V40 • Logis • " + x) for x in ("murs de moellons", "granit taillé", "menuiseries", "couverture d’ardoise", "souches"))
     O, Sd, E1, E2, NE, N = LOGIS
     ze, zf = ZW + EGOUT, ZW + FAITE
@@ -304,9 +326,9 @@ def logis(col):
     mur(M, T, B, N, O, ZW - .4, ze, [(Lno - 1.65, Lno - .55, 0, 2.05, "porte")] + [(Lno - u - .23, Lno - u + .23, 1.20, 1.74, "jour") for u in (3.3, 5.2, 7.1, 9.0)])
     # mur sud-est (073, 077) : porte à l'angle sud ; les trois jours sont interprétés
     mur(M, T, B, Sd, E1, ZW - .4, ze, [(.60, 1.80, 0, 2.05, "porte")] + [(u - .23, u + .23, 1.20, 1.74, "jour") for u in (3.6, 5.5, 7.4)])
-    mur(M, T, B, E1, E2, ZW - .4, ze, [(2.1, 2.6, 1.15, 1.75, "jour")])
-    mur(M, T, B, E2, NE, ZW - .4, ze, [])
-    mur(M, T, B, NE, N, ZW - .4, ze, [(1.2, 1.7, 1.15, 1.75, "jour")])
+    mur(M, T, B, E1, E2, ZW - .4, ze, [])
+    mur(M, T, B, E2, NE, ZW - .4, ze, [(1.10, 1.90, .95, 1.95, "volet")])          # pan d'axe de la croupe
+    mur(M, T, B, NE, N, ZW - .4, ze, [])
     # chaînes d'angle
     P = LOGIS
     for i, c in enumerate(P):
@@ -369,8 +391,12 @@ def logis(col):
         T.boite(o, (sg * d[0] * .46, sg * d[1] * .46), (-n[0] * .54, -n[1] * .54), ze - .26, ze + .08, M_ROUX)
     # souches : sur le faîtage, et haute souche à l'angle nord
     ax = (.8, .6)
-    souche(S, T, (R1[0] + ax[0] * 5.4, R1[1] + ax[1] * 5.4), ax, 1.00, .74, zf - 1.0, zf + .95)
-    souche(S, T, (135.55, 41.30), un(v2(NE, N)), .60, .60, ZW - .2, ZW + 7.0, ressaut=ZW + 3.9)
+    souche(S, T, (R1[0] + ax[0] * 4.4, R1[1] + ax[1] * 4.4), ax, 1.00, .74, zf - 1.0, zf + .95)
+    for som, voisin in ((N, O), (E1, Sd)):                        # hautes souches aux deux naissances de la croupe
+        d2 = un(v2(som, voisin)); cen = (som[0] + (R2[0] - som[0]) * .09, som[1] + (R2[1] - som[1]) * .09)
+        souche(S, T, cen, d2, .74, .74, ZW - .2, ze + 4.4, ressaut=ze + 1.9)
+    T.prisme([(R2[0] - .05, R2[1] - .05, zf), (R2[0] + .05, R2[1] - .05, zf), (R2[0] + .05, R2[1] + .05, zf), (R2[0] - .05, R2[1] + .05, zf)],
+             [(R2[0] - .012, R2[1] - .012, zf + .55), (R2[0] + .012, R2[1] - .012, zf + .55), (R2[0] + .012, R2[1] + .012, zf + .55), (R2[0] - .012, R2[1] + .012, zf + .55)], M_FER)
     # outeaux de ventilation : deux par versant
     for (a, b, sgn) in ((N, O, 1), (Sd, E1, 1)):
         d2, n2, L2 = repere(a, b)
@@ -385,116 +411,202 @@ def logis(col):
 
 # ───────────────────────────── Parapet ─────────────────────────────
 def parapet(col):
+    """Parapet épais de 1,84 m (Gout) : nu intérieur montant à la crête, glacis maçonné versant vers la grève,
+    grandes embrasures plongeantes et petits jours carrés en alternance côté grève, niches côté ronde."""
     random.seed(GRAINE + 1)
-    W, K, T = Maille("V40 • Bastion • parapet à canonnières"), Maille("V40 • Bastion • couvertine en glacis"), Maille("V40 • Bastion • encadrements des canonnières")
+    W, K, T = Maille("V40 • Bastion • parapet à canonnières"), Maille("V40 • Bastion • couvertine en glacis"), Maille("V40 • Bastion • linteaux des niches")
     n_f = len(BASTION) - 1
+    si, se, sk = SAILLIE - EPAISSEUR, SAILLIE, SAILLIE - .50      # nu intérieur, nu extérieur, fond des embrasures
+    zc, zl, zp = ZW + H_INT, ZW + H_EXT, ZW - .42
+    gl = lambda s: zc + (zl - zc) * (s - si) / (se - si)          # glacis
     for i in range(n_f):
         a, b = BASTION[i], BASTION[i + 1]
         d, n, L = repere(a, b)
-        # prolongement jusqu'à l'onglet aux angles saillants
-        def onglet(j):
+        def onglet(j):                                            # prolongement jusqu'à l'onglet aux angles saillants
             if j <= 0 or j >= n_f: return 0.0
             d0, d1 = un(v2(BASTION[j - 1], BASTION[j])), un(v2(BASTION[j], BASTION[j + 1]))
-            ang = math.acos(max(-1, min(1, d0[0] * d1[0] + d0[1] * d1[1])))
-            return SAILLIE * math.tan(ang / 2)
+            return SAILLIE * math.tan(math.acos(max(-1, min(1, d0[0] * d1[0] + d0[1] * d1[1]))) / 2)
         a0, a1 = -onglet(i), L + onglet(i + 1)
+        m0, m1 = 1.5, 1.5                                         # garde aux deux bouts avant la première niche
+        if i + 1 == 2: a1 -= G_Y - .10; m1 = .85                  # la guérite occupe l'angle de l'éperon
+        if i == 2: a0 += G_X - .10; m0 = 1.7
         P = lambda u, s, z: (a[0] + d[0] * u + n[0] * s, a[1] + d[1] * u + n[1] * s, z)
-        si, se = SAILLIE - EPAISSEUR, SAILLIE
         def bloc(u0, u1, profil, mat=M_MUR, M=W):
-            """profil : polygone (s, z) vu depuis le bout u0, sens horaire quand on regarde vers +u."""
+            """profil : polygone (s, z) vu depuis le bout u0."""
             f0 = [P(u0, s, z) for s, z in profil]; f1 = [P(u1, s, z) for s, z in profil]
             c = sum((Vector(p) for p in f0 + f1), Vector()) / (2 * len(profil))
             for q in range(len(profil)):
                 r = (q + 1) % len(profil)
                 M.face([f0[q], f1[q], f1[r], f0[r]], mat, loin=c)
             M.face(f0, mat, loin=c); M.face(f1, mat, loin=c)
-        zb, zt = ZW + .12, ZW + 1.00
-        # assise basse continue (repose sur les corbeaux conservés) et tête en glacis
-        bloc(a0, a1, [(si, ZW - .45), (si, zb), (se, zb), (se, ZW - .42)])
-        bloc(a0, a1, [(si, zt), (si, ZW + H_INT), (se, ZW + H_EXT), (se, zt)])
-        # canonnières dans des niches ouvertes côté ronde, piles pleines entre elles
-        nb = max(1, round((L - 2.4) / 2.7)); pas = L / nb
-        centres = [pas * (q + .5) for q in range(nb)]
+        def noir(u0, u1, s, z0, z1, vers):
+            W.face([P(u0, s, z0), P(u1, s, z0), P(u1, s, z1), P(u0, s, z1)], M_NOIR, vers=(n[0] * vers, n[1] * vers, 0))
+        nb = max(2, round((a1 - m1 - a0 - m0) / 2.7) + 1); pas = (a1 - m1 - a0 - m0) / (nb - 1)
+        centres = [a0 + m0 + pas * q for q in range(nb)]
+        zn0, zn1 = ZW + .85, ZW + 1.42                            # niches du côté de la ronde
         u = a0
-        for cu in centres + [None]:
-            fin = a1 if cu is None else cu - .45
-            bloc(u, fin, [(si, zb), (si, zt), (se, zt), (se, zb)])
+        for q, cu in enumerate(centres + [None]):
+            fin = a1 if cu is None else cu - .46
+            bloc(u, fin, [(si, ZW - .45), (si, zc), (se, zl), (se, zp)])
             if cu is None: break
-            c0, c1, sn = cu - .45, cu + .45, se - .42            # niche : coque extérieure percée
-            z0p, z1p, hw = ZW + .47, ZW + .81, .17
-            bloc(c0, cu - hw, [(sn, zb), (sn, zt), (se, zt), (se, zb)]); bloc(cu + hw, c1, [(sn, zb), (sn, zt), (se, zt), (se, zb)])
-            bloc(cu - hw, cu + hw, [(sn, zb), (sn, z0p), (se, z0p), (se, zb)]); bloc(cu - hw, cu + hw, [(sn, z1p), (sn, zt), (se, zt), (se, z1p)])
-            for ua, ub, za, zc in ((cu - hw - .09, cu - hw, z0p - .08, z1p + .08), (cu + hw, cu + hw + .09, z0p - .08, z1p + .08),
-                                   (cu - hw, cu + hw, z1p, z1p + .09), (cu - hw, cu + hw, z0p - .09, z0p)):
-                j = random.uniform(.006, .016)
-                bloc(ua, ub, [(se - .05, za), (se - .05, zc), (se + j, zc), (se + j, za)], M_TAILLE, T)
+            c0, c1 = cu - .46, cu + .46
+            bloc(c0, c1, [(si, ZW - .45), (si, zn0), (sk, zn0), (sk, ZW - .45)])
+            bloc(c0, c1, [(si + .60, zn0), (si + .60, zn1), (sk, zn1), (sk, zn0)])
+            bloc(c0, c1, [(si, zn1), (si, zc), (sk, gl(sk)), (sk, zn1)])
+            noir(cu - .12, cu + .12, si + .594, zn0 + .16, zn0 + .46, -1)
+            j = random.uniform(.01, .03)                          # linteau de la niche
+            bloc(c0 - .14, c1 + .14, [(si - j, zn1), (si - j, zn1 + .20), (si + .12, zn1 + .20), (si + .12, zn1)], M_TAILLE, T)
+            if (q + i) % 2 == 0:                                  # embrasure plongeante : appui en forte pente, fond de moellons
+                hw, z0e, z1e = .42, ZW - .20, ZW + .85
+                bloc(c0, cu - hw, [(sk, zp), (sk, gl(sk)), (se, zl), (se, zp)]); bloc(cu + hw, c1, [(sk, zp), (sk, gl(sk)), (se, zl), (se, zp)])
+                bloc(cu - hw, cu + hw, [(sk, zp), (sk, z0e), (se, z0e), (se, zp)])
+                bloc(cu - hw, cu + hw, [(sk, z1e), (sk, gl(sk)), (se, zl), (se, z1e)])
+                bloc(cu - hw, cu + hw, [(sk, z0e), (sk, z0e + .58), (se, z0e + .02)])
+                noir(cu - .11, cu + .11, sk + .006, z0e + .60, z0e + .90, 1)
+            else:                                                 # petit jour carré sous le larmier
+                hw, z0e, z1e = .16, ZW + .62, ZW + 1.02
+                bloc(c0, cu - hw, [(sk, zp), (sk, gl(sk)), (se, zl), (se, zp)]); bloc(cu + hw, c1, [(sk, zp), (sk, gl(sk)), (se, zl), (se, zp)])
+                bloc(cu - hw, cu + hw, [(sk, zp), (sk, z0e), (se, z0e), (se, zp)])
+                bloc(cu - hw, cu + hw, [(sk, z1e), (sk, gl(sk)), (se, zl), (se, z1e)])
+                noir(cu - hw, cu + hw, sk + .006, z0e, z1e, 1)
             u = c1
-        # couvertine : dalles en glacis vers le chemin de ronde, de longueurs et d'affleurements inégaux
-        u = a0
-        while u < a1 - .01:
-            w = min(random.uniform(.55, 1.15), a1 - u); j = random.uniform(-.018, .018); ep = random.uniform(.11, .15)
-            bloc(u + .008, u + w - .008, [(si - .07, ZW + H_INT + j - .02), (si - .07, ZW + H_INT + j + ep), (se + .06, ZW + H_EXT + j + ep), (se + .06, ZW + H_EXT + j - .02)], M_COURONNE, K)
-            u += w
+        # chape du glacis : larmier, crête et moellons affleurants de longueurs inégales
+        for s0, s1, mat, h0, h1 in ((se - .34, se + .05, M_COURONNE, .05, .09), (si - .04, si + .42, M_COURONNE, .04, .08),
+                                    (si + .42, si + .98, M_MUR, .015, .06), (si + .98, se - .34, M_MUR, .015, .06)):
+            u = a0
+            while u < a1 - .01:
+                w = min(random.uniform(.45, 1.05), a1 - u); j = random.uniform(h0, h1)
+                bloc(u + .006, u + w - .006, [(s0, gl(s0) - .03), (s0, gl(s0) + j), (s1, gl(s1) + j), (s1, gl(s1) - .03)], mat, K)
+                u += w
     return [x.objet(col) for x in (W, K, T)]
 
 
 # ───────────────────────────── Guérite ─────────────────────────────
 def guerite(col):
-    random.seed(GRAINE + 2); lauzes()
-    G = Maille("V40 • Guérite de l’éperon")
-    c = BASTION[2]                                               # angle de l'éperon
+    """Guérite de l'éperon, d'après les photographies : plan en équerre posé sur les deux parapets, murs de pierre
+    côté grève et en bout d'ailes, pans de bois dans l'angle rentrant (porte à judas au nord, panneau à jour à l'est),
+    deux appentis de lauzes réunis par une noue (Gout), passage bas dans l'épaisseur du parapet."""
+    random.seed(GRAINE + 2); lauzes(); chene()
+    G, C, B = Maille("V40 • Guérite de l’éperon"), Maille("V40 • Guérite • couverture"), Maille("V40 • Guérite • pans de bois")
+    c = BASTION[2]
     dE, nE, _ = repere(BASTION[1], BASTION[2]); dN, nN, _ = repere(BASTION[2], BASTION[3])
-    # sommet extérieur à l'onglet des deux faces, côté 2,30 m
     ang = math.acos(max(-1, min(1, dE[0] * dN[0] + dE[1] * dN[1])))
     k = SAILLIE / math.cos(ang / 2); bis = un((nE[0] + nN[0], nE[1] + nN[1]))
-    A = (c[0] + bis[0] * k, c[1] + bis[1] * k)                    # angle extérieur
-    c0 = 2.30
-    ex, ey = (-dE[0], -dE[1]), dN                                # ex longe la face est vers le sud, ey la face nord vers l'ouest
-    Q = lambda x, y, z: (A[0] + ex[0] * x + ey[0] * y, A[1] + ex[1] * x + ey[1] * y, z)
-    z0, ze, zf = ZW - .40, ZW + 3.25, ZW + 4.35
-    centre = Q(c0 / 2, c0 / 2, ZW + 1.6)
-    face0 = G.face
-    G.face = lambda pts, mat, uv=None, **k: face0(pts, mat, uv, loin=centre)
-    # murs de pierre : faces nord (y… ) et est en plein, retours sud et ouest percés
-    def pan(p, q, za, zb, mat=M_MOELLON):
-        G.face([(p[0], p[1], za), (q[0], q[1], za), (q[0], q[1], zb), (p[0], p[1], zb)], mat)
-    coins = [Q(0, 0, 0)[:2], Q(c0, 0, 0)[:2], Q(c0, c0, 0)[:2], Q(0, c0, 0)[:2]]   # A, sud-est, intérieur, nord-ouest
-    # face est (A → sud) et face nord (nord-ouest → A), vues de l'extérieur
-    pan(coins[1], coins[0], z0, ze); pan(coins[0], coins[3], z0, ze)
-    # face sud : pierre avec un jour
-    for xa, xb, za, zb in ((0, .85, z0, ze), (1.35, c0, z0, ze), (.85, 1.35, z0, ZW + 1.2), (.85, 1.35, ZW + 1.8, ze)):
-        G.face([Q(c0, c0 - xa, za), Q(c0, c0 - xb, za), Q(c0, c0 - xb, zb), Q(c0, c0 - xa, zb)], M_MOELLON)
-    G.face([Q(c0 - .2, c0 - .85, ZW + 1.2), Q(c0 - .2, c0 - 1.35, ZW + 1.2), Q(c0 - .2, c0 - 1.35, ZW + 1.8), Q(c0 - .2, c0 - .85, ZW + 1.8)], M_NOIR)
-    # face ouest (088) : soubassement de pierre avec porte, étage et pignon à pan de bois
-    zs = ZW + 1.95
-    for xa, xb, za, zb in ((0, .45, z0, zs), (1.25, c0, z0, zs), (.45, 1.25, ZW + 1.82, zs)):
-        G.face([Q(xb, c0, za), Q(xa, c0, za), Q(xa, c0, zb), Q(xb, c0, zb)], M_MOELLON)
-    G.face([Q(1.25, c0 - .25, ZW), Q(.45, c0 - .25, ZW), Q(.45, c0 - .25, ZW + 1.82), Q(1.25, c0 - .25, ZW + 1.82)], M_NOIR)
-    for pts in ([Q(.45, c0, ZW), Q(.45, c0 - .25, ZW), Q(.45, c0 - .25, ZW + 1.82), Q(.45, c0, ZW + 1.82)], [Q(1.25, c0 - .25, ZW), Q(1.25, c0, ZW), Q(1.25, c0, ZW + 1.82), Q(1.25, c0 - .25, ZW + 1.82)],
-                [Q(.45, c0 - .25, ZW + 1.82), Q(1.25, c0 - .25, ZW + 1.82), Q(1.25, c0, ZW + 1.82), Q(.45, c0, ZW + 1.82)]):
-        G.face(pts, M_TAILLE)
-    xm = c0 / 2
-    torchis = [Q(c0, c0 + .03, zs), Q(0, c0 + .03, zs), Q(0, c0 + .03, ze), Q(xm, c0 + .03, zf), Q(c0, c0 + .03, ze)]
-    G.face(torchis, M_ENDUIT)
-    def bois(xa, za, xb, zb, l=.11):
-        p, q = Vector(Q(xa, c0 + .05, za)), Vector(Q(xb, c0 + .05, zb)); d = (q - p).normalized()
-        up = Vector((0, 0, 1)); lat = d.cross(Vector((ey[0], ey[1], 0))).normalized() * l / 2; pr = Vector((ey[0], ey[1], 0)) * .03
-        G.prisme([p - lat, p + lat, q + lat, q - lat], [p - lat + pr, p + lat + pr, q + lat + pr, q - lat + pr], M_BOIS)
-    for x in (.06, .78, 1.52, c0 - .06): bois(x, zs, x, ze if x in (.06, c0 - .06) else ze + (zf - ze) * (1 - abs(x - xm) / xm))
-    bois(0, zs + .06, c0, zs + .06, .14); bois(0, ze, c0, ze, .12); bois(0, ze, xm, zf, .12); bois(c0, ze, xm, zf, .12); bois(.78, zs + .75, 1.52, zs + .75, .09)
-    G.face([Q(1.46, c0 + .045, zs + .13), Q(.84, c0 + .045, zs + .13), Q(.84, c0 + .045, zs + .70), Q(1.46, c0 + .045, zs + .70)], M_VITRE)
-    G.face([Q(1.46, c0 + .035, zs + .13), Q(.84, c0 + .035, zs + .13), Q(.84, c0 + .035, zs + .70), Q(1.46, c0 + .035, zs + .70)], M_NOIR)
-    # pignon est en pierre
-    G.face([Q(0, 0, ze), Q(c0, 0, ze), Q(xm, 0, zf)][::-1], M_MOELLON)
-    # couverture à deux versants, faîtage est-ouest
-    C = Maille("V40 • Guérite • couverture")
-    for sg, x0 in ((1, 0.0), (-1, c0)):
-        a, b = Q(x0 - sg * .12, c0 + .16, ze - .12), Q(x0 - sg * .12, -.14, ze - .12)
-        d, cc = Q(xm, c0 + .16, zf + .03), Q(xm, -.14, zf + .03)
-        if sg < 0: a, b, d, cc = b, a, cc, d
-        n = (Vector(b) - Vector(a)).cross(Vector(d) - Vector(a)); n = n if n.z > 0 else -n
-        ardoises(C, a, b, d, cc, n, .26, .18)
-    return [G.objet(col), C.objet(col)]
+    A = (c[0] + bis[0] * k, c[1] + bis[1] * k)                   # angle extérieur de l'éperon
+    eo, es = dN, (-dE[0], -dE[1])                                # X vers l'ouest le long de la face nord, Y vers le sud
+    P = lambda X, Y, z: (A[0] + eo[0] * X + es[0] * Y, A[1] + eo[1] * X + es[1] * Y, ZW + z)
+    P2 = lambda X, Y: (A[0] + eo[0] * X + es[0] * Y, A[1] + eo[1] * X + es[1] * Y)
+    O3, S3, UP = Vector((eo[0], eo[1], 0)), Vector((es[0], es[1], 0)), Vector((0, 0, 1))
+    e, p, Dn, Ls = EPAISSEUR, G_P, G_X, G_Y
+    eo_, ew, esd, ov = .45, .32, .44, .18                        # murs côté grève, bout ouest, bout sud ; débord d'égout
+    et = 1.70; z0 = et + 1.66; pt, cap = .80, .22                # appui des pans de bois, égout, pente, surhaussement des rampants
+    zA = lambda Y: z0 + pt * (p - Y); zB = lambda X: z0 + pt * (p - X)
+    zt = zA(eo_) + cap
+    zW = lambda Y: zt if Y <= eo_ else zA(Y) + cap               # rampant du mur ouest ; même loi pour le mur sud
+    centre = Vector(P(1.0, 1.0, 2.6))
+    def f(pts, mat=M_MUR, vers=None, M=G):
+        M.face(pts, mat, vers=vers) if vers is not None else M.face(pts, mat, loin=centre)
+    def noir(pts, vers): G.face(pts, M_NOIR, vers=vers)
+    # murs côté grève, d'un seul jet depuis les corbeaux
+    f([P(0, 0, -.42), P(Dn, 0, -.42), P(Dn, 0, zt), P(0, 0, zt)])
+    f([P(0, 0, -.42), P(0, Ls, -.42), P(0, Ls, zt), P(0, 0, zt)])
+    noir([P(1.25, -.012, et + .95), P(1.53, -.012, et + .95), P(1.53, -.012, et + 1.27), P(1.25, -.012, et + 1.27)], -S3)
+    yj = p + .53                                                  # jour de l'est, dans l'axe de celui du panneau
+    noir([P(-.012, yj - .17, et + .92), P(-.012, yj + .17, et + .92), P(-.012, yj + .17, et + 1.36), P(-.012, yj - .17, et + 1.36)], -O3)
+    # bout ouest de l'aile nord : pignon en demi-croupe, jour carré
+    f([P(Dn, 0, -.42), P(Dn, e, -.42), P(Dn, e, zW(e)), P(Dn, eo_, zt), P(Dn, 0, zt)])
+    f([P(Dn, e, et - .28), P(Dn, p, et - .28), P(Dn, p, zW(p)), P(Dn, e, zW(e))])
+    f([P(Dn - ew, p, et - .28), P(Dn, p, et - .28), P(Dn, p, zW(p)), P(Dn - ew, p, zW(p))])
+    f([P(Dn - ew, eo_, zA(eo_) - .06), P(Dn - ew, p, zA(p) - .06), P(Dn - ew, p, zW(p)), P(Dn - ew, eo_, zt)], vers=-O3)
+    noir([P(Dn + .012, .72, et + .92), P(Dn + .012, 1.00, et + .92), P(Dn + .012, 1.00, et + 1.20), P(Dn + .012, .72, et + 1.20)], O3)
+    # bout sud de l'aile est
+    f([P(0, Ls, -.42), P(e, Ls, -.42), P(e, Ls, zW(e)), P(eo_, Ls, zt), P(0, Ls, zt)])
+    f([P(e, Ls, et - .28), P(p, Ls, et - .28), P(p, Ls, zW(p)), P(e, Ls, zW(e))])
+    f([P(p, Ls - esd, et - .28), P(p, Ls, et - .28), P(p, Ls, zW(p)), P(p, Ls - esd, zW(p))])
+    f([P(eo_, Ls - esd, zB(eo_) - .06), P(p, Ls - esd, zB(p) - .06), P(p, Ls - esd, zW(p)), P(eo_, Ls - esd, zt)], vers=-S3)
+    f([P(p, Ls - esd, et), P(p - .5, Ls - esd, et), P(p - .5, Ls - esd, zW(p)), P(p, Ls - esd, zW(p))], vers=-S3)
+    noir([P(.95, Ls + .012, et + 1.22), P(1.23, Ls + .012, et + 1.22), P(1.23, Ls + .012, et + 1.48), P(.95, Ls + .012, et + 1.48)], S3)
+    # revers des murs hauts au-dessus des appentis
+    f([P(eo_, eo_, zA(eo_) - .06), P(Dn - ew, eo_, zA(eo_) - .06), P(Dn - ew, eo_, zt), P(eo_, eo_, zt)], vers=S3)
+    f([P(eo_, eo_, zB(eo_) - .06), P(eo_, Ls - esd, zB(eo_) - .06), P(eo_, Ls - esd, zt), P(eo_, eo_, zt)], vers=O3)
+    # couronnements : dalles à plat sur les murs hauts, dalles en rampant sur les deux bouts
+    def dalles(p0, p1, larg, lat, M_=M_COURONNE):
+        p0, p1 = Vector(p0), Vector(p1); L = (p1 - p0).length; d = (p1 - p0) / L; u = 0.0
+        while u < L - .01:
+            w = min(random.uniform(.34, .62), L - u); h = random.uniform(.07, .10); j = random.uniform(0, .012)
+            q0, q1 = p0 + d * (u + .005), p0 + d * (u + w - .005)
+            bas = [q0 - lat * .03, q1 - lat * .03, q1 + lat * (larg + .03), q0 + lat * (larg + .03)]
+            G.prisme([x + UP * j for x in bas], [x + UP * (j + h) for x in bas], M_)
+            u += w
+    dalles(P(Dn + .03, 0, zt), P(0, 0, zt), eo_, S3); dalles(P(0, eo_, zt), P(0, Ls + .03, zt), eo_, O3)
+    dalles(P(Dn, eo_, zt), P(Dn, p + .03, zW(p)), ew, -O3); dalles(P(eo_, Ls, zt), P(p + .03, Ls, zW(p)), esd, -S3)
+    # soubassement : nus intérieurs des deux parapets, passage bas à l'angle
+    f([P(e, e, -.45), P(Dn - .10, e, -.45), P(Dn - .10, e, et - .28), P(e, e, et - .28)], vers=S3)
+    yd0, yd1, zd0, zd1, pr = p + .46, p + 1.14, .06, et - .28, 1.05
+    for ya, yb, za, zb in ((e, yd0, -.45, zd1), (yd1, Ls - .10, -.45, zd1), (yd0, yd1, -.45, zd0)):
+        f([P(e, ya, za), P(e, yb, za), P(e, yb, zb), P(e, ya, zb)], vers=O3)
+    noir([P(e - pr, yd0, zd0), P(e - pr, yd1, zd0), P(e - pr, yd1, zd1), P(e - pr, yd0, zd1)], O3)
+    f([P(e, yd0, zd0), P(e - pr, yd0, zd0), P(e - pr, yd0, zd1), P(e, yd0, zd1)], vers=S3)
+    f([P(e, yd1, zd0), P(e - pr, yd1, zd0), P(e - pr, yd1, zd1), P(e, yd1, zd1)], vers=-S3)
+    f([P(e, yd0, zd0), P(e - pr, yd0, zd0), P(e - pr, yd1, zd0), P(e, yd1, zd0)], M_TAILLE, vers=UP)
+    f([P(e, yd0, zd1), P(e - pr, yd0, zd1), P(e - pr, yd1, zd1), P(e, yd1, zd1)], M_TAILLE, vers=-UP)
+    # bandeau en encorbellement sous les pans de bois : longues pierres de taille
+    def bandeau(q0, q1, lat):
+        q0, q1 = Vector(q0), Vector(q1); L = (q1 - q0).length; d = (q1 - q0) / L; u = 0.0
+        while u < L - .01:
+            w = min(random.uniform(.55, 1.10), L - u); j = random.uniform(0, .02)
+            a_, b_ = q0 + d * (u + .004), q0 + d * (u + w - .004)
+            bas = [a_, b_, b_ + lat * (p - e + .05 + j), a_ + lat * (p - e + .05 + j)]
+            G.prisme([x + UP * (ZW + et - .28) for x in bas], [x + UP * (ZW + et) for x in bas], M_TAILLE)
+            u += w
+    v0 = lambda X, Y: Vector((P2(X, Y)[0], P2(X, Y)[1], 0))
+    bandeau(v0(e, e), v0(Dn, e), S3); bandeau(v0(e, e), v0(e, Ls), O3)
+    # pans de bois
+    def piece(a_, b_, larg, ep, vers, mat=M_CHENE):              # pièce de a à b, large de larg, saillante de ep
+        a_, b_ = Vector(a_), Vector(b_); d = (b_ - a_).normalized(); lat = d.cross(vers).normalized() * larg / 2
+        B.prisme([a_ - lat, a_ + lat, b_ + lat, b_ - lat], [a_ - lat + vers * ep, a_ + lat + vers * ep, b_ + lat + vers * ep, b_ - lat + vers * ep], mat)
+    y1 = Ls - esd                                                 # panneau à jour, face à l'ouest
+    f([P(p, p, et), P(p, y1, et), P(p, y1, z0), P(p, p, z0)], M_HOURDIS, vers=O3, M=B)
+    for Y in (p + .06, p + .38, p + .68, y1 - .06): piece(P(p, Y, et), P(p, Y, z0), .11 if p + .1 < Y < y1 - .1 else .13, .045, O3, M_COLOMBE)
+    piece(P(p, p, et + .06), P(p, y1, et + .06), .13, .06, O3, M_COLOMBE); piece(P(p, p, z0 - .07), P(p, y1, z0 - .07), .14, .07, O3, M_COLOMBE)
+    for za in (et + .90, et + 1.36): piece(P(p, p + .38, za), P(p, p + .68, za), .08, .045, O3, M_COLOMBE)
+    piece(P(p, p + .53, et + .12), P(p, p + .53, et + .86), .07, .04, O3, M_COLOMBE)
+    B.face([P(p + .010, p + .435, et + .94), P(p + .010, p + .625, et + .94), P(p + .010, p + .625, et + 1.32), P(p + .010, p + .435, et + 1.32)], M_NOIR, vers=O3)
+    x1 = Dn - ew                                                  # porte à judas, face au sud
+    B.face([P(p, p, et), P(x1, p, et), P(x1, p, z0), P(p, p, z0)], M_NOIR, vers=S3)
+    xq = p + .02
+    while xq < x1 - .02:                                          # planches jointives de largeurs inégales
+        w = min(random.uniform(.13, .19), x1 - .02 - xq); pr_ = .018 + random.uniform(0, .012)
+        B.prisme([P(xq + .003, p, et + .02), P(xq + w - .003, p, et + .02), P(xq + w - .003, p + pr_, et + .02), P(xq + .003, p + pr_, et + .02)],
+                 [P(xq + .003, p, z0 - .02), P(xq + w - .003, p, z0 - .02), P(xq + w - .003, p + pr_, z0 - .02), P(xq + .003, p + pr_, z0 - .02)], M_CHENE)
+        xq += w
+    xa, xb_ = p + .20, p + .90                                    # huisserie du vantail
+    for X in (p + .07, xa - .05, xb_ + .05, x1 - .06): piece(P(X, p, et), P(X, p, z0), .10, .055, S3)
+    piece(P(p, p, et + .06), P(x1, p, et + .06), .13, .065, S3); piece(P(p, p, z0 - .07), P(x1, p, z0 - .07), .14, .07, S3, M_COLOMBE)
+    piece(P(xa - .05, p, et + 1.52), P(xb_ + .05, p, et + 1.52), .09, .06, S3)
+    for q in range(4):                                            # grille de fer du judas
+        piece(P(xa + .22 + q * .06, p + .034, et + 1.02), P(xa + .22 + q * .06, p + .034, et + 1.28), .015, .012, S3, M_FER)
+        piece(P(xa + .19, p + .034, et + 1.05 + q * .065), P(xa + .43, p + .034, et + 1.05 + q * .065), .015, .012, S3, M_FER)
+    piece(P(xb_ - .09, p + .034, et + .78), P(xb_ - .09, p + .034, et + .90), .03, .02, S3, M_FER)   # loquet
+    piece(P(p + .05, p + .05, et), P(p + .05, p + .05, z0), .12, .05, (O3 + S3).normalized(), M_COLOMBE)      # poteau cornier
+    # deux appentis de lauzes, noue de plomb, voliges sous le débord
+    nA, nB = (S3 * pt + UP).normalized(), (O3 * pt + UP).normalized()
+    ardoises(C, P(x1, p + ov, zA(p + ov)), P(p + ov, p + ov, zA(p + ov)), P(x1, eo_, zA(eo_)), P(eo_, eo_, zA(eo_)), nA, .22, .14)
+    ardoises(C, P(p + ov, p + ov, zB(p + ov)), P(p + ov, y1, zB(p + ov)), P(eo_, eo_, zB(eo_)), P(eo_, y1, zB(eo_)), nB, .22, .14)
+    h = Vector((0, 0, .045)); lat = (O3 - S3).normalized() * .11
+    q0, q1 = Vector(P(p + ov, p + ov, zA(p + ov))) + h, Vector(P(eo_, eo_, zA(eo_))) + h
+    C.face([q0 - lat, q0 + lat, q1 + lat, q1 - lat], M_PLOMB, vers=UP)
+    C.face([P(p, p, z0 - .03), P(x1, p, z0 - .03), P(x1, p + ov, zA(p + ov) - .03), P(p + ov, p + ov, zA(p + ov) - .03)], M_CHENE, vers=-UP)
+    C.face([P(p, p, z0 - .03), P(p, y1, z0 - .03), P(p + ov, y1, zB(p + ov) - .03), P(p + ov, p + ov, zB(p + ov) - .03)], M_CHENE, vers=-UP)
+    # chaînes d'angle en granit gris
+    T = Maille("V40 • Guérite • chaînes d’angle")
+    E2_, S2_ = (eo[0], eo[1]), (es[0], es[1]); mE, mS = (-eo[0], -eo[1]), (-es[0], -es[1])
+    chaine(T, P2(Dn, 0), S2_, mE, ZW + H_EXT + .25, ZW + zt - .12, (.46, .26), M_TAILLE)
+    chaine(T, P2(Dn, p), mE, mS, ZW + et + .02, ZW + zW(p) - .06, (.40, .24), M_TAILLE)
+    chaine(T, P2(p, Ls), mE, mS, ZW + et + .02, ZW + zW(p) - .06, (.34, .22), M_TAILLE)
+    chaine(T, P2(0, Ls), mS, E2_, ZW + H_EXT + .25, ZW + zt - .12, (.46, .26), M_TAILLE)
+    chaine(T, P2(0, 0), E2_, S2_, ZW - .40, ZW + zt - .12, (.50, .28), M_TAILLE)
+    return [G.objet(col), C.objet(col), B.objet(col), T.objet(col)]
 
 
 # ───────────────────────────── Ancien état ─────────────────────────────

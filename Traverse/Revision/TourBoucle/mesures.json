@@ -1,6 +1,6 @@
 {
  "version_de_depart": "Mont-V39.blend, sha256 8790991f39f391c8f132d29b0c880e7d8e1a3e20fc8444438c8b7f90b2507144",
- "resultat": "Mont-V40.blend, 317 690 259 octets, sha256 1cc4d224aabaac8d9622881321b5c7885bdf056af7aeea6a249e008a60d7d6dc (non versé, se reconstruit avec tour_boucle.py)",
+ "resultat": "Mont-V40.blend, 317 798 074 octets, sha256 57a2f237e8dae7b640d5dd6bc4949e3749cdf500ca9d288e9a9b6fb53976a80a (non versé, se reconstruit avec tour_boucle.py)",
  "repere": "Blender, 1 unité = 1 m, Z NGF-IGN69",
  "releve_V39": {
   "chemin_de_ronde_du_bastion_m": 18.0,
@@ -64,9 +64,15 @@
   "parapet": {
    "epaisseur_m": 1.84,
    "saillie_sur_corbeaux_m": 0.67,
-   "hauteur_cote_ronde_m": 1.2,
-   "hauteur_cote_greve_m": 1.85,
-   "source_epaisseur": "Gout 1910, t. 2, p. 571"
+   "crete_cote_ronde_m": 2.5,
+   "larmier_cote_greve_m": 1.2,
+   "parement_cote_greve_m": 1.62,
+   "pente_du_glacis_deg": 35,
+   "embrasure_plongeante_m": "0,84 de large, 1,05 de haut",
+   "jour_carre_m": "0,32 de large, 0,40 de haut",
+   "niche_cote_ronde_m": "0,92 de large, de 0,85 à 1,42 au-dessus de la ronde, 0,60 de profondeur",
+   "source_epaisseur": "Gout 1910, t. 2, p. 571",
+   "source_hauteurs": "photographies de l'état actuel, par proportion ; environ 2,1 m près du pignon et 2,9 m près de la guérite sur les vues, 2,50 m retenu sur un sol gardé plat"
   },
   "objets": [
    "V40 • Logis • murs de moellons",
@@ -76,11 +82,37 @@
    "V40 • Logis • souches",
    "V40 • Bastion • parapet à canonnières",
    "V40 • Bastion • couvertine en glacis",
-   "V40 • Bastion • encadrements des canonnières",
+   "V40 • Bastion • linteaux des niches",
    "V40 • Guérite de l’éperon",
-   "V40 • Guérite • couverture"
+   "V40 • Guérite • couverture",
+   "V40 • Guérite • pans de bois",
+   "V40 • Guérite • chaînes d’angle"
   ],
-  "faces": 11001
+  "faces": 13213,
+  "guerite": {
+   "plan": "équerre posée sur les deux parapets",
+   "aile_nord_m": [
+    3.36,
+    1.96
+   ],
+   "aile_est_m": [
+    3.46,
+    1.96
+   ],
+   "appui_des_pans_de_bois_m": 19.7,
+   "egout_m": 21.36,
+   "tete_des_murs_m": 22.79,
+   "pente_des_appentis_deg": 39,
+   "mur_cote_greve_m": 0.45,
+   "bout_ouest_m": 0.32,
+   "bout_sud_m": 0.44,
+   "porte_a_judas_m": "0,70 de large, face au sud",
+   "panneau_a_jour_m": "1,06 de large, face à l'ouest",
+   "passage_bas_m": "0,68 de large, 1,36 de haut, dans le parapet est",
+   "incertitude_m": 0.2,
+   "source": "photographies de l'état actuel confiées par l'auteur du dépôt, non versées ; noue : Gout 1910, t. 2, p. 571"
+  },
+  "souches": "une sur le faîtage, deux hautes aux naissances de la croupe (sommets N et E1 de l'emprise)"
  },
  "ancien_etat": {
   "097   Bastion de la Tour Boucle": "masqué",
@@ -99,5 +131,26 @@
   "V25 • Moellons • chemin de ronde": "10008 sommets retirés par le modificateur Masque",
   "V25 • Moellons • parement extérieur": "10232 sommets retirés par le modificateur Masque"
  },
- "rendus": "Cycles sur processeur, scène allégée autour du bastion, 1100 px, 14 échantillons, OIDN, plafond de texture 1024 px, image 398, exposition 0,1"
+ "rendus": {
+  "avant": [
+   "07-tour-boucle-greve",
+   "08-tour-boucle-haut",
+   "17-boucle-depuis-le-sud",
+   "18-boucle-depuis-la-ronde",
+   "19-guerite-depuis-la-ronde",
+   "20-guerite-depuis-le-parapet"
+  ],
+  "apres": [
+   "07-tour-boucle-greve",
+   "08-tour-boucle-haut",
+   "17-boucle-depuis-le-sud",
+   "18-boucle-depuis-la-ronde",
+   "19-guerite-depuis-la-ronde",
+   "20-guerite-depuis-le-parapet",
+   "21-guerite-contre-plongee",
+   "22-guerite-depuis-le-sud",
+   "23-croupe-depuis-l-eperon"
+  ],
+  "reglages": "Cycles sur processeur, 1 100 px, 14 à 16 échantillons, débruitage OIDN, scène allégée (voir outils/vues_legeres.py) ; le détail de chaque vue est dans le fichier .json voisin"
+ }
 }
