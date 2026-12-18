@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Les Fanils · Mont-Saint-Michel 3D</title>
+<style>
+:root{color-scheme:dark;--ink:#f4efe4;--bg:#142426;--line:#415353;--sand:#f4c087}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+header,main,footer{width:min(1220px,94vw);margin:auto}
+header,footer,nav,.foot,.trait{display:flex;align-items:center;justify-content:space-between;gap:.65rem;flex-wrap:wrap}
+header,footer{padding:20px 0;border-bottom:1px solid var(--line)}
+header,small,footer{font-size:.75rem;text-transform:uppercase;letter-spacing:.13em;color:var(--sand);font-weight:600}
+h1,h2{font:normal clamp(2.3rem,4.8vw,4.2rem)/1 Georgia,serif;letter-spacing:-.025em;margin:.45em 0}
+h2{font-size:2.2rem}
+a{color:var(--sand);text-underline-offset:.21em}
+button{background:none;border:1px solid var(--line);border-radius:3px;padding:.55rem .87rem;color:inherit;cursor:pointer;font:inherit}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+button:hover{border-color:var(--sand)}
+nav{justify-content:flex-start;margin-bottom:16px}
+#split{position:relative;aspect-ratio:3/2;--at:45%;touch-action:pan-y;cursor:ew-resize;isolation:isolate;background:#293934}
+img{display:block;width:100%;height:auto}
+#split img,#trait,#glisse{width:100%;height:100%;position:absolute;inset:0;user-select:none;pointer-events:none}
+#avant{clip-path:inset(0 calc(100% - var(--at)) 0 0)}
+#split b{position:absolute;top:13px;left:13px;background:#152628df;padding:.45rem .85rem;letter-spacing:.08em;font-size:.75rem}
+#split b:last-of-type{right:13px;left:auto}
+#trait{width:2px;left:var(--at);background:white;box-shadow:0 0 8px #0007}
+#trait:after{position:absolute;top:50%;transform:translate(-50%,-50%);content:'↔';background:var(--ink);color:var(--bg);width:2.4rem;line-height:2.4rem;border-radius:50%;text-align:center;font-size:1.45rem}
+#glisse{opacity:0;margin:0}
+#split:focus-within{outline:3px solid var(--sand)}
+.foot{padding-top:13px}
+p{color:#d2ddda;max-width:73ch}
+#commentaire{margin:.8rem 0 2.25rem}
+section{border-top:1px solid var(--line);padding-top:8px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.duo a{text-decoration:none}
+.duo img{margin-bottom:10px}
+footer{margin-top:32px;border-top:1px solid var(--line);border-bottom:none}
+@media(max-width:650px){.duo{grid-template-columns:1fr}nav{gap:.4rem}button{font-size:.9rem;padding:.48rem .63rem}.foot{font-size:.85rem}#split b{font-size:.65rem;padding:.3rem .5rem}}
+</style>
+</head>
+<body>
+<header><span>Mont-Saint-Michel 3D　 /　 Les Fanils</span><a href="Fanils-V38.pdf">Carnet de restitution ↗</a></header>
+<main>
+<h1>Le logis face à la grève</h1>
+<nav aria-label="Point de vue">
+<button aria-pressed="true" data-vue="Arrivee">Depuis la baie</button>
+<button aria-pressed="false" data-vue="Arc">L’arche murée</button>
+<button aria-pressed="false" data-vue="Aile">Les cinq travées</button>
+<button aria-pressed="false" data-vue="Retour">Côté entrée</button>
+</nav>
+<div id="split">
+<img id="apres" draggable="false" src="Images/Logis-Arrivee.jpg" alt="Logis après restitution">
+<img id="avant" draggable="false" src="Images/Avant37-Arrivee.jpg" alt="Modèle précédent">
+<b>V37　AVANT</b><b>V38　APRÈS</b>
+<div id="trait"></div><input id="glisse" type="range" aria-label="Part de l’ancienne façade visible" value="45" min="0" max="100">
+</div>
+<div class="foot"><span>Faire glisser le trait ou utiliser les flèches du clavier.</span><span><a id="g" href="Images/Avant37-Arrivee.jpg">Avant</a>　/　<a id="d" href="Images/Logis-Arrivee.jpg">Après en 4K</a></span></div>
+<p aria-live="polite" id="commentaire">L’aile basse rejoint le pavillon couvert en croupe. Au pied des fenêtres, le talus maçonné rattrape la pente de la grève.</p>
+<section><h2>La pierre au soleil bas</h2>
+<div class="duo"><a href="Images/Logis-Couchant.jpg"><img src="Images/Logis-Couchant.jpg" loading="lazy" alt="Les Fanils au couchant">Le logis et la tour Gabriel ↗</a><a href="Images/Logis-Ardoise.jpg"><img src="Images/Logis-Ardoise.jpg" loading="lazy" alt="Les petits carreaux et la couverture du pavillon">L’enduit, les baies et les ardoises ↗</a></div>
+<p>Les quatre comparaisons reprennent la même caméra et la même lumière dans les deux versions. Le soleil bas des deux dernières images est une mise en lumière de contrôle. Les couleurs du soir ne sont pas peintes dans les matériaux.</p></section>
+</main><footer><span>Restitution 3D · V38</span><a href="DROITS.md">Droits et crédits</a></footer>
+<script>
+const el=id=>document.getElementById(id),zone=el('split'),barre=el('glisse');
+const textes={Arrivee:el('commentaire').textContent,Arc:'La petite baie du pavillon et les trois fenêtres hautes dominent l’arc bouché. À droite, le contrefort rejoint le terre-plein arrondi.',Aile:'Cinq travées sur deux étages, entre la tour Gabriel et le pavillon. Le jour révèle la profondeur des tableaux de fenêtre.',Retour:'La façade tourne au-dessus des deux embrasures du corps de garde. Les bandeaux de pierre suivent les fenêtres jusqu’au fond du retour.'};
+function deplacer(){zone.style.setProperty('--at',barre.value+'%')}
+function lire(e){const r=zone.getBoundingClientRect();barre.value=(e.clientX-r.left)*100/r.width;deplacer()}
+zone.addEventListener('pointerdown',e=>{zone.setPointerCapture(e.pointerId);barre.focus({preventScroll:true});lire(e)});
+zone.addEventListener('pointermove',e=>{if(zone.hasPointerCapture(e.pointerId))lire(e)});
+barre.oninput=deplacer;
+for(const b of document.querySelectorAll('button'))b.onclick=()=>{
+ for(const n of document.querySelectorAll('button'))n.setAttribute('aria-pressed',String(b===n));
+ const v=b.dataset.vue;
+ el('d').href=el('apres').src='Images/Logis-'+v+'.jpg';
+ el('g').href=el('avant').src='Images/Avant37-'+v+'.jpg';
+ el('commentaire').textContent=textes[v]
+};
+</script>
+</body></html>

@@ -1,0 +1,43 @@
+{
+  "modele": "6a08f10d3be74573d12da5656bc8dbb7b02e40bc888f5bcec6eb4c9d446b29c9",
+  "gpu": [
+    "OPTIX",
+    "NVIDIA GeForce RTX 4090"
+  ],
+  "vue": "Retour",
+  "position": [
+    -70.00357055664062,
+    -133.6431884765625,
+    8.600000381469727
+  ],
+  "euler": [
+    1.7173972129821777,
+    -1.832238893939575e-08,
+    0.11415129899978638
+  ],
+  "focale": 28.0,
+  "taille": [
+    3000,
+    2000
+  ],
+  "profil": "AgX - Medium High Contrast",
+  "echantillons": 26,
+  "reglages": {
+    "ensoleillement": [
+      1.0,
+      0.9459999799728394,
+      0.8539999723434448
+    ],
+    "energie": 2.5,
+    "angle": 0.09599310904741287,
+    "rayon": [
+      0.7467470765113831,
+      0.32110124826431274,
+      -0.582462728023529
+    ],
+    "exposition": 0.23000000417232513
+  },
+  "mer_abaissee": 2.16,
+  "monde": "Éclaircie • 48° || ciel Poly Haven",
+  "temps": 143.36342930793762
+}
