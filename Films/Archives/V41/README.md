@@ -1,8 +1,8 @@
 # Mont-Saint-Michel · Recalage LiDAR V41
 
-[**Carnet de contrôle, 8 pages**](Mont-V41.pdf) · [**Atelier avec les 14 vues**](Mont-V41-Atelier.zip) · [**Restaurer le master**](telecharger.py) · [Mesures par point](Mesures/residus.csv)
+[**Tour Boucle, Claude et V41**](Boucle-PR40.pdf) · [**Carnet de contrôle, 8 pages**](Mont-V41.pdf) · [**Atelier avec les 16 vues**](Mont-V41-Atelier.zip) · [**Restaurer le master**](telecharger.py) · [Mesures par point](Mesures/residus.csv)
 
-Décompresser l’atelier et ouvrir `Comparer.html` dans un navigateur. Le curseur superpose les états V40 et V41 sur sept cadrages. Les vues Cycles utilisent les maillages relus, une lumière fixe et des matériaux de contrôle. Les limites des extraits coupent le décor alentour. Cette étude ne modifie aucun film.
+Décompresser l’atelier et ouvrir `Comparer.html` dans un navigateur. Les deux premières entrées superposent la tour de Claude et la V41. Les sept suivantes comparent la V40 des murets avec la V41. Les vues Cycles utilisent les maillages relus, une lumière fixe et des matériaux de contrôle. Les limites des extraits coupent le décor alentour. Cette étude ne modifie aucun film.
 
 ![Tour Boucle après recalage, vue de contrôle](Images/Boucle-apres.jpg)
 
@@ -64,3 +64,21 @@ python3 Atelier/carnet.py
 Pour reconstruire un nouveau master indépendant, dans une copie avec le dossier Calage/Scenes vide, lancer `python3 Atelier/integrer.py Murs/Scenes/Mont-V40.blend Calage/Scenes/Mont-V41.blend`. Le programme vérifie la V40 d’entrée et refuse d’écraser une scène existante. Il écrit un nouveau manifeste de construction. Le fichier Blender régénéré peut avoir une empreinte différente de celle de l’archive. `trajet_boucle.csv` est une étape intermédiaire. `trajet_V41.csv` contient aussi le contournement de la tour Basse.
 
 **© IGN, LiDAR HD 0367-6847, acquisition du 4 mars 2026, édition du 20 novembre 2026, Licence Ouverte 2.0.** [Crédits et dalle d’origine](Droits/IGN.md) · [Droits sur les autres apports](DROITS.md). Repère métrique local, Lambert-93 décalé de 367 760 m et 6 846 810 m, altitude IGN69. `lidar.npz` stocke les positions en centimètres, la classe, le numéro du retour et la bande. Pour le régénérer, lancer `python3 Atelier/nuage.py chemin/vers/la-dalle.copc.laz` avec laspy et lazrs. L’extrait `Mesures/boucle.npy` et son contrôle d’origine sont ceux de la PR 40.
+
+## Comparaison directe avec le modèle de Claude
+
+La [planche de deux pages](Boucle-PR40.pdf) et les deux premières positions du comparateur prennent pour point de départ la **PR 40**. Le quatrième commit ajoute les mesures du front de mer. La dernière modification du générateur de la tour est dans le troisième commit. Le code exact de la branche, rejoué sur le master V39 d’origine, produit les 15 objets et 19 280 faces annoncés. Les 14 ouvrages du bastion, du logis et de la guérite sont repris dans la V41. Le quinzième objet, un remplissage du sol, est remplacé par la recoupe du pavage détaillé du master des murets.
+
+Sur les 1 722 échos communs du parapet, la baisse de 7 cm corrige le biais vertical. La médiane de la distance à la surface 3D augmente légèrement de 3,15 à 3,34 cm. Pour la guérite, cette même médiane passe de 4,09 à 4,66 cm. Les deux versions gardent 267 points sur 270 à moins de 20 cm du maillage de la guérite. Sur 63 écarts verticaux de plus de 1 m dans la V41, 61 sont à moins de 20 cm de cette surface. Un écho situé sur une façade peut être bien placé en 3D et se trouver plusieurs mètres sous le bord du toit.
+
+Il n’y a donc pas de décalage d’ensemble démontré de la tour de Claude. Le choix de 17,93 m dans la V41 privilégie la hauteur médiane du parapet. Il ne minimise pas toutes les distances à la pierre. Le test de sensibilité de −12 à +6 cm, conservé dans `Mesures/niveaux-PR40.csv`, ne change aucune scène. Les 2 755 mesures du toit du logis restent identiques. Les deux courts retours vers les courtines sont des ouvrages de raccord de la maquette.
+
+Reproduction après l’extraction V41, avec [le générateur original, version 02c9718](https://github.com/bdubois-builds/mont-saint-michel-3d/blob/02c97185b3c3084170800ef0ae1a63acef591a88/Traverse/Construction/tour_boucle.py) et la V39. Le script contrôle leurs deux empreintes et travaille en mémoire.
+
+```sh
+python3 Atelier/relire_pr40.py Choeur/Scenes/Mont-V39.blend chemin/vers/Traverse/Construction/tour_boucle.py
+python3 Atelier/confronter.py
+python3 Atelier/niveaux.py
+python3 Atelier/relief.py 1100 6 Boucle Rive --pr40
+python3 Atelier/planche.py
+```

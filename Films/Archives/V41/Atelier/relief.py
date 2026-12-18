@@ -31,11 +31,11 @@ cam.type='ORTHO'
 vues={'Basse':((138,-34.2,12.6),(1,.19,.66),27.8),'Boucle':((135.6,37.4,16.75),(.8,.47,.37),52.0),'Rive':((136,38,19.5),(.27,.96,.8),38.),
       'Toits':((127.4,-20,18.65),(.46,.19,1.8),24.),'Liberte':((112.,-93.,14.),(.16,-.18,1.65),18.6),
       'Verger':((87,23,36.7),(1,.33,.62),25.),'Retour':((134.5,-34,15.2),(.07,-.18,1.5),28.)}
-for nom in sys.argv[3:] or vues:
+for nom in [n for n in sys.argv[3:] if n!='--pr40'] or vues:
     cible,vue,largeur=vues[nom];pos=Vector(cible);d=Vector(vue).normalized()
     sc.camera.location=pos+d*80;cam.ortho_scale=largeur;cam.clip_start=1;cam.clip_end=160
     sc.camera.rotation_euler=(-d).to_track_quat('-Z','Y').to_euler()
-    for phase in ['avant','apres']:
+    for phase in (['claude'] if '--pr40' in sys.argv else ['avant','apres']):
         objets=[]
         for i,n,V,F,p,m in geometrie(phase):
             X=V[F].mean(1)

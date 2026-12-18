@@ -16,10 +16,12 @@ b{position:absolute;top:.7rem;left:.7rem;padding:.3em .6em;background:#173631ed;
 <figure id="coupe"><img id="post" alt="Maquette recalée"><img id="pre" alt="État précédent"><i></i><b>V40</b><b>V41</b></figure>
 <div class="controle"><button id="g">Voir la V40</button><input id="regle" type="range" min="0" max="100" value="50" aria-label="Part de la V40 visible à gauche"><button id="d">Voir la V41</button></div>
 <p aria-live="polite"><strong id="mesure"></strong>　<span id="note"></span></p>
-<small>Faites glisser le trait pour comparer les reliefs. Les deux vues utilisent la même lumière et une palette de contrôle. Les objets en bordure sont isolés du reste du Mont.</small>
+<small><a href="Boucle-PR40.pdf">Planche de la PR 40</a> · Faites glisser le trait pour comparer les reliefs. Les deux vues utilisent la même lumière et une palette de contrôle. Les objets en bordure sont isolés du reste du Mont.</small>
 </main><footer><span>© IGN · LiDAR HD 0367-6847 · 4 mars 2026</span><a href="Mesures/residus.csv">Écarts par point (CSV)</a></footer>
 <script>
 const vues=[
+['Boucle','PR 40 · Claude / V41 · pied du bastion','Parapet · 10,77 cm → 8,69 cm','Les deux états utilisent la tour de Claude. Observez le second mur au pied de la tour, masqué dans la V41.'],
+['Rive','PR 40 · Claude / V41 · logis','Toit · 9,49 cm dans les deux états','Faîte à 28,30 m. Le parapet et la guérite ont été abaissés de 7 cm. Voir la planche pour la comparaison en 3D.'],
 ['Boucle','Tour Boucle · face à la baie','Parapet · 2,01 m → 8,7 cm','Le logis conserve son faîte à 28,30 m. Les corbeaux et le pied du talus restent visibles.'],
 ['Rive','Tour Boucle · logis et guérite','Toit · 17,3 cm → 9,5 cm','Les rives de la guérite restent à confirmer par une photo oblique.'],
 ['Basse','Tour Basse · plateforme','L01 · 4,18 m → 1,5 cm','La terrasse basse retrouve ses créneaux, la courtine reste en hauteur.'],
@@ -30,7 +32,7 @@ const vues=[
 const el=x=>document.getElementById(x), s=el('choix'), f=el('coupe'), r=el('regle');
 vues.forEach(([n,t],i)=>s.add(new Option(t,i)));
 function set(v){r.value=v;f.style.setProperty('--c',r.value+'%')}
-function choisir(){const [n,t,m,d]=vues[+s.value];el('pre').src='Images/'+n+'-avant.jpg';el('post').src='Images/'+n+'-apres.jpg';el('mesure').textContent=m;el('note').textContent=d;set(50)}
+function choisir(){const [n,t,m,d]=vues[+s.value];const original=+s.value<2;const label=original?'PR 40':'V40';f.querySelector('b').textContent=label;el('g').textContent='Voir '+label;r.setAttribute('aria-label','Part de '+label+' visible à gauche');el('pre').src='Images/'+n+(original?'-claude.jpg':'-avant.jpg');el('post').src='Images/'+n+'-apres.jpg';el('mesure').textContent=m;el('note').textContent=d;set(50)}
 function glisser(e){let rect=f.getBoundingClientRect();set((e.clientX-rect.left)*100/rect.width)}
 s.onchange=choisir;r.oninput=()=>set(r.value);el('g').onclick=()=>set(100);el('d').onclick=()=>set(0);
 f.onpointerdown=e=>{f.setPointerCapture(e.pointerId);glisser(e)};f.onpointermove=e=>{if(f.hasPointerCapture(e.pointerId))glisser(e)};choisir()
