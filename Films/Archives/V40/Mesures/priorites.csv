@@ -1,0 +1,183 @@
+priorite,id,point_x,point_y,face_A,face_B,recouvrements_3D,axes_XY_identiques,jeu_median_m,exposition
+01 • Rencontre en volume,M02,55.8139,-90.5043,M3449,M30737,6,0,-0.1148,0.9841
+01 • Rencontre en volume,M03,46.3633,68.4028,M2239,M38647,5,0,-0.148,0.881
+01 • Rencontre en volume,M09,69.1429,-94.5557,M30447,M30497,5,0,-0.0565,1.0
+01 • Rencontre en volume,M12,95.5427,-30.6157,M27547,M27907,5,0,-0.0426,1.0
+01 • Rencontre en volume,M18,84.3994,-27.4922,M27457,M27807,4,0,-0.0389,1.0
+01 • Rencontre en volume,M82,63.8271,-87.3803,M30987,M30997,4,0,-0.0043,0.9583
+01 • Rencontre en volume,M14,98.5589,-22.636,M28017,M28367,3,0,-0.0854,0.8222
+01 • Rencontre en volume,M23,94.7987,-42.1427,M30187,M30237,3,0,-0.193,0.8148
+01 • Rencontre en volume,M63,82.7113,-48.3263,M29447,M29817,3,0,0.0229,0.9786
+01 • Rencontre en volume,M87,82.4721,-66.6209,M3709,M29617,3,0,0.0125,0.9753
+01 • Rencontre en volume,M04,56.8086,39.6263,M38127,M40567,2,0,-0.0588,0.9815
+01 • Rencontre en volume,M07,42.8736,-93.3902,M3329,M30847,2,0,-0.0614,1.0
+01 • Rencontre en volume,M21,100.998,-18.4021,M27677,M28317,2,0,-0.0302,1.0
+01 • Rencontre en volume,M22,-33.04,30.3945,M42357,M42427,2,0,-0.046,1.0
+01 • Rencontre en volume,M24,66.3691,40.9644,M37097,M37157,2,0,-0.0343,1.0
+01 • Rencontre en volume,M25,55.9354,-20.0325,M2079,M26557,2,0,-0.238,1.0
+01 • Rencontre en volume,M37,4.2376,-50.935,M2729,M22157,2,0,-0.135,1.0
+01 • Rencontre en volume,M80,83.4527,-25.9496,M27027,M27437,2,0,-0.001,1.0
+01 • Rencontre en volume,M122,41.5923,-93.6004,M3319,M30857,2,0,-0.0056,0.963
+01 • Rencontre en volume,M05,87.0243,-7.1745,M28457,M28667,1,0,-0.0759,0.9596
+01 • Rencontre en volume,M10,67.4397,73.5229,M33707,M34507,1,0,-0.0456,1.0
+01 • Rencontre en volume,M20,102.5336,-95.1524,M2599,M31757,1,0,-0.055,1.0
+01 • Rencontre en volume,M28,109.9132,-1.903,M32647,M32677,1,0,-0.0469,1.0
+01 • Rencontre en volume,M32,51.4981,-114.485,M31277,M31297,1,0,-0.1151,0.9445
+01 • Rencontre en volume,M36,-36.5858,-42.6899,M10497,M16222,1,1,-0.37,0.8889
+01 • Rencontre en volume,M43,70.4198,20.0916,M37637,M39007,1,0,-0.0253,1.0
+01 • Rencontre en volume,M47,79.3621,-8.0779,M28787,M28937,1,0,-0.0275,1.0
+01 • Rencontre en volume,M51,101.0528,-5.3559,M27787,M28207,1,0,-0.067,1.0
+01 • Rencontre en volume,M57,-4.0823,-84.4394,M8019,M12952,1,0,0.0692,0.9938
+01 • Rencontre en volume,M85,101.0015,-15.9807,M27697,M28297,1,0,0.0081,1.0
+01 • Rencontre en volume,M101,58.6986,-55.1021,M6369,M20527,1,0,0.0166,1.0
+01 • Rencontre en volume,M111,57.1869,-71.7304,M19807,M19887,1,0,0.0089,0.9722
+01 • Rencontre en volume,M123,88.7065,-29.0299,M27497,M27847,1,0,-0.0105,1.0
+01 • Rencontre en volume,M125,55.0766,-22.431,M2059,M26537,1,0,0.239,1.0
+01 • Rencontre en volume,M132,79.1248,-7.4605,M28797,M28937,1,0,0.0046,1.0
+01 • Rencontre en volume,M153,-33.7945,-89.2039,M9,M13182,1,0,-0.0244,0.7778
+01 • Rencontre en volume,M176,97.3087,-30.2429,M27567,M27927,1,0,-0.0249,1.0
+02 • Vérifier le recouvrement partiellement masqué,M01,-48.4265,-48.9715,M3219,M10359,6,7,-0.3333,0.1146
+02 • Vérifier le recouvrement partiellement masqué,M27,1.2422,55.4334,M40087,M44047,2,2,-0.37,0.5556
+02 • Vérifier le recouvrement partiellement masqué,M29,65.1316,-13.2431,M24617,M24827,1,0,-0.0346,0.0
+02 • Vérifier le recouvrement partiellement masqué,M106,67.1075,-13.5515,M24627,M24757,1,0,0.0518,0.6
+03 • Examiner la double ligne depuis le chemin,M11,104.5753,49.3697,M2649,T61,0,0,-0.0893,1.0
+03 • Examiner la double ligne depuis le chemin,M13,74.3615,76.9447,M33767,M33827,0,0,-0.0284,1.0
+03 • Examiner la double ligne depuis le chemin,M59,-26.1276,-63.4594,M13722,M13912,0,0,0.1235,1.0
+03 • Examiner la double ligne depuis le chemin,M60,75.2523,-66.6743,M19107,M20287,0,0,0.1448,0.9259
+03 • Examiner la double ligne depuis le chemin,M61,-44.2365,-78.944,M4359,M14482,0,0,0.1137,1.0
+03 • Examiner la double ligne depuis le chemin,M66,37.1219,-37.4212,M1849,M23047,0,0,0.1443,0.9942
+03 • Examiner la double ligne depuis le chemin,M67,41.4791,-60.5459,M7049,M7319,0,0,0.042,1.0
+03 • Examiner la double ligne depuis le chemin,M69,-95.9511,8.6128,M7479,M43997,0,0,0.1553,0.9944
+03 • Examiner la double ligne depuis le chemin,M70,48.2941,61.9854,M11912,M38487,0,0,0.0873,1.0
+03 • Examiner la double ligne depuis le chemin,M76,39.7064,-62.0205,M6139,M20307,0,0,0.0796,1.0
+03 • Examiner la double ligne depuis le chemin,M77,45.655,-54.7172,M21227,M21287,0,0,0.0264,0.9841
+03 • Examiner la double ligne depuis le chemin,M78,31.0276,-49.2946,M21297,M21357,0,0,0.0065,0.9829
+03 • Examiner la double ligne depuis le chemin,M84,27.3344,-80.1773,M18507,M18557,0,0,0.0774,0.9778
+03 • Examiner la double ligne depuis le chemin,M86,70.8222,18.8394,M37627,M38997,0,0,0.009,0.9798
+03 • Examiner la double ligne depuis le chemin,M88,55.3259,49.1556,M11612,M34267,0,0,0.0111,1.0
+03 • Examiner la double ligne depuis le chemin,M89,-69.0325,-46.8675,M4039,M14802,0,0,0.1486,1.0
+03 • Examiner la double ligne depuis le chemin,M90,-72.0667,13.4613,M42457,M42597,0,0,0.1591,1.0
+03 • Examiner la double ligne depuis le chemin,M95,-100.3851,-54.8217,M17227,M17277,0,0,0.0068,1.0
+03 • Examiner la double ligne depuis le chemin,M97,70.3427,39.5738,M37307,M38087,0,0,0.0277,0.9683
+03 • Examiner la double ligne depuis le chemin,M98,-11.4364,-81.6333,M1009,M16697,0,0,0.1578,0.9753
+03 • Examiner la double ligne depuis le chemin,M99,80.1595,8.2967,M29317,M45527,0,0,0.128,0.9722
+03 • Examiner la double ligne depuis le chemin,M100,70.2778,-22.0535,M6089,M26657,0,0,0.0714,0.9365
+03 • Examiner la double ligne depuis le chemin,M102,37.5766,-59.361,M21087,M21147,0,0,0.1591,0.963
+03 • Examiner la double ligne depuis le chemin,M103,64.6102,-47.8743,M23817,M23957,0,0,0.0125,1.0
+03 • Examiner la double ligne depuis le chemin,M104,44.3308,-29.8852,M25817,M26327,0,0,0.0784,1.0
+03 • Examiner la double ligne depuis le chemin,M107,38.8915,-73.3463,M19337,M19357,0,0,0.0491,0.9815
+03 • Examiner la double ligne depuis le chemin,M108,65.8672,-78.7043,M12262,M30647,0,0,0.0173,0.9333
+04 • Examiner le raccord de générations différentes,M06,-37.6256,33.2508,M42287,F3875-2123,0,0,-0.5621,0.0
+04 • Examiner le raccord de générations différentes,M15,97.3189,-7.6906,M28187,F3808-1109,0,0,-0.1937,0.5278
+04 • Examiner le raccord de générations différentes,M26,52.4228,60.6621,M10952,P10-0,0,0,-0.1072,1.0
+04 • Examiner le raccord de générations différentes,M33,117.5567,39.7717,M33267,T81,0,0,-0.2122,0.2222
+04 • Examiner le raccord de générations différentes,M48,71.4774,69.3983,M34777,T9,0,0,-0.4037,0.5556
+04 • Examiner le raccord de générations différentes,M50,70.1663,71.7014,M38677,T11,0,0,-0.0809,1.0
+04 • Examiner le raccord de générations différentes,M53,-58.2432,24.6317,M42127,F3875-1925,0,0,-0.3955,0.5556
+04 • Examiner le raccord de générations différentes,M54,66.8002,63.285,M33997,P4-4,0,0,-0.362,0.2222
+04 • Examiner le raccord de générations différentes,M55,55.6932,58.5108,M34197,T111,0,0,-0.2661,1.0
+04 • Examiner le raccord de générations différentes,M56,-36.449,34.0795,M5089,M42297,0,0,0.2039,0.6895
+04 • Examiner le raccord de générations différentes,M113,92.6088,41.4166,M36767,P2-7,0,0,0.0596,0.0
+04 • Examiner le raccord de générations différentes,M124,97.727,-14.803,M28127,F3808-1163,0,0,0.2599,0.5555
+04 • Examiner le raccord de générations différentes,M135,71.6574,69.2488,M32717,M34777,0,0,0.0206,0.8519
+04 • Examiner le raccord de générations différentes,M147,74.2006,49.7214,M35977,M35997,0,0,0.2397,0.7222
+04 • Examiner le raccord de générations différentes,M150,67.5728,62.6243,P5-0,T16,0,0,0.0089,1.0
+05 • Relire les niveaux au changement de pente,M08,69.2234,27.335,M37697,M39067,0,0,-0.0291,1.0
+05 • Relire les niveaux au changement de pente,M16,-37.8678,-48.0345,M10459,M16182,0,3,-0.37,0.2593
+05 • Relire les niveaux au changement de pente,M17,43.8976,51.7454,M39127,M39237,0,0,-0.067,1.0
+05 • Relire les niveaux au changement de pente,M19,-99.3035,-60.498,M9459,M17357,0,0,-0.0517,1.0
+05 • Relire les niveaux au changement de pente,M30,64.3045,-82.2239,M12222,M30607,0,0,-0.0391,1.0
+05 • Relire les niveaux au changement de pente,M31,33.936,-56.3725,M21037,M21097,0,0,-0.1278,0.2222
+05 • Relire les niveaux au changement de pente,M34,-36.9063,-44.0261,M10489,M16212,0,1,-0.37,0.6667
+05 • Relire les niveaux au changement de pente,M35,-38.1883,-49.3706,M10449,M16172,0,1,-0.37,0.0
+05 • Relire les niveaux au changement de pente,M38,-59.2943,-35.9767,M10179,M16277,0,1,-0.37,0.0
+05 • Relire les niveaux au changement de pente,M39,-59.6148,-37.2685,M10189,M16287,0,1,-0.37,0.0
+05 • Relire les niveaux au changement de pente,M40,-58.9737,-34.6848,M10169,M16267,0,1,-0.37,0.0
+05 • Relire les niveaux au changement de pente,M41,-58.3328,-32.1011,M10149,M16247,0,1,-0.37,0.0
+05 • Relire les niveaux au changement de pente,M42,-58.6532,-33.393,M10159,M16257,0,1,-0.37,0.0
+05 • Relire les niveaux au changement de pente,M44,39.3371,-93.1431,M30877,M30897,0,0,-0.0465,1.0
+05 • Relire les niveaux au changement de pente,M45,86.7642,-2.9848,M28717,M28737,0,0,-0.1624,0.7778
+05 • Relire les niveaux au changement de pente,M46,39.8801,46.8797,M39167,M39307,0,0,-0.0516,1.0
+05 • Relire les niveaux au changement de pente,M49,57.5577,-55.7513,M6359,M20517,0,0,-0.0321,1.0
+05 • Relire les niveaux au changement de pente,M52,-27.5872,-82.4986,M12402,M13312,0,0,-0.0358,0.8889
+05 • Relire les niveaux au changement de pente,M112,51.2934,69.5568,M11982,M38437,0,0,-0.0038,0.9683
+05 • Relire les niveaux au changement de pente,M137,69.7462,74.6651,M33727,M33867,0,0,-0.0227,1.0
+05 • Relire les niveaux au changement de pente,M154,66.6548,39.7274,M37087,M37167,0,0,-0.0249,1.0
+05 • Relire les niveaux au changement de pente,M158,-57.5243,-84.426,M3959,M14812,0,0,-0.0101,0.8334
+05 • Relire les niveaux au changement de pente,M166,53.5381,13.3844,M41007,M41197,0,0,-0.0136,0.0
+05 • Relire les niveaux au changement de pente,M173,92.4854,-30.2046,M27517,M27877,0,0,-0.0004,1.0
+05 • Relire les niveaux au changement de pente,M179,113.4845,-81.4059,M2569,M31797,0,0,-0.0059,0.8889
+06 • Conserver en observation,M58,-28.0083,47.5683,M8619,M44287,0,0,0.2399,0.9728
+06 • Conserver en observation,M62,-60.602,2.1987,M7729,M43387,0,0,0.1713,1.0
+06 • Conserver en observation,M64,35.6151,52.7208,M8049,M39747,0,0,0.1998,1.0
+06 • Conserver en observation,M65,-64.3574,29.0619,M42957,M43177,0,0,0.2531,1.0
+06 • Conserver en observation,M68,-48.2374,-86.8029,M6029,M15462,0,0,0.2223,0.9766
+06 • Conserver en observation,M71,-64.8322,-70.6235,M5839,M15272,0,0,0.2582,1.0
+06 • Conserver en observation,M72,49.7861,-36.2894,M24317,M25107,0,0,0.3051,1.0
+06 • Conserver en observation,M73,-43.4133,43.1785,M8739,M44407,0,0,0.2743,1.0
+06 • Conserver en observation,M74,-87.8511,-54.4774,M5619,M15062,0,0,0.1762,1.0
+06 • Conserver en observation,M75,68.1767,-29.6654,M25457,M25627,0,0,0.0704,0.9815
+06 • Conserver en observation,M79,13.2382,-88.7592,M369,M17977,0,0,0.0466,0.2525
+06 • Conserver en observation,M81,-64.1786,8.5855,M10099,M41747,0,0,0.2057,1.0
+06 • Conserver en observation,M83,-79.3354,-79.3521,M17677,M17777,0,0,0.197,0.9877
+06 • Conserver en observation,M91,8.0002,-38.868,M46677,M46837,0,0,0.2852,1.0
+06 • Conserver en observation,M92,-90.7446,-38.5182,M4429,M17117,0,0,0.2133,0.9506
+06 • Conserver en observation,M93,62.3703,-9.7031,M24577,M24847,0,0,0.2559,1.0
+06 • Conserver en observation,M94,41.9964,-80.1189,M589,M18707,0,0,0.2901,0.9877
+06 • Conserver en observation,M96,48.6038,-77.9674,M639,M18867,0,0,0.2466,1.0
+06 • Conserver en observation,M105,-27.0134,-82.5476,M12412,M13312,0,0,0.0131,0.9841
+06 • Conserver en observation,M109,68.3691,32.305,M37027,M37227,0,0,0.0653,0.9445
+06 • Conserver en observation,M110,47.9291,40.6866,M11742,M39517,0,0,0.1402,0.7778
+06 • Conserver en observation,M114,66.7024,49.0712,M35747,M35767,0,0,0.1749,1.0
+06 • Conserver en observation,M115,-85.596,12.632,M42577,M42717,0,0,0.226,0.963
+06 • Conserver en observation,M116,50.4606,-91.8717,M3389,M30787,0,0,0.0136,1.0
+06 • Conserver en observation,M117,57.416,40.5499,M11542,M38137,0,0,0.0378,1.0
+06 • Conserver en observation,M118,8.0906,57.9441,M8279,M39977,0,0,0.2356,1.0
+06 • Conserver en observation,M119,92.7123,-40.9882,M29927,M30017,0,0,0.1958,0.8222
+06 • Conserver en observation,M120,-66.4411,33.2578,M8929,M44597,0,0,0.2198,1.0
+06 • Conserver en observation,M121,73.6658,-19.496,M26777,M26887,0,0,0.0359,1.0
+06 • Conserver en observation,M126,-71.6276,32.6043,M8969,M44637,0,0,0.2151,1.0
+06 • Conserver en observation,M127,-82.1927,-42.4557,M48667,M48687,0,0,0.0155,1.0
+06 • Conserver en observation,M128,-79.8372,-44.0944,M48737,M48797,0,0,0.0772,1.0
+06 • Conserver en observation,M129,49.8716,-29.9193,M1989,M23187,0,0,0.2225,1.0
+06 • Conserver en observation,M130,97.3876,54.3994,M33627,M33637,0,0,0.0437,0.9167
+06 • Conserver en observation,M131,-20.5883,-81.3202,M12482,M13232,0,0,0.0901,1.0
+06 • Conserver en observation,M133,21.7082,-48.3588,M1729,M22907,0,0,0.1939,1.0
+06 • Conserver en observation,M134,-35.3366,-86.6792,M5019,M13412,0,0,0.0495,0.8889
+06 • Conserver en observation,M136,45.1364,52.1193,M39117,M39227,0,0,0.1521,0.8889
+06 • Conserver en observation,M138,114.8373,-39.0625,M31107,M31157,0,0,0.1047,1.0
+06 • Conserver en observation,M139,98.7779,-95.8885,M2639,M31707,0,0,0.0526,0.963
+06 • Conserver en observation,M140,75.1523,-72.9289,M30407,M30437,0,0,0.0307,0.9445
+06 • Conserver en observation,M141,55.2334,6.3186,M40947,M41257,0,0,0.0176,1.0
+06 • Conserver en observation,M142,34.5343,-75.585,M6769,M19257,0,0,0.0244,1.0
+06 • Conserver en observation,M143,50.6332,-62.6461,M6269,M20427,0,0,0.217,1.0
+06 • Conserver en observation,M144,-97.8651,-62.5792,M9479,M17377,0,0,0.0043,1.0
+06 • Conserver en observation,M145,-100.1736,-48.9369,M9289,M16977,0,0,0.277,1.0
+06 • Conserver en observation,M146,-31.8338,28.9651,M42377,M42447,0,0,0.0149,1.0
+06 • Conserver en observation,M148,119.0629,38.8005,M33187,M33377,0,0,0.0559,1.0
+06 • Conserver en observation,M149,133.8056,-16.3478,M32907,M33087,0,0,0.0601,1.0
+06 • Conserver en observation,M151,-84.4538,-33.4098,M4369,M17177,0,0,0.21,0.7778
+06 • Conserver en observation,M152,-93.5791,18.7019,M43647,M43797,0,0,0.2881,1.0
+06 • Conserver en observation,M155,48.011,44.3171,M11762,M39537,0,0,0.1522,0.0
+06 • Conserver en observation,M156,71.8291,31.2368,M37347,M37747,0,0,0.191,1.0
+06 • Conserver en observation,M157,55.7727,-43.5284,M24247,M25187,0,0,0.1005,1.0
+06 • Conserver en observation,M159,105.285,14.115,M31847,M31887,0,0,0.0667,0.3333
+06 • Conserver en observation,M160,59.155,0.0094,M11312,M41057,0,0,0.1528,1.0
+06 • Conserver en observation,M161,55.1217,-14.1186,M25977,M47007,0,0,0.0962,1.0
+06 • Conserver en observation,M162,-93.6195,8.9341,M7499,M44017,0,0,0.0856,0.2222
+06 • Conserver en observation,M163,85.0262,28.8499,M36177,M37877,0,0,0.0302,1.0
+06 • Conserver en observation,M164,-87.7152,15.1725,M43157,M43377,0,0,0.2999,0.8889
+06 • Conserver en observation,M165,-90.4467,16.1681,M43677,M43767,0,0,0.2815,1.0
+06 • Conserver en observation,M167,-92.6467,9.7984,M7509,M44027,0,0,0.095,0.1111
+06 • Conserver en observation,M168,49.4661,-25.662,M25877,M46907,0,0,0.1289,1.0
+06 • Conserver en observation,M169,43.6933,52.2492,M2379,M39127,0,0,0.2551,1.0
+06 • Conserver en observation,M170,56.7211,-48.4836,M6549,M21997,0,0,0.2122,1.0
+06 • Conserver en observation,M171,113.4771,39.7155,M11142,M33227,0,0,0.323,0.8889
+06 • Conserver en observation,M172,100.8408,14.5878,M31927,M32407,0,0,0.0828,0.6111
+06 • Conserver en observation,M174,-4.0535,-92.1734,M189,M17797,0,0,0.1092,0.8889
+06 • Conserver en observation,M175,60.754,-7.8813,M2179,M23377,0,0,0.2759,1.0
+06 • Conserver en observation,M177,-25.7946,-85.3031,M59,M12512,0,0,0.0637,0.7778
+06 • Conserver en observation,M178,76.963,-63.0622,M949,M19147,0,0,0.0272,1.0
+06 • Conserver en observation,M180,61.8308,-50.0075,M23787,M23867,0,0,0.1817,1.0
+06 • Conserver en observation,M181,82.4866,-10.0017,M27147,M27317,0,0,0.1286,1.0
+06 • Conserver en observation,M182,58.4596,-49.9,M20587,M23757,0,0,0.358,1.0
