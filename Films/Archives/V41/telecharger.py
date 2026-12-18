@@ -1,0 +1,99 @@
+"""Reconstituer Mont-V41 et sa bibliothèque V19 dans le dossier courant avec Python 3.9+."""
+import argparse
+import hashlib
+import json
+import os
+from pathlib import Path
+import tempfile
+import time
+import urllib.request
+import urllib.error
+
+BASE = "https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/"
+BRANCHE = "etude/recalage-lidar-v41"
+INDEX = "b809fdc70399c295003c5a06f2c9cf13464bfe7fdf01cecd20e1bafc7f11a638"
+ARCHIVE = Path(__file__).resolve().parent
+BIB = "Traverse-Tournage.blend"
+MONT = "Mont-V41.blend"
+
+
+def contenu(f, nom, sha, limite):
+    b = f.read(limite + 1)
+    if len(b) > limite or hashlib.sha256(b).hexdigest() != sha:
+        raise ValueError(f'Empreinte incorrecte pour {nom}')
+    return b
+
+
+def lire(v, nom, sha, limite):
+    archive = ARCHIVE.parent if ARCHIVE.name == 'Calage' else ARCHIVE
+    dossier = archive if v == 'V41' else archive.parent / v
+    for p in [ARCHIVE / nom, dossier / nom] if v == 'V41' else [dossier / nom]:
+        if p.is_file():
+            with p.open('rb') as f:
+                return contenu(f, nom, sha, limite)
+    branches = [BRANCHE, 'main'] if v == 'V41' else ['main', BRANCHE]
+    for i in range(3):
+        for branche in branches:
+            url = f'{BASE}{branche}/Films/Archives/{v}/{nom}'
+            try:
+                with urllib.request.urlopen(url, timeout=100) as f:
+                    return contenu(f, nom, sha, limite)
+            except (ValueError, OSError) as erreur:
+                derniere = erreur
+        if i < 2:
+            time.sleep(2 ** i)
+    raise OSError(f'Lecture impossible de {v}/{nom} sur les deux branches') from derniere
+
+
+def scene(nom, fiche, controle):
+    empreinte, blocs = fiche
+    cible = Path('Tournage' if nom == BIB else 'Calage/Scenes') / nom
+    somme = hashlib.sha256()
+    if cible.is_symlink():
+        raise ValueError(f'Lien symbolique ignoré pour {cible}')
+    if cible.exists():
+        with cible.open('rb') as f:
+            for data in iter(lambda: f.read(1048576), b''):
+                somme.update(data)
+        if somme.hexdigest() != empreinte:
+            raise FileExistsError(f'{cible} existe et diffère. Fichier préservé.')
+        print(f'{cible} déjà présent et vérifié.')
+        return
+
+    def assembler(sortie=None):
+        for i, (h, n) in enumerate(blocs, 1):
+            data = lire('V19' if nom == BIB else 'V41', 'Blocs/' + h + '.bin', h, n)
+            if len(data) != n:
+                raise ValueError(f'Taille incorrecte du bloc {i} de {nom}')
+            somme.update(data)
+            if sortie is not None:
+                sortie.write(data)
+            print(f'{nom} · {i}/{len(blocs)}', flush=True)
+        if somme.hexdigest() != empreinte:
+            raise ValueError(f'Scène incomplète pour {nom}')
+
+    if controle:
+        assembler()
+    else:
+        cible.parent.mkdir(parents=True, exist_ok=True)
+        with tempfile.TemporaryDirectory(dir=cible.parent) as tmp:
+            copie = Path(tmp) / 'copie.part'
+            with copie.open('wb') as sortie:
+                assembler(sortie)
+            os.link(copie, cible)
+    print(f'{cible} vérifié · {empreinte}')
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument('--verifier', action='store_true', help='Vérifier sans créer les scènes')
+    args = p.parse_args()
+    if len(INDEX) != 64:
+        p.error('Utiliser le script préparé dans le dossier V41.')
+    table = json.loads(lire('V41', 'index.json', INDEX, 1048576))
+    for nom in [BIB, MONT]:
+        scene(nom, table[nom], args.verifier)
+
+
+if __name__ == '__main__':
+    main()
