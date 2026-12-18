@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trois toitures du Mont · Mont-Saint-Michel</title>
+<style>
+:root {color-scheme:light;--ink:#173a35;--leaf:#235b4f;--pale:#f7f5ed;--rule:#caccbf}
+*{box-sizing:border-box}
+body{background:var(--pale);color:var(--ink);font:16px/1.5 system-ui;margin:0 auto;max-width:1080px;padding:2vh 4vw 5vh}
+h1{font:normal clamp(31px,5.1vw,62px)/1.04 Georgia,serif;letter-spacing:-.03em;margin:15px 0}
+header,nav,.control,footer,.legend{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+header,footer {justify-content:space-between;border-bottom:1px solid var(--rule);font-size:13px;padding:12px 0}
+footer{border-top:1px solid var(--rule);border-bottom:0;margin-top:25px}
+header b {letter-spacing:.12em;font-size:11px}
+a{color:inherit;text-underline-offset:4px}
+nav{padding:4px 0 14px}
+button,select{appearance:auto;background:transparent;font:inherit;font-size:14px;cursor:pointer;border:1px solid var(--rule);border-radius:6px;color:var(--ink);padding:7px 12px}
+button[aria-pressed=true]{background:var(--leaf);color:#fff;border-color:var(--leaf)}
+button:hover{border-color:var(--leaf)}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #a13c13;outline-offset:2px}
+figure{margin:0}
+#view{position:relative;aspect-ratio:5/3;overflow:hidden;background:#143531;isolation:isolate}
+#view img{position:absolute;width:100%;height:100%;display:block;object-fit:contain}
+#split{position:absolute;left:50%;inset-block:0;border-left:2px solid #fff;box-shadow:0 0 4px #0008;pointer-events:none}
+#split:after{content:"◀  ▶";position:absolute;top:50%;transform:translate(-50%,-50%);font:14px/32px system-ui;border-radius:22px;width:50px;text-align:center;color:var(--ink);background:white;box-shadow:0 2px 8px #0004}
+#slider{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;cursor:ew-resize}
+#view:focus-within{outline:3px solid #a13c13;outline-offset:3px}
+.control{justify-content:space-between;font-size:13px;margin-top:9px}
+figcaption{font:normal 20px/1.45 Georgia,serif;margin:15px 0}
+#atlas{max-width:660px;margin:auto}
+#atlas figure{max-width:min(100%,66vh);margin:auto}
+#atlas #view{aspect-ratio:610/554}
+.legend span{display:flex;align-items:center;gap:6px;font-size:13px}
+.legend span:before{content:"";width:11px;height:11px;background:var(--c)}
+p{margin:.7em 0}
+[hidden]{display:none!important}
+@media(max-width:550px){button{font-size:13px;padding:6px 9px}nav{gap:6px}figcaption{font-size:17px}.control a{font-size:12px}.control #hint{order:3;width:100%;text-align:center}header b{font-size:10px}}
+#cible{position:absolute;width:23px;height:23px;border:2px solid white;outline:2px solid #a04724;background:#ba562333;border-radius:50%;pointer-events:none;transform:translate(-50%,-50%);box-shadow:0 2px 4px #0005}
+#reperage{border-top:1px solid var(--rule);margin:1.2em 0 .5em;padding:.8em 0 0}
+#reperage label{font-size:14px;font-weight:600;display:flex;align-items:center;gap:.8em;flex-wrap:wrap}
+#choix{max-width:100%;font-weight:400}
+#donnees{display:grid;grid-template-columns:1fr 1fr;gap:.6em 1.8em;margin-top:.75em}
+#donnees p{margin:0;font-size:14px;white-space:pre-line;overflow-wrap:anywhere}
+#donnees span{font-size:12px;color:#515e57;grid-column:1/-1}
+@media(max-width:600px){#donnees{grid-template-columns:1fr}#cible{width:16px;height:16px}}
+</style>
+<header><b>MONT-SAINT-MICHEL &nbsp; / &nbsp; V49</b><a href="Mont-V49.pdf">Carnet PDF</a></header>
+<h1>Trois toitures du Mont</h1>
+<nav aria-label="Cadrages">
+<button data-shot="Saint-Pierre">Saint-Pierre</button>
+<button data-shot="Croupe">Croupe</button>
+<button data-shot="Cloitre">Petit pignon</button>
+<button data-shot="Chatiere">Chatière</button>
+<button data-shot="Refectoire">Réfectoire</button>
+<button data-shot="Faitiere">Faîtage</button>
+<button data-shot="Egout">Chéneau sud</button>
+<button data-shot="Atlas">Atlas du Mont</button>
+</nav>
+<section id="body">
+<div id="options" hidden>
+<label>Orientation <select id="direction">
+<option>Vue de dessus</option><option>Nord</option><option>Nord-est</option><option>Est</option>
+<option>Sud-est</option><option>Sud</option><option>Sud-ouest</option><option>Ouest</option><option>Nord-ouest</option>
+</select></label>
+<p class="legend"><span style="--c:#375ac4">Tribunes</span><span style="--c:#c13886">Logis</span><span style="--c:#2b8e7e">Abbatiale</span><span style="--c:#fd792c">Merveille</span><span style="--c:#c43e26">Flèche</span></p>
+</div>
+<figure>
+<div id="view">
+<img id="new" alt="Version 49">
+<img id="old" alt="Version 48">
+<div id="split"></div>
+<div id="cible" hidden></div>
+<input type="range" min="0" max="100" value="50" id="slider" aria-label="Part visible de la V48, en pourcentage">
+</div>
+<div class="control"><a href="#" id="left">V48 · avant</a><span id="hint">Glisser sur la vue ou utiliser les flèches</span><a href="#" id="right">V49 · après</a></div>
+<figcaption id="description" aria-live="polite"></figcaption>
+</figure>
+<div id="reperage" hidden>
+<label>Repères dans Blender <select id="choix"></select></label>
+<div id="donnees" aria-live="polite" hidden>
+<p id="pointA"></p><p id="pointB"></p>
+<span>Premier objet rencontré dans le cadrage, en mètres dans le repère du Mont. Le cercle indique le pixel testé dans les deux images.</span>
+</div></div>
+</section>
+<footer><span id="method"></span><a href="Mesures/bilan.json">Mesures</a></footer>
+<script>
+const get=id=>document.getElementById(id);
+const buttons=[...document.querySelectorAll('button[data-shot]')];
+const description={
+ 'Saint-Pierre':"L’ancien relief verdâtre traversait la couverture. Le grand pan incliné rejoint désormais les annexes sous le mur de la sente. La végétation retombe devant le mur.",
+ Croupe:"Les trois plans de Saint-Pierre se rejoignent au-dessus du porche. La croix, les marches et les ouvertures restent en place.",
+ Cloitre:"La petite couverture s’encastre derrière la pointe en pierre et les arcades du retour. Les assises au fond assurent le raccord sous le chaperon.",
+ Chatiere:"La vue depuis le nord montre la chatière et la crête découpée. Leur dessin est interprété à partir des photographies. Chaque ardoise a une épaisseur et un chant.",
+ Refectoire:"Le grand comble est abaissé entre ses pignons. Les cheminées du pignon et le couronnement des lancettes conservent leurs cotes.",
+ Faitiere:"Les rangs successifs ont une demi-ardoise de décalage. Le plomb est plié sur la ligne de rencontre des pans. Les parties éloignées apparaissent ici en sélection partielle.",
+ Egout:"Le plomb du chéneau suit la rupture de pente derrière le parapet. Les assises du revers et le chaperon du mur sont des restitutions.",
+ Atlas:"Chaque couleur repère une ancienne matière photographique encore visible. La comparaison aide à choisir les prochains secteurs. La présence d’une couleur ne suffit pas à conclure que la géométrie est incomplète."
+};
+const slider=get('slider'),orient=get('direction');
+slider.oninput=()=>{get('split').style.left=slider.value+'%';get('old').style.clipPath='inset(0 '+(100-slider.value)+'% 0 0)'};
+const points={"Saint-Pierre": [{"titre": "Emprise du terrain", "x": 672, "y": 339, "avant": ["Versants et grève du Mont", [92.492, 13.725, 27.862]], "apres": ["V49 • 10 · Saint-Pierre • côté sente", [92.502, 13.738, 27.889]]}, {"titre": "Sous l’arêtier", "x": 475, "y": 312, "avant": ["Versants et grève du Mont", [96.135, 12.032, 28.502]], "apres": ["V49 • 10 · Saint-Pierre • côté sente", [96.163, 12.121, 28.65]]}, {"titre": "Au voisinage de la nef", "x": 349, "y": 185, "avant": ["Saint-Pierre • Nef, bas-côtés et portail", [97.595, 8.298, 28.889]], "apres": ["Saint-Pierre • Nef, bas-côtés et portail", [97.595, 8.298, 28.889]]}, {"titre": "Lierre de la sente", "x": 693, "y": 407, "avant": ["V33 • 26 • Retours de la sente", [92.989, 15.476, 28.384]], "apres": ["V33 • 26 • Retours de la sente", [92.989, 15.476, 28.384]]}], "Croupe": [{"titre": "Pan sur la sente", "x": 512, "y": 353, "avant": ["Saint-Pierre • Parvis et fenêtres jumelles", [97.442, 11.964, 28.202]], "apres": ["V49 • 10 · Saint-Pierre • côté sente", [97.669, 12.133, 28.423]]}, {"titre": "Croupe à côté du porche", "x": 320, "y": 301, "avant": ["Saint-Pierre • Parvis et fenêtres jumelles", [97.601, 9.655, 27.893]], "apres": ["V49 • 11 · Saint-Pierre • croupe", [98.269, 10.379, 28.585]]}, {"titre": "Extrémité de la croupe", "x": 195, "y": 352, "avant": ["Saint-Pierre • Nef, bas-côtés et portail", [98.183, 8.232, 26.938]], "apres": ["V49 • 11 · Saint-Pierre • croupe", [98.957, 9.315, 27.926]]}], "Cloitre": [{"titre": "Versant sur les arcades", "x": 443, "y": 234, "avant": ["Cloître • Couverture du petit pignon", [-30.973, 36.961, 84.114]], "apres": ["V49 • 02 · Petit pignon • nord", [-30.101, 36.387, 83.708]]}, {"titre": "Arrière du faîte", "x": 432, "y": 148, "avant": ["Cloître • Couverture du petit pignon", [-30.001, 36.451, 84.779]], "apres": ["V49 • 03 · Retour • support et arases", [-28.733, 35.63, 84.296]]}, {"titre": "Assises du pignon", "x": 601, "y": 201, "avant": ["Cloître • Couverture du petit pignon", [-32.714, 36.119, 84.837]], "apres": ["Merveille occidentale • Assises du cloître", [-28.574, 32.613, 82.877]]}], "Chatiere": [{"titre": "Chatière", "x": 587, "y": 322, "avant": ["Cloître • Couverture du petit pignon", [-30.644, 37.264, 83.82]], "apres": ["V49 • 04 · Retour • chatière et crête", [-30.647, 36.688, 83.454]]}, {"titre": "Rangs décalés", "x": 367, "y": 272, "avant": ["Cloître • Couverture du petit pignon", [-29.459, 37.178, 84.046]], "apres": ["V49 • 02 · Petit pignon • nord", [-29.36, 36.521, 83.653]]}, {"titre": "Maçonnerie du retour", "x": 232, "y": 184, "avant": ["Cloître • Couverture du petit pignon", [-28.712, 36.913, 84.419]], "apres": ["Merveille", [-28.593, 36.425, 84.159]]}], "Refectoire": [{"titre": "Milieu du grand pan", "x": 526, "y": 327, "avant": ["Pignon du réfectoire • oculus, tourelle et cheminées", [20.577, 37.787, 88.364]], "apres": ["V49 • 06 · Réfectoire • versant nord", [20.4, 37.52, 88.193]]}, {"titre": "Versant nord", "x": 251, "y": 389, "avant": ["Pignon du réfectoire • oculus, tourelle et cheminées", [33.103, 38.185, 89.547]], "apres": ["V49 • 06 · Réfectoire • versant nord", [33.015, 37.907, 89.376]]}, {"titre": "Haut du grand pan", "x": 602, "y": 219, "avant": ["Pignon du réfectoire • oculus, tourelle et cheminées", [14.571, 35.094, 91.135]], "apres": ["V49 • 06 · Réfectoire • versant nord", [14.305, 34.752, 90.956]]}], "Egout": [{"titre": "Chéneau sud", "x": 456, "y": 302, "avant": ["Pignon du réfectoire • oculus, tourelle et cheminées", [21.692, 28.203, 85.431]], "apres": ["V49 • 08 · Réfectoire • plomb", [21.378, 28.282, 85.094]]}, {"titre": "Couronnement en granit", "x": 471, "y": 409, "avant": ["Merveille", [23.049, 27.915, 86.123]], "apres": ["V49 • 07 · Réfectoire • volige et chéneaux", [22.962, 27.938, 86.014]]}, {"titre": "Bas des ardoises", "x": 416, "y": 210, "avant": ["Pignon du réfectoire • oculus, tourelle et cheminées", [20.906, 28.168, 85.491]], "apres": ["V49 • 05 · Réfectoire • versant sud", [20.521, 28.25, 85.135]]}], "Faitiere": [{"titre": "Pureau", "x": 512, "y": 314, "avant": ["Pignon du réfectoire • oculus, tourelle et cheminées", [29.34, 35.992, 91.959]], "apres": ["V49 • 06 · Réfectoire • versant nord", [29.097, 35.726, 91.674]]}, {"titre": "Jonction du plomb", "x": 237, "y": 305, "avant": ["Pignon du réfectoire • oculus, tourelle et cheminées", [31.574, 35.491, 92.934]], "apres": ["V49 • 08 · Réfectoire • plomb", [31.429, 35.207, 92.695]]}, {"titre": "Ardoises du versant nord", "x": 765, "y": 293, "avant": ["Pignon du réfectoire • oculus, tourelle et cheminées", [26.376, 36.463, 90.925]], "apres": ["V49 • 06 · Réfectoire • versant nord", [26.019, 36.226, 90.608]]}]};
+const choix=get('choix');
+function marquer(key){
+ const liste=points[key]||[];
+ get('reperage').hidden=!liste.length;
+ choix.innerHTML='<option value="">Voir sans repère</option>'+liste.map((v,i)=>'<option value="'+i+'">'+v.titre+'</option>').join('');
+ choix.selectedIndex=0;
+ choix.onchange=()=>{
+   const p=liste[choix.selectedIndex-1];
+   get('donnees').hidden=get('cible').hidden=!p;
+   if(!p)return;
+   get('cible').style.left=(p.x+.5)/1020*100+'%';
+   get('cible').style.top=(p.y+.5)/612*100+'%';
+   for(const [id,nom,ligne] of [['pointA','V48',p.avant],['pointB','V49',p.apres]]){
+     const [ob,xyz]=ligne;
+     get(id).textContent=nom+'   /   '+(xyz?ob+'\n'+xyz.map((v,i)=>'XYZ'[i]+' '+v.toFixed(2).replace('.',',')).join('   ·   '):'Hors du volume contrôlé');
+   }
+ };
+ choix.onchange();
+}
+function show(key){
+ marquer(key);
+ const isMap=key==='Atlas';
+ buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.shot===key)));
+ get('options').hidden=!isMap;
+ get('options').parentNode.id=isMap?'atlas':'body';
+ get('description').textContent=description[key];
+ get('method').textContent=isMap?'Neuf projections orthographiques · image 398':'Cycles · cadrages sélectifs · image 398 · même lumière par paire';
+ const ref=isMap?'Atlas-'+orient.selectedIndex:key;
+ for(const [id,side,tag] of [['new','right','V49'],['old','left','V48']]){
+  const path='Images/'+tag+'-'+ref+'.jpg';
+  get(id).src=path;get(id).alt=tag+' · '+ref;get(side).href=path;
+ }
+ slider.oninput();
+}
+buttons.forEach(b=>b.onclick=()=>show(b.dataset.shot));
+orient.onchange=()=>show('Atlas');
+show('Saint-Pierre');
+</script>
+</html>
