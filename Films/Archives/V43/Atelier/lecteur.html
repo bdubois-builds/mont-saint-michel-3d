@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Barbacane du Châtelet · Coupes V43</title>
+<style>
+*{box-sizing:border-box}body{max-width:1210px;margin:auto;padding:20px 4%;background:#faf9f5;color:#123c39;font:16px/1.53 system-ui}
+header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+header{padding-bottom:14px;border-bottom:1px solid #b4c3b9;font-size:13px;font-weight:600;letter-spacing:.04em}
+a{color:#295e59;text-underline-offset:.22em}h1{font:normal clamp(31px,4vw,47px) Georgia,serif;margin:26px 0 10px}
+p{margin:8px 0 18px}button,select{font:inherit;color:#123c39;background:none;border:1px solid #86a098;border-radius:4px;padding:7px 12px;cursor:pointer}
+button:hover,button[aria-pressed=true]{color:white;background:#123c39}select{font-size:15px}
+.row{margin:18px 0}nav{display:flex;flex-wrap:wrap;gap:6px}label,output{font-weight:550}
+#ordinate{font-variant-numeric:tabular-nums;font-weight:600;color:#a44829}svg{display:block;width:100%;height:auto;overflow:visible}
+input{display:block;flex:1;min-width:145px;accent-color:#123c39}
+.read{display:flex;align-items:center;gap:15px;flex-wrap:wrap;margin:23px 0;padding:14px 0;border-block:1px solid #b4c3b9}
+.legend{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;margin:6px 0}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+i{width:24px;border-top:3px solid #123c39}i.old{border-top:2px dashed #956143}i.dot{width:10px;height:10px;border:none;border-radius:50%;background:#df7029}
+small,footer{font-size:13px;color:#415e59}footer{margin-top:24px;border-top:1px solid #b4c3b9;padding:16px 0}#note{min-height:44px;color:#415e59;max-width:86ch}
+@media(max-width:650px){body{padding:14px 5%}button,select{font-size:14px}svg{min-width:680px}.plot{overflow-x:auto}.legend{gap:10px}}
+</style>
+<header><span>LE MONT-SAINT-MICHEL　 /　 V43</span><nav><a href="Comparer.html">Rendus</a>　<a href="Mont-V43.pdf">Carnet</a></nav></header>
+<main><h1>Couper la barbacane d’ouest en est</h1>
+<p>Déplacez la coupe du parvis jusqu’à l’avant-porte. Les deux profils montrent la surface la plus haute de chaque version à la verticale du même point.</p>
+<div class="row"><nav aria-label="Coupes repères">
+<button data-ligne="491">Palier ouest</button><button data-ligne="467">Bord du parapet</button>
+<button data-ligne="379">Cour</button><button data-ligne="571">Avant-porte</button></nav>
+<label>Vol IGN　<select id="bande"><option value="0">21 et 22</option><option>21</option><option>22</option></select></label></div>
+<div class="read"><label for="ligne">Sud</label><input id="ligne" type="range" min="0" max="639" step="1" value="491"><span>Nord</span><output id="ordinate" for="ligne"></output></div>
+<div class="legend"><span><i class="old"></i>V42</span><span><i></i>V43</span><span><i class="dot"></i>LiDAR HD</span><span id="nombre"></span></div>
+<div class="plot"><svg id="coupe" viewBox="0 0 1000 414" role="img" aria-label="Coupe des deux maquettes et points laser. L’axe horizontal va de l’ouest à l’est."></svg></div>
+<p id="note" aria-live="polite"></p>
+<small>Premiers retours dans une bande de 31 cm autour de la coupe. Pas des profils de 2,5 cm. La fenêtre verticale va de 45 à 60 m IGN69. Les points et les surfaces hors cadre ne sont pas représentés. Les axes ont des échelles différentes.</small></main>
+<footer><span>© IGN · LiDAR HD 0367-6847 · 4 mars 2026 · Licence Ouverte 2.0</span><a href="Mesures/residus.csv">Mesures complètes</a></footer>
+<script>
+const $=id=>document.getElementById(id);
+function decode(s){
+ const bytes=Uint8Array.from(atob(s),x=>x.charCodeAt(0)), view=new DataView(bytes.buffer);
+ const data=new Uint16Array(bytes.length/2);
+ for(let i=0;i<data.length;i++)data[i]=view.getUint16(i*2,true);
+ return data;
+}
+const old=decode('GRILLE_42'),now=decode('GRILLE_43'),pts=decode('POINTS_IGN');
+const pos=v=>61+(v-41)*60,alt=v=>363-(v-45)*22;
+const choix=document.querySelectorAll('button[data-ligne]');
+function tracer(){
+ const row=+$('ligne').value,y=20+.025*row,vol=+$('bande').value;
+ const label='Y = '+y.toFixed(3).replace('.',',')+' m';
+ $('ordinate').textContent=label;$('ligne').setAttribute('aria-valuetext',label);
+ for(const btn of choix)btn.setAttribute('aria-pressed',String(+btn.dataset.ligne===row));
+ let s='<defs><clipPath id="cadre"><rect x="61" y="33" width="900" height="330"/></clipPath></defs>';
+ function ligne(x1,y1,x2,y2){s+='<line stroke="#d7dfd8" x1="'+x1+'" y1="'+y1+'" x2="'+x2+'" y2="'+y2+'"/>'}
+ function texte(x,y,t){s+='<text x="'+x+'" y="'+y+'" font-size="15" text-anchor="middle" fill="#415e59">'+t+'</text>'}
+ for(let i=41;i<=56;i++){ligne(pos(i),33,pos(i),363);texte(pos(i),388,i)}
+ for(let j=45;j<=60;j+=3){ligne(61,alt(j),961,alt(j));texte(34,alt(j)+4,j)}
+ texte(110,19,'IGN69 (m)');texte(510,410,'X local (m)');
+ s+='<g clip-path="url(#cadre)">';
+ function courbe(m,col,dash){
+    let d='',pen='M';
+    for(let i=0;i<600;i++){
+        const z=m[row*600+i]*.01;
+        if(!z){pen='M'; continue}
+        d+=pen+pos(41+i*.025).toFixed(2)+' '+alt(z).toFixed(2)+' ';
+        pen='L';
+    }
+    s+='<path d="'+d+'" stroke="'+col+'" fill="none" stroke-width="2.7" stroke-dasharray="'+dash+'"/>';
+ }
+ courbe(old,'#956143','7 4');courbe(now,'#123c39','none');
+ let n=0;
+ for(let i=0;i<pts.length;i+=4){
+    const z=pts[i+2]/100;
+    if(Math.abs(y-pts[i+1]/100)>.155001||z<45||z>60||(vol&&vol!==pts[i+3]))continue;
+    s+='<circle fill="#df7029" stroke="#fff" stroke-width=".8" cx="'+pos(pts[i]/100)+'" cy="'+alt(z)+'" r="3.3"/>';n++
+ }
+ $('coupe').innerHTML=s+'</g>';$('nombre').textContent=n+' échos visibles';
+ $('note').textContent=(y>=33.43&&y<34.56)?'L’arc recouvre l’escalier. Le profil passe au-dessus du vide de la porte. La hauteur libre se lit sur les mesures du passage.':
+ (y>31.5&&y<31.83)?'À proximité de X = 43,43 m, un point à 55,67 m longe le parapet. Le premier triangle rencontré par le haut peut être le couronnement.':
+ (y>30.8&&y<33.43)?'Le palier ouest se situe à gauche. La cour et ses marches restent plus basses au centre. À droite, la courtine ferme le flanc oriental.':
+ (y>28.68&&y<30.52)?'Deux groupes vers 54,4 m se détachent des pavés. Ni leur fonction ni leur permanence ne sont établies. Les deux maquettes gardent le sol initial à cet endroit.':
+ 'Les profils mesurent les hauteurs visibles du ciel. Près d’une façade, plusieurs niveaux peuvent donner des échos dans la même bande.';
+}
+for(const btn of choix)btn.onclick=()=>{$('ligne').value=btn.dataset.ligne;tracer()};
+$('ligne').oninput=tracer;$('bande').onchange=tracer;tracer();
+</script></html>
