@@ -1,0 +1,189 @@
+id,nature,paires,x,y,z,cumul_m,jeu_median,dz_median,distance_mediane,cle1,cle2,ouvrage1,ouvrage2,collisions,mixte,degagement,diagnostic
+A01,chevauchement,32,-54.299,-47.5251,33.6582,31.3592,-0.3333,0.5161,0.0367,M3179,M10309,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",6,0,0.1146,Intersection 3D
+A02,chevauchement,14,60.5514,-88.1367,14.637,15.745,-0.1148,0.1579,0.3077,M3489,M30697,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",6,0,0.9841,Intersection 3D
+A03,chevauchement,14,46.0788,61.0804,49.5481,14.3868,-0.148,0.226,0.2745,M2289,M38587,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",5,0,0.881,Intersection 3D
+A04,chevauchement,12,56.123,43.4741,43.1787,8.664,-0.0588,0.4766,0.3112,M11572,M34317,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",2,0,0.9815,Intersection 3D
+A05,chevauchement,11,86.2726,-11.1083,32.486,8.1173,-0.0759,0.543,0.2941,M28427,M28637,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",1,0,0.9596,Intersection 3D
+A06,chevauchement,13,-39.9712,32.2703,58.9327,7.8275,-0.5621,0.8253,0.0324,M42267,F3875-2099,"Murets, terrasses et garde-corps",V26 • Jardin haut • parement sous la promenade • arêtes,0,13,0.0,Jonction à vérifier
+A07,chevauchement,6,45.4361,-92.9697,17.5049,7.1859,-0.0614,0.2195,0.3611,M3349,M30827,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",2,0,1.0,Intersection 3D
+A08,chevauchement,5,69.4038,26.1363,42.735,6.1288,-0.0291,0.5109,0.3409,M37687,M39057,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Décalage de niveau
+A09,chevauchement,5,68.0956,-92.2542,12.8443,6.0325,-0.0565,0.0036,0.3135,M30467,M30517,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",5,0,1.0,Intersection 3D
+A10,chevauchement,5,65.1495,72.3782,41.5323,5.4761,-0.0456,0.2272,0.3769,M33687,M34487,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",1,0,1.0,Intersection 3D
+A11,chevauchement,9,105.9612,48.3906,25.3714,5.029,-0.0893,0.1273,0.4377,M2669,T63,"Murets, terrasses et garde-corps",V33 • Rive de la cour,0,9,1.0,Jonction à vérifier
+A12,chevauchement,5,95.5427,-30.6157,26.5654,5.0179,-0.0426,0.0199,0.3274,M27547,M27907,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",5,0,1.0,Intersection 3D
+A13,chevauchement,4,73.2077,76.3748,37.3956,5.0,-0.0284,0.2223,0.3941,M33757,M33837,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Décalage de niveau
+A14,chevauchement,5,98.5589,-22.636,27.2393,4.861,-0.0854,0.3012,0.2846,M28017,M28367,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",3,1,0.8222,Intersection 3D
+A15,chevauchement,8,97.4763,-9.5375,28.3047,4.673,-0.1937,0.6839,0.2033,M28167,F3808-1121,"Murets, terrasses et garde-corps",V24 • 02   Chaperons et piédroits • arêtes,0,8,0.5278,Jonction à vérifier
+A16,chevauchement,3,-37.5473,-46.6984,40.665,4.2062,-0.37,0.63,0.0,M10469,M16192,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,0.2593,Décalage de niveau
+A17,chevauchement,7,42.1062,50.8215,47.3418,4.1027,-0.067,0.2067,0.3555,M39147,M39257,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Décalage de niveau
+A18,chevauchement,4,85.2918,-27.9094,28.9476,3.9785,-0.0389,0.035,0.3311,M27467,M27817,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",4,0,1.0,Intersection 3D
+A19,chevauchement,5,-100.7419,-58.4168,15.5822,3.9745,-0.0517,0.2301,0.3708,M9439,M17337,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Décalage de niveau
+A20,chevauchement,3,102.5336,-95.1524,15.945,3.7549,-0.055,0.2054,0.3675,M2599,M31757,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",1,0,1.0,Intersection 3D
+A21,chevauchement,3,100.998,-18.4021,24.5046,3.4704,-0.0302,0.0296,0.3398,M27677,M28317,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",2,0,1.0,Intersection 3D
+A22,chevauchement,4,-21.914,-60.6196,39.6167,3.1836,-0.0572,0.2274,0.3654,M4719,M14172,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Décalage de niveau
+A23,chevauchement,3,-33.816,30.7789,61.0298,2.8016,-0.046,0.1119,0.324,M42347,M42417,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",2,0,1.0,Intersection 3D
+A24,chevauchement,3,94.7987,-42.1427,22.8453,2.7489,-0.193,0.0386,0.177,M30187,M30237,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",3,0,0.8148,Intersection 3D
+A25,chevauchement,2,66.3691,40.9644,43.0015,2.5611,-0.0343,0.1978,0.3357,M37097,M37157,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",2,0,1.0,Intersection 3D
+A26,chevauchement,2,55.506,-21.2317,46.1175,2.5472,-0.238,0.0408,0.132,M2069,M26547,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",2,0,1.0,Intersection 3D
+A27,chevauchement,2,52.4228,60.6621,40.5186,2.4995,-0.1072,0.6498,0.3773,M10952,P10-0,"Murets, terrasses et garde-corps",V29 • Parement • parapet du Châtelet,0,2,1.0,Jonction à vérifier
+A28,chevauchement,2,1.2422,55.4334,48.4292,2.429,-0.37,0.1199,0.0,M40087,M44047,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",2,0,0.5556,Intersection 3D
+A29,chevauchement,2,109.849,-0.736,21.5939,2.3619,-0.0469,0.5175,0.3231,M32637,M32687,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",1,0,1.0,Intersection 3D
+A30,chevauchement,2,65.3002,-12.2073,40.7707,2.15,-0.0346,0.3163,0.3354,M24607,M24817,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",1,0,0.0,Intersection 3D
+A31,chevauchement,2,20.742,-58.609,37.587,1.9384,-0.0588,0.6082,0.3112,M20597,M20757,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Décalage de niveau
+A32,chevauchement,2,64.3045,-82.2239,16.855,1.7697,-0.0391,0.3363,0.3308,M12222,M30607,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Décalage de niveau
+A33,chevauchement,2,34.9796,-55.8847,38.9395,1.6191,-0.1278,0.481,0.2423,M21047,M21107,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,0.2222,Décalage de niveau
+A34,chevauchement,2,51.7274,-115.2219,15.3925,1.5328,-0.1151,0.1996,0.3074,M31267,M31287,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",1,0,0.9445,Intersection 3D
+A35,chevauchement,2,116.954,40.2149,19.4503,1.4197,-0.2122,0.355,0.2623,M33257,T80,"Murets, terrasses et garde-corps",V33 • Rive de la courette,0,2,0.2222,Jonction à vérifier
+A36,chevauchement,1,-36.9063,-44.0261,44.5189,1.4021,-0.37,0.1,0.0,M10489,M16212,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,0.6667,Décalage de niveau
+A37,chevauchement,1,-38.1883,-49.3706,36.7324,1.402,-0.37,2.0008,0.0,M10449,M16172,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,0.0,Décalage de niveau
+A38,chevauchement,1,-36.5858,-42.6899,46.3597,1.402,-0.37,0.05,0.0,M10497,M16222,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",1,0,0.8889,Intersection 3D
+A39,chevauchement,2,3.5938,-51.0867,43.5591,1.3788,-0.135,0.3202,0.235,M2719,M22157,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",2,0,1.0,Intersection 3D
+A40,chevauchement,1,-59.2943,-35.9767,45.0789,1.3591,-0.37,2.0,0.0,M10179,M16277,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,0.0,Décalage de niveau
+A41,chevauchement,1,-59.6148,-37.2685,41.8688,1.359,-0.37,2.0,0.0,M10189,M16287,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,0.0,Décalage de niveau
+A42,chevauchement,1,-58.9737,-34.6848,48.8575,1.359,-0.37,2.0,0.0,M10169,M16267,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,0.0,Décalage de niveau
+A43,chevauchement,1,-58.6532,-33.393,52.3775,1.359,-0.37,2.0,0.0,M10159,M16257,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,0.0,Décalage de niveau
+A44,chevauchement,1,-58.3328,-32.1011,55.1492,1.359,-0.37,2.0,0.0,M10149,M16247,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,0.0,Décalage de niveau
+A45,chevauchement,1,70.4198,20.0916,41.5775,1.3125,-0.0253,0.2628,0.3447,M37637,M39007,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",1,0,1.0,Intersection 3D
+A46,chevauchement,1,39.3371,-93.1431,19.7682,1.2126,-0.0465,0.623,0.3235,M30877,M30897,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Décalage de niveau
+A47,chevauchement,2,86.7642,-2.9848,31.8085,1.1878,-0.1624,0.2384,0.2076,M28717,M28737,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,0.7778,Décalage de niveau
+A48,chevauchement,1,26.9058,-55.1724,37.7276,0.9696,-0.1091,0.5697,0.2609,M20657,M20697,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Décalage de niveau
+A49,chevauchement,1,39.8801,46.8797,48.6036,0.9277,-0.0516,0.4954,0.3709,M39167,M39307,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Décalage de niveau
+A50,chevauchement,1,79.3621,-8.0779,35.2854,0.8986,-0.0275,0.0086,0.3425,M28787,M28937,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",1,0,1.0,Intersection 3D
+A51,chevauchement,1,71.4774,69.3983,34.1679,0.8738,-0.4037,0.1221,0.0418,M34777,T9,"Murets, terrasses et garde-corps",V33 • Jardin bas,0,1,0.5556,Jonction à vérifier
+A52,chevauchement,1,57.5577,-55.7513,35.6044,0.8333,-0.0321,0.2255,0.3379,M6359,M20517,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Décalage de niveau
+A53,chevauchement,1,70.1663,71.7014,33.9764,0.7963,-0.0809,0.3136,0.3646,M38677,T11,"Murets, terrasses et garde-corps",V33 • Fond du jardin,0,1,1.0,Jonction à vérifier
+A54,chevauchement,1,101.0528,-5.3559,24.0162,0.6921,-0.067,0.0546,0.303,M27787,M28207,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",1,0,1.0,Intersection 3D
+A55,chevauchement,1,-27.5872,-82.4986,34.9256,0.6473,-0.0358,0.162,0.3342,M12402,M13312,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,0.8889,Décalage de niveau
+A56,chevauchement,1,-58.2432,24.6317,58.8728,0.4934,-0.3955,0.8188,0.199,M42127,F3875-1925,"Murets, terrasses et garde-corps",V26 • Jardin haut • parement sous la promenade • arêtes,0,1,0.5556,Jonction à vérifier
+A57,chevauchement,1,66.8002,63.285,36.4926,0.4526,-0.362,0.1834,0.231,M33997,P4-4,"Murets, terrasses et garde-corps",V29 • Parement • perron à deux niveaux,0,1,0.2222,Jonction à vérifier
+A58,chevauchement,1,55.6932,58.5108,40.5441,0.393,-0.2661,0.1141,0.2084,M34197,T111,"Murets, terrasses et garde-corps",V33 • Retenue du massif,0,1,1.0,Jonction à vérifier
+A59,rapprochement,107,-54.5812,26.4929,58.5743,80.0753,0.2039,0.3458,0.6113,M5239,F3875-1961,"Murets, terrasses et garde-corps",V26 • Jardin haut • parement sous la promenade • arêtes,0,37,0.6895,Proximité
+A60,rapprochement,87,21.9524,-74.2902,33.2332,70.3284,0.0717,0.0656,0.4434,M18327,M18427,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",1,0,0.9962,Intersection 3D
+A61,rapprochement,67,-31.1709,-64.2007,38.8723,60.9266,0.1204,0.2225,0.5094,M13682,M13872,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A62,rapprochement,49,-8.6586,51.3296,49.7502,41.6032,0.2399,0.1914,0.6624,M8479,M44137,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,0.9728,Proximité
+A63,rapprochement,33,67.8353,-73.4628,19.1971,36.2215,0.1448,0.1877,0.5148,M829,M20207,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,0.9259,Proximité
+A64,rapprochement,28,-57.0887,-64.7454,29.6357,35.2172,0.1137,0.0605,0.4838,M4219,M14622,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A65,rapprochement,32,-2.8246,-79.6566,36.1416,33.6885,0.0761,0.3896,0.4461,M1079,M16767,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A66,rapprochement,29,-76.7201,5.4522,58.4585,26.9287,0.1713,0.1075,0.5938,M7609,M43517,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A67,rapprochement,26,84.315,-45.4544,26.4468,25.0743,0.0229,0.0769,0.393,M29417,M29837,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",3,0,0.9786,Intersection 3D
+A68,rapprochement,24,19.4021,54.3687,48.4724,25.0025,0.1998,0.284,0.6223,M8169,M39867,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A69,rapprochement,19,-74.8684,22.8117,51.6048,24.1149,0.2531,0.275,0.6231,M43047,M43267,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A70,rapprochement,19,36.0574,-38.2476,46.9062,21.6957,0.1443,0.1347,0.5143,M1839,M23037,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,0.9942,Proximité
+A71,rapprochement,20,35.1394,-60.8518,35.793,20.2974,0.2437,0.0332,0.6137,M20907,M20967,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,0.9833,Proximité
+A72,rapprochement,14,48.353,-56.1189,35.8894,19.1887,0.042,0.0002,0.4119,M7109,M7259,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A73,rapprochement,19,-50.1217,-86.4739,24.3092,18.3277,0.2223,0.1347,0.6181,M4019,M14882,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,0.9766,Proximité
+A74,rapprochement,20,-100.5986,14.5251,39.7882,17.7303,0.1553,0.2241,0.5778,M7389,M43917,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,0.9944,Proximité
+A75,rapprochement,17,48.1622,56.7491,51.7313,16.6931,0.0873,0.1368,0.4573,M11872,M38527,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A76,rapprochement,14,-67.0482,-69.1646,22.4142,16.6278,0.2582,0.0433,0.6282,M5819,M15252,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A77,rapprochement,23,54.1918,-29.9106,42.0719,15.5695,0.3051,0.4016,0.6751,M24387,M25037,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A78,rapprochement,12,-45.8535,42.1993,48.718,15.3333,0.2743,0.6117,0.6968,M8759,M44427,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A79,rapprochement,20,-86.8678,-55.2649,18.1468,14.4451,0.1762,0.2923,0.5461,M5629,M15072,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A80,rapprochement,12,68.7774,-28.5725,39.0179,12.853,0.0704,0.422,0.4404,M25467,M25637,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,0.9815,Proximité
+A81,rapprochement,14,45.6473,-52.3564,37.3524,12.3283,0.0264,0.2216,0.3964,M21767,M21847,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,0.9841,Proximité
+A82,rapprochement,13,35.7596,-46.1945,39.8427,12.0741,0.0065,0.2313,0.3765,M21337,M21407,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,0.9829,Proximité
+A83,rapprochement,13,-10.3504,-57.0937,40.7049,11.9248,0.1484,0.2252,0.547,M4599,M14442,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A84,rapprochement,11,13.2382,-88.7592,25.6215,11.7066,0.0466,0.2059,0.4691,M369,M17977,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,0.2525,Proximité
+A85,rapprochement,10,84.3783,-20.9838,30.9802,11.3439,-0.001,0.2673,0.369,M27067,M27397,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",2,0,1.0,Intersection 3D
+A86,rapprochement,12,7.4416,-52.4522,43.6496,10.6447,0.1744,0.1815,0.5444,M1669,M22797,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A87,rapprochement,10,-58.7423,9.3185,61.3455,10.2763,0.2057,0.4876,0.5757,M10059,M41707,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A88,rapprochement,8,65.2571,-90.8778,13.3179,10.1738,-0.0043,0.0046,0.3658,M30957,M31027,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",4,0,0.9583,Intersection 3D
+A89,rapprochement,9,-83.1344,-75.8787,12.2651,9.7479,0.197,0.3468,0.567,M17637,M17737,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,0.9877,Proximité
+A90,rapprochement,10,29.0833,-83.6077,28.8565,9.7214,0.0774,0.057,0.4599,M18477,M18527,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,0.9778,Proximité
+A91,rapprochement,9,101.0084,-11.1101,24.03,9.4772,0.0081,0.0052,0.3781,M27737,M28257,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",1,0,1.0,Intersection 3D
+A92,rapprochement,11,72.6538,13.1397,40.9953,9.4479,0.009,0.1547,0.379,M37587,M38947,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,0.9798,Proximité
+A93,rapprochement,9,83.6129,-66.1781,18.8349,9.2833,0.0125,0.0285,0.3825,M3699,M29627,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",3,0,0.9753,Intersection 3D
+A94,rapprochement,9,55.5814,54.4009,41.0388,8.7017,0.0111,0.2357,0.3811,M11652,M34227,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A95,rapprochement,11,-67.604,-45.3443,30.5481,8.3026,0.1486,0.0888,0.5186,M48157,M48227,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A96,rapprochement,7,-75.3167,11.0458,57.8137,8.2368,0.1591,0.0186,0.5291,M42487,M42627,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A97,rapprochement,11,8.2272,-42.747,44.66,8.2186,0.2852,0.0002,0.6552,M46717,M46787,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A98,rapprochement,9,-94.9385,-41.9238,21.4336,7.9194,0.2133,0.6118,0.6358,M4469,M17077,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,0.9506,Proximité
+A99,rapprochement,9,60.4576,-14.5793,44.6053,7.9041,0.2559,0.2103,0.6259,M24537,M24887,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A100,rapprochement,9,37.6409,-81.5883,24.283,7.7626,0.2901,0.3305,0.6601,M559,M18667,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,0.9877,Proximité
+A101,rapprochement,8,-102.524,-55.3321,15.4148,7.7416,0.0068,0.2341,0.4293,M9409,M17307,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A102,rapprochement,7,48.6038,-77.9674,20.1354,7.5731,0.2466,0.293,0.6166,M639,M18867,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A103,rapprochement,7,69.4408,43.3856,41.0874,6.6005,0.0277,0.1476,0.3977,M37337,M38117,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,0.9683,Proximité
+A104,rapprochement,8,84.4137,7.9762,36.9744,6.2071,0.128,0.2742,0.498,M29287,M45567,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,0.9722,Proximité
+A105,rapprochement,7,70.4671,-19.8736,39.2386,5.8662,0.0714,0.3079,0.4414,M6069,M26677,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,0.9365,Proximité
+A106,rapprochement,10,58.6986,-55.1021,35.7691,5.8227,0.0166,0.0968,0.3867,M6369,M20527,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",1,0,1.0,Intersection 3D
+A107,rapprochement,8,65.9666,-46.4628,34.0454,5.6371,0.0125,0.261,0.3825,M23837,M23967,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A108,rapprochement,5,42.5476,-31.2153,47.4724,5.4048,0.0784,0.0517,0.4484,M25797,M26347,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A109,rapprochement,7,-26.7839,-82.947,35.6018,5.3835,0.0131,0.4085,0.3831,M12382,M12412,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,0.9841,Proximité
+A110,rapprochement,5,69.2268,-12.9051,39.3448,5.2962,0.0518,0.4767,0.4218,M24687,M24727,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",1,0,0.6,Intersection 3D
+A111,rapprochement,6,40.0245,-73.0684,29.9227,5.0862,0.0491,0.2425,0.4191,M19327,M19367,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,0.9815,Proximité
+A112,rapprochement,5,65.0976,-79.4635,17.6084,5.0277,0.0173,0.3409,0.3873,M12252,M30637,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,0.9333,Proximité
+A113,rapprochement,4,67.9782,30.4574,42.172,4.8962,0.0653,0.4995,0.4353,M39097,M41327,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,0.9445,Proximité
+A114,rapprochement,4,47.9291,40.6866,51.5585,4.8045,0.1402,0.1496,0.5102,M11742,M39517,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,0.7778,Proximité
+A115,rapprochement,4,55.9043,-71.815,24.7412,4.663,0.0089,0.1237,0.379,M19817,M19877,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",1,0,0.9722,Intersection 3D
+A116,rapprochement,7,53.1068,69.6639,45.1274,4.6267,-0.0038,0.1199,0.3662,M12002,M38427,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,0.9683,Proximité
+A117,rapprochement,4,93.3869,40.2924,26.1996,4.2363,0.0596,0.5893,0.4171,M36757,P2-6,"Murets, terrasses et garde-corps",V29 • Parement • coude et jardin,0,4,0.0,Proximité
+A118,rapprochement,7,68.1919,48.5691,39.0328,4.0297,0.1749,0.2255,0.5449,M35717,M35777,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A119,rapprochement,3,-84.4398,11.9596,56.9275,3.8367,0.226,0.4924,0.596,M42567,M42707,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,0.963,Proximité
+A120,rapprochement,4,51.7048,-91.5581,17.0963,3.8023,0.0136,0.2679,0.4361,M3399,M30777,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A121,rapprochement,3,58.6653,40.9186,43.3442,3.7657,0.0378,0.6109,0.4078,M11532,M38147,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A122,rapprochement,6,6.855,58.8579,48.1852,3.7628,0.2356,0.6095,0.6582,M8299,M39997,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A123,rapprochement,5,91.2382,-39.8656,25.571,3.7568,0.1958,0.0333,0.5658,M29917,M29997,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,0.8222,Proximité
+A124,rapprochement,3,-66.4411,33.2578,48.3122,3.6549,0.2198,0.5795,0.6423,M8929,M44597,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A125,rapprochement,3,73.1972,-20.6216,36.2737,3.6462,0.0359,0.4769,0.4059,M26767,M26877,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A126,rapprochement,3,40.3276,-93.8079,18.6656,3.6378,-0.0056,0.1019,0.4169,M3309,M30867,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",2,0,0.963,Intersection 3D
+A127,rapprochement,3,88.7065,-29.0299,27.5771,3.5803,-0.0105,0.0845,0.3595,M27497,M27847,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",1,0,1.0,Intersection 3D
+A128,rapprochement,6,97.7202,-13.8988,27.2146,3.5744,0.2599,0.3435,0.6568,M28137,F3808-1157,"Murets, terrasses et garde-corps",V24 • 02   Chaperons et piédroits • arêtes,0,6,0.5555,Proximité
+A129,rapprochement,3,54.6473,-23.6302,45.7281,3.4231,0.239,0.2151,0.609,M2049,M26527,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",1,0,1.0,Intersection 3D
+A130,rapprochement,4,-72.9434,32.4957,47.9125,3.3009,0.2151,0.6673,0.6375,M8979,M44647,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A131,rapprochement,3,-82.7869,-43.2915,19.3464,3.1524,0.0155,0.0199,0.3855,M48657,M48697,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A132,rapprochement,3,-80.4327,-44.9153,19.6266,3.0866,0.0772,0.0356,0.4472,M48747,M48787,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A133,rapprochement,3,49.0481,-30.924,47.4464,3.0591,0.2225,0.5947,0.5925,M1979,M23177,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A134,rapprochement,4,98.9692,53.2964,28.482,3.0332,0.0437,0.2773,0.4662,M33617,M33657,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,0.9167,Proximité
+A135,rapprochement,4,-21.7433,-80.5786,36.4677,2.7222,0.0901,0.2133,0.4601,M12472,M13252,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A136,rapprochement,3,79.8405,-9.2377,34.9676,2.6729,0.0046,0.0211,0.3746,M28777,M28927,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",1,0,1.0,Intersection 3D
+A137,rapprochement,4,22.2555,-48.0709,45.1633,2.6106,0.1939,0.3736,0.5638,M1739,M22907,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A138,rapprochement,2,-34.8594,-85.4541,33.6496,2.5607,0.0495,0.1927,0.472,M5009,M13422,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,0.8889,Proximité
+A139,rapprochement,3,71.6574,69.2488,33.9705,2.4227,0.0206,0.3188,0.427,M32717,M34777,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,2,0.8519,Proximité
+A140,rapprochement,2,45.1364,52.1193,51.1233,2.3399,0.1521,0.3282,0.6008,M39117,M39227,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,0.8889,Proximité
+A141,rapprochement,2,69.7462,74.6651,39.5249,2.3304,-0.0227,0.2716,0.3997,M33727,M33867,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A142,rapprochement,2,114.8373,-39.0625,13.9513,2.3124,0.1047,0.6335,0.4748,M31107,M31157,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A143,rapprochement,3,99.4295,-96.7175,14.2282,2.3063,0.0526,0.0805,0.4751,M2629,M31697,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,0.963,Proximité
+A144,rapprochement,2,74.2467,-73.627,18.564,2.2796,0.0307,0.3911,0.4007,M30397,M30427,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,0.9445,Proximité
+A145,rapprochement,2,55.2334,6.3186,50.7559,2.2703,0.0176,0.6793,0.3876,M40947,M41257,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A146,rapprochement,2,34.5343,-75.585,29.9326,2.0904,0.0244,0.3976,0.3944,M6769,M19257,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A147,rapprochement,3,50.6332,-62.6461,33.614,2.063,0.217,0.0948,0.587,M6269,M20427,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A148,rapprochement,2,-97.8651,-62.5792,14.5387,2.0253,0.0043,0.3622,0.4268,M9479,M17377,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A149,rapprochement,2,-100.1736,-48.9369,16.0163,2.0233,0.277,0.1826,0.6995,M9289,M16977,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A150,rapprochement,2,-32.2348,30.0448,61.7103,2.0191,0.0149,0.2377,0.385,M42367,M42437,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A151,rapprochement,2,73.9158,49.7341,36.5085,1.8194,0.2397,0.2617,0.6474,M35977,T17,"Murets, terrasses et garde-corps",V33 • Traverse,0,1,0.7222,Proximité
+A152,rapprochement,3,-12.6198,-60.1438,40.1663,1.8097,0.2812,0.0209,0.6512,M13832,M14032,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A153,rapprochement,2,119.0629,38.8005,19.0599,1.77,0.0559,0.1215,0.4784,M33187,M33377,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A154,rapprochement,2,133.8056,-16.3478,18.2783,1.4143,0.0601,0.2297,0.4827,M32907,M33087,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A155,rapprochement,1,67.5728,62.6243,36.535,1.375,0.0089,0.405,0.4419,P5-0,T16,V29 • Parement • retour du jardin,V33 • Sous la pelouse,0,1,1.0,Proximité
+A156,rapprochement,1,-84.4538,-33.4098,29.9535,1.3467,0.21,0.6942,0.6325,M4369,M17177,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,0.7778,Proximité
+A157,rapprochement,1,-93.5791,18.7019,47.5064,1.3319,0.2881,0.6612,0.6581,M43647,M43797,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A158,rapprochement,1,-33.7945,-89.2039,33.8052,1.2857,-0.0244,0.0563,0.3981,M9,M13182,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",1,0,0.7778,Intersection 3D
+A159,rapprochement,1,66.6548,39.7274,43.2018,1.2835,-0.0249,0.3959,0.3451,M37087,M37167,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A160,rapprochement,1,48.011,44.3171,50.4379,1.2829,0.1522,0.0522,0.5222,M11762,M39537,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,0.0,Proximité
+A161,rapprochement,2,71.238,31.1123,41.5994,1.2641,0.191,0.4144,0.561,M37347,M37737,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A162,rapprochement,1,55.7727,-43.5284,37.7025,1.2626,0.1005,0.002,0.4705,M24247,M25187,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A163,rapprochement,2,-57.1136,-83.9917,14.988,1.2514,-0.0101,0.5421,0.4124,M3959,M14822,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,0.8334,Proximité
+A164,rapprochement,1,105.285,14.115,22.654,1.2471,0.0667,0.4441,0.4367,M31847,M31887,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,0.3333,Proximité
+A165,rapprochement,1,59.155,0.0094,48.2238,1.2322,0.1528,0.4949,0.5228,M11312,M41057,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A166,rapprochement,1,55.1217,-14.1186,49.0464,1.2095,0.0962,0.7431,0.4662,M25977,M47007,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A167,rapprochement,1,-93.6195,8.9341,46.7089,1.188,0.0856,0.648,0.5081,M7499,M44017,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,0.2222,Proximité
+A168,rapprochement,1,85.0262,28.8499,34.1482,1.1833,0.0302,0.6223,0.4002,M36177,M37877,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A169,rapprochement,1,-87.7152,15.1725,52.1635,1.183,0.2999,0.7569,0.6699,M43157,M43377,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,0.8889,Proximité
+A170,rapprochement,1,-90.4467,16.1681,48.8359,1.1782,0.2815,0.2527,0.6515,M43677,M43767,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A171,rapprochement,1,53.5381,13.3844,52.6644,1.1773,-0.0136,0.7999,0.3564,M41007,M41197,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,0.0,Proximité
+A172,rapprochement,1,-92.6467,9.7984,50.6542,1.1615,0.095,0.395,0.5175,M7509,M44027,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,0.1111,Proximité
+A173,rapprochement,1,49.4661,-25.662,48.251,1.1279,0.1289,0.3224,0.4989,M25877,M46907,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A174,rapprochement,1,43.6933,52.2492,48.3774,1.1224,0.2551,0.5479,0.7301,M2379,M39127,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A175,rapprochement,2,56.7211,-48.4836,35.9886,1.1165,0.2122,0.1521,0.5822,M6549,M21997,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A176,rapprochement,1,113.4771,39.7155,17.3524,1.0817,0.323,0.6586,0.693,M11142,M33227,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,0.8889,Proximité
+A177,rapprochement,2,100.8408,14.5878,24.9611,1.0805,0.0828,0.6724,0.4528,M31927,M32407,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,0.6111,Proximité
+A178,rapprochement,1,92.4854,-30.2046,27.121,1.0432,-0.0004,0.1965,0.3696,M27517,M27877,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A179,rapprochement,1,-4.0535,-92.1734,31.2842,1.0317,0.1092,0.2732,0.5317,M189,M17797,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,0.8889,Proximité
+A180,rapprochement,1,27.7758,-55.4252,37.1389,0.9625,0.0384,0.1405,0.4084,M20667,M20687,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A181,rapprochement,1,60.754,-7.8813,47.3782,0.9611,0.2759,0.0763,0.6459,M2179,M23377,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A182,rapprochement,1,97.3087,-30.2429,25.7985,0.8608,-0.0249,0.0038,0.3451,M27567,M27927,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",1,0,1.0,Intersection 3D
+A183,rapprochement,1,-25.7946,-85.3031,35.256,0.8469,0.0637,0.1186,0.4337,M59,M12512,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,0.7778,Proximité
+A184,rapprochement,1,76.963,-63.0622,23.91,0.8349,0.0272,0.6586,0.3972,M949,M19147,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A185,rapprochement,1,113.4845,-81.4059,16.1014,0.7571,-0.0059,0.7939,0.4166,M2569,M31797,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,0.8889,Proximité
+A186,rapprochement,1,61.8308,-50.0075,34.7877,0.7054,0.1817,0.1393,0.5517,M23787,M23867,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A187,rapprochement,1,82.4866,-10.0017,33.7543,0.6799,0.1286,0.4545,0.4986,M27147,M27317,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité
+A188,rapprochement,1,58.4596,-49.9,35.7015,0.4851,0.358,0.2277,0.728,M20587,M23757,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0,0,1.0,Proximité

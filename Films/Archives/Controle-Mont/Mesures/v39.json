@@ -1,0 +1,48 @@
+{
+  "couverture": {
+    "sol": {
+      "n": 275400,
+      "mediane": 0.0,
+      "abs_med": 0.08,
+      "abs_p90": 0.57,
+      "plus_1m": 16873
+    },
+    "bati": {
+      "n": 321968,
+      "mediane": 0.04,
+      "abs_med": 0.21,
+      "abs_p90": 6.78,
+      "plus_1m": 100088
+    }
+  },
+  "stable": {
+    "sol": {
+      "n": 233565,
+      "mediane": 0.0,
+      "abs_med": 0.07,
+      "abs_p90": 0.33,
+      "plus_1m": 5637
+    },
+    "bati": {
+      "n": 205727,
+      "mediane": 0.03,
+      "abs_med": 0.11,
+      "abs_p90": 3.18,
+      "plus_1m": 35228
+    }
+  },
+  "jardin_sol": {
+    "n": 15154,
+    "mediane": 0.0,
+    "abs_med": 0.01,
+    "abs_p90": 0.12,
+    "plus_1m": 185
+  },
+  "jardin_stable": {
+    "n": 14579,
+    "mediane": 0.0,
+    "abs_med": 0.01,
+    "abs_p90": 0.09,
+    "plus_1m": 15
+  }
+}

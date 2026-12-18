@@ -1,0 +1,21 @@
+id,a,b,x,y,z1,z2,dz,distance,jeu,longueur,angle,ouvrage1,ouvrage2,projection_m2,collision_m2,collision,expose1,expose2,meme_axe_xy
+M01,M10249,M16347,-61.5378,-45.0196,33.2076,35.1882,1.9806,0.0,-0.37,1.359,0.0,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0.50283,0.0,0,0.0,1.0,1
+M01,M10239,M16337,-61.2173,-43.7277,34.0782,36.0769,1.9988,0.0,-0.37,1.359,0.0,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0.50283,0.0,0,0.0,1.0,1
+M01,M10229,M16327,-60.8968,-42.4359,35.5905,37.5905,2.0,0.0,-0.37,1.359,0.0,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0.50283,0.0,0,0.0,1.0,1
+M01,M10209,M16307,-60.2558,-39.8522,38.2908,40.2908,2.0,0.0,-0.37,1.359,0.0,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0.50284,0.0,0,0.0,1.0,1
+M01,M10219,M16317,-60.5763,-41.144,37.1401,39.1401,2.0,0.0,-0.37,1.359,0.0,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0.50283,0.0,0,0.0,1.0,1
+M01,M10439,M16162,-38.5088,-50.7068,34.705,36.7187,2.0137,0.0,-0.37,1.4021,0.0,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0.51876,0.0,0,0.0,1.0,1
+M01,M10199,M16297,-59.9353,-38.5603,39.7083,41.7083,2.0,0.0,-0.37,1.3591,0.0,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0.50283,0.0,0,0.0,1.0,1
+M16,M10459,M16182,-37.8678,-48.0345,39.047,40.627,1.58,0.0,-0.37,1.4021,0.0,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0.51875,0.0,0,0.0,0.7778,1
+M16,M10469,M16192,-37.5473,-46.6984,40.665,41.295,0.63,0.0,-0.37,1.402,0.0,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0.51876,0.0,0,0.0,1.0,1
+M16,M10479,M16202,-37.2268,-45.3622,42.4438,42.5438,0.1,0.0,-0.37,1.4021,0.0,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0.51876,0.0,0,0.7778,1.0,1
+M27,M40087,M44047,1.2422,55.4334,48.4292,48.5444,0.1153,0.0,-0.37,1.2145,0.0,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0.44936,0.18013,1,0.5556,1.0,1
+M27,M40077,M44037,2.428,55.4767,48.635,48.7596,0.1245,0.0,-0.37,1.2145,0.0,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0.44936,0.16286,1,0.5556,1.0,1
+M34,M10489,M16212,-36.9063,-44.0261,44.5189,44.6189,0.1,0.0,-0.37,1.4021,0.0,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0.51876,0.0,0,0.6667,1.0,1
+M35,M10449,M16172,-38.1883,-49.3706,36.7324,38.7332,2.0008,0.0,-0.37,1.402,0.0,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0.51875,0.0,0,0.0,1.0,1
+M36,M10497,M16222,-36.5858,-42.6899,46.3597,46.4097,0.05,0.0,-0.37,1.402,0.0,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0.51876,0.50839,1,0.8889,1.0,1
+M38,M10179,M16277,-59.2943,-35.9767,45.0789,47.0789,2.0,0.0,-0.37,1.3591,0.0,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0.50283,0.0,0,0.0,0.7778,1
+M39,M10189,M16287,-59.6148,-37.2685,41.8688,43.8688,2.0,0.0,-0.37,1.359,0.0,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0.50283,0.0,0,0.0,1.0,1
+M40,M10169,M16267,-58.9737,-34.6848,48.8575,50.8575,2.0,0.0,-0.37,1.359,0.0,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0.50283,0.0,0,0.0,0.2222,1
+M41,M10149,M16247,-58.3328,-32.1011,55.1492,57.1492,2.0,0.0,-0.37,1.359,0.0,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0.50283,0.0,0,0.0,0.0,1
+M42,M10159,M16257,-58.6532,-33.393,52.3775,54.3775,2.0,0.0,-0.37,1.359,0.0,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps",0.50283,0.0,0,0.0,0.0,1
