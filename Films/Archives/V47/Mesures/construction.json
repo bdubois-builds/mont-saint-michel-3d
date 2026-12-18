@@ -1,0 +1,95 @@
+{
+  "camera": "V27 • Du jardin au parvis",
+  "frame": 1,
+  "anciens": 6717,
+  "source": "05342976e3d8e147113a36d6515678139db2ef2961f616e7e47284e93adfd920",
+  "objets_ajoutes": [
+    [
+      "V47 • 01 · Massif sous les deux arcades",
+      528,
+      132
+    ],
+    [
+      "V47 • 02 · Parement en assises du mur ouest",
+      93912,
+      23478
+    ],
+    [
+      "V47 • 03 · Glacis en dalles et rive du talus",
+      13680,
+      3420
+    ],
+    [
+      "V47 • 04 · Parapet et contreforts du palier",
+      1568,
+      392
+    ],
+    [
+      "V47 • 05 · Gargouilles de la terrasse",
+      384,
+      96
+    ],
+    [
+      "V47 • 06 · Soubassement sous les logis",
+      1712,
+      434
+    ],
+    [
+      "V47 • 07 · Moellons du jardin des logis",
+      65988,
+      16497
+    ],
+    [
+      "V47 • 08 · Chaperons et exutoires",
+      1552,
+      388
+    ],
+    [
+      "V47 • 09 · Plate-bande contre les logis",
+      528,
+      126
+    ],
+    [
+      "V47 • 10 · Allée en sable et dalles de rive",
+      2198,
+      553
+    ],
+    [
+      "V47 • 11 · Double volée en granit",
+      3096,
+      774
+    ],
+    [
+      "V47 • 12 · Montants et main courante",
+      936,
+      218
+    ],
+    [
+      "V47 • 13 · Rochers sous le Poulain et le parvis",
+      56530,
+      14397
+    ],
+    [
+      "V47 • 14 · Branches et ramures",
+      57876,
+      13962
+    ],
+    [
+      "V47 • 15 · Frondaisons des logis et du versant",
+      578360,
+      289180
+    ],
+    [
+      "V47 • 16 · Buissons dans les failles",
+      154040,
+      77020
+    ]
+  ],
+  "reprises": {
+    "Tribunes et bâtiments monastiques": 18130,
+    "Châtelet et logis": 4466,
+    "Versants et grève du Mont": 320,
+    "sous les dalles": 310
+  },
+  "objets": 6733
+}

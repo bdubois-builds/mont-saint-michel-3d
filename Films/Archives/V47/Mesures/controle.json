@@ -1,0 +1,109 @@
+{
+  "images_integrees": 14,
+  "materiaux": [
+    "Châtelet  •  Assises et encorbellement",
+    "Estran • Murailles",
+    "L’atelier • fer",
+    "L’atelier • noir",
+    "V46 • Feuillage 0",
+    "V46 • Feuillage 1",
+    "V46 • Feuillage 2",
+    "V46 • Feuillage 3",
+    "V46 • Feuillage 4",
+    "V46 • Feuillage 6",
+    "V46 • Feuillage 7",
+    "V46 • Granit de la margelle",
+    "V46 • Grave ocre et sable",
+    "V46 • Humus",
+    "Village  •  Bois ancien",
+    "Village  •  Moellons de granit",
+    "Village  •  Moellons et joints de sable",
+    "Village  •  Pierre taillée"
+  ],
+  "cameras": 7,
+  "objets": {
+    "V47 • 01 · Massif sous les deux arcades": {
+      "triangles": 264,
+      "distance": 15.7736,
+      "image": 1830
+    },
+    "V47 • 02 · Parement en assises du mur ouest": {
+      "triangles": 46956,
+      "distance": 24.3125,
+      "image": 1771
+    },
+    "V47 • 03 · Glacis en dalles et rive du talus": {
+      "triangles": 6840,
+      "distance": 22.2523,
+      "image": 1782
+    },
+    "V47 • 04 · Parapet et contreforts du palier": {
+      "triangles": 784,
+      "distance": 20.4387,
+      "image": 1777
+    },
+    "V47 • 05 · Gargouilles de la terrasse": {
+      "triangles": 192,
+      "distance": 25.6136,
+      "image": 1793
+    },
+    "V47 • 06 · Soubassement sous les logis": {
+      "triangles": 844,
+      "distance": 69.5274,
+      "image": 2304
+    },
+    "V47 • 07 · Moellons du jardin des logis": {
+      "triangles": 32994,
+      "distance": 76.5783,
+      "image": 2304
+    },
+    "V47 • 08 · Chaperons et exutoires": {
+      "triangles": 776,
+      "distance": 75.0037,
+      "image": 2304
+    },
+    "V47 • 09 · Plate-bande contre les logis": {
+      "triangles": 276,
+      "distance": 73.6081,
+      "image": 2304
+    },
+    "V47 • 10 · Allée en sable et dalles de rive": {
+      "triangles": 1092,
+      "distance": 72.4831,
+      "image": 2304
+    },
+    "V47 • 11 · Double volée en granit": {
+      "triangles": 1548,
+      "distance": 73.9349,
+      "image": 2304
+    },
+    "V47 • 12 · Montants et main courante": {
+      "triangles": 500,
+      "distance": 78.4287,
+      "image": 2304
+    },
+    "V47 • 13 · Rochers sous le Poulain et le parvis": {
+      "triangles": 27736,
+      "distance": 21.5363,
+      "image": 1329
+    },
+    "V47 • 14 · Branches et ramures": {
+      "triangles": 29952,
+      "distance": 25.1492,
+      "image": 1369
+    },
+    "V47 • 15 · Frondaisons des logis et du versant": {
+      "triangles": 289180,
+      "distance": 24.75,
+      "image": 1367
+    },
+    "V47 • 16 · Buissons dans les failles": {
+      "triangles": 77020,
+      "distance": 21.2223,
+      "image": 1789
+    }
+  },
+  "image_proche": 1830,
+  "distance_minimale_m": 15.7736,
+  "positions": 2304
+}

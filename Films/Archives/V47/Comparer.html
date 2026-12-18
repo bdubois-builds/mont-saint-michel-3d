@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Du Poulain aux logis · Mont-Saint-Michel</title>
+<style>
+:root {color-scheme:light;--ink:#173a35;--leaf:#235b4f;--pale:#f7f5ed;--rule:#caccbf}
+*{box-sizing:border-box}
+body{background:var(--pale);color:var(--ink);font:16px/1.5 system-ui;margin:0 auto;max-width:1080px;padding:2vh 4vw 5vh}
+h1{font:normal clamp(31px,5.1vw,62px)/1.04 Georgia,serif;letter-spacing:-.03em;margin:15px 0}
+header,nav,.control,footer,.legend{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+header,footer {justify-content:space-between;border-bottom:1px solid var(--rule);font-size:13px;padding:12px 0}
+footer{border-top:1px solid var(--rule);border-bottom:0;margin-top:25px}
+header b {letter-spacing:.12em;font-size:11px}
+a{color:inherit;text-underline-offset:4px}
+nav{padding:4px 0 14px}
+button,select{appearance:auto;background:transparent;font:inherit;font-size:14px;cursor:pointer;border:1px solid var(--rule);border-radius:6px;color:var(--ink);padding:7px 12px}
+button[aria-pressed=true]{background:var(--leaf);color:#fff;border-color:var(--leaf)}
+button:hover{border-color:var(--leaf)}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #a13c13;outline-offset:2px}
+figure{margin:0}
+#view{position:relative;aspect-ratio:5/3;overflow:hidden;background:#143531;isolation:isolate}
+#view img{position:absolute;width:100%;height:100%;display:block;object-fit:contain}
+#split{position:absolute;left:50%;inset-block:0;border-left:2px solid #fff;box-shadow:0 0 4px #0008;pointer-events:none}
+#split:after{content:"◀  ▶";position:absolute;top:50%;transform:translate(-50%,-50%);font:14px/32px system-ui;border-radius:22px;width:50px;text-align:center;color:var(--ink);background:white;box-shadow:0 2px 8px #0004}
+#slider{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;cursor:ew-resize}
+#view:focus-within{outline:3px solid #a13c13;outline-offset:3px}
+.control{justify-content:space-between;font-size:13px;margin-top:9px}
+figcaption{font:normal 20px/1.45 Georgia,serif;margin:15px 0}
+#atlas{max-width:660px;margin:auto}
+#atlas figure{max-width:min(100%,66vh);margin:auto}
+#atlas #view{aspect-ratio:610/554}
+.legend span{display:flex;align-items:center;gap:6px;font-size:13px}
+.legend span:before{content:"";width:11px;height:11px;background:var(--c)}
+p{margin:.7em 0}
+[hidden]{display:none!important}
+@media(max-width:550px){button{font-size:13px;padding:6px 9px}nav{gap:6px}figcaption{font-size:17px}.control a{font-size:12px}.control #hint{order:3;width:100%;text-align:center}header b{font-size:10px}}
+</style>
+<header><b>MONT-SAINT-MICHEL &nbsp; / &nbsp; V47</b><a href="Mont-V47.pdf">Carnet PDF</a></header>
+<h1>Du Poulain aux logis</h1>
+<nav aria-label="Cadrages">
+<button data-shot="Jardin">Jardin des logis</button>
+<button data-shot="Volée">Escalier</button>
+<button data-shot="Seuil">Seuil</button>
+<button data-shot="Sud">Versant sud</button>
+<button data-shot="Arcades">Arcades</button>
+<button data-shot="Roue">Poulain</button>
+<button data-shot="Atlas">Atlas du Mont</button>
+</nav>
+<section id="body">
+<div id="options" hidden>
+<label>Orientation <select id="direction">
+<option>Vue de dessus</option><option>Nord</option><option>Nord-est</option><option>Est</option>
+<option>Sud-est</option><option>Sud</option><option>Sud-ouest</option><option>Ouest</option><option>Nord-ouest</option>
+</select></label>
+<p class="legend"><span style="--c:#375ac4">Tribunes</span><span style="--c:#c13886">Logis</span><span style="--c:#2b8e7e">Abbatiale</span><span style="--c:#fd792c">Merveille</span><span style="--c:#c43e26">Flèche</span></p>
+</div>
+<figure>
+<div id="view">
+<img id="new" alt="Version 47">
+<img id="old" alt="Version 46">
+<div id="split"></div>
+<input type="range" min="0" max="100" value="50" id="slider" aria-label="Part visible de la V46, en pourcentage">
+</div>
+<div class="control"><a href="#" id="left">V46 · avant</a><span id="hint">Glisser sur la vue ou utiliser les flèches</span><a href="#" id="right">V47 · après</a></div>
+<figcaption id="description" aria-live="polite"></figcaption>
+</figure>
+</section>
+<footer><span id="method"></span><a href="Mesures/bilan.json">Mesures</a></footer>
+<script>
+const get=id=>document.getElementById(id);
+const buttons=[...document.querySelectorAll('button[data-shot]')];
+const description={
+ Jardin:"L’arbre prend racine dans une fosse bordée de pierres. Le mur suit le pli de la terrasse jusqu’à l’escalier. Les trois exutoires et les plantations sont des hypothèses de restitution.",
+ Volée:"Deux volées suivent la maçonnerie. Une ouverture dans la main courante dessert le jardin. Plus bas, trois marches rejoignent le dernier palier.",
+ Seuil:"Vue vers le haut. Les piédroits, le linteau et la menuiserie situent le seuil. La porte reste fixe et sa forme est proposée.",
+ Sud:"À gauche, le nouveau glacis rejoint les contreforts existants. Sur la droite, le terrain et les buissons accompagnent la voie du traîneau.",
+ Arcades:"Le sol de la galerie passe sous les deux arcs. Les retours, les joints des dalles et le couronnement sont construits en volume.",
+ Roue:"Sous le Poulain, les appuis et les blocs rocheux épousent le versant. La voie et les façades supérieures proviennent du modèle précédent.",
+ Atlas:"Chaque couleur repère une ancienne matière photographique encore visible. La comparaison aide à choisir les prochains secteurs. La présence d’une couleur ne suffit pas à conclure que la géométrie est incomplète."
+};
+const slider=get('slider'),orient=get('direction');
+slider.oninput=()=>{get('split').style.left=slider.value+'%';get('old').style.clipPath='inset(0 '+(100-slider.value)+'% 0 0)'};
+function show(key){
+ const isMap=key==='Atlas';
+ buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.shot===key)));
+ get('options').hidden=!isMap;
+ get('options').parentNode.id=isMap?'atlas':'body';
+ get('description').textContent=description[key];
+ get('method').textContent=isMap?'Neuf projections orthographiques · image 398':'Cycles · cadrages sélectifs · image 398 · même lumière par paire';
+ const ref=isMap?'Atlas-'+orient.selectedIndex:key;
+ for(const [id,side,tag] of [['new','right','V47'],['old','left','V46']]){
+  const path='Images/'+tag+'-'+ref+'.jpg';
+  get(id).src=path;get(id).alt=tag+' · '+ref;get(side).href=path;
+ }
+ slider.oninput();
+}
+buttons.forEach(b=>b.onclick=()=>show(b.dataset.shot));
+orient.onchange=()=>show('Atlas');
+show('Jardin');
+</script>
+</html>
