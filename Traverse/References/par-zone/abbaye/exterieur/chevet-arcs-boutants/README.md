@@ -153,3 +153,9 @@ Ajout de 48 photos libres/vérifiées dans `commons/pinacles/` (`cc4_*.jpg`, red
 - `abbaye/exterieur/chevet-arcs-boutants/commons/pinacles/cc4_3bbd207571.jpg` : très gros plan à hauteur d'œil sur trois pinacles du chevet (rangs interne et externe, crochets et fleurons) face à la baie (2592x1944) (Wikimedia Commons, Francesco Bandarin, CC BY-SA 3.0 igo)
 - `abbaye/exterieur/chevet-arcs-boutants/commons/pinacles/cc4_efcdae9a19.jpg` : contre-plongée verticale sur les pinacles et gargouilles du chevet en silhouette (4272x2848) (Wikimedia Commons, John Samuel, CC BY-SA 4.0)
 <!-- PASSE4-20261217-END -->
+
+<!-- PASSE5-20261218-BEGIN -->
+## Complément du 18 déc. 2026 (5e passe) : dessins cotés de pinacles isolés
+
+Recherche de dessins de détail cotés d'un pinacle isolé de l'abbaye sur Wikimedia Commons (planches de Corroyer, 1877), Internet Archive (Corroyer, Gout) et POP Mémoire. Les planches trouvées sont des plans d'ensemble, des coupes générales (cloître, Merveille, chœur) ou des plans du chevet au niveau du triforium où les pinacles et culées n'apparaissent qu'en coupe horizontale. Aucun dessin de détail coté d'un pinacle isolé n'a été trouvé ; rien n'a été ajouté.
+<!-- PASSE5-20261218-END -->

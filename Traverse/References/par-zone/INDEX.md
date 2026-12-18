@@ -354,3 +354,19 @@ Collecte ciblée sur les pinacles gothiques de l'abbaye (chevet flamboyant, arcs
 | `abbaye/exterieur/toitures-vues-hautes` | 31 | +5 | 36 |
 | `abbaye/exterieur/tourelle-escalier` | 15 | +2 | 17 |
 <!-- PASSE4-20261217-END -->
+
+<!-- PASSE5-20261218-BEGIN -->
+## Complément du 18 déc. 2026 (5e passe) : ruelles du bourg, tours Basse et Denis, vues vers le bas, dessins de pinacles, accès à Notre-Dame-sous-Terre
+
+1 photo nouvelle, de Wikimedia Commons (CC BY-SA 4.0). Doublons écartés par titre Commons, identifiant Panoramax, référence POP et comparaison d'empreinte visuelle avec les images déjà présentes.
+
+| Cible | Partie | Ajouts |
+|---|---|---|
+| 1. Ruelles et extérieurs du bourg (ruelle des Cocus, venelle de Mal Clos, ruelle des Pieds Rouges, escalier de la Poste, extérieur du Logis Tiphaine) | [village/ruelles-escaliers](village/ruelles-escaliers/README.md), [village/maisons-remarquables](village/maisons-remarquables/README.md) | aucune image libre nouvelle identifiable |
+| 2. Tour Basse et tour Denis | [remparts/tour-basse](remparts/tour-basse/README.md), [remparts/tour-denis](remparts/tour-denis/README.md) | aucune image libre nouvelle identifiable |
+| 3. Vues depuis un palier vers le bas des escaliers | [village/ruelles-escaliers](village/ruelles-escaliers/README.md) | 1 Wikimedia Commons (`commons/vues-vers-le-bas/cc5_2a9c88ff4f.jpg`) : vue plongeante sur le Grand Degré le long du rempart, prise en hauteur, pas depuis un palier |
+| 4. Dessins cotés de pinacles isolés de l'abbaye | [abbaye/exterieur/chevet-arcs-boutants](abbaye/exterieur/chevet-arcs-boutants/README.md) | aucun dessin de détail de pinacle isolé trouvé |
+| 5. Escaliers d'accès et entrée de la chapelle Notre-Dame-sous-Terre | [abbaye/interieur/crypte-notre-dame-sous-terre](abbaye/interieur/crypte-notre-dame-sous-terre/README.md) | aucune image libre nouvelle ; les deux photos d'entrée déjà présentes (`ND Sous Terre - Entree (01)` et `(02)`) restent les seules vues de l'accès |
+
+**Encore mince** : les cinq cibles ci-dessus restent lacunaires, sauf l'ajout d'une vue plongeante sur le Grand Degré.
+<!-- PASSE5-20261218-END -->

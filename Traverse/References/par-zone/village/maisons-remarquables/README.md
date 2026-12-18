@@ -104,3 +104,9 @@ Photos ajoutées : 2 POP Mémoire. Source, auteur et licence de chacune dans `ma
 
 Images de vidéos YouTube rangées dans `video/` (hors dépôt, jamais versionnées) : 1 (cleared=yes : 0, cleared=no : 1). URL, horodatage, chaîne et statut dans `documents/video-refs/frames.csv`.
 <!-- PASSE2-20261217-END -->
+
+<!-- PASSE5-20261218-BEGIN -->
+## Complément du 18 déc. 2026 (5e passe) : extérieur du Logis Tiphaine
+
+Les 44 photos Commons nouvelles examinées sous « Logis Tiphaine » montrent l'intérieur du musée (mobilier, armures, salles). Aucune vue extérieure nouvelle n'a été trouvée sur Commons, Panoramax ou POP. L'extérieur reste documenté par les quelques vues déjà présentes (façade, blason, jardin).
+<!-- PASSE5-20261218-END -->

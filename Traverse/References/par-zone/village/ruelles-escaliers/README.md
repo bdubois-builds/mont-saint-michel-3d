@@ -132,3 +132,15 @@ Images de vidéos YouTube rangées dans `video/` (hors dépôt, jamais versionn�
 
 - `village/ruelles-escaliers/commons/vues-vers-le-bas/cc3_4278ce2836.jpg` : vue prise en hauteur, regardant vers le bas le long du chemin au pied du rempart : mur haut, végétation, promeneurs en contrebas (Wikimedia Commons, Kamel15, CC BY-SA 3.0)
 <!-- PASSE3-20261217-END -->
+
+<!-- PASSE5-20261218-BEGIN -->
+## Complément du 18 déc. 2026 (5e passe)
+
+**Ruelles nommées** : recherches sur Wikimedia Commons (recherches et géolocalisation), Panoramax (séquences du bourg) et POP Mémoire. Aucune photo libre nouvelle n'a pu être rattachée avec certitude à la ruelle des Cocus, à la venelle de Mal Clos, à la ruelle des Pieds Rouges ou à l'escalier de la Poste. Les vues Panoramax non encore utilisées sont surtout des devantures de boutiques de la Grande Rue.
+
+**Vues vers le bas (type B)** : 1 photo Wikimedia Commons ajoutée dans `commons/vues-vers-le-bas/`.
+
+- `village/ruelles-escaliers/commons/vues-vers-le-bas/cc5_2a9c88ff4f.jpg` : vue plongeante sur le Grand Degré le long de la muraille de l'abbaye, prise en hauteur depuis le chemin de ronde ou la terrasse : longue volée de marches, parapets, passage latéral et porche en haut des marches (Wikimedia Commons, « Le Mont-Saint-Michel entlang der Stadtmauer 08.jpg », Zairon, CC BY-SA 4.0, 1920×1340). Ce n'est pas une vue prise depuis un palier d'escalier.
+
+Les autres clichés d'escaliers examinés (Grand Degré, escalier du chemin de ronde, escaliers de l'abbaye) sont pris en montée ou de côté. Aucune vue libre prise depuis un palier et regardant vers le bas des marches n'a été confirmée.
+<!-- PASSE5-20261218-END -->
