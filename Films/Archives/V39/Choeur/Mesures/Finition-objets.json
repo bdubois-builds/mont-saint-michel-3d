@@ -1,0 +1,188 @@
+{
+ "emplacements": {
+  "Élévation 00 • grande arcade, triforium et verrière": [
+   0,
+   2,
+   4,
+   5,
+   6
+  ],
+  "Élévation 01 • grande arcade, triforium et verrière": [
+   0,
+   2,
+   4,
+   5,
+   6
+  ],
+  "Élévation 02 • grande arcade, triforium et verrière": [
+   0,
+   2,
+   4,
+   5,
+   6
+  ],
+  "Élévation 03 • grande arcade, triforium et verrière": [
+   0,
+   2,
+   4,
+   5,
+   6
+  ],
+  "Élévation 04 • grande arcade, triforium et verrière": [
+   0,
+   2,
+   4,
+   5,
+   6
+  ],
+  "Élévation 05 • grande arcade, triforium et verrière": [
+   0,
+   2,
+   4,
+   5,
+   6
+  ],
+  "Élévation 06 • grande arcade, triforium et verrière": [
+   0,
+   2,
+   4,
+   5,
+   6
+  ],
+  "Élévation 07 • grande arcade, triforium et verrière": [
+   0,
+   2,
+   4,
+   5,
+   6
+  ],
+  "Élévation 08 • grande arcade, triforium et verrière": [
+   0,
+   2,
+   4,
+   5,
+   6
+  ],
+  "Élévation 09 • grande arcade, triforium et verrière": [
+   0,
+   2,
+   4,
+   5,
+   6
+  ],
+  "Élévation 10 • grande arcade, triforium et verrière": [
+   0,
+   2,
+   4,
+   5,
+   6
+  ],
+  "Chevet • cadres des verrières et des chapelles": [
+   0,
+   1,
+   2
+  ],
+  "Rond-point • meneaux et remplages extérieurs": [
+   0
+  ],
+  "Travée 01 • chapelles du déambulatoire": [
+   0,
+   2,
+   4,
+   5,
+   6
+  ],
+  "Travée 02 • chapelles du déambulatoire": [
+   0,
+   2,
+   4,
+   5,
+   6
+  ],
+  "Travée 03 • chapelles du déambulatoire": [
+   0,
+   2,
+   4,
+   5,
+   6
+  ],
+  "Travée 04 • chapelles du déambulatoire": [
+   0,
+   2,
+   4,
+   5,
+   6
+  ],
+  "Travée 05 • chapelle axiale": [
+   0,
+   2,
+   4,
+   5,
+   6
+  ],
+  "Travée 06 • chapelles du déambulatoire": [
+   0,
+   2,
+   4,
+   5,
+   6
+  ],
+  "Travée 07 • chapelles du déambulatoire": [
+   0,
+   2,
+   4,
+   5,
+   6
+  ],
+  "Travée 08 • chapelles du déambulatoire": [
+   0,
+   2,
+   4,
+   5,
+   6
+  ],
+  "Travée 09 • chapelles du déambulatoire": [
+   0,
+   2,
+   4,
+   5,
+   6
+  ]
+ },
+ "materiaux": {
+  "Taille fine • granit de la Merveille • revers": "V39 • Taille fine • granit de la Merveille • revers",
+  "Joints clairs • chaux et sable • revers": "V39 • Joints clairs • chaux et sable • revers",
+  "Granit blond • piles du chœur • revers": "V39 • Granit blond • piles du chœur • revers",
+  "Pierre ocrée du triforium • revers": "V39 • Pierre ocrée du triforium • revers",
+  "Baie • Chevet • granite appareillé des baies": "V39 • granite appareillé des baies",
+  "Baie • Chevet • appuis patinés": "V39 • appuis patinés",
+  "Baie • Chevet • moulures blondes": "V39 • moulures blondes",
+  "Baie • Chevet • claveaux gris": "V39 • claveaux gris",
+  "Baie • Chevet • granite des meneaux extérieurs": "V39 • granite des meneaux extérieurs",
+  "Voûtains du déambulatoire • revers": "V39 • Voûtains du déambulatoire • revers"
+ },
+ "terrasse": {
+  "assise": 90.57,
+  "aire_brute": 461.422,
+  "aire_nette": 342.097,
+  "surface_traitee": 342.097,
+  "appuis_isoles": 10,
+  "feuilles": 350,
+  "longueur_joints_m": 547.596,
+  "pente": 0.0036
+ },
+ "lots": {
+  "Zinc • Bacs à patine variable": [
+   2874,
+   958
+  ],
+  "Zinc • Joints debout et agrafures": [
+   13242,
+   2802
+  ],
+  "Zinc • Relevés et solins": [
+   7920,
+   1980
+  ]
+ }
+}

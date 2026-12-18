@@ -1,0 +1,101 @@
+{
+ "Parement": {
+  "pixels": 98985,
+  "avant": {
+   "diffus_lineaire": [
+    0.03186,
+    0.03806,
+    0.04646
+   ],
+   "diffus_sRGB": [
+    49.97008,
+    54.88972,
+    60.86342
+   ],
+   "luminance": 0.03153,
+   "direct": 0.7204,
+   "indirect": 0.03297
+  },
+  "apres": {
+   "diffus_lineaire": [
+    0.14477,
+    0.12875,
+    0.10808
+   ],
+   "diffus_sRGB": [
+    106.22372,
+    100.48719,
+    92.43317
+   ],
+   "luminance": 0.1229,
+   "direct": 0.71726,
+   "indirect": 0.04345
+  }
+ },
+ "Dentelle": {
+  "pixels": 663085,
+  "avant": {
+   "diffus_lineaire": [
+    0.22338,
+    0.18809,
+    0.13526
+   ],
+   "diffus_sRGB": [
+    130.04196,
+    120.07915,
+    102.86705
+   ],
+   "luminance": 0.1886,
+   "direct": 0.83007,
+   "indirect": 0.0568
+  },
+  "apres": {
+   "diffus_lineaire": [
+    0.22339,
+    0.18809,
+    0.13526
+   ],
+   "diffus_sRGB": [
+    130.04257,
+    120.07948,
+    102.86719
+   ],
+   "luminance": 0.18872,
+   "direct": 0.83005,
+   "indirect": 0.05736
+  }
+ },
+ "Vitraux": {
+  "pixels": 28505,
+  "avant": {
+   "diffus_lineaire": [
+    0.02188,
+    0.03404,
+    0.04059
+   ],
+   "diffus_sRGB": [
+    40.696,
+    51.76172,
+    56.76111
+   ],
+   "luminance": 0.03499,
+   "direct": 0.57359,
+   "indirect": 0.01885
+  },
+  "apres": {
+   "diffus_lineaire": [
+    0.0283,
+    0.03983,
+    0.04424
+   ],
+   "diffus_sRGB": [
+    46.88365,
+    56.20648,
+    59.35243
+   ],
+   "luminance": 0.04159,
+   "direct": 0.59339,
+   "indirect": 0.02172
+  }
+ }
+}

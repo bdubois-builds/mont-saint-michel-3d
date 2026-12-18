@@ -1,0 +1,650 @@
+{
+ "origine": "e8a4a83370743e9ab5f9da0fe7a483f19916a4baf91a4f45ec4c8f2efb4a091d",
+ "master": "8790991f39f391c8f132d29b0c880e7d8e1a3e20fc8444438c8b7f90b2507144",
+ "reprises": {
+  "emplacements": {
+   "Élévation 00 • grande arcade, triforium et verrière": [
+    0,
+    2,
+    4,
+    5,
+    6
+   ],
+   "Élévation 01 • grande arcade, triforium et verrière": [
+    0,
+    2,
+    4,
+    5,
+    6
+   ],
+   "Élévation 02 • grande arcade, triforium et verrière": [
+    0,
+    2,
+    4,
+    5,
+    6
+   ],
+   "Élévation 03 • grande arcade, triforium et verrière": [
+    0,
+    2,
+    4,
+    5,
+    6
+   ],
+   "Élévation 04 • grande arcade, triforium et verrière": [
+    0,
+    2,
+    4,
+    5,
+    6
+   ],
+   "Élévation 05 • grande arcade, triforium et verrière": [
+    0,
+    2,
+    4,
+    5,
+    6
+   ],
+   "Élévation 06 • grande arcade, triforium et verrière": [
+    0,
+    2,
+    4,
+    5,
+    6
+   ],
+   "Élévation 07 • grande arcade, triforium et verrière": [
+    0,
+    2,
+    4,
+    5,
+    6
+   ],
+   "Élévation 08 • grande arcade, triforium et verrière": [
+    0,
+    2,
+    4,
+    5,
+    6
+   ],
+   "Élévation 09 • grande arcade, triforium et verrière": [
+    0,
+    2,
+    4,
+    5,
+    6
+   ],
+   "Élévation 10 • grande arcade, triforium et verrière": [
+    0,
+    2,
+    4,
+    5,
+    6
+   ],
+   "Chevet • cadres des verrières et des chapelles": [
+    0,
+    1,
+    2
+   ],
+   "Rond-point • meneaux et remplages extérieurs": [
+    0
+   ],
+   "Travée 01 • chapelles du déambulatoire": [
+    0,
+    2,
+    4,
+    5,
+    6
+   ],
+   "Travée 02 • chapelles du déambulatoire": [
+    0,
+    2,
+    4,
+    5,
+    6
+   ],
+   "Travée 03 • chapelles du déambulatoire": [
+    0,
+    2,
+    4,
+    5,
+    6
+   ],
+   "Travée 04 • chapelles du déambulatoire": [
+    0,
+    2,
+    4,
+    5,
+    6
+   ],
+   "Travée 05 • chapelle axiale": [
+    0,
+    2,
+    4,
+    5,
+    6
+   ],
+   "Travée 06 • chapelles du déambulatoire": [
+    0,
+    2,
+    4,
+    5,
+    6
+   ],
+   "Travée 07 • chapelles du déambulatoire": [
+    0,
+    2,
+    4,
+    5,
+    6
+   ],
+   "Travée 08 • chapelles du déambulatoire": [
+    0,
+    2,
+    4,
+    5,
+    6
+   ],
+   "Travée 09 • chapelles du déambulatoire": [
+    0,
+    2,
+    4,
+    5,
+    6
+   ]
+  },
+  "materiaux": {
+   "Taille fine • granit de la Merveille • revers": "V39 • Taille fine • granit de la Merveille • revers",
+   "Joints clairs • chaux et sable • revers": "V39 • Joints clairs • chaux et sable • revers",
+   "Granit blond • piles du chœur • revers": "V39 • Granit blond • piles du chœur • revers",
+   "Pierre ocrée du triforium • revers": "V39 • Pierre ocrée du triforium • revers",
+   "Baie • Chevet • granite appareillé des baies": "V39 • granite appareillé des baies",
+   "Baie • Chevet • appuis patinés": "V39 • appuis patinés",
+   "Baie • Chevet • moulures blondes": "V39 • moulures blondes",
+   "Baie • Chevet • claveaux gris": "V39 • claveaux gris",
+   "Baie • Chevet • granite des meneaux extérieurs": "V39 • granite des meneaux extérieurs",
+   "Voûtains du déambulatoire • revers": "V39 • Voûtains du déambulatoire • revers"
+  },
+  "terrasse": {
+   "assise": 90.57,
+   "aire_brute": 461.422,
+   "aire_nette": 342.097,
+   "surface_traitee": 342.097,
+   "appuis_isoles": 10,
+   "feuilles": 350,
+   "longueur_joints_m": 547.596,
+   "pente": 0.0036
+  },
+  "lots": {
+   "Zinc • Bacs à patine variable": [
+    2874,
+    958
+   ],
+   "Zinc • Joints debout et agrafures": [
+    13242,
+    2802
+   ],
+   "Zinc • Relevés et solins": [
+    7920,
+    1980
+   ]
+  }
+ },
+ "verifications": {
+  "images": 338,
+  "objets": 6452,
+  "absentes": [],
+  "duree": [
+   1,
+   2304
+  ],
+  "monde": "Éclaircie • 48° || ciel Poly Haven",
+  "animation": [
+   [
+    1,
+    "V27 • Du jardin au parvis",
+    [
+     -0.66683,
+     -0.104,
+     -0.73792,
+     -31.45816,
+     -0.74521,
+     0.09306,
+     0.6603,
+     29.6936,
+     0.0,
+     0.99021,
+     -0.13955,
+     63.67652,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    22.88527,
+    0.81358402967453
+   ],
+   [
+    131,
+    "V27 • Du jardin au parvis",
+    [
+     -0.07266,
+     -0.45191,
+     -0.8891,
+     -36.82265,
+     -0.99736,
+     0.03292,
+     0.06478,
+     28.75242,
+     0.0,
+     0.89145,
+     -0.45311,
+     64.05105,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    20.02462,
+    0.9779970049858093
+   ],
+   [
+    398,
+    "V27 • Du jardin au parvis",
+    [
+     -0.99508,
+     -0.03157,
+     -0.09391,
+     -51.73262,
+     -0.09908,
+     0.31707,
+     0.94321,
+     20.7853,
+     0.0,
+     0.94788,
+     -0.31864,
+     62.52079,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    22.26295,
+    1.0856959819793701
+   ],
+   [
+    710,
+    "V27 • Du jardin au parvis",
+    [
+     -0.82904,
+     -0.20508,
+     -0.52022,
+     -56.63747,
+     -0.55918,
+     0.30405,
+     0.77128,
+     14.84942,
+     0.0,
+     0.93032,
+     -0.36674,
+     65.51788,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    23.37842,
+    1.0787949562072754
+   ],
+   [
+    1152,
+    "V27 • Du jardin au parvis",
+    [
+     -0.28529,
+     -0.24942,
+     -0.92542,
+     -73.27187,
+     -0.95844,
+     0.07424,
+     0.27546,
+     1.43401,
+     0.0,
+     0.96555,
+     -0.26023,
+     67.71059,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    20.03713,
+    0.7237799763679504
+   ],
+   [
+    1458,
+    "V27 • Du jardin au parvis",
+    [
+     0.24023,
+     -0.20481,
+     -0.94886,
+     -72.56322,
+     -0.97072,
+     -0.05069,
+     -0.23482,
+     -16.97494,
+     0.0,
+     0.97749,
+     -0.21099,
+     78.26144,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    21.32418,
+    0.5590450167655945
+   ],
+   [
+    1800,
+    "V27 • Du jardin au parvis",
+    [
+     0.27564,
+     -0.17589,
+     -0.94503,
+     -54.01895,
+     -0.96126,
+     -0.05043,
+     -0.27098,
+     -15.11159,
+     0.0,
+     0.98312,
+     -0.18297,
+     80.75375,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    22.11024,
+    0.5163900256156921
+   ],
+   [
+    2031,
+    "V27 • Du jardin au parvis",
+    [
+     0.27521,
+     -0.256,
+     -0.92667,
+     -43.61192,
+     -0.96138,
+     -0.07328,
+     -0.26527,
+     -12.88582,
+     0.0,
+     0.96389,
+     -0.26629,
+     81.71736,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    19.87096,
+    0.5650860071182251
+   ],
+   [
+    2304,
+    "V27 • Du jardin au parvis",
+    [
+     0.26789,
+     -0.10718,
+     -0.95747,
+     -36.14761,
+     -0.96345,
+     -0.0298,
+     -0.26622,
+     -10.57328,
+     0.0,
+     0.99379,
+     -0.11125,
+     81.73,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    23.98846,
+    0.6095719933509827
+   ]
+  ],
+  "maillages": {
+   "Merveille": "37e334ad597a9dba90f9443691bb0cb088facb9ff538bb6312fcf1b55ff1b180",
+   "Abbatiale": "4dc53089292f33d49194eea517c2fe38278a628efe8d99741c55bbae1aed4dcf",
+   "Châtelet et logis": "f64f1d740c2308d77ed178688cc2bf29c7a72caabd159d412b98b8ed5a85a52c",
+   "Tribunes et bâtiments monastiques": "0a62959aafd75289e6921ce5ea032e35f072e4e1bfaae404e413f7b025747749",
+   "Arcs-boutants • 01": "b96727dfe48ed715c2818865efd60e34b614d590e712e5c6fb4df931edb913fd",
+   "Arcs-boutants • 02": "8e405f53977ee26006f308719d4786c5c02fe6b804737f04827acc96f31a5bbb",
+   "Escalier de dentelle": "e263734e75976f643f0efed90587963f1a049710da3a2680a451e738592a3099",
+   "Arcs-boutants • 04": "a7f8af6e679e1df418c62d6bcbb2f57cf4a33ff784567f828eb12a98c9bad5f4",
+   "Arcs-boutants • 05": "045537bade48c8fad0ddac67b7f5e0abe3c0ba7f6f85b716135fd38abe382993",
+   "Arcs-boutants • 06": "43bf29707049ccd716a3636ec0390d4795de2cb6630cbbdea085f870fa774995",
+   "Arcs-boutants • 07": "520c0d921dd67d477a46089875f52d5562de60c84971fe7688c95845750d7821",
+   "Arcs-boutants • 08": "ebe140b3f9bd3720c4480e89b0188c109dd9c865d654b5e60eb0c22018ea86f7",
+   "Arcs-boutants • 09": "04cc99185db257fb1fd13e34542aa6596d7418f6fdd8f524008e087fce57f8db",
+   "Arcs-boutants • 10": "17bb144e252dce84bc81cbd177f4c3ed0c7d9e574e50f37f85856a113c4024e1",
+   "Chevet • terrasse, balustrade et appuis des arcs-boutants": "34a78d81997ae9cbd3cbc692b15c34daa5f977918e4069713d9168edb8bb0047",
+   "Chevet • pinacles et corbeaux des chapelles": "a937ed41dd2facfb5dad7112b01c0293aa9840d5ff708e2fd40a1a3510947245",
+   "Chevet • claveaux, chaperons et retombées": "bd84c5e29eda6a87f3b986424a65cff069e4f04d6ce827b08ddead19e35f57c3",
+   "Chevet • remplages de la terrasse des pinacles": "f02278d784cf14eac42336b79e161b8ae30391247ac8561b68e164048753bf7f",
+   "Chevet • éperon et gâble de la Dentelle": "0900468f8a5efc2116f656ec352143bef026d602068ef468f17cc4796e248216",
+   "Chevet • éperon de rive E01": "6964b48126f6bb9d5ec7464fcd6a79d3a3aee438c21e75436388b1bb96787af8",
+   "Chevet • éperon de rive E02": "9a1fd99bc90ca186e14687e59e1e3852d0674c3b40d5571ce6d7c6dd6f54d51f",
+   "Élévation 00 • grande arcade, triforium et verrière": "7bce0972c950eac30b74aee41a02f0827e62f06a987d4365f2d8645ee14dd965",
+   "Élévation 01 • grande arcade, triforium et verrière": "ce86c9f7823b4da1468d2099837b48ae9f464c0c167549d0411f7dd1ba04ea03",
+   "Élévation 02 • grande arcade, triforium et verrière": "5ce888e4372565a0389b92f9281d0710274ab95158326cd5f0541919a0c6aab9",
+   "Élévation 03 • grande arcade, triforium et verrière": "9c5834c5d7c13029a0a98cd67f8e4d12d50ce2511951882061c0e8f847ac8625",
+   "Élévation 04 • grande arcade, triforium et verrière": "b4e197c0a03215baf8e449179c207103799d1980c9f82483a2473b379f565bce",
+   "Élévation 05 • grande arcade, triforium et verrière": "57caebb8d89dd5413abeac29b9ae00f6b1c9d18979295c0b03c4753fdc1667aa",
+   "Élévation 06 • grande arcade, triforium et verrière": "428c55e07f3101aff7ebb05d7f8c8c3544d9fc7dcf75d8ee40e391b21768dabb",
+   "Élévation 07 • grande arcade, triforium et verrière": "a5404e71c751d1b91c351111b4d52dcb2e4b75aadea81bef5e61b5f57dcb2a3e",
+   "Élévation 08 • grande arcade, triforium et verrière": "c8d876e00935e79ba281b2341ec50c6e8cf62444281e907926461b4c5148ab53",
+   "Élévation 09 • grande arcade, triforium et verrière": "4e4278a8809de4568e4476dceff694bc41edfb504990f811c6ffef896aec8efa",
+   "Élévation 10 • grande arcade, triforium et verrière": "195e9e529d402d4bf4ec27d6583ac1ad8da0c2c6ef30f697ea8ec5b65884ad6c",
+   "Chevet • cadres des verrières et des chapelles": "96f36b904b09dab67b176b87e86483ad275c8539ba79629251d1bed4a4547679",
+   "Travée 01 • chapelles du déambulatoire": "4d29b12b2d9c91657bb04d79dbacd7781343f56b925fb28e96c1a753f2d5e99f",
+   "Travée 02 • chapelles du déambulatoire": "cad669002ec252142dd88cf5c9f6e61bbc0958b40022b05e9e9dc3c91598ef15",
+   "Travée 03 • chapelles du déambulatoire": "a3f7f12b64e4b1a5a392634b4713751e3303ed834e61bb9d81b2cf37401b30f5",
+   "Travée 04 • chapelles du déambulatoire": "d8289e9a920d8b8e99fad3027911598663cf193e7d654151f157402a54076d84",
+   "Travée 05 • chapelle axiale": "141b9d75f24172efcc6c882c9b3ca42a31571ce80a42746de57bbfe0a6efe243",
+   "Travée 06 • chapelles du déambulatoire": "d4bf677cc0b88bce050f76ab451b96e4e60b9747b6f6a2587759242660800686",
+   "Travée 07 • chapelles du déambulatoire": "e38cdf7ed7b9ee85e444729d7c6336dd47293e472824b9b86bec8cfdfb5f284a",
+   "Travée 08 • chapelles du déambulatoire": "30ec841638dfc4d92f6ec2319f00cbf86bdcac0018693c0325fe7a9cecfacb9f",
+   "Travée 09 • chapelles du déambulatoire": "8bc2500a5b57b0611ce01cd5af18fc76899b159bcd9ee75bad7f651791782d36",
+   "Porte des Fanils • corps de garde": "63f513f73976a28c147896bf9cefa36e875f18760f56cfed15120fcbf82861b4",
+   "Porte des Fanils • vantaux": "9090a054966cb265cd2a9d6442722ed7bd130e52fd5369c50241964bee34e575",
+   "Logis des Fanils • arcades et berceau du passage": "3ba5fdb6072982de300cf8996d9f5e5ea42989ce58690a14c94767030b867637",
+   "Logis des Fanils • drapeau": "24a06e61e8f1de41b96b71b2e7699492a96118cdd9d79b6c78c7bda6ae1994e0",
+   "Fanils • fenêtres du logis sur cour": "d217e2563b9c6eae3c784ee4c1600f787cf42a51ab11738286475679d88ac265",
+   "Fanils • fenêtres du logis sur cour • vitrage": "b71e23bf925cd83f343e718d4143bc9d5ae61d468ccb729dfce4f8e59d400be4",
+   "Pinacle • I01": "c7c23149e8a72d59be0e55846e4c8a01cf2407044fc90a74bdeeccba9c2ae68b",
+   "Pinacle • M01": "58861899b58a2ce60f1a82f873506d883b9ad96e7f0c862f3beffbdeafc39478",
+   "Pinacle • E01": "72bf75f850c2920d00ce677ccd5dc4e55623844f5c7938d44de8f07a76737bc7",
+   "Pinacle • I02": "c6a9d0725884c588720d30c4008b25e49f2f0703f0be2b4f03ba103e306a8be5",
+   "Pinacle • M02": "3dc63c1da2db73e338b5b5e88e90a00abba31112725e2c9f50bc2bc4006144bf",
+   "Pinacle • E02": "3705844b7d622bbc61ed9cf1c29bfd66e4a2177eb88b8042e690b38fc818ec2c",
+   "Pinacle • M03-1": "506199919809432decf0028cb9e57480ef1b22b6c21cfa2212f75180baaba163",
+   "Pinacle • M03+1": "f941da1a66ee9f972dc6de8b8a9580a14b2aa53975e96fec0030aeceed9bc4ba",
+   "Pinacle • E03": "b460755e33ae9f70cc884c0bb8dfa122f648d4fc0bb45efc2700463c758b746f",
+   "Pinacle • I04": "c9e1b53bdea2181a370355bf11924dedcd035f7e43ef13a3392a513a7d176541",
+   "Pinacle • M04": "ecb313428620e6ac012e6170d8a87dd9d9fb3e3253b9d111b036e7b5b3b1ff1b",
+   "Pinacle • E04": "89646262456f103e9d607e5f8e784cc663dc3e8f00573b7090a2607d54fd5b73",
+   "Pinacle • I05": "351dd4dc9aa52a2345ae26b3f7bd43a37088b6871c9dce40bd6c242be8c20c99",
+   "Pinacle • M05": "1ead88f2766f19f0d7934a0ffbfdcfaf24647b47a408a2366bb9e8f1fc8cfd7c",
+   "Pinacle • E05": "4bc4a7279714c35f1180e0469a78d276a2801ddc4e2fe06ab2e026048b6e12b0",
+   "Pinacle • I06": "a2957d32c5a39900f1ddf0091d292347bc282750283b8442fa2f8737c26e5e7e",
+   "Pinacle • M06": "feee3cc6407badd247c21d44cc42a591e9b7549cff8060c207a3d33f8be1c08f",
+   "Pinacle • E06": "3d35da1aee5770f110db974ea9dbb2da7568bca133532cd03e30696ce2ca1853",
+   "Pinacle • I07": "0b4fbc65a7c14bc723f82f8b98e679c39cc91ab397589795ca6880887baefeab",
+   "Pinacle • M07": "8ad954a478991baba39447dfed3a25b8f55fbf41f702db489723e0a0d69d9f03",
+   "Pinacle • E07": "516345541ab8d484f6053e6e51032bb58f78f114cad21389f8f9225a8dad8351",
+   "Pinacle • I08": "1b4998cc8efbd15e07adf3723ce3fa97500bfa11da04908e328f3f13e9570059",
+   "Pinacle • M08": "42a653a0ef5c7729f9ce435ea4a8523200a2e5435baa9e0205fa62d47c93fe8d",
+   "Pinacle • E08": "12002b051308c0dde4d1f065f0582455822aad6de8fb53e5e3c74226eb452dce",
+   "Pinacle • I09": "5fa212b68ba105d7d834176fa50f18ab5e26d9a6e826a37eb525bfcd7e3eff7b",
+   "Pinacle • M09": "c904ff4c81d6819d854214ddba2b3a83b2ff4bfc3c107fb78953c606ca6d2722",
+   "Pinacle • E09": "930f41ccabf89179038ae7ed35b45463d7dad379b9a99d26b6fc116fbe56d4c7",
+   "Pinacle • I10": "dadbc4f3562ec7769f0f4ca01e2bffaa27525101d61fb54bc573d64789837a43",
+   "Pinacle • M10": "3714eea4cc0cab44470fceaa87976cae27d458cd3d5d563dffca8be427d0208c",
+   "Pinacle • E10": "f1c39524b582ff930c0b2bd65f723f6b11abb3215c41459d2e5e41cdf6fae692",
+   "Pinacle • R01": "288f0ad0c1fd6186793927b4274ac292f781e48f2f00f6b82edec89b8850331c",
+   "Pinacle • R02": "78449319e55366471cccf03722046322ef6d87e99d493ec39691472c6964b95f",
+   "Pinacle • R03": "25be191a2244667b95b5ed97418a39736062005ce45dbf12cd90c9059f0bd84c",
+   "Pinacle • R04": "e9d66b4afc45a2d3afc1c6bcf48244fac4e93f141d8e7b73d881fd05c5b5046b",
+   "Pinacle • R05": "903f5da1c49d63168d88f2986bf026345f185a4ec1d47c8285ae9f68fcc540d8",
+   "Pinacle • R06": "62bfbbc35ac0bd5d5fa0a05bdd425d2c6b2fecbf79af6f94763166e3e6606e2a",
+   "Pinacle • R07": "ebeddd3e35c0a8bc8118a9cb494089959e447abaf7c101aeb45be1e30546b8c2",
+   "Pinacle • R08": "d0c1a43330d57cce4c5230c0cdcae22a97afb7df2c5dfc725adc5c45a1c0554c",
+   "Pinacle • R09": "45fa1da782e07c7853100f6980f521f39cb00797e72b6ee78ca1a4b78c137e63",
+   "Pinacle • R10": "b549e73c811e36668ac72d1d0a696bf301fbb91d0135a221a50fc48988a47234",
+   "Logis V35 • Modillons du front sud-est": "12cca27a791574649cc2a92b5b85ce9b55715e0e6711b45ae84938c2c918b3f3",
+   "Logis V35 • Trente et une arcatures en retrait": "04008c70bf37739c6e92501a4eee3dc063c8fc062c1b74c11db5b591842a019c",
+   "Logis V35 • Embrasures et traverses": "b912a01bc60a56459068d23a4d4d566adb4857ef753d52fcfb0f30b447374f52",
+   "Logis V35 • Glacis du contrefort": "e43b1e49d71a29d66450f6653951942a878b88e71f5c0d21c6ea6c4e65fef71b",
+   "Logis V35 • Retour d’angle et consoles": "5bc65bb17453540d8b5aecfa6ba655b2c066d9c14411e30719ad92857ac323d3",
+   "Logis V35 • Couverture de la tourelle": "1b10b7af48f28105a8a3065b6f196a9f0d785c8ef7446cadd97b34eaef79a2d3",
+   "Logis V35 • Souches et couronnements des cheminées": "7748ce63b6fb95f3b1ec85cb7ae8ae759ea4f26c5bb8386cf5cb96ec78062976",
+   "Logis V35 • Baies du retour et archères": "f8fb92d42355e7a8594a17ad76d211764b08abf1c05d7a649082fa9580f22dcf",
+   "Les Fanils • Arc muré • pan de maçonnerie": "87e33080f8163a979f889404a605a8145e28d081e2539e895bd869eb0c28eaf1",
+   "Les Fanils • Arc muré • voussoirs": "77e2f8b78d5c0737cf5ba09f9a69359be356b35114f15ff7d71c0948e1ab7fda",
+   "Les Fanils • Éperon du mur de grève": "d32885b5bd03f29ab55446099e7ec9d0c2bf14ca59c3410f0943ef88e1c4bade",
+   "Les Fanils • Contrefort du quai et glacis": "b108224a7500bb12bbfa2d302f6d7d6344f29863aabbee848af2240b5494b816",
+   "Les Fanils • Chaux et baies de la grève": "0cdd99f4141e47b15c3e06a51b6ffe20400876c29c064d093cc6fa131e19db2a",
+   "Les Fanils • Harpage et cordons": "865d710693a0a670ec704a8e6da03e81f0a358993e785543a80fa8800f11ceb4",
+   "Les Fanils • Retour vers le corps de garde": "fe3a193f2078c73c38e9d58db06f2169e5e5b45d37f8ad7fb643594af242d720",
+   "Les Fanils • Corniches et eaux pluviales": "15e55f82c1f08e75143b28061b957ab4015dc8b9fe738dfc047cdfa171777eff",
+   "Les Fanils • Retour ouest vers la tour Gabriel": "025928252a26d19af7a4f3731c517bcde01d1975a0abcf26a32bfd371e2f43ef",
+   "Les Fanils • Ardoises de la croupe": "396a95849af30bbba9cbabb74f653264d48abb3e9150e8fd80d31f4f7bcc6fd4",
+   "Les Fanils • Souches et solins": "84b8c663d471460acf145176ac7a6abc91caf64c7a378bea8167a79291d11b9f"
+  },
+  "bibliotheques": [
+   "//../../Tournage/Traverse-Tournage.blend"
+  ]
+ },
+ "soleils": {
+  "Soleil • sud-est de la terrasse": [
+   false,
+   3.35,
+   [
+    1.0,
+    0.875,
+    0.7300000190734863
+   ]
+  ],
+  "Réverbération • nord": [
+   false,
+   0.46,
+   [
+    0.8550000190734863,
+    0.9100000262260437,
+    1.0
+   ]
+  ],
+  "Soleil • lumière rasante": [
+   true,
+   28.2,
+   [
+    1.0,
+    0.6769999861717224,
+    0.3840000033378601
+   ]
+  ]
+ },
+ "controle_soleil_masque_actif_masque": [
+  0.0,
+  1.0,
+  0.0
+ ],
+ "autres_materiaux": {
+  "Élévation 00 • grande arcade, triforium et verrière": [
+   "Verre en losange • chœur, triforium et chapelles",
+   "Plombs et barlotières des vitraux"
+  ],
+  "Élévation 01 • grande arcade, triforium et verrière": [
+   "Verre en losange • chœur, triforium et chapelles",
+   "Plombs et barlotières des vitraux"
+  ],
+  "Élévation 02 • grande arcade, triforium et verrière": [
+   "Verre en losange • chœur, triforium et chapelles",
+   "Plombs et barlotières des vitraux"
+  ],
+  "Élévation 03 • grande arcade, triforium et verrière": [
+   "Verre en losange • chœur, triforium et chapelles",
+   "Plombs et barlotières des vitraux"
+  ],
+  "Élévation 04 • grande arcade, triforium et verrière": [
+   "Verre en losange • chœur, triforium et chapelles",
+   "Plombs et barlotières des vitraux"
+  ],
+  "Élévation 05 • grande arcade, triforium et verrière": [
+   "Verre en losange • chœur, triforium et chapelles",
+   "Plombs et barlotières des vitraux"
+  ],
+  "Élévation 06 • grande arcade, triforium et verrière": [
+   "Verre en losange • chœur, triforium et chapelles",
+   "Plombs et barlotières des vitraux"
+  ],
+  "Élévation 07 • grande arcade, triforium et verrière": [
+   "Verre en losange • chœur, triforium et chapelles",
+   "Plombs et barlotières des vitraux"
+  ],
+  "Élévation 08 • grande arcade, triforium et verrière": [
+   "Verre en losange • chœur, triforium et chapelles",
+   "Plombs et barlotières des vitraux"
+  ],
+  "Élévation 09 • grande arcade, triforium et verrière": [
+   "Verre en losange • chœur, triforium et chapelles",
+   "Plombs et barlotières des vitraux"
+  ],
+  "Élévation 10 • grande arcade, triforium et verrière": [
+   "Verre en losange • chœur, triforium et chapelles",
+   "Plombs et barlotières des vitraux"
+  ],
+  "Chevet • cadres des verrières et des chapelles": [],
+  "Rond-point • meneaux et remplages extérieurs": [],
+  "Travée 01 • chapelles du déambulatoire": [
+   "Verre en losange • chœur, triforium et chapelles",
+   "Plombs et barlotières des vitraux"
+  ],
+  "Travée 02 • chapelles du déambulatoire": [
+   "Verre en losange • chœur, triforium et chapelles",
+   "Plombs et barlotières des vitraux"
+  ],
+  "Travée 03 • chapelles du déambulatoire": [
+   "Verre en losange • chœur, triforium et chapelles",
+   "Plombs et barlotières des vitraux"
+  ],
+  "Travée 04 • chapelles du déambulatoire": [
+   "Verre en losange • chœur, triforium et chapelles",
+   "Plombs et barlotières des vitraux"
+  ],
+  "Travée 05 • chapelle axiale": [
+   "Verre en losange • chœur, triforium et chapelles",
+   "Plombs et barlotières des vitraux"
+  ],
+  "Travée 06 • chapelles du déambulatoire": [
+   "Verre en losange • chœur, triforium et chapelles",
+   "Plombs et barlotières des vitraux"
+  ],
+  "Travée 07 • chapelles du déambulatoire": [
+   "Verre en losange • chœur, triforium et chapelles",
+   "Plombs et barlotières des vitraux"
+  ],
+  "Travée 08 • chapelles du déambulatoire": [
+   "Verre en losange • chœur, triforium et chapelles",
+   "Plombs et barlotières des vitraux"
+  ],
+  "Travée 09 • chapelles du déambulatoire": [
+   "Verre en losange • chœur, triforium et chapelles",
+   "Plombs et barlotières des vitraux"
+  ]
+ }
+}
