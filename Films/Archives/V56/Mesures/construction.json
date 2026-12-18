@@ -1,0 +1,258 @@
+{
+  "camera": "V27 • Du jardin au parvis",
+  "frame": 1,
+  "anciens": 6883,
+  "source": "38d5e8d28e5364221fd216d283e51eef557e2f9b106bf94d37cbdd5a2d9557f1",
+  "objets_ajoutes": [
+    [
+      "V56 • 01 · Huit travées de granit",
+      35984,
+      25512,
+      808
+    ],
+    [
+      "V56 • 02 · Voussoirs, seuils et tableaux",
+      13760,
+      10320,
+      776
+    ],
+    [
+      "V56 • 03 · Colonnettes et chapiteaux",
+      11620,
+      8646,
+      347
+    ],
+    [
+      "V56 • 04 · Verres des huit fenêtres",
+      288,
+      190,
+      23
+    ],
+    [
+      "V56 • 05 · Plombs et barlotières",
+      3984,
+      2638,
+      307
+    ],
+    [
+      "V56 • 06 · Pentes des appuis",
+      192,
+      144,
+      8
+    ],
+    [
+      "V56 • 07 · Corniche et larmier",
+      6984,
+      5004,
+      176
+    ],
+    [
+      "V56 • 08 · Consoles étagées",
+      2040,
+      1530,
+      85
+    ],
+    [
+      "V56 • 09 · Gargouilles et rejet d’angle",
+      320,
+      226,
+      17
+    ],
+    [
+      "V56 • 10 · Façade de la salle des Gardes",
+      17160,
+      12200,
+      406
+    ],
+    [
+      "V56 • 11 · Oculus à trois moulures",
+      6464,
+      4344,
+      352
+    ],
+    [
+      "V56 • 12 · Verres bas et fond du vantail",
+      136,
+      72,
+      2
+    ],
+    [
+      "V56 • 13 · Croix, barres et clous",
+      1476,
+      946,
+      99
+    ],
+    [
+      "V56 • 14 · Vantail de chêne",
+      408,
+      306,
+      17
+    ],
+    [
+      "V56 • 15 · Fruit et cordon de la salle",
+      11256,
+      7990,
+      245
+    ],
+    [
+      "V56 • 16 · Deux contreforts",
+      10968,
+      7780,
+      238
+    ],
+    [
+      "V56 • 17 · Joues des contreforts",
+      14064,
+      9962,
+      293
+    ],
+    [
+      "V56 • 18 · Tour en retrait et palier",
+      17032,
+      12170,
+      415
+    ],
+    [
+      "V56 • 19 · Barreaux de la tour",
+      272,
+      170,
+      17
+    ],
+    [
+      "V56 • 20 · Jours de la tour",
+      48,
+      36,
+      6
+    ],
+    [
+      "V56 • 21 · Volige, égouts et coyaux",
+      108,
+      82,
+      13
+    ],
+    [
+      "V56 • 22 · Ardoises de la croupe",
+      8096,
+      6072,
+      1012
+    ],
+    [
+      "V56 • 23 · Ardoises du versant sud",
+      18072,
+      13554,
+      2259
+    ],
+    [
+      "V56 • 24 · Ardoises du versant nord",
+      18136,
+      13602,
+      2267
+    ],
+    [
+      "V56 • 25 · Arêtiers, faîte et raccords",
+      2960,
+      1944,
+      140
+    ],
+    [
+      "V56 • 26 · Rives et retours",
+      8024,
+      6018,
+      369
+    ],
+    [
+      "V56 • 27 · Chaperons de rive",
+      3600,
+      2700,
+      150
+    ],
+    [
+      "V56 • 28 · Petite souche",
+      180,
+      136,
+      8
+    ],
+    [
+      "V56 • 29 · Épi ouvragé",
+      130,
+      110,
+      3
+    ],
+    [
+      "V56 • 30 · Embase et collerette",
+      336,
+      260,
+      10
+    ],
+    [
+      "V56 • 31 · Élévation de la tour",
+      20200,
+      14408,
+      478
+    ],
+    [
+      "V56 • 32 · Raccords du pavillon",
+      2528,
+      1864,
+      92
+    ],
+    [
+      "V56 • 33 · Courtine biaise",
+      20048,
+      14204,
+      426
+    ],
+    [
+      "V56 • 34 · Créneaux vers le Châtelet",
+      2472,
+      1808,
+      82
+    ],
+    [
+      "V56 • 35 · Haute souche octogonale",
+      1504,
+      1094,
+      159
+    ],
+    [
+      "V56 • 36 · Bandeaux et mitre",
+      256,
+      204,
+      14
+    ],
+    [
+      "V56 • 37 · Foyer de la souche",
+      16,
+      10,
+      1
+    ],
+    [
+      "V56 • 38 · Ardoises du pavillon",
+      10872,
+      8154,
+      1359
+    ],
+    [
+      "V56 • 39 · Appareil sous le pavillon",
+      1432,
+      1076,
+      180
+    ],
+    [
+      "V56 • 40 · Rives du pavillon",
+      640,
+      384,
+      32
+    ]
+  ],
+  "reprises": {
+    "Merveille • logis et contreforts à l’est": 390,
+    "Châtelet et logis": 17059,
+    "V46 • 13 · Toit du logis et souche": 11882,
+    "Belle-Chaise • entrée fortifiée et salle des Gardes": [
+      8355,
+      0.577
+    ]
+  },
+  "objets": 6923
+}
