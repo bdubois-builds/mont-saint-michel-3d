@@ -1,0 +1,419 @@
+x_min,y_min,z_ign_median,objet_majoritaire,cases_21,cases_22,med_21_m,med_22_m,modele_moins_ign_m
+-35,30,82.3,Cloître • Couverture du petit pignon,20,23,1.24,1.29,1.29
+-35,35,83.18,Cloître • Couverture du petit pignon,47,43,1.15,1.2,1.17
+95,10,28.24,"Saint-Pierre • Nef, bas-côtés et portail",35,40,-0.93,-0.94,-0.93
+20,30,90.67,"Pignon du réfectoire • oculus, tourelle et cheminées",52,100,0.62,0.64,0.64
+0,30,91.16,"Pignon du réfectoire • oculus, tourelle et cheminées",78,76,0.61,0.64,0.63
+5,30,91.07,"Pignon du réfectoire • oculus, tourelle et cheminées",76,98,0.61,0.62,0.62
+10,25,85.89,"Pignon du réfectoire • oculus, tourelle et cheminées",44,77,0.65,0.59,0.62
+10,30,91.27,"Pignon du réfectoire • oculus, tourelle et cheminées",65,99,0.61,0.64,0.62
+15,30,91.06,"Pignon du réfectoire • oculus, tourelle et cheminées",74,100,0.63,0.61,0.62
+25,30,89.8,"Pignon du réfectoire • oculus, tourelle et cheminées",51,100,0.64,0.61,0.62
+30,30,89.15,"Pignon du réfectoire • oculus, tourelle et cheminées",46,100,0.61,0.59,0.6
+15,25,85.31,"Pignon du réfectoire • oculus, tourelle et cheminées",41,76,0.61,0.57,0.59
+5,25,86.37,"Pignon du réfectoire • oculus, tourelle et cheminées",44,80,0.59,0.57,0.58
+35,35,89.32,"Pignon du réfectoire • oculus, tourelle et cheminées",55,51,0.57,0.57,0.57
+30,35,89.81,"Pignon du réfectoire • oculus, tourelle et cheminées",100,98,0.55,0.56,0.55
+0,25,86.39,"Pignon du réfectoire • oculus, tourelle et cheminées",41,73,0.55,0.53,0.54
+-50,-15,79.42,Terrasse • dallage et marches,51,55,0.53,0.52,0.52
+25,35,89.11,"Pignon du réfectoire • oculus, tourelle et cheminées",100,95,0.52,0.51,0.52
+20,35,88.52,"Pignon du réfectoire • oculus, tourelle et cheminées",100,93,0.49,0.49,0.49
+5,35,87.3,"Pignon du réfectoire • oculus, tourelle et cheminées",86,71,0.47,0.48,0.48
+10,35,87.6,"Pignon du réfectoire • oculus, tourelle et cheminées",89,83,0.47,0.49,0.48
+15,35,87.98,"Pignon du réfectoire • oculus, tourelle et cheminées",95,93,0.48,0.47,0.48
+95,0,33.09,"Saint-Pierre • Nef, bas-côtés et portail",61,88,0.46,0.48,0.47
+10,5,107.55,Couverture • chœur et abside,83,73,0.45,0.48,0.46
+0,35,87.18,"Pignon du réfectoire • oculus, tourelle et cheminées",63,41,0.41,0.45,0.43
+30,40,85.69,"Pignon du réfectoire • oculus, tourelle et cheminées",35,24,0.41,0.42,0.42
+105,5,29.11,Saint-Pierre • Chœur et passage voûté,39,38,0.44,0.39,0.42
+45,-5,79.25,Châtelet et logis,37,38,0.42,0.31,0.36
+15,5,107.0,Couverture • chœur et abside,77,71,0.38,0.3,0.34
+35,-15,77.86,Châtelet et logis,19,30,0.36,0.3,0.34
+45,0,77.51,Châtelet et logis,93,92,0.36,0.31,0.33
+10,20,81.99,"Descente • murs, lumière et ferronneries",92,71,0.34,0.26,0.32
+30,0,77.53,Châtelet et logis,28,49,0.28,0.32,0.31
+90,0,32.66,"Saint-Pierre • Nef, bas-côtés et portail",43,87,0.31,0.3,0.31
+-55,5,78.61,Merveille ouest • Soubassement du parvis,17,16,0.36,0.3,0.3
+35,-10,78.75,Châtelet et logis,61,66,0.35,0.27,0.3
+40,-5,79.54,Châtelet et logis,60,67,0.28,0.3,0.29
+30,-20,86.2,Abbatiale,67,64,0.31,0.24,0.28
+40,0,78.09,Châtelet et logis,87,85,0.28,0.28,0.28
+30,-15,79.82,Châtelet et logis,88,80,0.27,0.27,0.27
+35,0,77.66,Châtelet et logis,78,78,0.27,0.27,0.27
+120,-10,26.52,012   Archéoscope,64,68,-0.31,-0.23,-0.27
+30,-25,85.37,Abbatiale,52,66,0.27,0.26,0.26
+35,-5,79.94,Châtelet et logis,96,100,0.2,0.25,0.25
+25,-25,86.75,Abbatiale,92,97,0.23,0.24,0.24
+-25,-5,98.54,Nef • couverture d’ardoise et faîtage,81,72,0.22,0.25,0.22
+15,-30,85.36,Abbatiale,33,47,0.21,0.23,0.22
+15,0,107.84,Couverture • chœur et abside,73,83,0.26,0.18,0.22
+15,20,81.44,"Descente • murs, lumière et ferronneries",71,50,0.21,0.26,0.22
+20,-25,87.07,Abbatiale,72,87,0.23,0.21,0.22
+25,-20,86.23,Abbatiale,96,94,0.21,0.23,0.22
+10,0,110.08,Couverture • chœur et abside,64,99,0.23,0.19,0.21
+70,-35,40.41,059   Maison,79,84,-0.2,-0.22,-0.21
+-5,-15,98.9,"Tourelle d’escalier • fût, corniche et cône",46,72,0.16,0.21,0.2
+5,0,110.68,Couverture • chœur et abside,78,69,0.22,0.17,0.2
+20,-20,85.28,Abbatiale,68,62,0.2,0.22,0.2
+25,25,79.85,Merveille,47,82,0.24,0.19,0.2
+15,-25,86.43,Abbatiale,80,85,0.18,0.2,0.19
+25,20,78.35,Merveille,70,76,0.2,0.19,0.19
+30,-10,79.39,Châtelet et logis,72,71,0.14,0.23,0.19
+-130,60,16.06,"Saint-Aubert • moellons, couverture et serrurerie",44,42,0.21,0.17,0.18
+5,-35,85.21,Abbatiale,35,48,0.19,0.18,0.18
+10,-30,86.48,Abbatiale,72,91,0.18,0.18,0.18
+125,-10,26.08,012   Archéoscope,70,81,0.17,0.22,0.18
+95,-65,21.32,044   Maison,74,68,-0.17,-0.17,-0.17
+95,-5,30.88,"Saint-Pierre • Nef, bas-côtés et portail",71,61,0.16,0.19,0.17
+20,20,78.42,Merveille,85,86,0.15,0.16,0.16
+30,-5,78.18,Châtelet et logis,19,22,0.11,0.26,0.16
+110,-55,23.37,043   Maison,75,78,-0.12,-0.18,-0.16
+-15,-30,78.01,"Grand Degré • 156 marches, paliers et terrasse",62,66,0.15,0.14,0.15
+5,-30,86.25,Abbatiale,82,86,0.16,0.15,0.15
+115,40,18.9,Marches • pierres et nez adoucis,39,39,0.17,0.1,0.15
+125,30,27.05,V41 • Logis • couverture d’ardoise,36,36,-0.16,-0.12,-0.15
+0,-30,85.81,Abbatiale,77,71,0.15,0.14,0.14
+-115,-55,18.41,Tour Gabriel • moulin et couronnement,57,67,0.15,0.13,0.13
+-55,-10,80.05,Terrasse • dallage et marches,59,65,-0.14,-0.11,-0.13
+-55,-5,79.74,Terrasse • dallage et marches,79,82,0.13,0.13,0.13
+-50,-10,80.06,Terrasse • dallage et marches,88,85,-0.13,-0.13,-0.13
+0,-35,86.13,Abbatiale,52,76,0.12,0.13,0.13
+75,75,35.56,V25 • Dalles de schiste • Nord • arêtes,21,15,0.11,0.16,0.13
+-30,30,83.74,"Essentes, noue et rive • ouest",68,83,0.13,0.11,0.12
+15,-10,95.1,Zinc • Bacs à patine variable,15,23,0.11,0.12,0.12
+70,-45,36.46,058   Maison,39,38,-0.02,-0.17,-0.12
+75,-50,37.68,058   Maison,80,71,-0.07,-0.17,-0.12
+-130,55,16.18,"Saint-Aubert • moellons, couverture et serrurerie",54,58,0.11,0.11,0.11
+-35,10,84.4,Tribunes et bâtiments monastiques,65,65,-0.11,-0.11,-0.11
+-30,5,87.71,Abbatiale,94,100,-0.11,-0.11,-0.11
+-30,10,84.69,Tribunes et bâtiments monastiques,65,78,-0.1,-0.11,-0.11
+-30,20,84.06,"Essentes, noue et rive • ouest",52,52,0.11,0.11,0.11
+-30,25,83.92,"Essentes, noue et rive • ouest",49,58,0.12,0.1,0.11
+-5,-35,86.26,Abbatiale,74,100,0.1,0.11,0.11
+45,40,52.04,Passage haut · barbacane,39,32,-0.11,-0.1,-0.11
+85,20,41.66,V41 • L06 • Ardoises du verger,81,94,0.12,0.11,0.11
+90,-60,21.37,044   Maison,27,27,-0.09,-0.12,-0.11
+100,-65,21.19,044   Maison,46,54,-0.12,-0.11,-0.11
+-115,-45,18.61,Tour Gabriel • moulin et couronnement,51,56,-0.09,-0.1,-0.1
+-40,-25,85.16,Terrasse • bâtiments nord et sud,86,80,0.11,0.09,0.1
+-40,-20,79.96,Terrasse • dallage et marches,84,78,0.1,0.1,0.1
+-15,-60,39.43,Pavés des venelles et courtines • 4,18,25,0.1,0.1,0.1
+75,-5,39.57,032   Villa Saint-Michel,19,28,-0.02,-0.11,-0.1
+110,40,21.02,Marches • pierres et nez adoucis,28,24,0.12,0.09,0.1
+-120,-55,18.58,Tour Gabriel • moulin et couronnement,58,73,-0.07,-0.11,-0.09
+-20,15,83.3,"Essentes, noue et rive • sud",76,77,-0.09,-0.09,-0.09
+-10,0,98.95,Nef • couverture d’ardoise et faîtage,63,54,0.06,0.16,0.09
+75,-55,38.46,058   Maison,32,47,-0.11,-0.08,-0.09
+95,5,32.62,"Saint-Pierre • Nef, bas-côtés et portail",93,77,-0.08,-0.11,-0.09
+125,-55,22.86,043   Maison,61,61,0.06,0.1,0.09
+-25,5,87.7,Abbatiale,82,88,-0.07,-0.09,-0.08
+-15,15,83.81,"Essentes, noue et rive • sud",63,50,-0.09,-0.06,-0.08
+60,-10,44.42,032   Villa Saint-Michel,17,30,-0.08,-0.07,-0.08
+85,5,33.65,"Saint-Pierre • Nef, bas-côtés et portail",30,26,0.07,0.08,0.08
+-110,-55,18.45,Tour Gabriel • moulin et couronnement,27,32,0.07,0.07,0.07
+-55,0,79.78,Terrasse • dallage et marches,60,64,0.08,0.07,0.07
+-45,-15,79.93,Terrasse • dallage et marches,87,92,0.07,0.07,0.07
+-35,-30,87.92,Abbatiale,53,64,-0.07,-0.07,-0.07
+-35,-20,80.01,Terrasse • dallage et marches,86,75,0.07,0.07,0.07
+-25,20,82.33,"Essentes, noue et rive • ouest",57,56,0.09,0.05,0.07
+-10,-35,86.76,Abbatiale,19,27,0.08,0.05,0.07
+-5,-20,83.92,Tribunes et bâtiments monastiques,38,56,0.08,0.06,0.07
+5,-20,96.38,"Bras du transept • couvertures, balustrades et pignons",71,90,-0.06,-0.09,-0.07
+20,-5,90.54,Zinc • Bacs à patine variable,17,33,0.06,0.07,0.07
+65,-40,37.88,060   Maison,47,46,-0.09,0.02,-0.07
+70,-20,43.89,021   Villa Bellevue,26,58,-0.29,-0.05,-0.07
+75,-45,34.92,018   Maisons Ponceau et Eudes,51,55,-0.07,-0.07,-0.07
+75,80,35.54,V25 • Dalles de schiste • Nord • arêtes,60,51,0.08,0.06,0.07
+85,60,37.81,033   Maison et jardin du Curé,84,84,0.01,-0.1,-0.07
+95,-85,19.68,039   Maison,20,23,-0.11,-0.01,-0.07
+125,35,22.62,V41 • Logis • couverture d’ardoise,86,87,-0.08,-0.05,-0.07
+130,40,21.36,V41 • Logis • couverture d’ardoise,80,75,0.07,0.06,0.07
+-40,5,79.98,Terrasse • dallage et marches,74,68,-0.06,-0.07,-0.06
+-35,0,80.03,Terrasse • dallage et marches,65,69,-0.05,-0.06,-0.06
+-25,15,83.34,"Essentes, noue et rive • sud",91,85,-0.06,-0.06,-0.06
+-25,25,82.16,"Essentes, noue et rive • ouest",46,48,0.08,0.04,0.06
+-25,35,83.91,"Essentes, noue et rive • nord",65,45,-0.05,-0.07,-0.06
+-15,-25,77.31,"Grand Degré • 156 marches, paliers et terrasse",87,99,0.07,0.04,0.06
+-10,-20,83.58,Tribunes et bâtiments monastiques,43,58,0.07,0.06,0.06
+-5,15,95.42,"Bras du transept • couvertures, balustrades et pignons",98,81,0.12,-0.01,0.06
+20,-55,44.44,014   Maison Mal-Clos,59,68,-0.06,-0.04,-0.06
+65,-10,45.2,032   Villa Saint-Michel,53,89,-0.09,-0.03,-0.06
+65,15,48.78,023   Maison de la Truie qui File,58,63,-0.01,-0.09,-0.06
+85,-90,21.66,042   Maison,25,80,-0.27,-0.04,-0.06
+100,25,30.79,V30 • 089 • Pureau à joints croisés,21,22,0.05,0.07,0.06
+105,-65,26.91,082   Hôtel - Bar - Restaurant La Croix Blanche,44,42,-0.05,-0.07,-0.06
+105,-50,23.09,063   Chapelle Saint-Sébastien,62,68,-0.06,-0.07,-0.06
+110,-70,26.72,082   Hôtel - Bar - Restaurant La Croix Blanche,55,74,-0.09,-0.05,-0.06
+130,35,26.14,V41 • Logis • couverture d’ardoise,93,96,0.04,0.07,0.06
+140,30,19.88,V41 • Bastion • chape du parapet,27,27,0.04,0.08,0.06
+-50,-5,79.86,Terrasse • dallage et marches,72,75,0.05,0.04,0.05
+-40,-15,79.98,Terrasse • dallage et marches,84,89,0.05,0.05,0.05
+-35,-5,80.05,Terrasse • dallage et marches,75,73,-0.05,-0.06,-0.05
+-20,-30,80.04,"Grand Degré • 156 marches, paliers et terrasse",76,79,0.05,0.05,0.05
+-20,5,79.41,Tribunes et bâtiments monastiques,57,35,-0.06,-0.05,-0.05
+-20,10,79.43,Tribunes et bâtiments monastiques,60,94,-0.05,-0.04,-0.05
+40,5,79.7,V46 • 13 · Toit du logis et souche,94,96,0.05,0.04,0.05
+65,-70,30.79,057   Maison,42,50,-0.09,-0.03,-0.05
+70,-60,37.35,058   Maison,59,68,-0.05,-0.04,-0.05
+70,-55,37.4,058   Maison,39,65,-0.09,-0.01,-0.05
+80,80,35.53,V25 • Dalles de schiste • Nord • arêtes,51,51,0.05,0.05,0.05
+85,-60,23.55,016   Maison,17,22,-0.05,-0.05,-0.05
+85,-35,36.99,019   Maison,42,44,-0.01,-0.08,-0.05
+90,45,37.17,013   Stella Maris / Logis Saint Symphorien,36,43,-0.09,-0.01,-0.05
+100,-90,19.76,039   Maison,48,70,-0.03,-0.08,-0.05
+105,0,30.74,Saint-Pierre • Chœur et passage voûté,48,63,-0.0,0.06,0.05
+105,15,28.59,V30 • 088 • Pureau à joints croisés,43,44,-0.07,-0.0,-0.05
+110,25,28.83,V30 • 089 • Pureau à joints croisés,50,55,-0.02,-0.07,-0.05
+115,-25,25.88,094   Maison,84,85,-0.06,-0.05,-0.05
+125,-65,16.37,V25 • Dalles de schiste • Est • arêtes,27,28,0.05,0.24,0.05
+-50,0,79.83,Terrasse • dallage et marches,85,90,0.04,0.05,0.04
+-40,-5,80.01,Terrasse • dallage et marches,77,76,-0.04,-0.04,-0.04
+-35,-25,88.54,Terrasse • bâtiments nord et sud,94,95,0.05,0.02,0.04
+-35,-15,80.01,Terrasse • dallage et marches,78,90,0.04,0.03,0.04
+-30,-30,87.06,Abbatiale,28,42,-0.04,-0.07,-0.04
+-30,-20,85.68,Terrasse • bâtiments nord et sud,50,58,0.04,0.04,0.04
+-20,-5,99.75,Nef • couverture d’ardoise et faîtage,99,95,0.02,0.05,0.04
+-20,35,83.66,"Essentes, noue et rive • nord",74,51,-0.06,-0.04,-0.04
+-10,5,97.08,"Bras du transept • couvertures, balustrades et pignons",68,63,-0.04,-0.03,-0.04
+-10,10,95.76,"Bras du transept • couvertures, balustrades et pignons",88,87,-0.06,-0.02,-0.04
+-10,20,82.18,"Essentes, noue et rive • sud",50,31,-0.06,-0.01,-0.04
+-10,30,81.7,"Essentes, noue et rive • nord",18,18,0.04,0.05,0.04
+-5,20,82.86,"Essentes, noue et rive • est",79,50,-0.05,-0.02,-0.04
+-5,25,83.05,"Essentes, noue et rive • est",78,78,-0.06,-0.02,-0.04
+60,-5,49.81,032   Villa Saint-Michel,15,15,-0.08,-0.01,-0.04
+75,-40,35.93,018   Maisons Ponceau et Eudes,62,63,-0.05,-0.02,-0.04
+75,-15,43.89,021   Villa Bellevue,59,58,-0.02,-0.12,-0.04
+75,0,43.31,022   Maison,60,57,-0.0,-0.07,-0.04
+80,20,40.63,V41 • L06 • Ardoises du verger,22,38,0.04,0.05,0.04
+85,-50,24.47,016   Maison,18,17,-0.05,-0.03,-0.04
+95,-75,18.96,072   Maison,68,72,-0.06,-0.02,-0.04
+95,-70,20.73,044   Maison,76,76,-0.04,-0.04,-0.04
+100,-80,21.19,010   Restaurant L'Auberge Saint-Pierre,56,66,-0.01,-0.05,-0.04
+100,-70,21.03,044   Maison,35,38,-0.08,-0.02,-0.04
+100,-30,29.08,066   Maison,63,68,-0.05,-0.02,-0.04
+100,-15,30.36,017   Maison,38,47,-0.04,-0.04,-0.04
+100,30,31.76,V30 • 090 • Pureau à joints croisés,39,48,0.07,0.03,0.04
+105,-20,30.42,017   Maison,75,90,-0.04,-0.04,-0.04
+115,-10,26.57,037   Hôtel - Restaurant La Vieille Auberge,57,79,-0.05,-0.03,-0.04
+120,5,28.14,084   Les Terrasses Poulard,81,85,-0.03,-0.06,-0.04
+125,-20,19.29,L02 • Couverture basse de cour,74,67,-0.02,-0.06,-0.04
+125,40,20.04,V41 • Bastion • chape du parapet,51,49,-0.02,-0.08,-0.04
+135,35,23.91,V41 • Logis • couverture d’ardoise,91,91,0.1,0.02,0.04
+-55,-25,79.11,Terrasse • dallage et marches,78,80,-0.03,-0.02,-0.03
+-55,-20,79.14,Terrasse • dallage et marches,87,88,-0.03,-0.02,-0.03
+-50,-25,79.23,Terrasse • dallage et marches,58,67,-0.03,-0.03,-0.03
+-40,0,79.96,Terrasse • dallage et marches,91,89,-0.03,-0.03,-0.03
+-25,-65,38.52,Pavés des venelles et courtines • 4,29,24,0.05,0.01,0.03
+-25,-25,80.17,"Grand Degré • 156 marches, paliers et terrasse",71,82,-0.03,-0.02,-0.03
+-15,-20,80.1,"Grand Degré • 156 marches, paliers et terrasse",21,71,-0.01,-0.04,-0.03
+-15,20,81.89,"Essentes, noue et rive • sud",34,33,-0.05,-0.0,-0.03
+-15,30,81.95,"Essentes, noue et rive • nord",28,31,0.02,0.04,0.03
+-5,10,97.49,"Bras du transept • couvertures, balustrades et pignons",98,88,-0.02,-0.05,-0.03
+-5,30,83.0,"Essentes, noue et rive • est",82,85,-0.05,-0.02,-0.03
+0,-20,95.65,"Bras du transept • couvertures, balustrades et pignons",87,96,-0.06,0.02,-0.03
+25,-50,43.25,014   Maison Mal-Clos,41,43,-0.01,-0.04,-0.03
+45,15,72.94,V44 • 08 · Couverture à deux versants,79,72,-0.03,-0.03,-0.03
+50,70,44.11,Marches • pierres et nez adoucis,17,20,0.02,-0.07,-0.03
+60,-65,32.66,057   Maison,17,16,0.03,0.02,0.03
+60,15,49.77,023   Maison de la Truie qui File,50,51,-0.05,-0.0,-0.03
+70,-65,31.33,057   Maison,26,43,-0.13,-0.0,-0.03
+70,-50,38.89,058   Maison,62,63,-0.02,-0.06,-0.03
+70,-15,43.74,021   Villa Bellevue,64,59,-0.01,-0.05,-0.03
+75,-75,25.03,070   Maison,40,54,-0.06,-0.01,-0.03
+80,-45,35.83,018   Maisons Ponceau et Eudes,35,42,-0.07,0.01,-0.03
+80,-40,36.11,018   Maisons Ponceau et Eudes,60,67,-0.01,-0.07,-0.03
+80,25,40.26,V41 • L06 • Ardoises du verger,17,16,0.05,0.03,0.03
+85,50,38.6,013   Stella Maris / Logis Saint Symphorien,60,72,-0.02,-0.03,-0.03
+90,-5,30.66,"Saint-Pierre • Nef, bas-côtés et portail",54,49,-0.0,-0.06,-0.03
+90,50,37.33,013   Stella Maris / Logis Saint Symphorien,96,97,-0.0,-0.05,-0.03
+105,-40,28.03,065   Hôtel - Restaurant Le Saint-Michel,50,69,-0.03,-0.04,-0.03
+105,25,30.72,V30 • 089 • Pureau à joints croisés,62,71,-0.03,-0.02,-0.03
+110,-65,26.44,082   Hôtel - Bar - Restaurant La Croix Blanche,64,49,-0.03,-0.04,-0.03
+110,-50,22.09,011   Hôtel - Restaurant Le Mouton Blanc,54,57,-0.02,-0.03,-0.03
+115,-50,22.45,011   Hôtel - Restaurant Le Mouton Blanc,77,83,-0.03,-0.03,-0.03
+115,-45,23.35,011   Hôtel - Restaurant Le Mouton Blanc,76,78,-0.02,-0.04,-0.03
+115,-20,26.07,037   Hôtel - Restaurant La Vieille Auberge,83,86,-0.03,-0.03,-0.03
+115,-15,25.9,037   Hôtel - Restaurant La Vieille Auberge,85,91,-0.03,-0.01,-0.03
+115,-5,29.87,012   Archéoscope,88,90,-0.02,-0.03,-0.03
+120,-60,23.06,043   Maison,73,77,0.03,0.03,0.03
+120,-30,24.07,093   La Nouvelle Terrasse,70,80,-0.01,-0.04,-0.03
+120,-25,23.82,094   Maison,67,64,-0.03,-0.06,-0.03
+125,-5,26.46,012   Archéoscope,90,95,-0.01,-0.06,-0.03
+125,0,26.51,012   Archéoscope,85,91,-0.01,-0.05,-0.03
+125,15,24.76,034   Maison,85,73,-0.01,-0.05,-0.03
+130,-30,20.88,093   La Nouvelle Terrasse,26,56,-0.02,-0.03,-0.03
+130,5,27.29,084   Les Terrasses Poulard,64,74,0.05,0.0,0.03
+135,25,19.93,V41 • Bastion • chape du parapet,26,27,-0.05,0.07,0.03
+135,45,19.79,V41 • Bastion • chape du parapet,22,18,0.16,-0.02,0.03
+140,35,19.67,V41 • Bastion • chape du parapet,52,56,0.03,0.03,0.03
+-90,-85,19.05,Les Fanils • Ardoises de la croupe,53,69,-0.01,0.03,0.02
+-75,-85,22.55,107   Maison,55,63,0.01,0.03,0.02
+-70,-85,24.91,107   Maison,72,93,-0.02,-0.02,-0.02
+-60,-25,78.94,Terrasse • dallage et marches,63,57,-0.02,-0.02,-0.02
+-60,-20,78.96,Terrasse • dallage et marches,83,82,-0.02,-0.01,-0.02
+-55,-15,79.16,Terrasse • dallage et marches,86,85,-0.02,-0.02,-0.02
+-50,-20,79.4,Terrasse • dallage et marches,56,57,-0.02,-0.02,-0.02
+-45,-5,79.97,Terrasse • dallage et marches,73,76,-0.01,-0.02,-0.02
+-45,5,79.91,Terrasse • dallage et marches,44,36,-0.01,-0.03,-0.02
+-30,-10,99.93,Nef • couverture d’ardoise et faîtage,84,94,-0.01,0.05,0.02
+-25,-15,97.08,Nef • couverture d’ardoise et faîtage,41,81,-0.02,-0.03,-0.02
+-20,-15,90.29,Nef • ardoises et chéneaux des bas-côtés,39,80,-0.02,-0.02,-0.02
+-10,-10,97.1,Nef • couverture d’ardoise et faîtage,17,81,-0.02,-0.02,-0.02
+-10,-5,101.4,Nef • couverture d’ardoise et faîtage,60,89,0.01,0.02,0.02
+-10,35,83.36,"Essentes, noue et rive • nord",69,69,0.02,0.02,0.02
+0,-15,97.14,"Bras du transept • couvertures, balustrades et pignons",83,100,-0.05,-0.01,-0.02
+15,-55,44.3,014   Maison Mal-Clos,63,52,-0.02,-0.04,-0.02
+20,10,90.59,Zinc • Bacs à patine variable,54,21,0.02,0.01,0.02
+25,-55,44.57,014   Maison Mal-Clos,30,45,-0.05,-0.0,-0.02
+35,5,80.34,V46 • 13 · Toit du logis et souche,93,95,0.03,-0.0,0.02
+35,10,76.78,V46 • 13 · Toit du logis et souche,28,28,0.01,-0.05,-0.02
+45,-85,27.37,005   Maison,70,75,0.0,-0.04,-0.02
+45,30,55.56,V43 • 04 · Dalles et nez de marche,35,34,-0.01,0.05,0.02
+50,-85,27.91,005   Maison,63,79,-0.02,-0.01,-0.02
+60,5,49.03,023   Maison de la Truie qui File,15,15,-0.06,0.03,-0.02
+65,-5,51.1,032   Villa Saint-Michel,82,79,-0.02,-0.02,-0.02
+65,0,51.23,032   Villa Saint-Michel,75,72,-0.03,-0.01,-0.02
+65,5,49.41,023   Maison de la Truie qui File,47,47,-0.01,-0.04,-0.02
+80,70,34.38,Marches • pierres et nez adoucis,25,26,0.07,-0.07,-0.02
+80,75,35.53,V25 • Dalles de schiste • Nord • arêtes,44,45,-0.01,-0.03,-0.02
+85,-80,17.01,041   Maison,67,77,-0.03,-0.01,-0.02
+85,-55,24.55,016   Maison,56,59,-0.01,0.03,0.02
+90,-85,17.98,041   Maison,30,59,-0.02,-0.02,-0.02
+90,-75,18.64,073   Maison,84,84,-0.03,-0.01,-0.02
+90,5,33.18,"Saint-Pierre • Nef, bas-côtés et portail",87,78,0.03,0.01,0.02
+95,-90,19.5,039   Maison,35,56,-0.05,-0.01,-0.02
+95,-45,23.76,063   Chapelle Saint-Sébastien,22,27,-0.02,-0.02,-0.02
+100,-85,20.53,010   Restaurant L'Auberge Saint-Pierre,61,76,-0.04,-0.01,-0.02
+100,-60,21.56,061   Maison,62,70,-0.03,-0.02,-0.02
+100,-50,22.24,063   Chapelle Saint-Sébastien,39,84,0.0,-0.03,-0.02
+100,40,33.63,V30 • 091 • Pureau à joints croisés,69,57,0.02,0.03,0.02
+105,-55,19.16,062   Maison,47,51,-0.01,-0.03,-0.02
+105,-10,30.54,017   Maison,87,86,-0.01,-0.03,-0.02
+115,-75,23.75,081   Maison,49,75,-0.03,-0.02,-0.02
+115,5,30.92,084   Les Terrasses Poulard,79,89,-0.01,-0.02,-0.02
+115,15,24.51,087   Maison,70,46,-0.02,-0.02,-0.02
+120,-55,22.45,043   Maison,61,59,0.02,0.02,0.02
+120,-50,22.44,011   Hôtel - Restaurant Le Mouton Blanc,75,76,-0.0,-0.02,-0.02
+120,-45,23.61,011   Hôtel - Restaurant Le Mouton Blanc,70,79,-0.02,-0.02,-0.02
+120,-40,17.4,092   Maison,71,64,-0.01,-0.02,-0.02
+125,-50,22.88,074   Café La Mère Poulard,75,80,-0.02,-0.02,-0.02
+125,-45,22.77,074   Café La Mère Poulard,77,75,-0.01,-0.02,-0.02
+125,-25,23.24,L02 • La Nouvelle Terrasse • versant ouest,85,80,-0.02,-0.01,-0.02
+130,10,27.42,084   Les Terrasses Poulard,64,60,0.04,-0.01,0.02
+130,45,20.02,V41 • Bastion • chape du parapet,27,26,0.02,-0.12,-0.02
+135,-45,13.78,V41 • Tour Basse • parapet et bandeau,15,15,0.02,0.01,0.02
+135,10,18.1,Pavés des venelles et courtines • 4,65,64,0.03,0.02,0.02
+-85,-85,19.93,107   Maison,83,88,0.02,0.0,0.01
+-80,-85,18.8,107   Maison,37,31,0.04,-0.0,0.01
+-60,-15,79.01,Terrasse • dallage et marches,71,84,-0.02,-0.01,-0.01
+-45,-25,80.04,Terrasse • dallage et marches,54,63,-0.01,-0.01,-0.01
+-45,-20,80.04,Terrasse • dallage et marches,83,87,-0.01,-0.02,-0.01
+-45,-10,79.95,Terrasse • dallage et marches,85,84,0.01,0.01,0.01
+-45,0,79.89,Terrasse • dallage et marches,94,95,0.02,0.01,0.01
+-40,-10,79.99,Terrasse • dallage et marches,89,90,0.0,0.01,0.01
+-35,-10,80.04,Terrasse • dallage et marches,75,82,-0.01,-0.02,-0.01
+-25,-10,101.18,Nef • couverture d’ardoise et faîtage,86,100,-0.01,-0.01,-0.01
+-25,0,89.94,Nef • ardoises et chéneaux des bas-côtés,75,70,-0.02,0.0,-0.01
+-25,30,82.31,"Essentes, noue et rive • nord",62,67,0.02,0.01,0.01
+-20,-25,79.77,"Grand Degré • 156 marches, paliers et terrasse",89,94,0.02,-0.01,0.01
+-20,-10,99.75,Nef • couverture d’ardoise et faîtage,80,99,0.02,0.01,0.01
+-20,0,90.28,Nef • ardoises et chéneaux des bas-côtés,76,65,0.0,0.04,0.01
+-20,30,82.13,"Essentes, noue et rive • nord",38,40,0.01,0.01,0.01
+-15,-15,90.0,Nef • ardoises et chéneaux des bas-côtés,41,79,0.03,-0.0,0.01
+-15,-10,98.68,Nef • couverture d’ardoise et faîtage,58,84,0.03,0.0,0.01
+-15,-5,101.03,Nef • couverture d’ardoise et faîtage,94,100,-0.01,-0.01,-0.01
+-5,-25,73.69,"Grand Degré • 156 marches, paliers et terrasse",26,76,0.01,0.02,0.01
+-5,5,100.76,"Bras du transept • couvertures, balustrades et pignons",88,46,-0.01,-0.0,-0.01
+0,5,99.12,"Bras du transept • couvertures, balustrades et pignons",81,19,-0.01,0.08,0.01
+25,10,90.61,Zinc • Bacs à patine variable,15,19,-0.01,-0.03,-0.01
+55,30,45.67,024   Maison,33,35,0.02,-0.0,0.01
+60,-70,32.16,057   Maison,62,68,-0.02,0.0,-0.01
+60,20,50.51,024   Maison,72,67,-0.04,0.01,-0.01
+60,25,50.53,024   Maison,70,72,-0.0,-0.01,-0.01
+60,30,45.45,024   Maison,15,17,0.01,-0.03,-0.01
+65,-65,32.63,057   Maison,54,67,-0.02,-0.01,-0.01
+65,-50,38.09,058   Maison,22,26,-0.05,0.03,-0.01
+65,10,48.67,023   Maison de la Truie qui File,72,70,0.03,-0.03,0.01
+65,20,49.77,024   Maison,49,51,0.02,-0.05,-0.01
+65,25,49.22,024   Maison,31,34,0.02,-0.07,-0.01
+70,-40,38.95,060   Maison,43,52,0.03,-0.0,0.01
+70,-5,39.6,032   Villa Saint-Michel,64,70,0.01,0.01,0.01
+75,-80,16.09,042   Maison,23,37,0.06,-0.03,0.01
+80,-90,22.1,042   Maison,40,82,-0.02,-0.0,-0.01
+80,-80,15.08,041   Maison,40,74,-0.03,0.02,-0.01
+80,-60,23.11,015   Maison,36,35,-0.0,-0.02,-0.01
+80,-35,36.43,019   Maison,57,58,-0.03,0.0,-0.01
+80,60,39.75,033   Maison et jardin du Curé,83,85,0.01,-0.01,-0.01
+85,-85,17.22,041   Maison,78,63,-0.04,0.0,-0.01
+85,-75,20.31,069   Maison,47,53,-0.02,0.02,-0.01
+85,55,40.1,033   Maison et jardin du Curé,89,90,0.0,0.03,0.01
+90,-55,23.26,016   Maison,21,22,-0.01,0.03,0.01
+90,-50,24.41,016   Maison,62,60,0.0,-0.01,-0.01
+90,-35,30.08,020   Maison,33,42,-0.02,-0.0,-0.01
+95,-60,20.4,061   Maison,59,52,-0.01,0.06,0.01
+95,40,34.07,V30 • 031 • Pureau à joints croisés,36,37,-0.02,0.06,0.01
+100,-55,19.27,062   Maison,67,66,-0.02,-0.01,-0.01
+100,-45,22.76,063   Chapelle Saint-Sébastien,75,82,0.01,-0.03,-0.01
+100,-10,30.21,017   Maison,35,33,0.01,0.01,0.01
+100,35,33.33,V30 • 091 • Pureau à joints croisés,45,65,0.03,-0.04,-0.01
+105,-70,23.59,081   Maison,59,81,-0.01,-0.01,-0.01
+105,20,29.21,V30 • 088 • Pureau à joints croisés,53,62,-0.02,-0.0,-0.01
+105,30,30.81,V30 • 090 • Pureau à joints croisés,56,64,-0.01,-0.01,-0.01
+110,-60,23.48,083   Maison,70,74,-0.01,-0.01,-0.01
+110,-5,28.31,012   Archéoscope,63,64,-0.02,0.01,-0.01
+110,5,29.11,084   Les Terrasses Poulard,63,67,-0.03,0.02,-0.01
+110,15,28.79,V30 • 088 • Pureau à joints croisés,44,43,0.05,-0.03,0.01
+110,20,29.05,V30 • 088 • Pureau à joints croisés,54,56,0.01,-0.02,-0.01
+115,-70,27.19,082   Hôtel - Bar - Restaurant La Croix Blanche,61,66,0.01,-0.04,-0.01
+115,-60,22.41,043   Maison,56,71,-0.01,0.02,0.01
+115,-35,21.7,092   Maison,58,72,-0.01,-0.0,-0.01
+115,-30,24.62,093   La Nouvelle Terrasse,79,85,-0.01,-0.01,-0.01
+115,0,29.94,012   Archéoscope,88,89,0.0,-0.02,-0.01
+115,10,31.14,084   Les Terrasses Poulard,90,89,0.01,-0.02,-0.01
+115,25,16.09,085   Maison,64,67,-0.0,-0.02,-0.01
+115,30,16.2,085   Maison,51,46,-0.0,-0.02,-0.01
+120,-70,20.42,082   Hôtel - Bar - Restaurant La Croix Blanche,60,53,0.01,0.01,0.01
+120,-5,26.42,012   Archéoscope,88,85,-0.02,-0.01,-0.01
+120,0,26.48,012   Archéoscope,93,92,-0.01,-0.02,-0.01
+120,15,24.54,087   Maison,82,67,0.0,-0.02,-0.01
+125,-35,17.1,093   La Nouvelle Terrasse,64,71,-0.0,-0.01,-0.01
+125,5,26.95,084   Les Terrasses Poulard,93,93,-0.01,-0.01,-0.01
+125,10,26.89,084   Les Terrasses Poulard,99,96,-0.01,-0.01,-0.01
+130,-25,23.27,093   La Nouvelle Terrasse,82,69,0.01,0.0,0.01
+130,0,24.09,012   Archéoscope,84,82,0.04,-0.02,0.01
+130,30,24.5,V41 • Logis • couverture d’ardoise,86,95,0.04,-0.04,-0.01
+135,-30,12.59,V41 • Tour Basse • dallage de la terrasse,37,39,0.02,-0.01,0.01
+140,-40,12.56,V41 • Tour Basse • dallage de la terrasse,63,66,-0.0,-0.01,-0.01
+140,-35,12.55,V41 • Tour Basse • dallage de la terrasse,68,66,-0.0,-0.01,-0.01
+-85,-80,18.59,107   Maison,34,28,0.04,-0.03,0.0
+-70,-80,22.53,107   Maison,63,66,-0.01,-0.0,-0.0
+-65,-85,25.3,107   Maison,36,57,0.04,-0.02,-0.0
+-20,-20,80.08,"Grand Degré • 156 marches, paliers et terrasse",28,84,0.03,-0.01,-0.0
+-15,35,83.55,"Essentes, noue et rive • nord",80,63,0.01,-0.01,-0.0
+-10,-15,89.6,Nef • ardoises et chéneaux des bas-côtés,18,58,0.03,-0.01,0.0
+5,-15,95.35,"Bras du transept • couvertures, balustrades et pignons",97,100,0.02,-0.04,-0.0
+25,5,90.59,Zinc • Bacs à patine variable,43,37,0.0,0.01,0.0
+40,45,54.73,V42 • 10 · Dallage de granit,67,60,-0.01,0.01,-0.0
+55,35,45.56,024   Maison,44,36,0.01,-0.0,0.0
+60,10,49.3,023   Maison de la Truie qui File,36,36,-0.04,0.03,-0.0
+70,-85,23.16,008   Maison,74,78,-0.01,-0.0,-0.0
+70,-80,23.29,008   Maison,62,61,-0.0,-0.01,-0.0
+70,-10,39.56,032   Villa Saint-Michel,75,77,0.01,-0.01,0.0
+75,-10,39.45,032   Villa Saint-Michel,34,36,-0.0,-0.01,-0.0
+80,-65,22.87,015   Maison,20,21,-0.0,0.0,-0.0
+80,55,39.12,033   Maison et jardin du Curé,67,66,-0.01,0.03,0.0
+90,-80,19.92,073   Maison,68,80,-0.02,0.02,-0.0
+95,45,34.25,V30 • 031 • Pureau à joints croisés,62,72,0.03,-0.02,0.0
+100,45,29.27,031   Maison,35,27,-0.01,-0.0,-0.0
+105,-45,22.57,064   Crêperie du Chapeau Rouge,68,70,0.01,-0.02,-0.0
+105,-15,30.66,017   Maison,84,84,0.01,-0.0,0.0
+105,40,33.99,V30 • 091 • Pureau à joints croisés,39,49,0.01,-0.0,0.0
+110,-80,23.72,080   Maison,46,50,0.01,-0.01,0.0
+110,-75,24.4,081   Maison,75,79,0.0,-0.01,-0.0
+120,10,27.82,084   Les Terrasses Poulard,98,97,0.01,-0.02,0.0
+120,35,18.08,Pavés des venelles et courtines • 4,43,42,0.0,-0.0,0.0
+125,-40,17.09,092   Maison,78,71,0.01,-0.0,-0.0
+125,20,24.34,034   Maison,58,52,0.01,-0.01,0.0
+130,-20,17.93,L03 • Palier et couverture de la maison 035,72,69,-0.0,0.02,0.0
+130,25,18.14,Pavés des venelles et courtines • 4,31,34,0.01,-0.01,-0.0
+135,-35,12.58,V41 • Tour Basse • dallage de la terrasse,81,86,0.0,-0.01,-0.0
