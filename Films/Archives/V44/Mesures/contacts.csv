@@ -1,0 +1,43 @@
+objet,voisin,paires_triangles
+V44 • 01 · Parapet ouest,"Châtelet • porte, tourelles et machicoulis",615
+V44 • 01 · Parapet ouest,V44 • 03 · Mâchicoulis du front,291
+V44 • 01 · Parapet ouest,V44 • 04 · Tablettes et chaperons,515
+V44 • 01 · Parapet ouest,V44 • 05 · Dallage et collecte des eaux,408
+V44 • 01 · Parapet ouest,V44 • 10 · Raccord au logis ouest,103
+V44 • 02 · Parapet est,"Châtelet • porte, tourelles et machicoulis",1219
+V44 • 02 · Parapet est,V44 • 03 · Mâchicoulis du front,315
+V44 • 02 · Parapet est,V44 • 04 · Tablettes et chaperons,703
+V44 • 02 · Parapet est,V44 • 05 · Dallage et collecte des eaux,675
+V44 • 02 · Parapet est,V44 • 07 · Pignon et rive est,106
+V44 • 02 · Parapet est,V44 • 08 · Couverture à deux versants,40
+V44 • 02 · Parapet est,V44 • 09 · Faîtage et solins,56
+V44 • 03 · Mâchicoulis du front,"Châtelet • porte, tourelles et machicoulis",361
+V44 • 03 · Mâchicoulis du front,Châtelet • assises des deux tourelles et du tympan,204
+V44 • 03 · Mâchicoulis du front,V44 • 04 · Tablettes et chaperons,116
+V44 • 03 · Mâchicoulis du front,V44 • 05 · Dallage et collecte des eaux,24
+V44 • 03 · Mâchicoulis du front,V44 • 06 · Scellements du pavoisement,352
+V44 • 04 · Tablettes et chaperons,V44 • 07 · Pignon et rive est,192
+V44 • 04 · Tablettes et chaperons,V44 • 08 · Couverture à deux versants,92
+V44 • 04 · Tablettes et chaperons,V44 • 09 · Faîtage et solins,52
+V44 • 04 · Tablettes et chaperons,V44 • 10 · Raccord au logis ouest,138
+V44 • 05 · Dallage et collecte des eaux,"Châtelet • porte, tourelles et machicoulis",2656
+V44 • 05 · Dallage et collecte des eaux,Châtelet • pavoisement,56
+V44 • 05 · Dallage et collecte des eaux,V44 • 06 · Scellements du pavoisement,181
+V44 • 05 · Dallage et collecte des eaux,V44 • 07 · Pignon et rive est,97
+V44 • 05 · Dallage et collecte des eaux,V44 • 10 · Raccord au logis ouest,186
+V44 • 06 · Scellements du pavoisement,"Châtelet • porte, tourelles et machicoulis",132
+V44 • 06 · Scellements du pavoisement,Châtelet • assises des deux tourelles et du tympan,677
+V44 • 06 · Scellements du pavoisement,Châtelet • pavoisement,300
+V44 • 07 · Pignon et rive est,"Châtelet • porte, tourelles et machicoulis",193
+V44 • 07 · Pignon et rive est,V44 • 08 · Couverture à deux versants,663
+V44 • 07 · Pignon et rive est,V44 • 09 · Faîtage et solins,88
+V44 • 07 · Pignon et rive est,V44 • 10 · Raccord au logis ouest,18
+V44 • 07 · Pignon et rive est,V44 • 11 · Souche et collerette,98
+V44 • 08 · Couverture à deux versants,V44 • 09 · Faîtage et solins,1223
+V44 • 08 · Couverture à deux versants,V44 • 10 · Raccord au logis ouest,26
+V44 • 08 · Couverture à deux versants,V44 • 11 · Souche et collerette,643
+V44 • 09 · Faîtage et solins,V44 • 10 · Raccord au logis ouest,16
+V44 • 10 · Raccord au logis ouest,"Châtelet • porte, tourelles et machicoulis",90
+V44 • 10 · Raccord au logis ouest,Châtelet • assises des deux tourelles et du tympan,82
+V44 • 10 · Raccord au logis ouest,Merveille • logis et contreforts à l’est,837
+V44 • 12 · Lit de pose sous le seuil,"Châtelet • porte, tourelles et machicoulis",423

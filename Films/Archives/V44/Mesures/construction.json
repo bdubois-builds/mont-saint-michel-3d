@@ -1,0 +1,75 @@
+{
+  "camera": "V27 • Du jardin au parvis",
+  "frame": 1,
+  "anciens": 6670,
+  "source": "712ace89a0ae322cf7e1423e12ae3f1ba3a974f867becb3d3b09a96428157c77",
+  "objets_ajoutes": [
+    {
+      "nom": "V44 • 01 · Parapet ouest",
+      "sommets": 2688,
+      "faces": 530
+    },
+    {
+      "nom": "V44 • 02 · Parapet est",
+      "sommets": 4596,
+      "faces": 892
+    },
+    {
+      "nom": "V44 • 03 · Mâchicoulis du front",
+      "sommets": 720,
+      "faces": 180
+    },
+    {
+      "nom": "V44 • 04 · Tablettes et chaperons",
+      "sommets": 1548,
+      "faces": 326
+    },
+    {
+      "nom": "V44 • 05 · Dallage et collecte des eaux",
+      "sommets": 2661,
+      "faces": 740
+    },
+    {
+      "nom": "V44 • 06 · Scellements du pavoisement",
+      "sommets": 1824,
+      "faces": 396
+    },
+    {
+      "nom": "V44 • 07 · Pignon et rive est",
+      "sommets": 96,
+      "faces": 24
+    },
+    {
+      "nom": "V44 • 08 · Couverture à deux versants",
+      "sommets": 43584,
+      "faces": 10896
+    },
+    {
+      "nom": "V44 • 09 · Faîtage et solins",
+      "sommets": 192,
+      "faces": 48
+    },
+    {
+      "nom": "V44 • 10 · Raccord au logis ouest",
+      "sommets": 128,
+      "faces": 34
+    },
+    {
+      "nom": "V44 • 11 · Souche et collerette",
+      "sommets": 2448,
+      "faces": 458
+    },
+    {
+      "nom": "V44 • 12 · Lit de pose sous le seuil",
+      "sommets": 168,
+      "faces": 42
+    }
+  ],
+  "sommets_masques": {
+    "Châtelet • porte, tourelles et machicoulis": 376,
+    "Châtelet et logis": 624,
+    "Merveille": 83,
+    "Merveille • logis et contreforts à l’est": 6
+  },
+  "objets": 6682
+}
