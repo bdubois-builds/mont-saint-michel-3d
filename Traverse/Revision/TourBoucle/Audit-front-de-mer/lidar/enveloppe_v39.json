@@ -1,0 +1,364 @@
+{
+ "tour du Roy": {
+  "parement": {
+   "echos": 306,
+   "decalage_median_m": -0.89,
+   "p10_m": -1.65,
+   "p90_m": -0.2,
+   "part_a_moins_de_30cm": 0.09
+  },
+  "pave_et_plates_formes": {
+   "echos": 56,
+   "ecart_median_m": 1.07,
+   "quartiles_m": [
+    0.79,
+    1.15
+   ],
+   "part_a_moins_de_30cm": 0.12
+  },
+  "maisons_adossees": {
+   "echos": 126,
+   "ecart_median_m": -0.23,
+   "quartiles_m": [
+    -0.37,
+    0.02
+   ],
+   "part_a_moins_de_30cm": 0.53
+  }
+ },
+ "tour de l'Arcade": {
+  "parement": {
+   "echos": 137,
+   "decalage_median_m": -1.65,
+   "p10_m": -2.19,
+   "p90_m": -1.36,
+   "part_a_moins_de_30cm": 0.01
+  },
+  "pave_et_plates_formes": {
+   "echos": 59,
+   "ecart_median_m": 1.11,
+   "quartiles_m": [
+    1.09,
+    1.17
+   ],
+   "part_a_moins_de_30cm": 0.0
+  }
+ },
+ "tour de la Liberté": {
+  "parement": {
+   "echos": 1351,
+   "decalage_median_m": -0.57,
+   "p10_m": -1.79,
+   "p90_m": 0.76,
+   "part_a_moins_de_30cm": 0.19
+  },
+  "tetes_de_murs_et_toits_des_tours": {
+   "echos": 34,
+   "ecart_median_m": 1.61,
+   "quartiles_m": [
+    1.09,
+    1.66
+   ],
+   "part_a_moins_de_30cm": 0.06
+  },
+  "maisons_adossees": {
+   "echos": 99,
+   "ecart_median_m": -0.15,
+   "quartiles_m": [
+    -0.32,
+    0.03
+   ],
+   "part_a_moins_de_30cm": 0.49
+  }
+ },
+ "tour Basse": {
+  "parement": {
+   "echos": 1940,
+   "decalage_median_m": -2.3,
+   "p10_m": -4.02,
+   "p90_m": -0.5,
+   "part_a_moins_de_30cm": 0.06
+  },
+  "pave_et_plates_formes": {
+   "echos": 794,
+   "ecart_median_m": -4.14,
+   "quartiles_m": [
+    -4.2,
+    -2.95
+   ],
+   "part_a_moins_de_30cm": 0.0
+  },
+  "tetes_de_murs_et_toits_des_tours": {
+   "echos": 222,
+   "ecart_median_m": 1.07,
+   "quartiles_m": [
+    0.75,
+    1.11
+   ],
+   "part_a_moins_de_30cm": 0.0
+  },
+  "maisons_adossees": {
+   "echos": 517,
+   "ecart_median_m": -0.02,
+   "quartiles_m": [
+    -0.04,
+    -0.01
+   ],
+   "part_a_moins_de_30cm": 0.97
+  }
+ },
+ "tour Cholet": {
+  "parement": {
+   "echos": 238,
+   "decalage_median_m": -1.5,
+   "p10_m": -1.66,
+   "p90_m": -0.5,
+   "part_a_moins_de_30cm": 0.09
+  },
+  "pave_et_plates_formes": {
+   "echos": 209,
+   "ecart_median_m": 0.19,
+   "quartiles_m": [
+    -0.01,
+    1.11
+   ],
+   "part_a_moins_de_30cm": 0.52
+  },
+  "tetes_de_murs_et_toits_des_tours": {
+   "echos": 161,
+   "ecart_median_m": -0.02,
+   "quartiles_m": [
+    -0.04,
+    -0.0
+   ],
+   "part_a_moins_de_30cm": 0.83
+  },
+  "maisons_adossees": {
+   "echos": 200,
+   "ecart_median_m": -0.25,
+   "quartiles_m": [
+    -0.36,
+    -0.16
+   ],
+   "part_a_moins_de_30cm": 0.68
+  }
+ },
+ "tour Boucle": {
+  "parement": {
+   "echos": 777,
+   "decalage_median_m": -1.49,
+   "p10_m": -2.2,
+   "p90_m": -0.1,
+   "part_a_moins_de_30cm": 0.1
+  },
+  "pave_et_plates_formes": {
+   "echos": 82,
+   "ecart_median_m": 2.2,
+   "quartiles_m": [
+    1.94,
+    2.3
+   ],
+   "part_a_moins_de_30cm": 0.0
+  },
+  "maisons_adossees": {
+   "echos": 159,
+   "ecart_median_m": -0.05,
+   "quartiles_m": [
+    -0.1,
+    -0.01
+   ],
+   "part_a_moins_de_30cm": 0.72
+  }
+ },
+ "tour du Nord": {
+  "parement": {
+   "echos": 358,
+   "decalage_median_m": 4.6,
+   "p10_m": 2.93,
+   "p90_m": 5.48,
+   "part_a_moins_de_30cm": 0.0
+  },
+  "pave_et_plates_formes": {
+   "echos": 74,
+   "ecart_median_m": 1.14,
+   "quartiles_m": [
+    1.09,
+    1.21
+   ],
+   "part_a_moins_de_30cm": 0.03
+  },
+  "tetes_de_murs_et_toits_des_tours": {
+   "echos": 358,
+   "ecart_median_m": 1.13,
+   "quartiles_m": [
+    1.07,
+    1.2
+   ],
+   "part_a_moins_de_30cm": 0.0
+  }
+ },
+ "courtine Roy – l'Arcade": {
+  "parement": {
+   "echos": 401,
+   "decalage_median_m": -0.76,
+   "p10_m": -3.98,
+   "p90_m": -0.4,
+   "part_a_moins_de_30cm": 0.05
+  },
+  "tetes_de_murs_et_toits_des_tours": {
+   "echos": 61,
+   "ecart_median_m": 0.11,
+   "quartiles_m": [
+    0.05,
+    0.19
+   ],
+   "part_a_moins_de_30cm": 0.93
+  },
+  "maisons_adossees": {
+   "echos": 187,
+   "ecart_median_m": -0.06,
+   "quartiles_m": [
+    -0.16,
+    0.16
+   ],
+   "part_a_moins_de_30cm": 0.75
+  }
+ },
+ "courtine l'Arcade – Liberté": {
+  "parement": {
+   "echos": 1121,
+   "decalage_median_m": -0.81,
+   "p10_m": -1.7,
+   "p90_m": -0.1,
+   "part_a_moins_de_30cm": 0.19
+  },
+  "pave_et_plates_formes": {
+   "echos": 138,
+   "ecart_median_m": 1.15,
+   "quartiles_m": [
+    1.1,
+    1.17
+   ],
+   "part_a_moins_de_30cm": 0.01
+  },
+  "tetes_de_murs_et_toits_des_tours": {
+   "echos": 43,
+   "ecart_median_m": 1.14,
+   "quartiles_m": [
+    1.1,
+    1.17
+   ],
+   "part_a_moins_de_30cm": 0.02
+  },
+  "maisons_adossees": {
+   "echos": 350,
+   "ecart_median_m": -0.17,
+   "quartiles_m": [
+    -0.3,
+    -0.06
+   ],
+   "part_a_moins_de_30cm": 0.68
+  }
+ },
+ "courtine Liberté – Basse": {
+  "parement": {
+   "echos": 679,
+   "decalage_median_m": -1.36,
+   "p10_m": -1.64,
+   "p90_m": 0.22,
+   "part_a_moins_de_30cm": 0.28
+  },
+  "pave_et_plates_formes": {
+   "echos": 84,
+   "ecart_median_m": 0.07,
+   "quartiles_m": [
+    -0.06,
+    0.47
+   ],
+   "part_a_moins_de_30cm": 0.56
+  },
+  "tetes_de_murs_et_toits_des_tours": {
+   "echos": 113,
+   "ecart_median_m": 1.04,
+   "quartiles_m": [
+    0.94,
+    1.07
+   ],
+   "part_a_moins_de_30cm": 0.19
+  },
+  "maisons_adossees": {
+   "echos": 3164,
+   "ecart_median_m": -0.06,
+   "quartiles_m": [
+    -0.19,
+    -0.01
+   ],
+   "part_a_moins_de_30cm": 0.77
+  }
+ },
+ "courtine Basse – Cholet": {
+  "parement": {
+   "echos": 355,
+   "decalage_median_m": -1.5,
+   "p10_m": -1.53,
+   "p90_m": -1.32,
+   "part_a_moins_de_30cm": 0.0
+  },
+  "tetes_de_murs_et_toits_des_tours": {
+   "echos": 175,
+   "ecart_median_m": 1.02,
+   "quartiles_m": [
+    0.99,
+    1.06
+   ],
+   "part_a_moins_de_30cm": 0.05
+  },
+  "maisons_adossees": {
+   "echos": 1118,
+   "ecart_median_m": -0.02,
+   "quartiles_m": [
+    -0.07,
+    0.26
+   ],
+   "part_a_moins_de_30cm": 0.68
+  }
+ },
+ "courtine Cholet – Boucle": {
+  "maisons_adossees": {
+   "echos": 804,
+   "ecart_median_m": -0.05,
+   "quartiles_m": [
+    -0.08,
+    -0.03
+   ],
+   "part_a_moins_de_30cm": 0.93
+  }
+ },
+ "courtine Boucle – Nord": {
+  "parement": {
+   "echos": 1052,
+   "decalage_median_m": 0.41,
+   "p10_m": -1.72,
+   "p90_m": 5.63,
+   "part_a_moins_de_30cm": 0.08
+  },
+  "pave_et_plates_formes": {
+   "echos": 45,
+   "ecart_median_m": 1.29,
+   "quartiles_m": [
+    0.28,
+    1.45
+   ],
+   "part_a_moins_de_30cm": 0.2
+  },
+  "maisons_adossees": {
+   "echos": 734,
+   "ecart_median_m": -0.16,
+   "quartiles_m": [
+    -0.25,
+    -0.06
+   ],
+   "part_a_moins_de_30cm": 0.82
+  }
+ }
+}

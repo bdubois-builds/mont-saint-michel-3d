@@ -107,9 +107,11 @@ Les rendus de [Avant](Avant) et [Apres](Apres) partagent caméra, ciel et exposi
 
 L'audit du 17 décembre 2026 a comparé les tours de l'enceinte aux photographies. [À remodéliser](Audit-front-de-mer/Audit-remparts-1-a-refaire.jpg) · [À retoucher](Audit-front-de-mer/Audit-remparts-2-a-retoucher.jpg)
 
-1. **Courtines de part et d'autre de la tour Boucle.** 0,9 à 1,2 m au large du LiDAR. La même méthode de relevé s'y applique.
+Le [contrôle LiDAR du 18 décembre](Audit-front-de-mer/Controle-LiDAR.md) a ensuite mesuré tout le front : l'enceinte entière passe 0,5 à 1,6 m au large, la tour Basse est trop haute de 4,2 m, le sol intérieur de la tour de la Liberté de 3,2 m.
+
+1. **Contour de toute l'enceinte.** 0,5 à 1,6 m au large du LiDAR, de la tour du Roy à la tour du Nord. À redessiner d'un seul geste.
 2. **Tour de l'Arcade.** Cône de 4,6 m pour 10,8 m de large, débordant. Le réel est plus raide et posé sur un étage. Trois souches et la tourelle du guet manquent.
-3. **Tour Basse.** Dalles à 16,8 m et couronnement à 18,0 m, avec mâchicoulis. La figure LiDAR du dossier de références place la plate-forme vers 13,5 à 14 m, sous la courtine, avec un parapet à embrasures.
+3. **Tour Basse.** Plate-forme à 16,8 m dans la maquette, à 12,6 m au LiDAR. Le réel est sous la courtine, avec un parapet à embrasures.
 4. **Parement des courtines.** Lignes verticales à chaque segment de mur, coulures de même force partout.
 5. **Plate-forme de la tour du Nord.** Trémie d'escalier et garde-corps courbe absents. Deux lampadaires en crosse à vérifier.
 6. **Tour Cholet.** Aucun dossier dans `References/par-zone`.
