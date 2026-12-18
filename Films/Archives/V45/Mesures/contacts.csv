@@ -1,0 +1,64 @@
+objet,voisin,paires_triangles
+V45 • 01 · Soubassement et palier,Merveille • logis et contreforts à l’est,117
+V45 • 01 · Soubassement et palier,"Châtelet • porte, tourelles et machicoulis",13
+V45 • 01 · Soubassement et palier,V45 • 02 · Parement à cinq jours,22
+V45 • 01 · Soubassement et palier,V45 • 03 · Contrefort à retraits,41
+V45 • 01 · Soubassement et palier,V45 • 07 · Chemin de ronde,11
+V45 • 01 · Soubassement et palier,V45 • 10 · Assises côté barbacane,173
+V45 • 01 · Soubassement et palier,V45 • 11 · Dalles du fond de cour,1500
+V45 • 01 · Soubassement et palier,V45 • 13 · Retour de la Merveille,224
+V45 • 02 · Parement à cinq jours,Merveille • logis et contreforts à l’est,96
+V45 • 02 · Parement à cinq jours,"Châtelet • porte, tourelles et machicoulis",419
+V45 • 02 · Parement à cinq jours,V44 • 01 · Parapet ouest,15
+V45 • 02 · Parement à cinq jours,V44 • 05 · Dallage et collecte des eaux,19
+V45 • 02 · Parement à cinq jours,V44 • 07 · Pignon et rive est,9
+V45 • 02 · Parement à cinq jours,V45 • 03 · Contrefort à retraits,117
+V45 • 02 · Parement à cinq jours,V45 • 04 · Larmiers et cordons,189
+V45 • 02 · Parement à cinq jours,V45 • 05 · Piédroits et traverses,498
+V45 • 02 · Parement à cinq jours,V45 • 07 · Chemin de ronde,73
+V45 • 02 · Parement à cinq jours,V45 • 08 · Merlons et embrasures,17
+V45 • 02 · Parement à cinq jours,V45 • 10 · Assises côté barbacane,6966
+V45 • 02 · Parement à cinq jours,V45 • 11 · Dalles du fond de cour,243
+V45 • 03 · Contrefort à retraits,V45 • 04 · Larmiers et cordons,224
+V45 • 03 · Contrefort à retraits,V45 • 07 · Chemin de ronde,28
+V45 • 03 · Contrefort à retraits,V45 • 08 · Merlons et embrasures,16
+V45 • 03 · Contrefort à retraits,V45 • 10 · Assises côté barbacane,2531
+V45 • 04 · Larmiers et cordons,Merveille • logis et contreforts à l’est,105
+V45 • 04 · Larmiers et cordons,"Châtelet • porte, tourelles et machicoulis",47
+V45 • 04 · Larmiers et cordons,V44 • 01 · Parapet ouest,24
+V45 • 04 · Larmiers et cordons,V45 • 07 · Chemin de ronde,256
+V45 • 04 · Larmiers et cordons,V45 • 08 · Merlons et embrasures,95
+V45 • 04 · Larmiers et cordons,V45 • 10 · Assises côté barbacane,1161
+V45 • 05 · Piédroits et traverses,V45 • 06 · Fonds et grilles,698
+V45 • 05 · Piédroits et traverses,V45 • 10 · Assises côté barbacane,898
+V45 • 07 · Chemin de ronde,Merveille • logis et contreforts à l’est,72
+V45 • 07 · Chemin de ronde,Merveille,29
+V45 • 07 · Chemin de ronde,"Châtelet • porte, tourelles et machicoulis",388
+V45 • 07 · Chemin de ronde,V44 • 01 · Parapet ouest,168
+V45 • 07 · Chemin de ronde,V44 • 05 · Dallage et collecte des eaux,647
+V45 • 07 · Chemin de ronde,V44 • 07 · Pignon et rive est,62
+V45 • 07 · Chemin de ronde,V45 • 08 · Merlons et embrasures,147
+V45 • 07 · Chemin de ronde,V45 • 09 · Chaperon rampant,263
+V45 • 07 · Chemin de ronde,V45 • 10 · Assises côté barbacane,223
+V45 • 07 · Chemin de ronde,V45 • 11 · Dalles du fond de cour,46
+V45 • 07 · Chemin de ronde,V45 • 12 · Solins et caniveau,215
+V45 • 08 · Merlons et embrasures,Merveille • logis et contreforts à l’est,32
+V45 • 08 · Merlons et embrasures,V44 • 04 · Tablettes et chaperons,10
+V45 • 08 · Merlons et embrasures,V44 • 01 · Parapet ouest,33
+V45 • 08 · Merlons et embrasures,V45 • 09 · Chaperon rampant,479
+V45 • 08 · Merlons et embrasures,V45 • 10 · Assises côté barbacane,133
+V45 • 09 · Chaperon rampant,Merveille • logis et contreforts à l’est,64
+V45 • 09 · Chaperon rampant,Merveille,56
+V45 • 09 · Chaperon rampant,V44 • 07 · Pignon et rive est,30
+V45 • 09 · Chaperon rampant,V45 • 13 · Retour de la Merveille,383
+V45 • 10 · Assises côté barbacane,Merveille • logis et contreforts à l’est,417
+V45 • 10 · Assises côté barbacane,"Châtelet • porte, tourelles et machicoulis",379
+V45 • 10 · Assises côté barbacane,V44 • 01 · Parapet ouest,75
+V45 • 10 · Assises côté barbacane,V44 • 05 · Dallage et collecte des eaux,9
+V45 • 11 · Dalles du fond de cour,Merveille • logis et contreforts à l’est,119
+V45 • 11 · Dalles du fond de cour,V45 • 12 · Solins et caniveau,60
+V45 • 11 · Dalles du fond de cour,V45 • 13 · Retour de la Merveille,1996
+V45 • 12 · Solins et caniveau,Merveille • logis et contreforts à l’est,12
+V45 • 12 · Solins et caniveau,V44 • 07 · Pignon et rive est,8
+V45 • 13 · Retour de la Merveille,Merveille • logis et contreforts à l’est,103
+V45 • 13 · Retour de la Merveille,Merveille,156

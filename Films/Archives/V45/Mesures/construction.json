@@ -1,0 +1,79 @@
+{
+  "camera": "V27 • Du jardin au parvis",
+  "frame": 1,
+  "anciens": 6682,
+  "source": "1ecdd11955e756923217201797e38c93c4361d32fb48c52f090eb2b9de0b8593",
+  "objets_ajoutes": [
+    {
+      "nom": "V45 • 01 · Soubassement et palier",
+      "sommets": 72,
+      "faces": 18
+    },
+    {
+      "nom": "V45 • 02 · Parement à cinq jours",
+      "sommets": 130,
+      "faces": 42
+    },
+    {
+      "nom": "V45 • 03 · Contrefort à retraits",
+      "sommets": 304,
+      "faces": 76
+    },
+    {
+      "nom": "V45 • 04 · Larmiers et cordons",
+      "sommets": 572,
+      "faces": 134
+    },
+    {
+      "nom": "V45 • 05 · Piédroits et traverses",
+      "sommets": 1800,
+      "faces": 450
+    },
+    {
+      "nom": "V45 • 06 · Fonds et grilles",
+      "sommets": 888,
+      "faces": 222
+    },
+    {
+      "nom": "V45 • 07 · Chemin de ronde",
+      "sommets": 558,
+      "faces": 139
+    },
+    {
+      "nom": "V45 • 08 · Merlons et embrasures",
+      "sommets": 296,
+      "faces": 74
+    },
+    {
+      "nom": "V45 • 09 · Chaperon rampant",
+      "sommets": 1848,
+      "faces": 462
+    },
+    {
+      "nom": "V45 • 10 · Assises côté barbacane",
+      "sommets": 20652,
+      "faces": 5558
+    },
+    {
+      "nom": "V45 • 11 · Dalles du fond de cour",
+      "sommets": 4608,
+      "faces": 1152
+    },
+    {
+      "nom": "V45 • 12 · Solins et caniveau",
+      "sommets": 96,
+      "faces": 24
+    },
+    {
+      "nom": "V45 • 13 · Retour de la Merveille",
+      "sommets": 752,
+      "faces": 188
+    }
+  ],
+  "sommets_masques": {
+    "Merveille • logis et contreforts à l’est": 1526,
+    "V44 • 04 · Tablettes et chaperons": 168,
+    "Merveille": 1304
+  },
+  "objets": 6695
+}
