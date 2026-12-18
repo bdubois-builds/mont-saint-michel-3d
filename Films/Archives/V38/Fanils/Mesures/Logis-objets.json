@@ -1,0 +1,347 @@
+{
+  "lots": {
+    "Arc muré • pan de maçonnerie": [
+      2280,
+      1893
+    ],
+    "Arc muré • voussoirs": [
+      968,
+      668
+    ],
+    "Éperon du mur de grève": [
+      11716,
+      9726
+    ],
+    "Contrefort du quai et glacis": [
+      3718,
+      3048
+    ],
+    "Chaux et baies de la grève": [
+      15814,
+      11813
+    ],
+    "Harpage et cordons": [
+      2052,
+      1710
+    ],
+    "Retour vers le corps de garde": [
+      10680,
+      8304
+    ],
+    "Corniches et eaux pluviales": [
+      2804,
+      1902
+    ],
+    "Retour ouest vers la tour Gabriel": [
+      385,
+      266
+    ],
+    "Ardoises de la croupe": [
+      31134,
+      23308
+    ],
+    "Souches et solins": [
+      448,
+      296
+    ]
+  },
+  "baies": [
+    [
+      "Aile basse",
+      -9.145,
+      0.97,
+      11.34,
+      13.34
+    ],
+    [
+      "Aile basse",
+      -9.145,
+      0.97,
+      15.645,
+      17.57
+    ],
+    [
+      "Aile basse",
+      -5.58,
+      1.0,
+      11.329,
+      13.329
+    ],
+    [
+      "Aile basse",
+      -5.58,
+      1.0,
+      15.631,
+      17.558
+    ],
+    [
+      "Aile basse",
+      -2.034,
+      0.982,
+      11.318,
+      13.318
+    ],
+    [
+      "Aile basse",
+      -2.034,
+      0.982,
+      15.617,
+      17.546
+    ],
+    [
+      "Aile basse",
+      1.49,
+      1.0,
+      11.307,
+      13.307
+    ],
+    [
+      "Aile basse",
+      1.49,
+      1.0,
+      15.603,
+      17.534
+    ],
+    [
+      "Aile basse",
+      4.925,
+      0.97,
+      11.296,
+      13.296
+    ],
+    [
+      "Aile basse",
+      4.925,
+      0.97,
+      15.589,
+      17.522
+    ],
+    [
+      "Pavillon",
+      8.24,
+      0.55,
+      11.675,
+      12.215
+    ],
+    [
+      "Pavillon",
+      8.46,
+      0.94,
+      15.575,
+      17.51
+    ],
+    [
+      "Pavillon",
+      8.46,
+      0.94,
+      19.078,
+      20.937
+    ],
+    [
+      "Pavillon",
+      11.171,
+      0.965,
+      11.274,
+      13.274
+    ],
+    [
+      "Pavillon",
+      11.171,
+      0.965,
+      15.561,
+      17.498
+    ],
+    [
+      "Pavillon",
+      11.171,
+      0.965,
+      19.067,
+      20.924
+    ],
+    [
+      "Pavillon",
+      14.166,
+      0.971,
+      11.263,
+      13.263
+    ],
+    [
+      "Pavillon",
+      14.166,
+      0.971,
+      15.547,
+      17.486
+    ],
+    [
+      "Pavillon",
+      14.166,
+      0.971,
+      19.056,
+      20.911
+    ],
+    [
+      "Pavillon",
+      16.84,
+      0.945,
+      11.252,
+      13.252
+    ],
+    [
+      "Pavillon",
+      16.84,
+      0.945,
+      15.533,
+      17.474
+    ],
+    [
+      "Pavillon",
+      16.84,
+      0.945,
+      19.045,
+      20.898
+    ],
+    [
+      "Retour",
+      5.18,
+      0.982,
+      11.23,
+      13.22
+    ],
+    [
+      "Retour",
+      5.18,
+      0.982,
+      15.524,
+      17.454
+    ],
+    [
+      "Retour",
+      5.18,
+      0.982,
+      19.035,
+      20.905
+    ],
+    [
+      "Retour",
+      8.619,
+      0.982,
+      11.23,
+      13.22
+    ],
+    [
+      "Retour",
+      8.619,
+      0.982,
+      15.524,
+      17.454
+    ],
+    [
+      "Retour",
+      8.619,
+      0.982,
+      19.035,
+      20.905
+    ],
+    [
+      "Retour",
+      11.34,
+      0.982,
+      15.524,
+      17.454
+    ],
+    [
+      "Retour",
+      11.34,
+      0.982,
+      19.035,
+      20.905
+    ],
+    [
+      "Retour",
+      14.25,
+      0.982,
+      15.524,
+      17.454
+    ],
+    [
+      "Retour",
+      14.25,
+      0.982,
+      19.035,
+      20.905
+    ],
+    [
+      "Retour",
+      17.078,
+      0.982,
+      15.524,
+      17.454
+    ],
+    [
+      "Retour",
+      17.078,
+      0.982,
+      19.035,
+      20.905
+    ],
+    [
+      "Retour",
+      19.831,
+      0.982,
+      15.524,
+      17.454
+    ],
+    [
+      "Retour",
+      19.831,
+      0.982,
+      19.035,
+      20.905
+    ]
+  ],
+  "claveaux": 23,
+  "ardoises": 3867,
+  "moellons": 1398,
+  "decoupes": {
+    "107   Maison": {
+      "source": 877,
+      "retirees": 477,
+      "conservees": 771
+    },
+    "Baies   ·   Maison.053": {
+      "source": 17994,
+      "retirees": 13232,
+      "conservees": 4762
+    },
+    "Vitrage et détails · Baies   ·   Maison.053": {
+      "source": 144,
+      "retirees": 108,
+      "conservees": 36
+    },
+    "Couverture · 107   Maison": {
+      "source": 1900,
+      "retirees": 949,
+      "conservees": 1180
+    },
+    "Couverture · Baies   ·   Maison.053": {
+      "source": 1576,
+      "retirees": 968,
+      "conservees": 608
+    },
+    "Fanils • souches de cheminée du logis": {
+      "source": 72,
+      "retirees": 36,
+      "conservees": 36
+    },
+    "Logis des Fanils • encadrements, bandeaux et chaînes": {
+      "source": 3324,
+      "retirees": 2543,
+      "conservees": 1121
+    },
+    "Souches de cheminée • bourg": {
+      "source": 3040,
+      "retirees": 85,
+      "conservees": 2955
+    }
+  }
+}
