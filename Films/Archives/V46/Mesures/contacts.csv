@@ -1,0 +1,71 @@
+objet,voisin,paires_triangles
+V46 • 01 · Soutènement du jardin,Merveille,37
+V46 • 01 · Soutènement du jardin,V45 • 13 · Retour de la Merveille,135
+V46 • 01 · Soutènement du jardin,V45 • 09 · Chaperon rampant,75
+V46 • 01 · Soutènement du jardin,V45 • 11 · Dalles du fond de cour,152
+V46 • 01 · Soutènement du jardin,"V46 • 02 · Chaînes, trois contreforts et glacis",350
+V46 • 01 · Soutènement du jardin,V46 • 03 · Parapet et couvertines,655
+V46 • 01 · Soutènement du jardin,V46 • 04 · Allées en sable stabilisé,143
+V46 • 01 · Soutènement du jardin,V46 • 06 · Terre et bordures des carrés,9
+V46 • 01 · Soutènement du jardin,V46 • 07 · Buis taillés et haie basse,403
+V46 • 01 · Soutènement du jardin,V46 • 11 · Mur des logis et corniche,23
+V46 • 01 · Soutènement du jardin,V46 • 17 · Palier tournant et emmarchement,139
+V46 • 01 · Soutènement du jardin,V46 • 22 · Raccords du degré,67
+"V46 • 02 · Chaînes, trois contreforts et glacis",V45 • 13 · Retour de la Merveille,366
+"V46 • 02 · Chaînes, trois contreforts et glacis",V45 • 09 · Chaperon rampant,149
+"V46 • 02 · Chaînes, trois contreforts et glacis",V45 • 11 · Dalles du fond de cour,154
+"V46 • 02 · Chaînes, trois contreforts et glacis",V46 • 15 · Pignon de la Merveille,150
+"V46 • 02 · Chaînes, trois contreforts et glacis",V46 • 17 · Palier tournant et emmarchement,14
+"V46 • 02 · Chaînes, trois contreforts et glacis",V46 • 22 · Raccords du degré,100
+V46 • 03 · Parapet et couvertines,Merveille,28
+V46 • 03 · Parapet et couvertines,Tribunes et bâtiments monastiques,6
+V46 • 03 · Parapet et couvertines,V46 • 11 · Mur des logis et corniche,29
+V46 • 04 · Allées en sable stabilisé,"V46 • 05 · Margelle, cuvelage et eau",137
+V46 • 04 · Allées en sable stabilisé,V46 • 06 · Terre et bordures des carrés,867
+V46 • 04 · Allées en sable stabilisé,V46 • 07 · Buis taillés et haie basse,4777
+V46 • 04 · Allées en sable stabilisé,V46 • 09 · Charpente de l’arbre,24
+V46 • 04 · Allées en sable stabilisé,V46 • 11 · Mur des logis et corniche,16
+V46 • 06 · Terre et bordures des carrés,V46 • 07 · Buis taillés et haie basse,7337
+V46 • 06 · Terre et bordures des carrés,V46 • 08 · Simples et fleurs,2506
+V46 • 07 · Buis taillés et haie basse,V46 • 08 · Simples et fleurs,17169
+V46 • 09 · Charpente de l’arbre,V46 • 10 · Couronne et feuilles,64117
+V46 • 10 · Couronne et feuilles,V46 • 13 · Toit du logis et souche,381
+V46 • 11 · Mur des logis et corniche,Merveille • logis et contreforts à l’est,9
+V46 • 11 · Mur des logis et corniche,V46 • 12 · Baies et menuiseries,1725
+V46 • 11 · Mur des logis et corniche,V46 • 13 · Toit du logis et souche,1357
+V46 • 12 · Baies et menuiseries,Châtelet et logis,3
+V46 • 13 · Toit du logis et souche,Châtelet et logis,178
+V46 • 14 · Tourelle et épi,Châtelet et logis,10
+V46 • 14 · Tourelle et épi,"Châtelet • porte, tourelles et machicoulis",30
+V46 • 14 · Tourelle et épi,V44 • 07 · Pignon et rive est,34
+V46 • 15 · Pignon de la Merveille,Merveille,111
+V46 • 15 · Pignon de la Merveille,Merveille • logis et contreforts à l’est,51
+V46 • 15 · Pignon de la Merveille,V46 • 16 · Porte et verrières du pignon,1053
+V46 • 15 · Pignon de la Merveille,V46 • 17 · Palier tournant et emmarchement,167
+V46 • 15 · Pignon de la Merveille,V46 • 18 · Courette et dalles de granit,620
+V46 • 15 · Pignon de la Merveille,V46 • 20 · Appentis et ardoises,273
+V46 • 15 · Pignon de la Merveille,V46 • 22 · Raccords du degré,38
+V46 • 16 · Porte et verrières du pignon,V46 • 18 · Courette et dalles de granit,300
+V46 • 17 · Palier tournant et emmarchement,V45 • 13 · Retour de la Merveille,62
+V46 • 17 · Palier tournant et emmarchement,V46 • 18 · Courette et dalles de granit,247
+V46 • 17 · Palier tournant et emmarchement,V46 • 22 · Raccords du degré,217
+V46 • 18 · Courette et dalles de granit,V45 • 13 · Retour de la Merveille,98
+V46 • 18 · Courette et dalles de granit,V45 • 11 · Dalles du fond de cour,62
+V46 • 18 · Courette et dalles de granit,V46 • 19 · Banquettes végétales,686
+V46 • 18 · Courette et dalles de granit,V46 • 20 · Appentis et ardoises,248
+V46 • 18 · Courette et dalles de granit,"V46 • 21 · Larmier, descentes et grille",249
+V46 • 18 · Courette et dalles de granit,V46 • 22 · Raccords du degré,167
+V46 • 19 · Banquettes végétales,V45 • 13 · Retour de la Merveille,145
+V46 • 19 · Banquettes végétales,V46 • 20 · Appentis et ardoises,238
+V46 • 19 · Banquettes végétales,V46 • 22 · Raccords du degré,81
+V46 • 20 · Appentis et ardoises,V45 • 13 · Retour de la Merveille,226
+V46 • 20 · Appentis et ardoises,Merveille • logis et contreforts à l’est,437
+V46 • 20 · Appentis et ardoises,"V46 • 21 · Larmier, descentes et grille",273
+V46 • 20 · Appentis et ardoises,V46 • 22 · Raccords du degré,154
+"V46 • 21 · Larmier, descentes et grille",V45 • 13 · Retour de la Merveille,200
+"V46 • 21 · Larmier, descentes et grille",V45 • 11 · Dalles du fond de cour,40
+"V46 • 21 · Larmier, descentes et grille",V46 • 22 · Raccords du degré,173
+V46 • 22 · Raccords du degré,V45 • 13 · Retour de la Merveille,294
+V46 • 22 · Raccords du degré,V45 • 09 · Chaperon rampant,21
+V46 • 22 · Raccords du degré,V45 • 11 · Dalles du fond de cour,351
+V46 • 22 · Raccords du degré,Merveille • logis et contreforts à l’est,79

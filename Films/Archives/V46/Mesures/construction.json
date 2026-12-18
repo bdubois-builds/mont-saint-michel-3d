@@ -1,0 +1,126 @@
+{
+  "camera": "V27 • Du jardin au parvis",
+  "frame": 1,
+  "anciens": 6695,
+  "source": "b93493222087d3b2bb97d490c65b6cf366578c40d9476a6173585926ed339470",
+  "objets_ajoutes": [
+    {
+      "nom": "V46 • 01 · Soutènement du jardin",
+      "sommets": 232,
+      "faces": 58
+    },
+    {
+      "nom": "V46 • 02 · Chaînes, trois contreforts et glacis",
+      "sommets": 4464,
+      "faces": 1116
+    },
+    {
+      "nom": "V46 • 03 · Parapet et couvertines",
+      "sommets": 1560,
+      "faces": 390
+    },
+    {
+      "nom": "V46 • 04 · Allées en sable stabilisé",
+      "sommets": 12710,
+      "faces": 3188
+    },
+    {
+      "nom": "V46 • 05 · Margelle, cuvelage et eau",
+      "sommets": 8112,
+      "faces": 1796
+    },
+    {
+      "nom": "V46 • 06 · Terre et bordures des carrés",
+      "sommets": 1956,
+      "faces": 440
+    },
+    {
+      "nom": "V46 • 07 · Buis taillés et haie basse",
+      "sommets": 338660,
+      "faces": 86510
+    },
+    {
+      "nom": "V46 • 08 · Simples et fleurs",
+      "sommets": 135358,
+      "faces": 34861
+    },
+    {
+      "nom": "V46 • 09 · Charpente de l’arbre",
+      "sommets": 18588,
+      "faces": 4320
+    },
+    {
+      "nom": "V46 • 10 · Couronne et feuilles",
+      "sommets": 252230,
+      "faces": 64204
+    },
+    {
+      "nom": "V46 • 11 · Mur des logis et corniche",
+      "sommets": 3210,
+      "faces": 822
+    },
+    {
+      "nom": "V46 • 12 · Baies et menuiseries",
+      "sommets": 2664,
+      "faces": 666
+    },
+    {
+      "nom": "V46 • 13 · Toit du logis et souche",
+      "sommets": 68088,
+      "faces": 16926
+    },
+    {
+      "nom": "V46 • 14 · Tourelle et épi",
+      "sommets": 3088,
+      "faces": 712
+    },
+    {
+      "nom": "V46 • 15 · Pignon de la Merveille",
+      "sommets": 412,
+      "faces": 113
+    },
+    {
+      "nom": "V46 • 16 · Porte et verrières du pignon",
+      "sommets": 1992,
+      "faces": 498
+    },
+    {
+      "nom": "V46 • 17 · Palier tournant et emmarchement",
+      "sommets": 840,
+      "faces": 210
+    },
+    {
+      "nom": "V46 • 18 · Courette et dalles de granit",
+      "sommets": 3144,
+      "faces": 786
+    },
+    {
+      "nom": "V46 • 19 · Banquettes végétales",
+      "sommets": 15500,
+      "faces": 3947
+    },
+    {
+      "nom": "V46 • 20 · Appentis et ardoises",
+      "sommets": 10536,
+      "faces": 2634
+    },
+    {
+      "nom": "V46 • 21 · Larmier, descentes et grille",
+      "sommets": 888,
+      "faces": 198
+    },
+    {
+      "nom": "V46 • 22 · Raccords du degré",
+      "sommets": 432,
+      "faces": 108
+    }
+  ],
+  "sommets_masques": {
+    "Merveille": 8011,
+    "Châtelet et logis": 7738,
+    "Tribunes et bâtiments monastiques": 376,
+    "V45 • 13 · Retour de la Merveille": 160,
+    "V45 • 09 · Chaperon rampant": 76
+  },
+  "objets": 6717
+}

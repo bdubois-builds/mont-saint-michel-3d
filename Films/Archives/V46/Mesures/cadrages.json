@@ -1,0 +1,27 @@
+{
+  "avant": {
+    "Liaison": {
+      "Châtelet et logis": 28109,
+      "Merveille": 27275,
+      "Tribunes et bâtiments monastiques": 528,
+      "Autres constructions": 159951,
+      "Vide": 137
+    },
+    "Degre": {
+      "Merveille": 62249,
+      "Autres constructions": 151793,
+      "Terrasse ouest et soubassements": 954,
+      "Versants et grève du Mont": 1004
+    }
+  },
+  "apres": {
+    "Liaison": {
+      "V46": 56025,
+      "Autres constructions": 159975
+    },
+    "Degre": {
+      "V46": 80559,
+      "Autres constructions": 135441
+    }
+  }
+}

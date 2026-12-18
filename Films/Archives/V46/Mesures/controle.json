@@ -1,0 +1,83 @@
+{
+  "objets_extraits": 238,
+  "anciens_identiques": 211,
+  "raccords": {
+    "sous_rive": 40,
+    "ronde": {
+      "points": 2782,
+      "min": 71.312,
+      "max": 71.37,
+      "hors_plage": 0
+    },
+    "cour": {
+      "points": 11160,
+      "min": 61.101,
+      "max": 61.3322,
+      "hors_plage": 0
+    },
+    "degre": {
+      "points": 3895,
+      "min": 64.7137,
+      "max": 66.971,
+      "hors_plage": 0
+    }
+  },
+  "masques": [
+    "Merveille",
+    "Châtelet et logis",
+    "Tribunes et bâtiments monastiques",
+    "V45 • 13 · Retour de la Merveille",
+    "V45 • 09 · Chaperon rampant"
+  ],
+  "objets_modifies": [
+    "Châtelet et logis",
+    "Merveille",
+    "Tribunes et bâtiments monastiques",
+    "V45 • 09 · Chaperon rampant",
+    "V45 • 13 · Retour de la Merveille"
+  ],
+  "objets_neufs": [
+    "V46 • 01 · Soutènement du jardin",
+    "V46 • 02 · Chaînes, trois contreforts et glacis",
+    "V46 • 03 · Parapet et couvertines",
+    "V46 • 04 · Allées en sable stabilisé",
+    "V46 • 05 · Margelle, cuvelage et eau",
+    "V46 • 06 · Terre et bordures des carrés",
+    "V46 • 07 · Buis taillés et haie basse",
+    "V46 • 08 · Simples et fleurs",
+    "V46 • 09 · Charpente de l’arbre",
+    "V46 • 10 · Couronne et feuilles",
+    "V46 • 11 · Mur des logis et corniche",
+    "V46 • 12 · Baies et menuiseries",
+    "V46 • 13 · Toit du logis et souche",
+    "V46 • 14 · Tourelle et épi",
+    "V46 • 15 · Pignon de la Merveille",
+    "V46 • 16 · Porte et verrières du pignon",
+    "V46 • 17 · Palier tournant et emmarchement",
+    "V46 • 18 · Courette et dalles de granit",
+    "V46 • 19 · Banquettes végétales",
+    "V46 • 20 · Appentis et ardoises",
+    "V46 • 21 · Larmier, descentes et grille",
+    "V46 • 22 · Raccords du degré"
+  ],
+  "contacts": 70,
+  "triangles_identiques": 0,
+  "seuil": {
+    "positions": 20925,
+    "vides45": 0,
+    "vides46": 0,
+    "ecart_bas_hors_vides": 0.0,
+    "ecart_haut": 0.0
+  },
+  "camera": {
+    "images": 2304,
+    "distance_min_m": 57.2668
+  },
+  "virage": {
+    "positions": 4545,
+    "min": 66.8316,
+    "max": 67.7077,
+    "hauteur_testee": 2.125,
+    "ressaut": 0.178
+  }
+}

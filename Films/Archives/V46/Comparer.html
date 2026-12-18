@@ -1,0 +1,67 @@
+<!doctype html><html lang="fr"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Les deux cours · Mont-Saint-Michel 3D</title>
+<style>
+*{box-sizing:border-box}
+body{background:#f7f6f0;color:#193b34;margin:0 auto;max-width:1420px;padding:22px clamp(14px,4vw,62px);font:16px/1.5 system-ui,sans-serif}
+header,nav,footer,.bar{display:flex;align-items:center;flex-wrap:wrap;gap:.8rem 1.2rem}
+header,footer{border-block-end:1px solid #b0bfb8;justify-content:space-between;padding-bottom:16px}
+header strong{letter-spacing:.115em;font-size:13px}a{color:inherit;text-underline-offset:.24em}h1{font:clamp(30px,4.2vw,66px)/1.1 Georgia,serif;margin:23px 0 18px;letter-spacing:-.03em}
+button{background:transparent;border:0;border-bottom:3px solid transparent;padding:7px 0;cursor:pointer;color:#335249;font:inherit}
+[aria-pressed=true]{border-color:#ad4f2b;color:#783515;font-weight:650}
+figure{margin:17px 0 10px;position:relative;width:100%;background:#20332d;overflow:hidden}
+img{display:block;width:100%;height:auto}
+#old{position:absolute;inset:0;height:100%;object-fit:contain;clip-path:inset(0 50% 0 0)}
+#split{position:absolute;inset:0 auto 0 50%;border-left:2px solid white;pointer-events:none;box-shadow:0 0 4px #1226}
+#split:after{content:"↔";position:absolute;top:50%;transform:translate(-50%,-50%);border-radius:100%;height:37px;width:37px;background:#fff;color:#193b34;font-size:23px;line-height:36px;text-align:center}
+input{position:absolute;width:100%;height:100%;cursor:ew-resize;inset:0;margin:0;opacity:0}
+figure:focus-within{outline:3px solid #ad4f2b;outline-offset:3px}
+#new.portrait{height:min(76vh,1160px);object-fit:contain}
+figcaption{display:flex;justify-content:space-between;position:absolute;top:12px;left:10px;right:10px;pointer-events:none}
+figcaption span{font-size:13px;padding:5px 12px;background:#0e241fdf;color:white}
+.bar{justify-content:space-between}p{max-width:75ch;margin:8px 0 12px}footer{border-top:1px solid #b0bfb8;border-bottom:0;font-size:14px;padding-top:14px;margin-top:15px}
+[hidden]{display:none!important}
+</style>
+<header><strong>MONT-SAINT-MICHEL　 /　 V46</strong><nav><a href="Coupes.html">Coupes LiDAR</a><a href="Mont-V46.pdf">Carnet PDF</a></nav></header>
+<main>
+<h1>Le jardin haut et la cour du degré</h1>
+<nav aria-label="Choix du cadrage"><button data-shot="Liaison">Derrière les créneaux</button><button data-shot="Degre">Escalier</button><button data-shot="Margelle">À hauteur d’œil</button><button data-shot="Jardin">Les huit carrés</button><button data-shot="Palier">Palier haut</button></nav>
+<figure>
+<img id="new" src="Images/Matiere-Liaison.jpg" alt="Vue oblique du jardin et du Châtelet">
+<img id="old" src="Images/V45-Liaison.jpg" alt="Même vue avant les travaux">
+<div id="split"></div><input id="slider" type="range" min="0" max="100" value="50" aria-label="Part visible de la V45">
+<figcaption id="tags"><span>V45 · Avant</span><span>V46 · Après</span></figcaption>
+</figure>
+<div class="bar"><p id="leg" aria-live="polite"></p><a id="full" href="Images/Matiere-Liaison.jpg">Ouvrir la vue V46</a></div>
+<footer><div>Restitution de travail · Blender et Cycles · Altitudes IGN69</div><a href="Mesures/cadrages.json">Résultats du contrôle des vues</a></footer>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const textes={
+ Liaison:"Glissez le trait pour comparer le parement, les trois contreforts, le puits et la tourelle. Le point de vue et l’exposition sont conservés.",
+ Degre:"Glissez le trait le long de la rive gauche. Au débouché de la volée, la courette et les ardoises de l’appentis remplacent les fragments du relevé.",
+ Margelle:"Vue depuis l’allée. Le bâti en fer, la margelle et la clôture s’appuient sur la photographie communiquée. Le détail des végétaux est interprété.",
+ Jardin:"Les huit carrés épousent le biais du logis. Des allées en grave contournent le puits.",
+ Palier:"Le passage tourne à gauche puis rejoint la porte par quatre marches. La hauteur du palier est calée sur le LiDAR."};
+const boutons=document.querySelectorAll('[data-shot]');
+function couper(){
+ const v=+$('slider').value;
+ $('split').style.left=v+'%';
+ $('old').style.clipPath='inset(0 '+(100-v)+'% 0 0)';
+}
+function afficher(n){
+ const paire=['Liaison','Degre'].includes(n);
+ for(const id of ['old','split','slider','tags'])$(id).hidden=!paire;
+ $('full').href=$('new').src='Images/Matiere-'+n+'.jpg';
+ $('new').className=n==='Margelle'?'portrait':'';
+ $('leg').textContent=textes[n];
+ if(paire)$('old').src='Images/V45-'+n+'.jpg';
+ for(const b of boutons){
+   b.setAttribute('aria-pressed',String(b.dataset.shot===n));
+   if(b.dataset.shot===n)$('new').alt=b.textContent+' · V46';
+ }
+ $('slider').value=50;couper();
+}
+for(const b of boutons)b.onclick=()=>afficher(b.dataset.shot);
+$('slider').oninput=couper;afficher('Liaison');
+</script></html>
