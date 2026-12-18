@@ -2,7 +2,7 @@
 from vues import *
 from terrasse_sud import appliquer, COL
 
-VUES=['Jardin','Allee','Banc','Bosquet']
+VUES=['Jardin','Muret','Palier','Clos','Retour']
 
 def charger(src):
     bpy.ops.wm.open_mainfile(filepath=str(Path(src).resolve()),load_ui=False,use_scripts=False)
@@ -19,7 +19,7 @@ def plateau_sud(s):
     s.name='Le jardin sud'
     s.render.filepath='//Jardin-'
     s.render.use_persistent_data=False
-    s.frame_start=1;s.frame_end=4
+    s.frame_start=1;s.frame_end=len(VUES)
     for k,nom in enumerate(VUES,1):
         cam=camera(s,nom)
         s.timeline_markers.new(nom,frame=k).camera=cam
@@ -42,7 +42,7 @@ def plateau_sud(s):
             space.region_3d.view_camera_zoom=10
     notice=bpy.data.texts.new('Lire • Jardin sud')
     notice.write('Jardin sud du Mont-Saint-Michel   /   Étude de restitution\n\n'
-                 'Images 1 à 4   •   Ensemble, allée, banc, contrechamp\n'
+                 'Images 1 à 5   •   Ensemble, muret, escalier, jardin clos, façade\n'
                  'F12   •   Calculer la vue active. Le mode Solide ne rend ni les feuilles ni les textures.\n'
                  'Le secteur se limite au jardin et à ses abords. Le lointain est coupé.\n'
                  'Sources, hypothèses et commandes de comparaison dans le carnet et le fichier README.\n')
@@ -77,6 +77,16 @@ def optimiser():
 
 def produire(src,out):
     s=charger(src)
+    # Les détails fins de l'hôtel au-dessous de la terrasse, hors des cinq cadrages,
+    # restent dans le master. Exclusion limitée à l'extrait autonome.
+    from calage import vertices
+    for ob in list(s.objects):
+        if ob.type!='MESH' or len(ob.data.vertices)<10000:continue
+        u,v,z=vertices(ob)
+        if v.max()<-25 and z.max()<30:
+            print("HORS CADRE",ob.name)
+            bpy.data.objects.remove(ob,do_unlink=True)
+    bpy.data.orphans_purge(do_recursive=True)
     donnees=appliquer(s)
     plateau_sud(s)
     optimiser()

@@ -11,6 +11,10 @@ cameras={
  'Allee':((24.4,4,37.62),(4,-.12,36.04),30,.34),
  'Bosquet':((-5.8,10.5,38.25),(5,-.14,35.95),34,.47),
  'Banc':((10,3.71,37.13),(6.4,-.32,35.99),42,.47),
+ 'Muret':((4,30,54),(6,16.8,39.5),28,.36),
+ 'Clos':((25.7,15.5,57.7),(32.7,4.35,36.7),38,.36),
+ 'Retour':((25.8,0.1,44.3),(33.9,5.15,37.22),30,.36),
+ 'Palier':((-7.4,14,44.0),(.6,19.2,39.25),27,.38),
  'Balcon':((7,-14,53),(8,4,35.62),27,.33)}
 def plateau(s,width,spp):
  s.frame_set(398)
@@ -60,6 +64,10 @@ if __name__=='__main__':
  bpy.ops.wm.open_mainfile(filepath=str(Path(src).resolve()),load_ui=False,use_scripts=False)
  s=bpy.context.scene
  print('OUVERT',len(s.objects),len(bpy.data.images),[im.name for im in bpy.data.images if im.source=='FILE' and not im.packed_file])
+ if phase=='Initial':
+    # Les vues initiales sont les rendus du premier commit de la PR 38.
+    # Fixer JARDIN_INITIAL au répertoire Atelier de cette version avant de les régénérer.
+    sys.path.insert(0,str(Path(os.environ['JARDIN_INITIAL']).resolve()))
  if phase!='V39':
     from terrasse_sud import appliquer
     print('AJOUT',appliquer(s))

@@ -26,31 +26,82 @@
   "massifs": 3,
   "brins": 94683,
   "gravillons": 4400,
-  "sommets_abaisses": 1293,
-  "faces_mur_reservees": 470,
+  "raccords": {
+    "Mur du quai": {
+      "dalles": 8,
+      "longueur_m": 5.461
+    },
+    "Épi du quai": {
+      "dalles": 6,
+      "longueur_m": 3.568
+    },
+    "Rampe du pré": {
+      "dalles": 65,
+      "longueur_m": 40.74
+    },
+    "Mur médian": {
+      "dalles": 23,
+      "longueur_m": 14.273
+    },
+    "Belvédère": {
+      "dalles": 49,
+      "longueur_m": 27.427
+    },
+    "Clos de la maison": {
+      "dalles": 54,
+      "longueur_m": 32.811
+    },
+    "Retour du portillon": {
+      "dalles": 4,
+      "longueur_m": 2.821
+    },
+    "Raccord de rive": {
+      "dalles": 6,
+      "longueur_m": 3.561
+    }
+  },
+  "clos": {
+    "paves": 882,
+    "parterres": 5,
+    "bancs": 2,
+    "portillon": 1
+  },
+  "sommets_abaisses": 1782,
+  "faces_mur_reservees": 2450,
+  "revetement_masque": 235,
   "semis": {
-    "Broussailles 1": 3,
-    "Graminées": 104,
-    "Fougères": 28,
+    "Broussailles 1": 4,
+    "Graminées": 135,
+    "Fougères": 33,
     "Broussailles 0": 4,
     "Broussailles 3": 2,
-    "Broussailles 2": 9,
-    "Estran • Jardins 06": 131,
-    "Estran • Jardins 08": 130,
-    "Estran • Jardins 04": 127,
-    "Estran • Jardins 07": 138,
-    "Estran • Jardins 09": 138,
-    "Estran • Jardins 05": 111,
-    "Estran • Prairies fleuries 11": 14,
-    "Estran • Prairies fleuries 10": 29
+    "Broussailles 2": 12,
+    "Blocs du rivage • 08": 1,
+    "Blocs du rivage • 17": 1,
+    "Estran • Jardins 06": 159,
+    "Estran • Jardins 08": 163,
+    "Estran • Jardins 04": 168,
+    "Estran • Jardins 07": 173,
+    "Estran • Jardins 09": 177,
+    "Estran • Jardins 05": 138,
+    "Estran • Prairies fleuries 11": 18,
+    "Estran • Prairies fleuries 10": 32
   },
-  "semis_total": 968,
+  "semis_total": 1220,
   "arbres_masques": [
     "Arbre • terrasses du sud-est • 000",
     "Arbre • terrasses du sud-est • 004",
-    "Arbre • terrasses du sud-est • 009"
+    "Arbre • terrasses du sud-est • 006",
+    "Arbre • terrasses du sud-est • 008",
+    "Arbre • terrasses du sud-est • 009",
+    "Buisson 579",
+    "Buisson 812",
+    "Buisson 592",
+    "Buisson 671",
+    "Buisson 704",
+    "Buisson 733"
   ],
-  "objets_ajoutes": 14,
+  "objets_ajoutes": 25,
   "objets_avant": 6452,
   "commutation": true,
   "repetition_sans_doublon": true,
@@ -58,6 +109,7 @@
   "image": 1,
   "modificateurs": [
     "Versants et grève du Mont",
+    "Pavés et marches • réseau public",
     "Murets, terrasses et garde-corps",
     "Broussailles 1",
     "Graminées",
@@ -65,6 +117,8 @@
     "Broussailles 0",
     "Broussailles 3",
     "Broussailles 2",
+    "Blocs du rivage • 08",
+    "Blocs du rivage • 17",
     "Estran • Jardins 06",
     "Estran • Jardins 08",
     "Estran • Jardins 04",

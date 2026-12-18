@@ -124,7 +124,7 @@ def mur(col,mats,rng):
         def pt(t,h):
             return (t,rive(t),haut(t)-h)
         c=[x]+[a for a in (2,13,20.5,23.2) if x<a<y]+[y]
-        for a,b in zip(c,c[1:]):base.bloc(pt(a,2.18),pt(b,2.18),.722,2.052,'joint',.002)
+        for a,b in zip(c,c[1:]):base.bloc(pt(a,2.18),pt(b,2.18),.722,2.090,'joint',.002)
         for rang in range(10):
             k=round((y-x)/rng.uniform(.364,.548))
             coupes=np.array([rng.uniform(.59,1.39)for j in range(k)])
@@ -138,7 +138,7 @@ def mur(col,mats,rng):
         k=round((y-x)/.744)
         c=np.linspace(x,y,k+1);c[1:-1]+=[rng.uniform(-.114,.114)for _ in range(k-1)]
         for u,v in zip(c,c[1:]):
-            dalles.bloc(pt(u+.004,.138),pt(v-.004,.138),rng.uniform(.822,.85),.138,rng.choice([1,2,3,4,4]),.015)
+            dalles.bloc(pt(u,.138),pt(v,.138),rng.uniform(.822,.85),.138,rng.choice([1,2,3,4,4]),.015)
     base.poser(col,'Soubassement et joints',mats)
     e=random.Random(8437)
     pierres.v=[(x+e.uniform(-.003,.003),y+e.uniform(-.004,.004),z+e.uniform(-.0035,.0035)) for x,y,z in pierres.v]
@@ -167,7 +167,9 @@ def sols(col,mats,rng):
         va=rive(u)+.015
         vb=max(va+.10,chemin(u))
         vc=bord(u)-.13+.045*cos(3.1*u)+.058*sin(1.86*u)
-        vd=vc+2.55
+        from raccords import RAMPE
+        limite=np.interp(u,*np.array(RAMPE)[:,:2].T)
+        vd=vc+2.55+min(1,max(0,18.-u))*max(0,limite-vc-2.5)
         k=rng.uniform(.025,.088)
         if u>24.5:va+=1.85*min(1,(u-24.5)/1.2);vb=max(va+.115,vb)
         lignes=np.r_[np.linspace(va,vb,18),vb+.4*k,vb+k,
@@ -176,8 +178,8 @@ def sols(col,mats,rng):
             z=niveau(u,v)
             if 19<=j<=119:z+=.014+.004*sin(4.7221*u+v*3.14)
             # Raccord avec les allées latérales et les dalles du palier haut.
-            z+=.062*min(1,max(0,(v-vc)/.60))
-            z-=.19*min(1,max(0,(v-vd+.79)/.79))
+            z+=.090*min(1,max(0,(v-vc)/.47))
+            z-=.19*min(1,max(0,(v-vd+.79)/.79))*min(1,max(0,u-17.))
             z-=.31*max(0,min(1,(-7.6-u)/1.1,(v+2)*2))
             z-=.26*max(0,min(1,(u-26.25)/.95))
             nappe.v.append((u,v,z))

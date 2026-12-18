@@ -7,12 +7,12 @@ I=D/'Images'
 def image(n):return np.asarray(Image.open(n),dtype=float)
 pairs={}
 for n,t,leg in [
-    ('Jardin','Ensemble','Depuis les hauteurs, on retrouve la courbe de l’allée et les quatre dégagements autour des bancs. L’est est à gauche.'),
-    ('Allee','Allée','Depuis l’est, le chemin longe le mur. Le tronc qui traversait le premier plan est masqué.'),
-    ('Banc','Détail du banc','La dalle repose sur deux pieds. Les gravillons et les brins d’herbe suivent la courbe du deuxième dégagement.'),
-    ('Bosquet','Contrechamp','Depuis l’ouest, les massifs se détachent sur le mur bas. Le cœur de la pelouse reste libre.')]:
+    ('Jardin','Ensemble','Même point de vue depuis les hauteurs du Mont. La maison et son enclos sont à gauche. Le chemin longe la pelouse au premier plan.'),
+    ('Muret','Couronnement','Suivre la ligne du mur côté pré. Le mur médian qui sépare les deux itinéraires est conservé.'),
+    ('Palier','Escalier','La coupe des dalles suit la pente de la volée et le parapet contourne le belvédère.'),
+    ('Clos','Petit jardin','Le mur rejoint le pignon de la maison. Les deux assises donnent sur les plates-bandes et le pavage de granite.')]:
     vues=[];reglages=[]
-    for phase in ['V39','Etude']:
+    for phase in ['Initial','Corrige']:
         f=I/(n+'-'+phase+'.jpg')
         r=json.loads(f.with_suffix('.json').read_text())
         assert r.pop('sha256')==hashlib.sha256(f.read_bytes()).hexdigest()
@@ -21,7 +21,7 @@ for n,t,leg in [
         vues.append('data:image/jpeg;base64,'+base64.b64encode(f.read_bytes()).decode('ascii'))
     assert reglages[0]==reglages[1] and vues[0]!=vues[1]
     pairs[n]=dict(titre=t,legende=leg,b=vues[0],a=vues[1])
-erreur=abs(image(I/'Jardin-Etude.jpg')-image(D/'Mesures'/'Reouverture.jpg'))
+erreur=abs(image(I/'Jardin-Corrige.jpg')-image(D/'Mesures'/'Reouverture.jpg'))
 rapport={'paires_identiques_hors_image':list(pairs),'controle_scene_reouverte':{'vue':'Jardin','moyenne_ecarts_absolus_RVB_8bits':round(float(erreur.mean()),5),
     'p95':float(np.percentile(erreur,95))}}
 assert erreur.mean()<2
@@ -30,7 +30,7 @@ print(rapport)
 page="""<!doctype html>
 <html lang="fr"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Le jardin des quatre bancs · Mont-Saint-Michel</title>
+<title>Les murets et le jardin clos · Mont-Saint-Michel</title>
 <style>
 :root{color-scheme:dark;--stone:#faf6e8;--lime:#d2dfac;--rule:#425349;--pct:34%}
 *{box-sizing:border-box}
@@ -59,14 +59,14 @@ a{padding:3px 0;text-underline-offset:4px}
 </style>
 <header><span>MONT-SAINT-MICHEL &nbsp; / &nbsp; RESTITUTION 3D</span><span>JARDIN SUD</span></header>
 <main>
-<div class="row"><h1>Le jardin des quatre bancs</h1><nav aria-label="Point de vue"></nav></div>
+<div class="row"><h1>Les murets et le jardin clos</h1><nav aria-label="Point de vue"></nav></div>
 <figure aria-label="Comparaison à cadrage et éclairage constants">
-<img id="apres" alt="Jardin sud après restitution" draggable="false"><img id="avant" alt="Jardin sud dans la V39" draggable="false">
-<span id="left">V39</span><span id="right">Étude</span><i></i>
+<img id="apres" alt="Jardin sud après restitution" draggable="false"><img id="avant" alt="Jardin sud avant la reprise" draggable="false">
+<span id="left">Avant</span><span id="right">Après</span><i></i>
 <input id="slider" type="range" aria-label="Pourcentage du rendu initial" value="34" min="0" max="100">
 </figure>
 <div class="row"><span class="hint">Glissez le trait ou utilisez les flèches du clavier.</span>
-<div><a id="a">Enregistrer la V39</a> &nbsp; · &nbsp; <a id="b">Enregistrer l’étude</a></div></div>
+<div><a id="a">Enregistrer l’ancienne vue</a> &nbsp; · &nbsp; <a id="b">Enregistrer la correction</a></div></div>
 <p id="caption" aria-live="polite"></p>
 </main>
 <footer><span>Blender 4.5 LTS &nbsp; / &nbsp; Cycles &nbsp; / &nbsp; 1 440 × 810</span><span>Extrait du Mont. Emprise végétale et bancs interprétés d’après les références.</span></footer>
@@ -77,7 +77,7 @@ function afficher(n) {
  const p=data[n];
  for(const b of nav.children)b.setAttribute('aria-pressed',String(b.dataset.nom===n));
  el('avant').src=el('a').href=p.b; el('apres').src=el('b').href=p.a;
- el('a').download=n+'-V39.jpg';el('b').download=n+'-Etude.jpg';
+ el('a').download=n+'-Initial.jpg';el('b').download=n+'-Corrige.jpg';
  el('caption').textContent=p.legende;
 }
 for(const [n,p] of Object.entries(data)){

@@ -18,6 +18,14 @@ def relever():
        'PASSAGE':[trace(121)+trace(137)[::-1]],'COURONNEMENT':anneaux('Dalles du couronnement'),
        'BANCS':[max(anneaux('Banc %d • dalle et deux sommiers'%i),key=lambda t:t[0][2]) for i in range(1,5)]}
     assert len(r['BANCS'])==4
+    ch=col.objects['Sud • Chaperons à coupe commune']
+    vs=[tuple(ch.matrix_world@v.co) for v in ch.data.vertices]
+    r['DESSUS']=[[vs[i+j]for j in (4,5,13,12)] for i in range(0,len(vs),16)]
+    sol=col.objects['Sud • Clos • lit de terre et joints végétalisés']
+    r['CLOS']=[[tuple(sol.matrix_world@sol.data.vertices[i].co) for i in (4,5,6,7)]]
+    fleurs=col.objects['Sud • Clos • cinq bordures en pierre']
+    r['PARTERRES']=[[tuple(fleurs.matrix_world@fleurs.data.vertices[i].co) for i in f.vertices]for f in fleurs.data.polygons if f.area>1 and f.normal.z>.85]
+    assert len(r['PARTERRES'])==5
     return r
 
 if __name__=='__main__':

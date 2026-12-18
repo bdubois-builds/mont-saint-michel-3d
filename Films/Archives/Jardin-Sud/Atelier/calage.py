@@ -8,7 +8,7 @@ COL='Jardin sud • Les quatre bancs'
 MOD='Jardin sud • Emprise'
 MUR='Murets, terrasses et garde-corps'
 SOL='Versants et grève du Mont'
-ARBRES=tuple('Arbre • terrasses du sud-est • %03d'%i for i in (0,4,9))
+ARBRES=tuple('Arbre • terrasses du sud-est • %03d'%i for i in (0,4,6,8,9)) + tuple("Buisson %03d"%j for j in (579,812,592,671,704,733))
 BANCS=[(-.79,-.367),(6.46,-.35),(13.86,-.412),(20.73,-.397)]
 def monde(u,v,z):return (-6.2+.928*u-.372*v,-78.5+.372*u+.928*v,z)
 def local(x,y,z):return ((x+6.2)*.928+(y+78.5)*.372)/.999568,(-(x+6.2)*.372+(y+78.5)*.928)/.999568,z
@@ -78,12 +78,27 @@ def faces_mur(o):
         sl=np.arange(i-9,i+1)
         if np.max(abs(a[sl]-a[i]))>.78 or np.max(abs(b[sl]-b[i]))>.56:continue
         indices.extend(sl.tolist())
+    # Calage des deux tracés d'origine par coordonnées, indépendamment du découpage du secteur.
+    import json
+    from pathlib import Path
+    if len(indices)!=470:raise ValueError('Emprise du muret bas incompatible')
+    refs=json.loads(Path(__file__).with_name('depose.json').read_text())
+    cs=np.where((a>-14)&(a<49)&(b>-5.5)&(b<25)&(h>32)&(h<46)&(counts==4))[0]
+    sommets=np.column_stack((a[cs],b[cs],h[cs]))
+    for groupe,points in refs.items():
+        for pt in points:
+            pos=cs[np.linalg.norm(sommets-pt,axis=1)<.001]
+            if len(pos)!=1:raise ValueError((groupe,pt,len(pos)))
+            i=int(pos[0])
+            if m.polygons[i].material_index!=2 or m.polygons[i].normal.z<.25:raise ValueError((groupe,i))
+            if i<9 or any(np.ptp(arr[i-9:i+1])>1.61 for arr in (a,b)):raise ValueError('Prisme non reconnu')
+            indices.extend(range(i-9,i+1))
     return sorted(set(indices))
 def preparation(s):
     report={}
     mur=s.objects[MUR]
     faces=faces_mur(mur)
-    if len(faces)!=470:raise ValueError('Emprise du muret incompatible (%d faces)'%len(faces))
+    if len(faces)!=2450:raise ValueError('Emprise du muret incompatible (%d faces)'%len(faces))
     if any(not s.objects.get(n) or s.objects[n].hide_viewport or s.objects[n].hide_render for n in ARBRES):
         raise ValueError('Arbre manquant ou déjà masqué dans le secteur')
     o=s.objects[SOL]
@@ -94,15 +109,45 @@ def preparation(s):
     a=(d>0)&(z>34.2)&(z<36.75)
     dz=np.zeros((len(u),3))
     dz[a,2]=np.minimum(0,sol(u[a],v[a])-.078-z[a])*np.clip(d[a]*1.8,0,1)
-    masque(o,np.flatnonzero(a),delta=dz)
+    # Jardin privé. Stabiliser le sol sous les dalles et dégager le débord du toit.
+    clos=np.minimum.reduce([u-27.32,42.71-u,v+2.24-.117*(u-28),10.21+.045*(u-28)-v])
+    keep=(clos>0)&(z>33)&(z<38.6)
+    dz[keep,2]=np.minimum(0,35.88-z[keep])*np.clip(clos[keep]*2.5,0,1)
+    # Au pied de la montée, contenir le terrain triangulé sous le revêtement.
+    from raccords import RAMPE
+    ligne=np.asarray(RAMPE)
+    trace=np.interp(u,ligne[:,0],ligne[:,1])
+    k=(u>-7.58)&(u<17.6)&(v>bord(u)-.15)&(v<trace+.14)&(z>34)&(z<39)
+    dz[k,2]=np.minimum(0,sol(u[k],v[k])-.08-z[k])
+    masque(o,np.flatnonzero(a|keep|k),delta=dz)
     report['sommets_abaisses']=int((dz[:,2]<0).sum())
     masque(mur,faces,'FACE');report['faces_mur_reservees']=len(faces)
+    # La V39 porte un second revêtement triangulé sur le revers de la pelouse.
+    chemin=s.objects['Pavés et marches • réseau public']
+    cr=np.array([local(*(chemin.matrix_world@p.center)) for p in chemin.data.polygons])
+    x,y,z=cr.T
+    vis=(x>-7.85)&(x<22.24)&(abs(y-(15.99-.105*x))<.49)&(z>35.64)&(z<36.09)
+    restes=[int(i) for i in np.flatnonzero(vis) if chemin.data.polygons[int(i)].material_index==4]
+    if len(restes)<63:raise ValueError(('Lisière',len(restes)))
+    # Les joues verticales de l'ancien chemin descendent jusqu'à -0,50 m.
+    # Leur altitude moyenne ne permet pas de les repérer avec celle de la dalle.
+    bandes=(x>-7.85)&(x<22.62)&(abs(y-(15.99-.105*x))<1.02)
+    for i in np.flatnonzero(bandes):
+        p=chemin.data.polygons[int(i)]
+        if p.material_index!=0 or abs(p.normal.z)>.01:continue
+        haut=max((chemin.matrix_world@chemin.data.vertices[j].co).z for j in p.vertices)
+        if 35.70<haut<36.08:restes.append(int(i))
+    masque(chemin,restes,'FACE')
+    report['revetement_masque']=len(restes)
     report['semis']={}
     for o in list(s.objects):
         if o.type!='MESH' or o.hide_render or len(o.data.polygons) or len(o.data.edges):continue
         if not o.name.startswith(('Estran • Jardins','Estran • Prairies fleuries','Broussailles','Graminées','Fougères','Bas-côtés • brins','Blocs ')):continue
         u,v,z=vertices(o)
-        a=np.flatnonzero((u>-7.94)&(u<26.9)&(v>rive(u)-.18)&(v<bord(u)+1.25)&(z>34.5)&(z<37.15))
+        avant=(u>-7.94)&(u<26.9)&(v>rive(u)-.18)&(v<bord(u)+1.25)&(z>34.5)&(z<37.15)
+        jardin=(u>27.42)&(u<42.62)&(v>-2.2+.117*(u-28))&(v<9.9+.045*(u-28))&(z>34.5)&(z<38)
+        tiers=(u>-9)&(u<29)&(v>bord(u)-.15)&(v<np.interp(u,ligne[:,0],ligne[:,1])+.37)&(z>34.5)&(z<44.2)
+        a=np.flatnonzero(avant|jardin|tiers)
         if len(a):masque(o,a);report['semis'][o.name]=len(a)
     report['semis_total']=sum(report['semis'].values())
     for n in ARBRES:
