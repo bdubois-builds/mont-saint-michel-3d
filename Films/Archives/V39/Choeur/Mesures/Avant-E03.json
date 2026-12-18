@@ -1,0 +1,60 @@
+{
+ "source": "e8a4a83370743e9ab5f9da0fe7a483f19916a4baf91a4f45ec4c8f2efb4a091d",
+ "sha256": "4f65f816f5a6ba0527bc20869d7ea45b16f857c1b2181ca22024095ed2191f33",
+ "gpu": [
+  "OPTIX",
+  "NVIDIA GeForce RTX 4090"
+ ],
+ "vue": "E03",
+ "position": [
+  33.130001068115234,
+  -22.260000228881836,
+  105.55000305175781
+ ],
+ "rotation": [
+  0.7279148101806641,
+  0.6144642233848572,
+  0.19626130163669586,
+  0.2324976772069931
+ ],
+ "focale": 19.85343360900879,
+ "angle": 62.2999995707622,
+ "taille": [
+  2160,
+  3840
+ ],
+ "profil": "AgX - Medium High Contrast",
+ "exposition": 0.20000000298023224,
+ "echantillons": 36,
+ "soleils": {
+  "Soleil • sud-est de la terrasse": [
+   false,
+   3.35,
+   [
+    1,
+    0.875,
+    0.7300000190734863
+   ]
+  ],
+  "Réverbération • nord": [
+   false,
+   0.46,
+   [
+    0.8550000190734863,
+    0.9100000262260437,
+    1
+   ]
+  ],
+  "Soleil • lumière rasante": [
+   true,
+   28.200001,
+   [
+    1,
+    0.6769999861717224,
+    0.3840000033378601
+   ]
+  ]
+ },
+ "monde": "Éclaircie • 48° || ciel Poly Haven",
+ "temps": 89.07796335220337
+}
