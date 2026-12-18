@@ -1,0 +1,29 @@
+{
+  "tirs": {
+    "Baie": [
+      120,
+      120
+    ],
+    "Balcon": [
+      240,
+      240
+    ],
+    "Couverture de la pyramide": [
+      608,
+      608
+    ],
+    "Fond de la lucarne": [
+      48,
+      48
+    ],
+    "Lucarne": [
+      48,
+      48
+    ],
+    "Raccord de corniche": [
+      940,
+      940
+    ]
+  },
+  "intersection_hampe_archange": 91
+}

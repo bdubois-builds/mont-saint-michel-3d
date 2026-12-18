@@ -1,0 +1,138 @@
+{
+  "positions_visite": 722,
+  "distance_visite_m": 3.4999,
+  "images_integrees": 14,
+  "materiaux": [
+    "V52 • Bronze des moulures",
+    "V52 • Cuivre de revers",
+    "V52 • Cuivre du lanternon",
+    "V52 • Fer noir",
+    "V52 • Feuille d’or",
+    "V52 • Laiton vieilli",
+    "V52 • Lit des ardoises",
+    "V52 • Plomb de rive",
+    "V52 • Schiste 1",
+    "V52 • Schiste 2",
+    "V52 • Schiste 3",
+    "V52 • Schiste 4",
+    "V52 • Schiste 5",
+    "V52 • Tôle brune",
+    "V52 • Tôle délavée",
+    "V52 • Tôle gris vert",
+    "V52 • Tôle turquoise",
+    "V52 • Tôle vert sombre",
+    "V52 • Vert-de-gris",
+    "V52 • Âme du poinçon"
+  ],
+  "cameras": 16,
+  "objets": {
+    "V52 • Support et solin du coyau": {
+      "triangles": 6004,
+      "distance": 45.8135,
+      "image": 2304
+    },
+    "V52 • Pureau des quatre versants": {
+      "triangles": 315720,
+      "distance": 45.8088,
+      "image": 2304
+    },
+    "V52 • Ardoises du tambour": {
+      "triangles": 68060,
+      "distance": 54.6686,
+      "image": 2304
+    },
+    "V52 • Arêtiers et anneaux": {
+      "triangles": 6912,
+      "distance": 45.8387,
+      "image": 2304
+    },
+    "V52 • Quatre lucarnes trilobées": {
+      "triangles": 11256,
+      "distance": 52.1303,
+      "image": 2304
+    },
+    "V52 • Poinçon, liens et enrayure": {
+      "triangles": 3900,
+      "distance": 60.1458,
+      "image": 2304
+    },
+    "V52 • Corniche et consoles": {
+      "triangles": 48284,
+      "distance": 58.7547,
+      "image": 2304
+    },
+    "V52 • Garde-corps ajouré": {
+      "triangles": 30176,
+      "distance": 59.3801,
+      "image": 2304
+    },
+    "V52 • Arcatures de la lanterne": {
+      "triangles": 20128,
+      "distance": 59.8119,
+      "image": 2304
+    },
+    "V52 • Chapiteaux et cabochons": {
+      "triangles": 48704,
+      "distance": 60.464,
+      "image": 2304
+    },
+    "V52 • Tore et bandeaux": {
+      "triangles": 11524,
+      "distance": 59.7961,
+      "image": 2304
+    },
+    "V52 • Huit dégorgeoirs du balcon": {
+      "triangles": 29680,
+      "distance": 58.3674,
+      "image": 2304
+    },
+    "V52 • Seize gargouilles hautes": {
+      "triangles": 57824,
+      "distance": 62.9743,
+      "image": 2304
+    },
+    "V52 • Fût et hampe": {
+      "triangles": 1276,
+      "distance": 63.4862,
+      "image": 2304
+    },
+    "V52 • Tables de la pyramide": {
+      "triangles": 4224,
+      "distance": 63.4638,
+      "image": 2304
+    },
+    "V52 • Nervures et crochets": {
+      "triangles": 50048,
+      "distance": 64.1169,
+      "image": 2304
+    },
+    "V52 • Agrafes et plis": {
+      "triangles": 33216,
+      "distance": 63.9805,
+      "image": 2304
+    },
+    "V52 • Montants des clochetons": {
+      "triangles": 1088,
+      "distance": 63.1267,
+      "image": 2304
+    },
+    "V52 • Épis à crochets dorés": {
+      "triangles": 95584,
+      "distance": 66.1778,
+      "image": 2304
+    },
+    "V52 • Arcs et étrésillons": {
+      "triangles": 1344,
+      "distance": 65.2209,
+      "image": 2304
+    },
+    "V52 • Rinceaux du couronnement": {
+      "triangles": 18752,
+      "distance": 63.4917,
+      "image": 2304
+    }
+  },
+  "image_proche": 2304,
+  "distance_minimale_m": 45.8088,
+  "positions": 2304
+}

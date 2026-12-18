@@ -1,0 +1,147 @@
+{
+  "camera": "V27 • Du jardin au parvis",
+  "frame": 1,
+  "anciens": 6796,
+  "source": "2944d22a4662aa755b5ae88d5093f2eb0889eac8f2455c4185bdabd5f38d8a9b",
+  "objets_ajoutes": [
+    [
+      "V52 • Support et solin du coyau",
+      4000,
+      2998,
+      499
+    ],
+    [
+      "V52 • Pureau des quatre versants",
+      189432,
+      126288,
+      15786
+    ],
+    [
+      "V52 • Ardoises du tambour",
+      40836,
+      27224,
+      3403
+    ],
+    [
+      "V52 • Arêtiers et anneaux",
+      3744,
+      2940,
+      144
+    ],
+    [
+      "V52 • Quatre lucarnes trilobées",
+      6036,
+      5164,
+      204
+    ],
+    [
+      "V52 • Poinçon, liens et enrayure",
+      2168,
+      1722,
+      109
+    ],
+    [
+      "V52 • Corniche et consoles",
+      25176,
+      22690,
+      517
+    ],
+    [
+      "V52 • Garde-corps ajouré",
+      15680,
+      13232,
+      296
+    ],
+    [
+      "V52 • Arcatures de la lanterne",
+      10304,
+      9264,
+      120
+    ],
+    [
+      "V52 • Chapiteaux et cabochons",
+      25664,
+      21840,
+      656
+    ],
+    [
+      "V52 • Tore et bandeaux",
+      6008,
+      5398,
+      123
+    ],
+    [
+      "V52 • Huit dégorgeoirs du balcon",
+      15544,
+      13312,
+      352
+    ],
+    [
+      "V52 • Seize gargouilles hautes",
+      30256,
+      25920,
+      672
+    ],
+    [
+      "V52 • Fût et hampe",
+      648,
+      554,
+      5
+    ],
+    [
+      "V52 • Tables de la pyramide",
+      2816,
+      2112,
+      352
+    ],
+    [
+      "V52 • Nervures et crochets",
+      26304,
+      22552,
+      640
+    ],
+    [
+      "V52 • Agrafes et plis",
+      18176,
+      14688,
+      784
+    ],
+    [
+      "V52 • Montants des clochetons",
+      608,
+      480,
+      32
+    ],
+    [
+      "V52 • Épis à crochets dorés",
+      49904,
+      43752,
+      1056
+    ],
+    [
+      "V52 • Arcs et étrésillons",
+      736,
+      592,
+      32
+    ],
+    [
+      "V52 • Rinceaux du couronnement",
+      10112,
+      8600,
+      368
+    ]
+  ],
+  "reprises": {
+    "archange_translation_monde": [
+      0.5168104119190761,
+      -0.2088180981908297,
+      0.0
+    ],
+    "seuil_m": 114.929,
+    "axe_local": [
+      0.132,
+      -0.067
+    ]
+  },
+  "objets": 6817
+}
