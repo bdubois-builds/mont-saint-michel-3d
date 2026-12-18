@@ -1,0 +1,147 @@
+{
+  "positions_visite": 722,
+  "distance_visite_m": 4.6684,
+  "images_integrees": 17,
+  "materiaux": [
+    "V51 • Ardoise • Bleuté",
+    "V51 • Ardoise • Cendré",
+    "V51 • Ardoise • Foncé",
+    "V51 • Ardoise • Glauque",
+    "V51 • Ardoise • Graphite",
+    "V51 • Barlotières",
+    "V51 • Bistre",
+    "V51 • Chaux vieillie",
+    "V51 • Chêne vieilli",
+    "V51 • Granit blond",
+    "V51 • Granite rosé",
+    "V51 • Gris bleu",
+    "V51 • Gris de rive",
+    "V51 • Gris lin",
+    "V51 • Gris perle",
+    "V51 • Lichen",
+    "V51 • Ocre clair",
+    "V51 • Patine brune",
+    "V51 • Pierre fauve",
+    "V51 • Plomb des verres",
+    "V51 • Plomb du raccord",
+    "V51 • Sable",
+    "V51 • Vitre de lucarne",
+    "V51 • Zinc patiné"
+  ],
+  "cameras": 15,
+  "objets": {
+    "V51 • 01 · Assises de la nef": {
+      "triangles": 24228,
+      "distance": 14.2334,
+      "image": 2304
+    },
+    "V51 • 02 · Jambages, arcs et appuis": {
+      "triangles": 8336,
+      "distance": 15.2895,
+      "image": 2304
+    },
+    "V51 • 03 · Contreforts du clair-étage": {
+      "triangles": 3216,
+      "distance": 14.2869,
+      "image": 2304
+    },
+    "V51 • 04 · Cames et fers": {
+      "triangles": 5872,
+      "distance": 15.657,
+      "image": 2304
+    },
+    "V51 • 05 · Ardoises de la nef": {
+      "triangles": 113320,
+      "distance": 18.3009,
+      "image": 2304
+    },
+    "V51 • 06 · Ardoises du collatéral": {
+      "triangles": 56080,
+      "distance": 14.8912,
+      "image": 2304
+    },
+    "V51 • 07 · Solin et couvre-joints": {
+      "triangles": 4428,
+      "distance": 14.4039,
+      "image": 2304
+    },
+    "V51 • 08 · Appareil du collatéral": {
+      "triangles": 14160,
+      "distance": 27.0741,
+      "image": 2304
+    },
+    "V51 • 09 · Glacis et contrefort est": {
+      "triangles": 1476,
+      "distance": 27.835,
+      "image": 2304
+    },
+    "V51 • 10 · Corniche et comble cintré": {
+      "triangles": 7936,
+      "distance": 14.059,
+      "image": 2124
+    },
+    "V51 • 11 · Pureau des infirmeries": {
+      "triangles": 60952,
+      "distance": 15.8529,
+      "image": 2125
+    },
+    "V51 • 12 · Zinc et chéneau": {
+      "triangles": 1680,
+      "distance": 15.8406,
+      "image": 2124
+    },
+    "V51 • 13 · Lucarne et souches": {
+      "triangles": 2404,
+      "distance": 17.5453,
+      "image": 2304
+    },
+    "V51 • 14 · Maçonnerie des infirmeries": {
+      "triangles": 57128,
+      "distance": 16.8377,
+      "image": 2123
+    },
+    "V51 • 15 · Tableaux et appuis": {
+      "triangles": 5468,
+      "distance": 16.9597,
+      "image": 2166
+    },
+    "V51 • 16 · Menuiseries et grilles": {
+      "triangles": 3168,
+      "distance": 16.9751,
+      "image": 2169
+    },
+    "V51 • 17 · Mur et corniche de l’oratoire": {
+      "triangles": 43140,
+      "distance": 26.6996,
+      "image": 2304
+    },
+    "V51 • 18 · Baies trilobées et colonnettes": {
+      "triangles": 23776,
+      "distance": 26.9633,
+      "image": 2304
+    },
+    "V51 • 19 · Couverture de l’oratoire": {
+      "triangles": 924,
+      "distance": 27.1269,
+      "image": 2304
+    },
+    "V51 • 20 · Retour sur la tourelle": {
+      "triangles": 3368,
+      "distance": 31.2865,
+      "image": 2304
+    },
+    "V51 • 21 · Parement autour de la baie de l’orgue": {
+      "triangles": 29588,
+      "distance": 34.0445,
+      "image": 2304
+    },
+    "V51 • 22 · Retour d’ardoise sur le pignon ouest": {
+      "triangles": 6376,
+      "distance": 14.0331,
+      "image": 2124
+    }
+  },
+  "image_proche": 2124,
+  "distance_minimale_m": 14.0331,
+  "positions": 2304
+}

@@ -1,0 +1,16 @@
+{
+  "sondes": {
+    "Ouest": 36,
+    "Sud": 54,
+    "Clair-étage": 180,
+    "Collatéral": 135,
+    "Orgue": 45
+  },
+  "premier_objet_identique": 450,
+  "distances": 722,
+  "objets": 71,
+  "distance_min_m": 0.39757415652275085,
+  "proche": "Saut-Gaultier • grands emmarchements et balustrades",
+  "parcours": 2,
+  "image": 1
+}
