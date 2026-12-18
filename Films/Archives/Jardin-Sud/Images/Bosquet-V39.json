@@ -1,0 +1,42 @@
+{
+  "blender": "4.5.17 LTS",
+  "vue": "Bosquet",
+  "position": [
+    -15.48840045928955,
+    -70.9135971069336,
+    38.25
+  ],
+  "rotation": [
+    0.42002832889556885,
+    0.361101359128952,
+    -0.542765736579895,
+    -0.6313380002975464
+  ],
+  "focale": 34.0,
+  "resolution": [
+    1440,
+    810
+  ],
+  "exposition": 0.47,
+  "ciel": "Éclaircie • 48° || ciel Poly Haven",
+  "lumieres": {
+    "Soleil • sud-est de la terrasse": [
+      3.3499999046325684,
+      [
+        1.0,
+        0.875,
+        0.7300000190734863
+      ]
+    ],
+    "Réverbération • nord": [
+      0.46000000834465027,
+      [
+        0.8550000190734863,
+        0.9100000262260437,
+        1.0
+      ]
+    ]
+  },
+  "echantillons": 12,
+  "sha256": "35e8f6552aba7ecbb9e71e822bcbfc3c2fff05ae1e169e04cbdd95bcee66dc8c"
+}

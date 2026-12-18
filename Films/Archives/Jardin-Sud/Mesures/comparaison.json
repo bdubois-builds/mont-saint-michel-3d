@@ -1,0 +1,13 @@
+{
+  "paires_identiques_hors_image": [
+    "Jardin",
+    "Allee",
+    "Banc",
+    "Bosquet"
+  ],
+  "controle_scene_reouverte": {
+    "vue": "Jardin",
+    "moyenne_ecarts_absolus_RVB_8bits": 0.47263,
+    "p95": 2.0
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "blender": "4.5.17 LTS",
+  "images_embarquees": 30,
+  "fichiers_externes": 0,
+  "maillages_ajoutes": 14,
+  "poses": {
+    "Jardin": 1,
+    "Allee": 2,
+    "Banc": 3,
+    "Bosquet": 4
+  },
+  "bancs": [
+    {
+      "numero": 1,
+      "hauteurs_sur_sol_m": [
+        0.4454,
+        0.4637
+      ]
+    },
+    {
+      "numero": 2,
+      "hauteurs_sur_sol_m": [
+        0.4547,
+        0.4534
+      ]
+    },
+    {
+      "numero": 3,
+      "hauteurs_sur_sol_m": [
+        0.454,
+        0.4555
+      ]
+    },
+    {
+      "numero": 4,
+      "hauteurs_sur_sol_m": [
+        0.4578,
+        0.4459
+      ]
+    }
+  ],
+  "masques": {
+    "Versants et grève du Mont": "NODES",
+    "Murets, terrasses et garde-corps": "NODES",
+    "Broussailles 1": "NODES",
+    "Graminées": "NODES",
+    "Fougères": "NODES",
+    "Broussailles 0": "NODES",
+    "Broussailles 3": "NODES",
+    "Broussailles 2": "NODES",
+    "Estran • Jardins 06": "NODES",
+    "Estran • Jardins 08": "NODES",
+    "Estran • Jardins 04": "NODES",
+    "Estran • Jardins 07": "NODES",
+    "Estran • Jardins 09": "NODES",
+    "Estran • Jardins 05": "NODES",
+    "Estran • Prairies fleuries 11": "NODES",
+    "Estran • Prairies fleuries 10": "NODES"
+  }
+}
