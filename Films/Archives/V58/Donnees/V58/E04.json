@@ -1,0 +1,47 @@
+{
+  "id": "E04",
+  "origine": "V41 • Remparts • Liberté, Basse, Boucle, Nord",
+  "eye": [
+    129.75833129882812,
+    -53.00846862792969,
+    18.189929962158203
+  ],
+  "look": [
+    132.95304138958454,
+    -38.36525160074234,
+    17.58163122087717
+  ],
+  "mm": 22,
+  "light": "matin",
+  "ev": 0.41,
+  "w": 3840,
+  "spp": 128,
+  "noise": 0.014999999664723873,
+  "blender": "4.5.17 LTS",
+  "gpu": [
+    "NVIDIA RTX 6000 Ada Generation"
+  ],
+  "seconds": 109.15,
+  "file": "Photos/E04.jpg",
+  "sha256": "5a6378db9c1767fa28e7565ebbc03298a57f2fce6009376c5fa1e6504aa17a5b",
+  "size": 4535615,
+  "resolution": [
+    3840,
+    2160
+  ],
+  "exposure": 0.5199999809265137,
+  "parameters": [
+    "kloofendal_48d_partly_cloudy",
+    -56,
+    0.88,
+    5.4,
+    [
+      1.0,
+      0.926,
+      0.803
+    ],
+    1.3,
+    0.11,
+    0.81
+  ]
+}

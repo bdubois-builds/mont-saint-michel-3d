@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="fr"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mont-Saint-Michel · Trois survols</title>
+<style>
+:root{--fond:#f7f5ec;--vert:#143e36;--texte:#314a43;--ocre:#924624;--bord:#c7cdc1;background:var(--fond);color:var(--texte);font:16px/1.45 system-ui,sans-serif}
+*{box-sizing:border-box}
+body{margin:0 auto;width:min(92%,1520px);padding:0 0 2rem}
+header,footer,.ligne,nav,.commande{display:flex;gap:1rem;align-items:center;justify-content:space-between}
+header,footer{border-bottom:1px solid var(--bord);padding:1rem 0;font-size:.87rem;flex-wrap:wrap}
+header span,small,nav b,.etiquettes,.repere{font-size:.7rem;line-height:1.2;letter-spacing:.14em;text-transform:uppercase;font-weight:700}
+a{color:var(--vert);text-underline-offset:.24em}
+h1,h2{font:normal clamp(2.2rem,4vw,4.8rem)/1.07 Georgia,serif;letter-spacing:-.035em;color:var(--vert);margin:1.45rem 0}
+h2{font-size:clamp(1.65rem,2vw,2.35rem);margin:1rem 0 .55rem}
+.ligne{flex-wrap:wrap;gap:0}
+.repere,small{color:var(--ocre)}
+nav{gap:0;margin:0 0 clamp(1rem,1.7vw,1.5rem);align-items:stretch}
+button{font:inherit;color:var(--vert);background:none;border:1px solid var(--bord);padding:.52rem .77rem;cursor:pointer;border-radius:4px;min-height:42px}
+nav button{flex:1;text-align:left;border-radius:0;line-height:1.2;padding:.95rem clamp(.5rem,1.8vw,1.45rem);font-weight:540}
+nav b{display:block;color:var(--ocre);margin-bottom:.32rem}
+nav button+button{border-left:0}
+button[aria-pressed=true]{color:var(--fond);background:var(--vert);border-color:var(--vert)}
+button[aria-pressed=true] b{color:#f2c394}
+button:hover{box-shadow:inset 0 -3px #b77245}
+:focus-visible{outline:3px solid #bf703c;outline-offset:4px}
+main{display:grid;grid-template-columns:1.48fr 1fr;gap:clamp(1rem,2.4vw,2.7rem)}
+video{display:block;width:100%;aspect-ratio:16/9;background:#11231e}
+.comparaison{position:relative;width:100%;overflow:hidden;user-select:none;--part:50%;background:#22352f}
+img{display:block;width:100%;height:auto}
+#ancien{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--part)) 0 0)}
+.separation{position:absolute;inset:0 auto 0 var(--part);width:2px;background:white;box-shadow:0 1px 5px #0008}
+.separation:after{content:'‹  ›';font:600 20px/38px system-ui,sans-serif;letter-spacing:.1em;color:white;position:absolute;top:50%;left:1px;transform:translate(-50%,-50%);text-align:center;width:38px;background:#183934c9;border:2px solid white;border-radius:50%}
+input{opacity:0;position:absolute;inset:0;height:100%;width:100%;margin:0;touch-action:pan-y;cursor:ew-resize}
+.comparaison:focus-within{outline:3px solid #bf703c;outline-offset:3px}
+.etiquettes{margin:.8rem 0 .6rem;display:flex;justify-content:space-between;color:var(--ocre)}
+.commande{justify-content:flex-start;flex-wrap:wrap;gap:.48rem;font-size:.87rem}
+.commande a{margin-left:auto}
+#observations{max-width:61ch;margin:.3rem 0 1rem}
+aside p{font-size:.9rem;max-width:48ch}
+footer{margin-top:1.75rem;border-bottom:none;border-top:1px solid var(--bord)}
+footer span{max-width:67ch}
+@media(max-width:850px){main{grid-template-columns:1fr}aside{max-width:660px}header{gap:.3rem}h1{margin:1.2rem 0 .55rem}.ligne{margin:0 0 .9rem}nav{font-size:.89rem}nav b{font-size:.65rem;letter-spacing:.06em}.commande a{margin-left:.1rem}}
+@media(max-width:490px){header span{width:100%}h1{font-size:2.05rem}nav button{padding:.65rem .42rem;font-size:.82rem}nav b{font-size:.61rem}button{padding:.45rem .67rem}main{gap:.85rem}}
+</style></head>
+<body>
+<header><span>Le Mont-Saint-Michel &nbsp; / &nbsp; Restitution 3D</span><a href="Comparer.html">Les 18 vues du levant ↗</a><a href="Comparer.html#pierre">Matières ↗</a><a href="Mont-V56.pdf">Carnet illustré ↗</a></header>
+<div class="ligne"><h1>De la terrasse aux logis</h1><span class="repere">Trois survols &nbsp; / &nbsp; 18 secondes</span></div>
+<nav aria-label="Atteindre un secteur dans le film">
+<button id="ouest" aria-pressed="true"><b>00:00 · Ouest</b>Les éperons</button>
+<button id="sud" aria-pressed="false"><b>00:06 · Sud</b>Les infirmeries</button>
+<button id="est" aria-pressed="false"><b>00:12 · Est</b>Les logis</button>
+</nav>
+<main>
+<section aria-label="Montage des trois survols">
+<video id="film" controls playsinline preload="metadata" src="Trois-survols.mp4" aria-label="Survol muet des éperons, des infirmeries et des logis">Le film est également disponible au format MP4.</video>
+<div aria-live="polite"><h2 id="titre">Sous la terrasse occidentale</h2><p id="observations"></p></div>
+<div class="commande"><button id="ralenti" aria-pressed="false">Ralenti × 0,5</button><button id="revoir">Revoir ce secteur</button><a href="Trois-survols.mp4" download>Enregistrer le film ↓</a></div>
+</section>
+<aside aria-label="Étudier le modèle avant et après les travaux">
+<div class="comparaison" id="vue">
+<img id="recent" src="Images/Etape-V54-Eperon.jpg" alt="Les éperons en V54">
+<img id="ancien" src="Images/Etape-V53-Eperon.jpg" alt="Les éperons en V53">
+<div class="separation" id="trait"></div>
+<input type="range" id="part" min="0" max="100" value="50" aria-label="Part visible de l’état antérieur">
+</div>
+<div class="etiquettes"><span id="gauche">Avant · V53</span><span id="droite">Après · V54</span></div>
+<div class="commande"><button id="avant">Avant</button><button id="moitie">Comparer</button><button id="apres">Après</button><a id="agrandir" href="Images/Etape-V54-Eperon.jpg">Agrandir ↗</a></div>
+<p>Déplace la séparation pour examiner les changements à lumière et cadrage identiques. La comparaison suit la lecture du film et se fige dès que tu manipules l’image.</p>
+</aside>
+</main>
+<footer><span>Chaque secteur est filmé dans sa version de travail. Les vues fixes sont calculées à part. Les détails de taille, les teintes et les plantations sont interprétés.</span><a href="Droits/Levant.md">Sources de la restitution ↗</a></footer>
+<script>
+const $=id=>document.getElementById(id), film=$('film')
+const etapes=[
+ {id:'ouest',v:54,nom:'Eperon',titre:'Sous la terrasse occidentale',texte:'Observe les six ouvertures entre les contreforts, puis la jonction du grand éperon avec la galerie au-dessus des arcades.'},
+ {id:'sud',v:55,nom:'Infirmeries',titre:'Les trois lancettes du Poulain',texte:'Les appuis suivent le glacis. Les deux renforts latéraux cachent une partie des baies quand on se rapproche de la cour.'},
+ {id:'est',v:56,nom:'Logis',titre:'De la corniche à l’oculus',texte:'Suis la descente vers la salle des Gardes, puis le passage devant les colonnettes. Compare la teinte des assises avec celle de la courtine voisine.'}
+]
+let actif=-1
+function afficher(i){
+ if (i===actif) return
+ actif=i
+ const e=etapes[i], fichier=v=>'Images/'+(i===2?'':'Etape-')+'V'+v+'-'+e.nom+'.jpg'
+ etapes.forEach((t,j)=>$(t.id).setAttribute('aria-pressed',String(i===j)))
+ $('titre').textContent=e.titre
+ $('observations').textContent=e.texte
+ $('ancien').src=fichier(e.v-1)
+ $('recent').src=fichier(e.v)
+ $('ancien').alt=e.titre+' en V'+(e.v-1)
+ $('recent').alt=e.titre+' en V'+e.v
+ $('gauche').textContent='Avant · V'+(e.v-1)
+ $('droite').textContent='Après · V'+e.v
+ partager(+$('part').value)
+}
+function partager(p){
+ $('vue').style.setProperty('--part',p+'%')
+ $('trait').hidden=p===0||p===100
+ $('part').value=p
+ $('part').setAttribute('aria-valuetext',p+' % avant, '+(100-p)+' % après')
+ $('agrandir').href=p===100?$('ancien').src:$('recent').src
+ ;['avant','moitie','apres'].forEach((id,i)=>$(id).setAttribute('aria-pressed',String(p===100-50*i)))
+}
+function atteindre(i){
+ film.currentTime=6*i
+ afficher(i)
+}
+etapes.forEach((t,i)=>$(t.id).onclick=()=>atteindre(i))
+film.ontimeupdate=()=>afficher(Math.min(2,Math.floor(film.currentTime/6)))
+film.onseeked=film.ontimeupdate
+$('ralenti').onclick=()=>{film.playbackRate=film.playbackRate===1 ? .5 : 1}
+film.onratechange=()=>$('ralenti').setAttribute('aria-pressed',String(film.playbackRate===.5))
+$('revoir').onclick=()=>{atteindre(actif);film.play().catch(()=>{})}
+$('part').onpointerdown=()=>film.pause()
+$('part').oninput=e=>{film.pause();partager(+e.target.value)}
+;['avant','moitie','apres'].forEach((id,i)=>$(id).onclick=()=>{film.pause();partager(100-50*i)})
+afficher(0)
+</script></body></html>
