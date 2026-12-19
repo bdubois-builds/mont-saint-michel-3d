@@ -11,7 +11,7 @@ import urllib.error
 
 BASE = "https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/"
 BRANCHE = "etude/atlas-v57"
-INDEX = "bfeb53425407cdb0dac9160843de13bf2df62f718fd5d4b245d4c222a9136999"
+INDEX = "4c8cb61d1b98c5c799c9a05e2ac99f308735ec57605e322fb33cf7163284c9b0"
 ARCHIVE = Path(__file__).resolve().parent
 BIB = "Traverse-Tournage.blend"
 MONT = "Mont-V57.blend"
