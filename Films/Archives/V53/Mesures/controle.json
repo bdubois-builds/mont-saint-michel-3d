@@ -1,0 +1,143 @@
+{
+  "positions_visite": 722,
+  "distance_visite_m": 3.7206,
+  "images_integrees": 9,
+  "materiaux": [
+    "V53 • Ardoise • Bleuté",
+    "V53 • Ardoise • Cendré",
+    "V53 • Ardoise • Foncé",
+    "V53 • Ardoise • Glauque",
+    "V53 • Ardoise • Graphite",
+    "V53 • Barlotières",
+    "V53 • Bistre",
+    "V53 • Chaux vieillie",
+    "V53 • Chêne vieilli",
+    "V53 • Crête de terre cuite",
+    "V53 • Granit blond",
+    "V53 • Granite rosé",
+    "V53 • Gris bleu",
+    "V53 • Gris de rive",
+    "V53 • Gris lin",
+    "V53 • Gris perle",
+    "V53 • Lichen",
+    "V53 • Ocre clair",
+    "V53 • Patine brune",
+    "V53 • Pierre fauve",
+    "V53 • Plomb des verres",
+    "V53 • Plomb du raccord",
+    "V53 • Sable",
+    "V53 • Vitre de lucarne",
+    "V53 • Zinc patiné"
+  ],
+  "cameras": 18,
+  "objets": {
+    "V53 • 01 · Parement de la nef": {
+      "triangles": 23040,
+      "distance": 15.0625,
+      "image": 2304
+    },
+    "V53 • 02 · Claveaux et appuis": {
+      "triangles": 8336,
+      "distance": 16.0399,
+      "image": 2304
+    },
+    "V53 • 03 · Contreforts de la nef": {
+      "triangles": 3216,
+      "distance": 14.8687,
+      "image": 2304
+    },
+    "V53 • 04 · Résille et barlotières": {
+      "triangles": 3088,
+      "distance": 16.3615,
+      "image": 2304
+    },
+    "V53 • 05 · Corniche et raccord": {
+      "triangles": 852,
+      "distance": 14.9482,
+      "image": 2304
+    },
+    "V53 • 06 · Modillons de la nef": {
+      "triangles": 9636,
+      "distance": 18.6015,
+      "image": 2304
+    },
+    "V53 • 07 · Mur de la coursière": {
+      "triangles": 26528,
+      "distance": 32.1768,
+      "image": 1
+    },
+    "V53 • 08 · Cintre et tableaux": {
+      "triangles": 1380,
+      "distance": 35.1361,
+      "image": 1
+    },
+    "V53 • 09 · Verrière de la coursière": {
+      "triangles": 1180,
+      "distance": 35.5803,
+      "image": 1
+    },
+    "V53 • 10 · Culées et glacis": {
+      "triangles": 11564,
+      "distance": 31.8366,
+      "image": 1
+    },
+    "V53 • 11 · Retour sur le collatéral": {
+      "triangles": 10304,
+      "distance": 32.7295,
+      "image": 2304
+    },
+    "V53 • 12 · Corbeaux et larmiers": {
+      "triangles": 5412,
+      "distance": 34.7215,
+      "image": 2304
+    },
+    "V53 • 13 · Pureau du bras nord": {
+      "triangles": 75320,
+      "distance": 35.6741,
+      "image": 2304
+    },
+    "V53 • 14 · Pureau de la croisée": {
+      "triangles": 31080,
+      "distance": 35.8913,
+      "image": 2304
+    },
+    "V53 • 15 · Pureau du bas-côté": {
+      "triangles": 46680,
+      "distance": 14.8274,
+      "image": 2304
+    },
+    "V53 • 16 · Plombs et faîtages": {
+      "triangles": 4628,
+      "distance": 20.9175,
+      "image": 2304
+    },
+    "V53 • 17 · Pignon intermédiaire": {
+      "triangles": 14472,
+      "distance": 35.23,
+      "image": 2304
+    },
+    "V53 • 18 · Rampants et noquets": {
+      "triangles": 1260,
+      "distance": 35.7183,
+      "image": 2304
+    },
+    "V53 • 19 · Jouées et volets": {
+      "triangles": 2960,
+      "distance": 30.6096,
+      "image": 2304
+    },
+    "V53 • 20 · Croupes des cinq lucarnes": {
+      "triangles": 15508,
+      "distance": 30.3385,
+      "image": 2304
+    },
+    "V53 • 21 · Arêtiers, bavettes et chatières": {
+      "triangles": 5880,
+      "distance": 30.3103,
+      "image": 2304
+    }
+  },
+  "image_proche": 2304,
+  "distance_minimale_m": 14.8274,
+  "positions": 2304
+}

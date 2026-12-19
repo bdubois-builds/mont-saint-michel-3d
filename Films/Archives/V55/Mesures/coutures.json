@@ -1,0 +1,66 @@
+{
+  "V54": {
+    "Mur": {
+      "rayons": 67854,
+      "manques": 3,
+      "nouveau": 0,
+      "photo": 62799
+    },
+    "Piédroit": {
+      "rayons": 7360,
+      "manques": 0,
+      "nouveau": 0,
+      "photo": 0
+    },
+    "Loge": {
+      "rayons": 9815,
+      "manques": 0,
+      "nouveau": 0,
+      "photo": 8319
+    },
+    "Retour": {
+      "rayons": 8062,
+      "manques": 15,
+      "nouveau": 0,
+      "photo": 8047
+    },
+    "Total": {
+      "rayons": 93091,
+      "manques": 18,
+      "nouveau": 0,
+      "photo": 79165
+    }
+  },
+  "V55": {
+    "Mur": {
+      "rayons": 67854,
+      "manques": 0,
+      "nouveau": 65781,
+      "photo": 0
+    },
+    "Piédroit": {
+      "rayons": 7360,
+      "manques": 0,
+      "nouveau": 0,
+      "photo": 0
+    },
+    "Loge": {
+      "rayons": 9815,
+      "manques": 0,
+      "nouveau": 7205,
+      "photo": 0
+    },
+    "Retour": {
+      "rayons": 8062,
+      "manques": 0,
+      "nouveau": 8062,
+      "photo": 0
+    },
+    "Total": {
+      "rayons": 93091,
+      "manques": 0,
+      "nouveau": 81048,
+      "photo": 0
+    }
+  }
+}

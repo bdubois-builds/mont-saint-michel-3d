@@ -1,0 +1,134 @@
+{
+  "positions_visite": 722,
+  "distance_visite_m": 4.408,
+  "images_integrees": 19,
+  "materiaux": [
+    "V54 • Barlotières",
+    "V54 • Bistre",
+    "V54 • Chaux vieillie",
+    "V54 • Chêne peint et usé",
+    "V54 • Chêne vieilli",
+    "V54 • Fond des jours",
+    "V54 • Granit blond",
+    "V54 • Granite rosé",
+    "V54 • Gris bleu",
+    "V54 • Gris de rive",
+    "V54 • Gris lin",
+    "V54 • Gris perle",
+    "V54 • Lichen",
+    "V54 • Lierre du rocher 1",
+    "V54 • Lierre du rocher 2",
+    "V54 • Lierre du rocher 3",
+    "V54 • Lierre du rocher 4",
+    "V54 • Métal bleui",
+    "V54 • Ocre clair",
+    "V54 • Patine brune",
+    "V54 • Pierre fauve",
+    "V54 • Plomb du raccord",
+    "V54 • Sable",
+    "V54 • Schiste de soubassement",
+    "V54 • Vitre de lucarne",
+    "V54 • Zinc patiné"
+  ],
+  "cameras": 18,
+  "objets": {
+    "V54 • 01 · Blocage des éperons": {
+      "triangles": 552,
+      "distance": 3.7965,
+      "image": 1701
+    },
+    "V54 • 02 · Grand contrefort": {
+      "triangles": 107888,
+      "distance": 10.0819,
+      "image": 1739
+    },
+    "V54 • 03 · Glacis et larmiers": {
+      "triangles": 31768,
+      "distance": 3.7968,
+      "image": 1701
+    },
+    "V54 • 04 · Nervure de crête": {
+      "triangles": 4840,
+      "distance": 10.71,
+      "image": 1715
+    },
+    "V54 • 05 · Petit contrefort": {
+      "triangles": 35420,
+      "distance": 6.2492,
+      "image": 1724
+    },
+    "V54 • 06 · Renfort oblique": {
+      "triangles": 41624,
+      "distance": 11.7566,
+      "image": 1720
+    },
+    "V54 • 07 · Laves du renfort": {
+      "triangles": 13288,
+      "distance": 10.6431,
+      "image": 1687
+    },
+    "V54 • 08 · Appuis, tableaux et claveaux": {
+      "triangles": 8388,
+      "distance": 7.9685,
+      "image": 1731
+    },
+    "V54 • 09 · Verres": {
+      "triangles": 336,
+      "distance": 8.444,
+      "image": 1729
+    },
+    "V54 • 10 · Croisées et volet": {
+      "triangles": 1968,
+      "distance": 8.2559,
+      "image": 1734
+    },
+    "V54 • 11 · Barreaux et ferrures": {
+      "triangles": 800,
+      "distance": 8.5401,
+      "image": 1726
+    },
+    "V54 • 12 · Assises de la courtine": {
+      "triangles": 94920,
+      "distance": 4.7905,
+      "image": 1716
+    },
+    "V54 • 13 · Rejets d’eau et corniche": {
+      "triangles": 2884,
+      "distance": 4.0579,
+      "image": 1710
+    },
+    "V54 • 14 · Retour vers les arcades": {
+      "triangles": 55820,
+      "distance": 8.5283,
+      "image": 1719
+    },
+    "V54 • 15 · Tables de couverture": {
+      "triangles": 1504,
+      "distance": 10.1947,
+      "image": 1754
+    },
+    "V54 • 16 · Couverture du palier": {
+      "triangles": 360,
+      "distance": 20.6296,
+      "image": 1787
+    },
+    "V54 • 17 · Agrafes et rives de métal": {
+      "triangles": 404,
+      "distance": 20.5939,
+      "image": 1787
+    },
+    "V54 • 18 · Lierre • rameaux": {
+      "triangles": 33880,
+      "distance": 14.0689,
+      "image": 1751
+    },
+    "V54 • 19 · Lierre • feuillage": {
+      "triangles": 161460,
+      "distance": 13.9562,
+      "image": 1750
+    }
+  },
+  "image_proche": 1701,
+  "distance_minimale_m": 3.7965,
+  "positions": 2304
+}

@@ -1,0 +1,86 @@
+{
+  "positions_visite": 722,
+  "distance_visite_m": 0.8535,
+  "images_integrees": 17,
+  "materiaux": [
+    "V50 • Appareil brun",
+    "V50 • Appareil gris",
+    "V50 • Appareil ocre",
+    "V50 • Appareil perle",
+    "V50 • Appareil terre",
+    "V50 • Granit perle",
+    "V50 • Granit rosé",
+    "V50 • Gris bleu",
+    "V50 • Gris lin",
+    "V50 • Lit de chaux",
+    "V50 • Marches grises",
+    "V50 • Marches patinées",
+    "V50 • Ocre clair",
+    "V50 • Rive brune",
+    "V50 • Rive grise",
+    "V50 • Rive occidentale",
+    "V50 • Rose fané",
+    "V50 • Sable"
+  ],
+  "cameras": 10,
+  "objets": {
+    "V50 • 01 · Forme continue du parvis": {
+      "triangles": 5208,
+      "distance": 1.6311,
+      "image": 1829
+    },
+    "V50 • 02 · Terrasse basse et belvédères": {
+      "triangles": 27346,
+      "distance": 1.6196,
+      "image": 1829
+    },
+    "V50 • 03 · Parvis devant les trois portes": {
+      "triangles": 38876,
+      "distance": 1.6997,
+      "image": 2217
+    },
+    "V50 • 04 · Passage de la Merveille": {
+      "triangles": 29924,
+      "distance": 7.7972,
+      "image": 1819
+    },
+    "V50 • 05 · Chaperons des deux ailes": {
+      "triangles": 4828,
+      "distance": 2.0567,
+      "image": 2042
+    },
+    "V50 • 06 · Retour au midi": {
+      "triangles": 6036,
+      "distance": 2.789,
+      "image": 2039
+    },
+    "V50 • 07 · Ressauts de la nef et retour nord": {
+      "triangles": 10192,
+      "distance": 2.3073,
+      "image": 2033
+    },
+    "V50 • 08 · Assises des murs de la terrasse": {
+      "triangles": 9060,
+      "distance": 2.0462,
+      "image": 2042
+    },
+    "V50 • 09 · Marches devant le portail": {
+      "triangles": 444,
+      "distance": 1.8163,
+      "image": 2026
+    },
+    "V50 • 10 · Marches côté Merveille": {
+      "triangles": 424,
+      "distance": 6.8003,
+      "image": 1823
+    },
+    "V50 • 11 · Rampant du passage nord": {
+      "triangles": 444,
+      "distance": 6.3854,
+      "image": 1816
+    }
+  },
+  "image_proche": 1829,
+  "distance_minimale_m": 1.6196,
+  "positions": 2304
+}

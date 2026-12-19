@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La terrasse de l’Ouest · Mont-Saint-Michel</title>
+<style>
+:root {color-scheme:light;--ink:#173a35;--leaf:#235b4f;--pale:#f7f5ed;--rule:#caccbf}
+*{box-sizing:border-box}
+body{background:var(--pale);color:var(--ink);font:16px/1.5 system-ui;margin:0 auto;max-width:1080px;padding:2vh 4vw 5vh}
+h1{font:normal clamp(31px,5.1vw,62px)/1.04 Georgia,serif;letter-spacing:-.03em;margin:15px 0}
+header,nav,.control,footer,.legend{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+header,footer {justify-content:space-between;border-bottom:1px solid var(--rule);font-size:13px;padding:12px 0}
+footer{border-top:1px solid var(--rule);border-bottom:0;margin-top:25px}
+header b {letter-spacing:.12em;font-size:11px}
+a{color:inherit;text-underline-offset:4px}
+nav{padding:4px 0 14px}
+button,select{appearance:auto;background:transparent;font:inherit;font-size:14px;cursor:pointer;border:1px solid var(--rule);border-radius:6px;color:var(--ink);padding:7px 12px}
+button[aria-pressed=true]{background:var(--leaf);color:#fff;border-color:var(--leaf)}
+button:hover{border-color:var(--leaf)}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #a13c13;outline-offset:2px}
+figure{margin:0}
+#view{position:relative;aspect-ratio:5/3;overflow:hidden;background:#143531;isolation:isolate}
+#view img{position:absolute;width:100%;height:100%;display:block;object-fit:contain}
+#split{position:absolute;left:50%;inset-block:0;border-left:2px solid #fff;box-shadow:0 0 4px #0008;pointer-events:none}
+#split:after{content:"◀  ▶";position:absolute;top:50%;transform:translate(-50%,-50%);font:14px/32px system-ui;border-radius:22px;width:50px;text-align:center;color:var(--ink);background:white;box-shadow:0 2px 8px #0004}
+#slider{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;cursor:ew-resize}
+#view:focus-within{outline:3px solid #a13c13;outline-offset:3px}
+.control{justify-content:space-between;font-size:13px;margin-top:9px}
+figcaption{font:normal 20px/1.45 Georgia,serif;margin:15px 0}
+#atlas{max-width:660px;margin:auto}
+#atlas figure{max-width:min(100%,66vh);margin:auto}
+#atlas #view{aspect-ratio:610/554}
+.legend span{display:flex;align-items:center;gap:6px;font-size:13px}
+.legend span:before{content:"";width:11px;height:11px;background:var(--c)}
+p{margin:.7em 0}
+[hidden]{display:none!important}
+@media(max-width:550px){button{font-size:13px;padding:6px 9px}nav{gap:6px}figcaption{font-size:17px}.control a{font-size:12px}.control #hint{order:3;width:100%;text-align:center}header b{font-size:10px}}
+#cible{position:absolute;width:23px;height:23px;border:2px solid white;outline:2px solid #a04724;background:#ba562333;border-radius:50%;pointer-events:none;transform:translate(-50%,-50%);box-shadow:0 2px 4px #0005}
+#reperage{border-top:1px solid var(--rule);margin:1.2em 0 .5em;padding:.8em 0 0}
+#reperage label{font-size:14px;font-weight:600;display:flex;align-items:center;gap:.8em;flex-wrap:wrap}
+#choix{max-width:100%;font-weight:400}
+#donnees{display:grid;grid-template-columns:1fr 1fr;gap:.6em 1.8em;margin-top:.75em}
+#donnees p{margin:0;font-size:14px;white-space:pre-line;overflow-wrap:anywhere}
+#donnees span{font-size:12px;color:#515e57;grid-column:1/-1}
+@media(max-width:600px){#donnees{grid-template-columns:1fr}#cible{width:16px;height:16px}}
+</style>
+<header><b>MONT-SAINT-MICHEL &nbsp; / &nbsp; V50</b><a href="Relief.html">Carte LiDAR</a><a href="Mont-V50.pdf">Carnet PDF</a></header>
+<h1>La terrasse de l’Ouest</h1>
+<nav aria-label="Cadrages">
+<button data-shot="Parvis">Depuis la baie</button>
+<button data-shot="Plan">En surplomb</button>
+<button data-shot="Entree">Trois marches</button>
+<button data-shot="Nord">Passage nord</button>
+<button data-shot="Saillies">Ressauts</button>
+<button data-shot="Baie">Vers le large</button>
+<button data-shot="Parement">Murets</button>
+<button data-shot="Dalles">Dallage</button>
+<button data-shot="Atlas">Atlas du Mont</button>
+</nav>
+<section id="body">
+<div id="options" hidden>
+<label>Orientation <select id="direction">
+<option>Vue de dessus</option><option>Nord</option><option>Nord-est</option><option>Est</option>
+<option>Sud-est</option><option>Sud</option><option>Sud-ouest</option><option>Ouest</option><option>Nord-ouest</option>
+</select></label>
+<p class="legend"><span style="--c:#375ac4">Tribunes</span><span style="--c:#c13886">Logis</span><span style="--c:#2b8e7e">Abbatiale</span><span style="--c:#fd792c">Merveille</span><span style="--c:#c43e26">Flèche</span></p>
+</div>
+<figure>
+<div id="view">
+<img id="new" alt="Version 50">
+<img id="old" alt="Version 49">
+<div id="split"></div>
+<div id="cible" hidden></div>
+<input type="range" min="0" max="100" value="50" id="slider" aria-label="Part visible de la V49, en pourcentage">
+</div>
+<div class="control"><a href="#" id="left">V49 · avant</a><span id="hint">Glisser sur la vue ou utiliser les flèches</span><a href="#" id="right">V50 · après</a></div>
+<figcaption id="description" aria-live="polite"></figcaption>
+</figure>
+<div id="reperage" hidden>
+<label>Repères dans Blender <select id="choix"></select></label>
+<div id="donnees" aria-live="polite" hidden>
+<p id="pointA"></p><p id="pointB"></p>
+<span>Premier objet rencontré dans le cadrage, en mètres dans le repère du Mont. Le cercle indique le pixel testé dans les deux images.</span>
+</div></div>
+</section>
+<footer><span id="method"></span><a href="Mesures/ecarts.json">Mesures</a></footer>
+<script>
+const get=id=>document.getElementById(id);
+const buttons=[...document.querySelectorAll('button[data-shot]')];
+const description={
+Parvis:"Depuis le belvédère, le degré est ramené à 3,09 m de largeur. Les deux massifs se prolongent vers la baie de chaque côté du palier bas.",
+Plan:"Les deux retours encadrent un espace beaucoup plus profond. Les renfoncements suivent le nuage IGN. Les parapets des belvédères restent en place.",
+Entree:"Trois hauteurs de marche rejoignent le niveau du portail. Leur dessin s’appuie sur les photographies 002 et 034. Les limites des girons sont estimées.",
+Nord:"Le mur qui fermait le passage est déposé. Les vues 005 et 025 montrent un passage et son rampant. Le choix de quatre marches reste une hypothèse.",
+Saillies:"Les traces en relief et les trois avancées reprennent les différences de niveau relevées dans la pierre. La limite historique exacte reste à confirmer.",
+Baie:"Depuis le parvis, on distingue les deux épaulements, le palier et le retour de chaque muret. La marée indiquée dans la scène est illustrative.",
+Parement:"Les joints des assises se décalent entre les rangs. Une patine plus sombre et des lichens clairs marquent les rives exposées.",
+Dalles:"Le granite gris, ocre et rose présente un chanfrein irrégulier. La taille des blocs et la répartition des couleurs sont interprétées.",
+ Atlas:"Chaque couleur repère une ancienne matière photographique encore visible. La comparaison aide à choisir les prochains secteurs. La présence d’une couleur ne suffit pas à conclure que la géométrie est incomplète."
+};
+const slider=get('slider'),orient=get('direction');
+slider.oninput=()=>{get('split').style.left=slider.value+'%';get('old').style.clipPath='inset(0 '+(100-slider.value)+'% 0 0)'};
+const points={"Parvis": [{"titre": "Dans l’axe", "x": 604, "y": 590, "avant": ["V27 • Parvis • couronnement des cinq girons • arêtes", [-48.324, -14.622, 79.594]], "apres": ["V50 • 02 · Terrasse basse et belvédères", [-46.628, -14.136, 79.37]]}, {"titre": "Pied de l’aile sud", "x": 839, "y": 581, "avant": ["V27 • Parvis • couronnement des cinq girons • arêtes", [-47.183, -17.156, 79.646]], "apres": ["V50 • 02 · Terrasse basse et belvédères", [-45.005, -17.226, 79.408]]}, {"titre": "Terrasse basse", "x": 282, "y": 639, "avant": ["Terrasse • dallage et marches", [-50.061, -11.829, 79.245]], "apres": ["V50 • 02 · Terrasse basse et belvédères", [-50.112, -11.871, 79.257]]}], "Plan": [{"titre": "Au pied des marches", "x": 558, "y": 375, "avant": ["Terrasse • dallage et marches", [-45.384, -12.056, 79.972]], "apres": ["V50 • 02 · Terrasse basse et belvédères", [-45.236, -11.935, 79.452]]}, {"titre": "Terrasse sud", "x": 732, "y": 442, "avant": ["Terrasse • dallage et marches", [-44.285, -18.854, 80.021]], "apres": ["V50 • 06 · Retour au midi", [-44.296, -18.854, 80.056]]}, {"titre": "Terrasse nord", "x": 336, "y": 337, "avant": ["Parvis de l’Ouest • dallage et belvédère", [-48.49, -3.983, 79.92]], "apres": ["V50 • 05 · Chaperons des deux ailes", [-48.517, -4.056, 80.066]]}], "Entree": [{"titre": "Girons", "x": 665, "y": 441, "avant": ["Terrasse • dallage et marches", [-46.51, -14.481, 79.982]], "apres": ["V50 • 09 · Marches devant le portail", [-44.679, -13.689, 79.591]]}, {"titre": "Côté du palier", "x": 249, "y": 469, "avant": ["Terrasse • dallage et marches", [-47.444, -12.979, 79.891]], "apres": ["V50 • 02 · Terrasse basse et belvédères", [-45.932, -11.407, 79.429]]}, {"titre": "Palier bas", "x": 581, "y": 613, "avant": ["Terrasse • dallage et marches", [-47.837, -14.774, 79.696]], "apres": ["V50 • 02 · Terrasse basse et belvédères", [-47.024, -14.34, 79.354]]}], "Nord": [{"titre": "Escalier latéral", "x": 468, "y": 502, "avant": ["Parvis de l’Ouest • dallage et belvédère", [-53.052, -7.636, 79.278]], "apres": ["V50 • 10 · Marches côté Merveille", [-53.096, -7.881, 79.338]]}, {"titre": "Extrémité du parapet", "x": 333, "y": 405, "avant": ["V27 • Belvédères • appareil du garde-corps • arêtes", [-53.796, -8.096, 79.925]], "apres": ["V50 • 11 · Rampant du passage nord", [-53.829, -8.728, 80.014]]}, {"titre": "Maçonnerie de l’aile", "x": 879, "y": 466, "avant": ["V27 • Parvis • joues appareillées • arêtes", [-51.586, -9.456, 79.75]], "apres": ["V50 • 08 · Assises des murs de la terrasse", [-51.543, -9.39, 79.735]]}], "Saillies": [{"titre": "Dalles au nord", "x": 547, "y": 416, "avant": ["Terrasse • dallage et marches", [-43.026, -1.413, 79.925]], "apres": ["V50 • 04 · Passage de la Merveille", [-42.799, -1.479, 79.878]]}, {"titre": "Saillie nord", "x": 816, "y": 519, "avant": ["Terrasse • dallage et marches", [-46.078, -2.003, 79.912]], "apres": ["V50 • 08 · Assises des murs de la terrasse", [-46.244, -1.9, 79.971]]}, {"titre": "Joint du passage", "x": 292, "y": 518, "avant": ["Terrasse • dallage et marches", [-45.1, 0.613, 79.899]], "apres": ["V50 • 01 · Forme continue du parvis", [-44.899, 0.608, 79.839]]}], "Baie": [{"titre": "Retour vers le sud", "x": 285, "y": 410, "avant": ["Terrasse • dallage et marches", [-43.231, -14.955, 80.004]], "apres": ["V50 • 05 · Chaperons des deux ailes", [-43.075, -14.841, 80.059]]}, {"titre": "Sous le retour nord", "x": 809, "y": 377, "avant": ["Terrasse • dallage et marches", [-44.95, -12.221, 79.981]], "apres": ["V50 • 02 · Terrasse basse et belvédères", [-47.368, -12.424, 79.358]]}, {"titre": "Joint du parvis", "x": 588, "y": 582, "avant": ["Terrasse • dallage et marches", [-41.749, -12.676, 80.001]], "apres": ["V50 • 01 · Forme continue du parvis", [-41.902, -12.726, 79.921]]}], "Parement": [{"titre": "Décrochement", "x": 347, "y": 351, "avant": ["V27 • Parvis • joues appareillées • arêtes.002", [-50.427, -11.723, 79.889]], "apres": ["V50 • 08 · Assises des murs de la terrasse", [-50.47, -11.887, 79.92]]}, {"titre": "Assise sous le chaperon", "x": 720, "y": 237, "avant": ["Terrasse • dallage et marches", [-49.097, -10.707, 79.944]], "apres": ["V50 • 08 · Assises des murs de la terrasse", [-49.39, -11.277, 80.017]]}, {"titre": "Pied du mur", "x": 955, "y": 453, "avant": ["V27 • Parvis • couronnement des cinq girons • arêtes", [-49.096, -11.847, 79.585]], "apres": ["V50 • 08 · Assises des murs de la terrasse", [-48.508, -11.019, 79.342]]}], "Dalles": [{"titre": "Chant de la dalle", "x": 535, "y": 401, "avant": ["Terrasse • dallage et marches", [-43.4, -14.869, 80.003]], "apres": ["V50 • 05 · Chaperons des deux ailes", [-43.309, -14.874, 80.06]]}, {"titre": "Pierre de rive", "x": 262, "y": 208, "avant": ["Terrasse • dallage et marches", [-44.056, -15.278, 80.001]], "apres": ["V50 • 05 · Chaperons des deux ailes", [-43.932, -15.261, 80.057]]}, {"titre": "Relief des pierres", "x": 851, "y": 451, "avant": ["Terrasse • dallage et marches", [-43.242, -14.483, 80.0]], "apres": ["V50 • 03 · Parvis devant les trois portes", [-43.36, -14.445, 79.918]]}]};
+const choix=get('choix');
+function marquer(key){
+ const liste=points[key]||[];
+ get('reperage').hidden=!liste.length;
+ choix.innerHTML='<option value="">Voir sans repère</option>'+liste.map((v,i)=>'<option value="'+i+'">'+v.titre+'</option>').join('');
+ choix.selectedIndex=0;
+ choix.onchange=()=>{
+   const p=liste[choix.selectedIndex-1];
+   get('donnees').hidden=get('cible').hidden=!p;
+   if(!p)return;
+   get('cible').style.left=(p.x+.5)/1200*100+'%';
+   get('cible').style.top=(p.y+.5)/720*100+'%';
+   for(const [id,nom,ligne] of [['pointA','V49',p.avant],['pointB','V50',p.apres]]){
+     const [ob,xyz]=ligne;
+     get(id).textContent=nom+'   /   '+(xyz?ob+'\n'+xyz.map((v,i)=>'XYZ'[i]+' '+v.toFixed(2).replace('.',',')).join('   ·   '):'Hors du volume contrôlé');
+   }
+ };
+ choix.onchange();
+}
+function show(key){
+ marquer(key);
+ const isMap=key==='Atlas';
+ buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.shot===key)));
+ get('options').hidden=!isMap;
+ get('options').parentNode.id=isMap?'atlas':'body';
+ get('description').textContent=description[key];
+ get('method').textContent=isMap?'Neuf projections orthographiques · image 398':'Cycles · cadrages sélectifs · image 398 · même lumière par paire';
+ const ref=isMap?'Atlas-'+orient.selectedIndex:key;
+ for(const [id,side,tag] of [['new','right','V50'],['old','left','V49']]){
+  const path='Images/'+tag+'-'+ref+'.jpg';
+  get(id).src=path;get(id).alt=tag+' · '+ref;get(side).href=path;
+ }
+ slider.oninput();
+}
+buttons.forEach(b=>b.onclick=()=>show(b.dataset.shot));
+orient.onchange=()=>show('Atlas');
+show('Parvis');
+</script>
+</html>

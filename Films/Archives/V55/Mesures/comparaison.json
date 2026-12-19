@@ -1,0 +1,254 @@
+{
+  "batiment": {
+    "Ensemble": {
+      "V54": {
+        "points": 729,
+        "mediane_m": 0.0621,
+        "p90_m": 0.1455,
+        "plus_50cm": 3
+      },
+      "V55": {
+        "points": 729,
+        "mediane_m": 0.0324,
+        "p90_m": 0.0867,
+        "plus_50cm": 0
+      }
+    },
+    "Petite travée": {
+      "V54": {
+        "points": 288,
+        "mediane_m": 0.0659,
+        "p90_m": 0.1049,
+        "plus_50cm": 0
+      },
+      "V55": {
+        "points": 288,
+        "mediane_m": 0.0382,
+        "p90_m": 0.087,
+        "plus_50cm": 0
+      }
+    },
+    "Lancettes": {
+      "V54": {
+        "points": 167,
+        "mediane_m": 0.0442,
+        "p90_m": 0.1281,
+        "plus_50cm": 1
+      },
+      "V55": {
+        "points": 167,
+        "mediane_m": 0.0258,
+        "p90_m": 0.0804,
+        "plus_50cm": 0
+      }
+    },
+    "Mur bas": {
+      "V54": {
+        "points": 100,
+        "mediane_m": 0.0927,
+        "p90_m": 0.2044,
+        "plus_50cm": 2
+      },
+      "V55": {
+        "points": 100,
+        "mediane_m": 0.0193,
+        "p90_m": 0.0519,
+        "plus_50cm": 0
+      }
+    },
+    "Grand renfort": {
+      "V54": {
+        "points": 16,
+        "mediane_m": 0.0295,
+        "p90_m": 0.0445,
+        "plus_50cm": 0
+      },
+      "V55": {
+        "points": 16,
+        "mediane_m": 0.0264,
+        "p90_m": 0.0857,
+        "plus_50cm": 0
+      }
+    },
+    "Petit massif": {
+      "V54": {
+        "points": 158,
+        "mediane_m": 0.053,
+        "p90_m": 0.1817,
+        "plus_50cm": 0
+      },
+      "V55": {
+        "points": 158,
+        "mediane_m": 0.0287,
+        "p90_m": 0.1126,
+        "plus_50cm": 0
+      }
+    }
+  },
+  "non_classes": {
+    "Ensemble": {
+      "V54": {
+        "points": 332,
+        "mediane_m": 0.0378,
+        "p90_m": 0.1336,
+        "plus_50cm": 11
+      },
+      "V55": {
+        "points": 332,
+        "mediane_m": 0.0166,
+        "p90_m": 0.1289,
+        "plus_50cm": 1
+      }
+    },
+    "Petite travée": {
+      "V54": {
+        "points": 5,
+        "mediane_m": 0.6847,
+        "p90_m": 0.9546,
+        "plus_50cm": 3
+      },
+      "V55": {
+        "points": 5,
+        "mediane_m": 0.1548,
+        "p90_m": 0.474,
+        "plus_50cm": 1
+      }
+    },
+    "Lancettes": {
+      "V54": {
+        "points": 8,
+        "mediane_m": 0.029,
+        "p90_m": 0.1697,
+        "plus_50cm": 0
+      },
+      "V55": {
+        "points": 8,
+        "mediane_m": 0.0535,
+        "p90_m": 0.204,
+        "plus_50cm": 0
+      }
+    },
+    "Mur bas": {
+      "V54": {
+        "points": 18,
+        "mediane_m": 0.2207,
+        "p90_m": 0.5656,
+        "plus_50cm": 4
+      },
+      "V55": {
+        "points": 18,
+        "mediane_m": 0.1558,
+        "p90_m": 0.3961,
+        "plus_50cm": 0
+      }
+    },
+    "Grand renfort": {
+      "V54": {
+        "points": 293,
+        "mediane_m": 0.0339,
+        "p90_m": 0.0838,
+        "plus_50cm": 4
+      },
+      "V55": {
+        "points": 293,
+        "mediane_m": 0.0147,
+        "p90_m": 0.06,
+        "plus_50cm": 0
+      }
+    },
+    "Petit massif": {
+      "V54": {
+        "points": 8,
+        "mediane_m": 0.18,
+        "p90_m": 0.199,
+        "plus_50cm": 0
+      },
+      "V55": {
+        "points": 8,
+        "mediane_m": 0.185,
+        "p90_m": 0.241,
+        "plus_50cm": 0
+      }
+    }
+  },
+  "sol": {
+    "V54": {
+      "points": 1377,
+      "mediane_m": 0.0691,
+      "p90_m": 0.5887,
+      "plus_50cm": 157
+    },
+    "V55": {
+      "points": 1377,
+      "mediane_m": 0.026,
+      "p90_m": 0.1071,
+      "plus_50cm": 0
+    }
+  },
+  "baies": {
+    "V54": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "V55": [
+      24,
+      48,
+      42,
+      48,
+      48,
+      48
+    ]
+  },
+  "bandes": {
+    "21": {
+      "V54": {
+        "points": 79,
+        "mediane_m": 0.0656,
+        "p90_m": 0.125,
+        "plus_50cm": 0
+      },
+      "V55": {
+        "points": 79,
+        "mediane_m": 0.0371,
+        "p90_m": 0.1096,
+        "plus_50cm": 0
+      }
+    },
+    "22": {
+      "V54": {
+        "points": 650,
+        "mediane_m": 0.0616,
+        "p90_m": 0.1477,
+        "plus_50cm": 3
+      },
+      "V55": {
+        "points": 650,
+        "mediane_m": 0.0312,
+        "p90_m": 0.0849,
+        "plus_50cm": 0
+      }
+    }
+  },
+  "seuils": {
+    "V54": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "V55": [
+      24,
+      48,
+      42,
+      48,
+      48,
+      48
+    ]
+  }
+}
