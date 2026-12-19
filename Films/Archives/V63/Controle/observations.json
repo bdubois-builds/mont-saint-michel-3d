@@ -1,0 +1,170 @@
+{
+ "observations": [
+  {
+   "id": "P001",
+   "t": 11.8,
+   "titre": "Sous la porte",
+   "texte": "Les pavés restent lisibles de part et d’autre du passage couvert. À gauche, examiner le pied du mur, où la teinte froide se prolonge sur le sol.",
+   "photo": "F01"
+  },
+  {
+   "id": "P002",
+   "t": 5.0,
+   "titre": "Passage devant la façade rouge",
+   "texte": "La variation de luminosité la plus marquée de la promenade accompagne le passage du colombage devant l’objectif. Les montants se décalent sur les images successives."
+  },
+  {
+   "id": "P002",
+   "t": 53.266666666666666,
+   "titre": "Le rythme des devantures",
+   "texte": "Les pavés rejoignent les seuils sous les vitrines. Le bois et le verre retrouvent leurs reflets dans le tirage. La bande de passage reste dégagée.",
+   "photo": "F02"
+  },
+  {
+   "id": "P005",
+   "t": 1.6,
+   "titre": "Retour de la coursive",
+   "texte": "L’extrémité du garde-corps passe près de la caméra en bord de champ. Le centre reste sur la volée."
+  },
+  {
+   "id": "P006",
+   "t": 13.4,
+   "titre": "Grève et dallage",
+   "texte": "La bande grise et les pavés finissent en dents de scie sous le sable. Vérifier la limite réelle de l’estran, puis retailler la rive et le terrain ensemble.",
+   "photo": "F13"
+  },
+  {
+   "id": "P009",
+   "t": 26.2,
+   "titre": "Contournement de la tour",
+   "texte": "La paroi occupe le bord droit pendant la courbe. La voie réapparaît progressivement à gauche. Contrôler le dégagement en cas de caméra plus large."
+  },
+  {
+   "id": "P011",
+   "t": 16.2,
+   "titre": "Sortie de l’escalier de la Liberté",
+   "texte": "Le débouché se lit entre la maison et le garde-corps. Vérifier le changement d’appareil au pied de la plinthe, à droite des grandes dalles.",
+   "photo": "F03"
+  },
+  {
+   "id": "P013",
+   "t": 81.66666666666667,
+   "titre": "Le nez des marches",
+   "texte": "Les couronnements suivent la volée. Les joints verticaux restent très alignés au centre des marches. Varier leur position et contrôler l’usure des arêtes.",
+   "photo": "F04"
+  },
+  {
+   "id": "P014",
+   "t": 57.93,
+   "titre": "Passage entre deux retours",
+   "texte": "À la tour Gabriel, les deux maçonneries se rapprochent fortement. Le jour entre les retours reste visible. Mesurer la largeur libre avant de simuler le passage de deux personnes."
+  },
+  {
+   "id": "P014",
+   "t": 90.13,
+   "titre": "L’abri de l’escalier",
+   "texte": "Un montant sombre et la pierre encadrent un bref aperçu de la baie. Vérifier ce passage si la prise de vue comporte un déport latéral."
+  },
+  {
+   "id": "P017",
+   "t": 74.33333333333333,
+   "titre": "Contre-jour sur la ronde",
+   "texte": "Le retour du parapet est lisible à la courbe. La baie est très claire dans ce contre-jour. Régler l’exposition sur le ciel et le premier plan avant un tournage.",
+   "photo": "F05"
+  },
+  {
+   "id": "P020",
+   "t": 34.86666666666667,
+   "titre": "Dans l’ombre des branches",
+   "texte": "Le passage reste libre entre les murets. Le feuillage très sombre occupe le haut à droite. Vérifier sa découpe à contre-jour et la lumière au pied du mur.",
+   "photo": "F06"
+  },
+  {
+   "id": "P022",
+   "t": 5.2,
+   "titre": "Allée du jardin bas",
+   "texte": "La limite entre le chemin et le terrain forme un ruban très régulier sous les arbres. Contrôler le débouché au droit du muret transversal."
+  },
+  {
+   "id": "P023",
+   "t": 5.8,
+   "titre": "Bordure du pré",
+   "texte": "La lisière entre le gazon et le chemin dessine des facettes. Adoucir son tracé et varier la transition entre terre, herbe et sable. Reprendre aussi les joints filants du parement.",
+   "photo": "F07"
+  },
+  {
+   "id": "P025",
+   "t": 75.86666666666666,
+   "titre": "Le passage au cimetière",
+   "texte": "Les deux files de tombes encadrent l’allée. Les murs, le clocher et la grille donnent des repères d’échelle. Les ombres courtes marquent les pieds des stèles.",
+   "photo": "F08"
+  },
+  {
+   "id": "P027",
+   "t": 5.2,
+   "titre": "Talus dans les ardoises",
+   "texte": "À droite de l’escalier, une bande de roche et d’herbe surgit au milieu des ardoises. Trois visées placent le terrain devant les ardoises de la maison 062. Revoir leur découpe.",
+   "photo": "F14"
+  },
+  {
+   "id": "P032",
+   "t": 3.8666666666666667,
+   "titre": "Les plantations du cimetière",
+   "texte": "Les fleurs longent le pied du mur. Les touffes se répètent à intervalles réguliers. Varier les hauteurs, les essences et les zones de terre nue.",
+   "photo": "F09"
+  },
+  {
+   "id": "P034",
+   "t": 17.6,
+   "titre": "Au droit de la descente d’eau",
+   "texte": "La caméra longe le glacis de l’église. La descente passe au bord de l’image et les baies basses restent visibles. Vérifier le débord avec une vue latérale."
+  },
+  {
+   "id": "P035",
+   "t": 2.533333333333333,
+   "titre": "Découpe du palier",
+   "texte": "Plusieurs lignes de joints se croisent en biais sur le palier. Un creux reste visible près de la séparation centrale. Revoir le calepinage et les abouts des couvertines.",
+   "photo": "F15"
+  },
+  {
+   "id": "P038",
+   "t": 85.26666666666667,
+   "titre": "Grande Rue en montée",
+   "texte": "Le contre-jour révèle les joints. Sur la gauche, le relief des gros blocs reste très homogène. Comparer avec les photos de rue avant de varier l’appareil.",
+   "photo": "F10"
+  },
+  {
+   "id": "P039",
+   "t": 6.0,
+   "titre": "L’angle du Pèlerin",
+   "texte": "Le sol remonte entre le mur courbe et les devantures. Les reflets dans la vitrine et l’éclairage intérieur se lisent sur le tirage Cycles.",
+   "photo": "F11"
+  },
+  {
+   "id": "P041",
+   "t": 9.27,
+   "titre": "Au-dessus de la venelle",
+   "texte": "Les auges et les corbeaux en saillie bordent le passage. Examiner leur assise au-dessus du parement avant un plan très rapproché."
+  },
+  {
+   "id": "P042",
+   "t": 9.066666666666666,
+   "titre": "Le lierre du passage",
+   "texte": "Les feuilles de gauche restent triangulaires jusque dans le tirage Cycles. Revoir leurs contours et leur attache au mur. La caméra passe à présent à côté de la branche.",
+   "photo": "F16"
+  },
+  {
+   "id": "P045",
+   "t": 60.4,
+   "titre": "Le coude du jardin ouest",
+   "texte": "La couvertine se poursuit dans le virage. Les joints horizontaux marquent bien le niveau de la terrasse. Examiner le bord anguleux des frondaisons à droite.",
+   "photo": "F12"
+  },
+  {
+   "id": "P050",
+   "t": 2.95,
+   "titre": "Le portail ouest",
+   "texte": "L’angle du portail est tout proche à droite. Le regard a été tourné vers le parapet pour garder la sortie en vue. La trajectoire s’arrête en retrait du portail."
+  }
+ ]
+}

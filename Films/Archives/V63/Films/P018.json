@@ -1,0 +1,15 @@
+{
+ "id": "P018",
+ "images": 290,
+ "fps": 15,
+ "duree_s": 19.333333333333332,
+ "octets": 3543156,
+ "sha256": "407a65268c12970280b40e7c90b94b7d9572fd12775789a00d2fcb9f763fad03",
+ "format": "H.264, 1024 × 576, BT.709",
+ "rendu": [
+  1280,
+  720
+ ],
+ "cameras": "052178f9433ccade10efb81f1892aad884c3ff801057073b5eb5eee28a40ac1c",
+ "moteur": "2d61a76c8d9d59ee4c89dc594acff07108aa0bd99724b4e9953755dc070dac5c"
+}

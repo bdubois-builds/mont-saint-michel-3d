@@ -1,0 +1,15 @@
+{
+ "id": "P019",
+ "images": 736,
+ "fps": 15,
+ "duree_s": 49.06666666666667,
+ "octets": 8864279,
+ "sha256": "8e6d1e7ac1c49b7d0f9e955813c7e32cb0a3d42c4348754449e16f6c5715bc7b",
+ "format": "H.264, 1024 × 576, BT.709",
+ "rendu": [
+  1280,
+  720
+ ],
+ "cameras": "052178f9433ccade10efb81f1892aad884c3ff801057073b5eb5eee28a40ac1c",
+ "moteur": "2d61a76c8d9d59ee4c89dc594acff07108aa0bd99724b4e9953755dc070dac5c"
+}

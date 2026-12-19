@@ -1,0 +1,658 @@
+{
+ "images": 30436,
+ "octets": 367754834,
+ "repetitions": 0,
+ "methode": "Chaque film est décodé. Ses dates de présentation sont comparées au pas de 1/15 s. Variation mesurée en niveaux de gris sur 255, entre images successives réduites à 96 × 54, hors coupes. Le fichier de poses est vérifié pour chaque film, y compris les plans repris à l’identique du premier montage.",
+ "plans": [
+  {
+   "id": "P001",
+   "source": "cameras-premier-montage.json",
+   "images": 425,
+   "image_variation_max": 370,
+   "variation_max": 9.58,
+   "variation_mediane": 6.4,
+   "luminance": [
+    120.61,
+    171.28
+   ],
+   "repetitions_exactes": 0
+  },
+  {
+   "id": "P002",
+   "source": "cameras-premier-montage.json",
+   "images": 1370,
+   "image_variation_max": 76,
+   "variation_max": 33.57,
+   "variation_mediane": 7.63,
+   "luminance": [
+    84.16,
+    140.08
+   ],
+   "repetitions_exactes": 0
+  },
+  {
+   "id": "P003",
+   "source": "cameras-premier-montage.json",
+   "images": 131,
+   "image_variation_max": 36,
+   "variation_max": 12.92,
+   "variation_mediane": 5.41,
+   "luminance": [
+    118.73,
+    173.09
+   ],
+   "repetitions_exactes": 0
+  },
+  {
+   "id": "P004",
+   "source": "cameras.json",
+   "images": 79,
+   "image_variation_max": 35,
+   "variation_max": 11.99,
+   "variation_mediane": 4.84,
+   "luminance": [
+    142.64,
+    155.28
+   ],
+   "repetitions_exactes": 0
+  },
+  {
+   "id": "P005",
+   "source": "cameras-premier-montage.json",
+   "images": 98,
+   "image_variation_max": 28,
+   "variation_max": 19.53,
+   "variation_mediane": 8.71,
+   "luminance": [
+    140.83,
+    168.36
+   ],
+   "repetitions_exactes": 0
+  },
+  {
+   "id": "P006",
+   "source": "cameras-premier-montage.json",
+   "images": 355,
+   "image_variation_max": 232,
+   "variation_max": 3.42,
+   "variation_mediane": 1.11,
+   "luminance": [
+    185.62,
+    191.15
+   ],
+   "repetitions_exactes": 0
+  },
+  {
+   "id": "P007",
+   "source": "cameras-premier-montage.json",
+   "images": 595,
+   "image_variation_max": 498,
+   "variation_max": 13.72,
+   "variation_mediane": 2.76,
+   "luminance": [
+    113.6,
+    180.29
+   ],
+   "repetitions_exactes": 0
+  },
+  {
+   "id": "P008",
+   "source": "cameras-premier-montage.json",
+   "images": 193,
+   "image_variation_max": 161,
+   "variation_max": 24.39,
+   "variation_mediane": 5.66,
+   "luminance": [
+    130.73,
+    184.03
+   ],
+   "repetitions_exactes": 0
+  },
+  {
+   "id": "P009",
+   "source": "cameras-premier-montage.json",
+   "images": 1276,
+   "image_variation_max": 994,
+   "variation_max": 23.09,
+   "variation_mediane": 4.49,
+   "luminance": [
+    95.98,
+    187.43
+   ],
+   "repetitions_exactes": 0
+  },
+  {
+   "id": "P010",
+   "source": "cameras-premier-montage.json",
+   "images": 214,
+   "image_variation_max": 194,
+   "variation_max": 17.15,
+   "variation_mediane": 4.27,
+   "luminance": [
+    171.2,
+    200.05
+   ],
+   "repetitions_exactes": 0
+  },
+  {
+   "id": "P011",
+   "source": "cameras-premier-montage.json",
+   "images": 324,
+   "image_variation_max": 52,
+   "variation_max": 32.26,
+   "variation_mediane": 9.08,
+   "luminance": [
+    91.99,
+    185.63
+   ],
+   "repetitions_exactes": 0
+  },
+  {
+   "id": "P012",
+   "source": "cameras-premier-montage.json",
+   "images": 802,
+   "image_variation_max": 163,
+   "variation_max": 16.15,
+   "variation_mediane": 6.22,
+   "luminance": [
+    133.32,
+    199.82
+   ],
+   "repetitions_exactes": 0
+  },
+  {
+   "id": "P013",
+   "source": "cameras-premier-montage.json",
+   "images": 2101,
+   "image_variation_max": 1030,
+   "variation_max": 24.9,
+   "variation_mediane": 6.01,
+   "luminance": [
+    119.58,
+    191.48
+   ],
+   "repetitions_exactes": 0
+  },
+  {
+   "id": "P014",
+   "source": "cameras-premier-montage.json",
+   "images": 1453,
+   "image_variation_max": 1352,
+   "variation_max": 26.48,
+   "variation_mediane": 3.89,
+   "luminance": [
+    86.53,
+    188.06
+   ],
+   "repetitions_exactes": 0
+  },
+  {
+   "id": "P015",
+   "source": "cameras-premier-montage.json",
+   "images": 1414,
+   "image_variation_max": 1247,
+   "variation_max": 9.89,
+   "variation_mediane": 3.2,
+   "luminance": [
+    115.24,
+    190.31
+   ],
+   "repetitions_exactes": 0
+  },
+  {
+   "id": "P016",
+   "source": "cameras-premier-montage.json",
+   "images": 81,
+   "image_variation_max": 33,
+   "variation_max": 14.01,
+   "variation_mediane": 8.24,
+   "luminance": [
+    159.0,
+    183.83
+   ],
+   "repetitions_exactes": 0
+  },
+  {
+   "id": "P017",
+   "source": "cameras-premier-montage.json",
+   "images": 1913,
+   "image_variation_max": 1490,
+   "variation_max": 12.31,
+   "variation_mediane": 3.05,
+   "luminance": [
+    126.41,
+    187.46
+   ],
+   "repetitions_exactes": 0
+  },
+  {
+   "id": "P018",
+   "source": "cameras-premier-montage.json",
+   "images": 290,
+   "image_variation_max": 81,
+   "variation_max": 5.8,
+   "variation_mediane": 4.68,
+   "luminance": [
+    102.61,
+    142.53
+   ],
+   "repetitions_exactes": 0
+  },
+  {
+   "id": "P019",
+   "source": "cameras-premier-montage.json",
+   "images": 736,
+   "image_variation_max": 282,
+   "variation_max": 21.12,
+   "variation_mediane": 5.18,
+   "luminance": [
+    131.98,
+    170.87
+   ],
+   "repetitions_exactes": 0
+  },
+  {
+   "id": "P020",
+   "source": "cameras-premier-montage.json",
+   "images": 1257,
+   "image_variation_max": 1243,
+   "variation_max": 26.52,
+   "variation_mediane": 4.43,
+   "luminance": [
+    98.09,
+    180.8
+   ],
+   "repetitions_exactes": 0
+  },
+  {
+   "id": "P021",
+   "source": "cameras-premier-montage.json",
+   "images": 389,
+   "image_variation_max": 210,
+   "variation_max": 14.96,
+   "variation_mediane": 5.09,
+   "luminance": [
+    138.96,
+    171.44
+   ],
+   "repetitions_exactes": 0
+  },
+  {
+   "id": "P022",
+   "source": "cameras.json",
+   "images": 147,
+   "image_variation_max": 147,
+   "variation_max": 6.61,
+   "variation_mediane": 3.44,
+   "luminance": [
+    131.34,
+    147.28
+   ],
+   "repetitions_exactes": 0
+  },
+  {
+   "id": "P023",
+   "source": "cameras-premier-montage.json",
+   "images": 350,
+   "image_variation_max": 272,
+   "variation_max": 5.05,
+   "variation_mediane": 2.98,
+   "luminance": [
+    132.21,
+    175.29
+   ],
+   "repetitions_exactes": 0
+  },
+  {
+   "id": "P024",
+   "source": "cameras-premier-montage.json",
+   "images": 329,
+   "image_variation_max": 281,
+   "variation_max": 17.01,
+   "variation_mediane": 3.54,
+   "luminance": [
+    136.36,
+    186.75
+   ],
+   "repetitions_exactes": 0
+  },
+  {
+   "id": "P025",
+   "source": "cameras-premier-montage.json",
+   "images": 1242,
+   "image_variation_max": 14,
+   "variation_max": 25.04,
+   "variation_mediane": 7.29,
+   "luminance": [
+    118.08,
+    185.21
+   ],
+   "repetitions_exactes": 0
+  },
+  {
+   "id": "P026",
+   "source": "cameras-premier-montage.json",
+   "images": 386,
+   "image_variation_max": 85,
+   "variation_max": 32.39,
+   "variation_mediane": 9.61,
+   "luminance": [
+    82.97,
+    154.3
+   ],
+   "repetitions_exactes": 0
+  },
+  {
+   "id": "P027",
+   "source": "cameras-premier-montage.json",
+   "images": 843,
+   "image_variation_max": 79,
+   "variation_max": 30.34,
+   "variation_mediane": 8.01,
+   "luminance": [
+    93.23,
+    177.31
+   ],
+   "repetitions_exactes": 0
+  },
+  {
+   "id": "P028",
+   "source": "cameras-premier-montage.json",
+   "images": 548,
+   "image_variation_max": 528,
+   "variation_max": 13.34,
+   "variation_mediane": 4.4,
+   "luminance": [
+    130.73,
+    185.22
+   ],
+   "repetitions_exactes": 0
+  },
+  {
+   "id": "P029",
+   "source": "cameras-premier-montage.json",
+   "images": 839,
+   "image_variation_max": 52,
+   "variation_max": 29.04,
+   "variation_mediane": 8.56,
+   "luminance": [
+    101.59,
+    184.88
+   ],
+   "repetitions_exactes": 0
+  },
+  {
+   "id": "P030",
+   "source": "cameras-premier-montage.json",
+   "images": 199,
+   "image_variation_max": 130,
+   "variation_max": 23.47,
+   "variation_mediane": 8.15,
+   "luminance": [
+    90.94,
+    161.26
+   ],
+   "repetitions_exactes": 0
+  },
+  {
+   "id": "P031",
+   "source": "cameras.json",
+   "images": 191,
+   "image_variation_max": 114,
+   "variation_max": 12.31,
+   "variation_mediane": 5.65,
+   "luminance": [
+    123.82,
+    154.97
+   ],
+   "repetitions_exactes": 0
+  },
+  {
+   "id": "P032",
+   "source": "cameras-premier-montage.json",
+   "images": 696,
+   "image_variation_max": 288,
+   "variation_max": 25.84,
+   "variation_mediane": 7.96,
+   "luminance": [
+    126.06,
+    189.49
+   ],
+   "repetitions_exactes": 0
+  },
+  {
+   "id": "P033",
+   "source": "cameras-premier-montage.json",
+   "images": 214,
+   "image_variation_max": 214,
+   "variation_max": 9.36,
+   "variation_mediane": 6.49,
+   "luminance": [
+    153.09,
+    174.07
+   ],
+   "repetitions_exactes": 0
+  },
+  {
+   "id": "P034",
+   "source": "cameras-premier-montage.json",
+   "images": 307,
+   "image_variation_max": 14,
+   "variation_max": 23.02,
+   "variation_mediane": 8.49,
+   "luminance": [
+    104.92,
+    158.68
+   ],
+   "repetitions_exactes": 0
+  },
+  {
+   "id": "P035",
+   "source": "cameras.json",
+   "images": 68,
+   "image_variation_max": 45,
+   "variation_max": 8.9,
+   "variation_mediane": 4.35,
+   "luminance": [
+    147.25,
+    162.49
+   ],
+   "repetitions_exactes": 0
+  },
+  {
+   "id": "P036",
+   "source": "cameras.json",
+   "images": 162,
+   "image_variation_max": 38,
+   "variation_max": 18.88,
+   "variation_mediane": 5.54,
+   "luminance": [
+    143.44,
+    174.02
+   ],
+   "repetitions_exactes": 0
+  },
+  {
+   "id": "P037",
+   "source": "cameras.json",
+   "images": 44,
+   "image_variation_max": 35,
+   "variation_max": 12.05,
+   "variation_mediane": 9.74,
+   "luminance": [
+    147.21,
+    166.29
+   ],
+   "repetitions_exactes": 0
+  },
+  {
+   "id": "P038",
+   "source": "cameras-premier-montage.json",
+   "images": 1706,
+   "image_variation_max": 209,
+   "variation_max": 22.1,
+   "variation_mediane": 7.81,
+   "luminance": [
+    78.2,
+    174.14
+   ],
+   "repetitions_exactes": 0
+  },
+  {
+   "id": "P039",
+   "source": "cameras-premier-montage.json",
+   "images": 121,
+   "image_variation_max": 51,
+   "variation_max": 22.07,
+   "variation_mediane": 9.05,
+   "luminance": [
+    99.21,
+    148.67
+   ],
+   "repetitions_exactes": 0
+  },
+  {
+   "id": "P040",
+   "source": "cameras-premier-montage.json",
+   "images": 543,
+   "image_variation_max": 121,
+   "variation_max": 29.9,
+   "variation_mediane": 4.66,
+   "luminance": [
+    82.33,
+    180.76
+   ],
+   "repetitions_exactes": 0
+  },
+  {
+   "id": "P041",
+   "source": "cameras-premier-montage.json",
+   "images": 220,
+   "image_variation_max": 136,
+   "variation_max": 24.84,
+   "variation_mediane": 8.03,
+   "luminance": [
+    108.37,
+    151.7
+   ],
+   "repetitions_exactes": 0
+  },
+  {
+   "id": "P042",
+   "source": "cameras-premier-montage.json",
+   "images": 768,
+   "image_variation_max": 136,
+   "variation_max": 28.13,
+   "variation_mediane": 5.88,
+   "luminance": [
+    117.3,
+    182.95
+   ],
+   "repetitions_exactes": 0
+  },
+  {
+   "id": "P043",
+   "source": "cameras.json",
+   "images": 95,
+   "image_variation_max": 33,
+   "variation_max": 11.9,
+   "variation_mediane": 4.75,
+   "luminance": [
+    130.07,
+    150.17
+   ],
+   "repetitions_exactes": 0
+  },
+  {
+   "id": "P044",
+   "source": "cameras-premier-montage.json",
+   "images": 1335,
+   "image_variation_max": 773,
+   "variation_max": 16.11,
+   "variation_mediane": 5.04,
+   "luminance": [
+    96.73,
+    181.8
+   ],
+   "repetitions_exactes": 0
+  },
+  {
+   "id": "P045",
+   "source": "cameras-premier-montage.json",
+   "images": 989,
+   "image_variation_max": 341,
+   "variation_max": 12.93,
+   "variation_mediane": 4.16,
+   "luminance": [
+    113.77,
+    186.09
+   ],
+   "repetitions_exactes": 0
+  },
+  {
+   "id": "P046",
+   "source": "cameras-premier-montage.json",
+   "images": 1417,
+   "image_variation_max": 1205,
+   "variation_max": 15.32,
+   "variation_mediane": 2.82,
+   "luminance": [
+    114.73,
+    165.88
+   ],
+   "repetitions_exactes": 0
+  },
+  {
+   "id": "P047",
+   "source": "cameras.json",
+   "images": 158,
+   "image_variation_max": 45,
+   "variation_max": 8.48,
+   "variation_mediane": 5.02,
+   "luminance": [
+    115.79,
+    164.62
+   ],
+   "repetitions_exactes": 0
+  },
+  {
+   "id": "P048",
+   "source": "cameras-premier-montage.json",
+   "images": 376,
+   "image_variation_max": 374,
+   "variation_max": 31.08,
+   "variation_mediane": 3.27,
+   "luminance": [
+    140.9,
+    190.33
+   ],
+   "repetitions_exactes": 0
+  },
+  {
+   "id": "P049",
+   "source": "cameras-premier-montage.json",
+   "images": 593,
+   "image_variation_max": 155,
+   "variation_max": 13.61,
+   "variation_mediane": 2.12,
+   "luminance": [
+    106.18,
+    201.74
+   ],
+   "repetitions_exactes": 0
+  },
+  {
+   "id": "P050",
+   "source": "cameras.json",
+   "images": 54,
+   "image_variation_max": 18,
+   "variation_max": 4.92,
+   "variation_mediane": 3.45,
+   "luminance": [
+    128.4,
+    149.54
+   ],
+   "repetitions_exactes": 0
+  }
+ ]
+}

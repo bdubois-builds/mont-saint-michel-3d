@@ -1,0 +1,36 @@
+{
+ "id": "F07",
+ "lieu": "Marche",
+ "titre": "La terrasse sous la ronde",
+ "eye": [
+  -13.8653,
+  -64.16072,
+  37.47673
+ ],
+ "look": [
+  -10.043228626886183,
+  -63.073634356652065,
+  37.01845582131362
+ ],
+ "mm": 19.302636780444285,
+ "light": "ouest",
+ "ev": 0.42,
+ "plan": "P023",
+ "image": 88,
+ "t": 5.8,
+ "secondes": 47.95,
+ "blender": "4.5.17 LTS",
+ "spp": 40,
+ "taille": [
+  1920,
+  1080
+ ],
+ "octets": 1203004,
+ "soleil": [
+  -126.0,
+  47.856
+ ],
+ "ciel": "kloofendal_48d_partly_cloudy",
+ "exposition": 0.5899999737739563,
+ "sha256": "8fc6afe5fe73782f4269cebb22e79643c34b1198a8aa08ab5e87865b8cb0e4fc"
+}

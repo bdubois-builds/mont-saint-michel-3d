@@ -1,0 +1,36 @@
+{
+ "id": "F05",
+ "lieu": "Marche",
+ "titre": "Le chemin de ronde abbatial",
+ "eye": [
+  40.27522,
+  -33.98342,
+  48.03562
+ ],
+ "look": [
+  43.95120207586221,
+  -32.44622240941804,
+  47.683229101353696
+ ],
+ "mm": 19.302636780444285,
+ "light": "levant",
+ "ev": 0.42,
+ "plan": "P017",
+ "image": 1116,
+ "t": 74.33333333333333,
+ "secondes": 36.85,
+ "blender": "4.5.17 LTS",
+ "spp": 40,
+ "taille": [
+  1920,
+  1080
+ ],
+ "octets": 840064,
+ "soleil": [
+  -23.0,
+  20.171
+ ],
+ "ciel": "qwantani_morning",
+ "exposition": 0.7200000286102295,
+ "sha256": "85af9266cb66ab4a4cb42d1b68ee4f2a30f05354ec83b7e05d337b8a7054edaa"
+}

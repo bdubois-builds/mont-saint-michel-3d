@@ -1,0 +1,36 @@
+{
+ "id": "F02",
+ "lieu": "Marche",
+ "titre": "Les premiers pavés de la Grande Rue",
+ "eye": [
+  92.08811,
+  -89.46498,
+  9.30439
+ ],
+ "look": [
+  94.32592268298801,
+  -86.17809853179901,
+  8.870103677564005
+ ],
+ "mm": 19.302636780444285,
+ "light": "matin",
+ "ev": 0.42,
+ "plan": "P002",
+ "image": 800,
+ "t": 53.266666666666666,
+ "secondes": 39.97,
+ "blender": "4.5.17 LTS",
+ "spp": 40,
+ "taille": [
+  1920,
+  1080
+ ],
+ "octets": 965235,
+ "soleil": [
+  -56.0,
+  47.856
+ ],
+ "ciel": "kloofendal_48d_partly_cloudy",
+ "exposition": 0.5299999713897705,
+ "sha256": "5b2f35940ea854b9145f351acccc06c523c936d5f5dc3b9d30fb9f7b29aed117"
+}

@@ -1,0 +1,36 @@
+{
+ "id": "F03",
+ "lieu": "Marche",
+ "titre": "L’escalier de la Liberté",
+ "eye": [
+  103.36957,
+  -96.21149,
+  16.64883
+ ],
+ "look": [
+  105.794852203417,
+  -93.06500036624986,
+  16.182343967527675
+ ],
+ "mm": 19.302636780444285,
+ "light": "ouest",
+ "ev": 0.42,
+ "plan": "P011",
+ "image": 244,
+ "t": 16.2,
+ "secondes": 37.09,
+ "blender": "4.5.17 LTS",
+ "spp": 40,
+ "taille": [
+  1920,
+  1080
+ ],
+ "octets": 1013966,
+ "soleil": [
+  -126.0,
+  47.856
+ ],
+ "ciel": "kloofendal_48d_partly_cloudy",
+ "exposition": 0.5899999737739563,
+ "sha256": "8e46ba5983953428f28b3fbdbdfaccc9aeb754f7e303a4bc8316a6f62a243602"
+}
