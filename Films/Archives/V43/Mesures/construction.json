@@ -1,0 +1,62 @@
+{
+  "camera": "V27 • Du jardin au parvis",
+  "frame": 1,
+  "anciens": 6660,
+  "source": "70c9e2848a7813e4e2cffbb475010eb426e43e00851db0807c1d5ded66b84ce4",
+  "objets_ajoutes": [
+    {
+      "nom": "V43 • 01 · Épaulement ouest",
+      "sommets": 240,
+      "faces": 60
+    },
+    {
+      "nom": "V43 • 02 · Degré en biais",
+      "sommets": 480,
+      "faces": 120
+    },
+    {
+      "nom": "V43 • 03 · Palier et giron supérieur",
+      "sommets": 120,
+      "faces": 30
+    },
+    {
+      "nom": "V43 • 04 · Dalles et nez de marche",
+      "sommets": 2136,
+      "faces": 534
+    },
+    {
+      "nom": "V43 • 05 · Courtine orientale",
+      "sommets": 216,
+      "faces": 54
+    },
+    {
+      "nom": "V43 • 06 · Parapets et merlons",
+      "sommets": 456,
+      "faces": 114
+    },
+    {
+      "nom": "V43 • 07 · Couvertines et chaînages",
+      "sommets": 768,
+      "faces": 192
+    },
+    {
+      "nom": "V43 • 08 · Assises des parements",
+      "sommets": 43536,
+      "faces": 10884
+    },
+    {
+      "nom": "V43 • 09 · Appuis du mur est",
+      "sommets": 144,
+      "faces": 36
+    },
+    {
+      "nom": "V43 • 10 · Bornes de la corde du parvis",
+      "sommets": 768,
+      "faces": 144
+    }
+  ],
+  "sommets_masques": {
+    "Murets, terrasses et garde-corps": 352
+  },
+  "objets": 6670
+}
