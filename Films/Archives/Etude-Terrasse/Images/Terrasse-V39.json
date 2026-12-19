@@ -1,0 +1,32 @@
+{
+  "master": "8790991f39f391c8f132d29b0c880e7d8e1a3e20fc8444438c8b7f90b2507144",
+  "blender": "4.5.17 LTS",
+  "extrait": 107,
+  "vue": "Terrasse",
+  "soleils": {
+    "Soleil • sud-est de la terrasse": 3.35,
+    "Réverbération • nord": 0.46
+  },
+  "monde": "Éclaircie • 48° || ciel Poly Haven",
+  "profil": "AgX - Medium High Contrast",
+  "exposition": 0.2,
+  "position": [
+    33.130001068115234,
+    -22.260000228881836,
+    105.55000305175781
+  ],
+  "rotation": [
+    0.8442627787590027,
+    0.48183897137641907,
+    0.11630085110664368,
+    0.20377855002880096
+  ],
+  "angle": 21.40000036783628,
+  "echantillons": 12,
+  "taille": [
+    1600,
+    900
+  ],
+  "variante": null,
+  "photo": "347a19ed612412ae709a838ef28b1f445efea4c504e85fd63b14d3044b3708be"
+}

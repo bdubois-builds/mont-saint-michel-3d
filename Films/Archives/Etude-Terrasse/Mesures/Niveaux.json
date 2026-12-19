@@ -1,0 +1,50 @@
+{
+  "credit": "© IGN, LiDAR HD 25LHDEE, 4 mars 2026, édition du 20 novembre 2026. Licence Ouverte 2.0.",
+  "dalle": "LHD_FXX_0367_6847_PTS_LAMB93_IGN69.copc.laz",
+  "sha256": "c5b7a1dc1a8397403d415f4518fcac00af122e8348e6f19ff248a7f48622242b",
+  "origine_L93": [
+    367760,
+    6846810
+  ],
+  "selection_ngf": [
+    88,
+    98
+  ],
+  "couverture": {
+    "retrait_m": 0.4,
+    "n": 2292,
+    "mediane": 90.59,
+    "plage_90": [
+      90.54,
+      90.64
+    ],
+    "n_90": 1348,
+    "plage_96": [
+      96.04,
+      96.14
+    ],
+    "n_96": 10,
+    "n_90_91": 1839,
+    "n_96_97": 88
+  },
+  "est": {
+    "limites_xy": [
+      22,
+      36,
+      -10,
+      18
+    ],
+    "plage_96": [
+      96.04,
+      96.14
+    ],
+    "n": 29,
+    "proximite": {
+      "autre": 2,
+      "arc": 9,
+      "pinacle": 18
+    },
+    "mediane_3d_m": 0.083,
+    "distance_max_pinacle": 0.167
+  }
+}

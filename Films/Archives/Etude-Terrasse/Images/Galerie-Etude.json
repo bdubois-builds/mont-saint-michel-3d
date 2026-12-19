@@ -1,0 +1,54 @@
+{
+  "master": "8790991f39f391c8f132d29b0c880e7d8e1a3e20fc8444438c8b7f90b2507144",
+  "blender": "4.5.17 LTS",
+  "extrait": 107,
+  "vue": "Galerie",
+  "soleils": {
+    "Soleil • sud-est de la terrasse": 3.35,
+    "Réverbération • nord": 0.46
+  },
+  "monde": "Éclaircie • 48° || ciel Poly Haven",
+  "profil": "AgX - Medium High Contrast",
+  "exposition": 0.2,
+  "position": [
+    22.997941970825195,
+    7.065866947174072,
+    92.05000305175781
+  ],
+  "rotation": [
+    0.5377265214920044,
+    0.590055525302887,
+    -0.4451232850551605,
+    -0.4056476056575775
+  ],
+  "angle": 58.59999047471792,
+  "echantillons": 12,
+  "taille": [
+    1600,
+    1280
+  ],
+  "variante": {
+    "aire_projetee_m2": 342.09692,
+    "triangles": 1393,
+    "appuis": 10,
+    "pente": 0.0036,
+    "segments_de_rive": 220,
+    "ajours": {
+      "motifs_repris": 6,
+      "motifs_total": 69,
+      "pans_repris": 3,
+      "garde_corps": 91.82,
+      "controle": {
+        "aretes_invalides": 0,
+        "aire_min_m2": 0.00042098507401533425,
+        "volume_brut_m3": 20.322845137939925,
+        "rayons_libres": 150,
+        "contacts_directs": 94,
+        "pieces_non_raccordees": 0,
+        "volume_min_m3": 0.0010420514239647776,
+        "triangle_uv_min": 3.359081892995164e-05
+      }
+    }
+  },
+  "photo": "af80bf6f6c520f568a5fd4e274ddc3ea0750dacd071b419c98699d579fb84bc9"
+}
