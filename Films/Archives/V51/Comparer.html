@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="fr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Le versant sud · Mont-Saint-Michel</title>
+<style>
+:root{--pine:#133d36;--line:#c2c9ba;--ink:#273b36;--clay:#924321;--ivory:#f8f6ef;--p:50%;color:var(--ink);background:var(--ivory);font:16px system-ui,sans-serif}
+*{box-sizing:border-box}body{margin:0 auto;max-width:1600px;padding:0 3vw 28px}
+header,footer,.bar,.actions,.tools{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header,footer{padding:17px 0;border-bottom:1px solid var(--line)}
+header span,small,.index,.number,.mark{font:bold .71rem system-ui,sans-serif;letter-spacing:.13em;text-transform:uppercase}
+header a,footer a,.tools a{color:var(--pine);text-underline-offset:4px;font-size:.85rem}
+h1,h2{font:normal clamp(1.9rem,4vw,3.65rem)/1.04 Georgia,serif;letter-spacing:-.034em;color:var(--pine);margin:0}
+h2{font-size:clamp(1.7rem,2vw,2.4rem);margin:.7rem 0 .9rem}
+button,select{font:inherit;cursor:pointer;border:1px solid var(--line);color:var(--pine);background:transparent;min-height:42px;border-radius:5px;padding:.58em .9em}
+button:hover,button[aria-pressed=true]{background:var(--pine);color:white;border-color:var(--pine)}
+button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid #bb6d37;outline-offset:4px}
+.bar{margin:22px 0}.number,.index{color:var(--clay)}
+#scene{position:relative;aspect-ratio:5/3;overflow:hidden;border-radius:4px;background:#233835;user-select:none}
+#scene img{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;object-fit:cover}
+#old{clip-path:inset(0 calc(100% - var(--p)) 0 0)}
+#handle{width:2px;background:white;position:absolute;inset:0 auto 0 var(--p);box-shadow:0 0 7px #0008}
+#handle:before{content:'‹  ›';position:absolute;left:1px;top:50%;transform:translate(-50%,-50%);color:white;border:2px solid;border-radius:50%;width:40px;height:40px;text-align:center;line-height:35px;background:#183934b5;font-size:1.25rem;font-weight:500}
+.mark{position:absolute;top:.9rem;padding:.56rem .7rem;color:white;background:#15261fcf;border-radius:3px;left:.9rem;letter-spacing:.06em}
+#right{right:.9rem;left:auto}
+input[type=range]{position:absolute;inset:0;display:block;width:100%;height:100%;margin:0;cursor:ew-resize;opacity:0;touch-action:pan-y}
+#scene:focus-within{outline:3px solid var(--clay);outline-offset:4px}
+main{display:grid;grid-template-columns:minmax(0,1fr) minmax(247px,23%);gap:3vw}
+.tools{margin-top:12px;flex-wrap:wrap}.tools button{font-size:.88rem;padding:.6em .87em}
+aside p{font-size:1rem;line-height:1.55;margin:.2rem 0 1.4rem}
+nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+nav button{font-size:.87rem;text-align:left;min-height:40px;padding:6px 8px}
+.actions button{font-size:1.15rem;padding:0 .91em}
+footer{margin-top:18px;border-top:1px solid var(--line);border-bottom:none;flex-wrap:wrap;font-size:.78rem;color:#455955}
+[hidden]{display:none!important}
+@media(max-width:950px){main{grid-template-columns:1fr;gap:22px}nav{grid-template-columns:repeat(auto-fit,minmax(125px,1fr))}aside p{max-width:44rem;margin-bottom:12px}h2{margin:.4rem 0}header span{font-size:.62rem}.bar{margin:15px 0}.tools button{padding:.4em .6em}.tools .actions{gap:6px}}
+@media(max-width:570px){body{padding:0 12px 25px}.actions{gap:6px}.actions button{padding:0 .66em}.mark{top:.5rem;left:.5rem;font-size:.63rem}#right{right:.5rem}.tools{gap:6px}.tools a{font-size:.79rem}h1{font-size:1.85rem}.bar{gap:3px}header{padding:12px 0}.bar .index{display:none}header span{max-width:62%}header a{font-size:.78rem}.tools button{font-size:.76rem}nav{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style></head>
+<body>
+<header><span>Mont-Saint-Michel &nbsp; / &nbsp; Étude 51</span><a href="Mont-V51.pdf">Ouvrir le carnet ↗</a></header>
+<div class="bar"><h1>Le versant sud</h1><div class="actions"><span class="index" id="page"></span><button id="prev" aria-label="Vue précédente">←</button><button id="next" aria-label="Vue suivante">→</button></div></div>
+<main>
+<div>
+<div id="scene">
+<img id="new" alt=""><img id="old" alt=""><div id="handle"></div>
+<div id="left" class="mark">V50 · Avant</div><div id="right" class="mark">V51 · Après</div>
+<input id="ratio" type="range" value="50" min="0" max="100" aria-label="Part visible de la version précédente">
+</div>
+<div class="tools"><div class="actions"><button data-percent="100">Avant</button><button data-percent="50" aria-pressed="true">Comparer</button><button data-percent="0">Après</button></div>
+<a id="open" href="Images/V51-Oratoire.jpg">Vue V51 ↗</a></div>
+</div>
+<aside>
+<div aria-live="polite"><div class="number" id="lighting"></div><h2 id="title"></h2><p id="text"></p></div>
+<nav id="list" aria-label="Points de vue"></nav>
+</aside>
+</main>
+<footer><span>Fais glisser le trait sur l’image. Les deux versions partagent le même cadrage et le même éclairage.</span><a href="Images/Grand-Gaultier.jpg">Depuis la cour ↗</a><a href="Mesures/points.csv">Points LiDAR ↓</a><a href="Mesures/sondes.csv">Contrôles des baies ↓</a><a href="Droits/Midi.md">Photos et crédits</a></footer>
+<script>
+const scenes=[
+['Oratoire','Oratoire','Depuis le Grand Degré','Quatre arcades à l’ouest, six au sud. Observe les jours entre les colonnettes et le retour contre la tour.'],
+['Panorama','Ensemble','Le flanc de la nef','Au-dessus du portail, les fenêtres s’enfoncent dans l’épaisseur du parement. Les infirmeries se reconnaissent au profil arrondi du comble.'],
+['Baie','Depuis la baie','La silhouette au sud','Au téléobjectif depuis la baie, regarde les différences de teinte entre la tourelle, la pierre des assises et l’ardoise. Le cadre porte sur l’abbaye.'],
+['Nef','Lumière rasante','Le clair-étage','La lumière du sud-ouest fait ressortir les contreforts et les bords des ardoises. Compare aussi la vue sous ciel diffus.'],
+['Diffus','Lumière diffuse','La pierre à l’ombre','Même optique que la lumière rasante. La lumière adoucie permet de distinguer les teintes des effets du relief.'],
+['Haut','Baies hautes','Au ras des appuis','Le réseau de plomb suit la courbe des verres. Observe les claveaux, la pente des appuis et le solin au pied du mur.'],
+['Cour','Portail','Le Saut-Gaultier','Le portail existant sert de repère au premier plan. Cherche au-dessus du gâble les vitrages et les assises du mur roman.'],
+['Infirmeries','Infirmeries','Le comble cintré','Le profil suit les retours du LiDAR. Une lucarne et une souche interrompent la couverture, puis les rangs d’ardoise se resserrent au-dessus du chéneau.'],
+['Arcades','Trèfles','Les baies de l’oratoire','Les redents, les archivoltes, les bases et les chapiteaux se lisent à hauteur du regard. La galerie possède un sol et un plafond.'],
+['Terrasse','Couverture','Le toit de l’oratoire','Le couronnement tourne à l’angle de la galerie. Les feuilles à joints debout sont une hypothèse de restitution pour la couverture basse.'],
+['Verriere','Transept','La baie de l’orgue','La baie occidentale du bras sud réutilise la verrière de la scène d’origine. La teinte du fût a été rapprochée du granite environnant.']
+]
+const $=id=>document.getElementById(id),controls=[...document.querySelectorAll('[data-percent]')];let current=0
+const buttons=scenes.map(([id,nom],i)=>{const b=document.createElement('button');b.textContent=nom;b.onclick=()=>show(i);$('list').appendChild(b);return b})
+function divide(x){
+ $('ratio').value=x;$('scene').style.setProperty('--p',x+'%');$('ratio').setAttribute('aria-valuetext',x+' % avant, '+(100-x)+' % après')
+ $('left').hidden=x<25;$('right').hidden=x>75;$('handle').hidden=x===0||x===100
+ controls.forEach(el=>el.setAttribute('aria-pressed',String(Number(el.dataset.percent)===x)))
+}
+function show(i){
+ current=(i+scenes.length)%scenes.length
+ const [id,nom,title,text]=scenes[current]
+ $('new').src='Images/V51-'+id+'.jpg';$('old').src='Images/V50-'+id+'.jpg'
+ $('new').alt=title+' en V51';$('old').alt=title+' en V50';$('page').textContent=String(current+1).padStart(2,'0')+' / '+scenes.length
+ $('open').href=id==='Oratoire'?'Images/Grand-Oratoire.jpg':$('new').src
+ $('open').textContent=id==='Oratoire'?'V51 en 2 240 px ↗':'Vue V51 ↗'
+ $('lighting').textContent=id==='Diffus'?'Ciel diffus':['Oratoire','Baie','Nef','Panorama'].includes(id)?'Soleil rasant':'Lumière de jour'
+ $('title').textContent=title;$('text').textContent=text;buttons.forEach((b,k)=>b.setAttribute('aria-pressed',String(k===current)))
+}
+$('ratio').oninput=e=>divide(+e.target.value)
+$('prev').onclick=()=>show(current-1);$('next').onclick=()=>show(current+1)
+controls.forEach(el=>el.onclick=()=>divide(+el.dataset.percent))
+show(0);divide(50)
+</script></body></html>
+

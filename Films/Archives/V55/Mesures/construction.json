@@ -1,0 +1,179 @@
+{
+  "camera": "V27 • Du jardin au parvis",
+  "frame": 1,
+  "anciens": 6857,
+  "source": "66d6846c2f6c81d9a97839228bdd1ddbc1395bb52b6a6511555005fc14ec22ec",
+  "objets_ajoutes": [
+    [
+      "V55 • 01 · Mur des infirmeries",
+      92528,
+      65548,
+      1946
+    ],
+    [
+      "V55 • 02 · Arcs, piédroits et appuis",
+      12456,
+      8988,
+      432
+    ],
+    [
+      "V55 • 03 · Tableaux ébrasés",
+      1596,
+      1206,
+      159
+    ],
+    [
+      "V55 • 04 · Verres et fonds des baies",
+      532,
+      334,
+      34
+    ],
+    [
+      "V55 • 05 · Plombs, grilles et descente d’eau",
+      3616,
+      2678,
+      278
+    ],
+    [
+      "V55 • 06 · Châssis et menuiserie",
+      1128,
+      940,
+      94
+    ],
+    [
+      "V55 • 07 · Cordon sous les grandes croisées",
+      3024,
+      2142,
+      63
+    ],
+    [
+      "V55 • 08 · Petite travée du couchant",
+      19104,
+      13538,
+      413
+    ],
+    [
+      "V55 • 09 · Ardoises du retour",
+      8424,
+      6552,
+      468
+    ],
+    [
+      "V55 • 10 · Charpente et rives du rampant",
+      80,
+      54,
+      5
+    ],
+    [
+      "V55 • 11 · Noyau du renfort oblique",
+      32,
+      24,
+      4
+    ],
+    [
+      "V55 • 12 · Appareil du talus et joues",
+      25208,
+      18906,
+      1561
+    ],
+    [
+      "V55 • 13 · Jour dans le fruit du renfort",
+      1536,
+      1112,
+      56
+    ],
+    [
+      "V55 • 14 · Grille en retrait",
+      232,
+      158,
+      14
+    ],
+    [
+      "V55 • 15 · Petit massif de la galerie",
+      4310,
+      3209,
+      527
+    ],
+    [
+      "V55 • 16 · Tables en pente",
+      1480,
+      1110,
+      185
+    ],
+    [
+      "V55 • 17 · Échelle métallique",
+      288,
+      180,
+      18
+    ],
+    [
+      "V55 • 18 · Lit du glacis",
+      8,
+      6,
+      1
+    ],
+    [
+      "V55 • 19 · Perré du Poulain",
+      137532,
+      97540,
+      2926
+    ],
+    [
+      "V55 • 20 · Éclats et lichens",
+      8799,
+      6704,
+      419
+    ],
+    [
+      "V55 • 21 · Pignon et raccord du Saut-Gaultier",
+      17040,
+      12472,
+      1360
+    ],
+    [
+      "V55 • 22 · Branches de la cour et du rocher",
+      42828,
+      28552,
+      3569
+    ],
+    [
+      "V55 • 23 · Feuilles des arbustes",
+      163800,
+      210600,
+      11700
+    ],
+    [
+      "V55 • 24 · Lierre entre les deux contreforts",
+      65604,
+      89460,
+      2982
+    ],
+    [
+      "V55 • 25 · Petites graminées du perré",
+      18648,
+      23976,
+      1332
+    ],
+    [
+      "V55 • 26 · Buissons de l’éperon ouest",
+      113400,
+      145800,
+      8100
+    ]
+  ],
+  "reprises": {
+    "Tribunes et bâtiments monastiques": 16560,
+    "Abbatiale": 268,
+    "V47 • 01 · Massif sous les deux arcades": 30,
+    "V47 • 02 · Parement en assises du mur ouest": 198,
+    "V47 • 13 · Rochers sous le Poulain et le parvis": 698,
+    "V47 • 14 · Branches et ramures": 3752,
+    "V47 • 15 · Frondaisons des logis et du versant": 67960,
+    "V47 • 16 · Buissons dans les failles": 2150,
+    "Versants et grève du Mont": [
+      290,
+      0.459
+    ]
+  },
+  "objets": 6883
+}

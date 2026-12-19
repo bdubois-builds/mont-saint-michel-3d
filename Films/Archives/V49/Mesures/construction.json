@@ -1,0 +1,134 @@
+{
+  "camera": "V27 • Du jardin au parvis",
+  "frame": 1,
+  "anciens": 6750,
+  "source": "a70214d41133b604ab72d41120ab4bfc4eb9e52a7c2d765d10410700009dcb5c",
+  "objets_ajoutes": [
+    [
+      "V49 • 01 · Petit pignon • sud",
+      8464,
+      5652,
+      710
+    ],
+    [
+      "V49 • 02 · Petit pignon • nord",
+      8176,
+      5460,
+      686
+    ],
+    [
+      "V49 • 03 · Retour • support et arases",
+      1424,
+      356,
+      0
+    ],
+    [
+      "V49 • 04 · Retour • chatière et crête",
+      1968,
+      458,
+      0
+    ],
+    [
+      "V49 • 05 · Réfectoire • versant sud",
+      126492,
+      84350,
+      10552
+    ],
+    [
+      "V49 • 06 · Réfectoire • versant nord",
+      126492,
+      84350,
+      10552
+    ],
+    [
+      "V49 • 07 · Réfectoire • volige et chéneaux",
+      6794,
+      1591,
+      0
+    ],
+    [
+      "V49 • 08 · Réfectoire • plomb",
+      3846,
+      927,
+      0
+    ],
+    [
+      "V49 • 09 · Saint-Pierre • côté nef",
+      11566,
+      7757,
+      987
+    ],
+    [
+      "V49 • 10 · Saint-Pierre • côté sente",
+      15684,
+      10508,
+      1333
+    ],
+    [
+      "V49 • 11 · Saint-Pierre • croupe",
+      3154,
+      2131,
+      277
+    ],
+    [
+      "V49 • 12 · Saint-Pierre • égouts et assises",
+      259,
+      64,
+      0
+    ],
+    [
+      "V49 • 13 · Saint-Pierre • arêtiers et solins",
+      5418,
+      1313,
+      0
+    ]
+  ],
+  "reprises": {
+    "Cloître • Couverture du petit pignon": {
+      "faces_masquees": 137,
+      "sur": 137
+    },
+    "Pignon du réfectoire • oculus, tourelle et cheminées": {
+      "faces_masquees": 12,
+      "sur": 6903
+    },
+    "Saint-Pierre • Nef, bas-côtés et portail": {
+      "faces_masquees": 35,
+      "sur": 3357
+    },
+    "Sanitaires près du parvis": {
+      "faces_masquees": 7,
+      "sur": 155
+    },
+    "Saint-Pierre • Parvis et fenêtres jumelles": {
+      "faces_masquees": 18,
+      "sur": 1020
+    },
+    "Couverture · Saint-Pierre • Nef, bas-côtés et portail": {
+      "faces_masquees": 116,
+      "sur": 716
+    },
+    "Merveille": {
+      "sommets_radiaux": 1181,
+      "sommets_en_retrait": 3973,
+      "sur": 103519,
+      "max_m": 1.986
+    },
+    "Versants et grève du Mont": {
+      "sommets_radiaux": 0,
+      "sommets_en_retrait": 140,
+      "sur": 153160,
+      "max_m": 2.045
+    },
+    "Retours de chéneau": {
+      "faces_revetues": 2094
+    },
+    "Berceau et cintres du réfectoire": {
+      "pieces": 66,
+      "profils": 2,
+      "recul_max_m": 0.4534,
+      "seuil_ngf": 85.06
+    }
+  },
+  "objets": 6763
+}

@@ -1,0 +1,47 @@
+{
+  "id": "B05",
+  "origine": "Étude V57",
+  "eye": [
+    199,
+    2,
+    33
+  ],
+  "look": [
+    124,
+    6,
+    20
+  ],
+  "mm": 43,
+  "light": "levant",
+  "ev": 0.15,
+  "w": 3840,
+  "spp": 152,
+  "noise": 0.013000000268220901,
+  "blender": "4.5.17 LTS",
+  "gpu": [
+    "NVIDIA RTX 6000 Ada Generation"
+  ],
+  "seconds": 184.46,
+  "file": "Photos/B05.jpg",
+  "sha256": "8ba227630aaaa6f32145910653241eace1fdda9654a576e050efddefd477a5cd",
+  "size": 7439762,
+  "resolution": [
+    3840,
+    2160
+  ],
+  "exposure": 0.44999998807907104,
+  "parameters": [
+    "qwantani_morning",
+    -23,
+    0.66,
+    5.8,
+    [
+      1.0,
+      0.805,
+      0.61
+    ],
+    1.08,
+    0.3,
+    0.84
+  ]
+}

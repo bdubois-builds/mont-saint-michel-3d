@@ -1,0 +1,220 @@
+{
+  "avant": {
+    "total": 155005,
+    "objets": 46024,
+    "triangles": 86015176,
+    "lots": {
+      "Flèche et clocher": 19072,
+      "Merveille": 21476,
+      "Abbatiale": 50629,
+      "Châtelet et logis": 19857,
+      "Tribunes et bâtiments monastiques": 43971
+    },
+    "est": 1400,
+    "ouest": 22220
+  },
+  "apres": {
+    "total": 148970,
+    "objets": 46041,
+    "triangles": 86065186,
+    "lots": {
+      "Flèche et clocher": 19072,
+      "Merveille": 21476,
+      "Abbatiale": 50563,
+      "Châtelet et logis": 19202,
+      "Tribunes et bâtiments monastiques": 38657
+    },
+    "est": 805,
+    "ouest": 17504
+  },
+  "lidar": {
+    "Galerie": {
+      "points": 21,
+      "apparies": 21,
+      "avant": {
+        "mediane_cm": 2.9,
+        "p90_cm": 6.3
+      },
+      "apres": {
+        "mediane_cm": 3.0,
+        "p90_cm": 6.1
+      }
+    },
+    "Gaultier ouest": {
+      "points": 27,
+      "apparies": 27,
+      "avant": {
+        "mediane_cm": 6.2,
+        "p90_cm": 14.1
+      },
+      "apres": {
+        "mediane_cm": 2.8,
+        "p90_cm": 14.8
+      }
+    },
+    "Gaultier est": {
+      "points": 70,
+      "apparies": 70,
+      "avant": {
+        "mediane_cm": 3.5,
+        "p90_cm": 7.8
+      },
+      "apres": {
+        "mediane_cm": 2.9,
+        "p90_cm": 6.5
+      }
+    },
+    "Pied du Gaultier": {
+      "points": 87,
+      "apparies": 87,
+      "avant": {
+        "mediane_cm": 12.8,
+        "p90_cm": 115.5
+      },
+      "apres": {
+        "mediane_cm": 3.6,
+        "p90_cm": 115.5
+      }
+    },
+    "Logis": {
+      "points": 105,
+      "apparies": 105,
+      "avant": {
+        "mediane_cm": 11.6,
+        "p90_cm": 21.4
+      },
+      "apres": {
+        "mediane_cm": 2.6,
+        "p90_cm": 19.4
+      }
+    },
+    "Contrefort": {
+      "points": 43,
+      "apparies": 43,
+      "avant": {
+        "mediane_cm": 9.6,
+        "p90_cm": 13.2
+      },
+      "apres": {
+        "mediane_cm": 3.3,
+        "p90_cm": 10.6
+      }
+    },
+    "Logis nord": {
+      "points": 24,
+      "apparies": 24,
+      "avant": {
+        "mediane_cm": 14.2,
+        "p90_cm": 36.7
+      },
+      "apres": {
+        "mediane_cm": 4.2,
+        "p90_cm": 25.4
+      }
+    },
+    "Versant du logis": {
+      "points": 744,
+      "apparies": 742,
+      "avant": {
+        "mediane_cm": 31.8,
+        "p90_cm": 41.1
+      },
+      "apres": {
+        "mediane_cm": 4.9,
+        "p90_cm": 12.1
+      }
+    },
+    "Ensemble": {
+      "points": 1121,
+      "apparies": 1119,
+      "avant": {
+        "mediane_cm": 28.5,
+        "p90_cm": 40.9
+      },
+      "apres": {
+        "mediane_cm": 4.2,
+        "p90_cm": 13.4
+      }
+    }
+  },
+  "talus": {
+    "apparies": 87,
+    "avant": {
+      "impacts": {
+        "V47 • 13 · Rochers sous le Poulain et le parvis": 49,
+        "Tribunes et bâtiments monastiques": 38
+      },
+      "visibles": {
+        "V47 • 13 · Rochers sous le Poulain et le parvis": 25,
+        "V47 • 15 · Frondaisons des logis et du versant": 25,
+        "Tribunes et bâtiments monastiques": 37
+      },
+      "mediane_cm": 8.5,
+      "p90_cm": 41.0
+    },
+    "apres": {
+      "impacts": {
+        "V48 • 12 · Saut-Gaultier • fond des trois arches": 87
+      },
+      "visibles": {
+        "V48 • 12 · Saut-Gaultier • fond des trois arches": 62,
+        "V47 • 15 · Frondaisons des logis et du versant": 25
+      },
+      "mediane_cm": 2.3,
+      "p90_cm": 6.3
+    }
+  },
+  "faces": 37352,
+  "seuils": {
+    "points": 5922,
+    "hors": 0,
+    "ressaut": 0.172,
+    "objets": {
+      "V47 • 11 · Double volée en granit": 5922
+    },
+    "triangles": 71448,
+    "doublons": {},
+    "baies": {
+      "Logis V35 • Embrasures et traverses": 27
+    },
+    "sols": {
+      "V48 • 02 · Dalles des deux travées": 330
+    },
+    "voutes": {
+      "V48 • 03 · Berceaux et piédroits": 280,
+      "Terrasse ouest • claveaux et retours des arcades étagées": 22,
+      "V48 • 01 · Mur percé de la galerie": 28
+    },
+    "hauteur_min": 2.8001,
+    "ecart_sol": [
+      -0.0004,
+      0.0131
+    ],
+    "rails_mm": [
+      0.0019,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "visibles": {
+    "V48 • 01 · Mur percé de la galerie": 4904,
+    "V48 • 02 · Dalles des deux travées": 807,
+    "V48 • 03 · Berceaux et piédroits": 652,
+    "V48 • 04 · Fermetures et petits jours": 669,
+    "V48 • 05 · Logis • maçonnerie à neuf baies": 6590,
+    "V48 • 06 · Logis • retour du contrefort": 811,
+    "V48 • 07 · Logis • talons et liaisons": 1263,
+    "V48 • 08 · Logis • jours en retrait": 87,
+    "V48 • 09 · Logis • couverture à deux versants": 8924,
+    "V48 • 10 · Logis • faîtage et solins": 629,
+    "V48 • 11 · Logis • souche et mitre": 846,
+    "V48 • 12 · Saut-Gaultier • fond des trois arches": 19087,
+    "V48 • 13 · Saut-Gaultier • baies et cordons": 1217,
+    "V48 • 14 · Saut-Gaultier • barreaudages": 49,
+    "V48 • 15 · Poulain • raccord du glacis": 935,
+    "V48 • 16 · Poulain • traverses et traîneau": 188,
+    "V48 • 17 · Poulain • rails et ferrures": 46
+  },
+  "pixels_v48": 47704
+}

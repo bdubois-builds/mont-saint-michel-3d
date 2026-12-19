@@ -1,0 +1,78 @@
+{
+  "V55": {
+    "Salle": {
+      "rayons": 33663,
+      "manques": 0,
+      "nouveau": 0,
+      "photo": 0
+    },
+    "Travées": {
+      "rayons": 32913,
+      "manques": 8,
+      "nouveau": 0,
+      "photo": 28558
+    },
+    "Corniche": {
+      "rayons": 4554,
+      "manques": 1,
+      "nouveau": 0,
+      "photo": 4553
+    },
+    "Tour": {
+      "rayons": 15120,
+      "manques": 0,
+      "nouveau": 0,
+      "photo": 1092
+    },
+    "Toit": {
+      "rayons": 47817,
+      "manques": 227,
+      "nouveau": 0,
+      "photo": 30143
+    },
+    "Total": {
+      "rayons": 134067,
+      "manques": 236,
+      "nouveau": 0,
+      "photo": 64346
+    }
+  },
+  "V56": {
+    "Salle": {
+      "rayons": 33663,
+      "manques": 0,
+      "nouveau": 33663,
+      "photo": 0
+    },
+    "Travées": {
+      "rayons": 32913,
+      "manques": 0,
+      "nouveau": 32913,
+      "photo": 0
+    },
+    "Corniche": {
+      "rayons": 4554,
+      "manques": 0,
+      "nouveau": 4554,
+      "photo": 0
+    },
+    "Tour": {
+      "rayons": 15120,
+      "manques": 0,
+      "nouveau": 12777,
+      "photo": 0
+    },
+    "Toit": {
+      "rayons": 47817,
+      "manques": 0,
+      "nouveau": 47510,
+      "photo": 201
+    },
+    "Total": {
+      "rayons": 134067,
+      "manques": 0,
+      "nouveau": 131417,
+      "photo": 201
+    }
+  }
+}

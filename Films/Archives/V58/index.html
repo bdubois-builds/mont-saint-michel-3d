@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#102021">
+<title>Le Mont-Saint-Michel · Douze cadrages</title>
+<style>
+:root{color-scheme:dark;--or:#eec998;--encre:#0c181a;--fond:#102021;--brume:#b9c9c7;--ligne:#304344;--creme:#f7f2e5;--s:Georgia,'Times New Roman',serif;--p:clamp(15px,3vw,62px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fond);color:var(--creme);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+button,a,select{font:inherit;color:inherit;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+button{border:0;cursor:pointer;background:none;padding:0}
+button:hover,a:hover{color:var(--or)}
+:focus-visible{outline:2px solid var(--or);outline-offset:3px}
+a{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+img{display:block;max-width:100%;user-select:none;-webkit-user-drag:none}
+svg{display:block;flex-shrink:0;width:19px;height:19px;stroke:currentColor;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round;fill:none}
+header,footer,.bar,nav,.group,.tool,.row,.link,.cut,.caption,#thumbnails,aside .name{display:flex;align-items:center}
+header,footer{padding:0 var(--p);margin:auto}
+header{height:70px;border-bottom:1px solid var(--ligne);justify-content:space-between}
+header .group{gap:17px}header span{font:clamp(19px,2vw,28px) var(--s)}
+header svg.logo{width:63px;height:45px;color:var(--or);stroke-width:1.25}
+header small,.kicker,.tag,dt,.strap,.chips b,.number{font-size:11px;letter-spacing:.14em;font-weight:600;text-transform:uppercase}
+header small{padding-left:20px;border-left:1px solid var(--ligne);color:var(--brume)}
+.link{gap:9px;font-size:14px;text-decoration:none;white-space:nowrap}
+main{max-width:2048px;padding:0 var(--p);margin:auto}
+.bar{height:78px;justify-content:space-between;gap:12px}
+nav{gap:8px}.number{color:var(--or);padding:0 9px}.number span{color:var(--brume)}
+nav button,.cut,.tool,.group.pdf{border:1px solid #405253;border-radius:6px;min-height:39px}
+nav button{display:grid;place-items:center;width:42px}
+.bar button,.bar a{font-size:14px}
+.tool,.cut{padding:0 12px;gap:7px}
+.tool[aria-pressed=true],.cut[aria-pressed=true],.mode button[aria-pressed=true]{background:var(--creme);color:#192729;border-color:transparent}
+.mode{background:var(--encre);border:1px solid var(--ligne);padding:3px;border-radius:7px}
+.mode button{border-radius:4px;padding:6px 18px;min-height:34px}
+.row{gap:10px}
+#spread{display:grid;grid-template-columns:minmax(0,1fr) clamp(286px,23vw,396px);align-items:start;gap:clamp(22px,2.25vw,48px)}
+#stage{--pos:50%;position:relative;isolation:isolate;overflow:hidden;aspect-ratio:16/9;background:#060f11;user-select:none;-webkit-user-select:none}
+#stage .photo{position:absolute;inset:0;overflow:hidden}
+#stage .photo img{position:absolute;width:100%;height:100%;max-width:none;object-fit:contain;pointer-events:none;transform-origin:top left}
+#stage .original{z-index:2;clip-path:inset(0 calc(100% - var(--pos)) 0 0)}
+#stage .etiquette{position:absolute;top:15px;left:16px;z-index:5;background:rgba(8,22,23,.83);color:white;font-size:11px;font-weight:600;letter-spacing:.12em;padding:6px 10px;border-radius:3px;pointer-events:none;text-transform:uppercase}
+#stage .etiquette.new{left:auto;right:16px}
+#divider{position:absolute;top:0;bottom:0;left:var(--pos);width:2px;background:var(--creme);box-shadow:0 0 8px #0007;z-index:7;pointer-events:none}
+#grip{position:absolute;top:50%;left:1px;transform:translate(-50%,-50%);width:43px;height:43px;display:grid;place-items:center;border-radius:50%;color:var(--encre);background:var(--creme);box-shadow:0 1px 8px #0004}
+#grip svg{width:27px;height:25px}
+#drag{position:absolute;inset:0;width:100%;height:100%;margin:0;z-index:9;cursor:ew-resize;touch-action:pan-y;opacity:0;appearance:none}
+#drag::-webkit-slider-thumb{appearance:none;width:2px;height:2px}
+#drag:focus-visible~#divider #grip{outline:3px solid #118294;outline-offset:2px}
+#stage[data-mode=avant] .original{clip-path:none}
+#stage[data-mode=avant] .new,#stage[data-mode=apres] .old,#stage[data-mode=apres] .original,#stage:not([data-mode=duo]) #divider,#stage:not([data-mode=duo]) #drag{display:none}
+#stage[data-mode=reference] .original{display:none}
+#stage[data-mode=reference]{display:grid;grid-template-columns:1fr 1fr;gap:8px;aspect-ratio:1.66}
+#stage[data-mode=reference] .photo:not(.original){position:relative;display:block}
+#stage[data-mode=reference] .doc img{object-fit:contain}
+#stage:not([data-mode=reference]) .doc{display:none}
+#stage[data-mode=reference] .new{left:16px;right:auto}
+#stage[data-mode=reference] .old{left:auto;right:16px}
+#stage.loading .photo{opacity:.12}
+#load{display:none;position:absolute;inset:0;z-index:11;place-content:center;text-align:center;background:#0c1919cf}
+#stage.loading #load{display:grid}
+.caption{min-height:60px;gap:12px;justify-content:space-between;flex-wrap:wrap;padding:9px 0;color:var(--brume);font-size:13px}
+#loupes{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.cut{padding:6px 10px;min-height:33px;font-size:13px}
+#source{overflow-wrap:anywhere;padding:13px 0 20px;font-size:14px;color:var(--brume)}
+aside{padding-top:6px}
+aside .name{gap:12px;color:var(--or)}
+.tag{font-size:12px;letter-spacing:.1em;padding:3px 8px;border:1px solid #887458;color:var(--or);border-radius:3px}
+h1{font:normal clamp(32px,3vw,56px)/1.04 var(--s);letter-spacing:-.018em;margin:19px 0 12px;text-wrap:balance}
+.strap{color:var(--brume);font-size:11px;letter-spacing:.08em}
+aside p{font-size:clamp(15px,1.08vw,19px);line-height:1.53;color:#e1e7e2}
+aside p#travail{margin:21px 0;font-size:clamp(16px,1.13vw,20px)}
+aside p#observer{margin:8px 0 20px}
+aside h2{margin:0;padding:18px 0 0;color:var(--or);border-top:1px solid var(--ligne)}
+aside details{border-block:1px solid var(--ligne);font-size:14px;color:var(--brume);margin:0}
+summary{cursor:pointer;min-height:42px;display:flex;align-items:center;justify-content:space-between;gap:12px;list-style:none}
+summary::-webkit-details-marker{display:none}summary:after{content:"+";font-size:20px}details[open] summary:after{content:"−"}
+aside details p{font-size:14px;color:var(--brume);margin:0 0 16px}
+aside .group{gap:17px;margin-top:23px;flex-wrap:wrap}
+aside .link{font-size:14px;color:var(--or);border-bottom:1px solid #806c50;padding-bottom:2px}
+aside .link:hover{color:white}
+#thumbnails{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:9px;padding:23px 0 27px;border-top:1px solid var(--ligne);margin-top:18px}
+figure{margin:0;min-width:0}
+#thumbnails button{min-width:0;position:relative;border:1px solid transparent;padding:3px;border-radius:3px;opacity:.74}
+#thumbnails img{aspect-ratio:16/9;object-fit:cover;width:100%;border-radius:1px}
+#thumbnails button:is(:hover,[aria-current=true]){opacity:1;border-color:var(--or);color:var(--or)}
+#thumbnails span{font-size:11px;font-weight:600;letter-spacing:.08em;display:block;padding-top:7px}
+footer{justify-content:space-between;flex-wrap:wrap;gap:12px;border-top:1px solid var(--ligne);color:#9cb4b3;min-height:62px;padding-block:13px;font-size:12px}
+footer div{display:flex;gap:16px}
+body.big #spread{display:block}body.big #stage{max-width:calc((100dvh - 157px)*16/9);margin:auto}
+body.big header,body.big aside,body.big footer,body.big #thumbnails{display:none}
+body.big #source,body.big .caption{max-width:calc((100dvh - 157px)*16/9);margin:auto}
+@media(max-width:1160px){.caption{gap:7px}.hint{font-size:12px}aside{padding:0}aside p#travail{margin:14px 0}h1{font-size:32px;margin:12px 0}aside .group{margin-top:15px}aside h2{padding-top:13px}#thumbnails{gap:6px}}
+@media(max-width:970px){header{height:58px}header small{display:none}#spread{display:block}aside{margin:10px 0 25px}#thumbnails{grid-template-columns:repeat(6,1fr);row-gap:14px}aside h1{font-size:34px}aside p{max-width:65ch}.bar{height:68px}.tool{padding-inline:10px}body.big #stage,body.big #source,body.big .caption{max-width:100%}}
+@media(max-width:750px){.mode button{font-size:13px;padding:5px 11px}nav{gap:3px}.tool span{display:none}.number{padding:0 6px}.bar{gap:6px}.row{gap:6px}.tool,nav button{min-width:36px;width:36px;min-height:37px;justify-content:center}#thumbnails{grid-template-columns:repeat(4,1fr)}#stage .etiquette{top:10px;left:10px;font-size:10px;padding:4px 7px}#stage .etiquette.new{right:10px;left:auto}#stage[data-mode=reference] .new{left:10px;right:auto}#stage[data-mode=reference] .old{right:10px;left:auto}header .group{gap:10px}}
+@media(max-width:555px){:root{--p:14px}header svg.logo{width:42px}header span{font-size:19px}.link{font-size:13px}.bar{display:grid;height:auto;grid-template-columns:1fr auto;row-gap:10px;padding:11px 0}.bar nav{justify-self:start}.number{font-size:12px;padding:0 11px}.mode{grid-column:1/3;grid-row:2;display:grid;grid-template-columns:1fr 1.2fr 1fr}.mode button{font-size:14px}.tool:first-child span{display:inline;font-size:13px}.tool:first-child{width:auto}#stage{margin-inline:calc(-1*var(--p))}#grip{width:34px;height:34px}#loupes{gap:5px}.caption{padding-top:12px}.cut{font-size:12px;padding-inline:8px}#stage[data-mode=reference]{grid-template-columns:auto;grid-template-rows:1fr 1fr;aspect-ratio:.82}#stage[data-mode=reference] .old{left:10px;right:auto;top:calc(50% + 12px)}#thumbnails{grid-template-columns:repeat(3,1fr)}aside h1{font-size:32px}.tag{font-size:11px}aside .group{justify-content:flex-start}.hint{padding-top:3px}body.big #stage{margin:0}footer{font-size:12px}}
+@media(max-height:550px) and (orientation:landscape){body.big .bar{height:49px}body.big #stage{max-width:calc((100dvh - 52px)*16/9)}body.big .caption{margin-top:0}.mode button{padding:4px 7px;min-height:30px}.mode{padding:1px}}
+@media(prefers-reduced-motion:no-preference){button,a{transition:color .14s,opacity .14s,background-color .14s}}
+@media(max-width:370px){.number{padding:0 5px}header .group{gap:4px}header span{font-size:17px}header .link{font-size:12px;gap:5px}.row{gap:5px}.tool:first-child{padding:0 7px}.tool:first-child span{font-size:12px}header .logo{max-width:33px}}
+[hidden]{display:none!important}
+</style>
+</head>
+<body><header>
+<div class="group">
+<svg class="logo" viewBox="0 0 74 52" aria-hidden="true"><path d="M2 43h70M10 47h36m6 0h9M5 43v-6l5-1 2-4 7 1v-8l4-2 1 4 4-1v-9l3-3 2 3 1-6 1 5 3-12 2 12 2-4 2 7 3 1v5l3-1 3 2v4l5 3 4-1 1 4 5 1 2 5M25 43v-9l5-2v-5l4-2v-5h7v4l4 1v7l5 3v8m-14 0v-5a2 2 0 1 1 4 0v5m-3-14v3m4-3v3M16 38h5m34 0h4M35 6h6m-3-4v7"/></svg>
+<span>Le Mont-Saint-Michel</span><small>Atelier de restitution</small></div>
+<a class="link" href="Douze-cadrages.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6C9 4 5 4 2 5v14c3-1 7-1 10 1 3-2 7-2 10-1V5c-3-1-7-1-10 1v14"/></svg>Carnet PDF</a></header>
+<main>
+<div class="bar">
+<nav aria-label="Changer de vue">
+<button id="prev" aria-label="Vue précédente" title="Vue précédente (←)"><svg viewBox="0 0 24 24"><path d="m13 5-7 7 7 7m-7-7h14"/></svg></button>
+<div id="progress" class="number" aria-live="polite"></div>
+<button id="next" aria-label="Vue suivante" title="Vue suivante (→)"><svg viewBox="0 0 24 24"><path d="m11 5 7 7-7 7m7-7H4"/></svg></button>
+</nav>
+<div class="group mode" role="group" aria-label="Choisir un état">
+<button data-view="avant">Avant</button><button data-view="duo">Comparer</button><button data-view="apres">Après</button></div>
+<div class="row"><button class="tool" data-view="reference" aria-label="Photographie de référence" title="Rendu V58 et photographie"><svg viewBox="0 0 24 24"><path d="M3 6h4l2-3h6l2 3h4a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1Z"/><circle cx="12" cy="13" r="4"/></svg><span>Photo témoin</span></button>
+<button class="tool" id="expand" title="Agrandir (F)" aria-label="Agrandir l’image" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5M4 15v5h5"/></svg></button></div>
+</div>
+<section id="spread">
+<figure>
+<div id="stage" class="loading" data-mode="duo">
+<div class="photo"><img id="after" alt=""></div>
+<div class="photo original"><img id="before" alt=""></div>
+<div class="photo doc"><img id="reference" alt=""></div>
+<input id="drag" type="range" min="0" max="100" value="50" aria-label="Part du cadrage avant correction">
+<div id="divider"><div id="grip"><svg viewBox="0 0 28 26"><path d="M9 8l-5 5 5 5m10-10 5 5-5 5M14 4v18"/></svg></div></div>
+<span class="etiquette old">Avant · V57</span><span class="etiquette new">Après · V58</span>
+<div id="load" role="status">Chargement des tirages…</div>
+</div>
+<figcaption><div class="caption"><div id="loupes" role="group" aria-label="Agrandissements"></div>
+<div id="hint" class="hint">Glisser le curseur sur l’image</div></div><div id="source" hidden></div></figcaption>
+</figure>
+<aside>
+<div class="name"><span class="tag" id="code"></span><span class="kicker" id="zone"></span></div>
+<h1 id="titre"></h1><div class="strap" id="prise"></div>
+<p id="travail"></p>
+<h2 class="kicker">À regarder</h2><p id="observer"></p>
+<details id="note"><summary>Constat initial et limites</summary><p id="ancien"></p><p id="limite"></p></details>
+<div class="group"><a class="link" target="_blank" rel="noopener" id="orig">Avant en 4K</a><a class="link" target="_blank" rel="noopener" id="final">Après en 4K</a></div>
+</aside>
+</section>
+<div id="thumbnails" role="navigation" aria-label="Les douze cadrages"></div>
+</main>
+<footer><span>Douze cadrages · 3 840 × 2 160 · Blender Cycles</span><div><a href="Donnees/References.csv">Crédits photos</a><a href="DROITS.md">Droits</a><a href="README.md">Méthode</a></div></footer>
+<script id="data" type="application/json">[{"id": "A07", "numero": 1, "titre": "La couronne du chevet", "zone": "Abbaye", "theme": "Sous les pinacles", "ancien": "Des fragments triangulaires émergent d’une toiture plate en bas à droite. Les rayons lancés à travers cette zone touchent alternativement les objets Merveille et Descente.", "travail": "Deux masques isolent les fragments de la Merveille. La terrasse reçoit une couverture métallique à joints debout, un chéneau latéral et 147 pierres au fond.", "observer": "Le repère (2 867, 1 969) touche le métal. Les pinacles, la façade et leurs ombres restent des témoins pour comparer les deux états.", "limite": "La photographie montre le chevet depuis le bas. Le dessin des feuilles, la rive et le chéneau latéral restent à confirmer sur une vue plongeante.", "details": [["Couverture", 2867, 1909, 880], ["Pinacle témoin", 1120, 920, 1200]], "angle": "Vue surélevée", "photo": {"id": "C240", "titre": "Mont Saint Michel 2019 13.jpg", "auteur": "Selmoval", "licence": "CC BY-SA 4.0", "conditions": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:Mont_Saint_Michel_2019_13.jpg", "origine": "https://github.com/bdubois-builds/mont-saint-michel-3d/blob/8a6e83c4f9f4e4a5991df14d5159719834753a8d/Traverse/References/par-zone/abbaye/exterieur/vues-generales-abbaye/commons/abbaye-exterieur-divers_060.jpg", "traitement": "Copie exacte du fichier de référence dans le dépôt.", "date": "2019-08-09", "sha256": "e7ef9e01d818cc78984ff0760669954de5a43d365245188a680c65cd7e3eec0e"}, "ref": "C240", "mm": 49.7, "spp": 144, "lumiere": "Soleil levant", "ev": 0.15}, {"id": "I01", "numero": 2, "titre": "L’allée de la nef", "zone": "Abbaye", "theme": "La lumière dans la nef", "ancien": "Les bancs et les piles conduisent au chœur. L’allée très claire attire davantage le regard que sur la photographie, où de petites zones polies accrochent la lumière.", "travail": "Les 574 dalles ont reçu de petites variations de hauteur et de teinte. La bande de passage conserve des reflets ponctuels. Onze éclairages d’appoint intérieurs ont été atténués.", "observer": "Suivre le reflet entre les bancs jusqu’au chœur, puis comparer le détail de la pierre dans les bas-côtés.", "limite": "Le cliché de référence expose davantage les vitraux. Le contraste entre les baies et les bancs reste à juger pendant le travelling.", "details": [["Dalles", 1925, 1820, 1408], ["Chœur", 1920, 965, 1104]], "angle": "Même axe", "photo": {"id": "L10", "titre": "Interior of Abbatiale de Mont Saint-Michel 02.jpg", "auteur": "John Samuel", "licence": "CC BY-SA 4.0", "conditions": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:Interior_of_Abbatiale_de_Mont_Saint-Michel_02.jpg", "origine": "https://github.com/bdubois-builds/mont-saint-michel-3d/blob/8a6e83c4f9f4e4a5991df14d5159719834753a8d/Traverse/References/par-zone/abbaye/interieur/eglise-nef/commons/abbatiale-interieur_031.jpg", "traitement": "Copie exacte du fichier de référence dans le dépôt.", "date": "2012-12-23", "sha256": "9f1693f6b4bb1d13b9b565805f521ddbe4bee928ab1cba1fee627f0a3076977b"}, "ref": "L10", "mm": 16, "spp": 144, "lumiere": "Matin clair", "ev": 0.03}, {"id": "E02", "numero": 3, "titre": "Au pied de la Merveille", "zone": "Ascension", "theme": "Vers la Merveille", "ancien": "L’escalier de droite guide l’œil jusqu’au chevet. Les longues pierres du parapet sont beaucoup plus marquées que la maçonnerie de la tour.", "travail": "Le parapet de droite présente 515 pierres au relief réduit, dont 222 divisées. Les nez de marches accrochent une lumière plus douce. Des cymbalaires occupent quelques joints au pied du mur.", "observer": "Comparer la taille des blocs du premier plan avec les assises de la tour, puis remonter le bord des marches.", "limite": "La végétation de la photo masque une partie de la maçonnerie. La forme des petites pierres reste une interprétation.", "details": [["Parement", 3075, 1800, 1328], ["Marches", 3110, 1495, 880]], "angle": "Axe voisin", "photo": {"id": "C191", "titre": "Il Monastero di Mont Saint Michel - panoramio.jpg", "auteur": "Itto Ogami", "licence": "CC BY 3.0", "conditions": "https://creativecommons.org/licenses/by/3.0", "source": "https://commons.wikimedia.org/wiki/File:Il_Monastero_di_Mont_Saint_Michel_-_panoramio.jpg", "origine": "https://github.com/bdubois-builds/mont-saint-michel-3d/blob/8a6e83c4f9f4e4a5991df14d5159719834753a8d/Traverse/References/par-zone/abbaye/exterieur/chevet-arcs-boutants/commons/pinacles/cc4_f76f32d8cb.jpg", "traitement": "Copie exacte du fichier de référence dans le dépôt.", "date": "", "sha256": "0a84ac5fb67ed99b1fb04b85d5bea75959b021c154f7cd22d3398f2a102533a9"}, "ref": "C191", "mm": 18.0, "spp": 128, "lumiere": "Matin clair", "ev": 0.43}, {"id": "V02", "numero": 4, "titre": "Le porche de Saint-Pierre", "zone": "Village", "theme": "Le seuil de Saint-Pierre", "ancien": "La statue, le pignon et les marches se répondent bien. Le vantail paraît rose vif. Une petite fente sombre coupe le couronnement du muret à gauche des marches claires.", "travail": "Le chêne carmin est plus sombre. Six assises ferment le joint le long de l’escalier. À gauche, 420 ardoises suivent les quatre pans de la croupe.", "observer": "La marche et son parapet se rejoignent au pixel (1 530, 1 930). Sous le porche, les ferrures se détachent sur le bois.", "limite": "La porte est ouverte sur la photo. La patine du vantail fermé et le dessous de la rive restent des choix de restitution.", "details": [["Vantail", 2078, 1190, 1232], ["Joint des marches", 1550, 1900, 736], ["Toiture", 575, 536, 768]], "angle": "Axe voisin", "photo": {"id": "C173", "titre": "Eglise Saint-Pierre du Mont Saint-Michel.jpg", "auteur": "paterm", "licence": "CC BY-SA 3.0", "conditions": "https://creativecommons.org/licenses/by-sa/3.0", "source": "https://commons.wikimedia.org/wiki/File:Eglise_Saint-Pierre_du_Mont_Saint-Michel.jpg", "origine": "https://github.com/bdubois-builds/mont-saint-michel-3d/blob/8a6e83c4f9f4e4a5991df14d5159719834753a8d/Traverse/References/par-zone/village/saint-pierre-cimetiere/commons/village-saint-pierre-cimetiere_034.jpg", "traitement": "Copie exacte du fichier de référence dans le dépôt.", "date": "2015-07-11", "sha256": "c6b0824e935487b20f6fe61ad9b2b41ddc222e26e399183eb70911343fa74b92"}, "ref": "C173", "mm": 16.8, "spp": 128, "lumiere": "Matin clair", "ev": 0.59}, {"id": "G04", "numero": 5, "titre": "Au coude des Lutins", "zone": "Village", "theme": "La devanture des Lutins", "ancien": "Le pan de bois vert et le médaillon bleu situent la boutique. Le petit auvent de la photo et son soubassement de pierre disparaissent derrière une large vitrine sombre dans la restitution.", "travail": "La petite vitrine avance de 19,3 cm. Les retours en bois, les croisillons et un soubassement de pierre lui donnent du relief. Le store se glisse sous le lettrage.", "observer": "Observer le reflet du verre, la tranche de la baie et le passage vers la porte. Le panneau et la rue restent à la même place.", "limite": "La photo confirme la baie en saillie. Sa profondeur et la disposition des marinières sont interprétées.", "details": [["Vitrine", 2650, 1480, 1824], ["Store", 2650, 1020, 1152], ["Soubassement", 2680, 1975, 1136]], "angle": "Même coude", "photo": {"id": "R192", "titre": "Stone houses of the medieval town (village) (32923524635).jpg", "auteur": "Jorge Láscar from Melbourne, Australia", "licence": "CC BY 2.0", "conditions": "https://creativecommons.org/licenses/by/2.0", "source": "https://commons.wikimedia.org/wiki/File:Stone_houses_of_the_medieval_town_(village)_(32923524635).jpg", "origine": "https://github.com/bdubois-builds/mont-saint-michel-3d/blob/55bf89d176108a79489bbb6c978dc06419f677fc/Traverse/References/par-zone/village/maisons-remarquables/commons/facades/cc_6c4f6f2b0e_413.jpg", "traitement": "Orientation, réduction et compression JPEG. Source non incorporée au modèle.", "date": "", "sha256": "35136c7387576c2afe6b032bf7d376f64c5ad468c8c142decc518351c7132e4c"}, "ref": "R192", "mm": 16.8, "spp": 128, "lumiere": "Ciel voilé", "ev": 0.88}, {"id": "J01", "numero": 6, "titre": "Le muret de la montée", "zone": "Montée", "theme": "Le mur au Pot de Cuivre", "ancien": "Les blocs du muret s’agrandissent d’un coup à gauche. Le passage entre le petit appareil et les gros blocs gris se lit même à distance, sous le feuillage.", "travail": "Le parement de la montée a été remplacé sur son axe de 15,45 m. Les 1 704 moellons, les joints et le couronnement suivent la pente de la rue.", "observer": "À gauche, suivre la transition au sortir du lierre. La taille des pierres change progressivement jusqu’au coude.", "limite": "Les irrégularités de chaque pierre sont restituées. La plaque et le décor saisonnier visibles sur la photo ne sont pas reproduits ici.", "details": [["Raccord", 890, 1350, 1632], ["Coude", 1770, 1190, 1220]], "angle": "Même rue", "photo": {"id": "R03", "titre": "Mont Saint-Michel, Frankreich06.jpg", "auteur": "Nikater", "licence": "Public domain", "conditions": "https://commons.wikimedia.org/wiki/File:Mont_Saint-Michel,_Frankreich06.jpg", "source": "https://commons.wikimedia.org/wiki/File:Mont_Saint-Michel,_Frankreich06.jpg", "origine": "V29 • Au Pot de Cuivre, vue depuis le bas", "traitement": "Vignette de consultation V29, reprise sans nouvelle modification.", "date": "", "sha256": "8c7ff0c82f58e9a7bc4471cdc24d1dbcb5fdc6c8c738e6c0561a25601f4f56cd"}, "ref": "R03", "mm": 19.0, "spp": 128, "lumiere": "Ciel voilé", "ev": 0.9}, {"id": "J02", "numero": 7, "titre": "Les marches et les pots", "zone": "Montée", "theme": "Les retours du passage", "ancien": "La végétation déborde sur les dalles de couronnement. À gauche des premières marches, deux bouts de mur se suivent presque bord à bord. La photo montre un seul parement en petits moellons.", "travail": "Le deuxième tronçon compte 3 200 moellons. Le mur transversal a été reculé et les feuillages rentrés vers le jardin. L’intervalle projeté entre les pierres atteint 1,18 m.", "observer": "Les deux abouts desservent une ouverture. Depuis la rue ils paraissent proches. La vue oblique permet de distinguer les deux plans.", "limite": "Le passage reste ouvert dans la maquette. Sa largeur utile entre parements demanderait une cote sur place.", "details": [["Passage", 1945, 1480, 1568], ["Couronnement", 943, 1220, 1408]], "angle": "Même montée", "photo": {"id": "R09", "titre": "Panoramax t127f (haut)", "auteur": "thosam", "licence": "CC BY-SA 4.0", "conditions": "https://creativecommons.org/licenses/by-sa/4.0/", "source": "https://panoramax.openstreetmap.fr/images/a2/40/02/aa/ad03-4a35-82f9-743b934e255c.jpg", "origine": "V29 • Resserrement de la rue", "traitement": "Vignette de consultation V29, reprise sans nouvelle modification.", "date": "", "sha256": "5f0d20c0e355c94f7ba0a813bfcf84a4968f9c7e61f9cf4b11e0d38c3862b341"}, "ref": "R09", "mm": 25, "spp": 128, "lumiere": "Ciel voilé", "ev": 0.85}, {"id": "J03", "numero": 8, "titre": "La Croix de Jérusalem", "zone": "Jardins", "theme": "La pelouse du calvaire", "ancien": "La croix sombre se confond avec le mur. Le gazon forme une nappe pâle ponctuée de brins isolés. La photo montre une pelouse plus dense et un sol nu au pied du calvaire.", "travail": "La pelouse claire et clairsemée laisse place à 50 123 touffes de hauteurs variées. Un lit de terre dégage le pied du mur. Le métal de la croix est éclairci.", "observer": "Suivre les ombres du feuillage sur l’herbe et vérifier le contraste du montant sur les pierres du fond.", "limite": "La teinte du métal et la densité d’herbe dépendent de la saison. La photo ne montre pas l’ensemble du jardin.", "details": [["Pelouse", 1920, 1710, 1824], ["Croix", 1910, 933, 1120]], "angle": "Vue plus large", "photo": {"id": "J014", "titre": "Calvaire des jardins de la Croix de Jérusalem (Le Mont-Saint-Michel).jpg", "auteur": "EdouardHue", "licence": "CC BY-SA 3.0", "conditions": "https://creativecommons.org/licenses/by-sa/3.0", "source": "https://commons.wikimedia.org/wiki/File:Calvaire_des_jardins_de_la_Croix_de_J%C3%A9rusalem_(Le_Mont-Saint-Michel).jpg", "origine": "https://github.com/bdubois-builds/mont-saint-michel-3d/blob/55bf89d176108a79489bbb6c978dc06419f677fc/Traverse/References/par-zone/village/jardins/commons/jardins_014.jpg", "traitement": "Orientation, réduction et compression JPEG.", "date": "", "sha256": "6c86c19523594649b32b4e703f92e9b93d61681d23d158da1bf37a3b6c7fec78"}, "ref": "J014", "mm": 21.5, "spp": 128, "lumiere": "Ciel voilé", "ev": 0.95}, {"id": "J07", "numero": 9, "titre": "Les quatre bancs du jardin sud", "zone": "Jardins", "theme": "Le jardin en surplomb", "ancien": "Les quatre bancs suivent bien le mur. Leurs plages de terre sont très rondes. Au premier plan, le retour du parapet est plus anguleux que sur la photographie.", "travail": "Le mur, ses chaperons et la sous-face du palier suivent une courbe plus douce. Les quatre bancs restent en place. Les zones de terre se prolongent désormais le long du passage.", "observer": "Comparer le décrochement au premier plan et le pied des bancs. Les 207 raccords contrôlés entre chaperons restent jointifs.", "limite": "La perspective aérienne diffère de la photographie. Les contours de terre traduisent une hypothèse de fréquentation.", "details": [["Palier", 2160, 1810, 1792], ["Bancs", 1900, 806, 2208], ["Enclos", 660, 1110, 1264]], "angle": "Vue en plongée", "photo": {"id": "C145", "titre": "Vue extérieur du Mont-Saint-Michel-2009-10-30 02.JPG", "auteur": "Crochet.david (talk)", "licence": "CC BY-SA 3.0", "conditions": "https://creativecommons.org/licenses/by-sa/3.0", "source": "https://commons.wikimedia.org/wiki/File:Vue_ext%C3%A9rieur_du_Mont-Saint-Michel-2009-10-30_02.JPG", "origine": "https://github.com/bdubois-builds/mont-saint-michel-3d/blob/8a6e83c4f9f4e4a5991df14d5159719834753a8d/Traverse/References/par-zone/village/jardins/commons/vues-plongeantes/cc3_abf4c89839.jpg", "traitement": "Copie exacte du fichier de référence dans le dépôt.", "date": "2009-12-13", "sha256": "48c5d66defc60b226096af76b30ab0b517619e2b1d973e983b639f45dba7711a"}, "ref": "C145", "mm": 25.8, "spp": 144, "lumiere": "Matin clair", "ev": 0.12}, {"id": "E04", "numero": 10, "titre": "Le chemin de ronde", "zone": "Remparts", "theme": "Le fil d’eau du chemin de ronde", "ancien": "La fenêtre et le garde-corps encadrent la baie. Le sol de pierre paraît très sec et la jonction au pied du mur reste presque sans relief.", "travail": "Le fil d’eau est creusé de 21 mm dans 18 dalles. Douze pièces de schiste ferment les vides le long de la rive. Le creux reste plus humide au pied du parapet.", "observer": "Suivre la rainure à droite, surtout en bas de l’image. La ligne d’eau reste discrète dans l’ombre.", "limite": "La référence a été prise sur un sol très mouillé. Le soleil du tirage initial est conservé, avec une humidité résiduelle localisée.", "details": [["Cunette", 2440, 1920, 992], ["Dallage", 1800, 1710, 1140], ["Coupes", 2220, 1880, 682]], "angle": "Même chemin", "photo": {"id": "Wm131", "titre": "Panoramax m131 (remparts)", "auteur": "msm50170", "licence": "CC BY-SA 4.0", "conditions": "https://creativecommons.org/licenses/by-sa/4.0/", "source": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/main-pictures/99/f1/bf/5b/389b-4313-92b8-632399cec7eb.jpg", "origine": "remparts/chemin-de-ronde/panoramax/panoramax_m131_99f1bf5b.jpg", "traitement": "Référence du dossier Remparts-Est reproduite sans modification.", "date": "", "sha256": "71113683741ce6dea32053d973221000124b6aba351f85da0a536bbe1adbdcc2"}, "ref": "Wm131", "mm": 22, "spp": 128, "lumiere": "Matin clair", "ev": 0.52}, {"id": "B05", "numero": 11, "titre": "Les maisons sur la courtine", "zone": "Remparts", "theme": "La patine de la courtine", "ancien": "La galerie vitrée domine le chemin de ronde. Des coulures verticales très régulières répètent presque le même motif sur tout le parement.", "travail": "La texture des deux pans a été reprise pour raccourcir les coulures et rompre leur répétition. Le grain du granit reste visible sous les consoles.", "observer": "Suivre le mur sous la galerie vitrée. Les variations de patine sont plus courtes et les joints verticaux restent lisibles.", "limite": "Le dessin des traces d’eau est procédural. La photo donne une échelle de patine sur un secteur voisin.", "details": [["Consoles", 2100, 1690, 1952], ["Joint vertical", 1250, 1760, 1024]], "angle": "Détail comparable", "photo": {"id": "C059", "titre": "Turm Basse 01.jpg", "auteur": "Olaf Meister", "licence": "CC BY-SA 4.0", "conditions": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:Turm_Basse_01.jpg", "origine": "https://github.com/bdubois-builds/mont-saint-michel-3d/blob/8a6e83c4f9f4e4a5991df14d5159719834753a8d/Traverse/References/par-zone/remparts/tour-basse/commons/remparts-tours_071.jpg", "traitement": "Copie exacte du fichier de référence dans le dépôt.", "date": "2022-07-28", "sha256": "f967cde6322aac98320ae880a7741c0c4c984ffacde7ce250b0c7d638c6c2dd8"}, "ref": "C059", "mm": 43, "spp": 152, "lumiere": "Soleil levant", "ev": 0.45}, {"id": "B07", "numero": 12, "titre": "Les Fanils et la tour Gabriel", "zone": "La baie", "theme": "Au pied des Fanils", "ancien": "L’arc muré et les deux hauteurs de toiture sont lisibles. Les assises orangées du soubassement changent brusquement de couleur au raccord du mur gris.", "travail": "318 blocs du soubassement ont été divisés. La pierre reçoit une patine commune à hauteur de marée. Les voussoirs et le retour de l’arc muré suivent le même traitement.", "observer": "Comparer la transition du mur ancien au soubassement puis suivre l’assise jusqu’à l’arc. L’enduit de façade reste plus clair.", "limite": "La marée et la direction du soleil diffèrent sur la photographie. La limite humide reste indicative.", "details": [["Transition", 2280, 1420, 1680], ["Arc muré", 3210, 1390, 1248]], "angle": "De face", "photo": {"id": "C096", "titre": "FranceNormandieLeMontSaintMichelFanilsTourGabriel.jpg", "auteur": "Ikmo-ned", "licence": "CC BY-SA 3.0", "conditions": "https://creativecommons.org/licenses/by-sa/3.0", "source": "https://commons.wikimedia.org/wiki/File:FranceNormandieLeMontSaintMichelFanilsTourGabriel.jpg", "origine": "https://github.com/bdubois-builds/mont-saint-michel-3d/blob/8a6e83c4f9f4e4a5991df14d5159719834753a8d/Traverse/References/par-zone/remparts/tour-gabriel/commons/remparts-tours_106.jpg", "traitement": "Copie exacte du fichier de référence dans le dépôt.", "date": "2009-06-18", "sha256": "127cd6b560f1313bd1c397dfd8262671e4d2ee0984170105770c8d23f35e65df"}, "ref": "C096", "mm": 37, "spp": 160, "lumiere": "Fin d’après-midi", "ev": 0.27}]</script>
+<script>
+'use strict';
+const docs=JSON.parse(document.getElementById('data').textContent),$=s=>document.querySelector(s),
+all=s=>Array.from(document.querySelectorAll(s)), stage=$('#stage'),drag=$('#drag'),src=$('#source');
+let current=0,mode='duo',crop=-1,counter=0,cur;
+const set=(id,t)=>$('#'+id).textContent=t;
+const create=(name,t)=>{let e=document.createElement(name);e.textContent=t;return e};
+function lien(txt,url){
+ const a=create('a',txt);a.href=url;a.target='_blank';a.rel='noopener';return a
+}
+function position(){
+ stage.style.setProperty('--pos',drag.value+'%');
+ drag.setAttribute('aria-valuetext',drag.value+' % avant, '+(100-Number(drag.value))+' % après');
+}
+function cadrer(){
+ const btns=all('#loupes button');
+ btns.forEach((b,j)=>b.setAttribute('aria-pressed',j===crop+1));
+ let tr='none';
+ if(crop>=0&&mode!=='reference'){
+  const [,x,y,w]=cur.details[crop],h=w*9/16,r=3840/w;
+  const l=Math.min(3840-w,Math.max(0,x-w/2)),t=Math.min(2160-h,Math.max(0,y-h/2));
+  tr='translate('+(-100*l/w)+'%,'+(-100*t/h)+'%) scale('+r+')';
+ }
+ [$('#before'),$('#after')].forEach(img=>img.style.transform=tr);
+}
+function afficher(v){
+ mode=v;stage.dataset.mode=mode;
+ all('[data-view]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.view===v));
+ const ref=v==='reference';
+ $('#loupes').hidden=ref;src.hidden=!ref;
+ $('.old').textContent=ref?'Photographie':'Avant · V57';
+ $('.new').textContent=ref?'Rendu · V58':'Après · V58';
+ set('hint',ref?cur.angle+' · Points de vue distincts':v==='duo'?'Glisser le curseur sur l’image':(v==='avant'?'V57 · État initial':'V58 · État repris'));
+ position();cadrer();
+}
+function prendre(i){
+ current=(i+docs.length)%docs.length;cur=docs[current];
+ const key=cur.id,charge=++counter;
+ stage.classList.add('loading');set('load','Chargement des tirages…');
+ crop=-1;drag.value=50;
+ if(location.hash!=='#'+key){try{history.replaceState(null,'','#'+key)}catch{location.hash=key}}
+ document.title=cur.titre+' · Le Mont-Saint-Michel';
+ $('#progress').replaceChildren(String(current+1).padStart(2,'0'),create('span',' / 12'));
+ $('#note').open=false;
+ set('code',key);
+ ['titre','zone','travail','observer','ancien','limite'].forEach(k=>set(k,cur[k]));
+ set('prise',cur.lumiere+'  ·  '+cur.mm.toLocaleString('fr-FR')+' mm  ·  UHD 4K');
+ const p=cur.photo;
+ src.replaceChildren(lien('Ouvrir la photo','References/'+cur.ref+'.jpg'),'  ·  ',lien(p.titre,p.source),' — '+p.auteur+' · ',p.conditions?lien(p.licence,p.conditions):p.licence);
+ $('#orig').href='Avant/'+key+'.jpg';$('#final').href='Apres/'+key+'.jpg';
+ $('#loupes').replaceChildren();
+ ['Vue entière',...cur.details.map(q=>q[0])].forEach((txt,j)=>{
+   let b=create('button',txt);b.className='cut';
+   b.addEventListener('click',()=>{crop=j-1;cadrer()});
+   $('#loupes').append(b);
+ });
+ all('#thumbnails button').forEach((b,j)=>b.setAttribute('aria-current',j===current?'true':'false'));
+ afficher(mode);
+ const charger=(sel,path,txt)=>{
+  let img=$(sel);img.alt=txt+' · '+cur.titre;img.src=path;return img.decode()
+ };
+ Promise.all([charger('#before',$('#orig').href,'V57'),charger('#after',$('#final').href,'V58'),charger('#reference','References/'+cur.ref+'.jpg','Photo de '+p.auteur)])
+ .then(()=>{if(charge===counter)stage.classList.remove('loading')})
+ .catch(()=>{if(charge===counter)set('load','Image indisponible. Ouvrir le dossier décompressé au complet.')});
+}
+function agrandir(force){
+ const ok=force===undefined?!document.body.classList.contains('big'):force;
+ document.body.classList.toggle('big',ok);
+ $('#expand').setAttribute('aria-pressed',ok);
+ const txt=ok?'Réduire l’image':'Agrandir l’image';
+ $('#expand').setAttribute('aria-label',txt);$('#expand').title=txt+' (F)';
+ window.scrollTo(0,0)
+}
+docs.forEach((q,i)=>{
+ let b=create('button',''),img=new Image();
+ img.alt='';img.src='Vignettes/'+q.id+'.jpg';b.title=q.titre;b.setAttribute('aria-label',q.id+' · '+q.titre);
+ b.append(img,create('span',q.id));$('#thumbnails').append(b);
+ b.onclick=()=>{prendre(i);window.scrollTo(0,0)}
+});
+drag.addEventListener('input',position);
+all('[data-view]').forEach(b=>b.onclick=()=>afficher(mode===b.dataset.view&&mode==='reference'?'duo':b.dataset.view));
+$('#prev').onclick=()=>prendre(current-1);
+$('#next').onclick=()=>prendre(current+1);
+$('#expand').onclick=()=>agrandir();
+window.addEventListener('keydown',e=>{
+ if(e.altKey||e.ctrlKey||e.metaKey)return;
+ if(e.key==='Escape')agrandir(false);
+ if(e.key.toLowerCase()==='f')agrandir();
+ if(e.target===drag)return;
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();prendre(current+(e.key==='ArrowRight'?1:-1))}
+ if(['1','2','3','4'].includes(e.key))afficher(['avant','duo','apres','reference'][Number(e.key)-1]);
+});
+function ouvrir(){let i=docs.findIndex(d=>d.id===location.hash.slice(1));prendre(i<0?0:i)}
+window.addEventListener('hashchange',ouvrir);ouvrir();
+</script></body></html>
