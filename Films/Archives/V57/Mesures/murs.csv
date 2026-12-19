@@ -1,0 +1,76 @@
+id,x,y,axe,intervalle_temoin_m,relief_avant,relief_cmn,relief_apres,points_ign,portee_m,intervalle_median_m,ecart_z_median_m,a,b
+M001,-40.35,44.35,SN,0.3,1.16,-0.2,1.16,5,53.55,0.3,0.62,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps"
+M002,44.45,-19.35,OE,0.3,0.83,-0.31,0.83,0,40.12,0.3,1.99,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps"
+M003,-52.45,27.45,SN,0.3,6.51,-0.91,6.51,18,34.84,0.3,0.23,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps"
+M004,56.15,-18.75,OE,0.3,2.99,-0.15,2.99,20,34.83,0.3,1.48,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps"
+M005,26.65,-41.75,SN,0.2,1.05,-0.09,1.05,15,34.08,0.2,1.94,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps"
+M006,-69.55,-67.55,OE,0.4,1.57,-0.82,1.57,24,27.29,0.4,0.41,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps"
+M007,41.55,-80.25,SN,0.3,0.73,0.0,0.73,15,27.29,0.3,0.61,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps"
+M008,54.25,-16.15,SN,0.2,0.99,-0.01,0.99,2,24.43,0.2,1.98,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps"
+M009,56.65,-24.65,SN,0.4,2.04,-0.04,2.04,7,24.35,0.4,0.62,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps"
+M010,-77.25,21.35,SN,0.3,1.44,-0.01,1.44,24,23.99,0.3,0.29,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps"
+M011,67.05,-74.05,SN,0.4,1.1,-0.01,1.1,14,22.08,0.4,0.23,"Murets, terrasses et garde-corps",Murs • 065.0 • M60
+M012,15.65,-35.45,SN,0.3,0.83,-0.51,0.83,0,19.87,0.3,1.99,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps"
+M013,-72.95,32.55,SN,0.2,1.26,0.0,1.26,18,18.25,0.2,0.89,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps"
+M014,11.15,-36.55,SN,0.7,0.88,-0.04,0.88,0,17.32,0.7,0.02,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps"
+M015,71.95,-108.85,SN,0.6,6.18,-0.0,6.18,20,14.69,0.6,0.12,"Murets, terrasses et garde-corps",Pavés des venelles et courtines • 4
+M016,31.55,53.15,SN,0.2,1.66,-0.09,1.66,1,12.99,0.2,0.41,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps"
+M017,-51.55,-82.75,SN,0.4,1.63,-0.01,1.63,29,11.92,0.4,0.13,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps"
+M018,57.95,8.55,OE,0.2,3.5,-0.66,3.5,23,11.45,0.2,1.61,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps"
+M019,-58.25,9.45,SN,0.2,1.39,-1.33,1.39,4,11.44,0.2,0.52,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps"
+M020,41.05,-58.15,SN,0.2,0.97,-3.95,0.97,25,10.02,0.2,1.38,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps"
+M021,-73.65,17.45,SN,0.2,0.94,-0.0,0.94,32,9.85,0.2,0.51,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps"
+M022,86.55,-6.75,OE,0.5,2.88,-0.0,2.88,34,9.17,0.5,0.67,Murs • 090.0 • M05,Pavés des venelles et courtines • 4
+M023,-93.45,18.55,OE,0.4,0.7,-0.05,0.7,26,8.73,0.4,0.95,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps"
+M024,100.45,-14.85,OE,0.3,0.58,-0.44,0.58,39,8.7,0.3,1.68,Murs • 089.0 • M14,Pavés des venelles et courtines • 4
+M025,-67.75,3.75,SN,0.2,1.17,-0.01,1.17,35,7.75,0.2,0.5,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps"
+M026,114.75,39.05,SN,0.9,1.84,0.0,1.84,24,7.63,0.9,1.39,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps"
+M027,97.75,-16.85,OE,0.5,1.33,-0.01,1.33,32,7.41,0.5,0.26,"Murets, terrasses et garde-corps",V24 • 02   Chaperons et piédroits • arêtes
+M028,-82.85,11.05,SN,0.3,1.89,-0.03,1.89,4,7.33,0.3,0.75,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps"
+M029,55.35,-59.15,SN,0.3,0.49,-1.12,0.49,35,7.22,0.3,1.08,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps"
+M030,-10.65,-92.75,SN,0.5,0.33,0.0,0.33,24,7.22,0.5,1.27,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps"
+M031,-95.15,-42.15,OE,0.3,0.71,-0.09,0.71,4,6.9,0.3,0.65,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps"
+M032,70.05,30.95,SN,0.2,1.53,0.0,1.53,14,6.39,0.5,1.02,"Murets, terrasses et garde-corps",Murs • 112.0 • M08
+M033,-84.15,-74.95,OE,0.3,0.62,-0.01,0.62,51,6.38,0.3,0.51,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps"
+M034,81.15,-7.75,OE,0.3,1.95,-0.0,1.95,44,6.3,0.3,0.8,"Murets, terrasses et garde-corps",Pavés des venelles et courtines • 4
+M035,62.85,-50.85,OE,0.2,1.34,0.04,1.34,1,5.8,0.2,1.64,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps"
+M036,54.55,18.65,OE,0.4,3.74,-0.0,3.74,20,5.77,0.4,0.76,"Murets, terrasses et garde-corps",Pavés des venelles et courtines • 4
+M037,46.95,-28.65,SN,0.6,0.96,-0.12,0.96,16,5.58,0.6,1.99,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps"
+M038,-7.45,51.55,SN,0.3,0.96,-0.05,0.96,11,5.41,0.3,0.1,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps"
+M039,-98.55,-48.05,SN,0.4,0.86,-1.51,0.86,14,4.96,0.45,0.2,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps"
+M040,59.75,-51.35,SN,0.5,0.99,0.03,0.99,6,4.9,0.5,1.08,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps"
+M041,79.65,-7.35,OE,0.4,0.27,-0.0,0.27,38,4.77,0.4,0.84,Murs • 092.0 • M132,Pavés des venelles et courtines • 4
+M042,-84.55,-57.15,OE,0.3,0.78,-0.02,0.78,22,4.7,0.3,0.41,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps"
+M043,-71.65,8.45,SN,0.2,0.69,-0.56,0.69,21,4.68,0.2,0.75,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps"
+M044,16.65,54.75,SN,0.2,0.64,0.3,0.64,10,4.55,0.2,0.28,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps"
+M045,80.45,-27.95,OE,0.2,2.09,-0.2,2.09,33,4.49,0.2,0.98,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps"
+M046,-68.05,13.95,OE,0.2,1.58,-0.59,1.58,3,4.2,0.2,0.7,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps"
+M047,84.45,-16.15,OE,0.3,1.0,-0.11,1.0,44,4.13,0.4,0.75,"Murets, terrasses et garde-corps",Pavés des venelles et courtines • 4
+M048,43.45,52.15,SN,0.3,2.09,0.01,2.09,23,4.05,0.3,0.31,"Murets, terrasses et garde-corps",Murs • 115.0 • M136
+M049,-86.35,33.05,SN,0.2,0.24,-0.01,0.24,18,4.02,0.25,1.88,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps"
+M050,-100.85,-52.05,OE,0.4,1.13,-0.0,1.13,28,3.65,0.45,0.47,"Murets, terrasses et garde-corps",Pavés des venelles et courtines • 4
+M051,63.75,-80.55,OE,0.6,0.85,-0.0,0.85,17,3.61,0.6,0.59,Murs • 058.0 • M108,Pavés des venelles et courtines • 4
+M052,-31.35,-78.15,OE,0.2,1.48,0.03,1.48,0,3.58,0.2,1.76,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps"
+M053,83.55,-22.55,OE,0.2,0.25,0.0,0.25,17,3.55,0.25,0.83,Murs • 087.0 • M123,Pavés des venelles et courtines • 4
+M054,4.95,58.95,SN,0.2,0.49,-0.02,0.49,6,3.45,0.3,0.6,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps"
+M055,54.65,33.65,OE,1.0,0.99,0.01,0.99,18,3.44,1.0,0.36,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps"
+M056,39.55,-73.85,SN,0.6,0.87,-0.02,0.87,0,3.42,0.6,0.11,"Murets, terrasses et garde-corps",Murs • 066.0 • M107
+M057,-54.05,-84.75,SN,0.2,0.72,-0.0,0.72,8,3.36,0.2,1.42,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps"
+M058,45.65,-52.35,OE,0.3,0.49,0.34,0.49,8,3.33,0.3,0.29,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps"
+M059,-100.45,15.45,OE,0.3,0.56,-0.09,0.56,20,3.3,0.3,0.22,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps"
+M060,58.55,16.15,OE,0.8,0.96,-0.21,0.96,31,3.21,0.8,0.77,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps"
+M061,48.05,-64.55,SN,0.3,0.92,-2.98,0.92,22,3.1,0.3,0.59,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps"
+M062,114.25,39.95,SN,0.3,1.24,-0.09,1.24,16,3.04,0.3,1.11,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps"
+M063,36.25,-43.95,SN,0.8,0.61,0.02,0.61,14,2.83,0.8,0.26,Murs • 071.0 • M78,Murs • 072.0 • M78
+M064,45.65,-53.65,OE,0.9,1.02,-0.22,1.02,6,2.69,0.95,0.22,"Murets, terrasses et garde-corps",Murs • 070.0 • M77
+M065,-6.15,-91.75,OE,0.5,0.5,-0.02,0.5,5,2.67,0.5,1.98,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps"
+M066,-95.05,25.85,OE,0.3,0.52,-0.22,0.52,22,2.66,0.3,1.32,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps"
+M067,79.85,-2.65,OE,0.7,2.87,-0.28,2.87,22,2.59,0.7,0.45,"Murets, terrasses et garde-corps",Pavés des venelles et courtines • 4
+M068,77.05,-64.65,OE,0.5,1.14,-0.11,1.14,27,2.54,0.5,0.31,Murs • 124.0 • M178,Murs • 124.0 • M178
+M069,105.85,12.45,SN,0.4,0.94,0.0,0.94,10,2.5,0.4,1.25,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps"
+M070,85.45,-0.05,OE,0.2,1.58,-0.65,1.58,20,2.47,0.3,1.43,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps"
+M071,-69.15,-51.35,OE,0.2,0.68,-0.03,0.68,9,2.41,0.2,0.85,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps"
+M072,-2.65,-93.25,OE,0.2,0.66,-0.02,0.66,3,2.36,0.2,0.78,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps"
+M073,-68.35,9.15,OE,0.2,0.86,-0.01,0.86,23,2.31,0.2,0.12,"Murets, terrasses et garde-corps",Murs • 032.0 • M56
+M074,53.15,40.95,OE,0.6,1.01,0.0,1.01,23,2.18,0.6,0.29,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps"
+M075,-1.15,52.75,SN,0.3,0.87,-0.01,0.87,12,2.04,0.3,0.3,"Murets, terrasses et garde-corps","Murets, terrasses et garde-corps"

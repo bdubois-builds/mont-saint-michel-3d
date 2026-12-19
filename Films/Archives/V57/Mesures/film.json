@@ -1,0 +1,24 @@
+{
+ "codec_name": "h264",
+ "width": 640,
+ "height": 360,
+ "pix_fmt": "yuv420p",
+ "r_frame_rate": "20/1",
+ "duration": "9.000000",
+ "nb_read_frames": "180",
+ "sha256": "45aa7e197a64526b7fb48b969e40f799810e2ea9eb227ebec41ceb4952f4b71d",
+ "chapitres": [
+  [
+   "01 · La baie",
+   0.0
+  ],
+  [
+   "02 · La tour Gabriel",
+   3.0
+  ],
+  [
+   "03 · Le chevet",
+   6.0
+  ]
+ ]
+}

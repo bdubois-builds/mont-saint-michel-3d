@@ -1,0 +1,542 @@
+[
+  {
+    "id": "A07",
+    "numero": 1,
+    "titre": "La couronne du chevet",
+    "zone": "Abbaye",
+    "theme": "Sous les pinacles",
+    "ancien": "Des fragments triangulaires émergent d’une toiture plate en bas à droite. Les rayons lancés à travers cette zone touchent alternativement les objets Merveille et Descente.",
+    "travail": "Deux masques isolent les fragments de la Merveille. La terrasse reçoit une couverture métallique à joints debout, un chéneau latéral et 147 pierres au fond.",
+    "observer": "Le repère (2 867, 1 969) touche le métal. Les pinacles, la façade et leurs ombres restent des témoins pour comparer les deux états.",
+    "limite": "La photographie montre le chevet depuis le bas. Le dessin des feuilles, la rive et le chéneau latéral restent à confirmer sur une vue plongeante.",
+    "details": [
+      [
+        "Couverture",
+        2867,
+        1909,
+        880
+      ],
+      [
+        "Pinacle témoin",
+        1120,
+        920,
+        1200
+      ]
+    ],
+    "angle": "Vue surélevée",
+    "photo": {
+      "id": "C240",
+      "titre": "Mont Saint Michel 2019 13.jpg",
+      "auteur": "Selmoval",
+      "licence": "CC BY-SA 4.0",
+      "conditions": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mont_Saint_Michel_2019_13.jpg",
+      "origine": "https://github.com/bdubois-builds/mont-saint-michel-3d/blob/8a6e83c4f9f4e4a5991df14d5159719834753a8d/Traverse/References/par-zone/abbaye/exterieur/vues-generales-abbaye/commons/abbaye-exterieur-divers_060.jpg",
+      "traitement": "Copie exacte du fichier de référence dans le dépôt.",
+      "date": "2019-08-09",
+      "sha256": "e7ef9e01d818cc78984ff0760669954de5a43d365245188a680c65cd7e3eec0e"
+    },
+    "ref": "C240",
+    "mm": 49.7,
+    "spp": 144,
+    "lumiere": "Soleil levant",
+    "ev": 0.15
+  },
+  {
+    "id": "I01",
+    "numero": 2,
+    "titre": "L’allée de la nef",
+    "zone": "Abbaye",
+    "theme": "La lumière dans la nef",
+    "ancien": "Les bancs et les piles conduisent au chœur. L’allée très claire attire davantage le regard que sur la photographie, où de petites zones polies accrochent la lumière.",
+    "travail": "Les 574 dalles ont reçu de petites variations de hauteur et de teinte. La bande de passage conserve des reflets ponctuels. Onze éclairages d’appoint intérieurs ont été atténués.",
+    "observer": "Suivre le reflet entre les bancs jusqu’au chœur, puis comparer le détail de la pierre dans les bas-côtés.",
+    "limite": "Le cliché de référence expose davantage les vitraux. Le contraste entre les baies et les bancs reste à juger pendant le travelling.",
+    "details": [
+      [
+        "Dalles",
+        1925,
+        1820,
+        1408
+      ],
+      [
+        "Chœur",
+        1920,
+        965,
+        1104
+      ]
+    ],
+    "angle": "Même axe",
+    "photo": {
+      "id": "L10",
+      "titre": "Interior of Abbatiale de Mont Saint-Michel 02.jpg",
+      "auteur": "John Samuel",
+      "licence": "CC BY-SA 4.0",
+      "conditions": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Interior_of_Abbatiale_de_Mont_Saint-Michel_02.jpg",
+      "origine": "https://github.com/bdubois-builds/mont-saint-michel-3d/blob/8a6e83c4f9f4e4a5991df14d5159719834753a8d/Traverse/References/par-zone/abbaye/interieur/eglise-nef/commons/abbatiale-interieur_031.jpg",
+      "traitement": "Copie exacte du fichier de référence dans le dépôt.",
+      "date": "2012-12-23",
+      "sha256": "9f1693f6b4bb1d13b9b565805f521ddbe4bee928ab1cba1fee627f0a3076977b"
+    },
+    "ref": "L10",
+    "mm": 16,
+    "spp": 144,
+    "lumiere": "Matin clair",
+    "ev": 0.03
+  },
+  {
+    "id": "E02",
+    "numero": 3,
+    "titre": "Au pied de la Merveille",
+    "zone": "Ascension",
+    "theme": "Vers la Merveille",
+    "ancien": "L’escalier de droite guide l’œil jusqu’au chevet. Les longues pierres du parapet sont beaucoup plus marquées que la maçonnerie de la tour.",
+    "travail": "Le parapet de droite présente 515 pierres au relief réduit, dont 222 divisées. Les nez de marches accrochent une lumière plus douce. Des cymbalaires occupent quelques joints au pied du mur.",
+    "observer": "Comparer la taille des blocs du premier plan avec les assises de la tour, puis remonter le bord des marches.",
+    "limite": "La végétation de la photo masque une partie de la maçonnerie. La forme des petites pierres reste une interprétation.",
+    "details": [
+      [
+        "Parement",
+        3075,
+        1800,
+        1328
+      ],
+      [
+        "Marches",
+        3110,
+        1495,
+        880
+      ]
+    ],
+    "angle": "Axe voisin",
+    "photo": {
+      "id": "C191",
+      "titre": "Il Monastero di Mont Saint Michel - panoramio.jpg",
+      "auteur": "Itto Ogami",
+      "licence": "CC BY 3.0",
+      "conditions": "https://creativecommons.org/licenses/by/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Il_Monastero_di_Mont_Saint_Michel_-_panoramio.jpg",
+      "origine": "https://github.com/bdubois-builds/mont-saint-michel-3d/blob/8a6e83c4f9f4e4a5991df14d5159719834753a8d/Traverse/References/par-zone/abbaye/exterieur/chevet-arcs-boutants/commons/pinacles/cc4_f76f32d8cb.jpg",
+      "traitement": "Copie exacte du fichier de référence dans le dépôt.",
+      "date": "",
+      "sha256": "0a84ac5fb67ed99b1fb04b85d5bea75959b021c154f7cd22d3398f2a102533a9"
+    },
+    "ref": "C191",
+    "mm": 18.0,
+    "spp": 128,
+    "lumiere": "Matin clair",
+    "ev": 0.43
+  },
+  {
+    "id": "V02",
+    "numero": 4,
+    "titre": "Le porche de Saint-Pierre",
+    "zone": "Village",
+    "theme": "Le seuil de Saint-Pierre",
+    "ancien": "La statue, le pignon et les marches se répondent bien. Le vantail paraît rose vif. Une petite fente sombre coupe le couronnement du muret à gauche des marches claires.",
+    "travail": "Le chêne carmin est plus sombre. Six assises ferment le joint le long de l’escalier. À gauche, 420 ardoises suivent les quatre pans de la croupe.",
+    "observer": "La marche et son parapet se rejoignent au pixel (1 530, 1 930). Sous le porche, les ferrures se détachent sur le bois.",
+    "limite": "La porte est ouverte sur la photo. La patine du vantail fermé et le dessous de la rive restent des choix de restitution.",
+    "details": [
+      [
+        "Vantail",
+        2078,
+        1190,
+        1232
+      ],
+      [
+        "Joint des marches",
+        1550,
+        1900,
+        736
+      ],
+      [
+        "Toiture",
+        575,
+        536,
+        768
+      ]
+    ],
+    "angle": "Axe voisin",
+    "photo": {
+      "id": "C173",
+      "titre": "Eglise Saint-Pierre du Mont Saint-Michel.jpg",
+      "auteur": "paterm",
+      "licence": "CC BY-SA 3.0",
+      "conditions": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Eglise_Saint-Pierre_du_Mont_Saint-Michel.jpg",
+      "origine": "https://github.com/bdubois-builds/mont-saint-michel-3d/blob/8a6e83c4f9f4e4a5991df14d5159719834753a8d/Traverse/References/par-zone/village/saint-pierre-cimetiere/commons/village-saint-pierre-cimetiere_034.jpg",
+      "traitement": "Copie exacte du fichier de référence dans le dépôt.",
+      "date": "2015-07-11",
+      "sha256": "c6b0824e935487b20f6fe61ad9b2b41ddc222e26e399183eb70911343fa74b92"
+    },
+    "ref": "C173",
+    "mm": 16.8,
+    "spp": 128,
+    "lumiere": "Matin clair",
+    "ev": 0.59
+  },
+  {
+    "id": "G04",
+    "numero": 5,
+    "titre": "Au coude des Lutins",
+    "zone": "Village",
+    "theme": "La devanture des Lutins",
+    "ancien": "Le pan de bois vert et le médaillon bleu situent la boutique. Le petit auvent de la photo et son soubassement de pierre disparaissent derrière une large vitrine sombre dans la restitution.",
+    "travail": "La petite vitrine avance de 19,3 cm. Les retours en bois, les croisillons et un soubassement de pierre lui donnent du relief. Le store se glisse sous le lettrage.",
+    "observer": "Observer le reflet du verre, la tranche de la baie et le passage vers la porte. Le panneau et la rue restent à la même place.",
+    "limite": "La photo confirme la baie en saillie. Sa profondeur et la disposition des marinières sont interprétées.",
+    "details": [
+      [
+        "Vitrine",
+        2650,
+        1480,
+        1824
+      ],
+      [
+        "Store",
+        2650,
+        1020,
+        1152
+      ],
+      [
+        "Soubassement",
+        2680,
+        1975,
+        1136
+      ]
+    ],
+    "angle": "Même coude",
+    "photo": {
+      "id": "R192",
+      "titre": "Stone houses of the medieval town (village) (32923524635).jpg",
+      "auteur": "Jorge Láscar from Melbourne, Australia",
+      "licence": "CC BY 2.0",
+      "conditions": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Stone_houses_of_the_medieval_town_(village)_(32923524635).jpg",
+      "origine": "https://github.com/bdubois-builds/mont-saint-michel-3d/blob/55bf89d176108a79489bbb6c978dc06419f677fc/Traverse/References/par-zone/village/maisons-remarquables/commons/facades/cc_6c4f6f2b0e_413.jpg",
+      "traitement": "Orientation, réduction et compression JPEG. Source non incorporée au modèle.",
+      "date": "",
+      "sha256": "35136c7387576c2afe6b032bf7d376f64c5ad468c8c142decc518351c7132e4c"
+    },
+    "ref": "R192",
+    "mm": 16.8,
+    "spp": 128,
+    "lumiere": "Ciel voilé",
+    "ev": 0.88
+  },
+  {
+    "id": "J01",
+    "numero": 6,
+    "titre": "Le muret de la montée",
+    "zone": "Montée",
+    "theme": "Le mur au Pot de Cuivre",
+    "ancien": "Les blocs du muret s’agrandissent d’un coup à gauche. Le passage entre le petit appareil et les gros blocs gris se lit même à distance, sous le feuillage.",
+    "travail": "Le parement de la montée a été remplacé sur son axe de 15,45 m. Les 1 704 moellons, les joints et le couronnement suivent la pente de la rue.",
+    "observer": "À gauche, suivre la transition au sortir du lierre. La taille des pierres change progressivement jusqu’au coude.",
+    "limite": "Les irrégularités de chaque pierre sont restituées. La plaque et le décor saisonnier visibles sur la photo ne sont pas reproduits ici.",
+    "details": [
+      [
+        "Raccord",
+        890,
+        1350,
+        1632
+      ],
+      [
+        "Coude",
+        1770,
+        1190,
+        1220
+      ]
+    ],
+    "angle": "Même rue",
+    "photo": {
+      "id": "R03",
+      "titre": "Mont Saint-Michel, Frankreich06.jpg",
+      "auteur": "Nikater",
+      "licence": "Public domain",
+      "conditions": "https://commons.wikimedia.org/wiki/File:Mont_Saint-Michel,_Frankreich06.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Mont_Saint-Michel,_Frankreich06.jpg",
+      "origine": "V29 • Au Pot de Cuivre, vue depuis le bas",
+      "traitement": "Vignette de consultation V29, reprise sans nouvelle modification.",
+      "date": "",
+      "sha256": "8c7ff0c82f58e9a7bc4471cdc24d1dbcb5fdc6c8c738e6c0561a25601f4f56cd"
+    },
+    "ref": "R03",
+    "mm": 19.0,
+    "spp": 128,
+    "lumiere": "Ciel voilé",
+    "ev": 0.9
+  },
+  {
+    "id": "J02",
+    "numero": 7,
+    "titre": "Les marches et les pots",
+    "zone": "Montée",
+    "theme": "Les retours du passage",
+    "ancien": "La végétation déborde sur les dalles de couronnement. À gauche des premières marches, deux bouts de mur se suivent presque bord à bord. La photo montre un seul parement en petits moellons.",
+    "travail": "Le deuxième tronçon compte 3 200 moellons. Le mur transversal a été reculé et les feuillages rentrés vers le jardin. L’intervalle projeté entre les pierres atteint 1,18 m.",
+    "observer": "Les deux abouts desservent une ouverture. Depuis la rue ils paraissent proches. La vue oblique permet de distinguer les deux plans.",
+    "limite": "Le passage reste ouvert dans la maquette. Sa largeur utile entre parements demanderait une cote sur place.",
+    "details": [
+      [
+        "Passage",
+        1945,
+        1480,
+        1568
+      ],
+      [
+        "Couronnement",
+        943,
+        1220,
+        1408
+      ]
+    ],
+    "angle": "Même montée",
+    "photo": {
+      "id": "R09",
+      "titre": "Panoramax t127f (haut)",
+      "auteur": "thosam",
+      "licence": "CC BY-SA 4.0",
+      "conditions": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://panoramax.openstreetmap.fr/images/a2/40/02/aa/ad03-4a35-82f9-743b934e255c.jpg",
+      "origine": "V29 • Resserrement de la rue",
+      "traitement": "Vignette de consultation V29, reprise sans nouvelle modification.",
+      "date": "",
+      "sha256": "5f0d20c0e355c94f7ba0a813bfcf84a4968f9c7e61f9cf4b11e0d38c3862b341"
+    },
+    "ref": "R09",
+    "mm": 25,
+    "spp": 128,
+    "lumiere": "Ciel voilé",
+    "ev": 0.85
+  },
+  {
+    "id": "J03",
+    "numero": 8,
+    "titre": "La Croix de Jérusalem",
+    "zone": "Jardins",
+    "theme": "La pelouse du calvaire",
+    "ancien": "La croix sombre se confond avec le mur. Le gazon forme une nappe pâle ponctuée de brins isolés. La photo montre une pelouse plus dense et un sol nu au pied du calvaire.",
+    "travail": "La pelouse claire et clairsemée laisse place à 50 123 touffes de hauteurs variées. Un lit de terre dégage le pied du mur. Le métal de la croix est éclairci.",
+    "observer": "Suivre les ombres du feuillage sur l’herbe et vérifier le contraste du montant sur les pierres du fond.",
+    "limite": "La teinte du métal et la densité d’herbe dépendent de la saison. La photo ne montre pas l’ensemble du jardin.",
+    "details": [
+      [
+        "Pelouse",
+        1920,
+        1710,
+        1824
+      ],
+      [
+        "Croix",
+        1910,
+        933,
+        1120
+      ]
+    ],
+    "angle": "Vue plus large",
+    "photo": {
+      "id": "J014",
+      "titre": "Calvaire des jardins de la Croix de Jérusalem (Le Mont-Saint-Michel).jpg",
+      "auteur": "EdouardHue",
+      "licence": "CC BY-SA 3.0",
+      "conditions": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Calvaire_des_jardins_de_la_Croix_de_J%C3%A9rusalem_(Le_Mont-Saint-Michel).jpg",
+      "origine": "https://github.com/bdubois-builds/mont-saint-michel-3d/blob/55bf89d176108a79489bbb6c978dc06419f677fc/Traverse/References/par-zone/village/jardins/commons/jardins_014.jpg",
+      "traitement": "Orientation, réduction et compression JPEG.",
+      "date": "",
+      "sha256": "6c86c19523594649b32b4e703f92e9b93d61681d23d158da1bf37a3b6c7fec78"
+    },
+    "ref": "J014",
+    "mm": 21.5,
+    "spp": 128,
+    "lumiere": "Ciel voilé",
+    "ev": 0.95
+  },
+  {
+    "id": "J07",
+    "numero": 9,
+    "titre": "Les quatre bancs du jardin sud",
+    "zone": "Jardins",
+    "theme": "Le jardin en surplomb",
+    "ancien": "Les quatre bancs suivent bien le mur. Leurs plages de terre sont très rondes. Au premier plan, le retour du parapet est plus anguleux que sur la photographie.",
+    "travail": "Le mur, ses chaperons et la sous-face du palier suivent une courbe plus douce. Les quatre bancs restent en place. Les zones de terre se prolongent désormais le long du passage.",
+    "observer": "Comparer le décrochement au premier plan et le pied des bancs. Les 207 raccords contrôlés entre chaperons restent jointifs.",
+    "limite": "La perspective aérienne diffère de la photographie. Les contours de terre traduisent une hypothèse de fréquentation.",
+    "details": [
+      [
+        "Palier",
+        2160,
+        1810,
+        1792
+      ],
+      [
+        "Bancs",
+        1900,
+        806,
+        2208
+      ],
+      [
+        "Enclos",
+        660,
+        1110,
+        1264
+      ]
+    ],
+    "angle": "Vue en plongée",
+    "photo": {
+      "id": "C145",
+      "titre": "Vue extérieur du Mont-Saint-Michel-2009-10-30 02.JPG",
+      "auteur": "Crochet.david (talk)",
+      "licence": "CC BY-SA 3.0",
+      "conditions": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Vue_ext%C3%A9rieur_du_Mont-Saint-Michel-2009-10-30_02.JPG",
+      "origine": "https://github.com/bdubois-builds/mont-saint-michel-3d/blob/8a6e83c4f9f4e4a5991df14d5159719834753a8d/Traverse/References/par-zone/village/jardins/commons/vues-plongeantes/cc3_abf4c89839.jpg",
+      "traitement": "Copie exacte du fichier de référence dans le dépôt.",
+      "date": "2009-12-13",
+      "sha256": "48c5d66defc60b226096af76b30ab0b517619e2b1d973e983b639f45dba7711a"
+    },
+    "ref": "C145",
+    "mm": 25.8,
+    "spp": 144,
+    "lumiere": "Matin clair",
+    "ev": 0.12
+  },
+  {
+    "id": "E04",
+    "numero": 10,
+    "titre": "Le chemin de ronde",
+    "zone": "Remparts",
+    "theme": "Le fil d’eau du chemin de ronde",
+    "ancien": "La fenêtre et le garde-corps encadrent la baie. Le sol de pierre paraît très sec et la jonction au pied du mur reste presque sans relief.",
+    "travail": "Le fil d’eau est creusé de 21 mm dans 18 dalles. Douze pièces de schiste ferment les vides le long de la rive. Le creux reste plus humide au pied du parapet.",
+    "observer": "Suivre la rainure à droite, surtout en bas de l’image. La ligne d’eau reste discrète dans l’ombre.",
+    "limite": "La référence a été prise sur un sol très mouillé. Le soleil du tirage initial est conservé, avec une humidité résiduelle localisée.",
+    "details": [
+      [
+        "Cunette",
+        2440,
+        1920,
+        992
+      ],
+      [
+        "Dallage",
+        1800,
+        1710,
+        1140
+      ],
+      [
+        "Coupes",
+        2220,
+        1880,
+        682
+      ]
+    ],
+    "angle": "Même chemin",
+    "photo": {
+      "id": "Wm131",
+      "titre": "Panoramax m131 (remparts)",
+      "auteur": "msm50170",
+      "licence": "CC BY-SA 4.0",
+      "conditions": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/main-pictures/99/f1/bf/5b/389b-4313-92b8-632399cec7eb.jpg",
+      "origine": "remparts/chemin-de-ronde/panoramax/panoramax_m131_99f1bf5b.jpg",
+      "traitement": "Référence du dossier Remparts-Est reproduite sans modification.",
+      "date": "",
+      "sha256": "71113683741ce6dea32053d973221000124b6aba351f85da0a536bbe1adbdcc2"
+    },
+    "ref": "Wm131",
+    "mm": 22,
+    "spp": 128,
+    "lumiere": "Matin clair",
+    "ev": 0.52
+  },
+  {
+    "id": "B05",
+    "numero": 11,
+    "titre": "Les maisons sur la courtine",
+    "zone": "Remparts",
+    "theme": "La patine de la courtine",
+    "ancien": "La galerie vitrée domine le chemin de ronde. Des coulures verticales très régulières répètent presque le même motif sur tout le parement.",
+    "travail": "La texture des deux pans a été reprise pour raccourcir les coulures et rompre leur répétition. Le grain du granit reste visible sous les consoles.",
+    "observer": "Suivre le mur sous la galerie vitrée. Les variations de patine sont plus courtes et les joints verticaux restent lisibles.",
+    "limite": "Le dessin des traces d’eau est procédural. La photo donne une échelle de patine sur un secteur voisin.",
+    "details": [
+      [
+        "Consoles",
+        2100,
+        1690,
+        1952
+      ],
+      [
+        "Joint vertical",
+        1250,
+        1760,
+        1024
+      ]
+    ],
+    "angle": "Détail comparable",
+    "photo": {
+      "id": "C059",
+      "titre": "Turm Basse 01.jpg",
+      "auteur": "Olaf Meister",
+      "licence": "CC BY-SA 4.0",
+      "conditions": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Turm_Basse_01.jpg",
+      "origine": "https://github.com/bdubois-builds/mont-saint-michel-3d/blob/8a6e83c4f9f4e4a5991df14d5159719834753a8d/Traverse/References/par-zone/remparts/tour-basse/commons/remparts-tours_071.jpg",
+      "traitement": "Copie exacte du fichier de référence dans le dépôt.",
+      "date": "2022-07-28",
+      "sha256": "f967cde6322aac98320ae880a7741c0c4c984ffacde7ce250b0c7d638c6c2dd8"
+    },
+    "ref": "C059",
+    "mm": 43,
+    "spp": 152,
+    "lumiere": "Soleil levant",
+    "ev": 0.45
+  },
+  {
+    "id": "B07",
+    "numero": 12,
+    "titre": "Les Fanils et la tour Gabriel",
+    "zone": "La baie",
+    "theme": "Au pied des Fanils",
+    "ancien": "L’arc muré et les deux hauteurs de toiture sont lisibles. Les assises orangées du soubassement changent brusquement de couleur au raccord du mur gris.",
+    "travail": "318 blocs du soubassement ont été divisés. La pierre reçoit une patine commune à hauteur de marée. Les voussoirs et le retour de l’arc muré suivent le même traitement.",
+    "observer": "Comparer la transition du mur ancien au soubassement puis suivre l’assise jusqu’à l’arc. L’enduit de façade reste plus clair.",
+    "limite": "La marée et la direction du soleil diffèrent sur la photographie. La limite humide reste indicative.",
+    "details": [
+      [
+        "Transition",
+        2280,
+        1420,
+        1680
+      ],
+      [
+        "Arc muré",
+        3210,
+        1390,
+        1248
+      ]
+    ],
+    "angle": "De face",
+    "photo": {
+      "id": "C096",
+      "titre": "FranceNormandieLeMontSaintMichelFanilsTourGabriel.jpg",
+      "auteur": "Ikmo-ned",
+      "licence": "CC BY-SA 3.0",
+      "conditions": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:FranceNormandieLeMontSaintMichelFanilsTourGabriel.jpg",
+      "origine": "https://github.com/bdubois-builds/mont-saint-michel-3d/blob/8a6e83c4f9f4e4a5991df14d5159719834753a8d/Traverse/References/par-zone/remparts/tour-gabriel/commons/remparts-tours_106.jpg",
+      "traitement": "Copie exacte du fichier de référence dans le dépôt.",
+      "date": "2009-06-18",
+      "sha256": "127cd6b560f1313bd1c397dfd8262671e4d2ee0984170105770c8d23f35e65df"
+    },
+    "ref": "C096",
+    "mm": 37,
+    "spp": 160,
+    "lumiere": "Fin d’après-midi",
+    "ev": 0.27
+  }
+]
