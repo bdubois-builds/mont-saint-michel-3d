@@ -1,0 +1,35 @@
+﻿classe;voie;nom;bande;station;debut;fin;x_m;y_m;z_contact_m;z_axe_m;x_L93_m;y_L93_m;saut_m;hauteur_relative_m;normale_z_abs;objet;plans_meme_voie
+haut;w948635360;;droite;24;24;24;94.455;-21.4074;27.93;27.4628;367854.455;6846788.5926;;0.4672;0.924;V24 • 04   Croix et emmarchement • arêtes;P034
+ressaut;w949028513;Ruelle de l’Église;droite;17;17;17;108.5713;5.4958;19.6432;19.7819;367868.5713;6846815.4958;-0.2721;-0.1387;0.9971;Pavés et marches • réseau public;P027
+ressaut;w949681037;;gauche;4;4;4;-34.2929;33.4062;59.6637;59.5501;367725.7071;6846843.4062;-0.2785;0.1136;0.9993;Marches • pierres et nez adoucis;P049
+ressaut;w949712892;;gauche;23;23;23;-34.2675;33.5304;59.6631;59.9151;367725.7325;6846843.5304;-0.2652;-0.252;0.9992;Marches • pierres et nez adoucis;P049
+ressaut;w949713956;;droite;13;13;13;-37.2259;32.6664;58.4814;58.2196;367722.7741;6846842.6664;0.2502;0.2618;0.9314;V26 • Jardin haut • parement sous la promenade;P049
+pente;w1416099780;Chemin de la Montée aux Poulains;droite;38;37;38;-87.4205;-67.0387;12.6882;12.6785;367672.5795;6846742.9613;;0.0097;0.4833;Pavés des venelles et courtines • 4;P014
+pente;w1416099781;Montée aux Poulains;axe;287;286;287;-66.9296;-64.8357;21.2384;21.2251;367693.0704;6846745.1643;;0.0133;0.5084;Pavés des venelles et courtines • 4;P014 P015
+pente;w1539813856;Chemin des Remparts;droite;53;53;54;134.2552;19.4219;18.1717;18.141;367894.2552;6846829.4219;;0.0307;0.3876;V25 • Dalles de schiste • Est • arêtes;P013
+pente;w211285902;Cours de l'Avancée;droite;39;38;39;3.0761;-112.93;6.8125;6.7808;367763.0761;6846697.07;;0.0317;0.5059;Pavés des venelles et courtines • 4;P001
+pente;w41663630;Escalier du Grand Degré;gauche;5;5;8;50.0196;34.8086;50.4036;50.3382;367810.0196;6846844.8086;;0.0654;0.5154;Marches • pierres et nez adoucis;P044
+pente;w41663631;Chemin de Ronde Abbatial;axe;291;290;291;48.5119;-29.0472;46.9521;46.9366;367808.5119;6846780.9528;;0.0155;0.354;Pierres de sentier • 4;P017
+pente;w41665654;Chemin de Ronde de la Barbacane;droite;134;133;134;60.2204;18.9966;44.8274;44.8147;367820.2204;6846828.9966;;0.0127;0.5286;Dalles de passage • 4;P044
+pente;w41666000;Venelle de Mal Clos;axe;15;15;16;91.285;-55.8739;15.0402;15.1016;367851.285;6846754.1261;;-0.0614;0.4972;Marches • pierres et nez adoucis;P027
+pente;w41669735;;droite;0;0;2;-20.313;-63.7894;35.9131;35.8312;367739.687;6846746.2106;;0.0819;0.4668;Marches • pierres et nez adoucis;P021
+pente;w41669745;;droite;23;23;24;-34.7253;-63.8728;37.8595;37.8712;367725.2747;6846746.1272;;-0.0117;0.2196;Pavés des venelles et courtines • 3;P019
+pente;w41669746;Chemin de Ronde Abbatial;droite;11;11;12;-15.0718;-55.3471;34.9692;34.9525;367744.9282;6846754.6529;;0.0167;0.4433;Pavés des venelles et courtines • 4;P017
+pente;w41669747;Chemin de Ronde Abbatial;gauche;102;101;102;-12.8405;-55.6953;35.3962;35.3211;367747.1595;6846754.3047;;0.0751;0.5359;Marches • pierres et nez adoucis;P017
+pente;w537969279;Chemin de Ronde Abbatial;droite;2;1;2;49.6908;26.9159;51.935;51.919;367809.6908;6846836.9159;;0.016;0.3464;Pavés des venelles et courtines • 6;P017
+pente;w537969292;;droite;36;36;37;55.9525;71.2692;42.7766;42.6924;367815.9525;6846881.2692;;0.0842;0.5341;Marches • pierres et nez adoucis;P042
+pente;w947821854;;gauche;23;23;24;-32.1299;-85.9474;33.1019;33.0895;367727.8701;6846724.0526;;0.0124;0.5426;Pierres de sentier • 4;P019
+pente;w948249092;;droite;195;195;196;-118.078;-53.6037;18.5692;18.5734;367641.922;6846756.3963;;-0.0042;0.326;V57 • Gabriel • Dalles du moulin;P014
+pente;w948341886;;droite;19;19;21;19.0681;-72.1184;33.9188;33.852;367779.0681;6846737.8816;;0.0668;0.477;Marches • pierres et nez adoucis;P020
+pente;w948635361;;gauche;21;21;22;98.3915;-21.796;26.6438;26.6459;367858.3915;6846788.204;;-0.0021;0.4973;Pavés des venelles et courtines • 4;P034
+pente;w948635362;;gauche;1;1;2;99.8227;-19.4336;26.2844;26.2171;367859.8227;6846790.5664;;0.0673;0.4448;Marches • pierres et nez adoucis;P034
+pente;w948956206;Chemin des Remparts;droite;81;81;82;57.2832;-117.6117;14.6917;14.6832;367817.2832;6846692.3883;;0.0085;0.2905;Pavés des venelles et courtines • 4;P009
+pente;w948965564;Escalier de la Tour de la Liberté;droite;9;9;11;96.9081;-99.972;14.9107;14.8892;367856.9081;6846710.028;;0.0215;0.4342;Pavés des venelles et courtines • 4;P011
+pente;w948973056;Chemin des Remparts;axe;73;72;73;107.1789;-91.2666;15.1241;15.0973;367867.1789;6846718.7334;;0.0268;0.3948;V25 • Dalles de schiste • Sud • arêtes;P009 P011 P012
+pente;w949025769;;droite;13;13;14;98.0832;33.2618;23.5329;23.5539;367858.0832;6846843.2618;;-0.021;0.268;Pavés et marches • réseau public;P041
+pente;w949025770;Grande Rue;droite;12;11;12;96.836;37.9832;24.3183;24.3534;367856.836;6846847.9832;;-0.0351;0.5399;Marches • pierres et nez adoucis;P038
+pente;w949131547;Chemin des Remparts;gauche;6;6;8;104.312;51.4501;25.8818;25.9441;367864.312;6846861.4501;;-0.0623;0.5046;Marches • pierres et nez adoucis;P013
+pente;w949131549;Chemin des Remparts;droite;55;53;55;116.3945;42.0667;19.5455;19.4951;367876.3945;6846852.0667;;0.0504;0.48;Marches • pierres et nez adoucis;P013
+pente;w949337139;Escalier du Grand Degré;gauche;54;54;56;50.5087;55.9441;42.1389;42.0728;367810.5087;6846865.9441;;0.0661;0.4719;Marches • pierres et nez adoucis;P044
+pente;w949649978;Escalier des Monteux;gauche;39;38;39;40.1254;-103.0428;18.379;18.3688;367800.1254;6846706.9572;;0.0102;0.535;Pavés des venelles et courtines • 4;P009
+pente;w949713957;;axe;242;241;242;-73.7286;15.5267;55.1848;55.1776;367686.2714;6846825.5267;;0.0072;0.4468;Pierres de sentier • 4;P045 P048

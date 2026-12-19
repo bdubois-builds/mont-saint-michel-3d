@@ -1,0 +1,1825 @@
+{
+ "bilan": {
+  "blender": "4.5.17 LTS",
+  "scene": "3310469f30f9a6ca6a484885693e0a429c48583c689ae87f094d60e8934b7087",
+  "octets": 23332510,
+  "granit_palier": "V59 • Venelles • Sols • granit de chaussée",
+  "source": "ee5e21982a46c6ca7b89a3387ba291363f16e13e8e640a8bb7a63a1d0ac0fea7",
+  "liens_directs": [
+   "//../../Accords/Scenes/Mont-V58-Finition.blend",
+   "//../../Accords/Scenes/Mont-V58-Passage.blend",
+   "//../../Accords/Scenes/Mont-V58.blend",
+   "//../../Tournage/Traverse-Tournage.blend",
+   "//Seuils.blend",
+   "//Venelles.blend",
+   "//Village.blend",
+   "//Voirie.blend"
+  ],
+  "bibliotheques": 8,
+  "cameras": "6628ef78751b7e24884df50195a515e9c8cf0b86c830fbc6f031fccdd8e2249d",
+  "chemins": "abbc7dce395d36f97beda2134d7cf3b063f58f3a183677b356a7a83d9346d106",
+  "objets_lies": 7753,
+  "plans": 50,
+  "images": 30436,
+  "fps": 15,
+  "champ_horizontal": 86.0,
+  "marqueurs": 50,
+  "cles_lineaires": 152180,
+  "poses_controlees": 150,
+  "ecart_max_m": 4.6689081577546625e-06,
+  "ecart_max_deg": 1.1022197787364973e-05
+ },
+ "plans": [
+  {
+   "id": "P001",
+   "nom": "P001 • Par la barbacane de la Ville",
+   "debut": 1,
+   "fin": 425,
+   "images": 425,
+   "depart": "Cour de l’Avancée",
+   "arrivee": "Boulevard de l’Avancée",
+   "secteur": "L’Avancée et la Porte du Roy",
+   "rues": [
+    "Cours de l'Avancée",
+    "Barbacane de la Ville",
+    "Boulevard de l'Avancée"
+   ],
+   "axes": [
+    "w948840558",
+    "w211285902",
+    "w948840557",
+    "w317549747"
+   ],
+   "images_axes": [
+    1,
+    6,
+    232,
+    271
+   ],
+   "images_controlees": [
+    1,
+    213,
+    425
+   ]
+  },
+  {
+   "id": "P002",
+   "nom": "P002 • Les premiers pavés de la Grande Rue",
+   "debut": 426,
+   "fin": 1795,
+   "images": 1370,
+   "depart": "Accès sud de l’Avancée",
+   "arrivee": "Débouché de la tour Basse",
+   "secteur": "L’Avancée et la Porte du Roy",
+   "rues": [
+    "Boulevard de l'Avancée",
+    "Boulevard de la Porte du Roy",
+    "Grande Rue"
+   ],
+   "axes": [
+    "w948840565",
+    "w317549747",
+    "w71128549",
+    "w71128564",
+    "w41667863",
+    "w41667865",
+    "w41667868"
+   ],
+   "images_axes": [
+    426,
+    510,
+    574,
+    601,
+    685,
+    1007,
+    1043
+   ],
+   "images_controlees": [
+    426,
+    1110,
+    1795
+   ]
+  },
+  {
+   "id": "P003",
+   "nom": "P003 • Le passage intérieur de l’Avancée",
+   "debut": 1796,
+   "fin": 1926,
+   "images": 131,
+   "depart": "Boulevard de l’Avancée",
+   "arrivee": "Revers de la barbacane",
+   "secteur": "L’Avancée et la Porte du Roy",
+   "rues": [],
+   "axes": [
+    "w948840569",
+    "w948840572",
+    "w948840570"
+   ],
+   "images_axes": [
+    1796,
+    1845,
+    1883
+   ],
+   "images_controlees": [
+    1796,
+    1861,
+    1926
+   ]
+  },
+  {
+   "id": "P004",
+   "nom": "P004 • Sous les murs de la barbacane",
+   "debut": 1927,
+   "fin": 2005,
+   "images": 79,
+   "depart": "Cour de l’Avancée",
+   "arrivee": "Fond de la cour haute",
+   "secteur": "L’Avancée et la Porte du Roy",
+   "rues": [],
+   "axes": [
+    "w948840560",
+    "w948840562",
+    "w948840561",
+    "w948247972"
+   ],
+   "images_axes": [
+    1927,
+    1970,
+    1975,
+    1985
+   ],
+   "images_controlees": [
+    1927,
+    1966,
+    2005
+   ]
+  },
+  {
+   "id": "P005",
+   "nom": "P005 • Le degré de la cour",
+   "debut": 2006,
+   "fin": 2103,
+   "images": 98,
+   "depart": "Bas de l’Avancée",
+   "arrivee": "Palier ouest",
+   "secteur": "L’Avancée et la Porte du Roy",
+   "rues": [],
+   "axes": [
+    "w948247978",
+    "w948247977",
+    "w948247976"
+   ],
+   "images_axes": [
+    2006,
+    2049,
+    2074
+   ],
+   "images_controlees": [
+    2006,
+    2054,
+    2103
+   ]
+  },
+  {
+   "id": "P006",
+   "nom": "P006 • Le long de la grève",
+   "debut": 2104,
+   "fin": 2458,
+   "images": 355,
+   "depart": "Au sud de l’Avancée",
+   "arrivee": "Abords des Fanils",
+   "secteur": "L’Avancée et la Porte du Roy",
+   "rues": [],
+   "axes": [
+    "w211285897"
+   ],
+   "images_axes": [
+    2104
+   ],
+   "images_controlees": [
+    2104,
+    2281,
+    2458
+   ]
+  },
+  {
+   "id": "P007",
+   "nom": "P007 • La traverse au pied des murs",
+   "debut": 2459,
+   "fin": 3053,
+   "images": 595,
+   "depart": "Bifurcation des Fanils",
+   "arrivee": "Cour haute de l’Avancée",
+   "secteur": "L’Avancée et la Porte du Roy",
+   "rues": [],
+   "axes": [
+    "w948247971",
+    "w948247973",
+    "w948247974",
+    "w948247975",
+    "w948247972"
+   ],
+   "images_axes": [
+    2459,
+    2820,
+    2828,
+    2880,
+    2888
+   ],
+   "images_controlees": [
+    2459,
+    2756,
+    3053
+   ]
+  },
+  {
+   "id": "P008",
+   "nom": "P008 • Du boulevard au chemin de ronde",
+   "debut": 3054,
+   "fin": 3246,
+   "images": 193,
+   "depart": "Boulevard de la Porte du Roy",
+   "arrivee": "Rempart sud",
+   "secteur": "Les remparts de la ville",
+   "rues": [],
+   "axes": [
+    "w948846342",
+    "w41361419",
+    "w948846341",
+    "w948846339",
+    "w948846340"
+   ],
+   "images_axes": [
+    3054,
+    3108,
+    3195,
+    3223,
+    3239
+   ],
+   "images_controlees": [
+    3054,
+    3150,
+    3246
+   ]
+  },
+  {
+   "id": "P009",
+   "nom": "P009 • Du rempart aux Monteux",
+   "debut": 3247,
+   "fin": 4522,
+   "images": 1276,
+   "depart": "Tour de la Liberté",
+   "arrivee": "Haut de l’escalier des Monteux",
+   "secteur": "Les remparts de la ville",
+   "rues": [
+    "Chemin des Remparts",
+    "Escalier des Monteux"
+   ],
+   "axes": [
+    "w948973056",
+    "w948956206",
+    "w317549748",
+    "w948846337",
+    "w948846336",
+    "w1539813860",
+    "w34589639",
+    "w949649978",
+    "w949649979",
+    "w949649980",
+    "w34589638",
+    "w948335742",
+    "w948335743",
+    "w948015844"
+   ],
+   "images_axes": [
+    3247,
+    3652,
+    3795,
+    3872,
+    3918,
+    3964,
+    4057,
+    4081,
+    4160,
+    4164,
+    4207,
+    4379,
+    4445,
+    4501
+   ],
+   "images_controlees": [
+    3247,
+    3884,
+    4522
+   ]
+  },
+  {
+   "id": "P010",
+   "nom": "P010 • La saillie du rempart sud",
+   "debut": 4523,
+   "fin": 4736,
+   "images": 214,
+   "depart": "Pied des Monteux",
+   "arrivee": "Retour vers la Porte du Roy",
+   "secteur": "Les remparts de la ville",
+   "rues": [],
+   "axes": [
+    "w948846343"
+   ],
+   "images_axes": [
+    4523
+   ],
+   "images_controlees": [
+    4523,
+    4629,
+    4736
+   ]
+  },
+  {
+   "id": "P011",
+   "nom": "P011 • L’escalier de la Liberté",
+   "debut": 4737,
+   "fin": 5060,
+   "images": 324,
+   "depart": "Grande Rue basse",
+   "arrivee": "Terrasse de la tour de la Liberté",
+   "secteur": "Les remparts de la ville",
+   "rues": [
+    "Escalier de la Tour de la Liberté",
+    "Chemin des Remparts"
+   ],
+   "axes": [
+    "w34589646",
+    "w41664542",
+    "w948965566",
+    "w948965565",
+    "w948965564",
+    "w948973056",
+    "w948973053"
+   ],
+   "images_axes": [
+    4737,
+    4764,
+    4833,
+    4854,
+    4870,
+    4904,
+    5022
+   ],
+   "images_controlees": [
+    4737,
+    4898,
+    5060
+   ]
+  },
+  {
+   "id": "P012",
+   "nom": "P012 • Le coude de la courtine",
+   "debut": 5061,
+   "fin": 5862,
+   "images": 802,
+   "depart": "Terrasse de la Liberté",
+   "arrivee": "Saillie du rempart est",
+   "secteur": "Les remparts de la ville",
+   "rues": [
+    "Chemin des Remparts"
+   ],
+   "axes": [
+    "w948973056",
+    "w948973057",
+    "w949128743",
+    "w1279858824"
+   ],
+   "images_axes": [
+    5061,
+    5168,
+    5185,
+    5850
+   ],
+   "images_controlees": [
+    5061,
+    5461,
+    5862
+   ]
+  },
+  {
+   "id": "P013",
+   "nom": "P013 • La longue montée des remparts",
+   "debut": 5863,
+   "fin": 7963,
+   "images": 2101,
+   "depart": "Courtine de la tour Basse",
+   "arrivee": "Haut du rempart nord",
+   "secteur": "Les remparts de la ville",
+   "rues": [
+    "Chemin des Remparts"
+   ],
+   "axes": [
+    "w949128743",
+    "w949128744",
+    "w949128745",
+    "w949128746",
+    "w1539813856",
+    "w34589637",
+    "w1539813857",
+    "w949131549",
+    "w949131548",
+    "w949131547",
+    "w949131546",
+    "w949131550",
+    "w949176288",
+    "w949176289",
+    "w949131545",
+    "w537969258",
+    "w949317396"
+   ],
+   "images_axes": [
+    5863,
+    5882,
+    5899,
+    6215,
+    6229,
+    6416,
+    6936,
+    6967,
+    7050,
+    7086,
+    7156,
+    7184,
+    7262,
+    7391,
+    7482,
+    7828,
+    7904
+   ],
+   "images_controlees": [
+    5863,
+    6913,
+    7963
+   ]
+  },
+  {
+   "id": "P014",
+   "nom": "P014 • Le tour du moulin de Gabriel",
+   "debut": 7964,
+   "fin": 9416,
+   "images": 1453,
+   "depart": "Porte des Fanils",
+   "arrivee": "Porte du moulin de la tour Gabriel",
+   "secteur": "Les Fanils et la ronde abbatiale",
+   "rues": [
+    "Porte des Fanils",
+    "Cours des Fanils",
+    "Chemin de la Montée aux Poulains",
+    "Montée aux Poulains"
+   ],
+   "axes": [
+    "w211319851",
+    "w41666847",
+    "w41666845",
+    "w1416099780",
+    "w1416099781",
+    "w41667878",
+    "w211285898",
+    "w41667879",
+    "w948229043",
+    "w41667881",
+    "w948249092"
+   ],
+   "images_axes": [
+    7964,
+    7993,
+    8146,
+    8279,
+    8510,
+    8586,
+    8681,
+    8732,
+    8744,
+    8764,
+    8854
+   ],
+   "images_controlees": [
+    7964,
+    8690,
+    9416
+   ]
+  },
+  {
+   "id": "P015",
+   "nom": "P015 • La montée aux Poulains",
+   "debut": 9417,
+   "fin": 10830,
+   "images": 1414,
+   "depart": "Bifurcation de la tour Gabriel",
+   "arrivee": "Escalier ouest de la montée",
+   "secteur": "Les Fanils et la ronde abbatiale",
+   "rues": [
+    "Montée aux Poulains"
+   ],
+   "axes": [
+    "w1416099781",
+    "w211285891",
+    "w1416099779"
+   ],
+   "images_axes": [
+    9417,
+    10202,
+    10663
+   ],
+   "images_controlees": [
+    9417,
+    10123,
+    10830
+   ]
+  },
+  {
+   "id": "P016",
+   "nom": "P016 • Le retour de la tour Gabriel",
+   "debut": 10831,
+   "fin": 10911,
+   "images": 81,
+   "depart": "Coude des Poulains",
+   "arrivee": "Palier oriental de la tour",
+   "secteur": "Les Fanils et la ronde abbatiale",
+   "rues": [],
+   "axes": [
+    "w948229041",
+    "w948229042"
+   ],
+   "images_axes": [
+    10831,
+    10904
+   ],
+   "images_controlees": [
+    10831,
+    10871,
+    10911
+   ]
+  },
+  {
+   "id": "P017",
+   "nom": "P017 • Le chemin de ronde abbatial",
+   "debut": 10912,
+   "fin": 12824,
+   "images": 1913,
+   "depart": "Haut de la montée aux Poulains",
+   "arrivee": "Abords du Grand Degré",
+   "secteur": "Les Fanils et la ronde abbatiale",
+   "rues": [
+    "Chemin de Ronde Abbatial"
+   ],
+   "axes": [
+    "w947914792",
+    "w41669746",
+    "w1539987626",
+    "w41669747",
+    "w948374183",
+    "w948374184",
+    "w41663631",
+    "w949339112",
+    "w949339110",
+    "w949339113",
+    "w537969276",
+    "w949339114",
+    "w949337162",
+    "w949337164",
+    "w537969279"
+   ],
+   "images_axes": [
+    10912,
+    11120,
+    11374,
+    11383,
+    11495,
+    11510,
+    11514,
+    12462,
+    12471,
+    12485,
+    12526,
+    12570,
+    12606,
+    12652,
+    12667
+   ],
+   "images_controlees": [
+    10912,
+    11868,
+    12824
+   ]
+  },
+  {
+   "id": "P018",
+   "nom": "P018 • La traverse des Monteux",
+   "debut": 12825,
+   "fin": 13114,
+   "images": 290,
+   "depart": "Terrasse au-dessus de l’Avancée",
+   "arrivee": "Escalier des Monteux",
+   "secteur": "Les terrasses du versant sud",
+   "rues": [],
+   "axes": [
+    "w948335745"
+   ],
+   "images_axes": [
+    12825
+   ],
+   "images_controlees": [
+    12825,
+    12969,
+    13114
+   ]
+  },
+  {
+   "id": "P019",
+   "nom": "P019 • Les degrés du versant sud",
+   "debut": 13115,
+   "fin": 13850,
+   "images": 736,
+   "depart": "Terrasse sud-ouest",
+   "arrivee": "Ronde abbatiale",
+   "secteur": "Les terrasses du versant sud",
+   "rues": [],
+   "axes": [
+    "w947821854",
+    "w41667892",
+    "w41669742",
+    "w41669743",
+    "w41669744",
+    "w41669745",
+    "w41669737",
+    "w41669738"
+   ],
+   "images_axes": [
+    13115,
+    13171,
+    13214,
+    13253,
+    13326,
+    13362,
+    13618,
+    13622
+   ],
+   "images_controlees": [
+    13115,
+    13482,
+    13850
+   ]
+  },
+  {
+   "id": "P020",
+   "nom": "P020 • Par les terrasses vers les Pieds Rouges",
+   "debut": 13851,
+   "fin": 15107,
+   "images": 1257,
+   "depart": "Lacet au-dessus des Fanils",
+   "arrivee": "Ruelle des Pieds Rouges",
+   "secteur": "Les terrasses du versant sud",
+   "rues": [
+    "Ruelle des Pieds Rouges"
+   ],
+   "axes": [
+    "w41667892",
+    "w41667891",
+    "w35969720",
+    "w948341886",
+    "w948370741",
+    "w948370742",
+    "w948341885",
+    "w948587891",
+    "w948587892",
+    "w34589641",
+    "w1539813916"
+   ],
+   "images_axes": [
+    13851,
+    13887,
+    13919,
+    14414,
+    14448,
+    14467,
+    14481,
+    14933,
+    14948,
+    14958,
+    15093
+   ],
+   "images_controlees": [
+    13851,
+    14479,
+    15107
+   ]
+  },
+  {
+   "id": "P021",
+   "nom": "P021 • Les marches entre les jardins",
+   "debut": 15108,
+   "fin": 15496,
+   "images": 389,
+   "depart": "Bas des jardins du sud",
+   "arrivee": "Haut des terrasses",
+   "secteur": "Les terrasses du versant sud",
+   "rues": [],
+   "axes": [
+    "w41669740",
+    "w41669741",
+    "w41669735",
+    "w947821851",
+    "w947821850",
+    "w41669736"
+   ],
+   "images_axes": [
+    15108,
+    15115,
+    15339,
+    15369,
+    15393,
+    15417
+   ],
+   "images_controlees": [
+    15108,
+    15302,
+    15496
+   ]
+  },
+  {
+   "id": "P022",
+   "nom": "P022 • La traverse du jardin bas",
+   "debut": 15497,
+   "fin": 15643,
+   "images": 147,
+   "depart": "Coude de la terrasse ouest",
+   "arrivee": "Bas des marches du jardin",
+   "secteur": "Les terrasses du versant sud",
+   "rues": [],
+   "axes": [
+    "w947821845"
+   ],
+   "images_axes": [
+    15497
+   ],
+   "images_controlees": [
+    15497,
+    15570,
+    15643
+   ]
+  },
+  {
+   "id": "P023",
+   "nom": "P023 • La terrasse sous la ronde",
+   "debut": 15644,
+   "fin": 15993,
+   "images": 350,
+   "depart": "Palier des jardins du sud",
+   "arrivee": "Extrémité est de la terrasse",
+   "secteur": "Les terrasses du versant sud",
+   "rues": [],
+   "axes": [
+    "w948343156"
+   ],
+   "images_axes": [
+    15644
+   ],
+   "images_controlees": [
+    15644,
+    15818,
+    15993
+   ]
+  },
+  {
+   "id": "P024",
+   "nom": "P024 • Le détour du Tripot",
+   "debut": 15994,
+   "fin": 16322,
+   "images": 329,
+   "depart": "Versant des Monteux",
+   "arrivee": "Pied de la venelle du Tripot",
+   "secteur": "Les terrasses du versant sud",
+   "rues": [],
+   "axes": [
+    "w948342896"
+   ],
+   "images_axes": [
+    15994
+   ],
+   "images_controlees": [
+    15994,
+    16158,
+    16322
+   ]
+  },
+  {
+   "id": "P025",
+   "nom": "P025 • De la Poste au cimetière",
+   "debut": 16323,
+   "fin": 17564,
+   "images": 1242,
+   "depart": "Boulevard de la Porte du Roy",
+   "arrivee": "Allée haute du cimetière",
+   "secteur": "Les venelles et les escaliers du bourg",
+   "rues": [
+    "Escalier de la Poste",
+    "Ruelle du Cimetière"
+   ],
+   "axes": [
+    "w948647695",
+    "w41361420",
+    "w948647703",
+    "w948647702",
+    "w41665111",
+    "w71128575",
+    "w71128587",
+    "w71128557",
+    "w71128567",
+    "w948640438",
+    "w35969722",
+    "w948640439",
+    "w948640440",
+    "w41663217",
+    "w948635370"
+   ],
+   "images_axes": [
+    16323,
+    16348,
+    16450,
+    16492,
+    16574,
+    16676,
+    16695,
+    16760,
+    16776,
+    16846,
+    16859,
+    16928,
+    17016,
+    17031,
+    17307
+   ],
+   "images_controlees": [
+    16323,
+    16943,
+    17564
+   ]
+  },
+  {
+   "id": "P026",
+   "nom": "P026 • Des Cocus à Mal Clos",
+   "debut": 17565,
+   "fin": 17950,
+   "images": 386,
+   "depart": "Grande Rue",
+   "arrivee": "Haut de l’escalier de la Poste",
+   "secteur": "Les venelles et les escaliers du bourg",
+   "rues": [
+    "Ruelle des Cocus",
+    "Venelle de Mal Clos"
+   ],
+   "axes": [
+    "w71128555",
+    "w71128594",
+    "w35969723",
+    "w948645136",
+    "w948645135",
+    "w948645142",
+    "w948645141",
+    "w34589644",
+    "w948645140",
+    "w948645139",
+    "w948645137",
+    "w948645138"
+   ],
+   "images_axes": [
+    17565,
+    17581,
+    17607,
+    17695,
+    17708,
+    17732,
+    17739,
+    17751,
+    17817,
+    17828,
+    17889,
+    17923
+   ],
+   "images_controlees": [
+    17565,
+    17757,
+    17950
+   ]
+  },
+  {
+   "id": "P027",
+   "nom": "P027 • La venelle et la ruelle de l’Église",
+   "debut": 17951,
+   "fin": 18793,
+   "images": 843,
+   "depart": "Jonction des Cocus et de Mal Clos",
+   "arrivee": "Grande Rue près de l’église",
+   "secteur": "Les venelles et les escaliers du bourg",
+   "rues": [
+    "Venelle de Mal Clos",
+    "Ruelle de l’Église"
+   ],
+   "axes": [
+    "w948645126",
+    "w41666000",
+    "w948645127",
+    "w948645129",
+    "w41665999",
+    "w948645130",
+    "w948645125",
+    "w948645124",
+    "w71128589",
+    "w71128576",
+    "w35969721",
+    "w34589645",
+    "w948635367",
+    "w41665997",
+    "w41665998",
+    "w949028512",
+    "w949028513",
+    "w949028511"
+   ],
+   "images_axes": [
+    17951,
+    17958,
+    17978,
+    17999,
+    18013,
+    18088,
+    18107,
+    18131,
+    18137,
+    18187,
+    18229,
+    18324,
+    18601,
+    18613,
+    18645,
+    18694,
+    18726,
+    18753
+   ],
+   "images_controlees": [
+    17951,
+    18372,
+    18793
+   ]
+  },
+  {
+   "id": "P028",
+   "nom": "P028 • La montée du Tripot",
+   "debut": 18794,
+   "fin": 19341,
+   "images": 548,
+   "depart": "Ruelle des Pieds Rouges",
+   "arrivee": "Seuil haut de la venelle",
+   "secteur": "Les venelles et les escaliers du bourg",
+   "rues": [
+    "Venelle du Tripot"
+   ],
+   "axes": [
+    "w948597649",
+    "w34589634",
+    "w948597648",
+    "w948597647",
+    "w948597646",
+    "w948597645",
+    "w948597643",
+    "w948597644",
+    "w948597642",
+    "w948597641",
+    "w547762253",
+    "w1279858823"
+   ],
+   "images_axes": [
+    18794,
+    18803,
+    18845,
+    18896,
+    18903,
+    18998,
+    19028,
+    19060,
+    19084,
+    19125,
+    19138,
+    19326
+   ],
+   "images_controlees": [
+    18794,
+    19067,
+    19341
+   ]
+  },
+  {
+   "id": "P029",
+   "nom": "P029 • Les escaliers de la Truie qui File",
+   "debut": 19342,
+   "fin": 20180,
+   "images": 839,
+   "depart": "Passage des Pieds Rouges",
+   "arrivee": "Chemin de ronde de la Barbacane",
+   "secteur": "Les venelles et les escaliers du bourg",
+   "rues": [
+    "Ruelle des Pieds Rouges",
+    "Escaliers de la Truie qui File"
+   ],
+   "axes": [
+    "w948587905",
+    "w34589641",
+    "w948587918",
+    "w948587917",
+    "w41663634",
+    "w948637321",
+    "w948637320",
+    "w948637319",
+    "w948637318",
+    "w948637317",
+    "w948637316",
+    "w948637315",
+    "w948637314",
+    "w948637313",
+    "w948637312",
+    "w1539813854",
+    "w1539813855",
+    "w41663632",
+    "w948637309",
+    "w948637308",
+    "w34589636"
+   ],
+   "images_axes": [
+    19342,
+    19373,
+    19478,
+    19503,
+    19574,
+    19590,
+    19608,
+    19645,
+    19666,
+    19714,
+    19746,
+    19762,
+    19775,
+    19821,
+    19828,
+    19888,
+    19925,
+    19990,
+    20031,
+    20074,
+    20161
+   ],
+   "images_controlees": [
+    19342,
+    19761,
+    20180
+   ]
+  },
+  {
+   "id": "P030",
+   "nom": "P030 • L’escalier du Gué",
+   "debut": 20181,
+   "fin": 20379,
+   "images": 199,
+   "depart": "Ruelle du Cimetière",
+   "arrivee": "Ruelle des Pieds Rouges",
+   "secteur": "Les venelles et les escaliers du bourg",
+   "rues": [
+    "Escalier du Gué"
+   ],
+   "axes": [
+    "w948587915",
+    "w948587916",
+    "w41666001",
+    "w948587914",
+    "w948587913",
+    "w948587912",
+    "w948587911",
+    "w948587910",
+    "w948587909"
+   ],
+   "images_axes": [
+    20181,
+    20191,
+    20216,
+    20247,
+    20267,
+    20282,
+    20290,
+    20315,
+    20344
+   ],
+   "images_controlees": [
+    20181,
+    20280,
+    20379
+   ]
+  },
+  {
+   "id": "P031",
+   "nom": "P031 • Du cimetière aux escaliers",
+   "debut": 20380,
+   "fin": 20570,
+   "images": 191,
+   "depart": "Ruelle de l’Église",
+   "arrivee": "Pied de la Truie qui File",
+   "secteur": "Les venelles et les escaliers du bourg",
+   "rues": [],
+   "axes": [
+    "w71128551",
+    "w71128585",
+    "w41666008",
+    "w41666007",
+    "w1416101489"
+   ],
+   "images_axes": [
+    20380,
+    20393,
+    20419,
+    20507,
+    20546
+   ],
+   "images_controlees": [
+    20380,
+    20475,
+    20570
+   ]
+  },
+  {
+   "id": "P032",
+   "nom": "P032 • Le circuit des allées du cimetière",
+   "debut": 20571,
+   "fin": 21266,
+   "images": 696,
+   "depart": "Côté nord du cimetière",
+   "arrivee": "Abords de Saint-Pierre",
+   "secteur": "Saint-Pierre et le cimetière",
+   "rues": [],
+   "axes": [
+    "w1106360812",
+    "w1106360817",
+    "w1106360813",
+    "w948635370",
+    "w948635377",
+    "w948635376",
+    "w948635375",
+    "w948635374",
+    "w948635373",
+    "w948635372"
+   ],
+   "images_axes": [
+    20571,
+    20784,
+    20813,
+    21069,
+    21161,
+    21181,
+    21201,
+    21213,
+    21251,
+    21264
+   ],
+   "images_controlees": [
+    20571,
+    20918,
+    21266
+   ]
+  },
+  {
+   "id": "P033",
+   "nom": "P033 • L’allée centrale",
+   "debut": 21267,
+   "fin": 21480,
+   "images": 214,
+   "depart": "Allée sud",
+   "arrivee": "Allée nord",
+   "secteur": "Saint-Pierre et le cimetière",
+   "rues": [],
+   "axes": [
+    "w1106360817"
+   ],
+   "images_axes": [
+    21267
+   ],
+   "images_controlees": [
+    21267,
+    21373,
+    21480
+   ]
+  },
+  {
+   "id": "P034",
+   "nom": "P034 • Les marches du calvaire",
+   "debut": 21481,
+   "fin": 21787,
+   "images": 307,
+   "depart": "Croisée des allées",
+   "arrivee": "Ruelle de l’Église",
+   "secteur": "Saint-Pierre et le cimetière",
+   "rues": [],
+   "axes": [
+    "w948635360",
+    "w948635369",
+    "w948635361",
+    "w948635362",
+    "w948629877",
+    "w948635364",
+    "w50505939",
+    "w948635366",
+    "w948635365"
+   ],
+   "images_axes": [
+    21481,
+    21538,
+    21550,
+    21586,
+    21597,
+    21677,
+    21718,
+    21765,
+    21776
+   ],
+   "images_controlees": [
+    21481,
+    21634,
+    21787
+   ]
+  },
+  {
+   "id": "P035",
+   "nom": "P035 • Le flanc de la nef",
+   "debut": 21788,
+   "fin": 21855,
+   "images": 68,
+   "depart": "Côté sud de Saint-Pierre",
+   "arrivee": "Retour de la nef",
+   "secteur": "Saint-Pierre et le cimetière",
+   "rues": [],
+   "axes": [
+    "w1106360814"
+   ],
+   "images_axes": [
+    21788
+   ],
+   "images_controlees": [
+    21788,
+    21821,
+    21855
+   ]
+  },
+  {
+   "id": "P036",
+   "nom": "P036 • Le passage derrière Saint-Pierre",
+   "debut": 21856,
+   "fin": 22017,
+   "images": 162,
+   "depart": "Escaliers de la Truie qui File",
+   "arrivee": "Passage de la maison 022",
+   "secteur": "Saint-Pierre et le cimetière",
+   "rues": [],
+   "axes": [
+    "w948635372",
+    "w1106360815"
+   ],
+   "images_axes": [
+    21856,
+    21976
+   ],
+   "images_controlees": [
+    21856,
+    21936,
+    22017
+   ]
+  },
+  {
+   "id": "P037",
+   "nom": "P037 • Le seuil de la maison 022",
+   "debut": 22018,
+   "fin": 22061,
+   "images": 44,
+   "depart": "Côté de Saint-Pierre",
+   "arrivee": "Fond du passage",
+   "secteur": "Saint-Pierre et le cimetière",
+   "rues": [],
+   "axes": [
+    "w1106360816",
+    "w1106360815"
+   ],
+   "images_axes": [
+    22018,
+    22049
+   ],
+   "images_controlees": [
+    22018,
+    22039,
+    22061
+   ]
+  },
+  {
+   "id": "P038",
+   "nom": "P038 • La Grande Rue jusqu’au Grand Degré",
+   "debut": 22062,
+   "fin": 23767,
+   "images": 1706,
+   "depart": "Impasse de la tour Basse",
+   "arrivee": "Départ du Grand Degré",
+   "secteur": "La Grande Rue haute et les tours",
+   "rues": [
+    "Impasse de la Tour Basse",
+    "Grande Rue"
+   ],
+   "axes": [
+    "w948742291",
+    "w948742295",
+    "w948742294",
+    "w948742293",
+    "w948742292",
+    "w41667868",
+    "w949025770",
+    "w949032470",
+    "w949032471",
+    "w949032472",
+    "w949032473",
+    "w948976177",
+    "w949032477",
+    "w949032476",
+    "w949032475",
+    "w949032474",
+    "w537969270",
+    "w537969268",
+    "w949180979",
+    "w949180978",
+    "w537969265",
+    "w949311079",
+    "w949311080",
+    "w1416182172"
+   ],
+   "images_axes": [
+    22062,
+    22187,
+    22192,
+    22233,
+    22242,
+    22267,
+    23138,
+    23174,
+    23232,
+    23260,
+    23322,
+    23353,
+    23462,
+    23470,
+    23508,
+    23516,
+    23557,
+    23611,
+    23655,
+    23671,
+    23685,
+    23718,
+    23744,
+    23751
+   ],
+   "images_controlees": [
+    22062,
+    22914,
+    23767
+   ]
+  },
+  {
+   "id": "P039",
+   "nom": "P039 • Le parvis de l’église",
+   "debut": 23768,
+   "fin": 23888,
+   "images": 121,
+   "depart": "Haut du parvis",
+   "arrivee": "Grande Rue",
+   "secteur": "La Grande Rue haute et les tours",
+   "rues": [
+    "Parvis de l'Église"
+   ],
+   "axes": [
+    "w71128590",
+    "w71128553",
+    "w71128578",
+    "w71128566"
+   ],
+   "images_axes": [
+    23768,
+    23783,
+    23836,
+    23858
+   ],
+   "images_controlees": [
+    23768,
+    23828,
+    23888
+   ]
+  },
+  {
+   "id": "P040",
+   "nom": "P040 • L’impasse de la tour Boucle",
+   "debut": 23889,
+   "fin": 24431,
+   "images": 543,
+   "depart": "Grande Rue",
+   "arrivee": "Pied de la tour Boucle",
+   "secteur": "La Grande Rue haute et les tours",
+   "rues": [
+    "Impasse de la Tour Boucle"
+   ],
+   "axes": [
+    "w949025772",
+    "w949028515",
+    "w949028514",
+    "w949025773",
+    "w949028516",
+    "w949028517",
+    "w949032468",
+    "w949032469",
+    "w41676646"
+   ],
+   "images_axes": [
+    23889,
+    23928,
+    23937,
+    23961,
+    23977,
+    24022,
+    24035,
+    24212,
+    24230
+   ],
+   "images_controlees": [
+    23889,
+    24160,
+    24431
+   ]
+  },
+  {
+   "id": "P041",
+   "nom": "P041 • Les marches du jardin en terrasse",
+   "debut": 24432,
+   "fin": 24651,
+   "images": 220,
+   "depart": "Terrasse au nord du parvis",
+   "arrivee": "Grande Rue haute",
+   "secteur": "La Grande Rue haute et les tours",
+   "rues": [],
+   "axes": [
+    "w949025774",
+    "w50505949",
+    "w949025769"
+   ],
+   "images_axes": [
+    24432,
+    24494,
+    24599
+   ],
+   "images_controlees": [
+    24432,
+    24541,
+    24651
+   ]
+  },
+  {
+   "id": "P042",
+   "nom": "P042 • Du portillon à la montée de l’abbaye",
+   "debut": 24652,
+   "fin": 25419,
+   "images": 768,
+   "depart": "Jardin de la terrasse haute",
+   "arrivee": "Virage du Grand Degré",
+   "secteur": "La Grande Rue haute et les tours",
+   "rues": [
+    "Chemin des Remparts"
+   ],
+   "axes": [
+    "w1106362179",
+    "w537969261",
+    "w1539426197",
+    "w949317397",
+    "w949317396",
+    "w537969294",
+    "w537969292",
+    "w41668723",
+    "w537969290",
+    "w537969287",
+    "w949329090",
+    "w949329089"
+   ],
+   "images_axes": [
+    24652,
+    24747,
+    24812,
+    24863,
+    24885,
+    24912,
+    24939,
+    25007,
+    25089,
+    25203,
+    25333,
+    25370
+   ],
+   "images_controlees": [
+    24652,
+    25035,
+    25419
+   ]
+  },
+  {
+   "id": "P043",
+   "nom": "P043 • La liaison du Tripot",
+   "debut": 25420,
+   "fin": 25514,
+   "images": 95,
+   "depart": "Ronde abbatiale",
+   "arrivee": "Venelle du Tripot",
+   "secteur": "Le Grand Degré et les jardins de l’abbaye",
+   "rues": [],
+   "axes": [
+    "w949339104",
+    "w949339105",
+    "w949339101",
+    "w1539813936",
+    "w34589635"
+   ],
+   "images_axes": [
+    25420,
+    25430,
+    25437,
+    25448,
+    25506
+   ],
+   "images_controlees": [
+    25420,
+    25467,
+    25514
+   ]
+  },
+  {
+   "id": "P044",
+   "nom": "P044 • De la Barbacane au Châtelet",
+   "debut": 25515,
+   "fin": 26849,
+   "images": 1335,
+   "depart": "Haut de la venelle du Tripot",
+   "arrivee": "Parvis du Châtelet",
+   "secteur": "Le Grand Degré et les jardins de l’abbaye",
+   "rues": [
+    "Venelle du Tripot",
+    "Chemin de Ronde de la Barbacane",
+    "Escalier du Grand Degré"
+   ],
+   "axes": [
+    "w547762253",
+    "w547762252",
+    "w1416110252",
+    "w41665654",
+    "w949337173",
+    "w949337171",
+    "w949311078",
+    "w949311077",
+    "w547762524",
+    "w547762523",
+    "w1539426212",
+    "w1539426210",
+    "w949311081",
+    "w949311082",
+    "w537969263",
+    "w1416182171",
+    "w949337139",
+    "w949337152",
+    "w949337151",
+    "w949337140",
+    "w949337141",
+    "w949337142",
+    "w949337143",
+    "w949337144",
+    "w949337158",
+    "w949337161",
+    "w41663630",
+    "w949337155",
+    "w41663635",
+    "w537969274"
+   ],
+   "images_axes": [
+    25515,
+    25570,
+    25645,
+    25666,
+    26030,
+    26033,
+    26100,
+    26108,
+    26155,
+    26175,
+    26258,
+    26262,
+    26290,
+    26315,
+    26322,
+    26353,
+    26378,
+    26447,
+    26462,
+    26523,
+    26540,
+    26564,
+    26574,
+    26611,
+    26635,
+    26643,
+    26650,
+    26687,
+    26741,
+    26813
+   ],
+   "images_controlees": [
+    25515,
+    26182,
+    26849
+   ]
+  },
+  {
+   "id": "P045",
+   "nom": "P045 • Le chemin des jardins de l’ouest",
+   "debut": 26850,
+   "fin": 27838,
+   "images": 989,
+   "depart": "Versant nord-ouest",
+   "arrivee": "Terrasse ouest des jardins",
+   "secteur": "Le Grand Degré et les jardins de l’abbaye",
+   "rues": [],
+   "axes": [
+    "w1537396861",
+    "w949713960",
+    "w537969285",
+    "w949713957"
+   ],
+   "images_axes": [
+    26850,
+    27135,
+    27200,
+    27248
+   ],
+   "images_controlees": [
+    26850,
+    27344,
+    27838
+   ]
+  },
+  {
+   "id": "P046",
+   "nom": "P046 • Sous les murs de l’abbaye",
+   "debut": 27839,
+   "fin": 29255,
+   "images": 1417,
+   "depart": "Bifurcation du chemin nord",
+   "arrivee": "Palier du Grand Degré",
+   "secteur": "Le Grand Degré et les jardins de l’abbaye",
+   "rues": [],
+   "axes": [
+    "w537969285",
+    "w949337137",
+    "w41675853",
+    "w949337138",
+    "w949337147",
+    "w949337145",
+    "w949337146"
+   ],
+   "images_axes": [
+    27839,
+    28914,
+    28940,
+    28994,
+    29021,
+    29109,
+    29237
+   ],
+   "images_controlees": [
+    27839,
+    28547,
+    29255
+   ]
+  },
+  {
+   "id": "P047",
+   "nom": "P047 • Le perron des jardins",
+   "debut": 29256,
+   "fin": 29413,
+   "images": 158,
+   "depart": "Seuil haut du perron",
+   "arrivee": "Bas de l’escalier des jardins",
+   "secteur": "Le Grand Degré et les jardins de l’abbaye",
+   "rues": [],
+   "axes": [
+    "w949680064",
+    "w949680060",
+    "w949680066",
+    "w949680061"
+   ],
+   "images_axes": [
+    29256,
+    29319,
+    29357,
+    29384
+   ],
+   "images_controlees": [
+    29256,
+    29334,
+    29413
+   ]
+  },
+  {
+   "id": "P048",
+   "nom": "P048 • Le balcon de l’ouest",
+   "debut": 29414,
+   "fin": 29789,
+   "images": 376,
+   "depart": "Pied du perron",
+   "arrivee": "Extrémité ouest de la promenade",
+   "secteur": "Le Grand Degré et les jardins de l’abbaye",
+   "rues": [],
+   "axes": [
+    "w949680065",
+    "w949680062",
+    "w949681036",
+    "w949713957",
+    "w949712906"
+   ],
+   "images_axes": [
+    29414,
+    29428,
+    29480,
+    29564,
+    29665
+   ],
+   "images_controlees": [
+    29414,
+    29601,
+    29789
+   ]
+  },
+  {
+   "id": "P049",
+   "nom": "P049 • La promenade du jardin haut",
+   "debut": 29790,
+   "fin": 30382,
+   "images": 593,
+   "depart": "Lacet de la promenade ouest",
+   "arrivee": "Escalier du jardin haut",
+   "secteur": "Le Grand Degré et les jardins de l’abbaye",
+   "rues": [],
+   "axes": [
+    "w949713956",
+    "w949681037",
+    "w949712892",
+    "w949681038"
+   ],
+   "images_axes": [
+    29790,
+    30285,
+    30318,
+    30361
+   ],
+   "images_controlees": [
+    29790,
+    30086,
+    30382
+   ]
+  },
+  {
+   "id": "P050",
+   "nom": "P050 • Le retour du pignon",
+   "debut": 30383,
+   "fin": 30436,
+   "images": 54,
+   "depart": "Palier du jardin haut",
+   "arrivee": "Revers du pignon",
+   "secteur": "Le Grand Degré et les jardins de l’abbaye",
+   "rues": [],
+   "axes": [
+    "w949712897",
+    "w949712896",
+    "w949681038"
+   ],
+   "images_axes": [
+    30383,
+    30403,
+    30419
+   ],
+   "images_controlees": [
+    30383,
+    30409,
+    30436
+   ]
+  }
+ ],
+ "licence": "Axes adaptés du projet • © contributeurs OpenStreetMap, ODbL 1.0 • https://www.openstreetmap.org/copyright"
+}

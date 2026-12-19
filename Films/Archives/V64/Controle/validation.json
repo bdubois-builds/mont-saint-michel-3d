@@ -1,0 +1,146 @@
+{
+ "scene": "3310469f30f9a6ca6a484885693e0a429c48583c689ae87f094d60e8934b7087",
+ "vues": {
+  "ardoises": [
+   "V59 • 062 • Ardoises du bourg",
+   "V59 • 062 • Ardoises du bourg",
+   "V59 • 062 • Ardoises du bourg"
+  ],
+  "lierre": {
+   "objet": "V64 • Montée de l’abbaye • Lierre du passage",
+   "face": 9999,
+   "xyz": [
+    57.5191,
+    66.8837,
+    40.4157
+   ],
+   "distance": 0.6939
+  }
+ },
+ "vertical": {
+  "voies": 348,
+  "longueur": 2739.781,
+  "stations": 27930,
+  "sondages": 139650,
+  "alertes": 34,
+  "prioritaires": 0,
+  "etat": {
+   "libre": 314,
+   "a_verifier": 34
+  },
+  "classe": {
+   "pente": 29,
+   "haut": 1,
+   "ressaut": 4
+  },
+  "objets": 1046,
+  "bandes": {
+   "axe": {
+    "sol": 27575,
+    "pente": 355
+   },
+   "gauche": {
+    "sol": 27579,
+    "pente": 351
+   },
+   "droite": {
+    "sol": 27543,
+    "pente": 386,
+    "haut": 1
+   },
+   "rive_gauche": {
+    "sol": 25070,
+    "haut": 2454,
+    "pente": 358,
+    "vegetation": 36,
+    "vide": 3,
+    "bas": 9
+   },
+   "rive_droite": {
+    "haut": 2777,
+    "sol": 24714,
+    "pente": 391,
+    "vegetation": 4,
+    "vide": 34,
+    "bas": 10
+   }
+  }
+ },
+ "raccords": {
+  "voies": 348,
+  "raccords": 355,
+  "composantes": 1,
+  "segments_doubles": 0,
+  "bandes": {
+   "libre": 350,
+   "pente_ou_vegetation": 5
+  },
+  "etats": {
+   "continu": 355
+  },
+  "types": {
+   "embranchement": 60,
+   "bout_a_bout": 294,
+   "croisement": 1
+  },
+  "extremites_liees": 664,
+  "terminaisons": 32,
+  "raccords_absents": 0,
+  "nouveaux_raccords": 0
+ },
+ "lateral": {
+  "voies": 348,
+  "stations": 27930,
+  "transversales": 83790,
+  "longitudinales": 27582,
+  "sondages": 111372,
+  "objets": 805,
+  "rayons_avec_contact": 0,
+  "groupes": 0,
+  "voies_avec_contact": 0,
+  "classes": {}
+ },
+ "ecarts": [
+  {
+   "id": "w537969261",
+   "nom": "Chemin des Remparts",
+   "avant": [
+    {
+     "classe": "haut",
+     "station": 32,
+     "xyz": [
+      57.4612,
+      66.3893,
+      38.6533
+     ],
+     "bande": "gauche",
+     "objet": "V29 • Balustrade du jardin, yuccas et pied du mur",
+     "ecart": 1.7207,
+     "debut": 32,
+     "fin": 32,
+     "prioritaire": false
+    }
+   ],
+   "apres": []
+  }
+ ],
+ "camera": {
+  "plans": 50,
+  "images": 30436,
+  "objets": 857,
+  "intervalles": 30386,
+  "groupes": 552,
+  "signalees": 629,
+  "alertes": {
+   "traversee": 0,
+   "tete": 0,
+   "cadre_bouche": 0,
+   "centre_proche": 0,
+   "bord_proche": 66,
+   "sans_appui": 0,
+   "oeil_bas": 0,
+   "oeil_haut": 0,
+   "pente_forte": 564
+  }
+ }
+}

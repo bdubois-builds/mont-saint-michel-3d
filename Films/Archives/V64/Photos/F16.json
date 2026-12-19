@@ -1,0 +1,36 @@
+{
+ "id": "F16",
+ "lieu": "Marche",
+ "titre": "Du portillon à la montée de l’abbaye",
+ "eye": [
+  57.34383,
+  66.23561,
+  40.24022
+ ],
+ "look": [
+  60.48489064467393,
+  68.6989942294618,
+  39.98433689286043
+ ],
+ "mm": 19.302636780444285,
+ "light": "ouest",
+ "ev": 0.42,
+ "plan": "P042",
+ "image": 137,
+ "t": 9.066666666666666,
+ "secondes": 58.01,
+ "blender": "4.5.17 LTS",
+ "spp": 40,
+ "taille": [
+  1920,
+  1080
+ ],
+ "octets": 892423,
+ "soleil": [
+  -126.0,
+  47.856
+ ],
+ "ciel": "kloofendal_48d_partly_cloudy",
+ "exposition": 0.5899999737739563,
+ "sha256": "ea1641a41152cfdfbaca59ad9399d2ee25ea80ca5697f51b90a1e92631510462"
+}

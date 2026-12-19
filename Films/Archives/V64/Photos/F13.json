@@ -1,0 +1,36 @@
+{
+ "id": "F13",
+ "lieu": "Marche",
+ "titre": "Le long de la grève",
+ "eye": [
+  -32.08901,
+  -114.79292,
+  9.33287
+ ],
+ "look": [
+  -35.9735067084934,
+  -114.19890535016053,
+  8.58598853853503
+ ],
+ "mm": 19.302636780444285,
+ "light": "matin",
+ "ev": 0.42,
+ "plan": "P006",
+ "image": 202,
+ "t": 13.4,
+ "secondes": 60.41,
+ "blender": "4.5.17 LTS",
+ "spp": 40,
+ "taille": [
+  1920,
+  1080
+ ],
+ "octets": 776204,
+ "soleil": [
+  -56.0,
+  47.856
+ ],
+ "ciel": "kloofendal_48d_partly_cloudy",
+ "exposition": 0.5299999713897705,
+ "sha256": "5d2dc803358b67b508dc1fcea9a4e3819c5884d7125d18c49486145dba971a95"
+}

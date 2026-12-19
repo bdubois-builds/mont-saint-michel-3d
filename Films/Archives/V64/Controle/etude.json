@@ -1,0 +1,330 @@
+{
+ "toit": {
+  "objets": 0,
+  "decoupes": [],
+  "details": {
+   "objet": "Versants et grève du Mont",
+   "reference": "062   Maison",
+   "sommets": 68,
+   "points": 68,
+   "retrait_max_m": 0.9381,
+   "garde_min_m": 0.19,
+   "avant": {
+    "sommets": 19579,
+    "sous_le_relief": 3678,
+    "marge_min_m": -0.73708,
+    "intersections": [
+     [
+      98.4629,
+      -48.6437,
+      19.8727
+     ],
+     [
+      99.9451,
+      -47.5349,
+      20.5571
+     ],
+     [
+      98.1833,
+      -48.8361,
+      19.4402
+     ]
+    ]
+   },
+   "apres": {
+    "sommets": 19579,
+    "sous_le_relief": 0,
+    "marge_min_m": 0.19,
+    "intersections": [
+     null,
+     null,
+     null
+    ]
+   },
+   "venelle": {
+    "w41665999": {
+     "sondes": 234,
+     "marge_min_m": 0.3568
+    },
+    "w71128589": {
+     "sondes": 108,
+     "marge_min_m": 0.1751
+    },
+    "w948645124": {
+     "sondes": 21,
+     "marge_min_m": 0.1928
+    },
+    "w948645125": {
+     "sondes": 36,
+     "marge_min_m": 0.1936
+    },
+    "w948645130": {
+     "sondes": 45,
+     "marge_min_m": 0.3856
+    }
+   },
+   "ancrages_retires": {
+    "Graminées": [
+     [
+      97.5348,
+      -47.4018,
+      20.2851
+     ]
+    ],
+    "Estran • Jardins 06": [
+     [
+      96.1277,
+      -47.8691,
+      19.4337
+     ]
+    ],
+    "Estran • Jardins 07": [
+     [
+      96.5478,
+      -47.6643,
+      19.7942
+     ]
+    ],
+    "Estran • Jardins 09": [
+     [
+      99.5133,
+      -47.0067,
+      20.9041
+     ]
+    ],
+    "Estran • Jardins 05": [
+     [
+      97.3426,
+      -47.8201,
+      19.9546
+     ],
+     [
+      96.2388,
+      -47.651,
+      19.716
+     ],
+     [
+      97.9217,
+      -48.2212,
+      19.8456
+     ]
+    ],
+    "Estran • Jardins 08": [
+     [
+      99.943,
+      -49.4692,
+      19.8179
+     ]
+    ]
+   },
+   "nombre_plantes": 8
+  }
+ },
+ "greve": {
+  "objets": 1,
+  "decoupes": [],
+  "details": {
+   "sommets": 694,
+   "rives": 130,
+   "denivele_avant": {
+    "min_m": 0.1591,
+    "mediane_m": 0.1809,
+    "p95_m": 0.2089,
+    "max_m": 0.2201
+   },
+   "denivele_apres": {
+    "min_m": 0.0283,
+    "mediane_m": 0.0384,
+    "p95_m": 0.0418,
+    "max_m": 0.0676
+   },
+   "delta_max_m": 0.3705,
+   "faces_de_transition": 559,
+   "galets": 196
+  }
+ },
+ "palier": {
+  "objets": 3,
+  "decoupes": [
+   {
+    "objet": "Pavés des venelles et courtines • 3",
+    "faces": 90,
+    "plages": 5
+   },
+   {
+    "objet": "Pavés des venelles et courtines • 4",
+    "faces": 2132,
+    "plages": 24
+   },
+   {
+    "objet": "Pavés des venelles et courtines • 5",
+    "faces": 352,
+    "plages": 7
+   },
+   {
+    "objet": "Pavés des venelles et courtines • 6",
+    "faces": 76,
+    "plages": 2
+   }
+  ],
+  "details": {
+   "palier": {
+    "surface_m2": 13.3154,
+    "fente_m2": 1.1152,
+    "materiau": "V59 • Venelles • Sols • granit de chaussée",
+    "anciens_blocs": 199,
+    "nouvelles_pierres": 171,
+    "faces_retirees": {
+     "Pavés des venelles et courtines • 3": 90,
+     "Pavés des venelles et courtines • 4": 2132,
+     "Pavés des venelles et courtines • 5": 352,
+     "Pavés des venelles et courtines • 6": 76
+    },
+    "chevauchement_m2": 0.0
+   },
+   "rive": {
+    "muret_remplace": "Murs • 091.0 • M45",
+    "longueur_m": 1.5513,
+    "chaperons": 4,
+    "sommets_ajustes": 8,
+    "hauteurs_m": [
+     32.166,
+     31.467
+    ]
+   }
+  }
+ },
+ "pre": {
+  "objets": 3,
+  "decoupes": [],
+  "details": {
+   "allee": {
+    "coupes": 420,
+    "decalage_max_mm": 160.4,
+    "seconde_difference_mm": [
+     4.12,
+     2.761
+    ],
+    "pas_min_mm": 6.76,
+    "touffes": 3333,
+    "brins": 15092,
+    "grains": 2100
+   },
+   "rampe": {
+    "longueur_m": 12.139,
+    "blocs_deposes": 785,
+    "blocs_reposes": 683
+   }
+  }
+ },
+ "lierre": {
+  "objets": 1,
+  "decoupes": [],
+  "details": {
+   "tilleul": {
+    "sommets_infléchis": 10093,
+    "saillie_initiale_m": 1.1704,
+    "recul_final_sous_chaperon_m": 0.3845
+   },
+   "ancien": "V29 • Balustrade du jardin, yuccas et pied du mur",
+   "objet": "V64 • Montée de l’abbaye • Lierre du passage",
+   "faces": 43510,
+   "limbes": 146,
+   "points_ancrage": 95,
+   "parement": "Murets, terrasses et garde-corps",
+   "faces_appuis": [
+    13523,
+    13533,
+    13543
+   ],
+   "saillie_limbe_m": [
+    0.0039,
+    0.0715
+   ],
+   "interpretation": "Ramure du tilleul V29 rabattue côté jardin. Lierre palmé proposé au premier plan."
+  }
+ },
+ "bilan": {
+  "objets": 7777,
+  "remplacements": [
+   [
+    "Versants et grève du Mont",
+    "Versants et grève du Mont"
+   ],
+   [
+    "Graminées",
+    "Graminées"
+   ],
+   [
+    "Estran • Jardins 06",
+    "Estran • Jardins 06"
+   ],
+   [
+    "Estran • Jardins 07",
+    "Estran • Jardins 07"
+   ],
+   [
+    "Estran • Jardins 09",
+    "Estran • Jardins 09"
+   ],
+   [
+    "Estran • Jardins 05",
+    "Estran • Jardins 05"
+   ],
+   [
+    "Estran • Jardins 08",
+    "Estran • Jardins 08"
+   ],
+   [
+    "Pavés des venelles et courtines • 3",
+    "Pavés des venelles et courtines • 3"
+   ],
+   [
+    "Pavés des venelles et courtines • 4",
+    "Pavés des venelles et courtines • 4"
+   ],
+   [
+    "Pavés des venelles et courtines • 5",
+    "Pavés des venelles et courtines • 5"
+   ],
+   [
+    "Pavés des venelles et courtines • 6",
+    "Pavés des venelles et courtines • 6"
+   ],
+   [
+    "Murs • 091.0 • M45",
+    null
+   ],
+   [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   [
+    "Sud • Pré, quatre dégagements et deux allées",
+    "Sud • Pré, quatre dégagements et deux allées"
+   ],
+   [
+    "Sud • Murs du palier et enclos en moellons",
+    "Sud • Murs du palier et enclos en moellons"
+   ],
+   [
+    "V29 • Balustrade du jardin, yuccas et pied du mur",
+    "V29 • Balustrade du jardin, yuccas et pied du mur"
+   ],
+   [
+    "w948343156 • footway",
+    "w948343156 • footway"
+   ]
+  ],
+  "bibliotheques": [
+   "Mont-V58-Finition.blend",
+   "Mont-V58-Passage.blend",
+   "Mont-V58.blend",
+   "Seuils.blend",
+   "Traverse-Tournage.blend",
+   "Venelles.blend",
+   "Village.blend",
+   "Voirie.blend"
+  ]
+ }
+}
