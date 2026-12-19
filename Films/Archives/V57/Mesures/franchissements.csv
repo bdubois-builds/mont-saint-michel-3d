@@ -1,0 +1,1428 @@
+classe,bande,seuil_1m,x,y,z_ign,dz_v56,dz_v57,premier_v56,premier_v57
+6,22,sort,109.9,-52.27,22.44,-11.3724,0.1171,Pavés taillés • Avancée et Grande Rue.001,V57 • Bourg • 043 • Retour sur rue • Couverture
+6,21,sort,110.16,-51.68,22.51,-11.3688,0.0437,Pavés taillés • Avancée et Grande Rue.001,V57 • Bourg • 043 • Retour sur rue • Couverture
+6,22,sort,80.05,2.2,39.49,-3.4071,0.718,Versants et grève du Mont,V57 • Maison 022 • Guéridons
+6,22,sort,79.81,2.31,39.46,-3.3391,0.748,Versants et grève du Mont,V57 • Maison 022 • Guéridons
+6,22,sort,79.22,1.6,39.52,-3.6325,-0.0338,Versants et grève du Mont,V57 • Maison 022 • Paliers et seuils
+6,22,sort,79.8,1.64,39.46,-3.448,0.479,Versants et grève du Mont,V57 • Maison 022 • Fauteuils et bains de soleil
+6,22,sort,80.19,1.47,39.45,-3.5262,0.7269,Versants et grève du Mont,V57 • Maison 022 • Fauteuils et bains de soleil
+6,22,sort,79.91,1.14,39.46,-3.6865,0.9986,Versants et grève du Mont,V57 • Maison 022 • Fauteuils et bains de soleil
+6,22,sort,79.64,0.82,39.46,-3.5085,0.0277,Modèle • Broussailles 3,V57 • Maison 022 • Paliers et seuils
+2,21,sort,81.49,1.15,36.05,-1.1559,0.0967,Versants et grève du Mont,V57 • Maison 022 • Paliers et seuils
+6,21,sort,79.78,2.37,39.49,-3.3657,0.718,Versants et grève du Mont,V57 • Maison 022 • Guéridons
+6,21,sort,79.49,1.92,39.49,-3.4634,0.022,Versants et grève du Mont,V57 • Maison 022 • Paliers et seuils
+6,21,sort,79.99,1.62,39.48,-3.4569,0.459,Versants et grève du Mont,V57 • Maison 022 • Fauteuils et bains de soleil
+6,21,sort,79.71,1.12,39.48,-3.5846,0.0077,Modèle • Broussailles 3,V57 • Maison 022 • Paliers et seuils
+6,21,sort,79.47,0.92,39.47,-3.4988,0.469,Modèle • Broussailles 3,V57 • Maison 022 • Fauteuils et bains de soleil
+6,21,sort,80.0,1.18,39.46,-3.7061,0.8858,Versants et grève du Mont,V57 • Maison 022 • Fauteuils et bains de soleil
+6,21,sort,79.84,1.42,39.46,-3.5079,0.4854,Versants et grève du Mont,V57 • Maison 022 • Fauteuils et bains de soleil
+6,21,sort,79.82,1.72,39.47,-3.4281,0.469,Versants et grève du Mont,V57 • Maison 022 • Fauteuils et bains de soleil
+2,21,entre,84.24,2.17,36.16,-0.3155,1.065,Versants et grève du Mont,V57 • Maison 022 • Pierre des deux terrasses
+6,22,sort,80.21,2.64,39.48,-3.3712,0.459,Versants et grève du Mont,V57 • Maison 022 • Fauteuils et bains de soleil
+6,22,sort,80.03,3.51,39.49,-3.3791,-0.0017,Versants et grève du Mont,V57 • Maison 022 • Paliers et seuils
+6,22,sort,80.51,6.12,39.49,-3.353,-0.0019,Versants et grève du Mont,V57 • Maison 022 • Paliers et seuils
+6,22,sort,80.49,7.42,39.66,-3.4126,0.2711,Versants et grève du Mont,V57 • Maison 022 • Fauteuils et bains de soleil
+6,22,sort,80.09,6.28,39.47,-3.3243,0.0173,Versants et grève du Mont,V57 • Maison 022 • Paliers et seuils
+6,22,sort,80.23,5.84,39.46,-2.9832,0.0273,Modèle • Fougères,V57 • Maison 022 • Paliers et seuils
+6,22,sort,80.5,5.55,39.46,-3.346,0.0276,Versants et grève du Mont,V57 • Maison 022 • Paliers et seuils
+6,22,sort,79.59,3.92,39.48,-3.3593,0.5379,Versants et grève du Mont,V57 • Maison 022 • Terre cuite et feuillages
+6,22,sort,79.46,3.17,39.48,-3.3664,0.0061,Versants et grève du Mont,V57 • Maison 022 • Paliers et seuils
+2,22,entre,82.59,7.86,36.17,0.9044,1.103,Murs • 093.0 • M99,V57 • Maison 022 • Retours maçonnés
+6,22,sort,79.76,2.88,39.47,-3.3546,0.0162,Versants et grève du Mont,V57 • Maison 022 • Paliers et seuils
+6,21,sort,80.99,7.48,39.49,-3.2455,-0.0031,Versants et grève du Mont,V57 • Maison 022 • Paliers et seuils
+6,21,sort,80.64,7.37,39.56,-3.3394,0.648,Versants et grève du Mont,V57 • Maison 022 • Guéridons
+6,21,sort,80.63,6.63,39.49,-3.3407,0.449,Versants et grève du Mont,V57 • Maison 022 • Fauteuils et bains de soleil
+6,21,sort,80.14,6.58,39.51,-3.3593,-0.0232,Versants et grève du Mont,V57 • Maison 022 • Paliers et seuils
+6,21,sort,80.39,6.1,39.49,-3.3518,-0.0021,Versants et grève du Mont,V57 • Maison 022 • Paliers et seuils
+6,21,sort,80.65,5.61,39.49,-3.3739,-0.0015,Versants et grève du Mont,V57 • Maison 022 • Paliers et seuils
+6,21,sort,80.09,5.64,39.5,-3.0423,-0.0127,Modèle • Fougères,V57 • Maison 022 • Paliers et seuils
+6,21,sort,80.38,5.18,39.56,-3.4522,-0.0724,Versants et grève du Mont,V57 • Maison 022 • Paliers et seuils
+6,21,sort,80.2,3.37,39.47,-3.3654,0.0183,Versants et grève du Mont,V57 • Maison 022 • Paliers et seuils
+6,21,sort,79.99,3.19,39.48,-3.3723,0.0094,Versants et grève du Mont,V57 • Maison 022 • Paliers et seuils
+6,21,sort,80.27,2.72,39.48,-3.3736,0.459,Versants et grève du Mont,V57 • Maison 022 • Fauteuils et bains de soleil
+6,21,sort,79.82,2.66,39.49,-3.3688,-0.0038,Versants et grève du Mont,V57 • Maison 022 • Paliers et seuils
+6,21,sort,79.73,2.58,39.47,-3.343,0.0162,Versants et grève du Mont,V57 • Maison 022 • Paliers et seuils
+6,21,sort,80.01,3.04,39.46,-3.3557,0.0294,Versants et grève du Mont,V57 • Maison 022 • Paliers et seuils
+6,21,sort,79.78,3.5,39.46,-3.345,0.5409,Versants et grève du Mont,V57 • Maison 022 • Terre cuite et feuillages
+6,21,sort,80.14,6.16,39.47,-3.3275,0.0173,Versants et grève du Mont,V57 • Maison 022 • Paliers et seuils
+6,21,sort,80.73,6.5,39.45,-3.3085,0.489,Versants et grève du Mont,V57 • Maison 022 • Fauteuils et bains de soleil
+6,21,sort,80.78,7.96,39.52,-2.4118,0.6545,"Murets, terrasses et garde-corps",V57 • Maison 022 • Fauteuils et bains de soleil
+2,22,entre,85.04,6.02,36.16,-0.0258,1.065,Versants et grève du Mont,V57 • Maison 022 • Pierre des deux terrasses
+2,22,entre,84.8,6.31,36.15,-0.0194,1.075,Versants et grève du Mont,V57 • Maison 022 • Pierre des deux terrasses
+2,22,entre,84.85,6.69,36.15,-0.0091,1.075,Versants et grève du Mont,V57 • Maison 022 • Pierre des deux terrasses
+2,22,entre,85.03,5.63,36.13,0.0041,1.095,Versants et grève du Mont,V57 • Maison 022 • Pierre des deux terrasses
+2,21,entre,84.86,6.51,36.16,-0.0196,1.065,Versants et grève du Mont,V57 • Maison 022 • Pierre des deux terrasses
+2,21,entre,85.04,5.44,36.14,-0.0059,1.085,Versants et grève du Mont,V57 • Maison 022 • Pierre des deux terrasses
+2,21,entre,84.91,5.02,36.11,0.0197,1.115,Versants et grève du Mont,V57 • Maison 022 • Pierre des deux terrasses
+2,21,entre,85.08,6.05,36.14,-0.0058,1.085,Versants et grève du Mont,V57 • Maison 022 • Pierre des deux terrasses
+2,21,entre,85.03,6.35,36.14,-0.0168,1.085,Versants et grève du Mont,V57 • Maison 022 • Pierre des deux terrasses
+6,22,sort,-94.46,-73.2,16.81,-2.215,0.035,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-95.01,-71.87,16.26,-1.665,-0.0648,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-94.33,-72.63,16.99,-2.395,-0.0167,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-94.47,-72.28,16.83,-2.235,0.0399,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-94.6,-71.94,16.67,-2.075,-0.0208,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-94.73,-71.61,16.54,-1.945,-0.0119,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Volige et sous-face
+6,22,sort,-94.87,-71.3,16.42,-1.825,0.0252,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-95.01,-70.97,16.28,-1.685,-0.0533,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-93.78,-73.11,17.54,-2.945,-0.3909,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-93.9,-72.78,17.47,-2.875,0.1277,Les Fanils • Retour ouest vers la tour Gabriel,"V57 • Fanils • Arêtiers, faîtage et égouts"
+6,22,sort,-94.04,-72.44,17.32,-2.725,-0.0019,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-94.19,-72.09,17.17,-2.575,0.0451,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-94.31,-71.74,17.0,-2.405,-0.0042,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-94.71,-70.77,16.6,-2.005,-0.0223,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-95.14,-69.76,16.18,-1.585,-0.0635,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Volige et sous-face
+6,22,sort,-92.42,-73.57,16.27,-1.675,-0.2148,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.73,-73.34,16.68,-2.085,-0.2787,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-93.09,-73.12,17.19,-2.595,-0.4399,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-93.41,-72.88,17.65,-3.055,-0.399,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-93.58,-72.6,17.77,-3.175,-0.2803,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-93.75,-72.28,17.67,-3.075,-0.009,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-94.16,-71.31,17.27,-2.675,-0.0283,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-94.42,-70.62,16.95,-2.355,0.0548,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Souche et tabatière
+6,22,sort,-94.71,-69.93,16.67,-2.075,-0.0767,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-94.99,-69.26,16.36,-1.765,0.0192,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-95.13,-68.94,16.24,-1.645,-0.082,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.21,-73.16,16.49,-1.895,-0.192,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.55,-72.92,16.96,-2.365,-0.314,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-93.53,-71.93,17.96,-3.365,-0.0658,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-93.67,-71.6,17.81,-3.215,-0.019,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-93.95,-70.92,17.51,-2.915,-0.0243,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-94.08,-70.58,17.37,-2.775,0.0092,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-94.36,-69.9,17.07,-2.475,-0.0192,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-94.49,-69.58,16.93,-2.335,0.0191,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-94.62,-69.26,16.8,-2.205,-0.0738,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-91.94,-72.82,16.66,-2.065,-0.2613,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.23,-72.59,17.05,-2.455,-0.2119,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.55,-72.37,17.49,-2.895,-0.3029,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-93.14,-71.88,18.3,-3.705,-0.3226,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-93.28,-71.58,18.21,-3.615,0.1035,Les Fanils • Retour ouest vers la tour Gabriel,"V57 • Fanils • Arêtiers, faîtage et égouts"
+6,22,sort,-93.43,-71.25,18.08,-3.485,-0.044,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-93.56,-70.93,17.94,-3.345,-0.0044,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-93.85,-70.3,17.71,-3.115,-0.0941,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-94.38,-68.93,17.09,-2.54,-0.0125,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-94.51,-68.59,16.93,-2.38,-0.0713,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-94.64,-68.27,16.79,-2.24,-0.0393,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-91.4,-72.61,16.42,-1.825,-0.1778,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-91.71,-72.37,16.84,-2.245,-0.1049,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.0,-72.12,17.16,-2.565,-0.0664,Les Fanils • Retour ouest vers la tour Gabriel,"V57 • Fanils • Arêtiers, faîtage et égouts"
+6,22,sort,-92.28,-71.86,17.45,-2.855,-0.0682,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.91,-71.39,18.27,-3.675,-0.1354,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Volige et sous-face
+6,22,sort,-93.12,-71.11,18.38,-3.785,0.0372,Les Fanils • Retour ouest vers la tour Gabriel,"V57 • Fanils • Arêtiers, faîtage et égouts"
+6,22,sort,-93.22,-70.79,18.27,-3.675,0.0128,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-93.36,-70.46,18.18,-3.585,-0.0018,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-93.51,-70.12,18.06,-3.465,-0.1006,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-93.67,-69.77,17.91,-3.36,-0.0511,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-93.82,-69.42,17.76,-3.21,-0.1199,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-94.22,-68.4,17.29,-2.74,-0.0824,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-91.31,-71.79,16.37,-1.82,-0.0072,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-91.58,-71.53,16.66,-2.11,-0.0801,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-91.88,-71.28,17.0,-2.45,-0.0871,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.16,-71.0,17.3,-2.75,-0.0566,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.45,-70.74,17.61,-3.06,-0.0542,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.75,-70.49,17.97,-3.42,-0.0882,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-93.05,-70.27,18.37,-3.82,-0.1607,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-93.19,-69.97,18.35,-3.8,0.0395,107   Maison,"V57 • Fanils • Arêtiers, faîtage et égouts"
+6,22,sort,-93.32,-69.65,18.25,-3.7,-0.0443,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-93.47,-69.3,18.13,-3.58,-0.0285,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-93.62,-68.96,18.0,-3.45,-0.1157,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.01,-70.19,17.1,-2.55,-0.0129,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.35,-69.98,17.63,-3.08,-0.2124,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.48,-69.66,17.61,-3.06,-0.0911,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.86,-69.44,18.06,-3.51,-0.1031,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-93.1,-69.17,18.32,-3.77,-0.046,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-93.27,-68.84,18.31,-3.76,0.0991,107   Maison,"V57 • Fanils • Arêtiers, faîtage et égouts"
+6,22,sort,-91.42,-69.73,16.41,-1.86,-0.0042,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-91.71,-69.47,16.73,-2.18,-0.0004,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.52,-68.71,17.59,-3.04,0.0069,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.82,-68.48,17.95,-3.4,-0.0301,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.99,-68.18,17.98,-3.43,-0.0173,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-93.09,-67.79,17.75,-3.2,-0.1312,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-91.61,-68.51,16.54,-1.99,0.0499,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-91.95,-68.29,16.98,-2.43,-0.0643,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.22,-68.03,17.23,-2.68,0.015,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.44,-67.75,17.37,-2.82,0.0174,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.77,-67.09,17.23,-2.68,-0.2589,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-91.29,-67.89,16.17,-1.62,-0.041,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-91.6,-67.65,16.55,-2.0,0.0173,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-91.85,-67.39,16.77,-2.22,0.0011,107   Maison,"V57 • Fanils • Arêtiers, faîtage et égouts"
+6,22,sort,-91.95,-67.05,16.65,-2.1,-0.0358,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.09,-66.75,16.56,-2.01,-0.0716,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.25,-66.44,16.47,-1.92,-0.0473,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-91.33,-66.81,16.03,-1.48,0.0761,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-95.09,-68.72,16.27,-1.675,0.0068,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-93.47,-68.32,18.14,-3.59,-0.084,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-93.8,-68.56,17.76,-3.21,0.0124,107   Maison,V57 • Fanils • Volige et sous-face
+6,22,sort,-94.2,-68.79,17.27,-2.72,0.0438,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-95.09,-69.56,16.21,-1.615,0.0491,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.47,-66.53,16.63,-2.08,0.0339,107   Maison,"V57 • Fanils • Arêtiers, faîtage et égouts"
+6,22,sort,-92.57,-66.9,16.96,-2.41,-0.0026,107   Maison,"V57 • Fanils • Arêtiers, faîtage et égouts"
+6,22,sort,-92.8,-67.68,17.56,-3.01,-0.0449,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.91,-68.07,17.88,-3.33,0.0141,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-93.05,-68.46,18.14,-3.59,-0.0212,107   Maison,V57 • Fanils • Volige et sous-face
+6,22,sort,-94.04,-69.65,17.48,-2.885,-0.0737,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-94.39,-69.87,17.0,-2.405,0.0535,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-95.02,-70.38,16.28,-1.685,-0.0414,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.05,-66.56,16.42,-1.87,-0.0562,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.16,-66.96,16.75,-2.2,-0.0687,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.27,-67.31,17.02,-2.47,-0.0166,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.38,-67.69,17.31,-2.76,-0.0547,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.51,-68.01,17.5,-2.95,0.0683,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.79,-68.74,17.9,-3.35,-0.0829,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.96,-69.11,18.09,-3.54,-0.0377,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-93.11,-69.48,18.23,-3.68,0.0605,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-93.26,-69.82,18.31,-3.76,0.0829,107   Maison,"V57 • Fanils • Arêtiers, faîtage et égouts"
+6,22,sort,-93.8,-70.33,17.77,-3.175,-0.0407,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-94.19,-70.53,17.19,-2.595,0.0767,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-94.51,-70.8,16.93,-2.335,-0.0718,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Souche et tabatière
+6,22,sort,-91.72,-66.83,16.33,-1.78,0.0315,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-91.83,-67.22,16.66,-2.11,0.0201,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.42,-68.72,17.49,-2.94,-0.0042,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.58,-69.07,17.64,-3.09,-0.035,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.86,-69.77,18.03,-3.48,-0.0649,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-93.02,-70.14,18.21,-3.66,-0.0031,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-93.17,-70.5,18.29,-3.695,0.1192,Les Fanils • Retour ouest vers la tour Gabriel,"V57 • Fanils • Arêtiers, faîtage et égouts"
+6,22,sort,-93.81,-71.04,17.61,-3.015,-0.0197,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-94.06,-71.33,17.39,-2.795,-0.032,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-94.75,-71.78,16.47,-1.875,0.0702,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-95.01,-72.06,16.22,-1.625,-0.0292,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-91.34,-66.88,16.08,-1.53,0.0261,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-91.47,-67.21,16.24,-1.69,0.0882,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-91.59,-67.57,16.48,-1.93,-0.0276,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.21,-69.07,17.24,-2.69,0.0355,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.37,-69.45,17.43,-2.88,-0.0323,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.52,-69.84,17.7,-3.15,-0.065,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.66,-70.19,17.84,-3.29,-0.0822,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.82,-70.53,18.0,-3.45,-0.002,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.98,-70.89,18.15,-3.555,-0.0284,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-93.31,-71.59,18.26,-3.665,-0.1293,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-93.65,-71.86,17.88,-3.285,-0.0952,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-94.02,-72.11,17.37,-2.775,-0.0441,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-94.37,-72.35,16.91,-2.315,0.0703,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-94.69,-72.6,16.54,-1.945,0.0923,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-94.97,-72.87,16.26,-1.665,0.0264,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-91.32,-67.84,16.21,-1.66,0.0263,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-91.48,-68.22,16.37,-1.82,-0.011,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-91.65,-68.62,16.6,-2.05,-0.0035,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-91.8,-69.0,16.78,-2.23,-0.0624,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-91.95,-69.38,16.99,-2.44,-0.0409,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.4,-70.46,17.55,-3.0,-0.1164,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.55,-70.83,17.73,-3.18,-0.0583,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.71,-71.22,17.93,-3.335,-0.009,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.89,-71.61,18.1,-3.505,-0.1159,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-93.11,-71.95,18.07,-3.475,-0.1855,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-93.35,-72.25,17.92,-3.325,-0.1876,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-93.58,-72.54,17.78,-3.185,-0.1968,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-91.22,-68.52,16.13,-1.58,0.0176,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-91.37,-68.89,16.3,-1.75,-0.0321,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-91.67,-69.6,16.66,-2.11,-0.0351,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-91.95,-70.31,17.03,-2.48,-0.0476,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.26,-71.06,17.42,-2.87,-0.0647,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.42,-71.45,17.61,-3.015,-0.0175,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.79,-72.16,17.76,-3.165,-0.2748,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-93.03,-72.47,17.65,-3.055,-0.2647,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-93.27,-72.76,17.51,-2.915,-0.2898,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-93.51,-73.05,17.42,-2.825,-0.2924,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-91.35,-69.79,16.32,-1.77,-0.0267,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-91.67,-70.56,16.72,-2.17,-0.0666,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-91.83,-70.93,16.89,-2.34,0.0117,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-91.97,-71.31,17.1,-2.55,-0.0715,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.49,-72.35,17.38,-2.785,-0.2445,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.73,-72.68,17.26,-2.665,-0.2219,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-93.24,-73.32,17.0,-2.405,-0.3071,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-91.45,-70.95,16.46,-1.91,-0.0086,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-91.75,-71.67,16.84,-2.29,-0.0267,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-91.9,-72.04,17.01,-2.415,-0.0749,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.85,-73.37,16.69,-2.095,-0.2254,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-93.09,-73.67,16.59,-1.995,-0.2885,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-94.54,-75.55,15.92,-1.325,-0.4689,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-91.23,-71.3,16.21,-1.66,0.0325,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-91.9,-72.73,16.65,-2.055,-0.2275,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Volige et sous-face
+6,22,sort,-92.14,-73.03,16.54,-1.945,-0.1973,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.36,-73.32,16.42,-1.825,-0.2446,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.6,-73.61,16.31,-1.715,-0.2353,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-91.25,-72.26,16.29,-1.74,-0.0227,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-91.42,-72.62,16.35,-1.755,-0.0551,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-91.65,-72.97,16.25,-1.655,-0.107,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-86.46,-60.09,18.86,-2.3413,-0.0156,Modèle • Fougères,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-92.02,-66.07,16.05,-1.5,-0.0083,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.1,-66.14,16.13,-1.58,0.0402,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-91.88,-66.45,16.19,-1.64,-0.0236,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-91.93,-66.54,16.28,-1.73,0.0127,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-91.64,-66.79,16.25,-1.7,-0.0213,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.69,-66.5,16.72,-2.17,-0.3083,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-91.78,-66.86,16.39,-1.84,-0.0285,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,entre,-94.8,-66.45,15.7,-0.5935,-1.3042,"Murets, terrasses et garde-corps",Granite • éclat 06
+6,21,sort,-92.01,-66.89,16.57,-2.02,-0.0161,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.12,-66.96,16.68,-2.13,0.0013,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.46,-66.93,16.88,-2.33,-0.009,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-91.58,-67.34,16.43,-1.88,0.0165,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.09,-67.31,16.85,-2.3,0.0166,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-91.18,-67.86,16.04,-1.49,-0.0261,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.85,-67.12,17.22,-2.67,-0.1964,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-91.93,-67.52,16.79,-2.24,0.1032,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.21,-67.48,17.06,-2.51,0.0019,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-91.32,-68.04,16.2,-1.65,0.0273,107   Maison,V57 • Fanils • Volige et sous-face
+6,21,sort,-91.47,-68.08,16.36,-1.81,-0.0074,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.84,-67.45,17.44,-2.89,0.0446,107   Maison,"V57 • Fanils • Arêtiers, faîtage et égouts"
+6,21,sort,-91.92,-67.9,16.88,-2.33,0.0267,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.62,-67.64,17.44,-2.89,0.0047,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-91.76,-68.15,16.72,-2.17,-0.0282,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.11,-68.04,17.11,-2.56,0.0244,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.55,-67.91,17.5,-2.95,0.1288,107   Maison,"V57 • Fanils • Arêtiers, faîtage et égouts"
+6,21,sort,-91.62,-68.51,16.55,-2.0,0.0399,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-93.19,-67.78,17.78,-3.23,-0.2476,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.3,-68.17,17.31,-2.76,-0.0619,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-91.45,-68.76,16.37,-1.82,0.0066,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.16,-68.39,17.17,-2.62,-0.0268,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-93.15,-67.98,17.96,-3.41,-0.1738,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.22,-68.49,17.22,-2.67,0.0346,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-91.32,-69.1,16.24,-1.69,0.035,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.66,-68.32,17.72,-3.17,-0.0281,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-94.25,-68.17,17.31,-2.76,-0.2076,107   Maison,V57 • Fanils • Volige et sous-face
+6,21,sort,-93.29,-68.16,18.08,-3.53,-0.1175,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.41,-68.62,17.43,-2.88,0.0524,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-91.57,-69.18,16.53,-1.98,-0.0486,107   Maison,V57 • Fanils • Volige et sous-face
+6,21,sort,-95.01,-68.46,16.41,-1.86,-0.1257,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-93.82,-68.26,17.74,-3.19,-0.1565,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-91.88,-69.1,16.88,-2.33,-0.0454,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-94.73,-68.51,16.75,-2.2,-0.1214,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-93.65,-68.35,17.98,-3.43,-0.0157,107   Maison,"V57 • Fanils • Arêtiers, faîtage et égouts"
+6,21,sort,-92.74,-68.64,17.84,-3.29,-0.0218,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-91.88,-69.22,16.89,-2.34,-0.0523,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-94.95,-68.71,16.48,-1.885,-0.087,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-93.89,-68.52,17.71,-3.16,-0.0443,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.94,-68.65,18.01,-3.46,0.0271,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.05,-69.24,17.08,-2.53,-0.0209,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-95.07,-68.87,16.34,-1.745,-0.0641,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-95.1,-69.01,16.31,-1.715,-0.1543,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-94.04,-68.84,17.55,-3.0,-0.1227,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-93.04,-68.87,18.14,-3.59,0.0104,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-94.69,-69.14,16.74,-2.145,-0.0114,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-93.62,-68.94,17.97,-3.42,-0.0857,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.66,-69.26,17.78,-3.23,-0.0557,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-91.78,-69.85,16.81,-2.26,-0.0669,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-95.27,-69.36,16.11,-1.515,-0.0753,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-94.07,-69.14,17.5,-2.95,-0.0824,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.98,-69.2,18.1,-3.55,-0.0437,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-91.99,-69.84,17.06,-2.51,-0.0945,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-94.92,-69.45,16.47,-1.875,-0.0954,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-93.76,-69.19,17.88,-3.33,-0.1167,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.78,-69.44,17.93,-3.38,-0.0844,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-91.89,-70.03,16.94,-2.39,-0.0783,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-94.81,-69.53,16.58,-1.985,-0.0921,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-93.76,-69.32,17.88,-3.33,-0.1238,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.78,-69.55,17.94,-3.39,-0.0908,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-91.88,-70.16,16.95,-2.4,-0.0851,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-94.54,-69.61,16.92,-2.325,-0.0903,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-93.36,-69.39,18.32,-3.77,-0.1058,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.37,-69.95,17.55,-3.0,-0.1324,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-95.18,-69.89,16.16,-1.565,-0.021,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-94.07,-69.7,17.43,-2.835,-0.0266,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-93.01,-69.7,18.15,-3.6,0.0408,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.07,-70.31,17.17,-2.62,-0.0926,107   Maison,V57 • Fanils • Volige et sous-face
+6,21,sort,-92.31,-70.28,17.45,-2.9,-0.0233,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-91.4,-70.89,16.43,-1.88,-0.0894,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.19,-70.5,17.3,-2.75,-0.0866,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-94.67,-70.2,16.75,-2.155,-0.0493,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-93.5,-69.97,18.12,-3.57,-0.0395,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.52,-70.4,17.69,-3.14,-0.0319,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-91.58,-71.02,16.65,-2.1,-0.083,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-94.21,-70.26,17.26,-2.665,-0.1011,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-93.14,-70.12,18.33,-3.78,0.0678,107   Maison,"V57 • Fanils • Arêtiers, faîtage et égouts"
+6,21,sort,-92.22,-70.73,17.34,-2.79,-0.0079,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-91.28,-71.35,16.31,-1.76,-0.0675,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-93.62,-70.28,17.96,-3.365,-0.1143,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-91.46,-71.35,16.52,-1.97,-0.0577,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-94.41,-70.56,16.99,-2.395,-0.0701,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.3,-70.92,17.44,-2.89,-0.0918,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-91.36,-71.54,16.4,-1.85,-0.0418,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-95.03,-70.79,16.29,-1.695,-0.0608,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-93.89,-70.56,17.65,-3.055,-0.0442,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.85,-70.67,18.09,-3.54,-0.0883,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-94.11,-70.76,17.35,-2.755,-0.0072,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Souche et tabatière
+6,21,sort,-93.09,-70.64,18.31,-3.715,-0.0838,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-91.3,-71.82,16.36,-1.81,-0.1039,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-94.31,-70.93,17.08,-2.485,0.0341,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Souche et tabatière
+6,21,sort,-92.14,-71.38,17.3,-2.75,-0.0472,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-94.82,-71.13,16.48,-1.885,-0.0302,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-93.66,-70.89,17.87,-3.275,-0.0689,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Volige et sous-face
+6,21,sort,-92.63,-71.14,17.87,-3.275,-0.0845,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Volige et sous-face
+6,21,sort,-94.4,-71.14,16.99,-2.395,0.029,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-93.28,-70.91,18.28,-3.685,-0.0079,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.38,-71.41,17.59,-2.995,-0.1099,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-91.48,-71.99,16.6,-2.05,-0.1181,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-94.2,-71.22,17.22,-2.625,0.0244,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.98,-71.11,18.3,-3.705,-0.1666,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-91.95,-71.79,17.1,-2.505,-0.0642,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.17,-71.76,17.34,-2.745,-0.0742,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-91.21,-72.39,16.26,-1.665,0.0102,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-94.37,-71.48,17.02,-2.425,-0.0064,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-93.26,-71.25,18.29,-3.695,-0.0236,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.38,-71.74,17.57,-2.975,-0.0776,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-91.45,-72.36,16.52,-1.925,-0.0246,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-94.37,-71.62,17.03,-2.435,-0.021,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-93.13,-71.41,18.35,-3.755,0.0444,Les Fanils • Retour ouest vers la tour Gabriel,"V57 • Fanils • Arêtiers, faîtage et égouts"
+6,21,sort,-92.12,-72.06,17.26,-2.665,0.0239,Les Fanils • Retour ouest vers la tour Gabriel,"V57 • Fanils • Arêtiers, faîtage et égouts"
+6,21,sort,-94.27,-71.74,17.14,-2.545,-0.0305,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.13,-72.23,17.21,-2.615,-0.1553,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-94.57,-71.97,16.78,-2.185,-0.0277,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Volige et sous-face
+6,21,sort,-93.43,-71.74,18.09,-3.495,-0.0773,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.47,-72.18,17.51,-2.915,-0.2012,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-91.54,-72.85,16.27,-1.675,-0.0968,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-93.88,-71.99,17.57,-2.975,-0.0129,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.75,-72.19,17.73,-3.135,-0.2448,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-93.49,-72.03,17.99,-3.395,0.0402,Les Fanils • Retour ouest vers la tour Gabriel,"V57 • Fanils • Arêtiers, faîtage et égouts"
+6,21,sort,-92.49,-72.6,17.18,-2.585,-0.3187,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-93.22,-72.14,18.09,-3.495,-0.3294,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.29,-72.88,16.84,-2.245,-0.2661,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-91.35,-73.55,15.67,-1.075,-0.2309,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.97,-72.52,17.67,-3.075,-0.4298,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-94.25,-72.48,17.14,-2.545,-0.049,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-93.15,-72.49,17.77,-3.175,-0.3363,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.21,-73.35,16.31,-1.715,-0.1869,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-94.64,-72.75,16.67,-2.075,-0.041,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-93.38,-72.59,17.8,-3.205,-0.3308,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.31,-73.47,16.28,-1.685,-0.1958,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-94.54,-72.86,16.77,-2.175,-0.0283,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-93.37,-72.77,17.69,-3.095,-0.4085,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.38,-73.53,16.27,-1.675,-0.2639,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-94.64,-73.0,16.64,-2.045,-0.0167,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-93.5,-72.87,17.67,-3.075,-0.419,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-94.54,-73.13,16.74,-2.145,-0.0063,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-93.3,-73.24,17.18,-2.585,-0.4158,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Volige et sous-face
+6,21,sort,-92.18,-74.07,15.75,-1.155,-0.3091,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-93.36,-73.45,17.04,-2.445,-0.3908,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.34,-74.12,15.79,-1.195,-0.3287,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-93.81,-73.26,17.43,-2.835,-0.3199,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-94.05,-73.21,17.29,-2.695,0.0001,Les Fanils • Retour ouest vers la tour Gabriel,"V57 • Fanils • Arêtiers, faîtage et égouts"
+6,21,sort,-92.11,-73.2,16.34,-1.745,-0.1836,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-94.38,-73.29,16.93,-2.335,0.0264,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-93.66,-72.69,17.7,-3.105,-0.1608,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-91.24,-72.88,15.99,-1.395,0.0159,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-94.63,-73.14,16.68,-2.085,-0.0591,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-93.45,-72.26,17.98,-3.385,-0.1973,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.78,-72.16,17.72,-3.125,-0.2348,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-93.79,-72.33,17.64,-3.045,0.0181,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.0,-72.15,17.08,-2.485,0.0136,Les Fanils • Retour ouest vers la tour Gabriel,"V57 • Fanils • Arêtiers, faîtage et égouts"
+6,21,sort,-93.39,-71.94,18.12,-3.525,-0.1244,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-91.25,-72.22,16.28,-1.73,-0.0127,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-93.65,-72.01,17.87,-3.275,-0.0914,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-91.32,-72.1,16.36,-1.81,0.0163,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-94.33,-72.18,17.08,-2.485,-0.0943,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.52,-71.56,17.71,-3.115,-0.0035,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-93.3,-71.42,18.26,-3.665,-0.0145,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-93.07,-71.21,18.38,-3.785,-0.122,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-93.59,-71.33,17.97,-3.375,-0.045,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-91.71,-71.39,16.78,-2.23,0.0214,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-93.74,-71.29,17.78,-3.185,-0.0818,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-91.61,-71.26,16.65,-2.1,0.0326,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-93.97,-71.29,17.52,-2.925,-0.049,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-91.67,-71.11,16.72,-2.17,-0.0407,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-93.36,-70.76,18.26,-3.665,-0.0932,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.75,-70.65,17.92,-3.37,-0.0311,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-94.04,-70.98,17.45,-2.855,-0.0819,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-91.8,-70.75,16.84,-2.29,-0.0583,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-94.5,-71.17,16.9,-2.305,0.0104,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-94.32,-70.93,17.12,-2.525,-0.0059,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Souche et tabatière
+6,21,sort,-92.34,-70.41,17.43,-2.88,0.0036,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-93.25,-70.14,18.33,-3.78,0.0524,107   Maison,"V57 • Fanils • Arêtiers, faîtage et égouts"
+6,21,sort,-92.05,-70.25,17.09,-2.54,0.0006,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-94.23,-70.57,17.25,-2.655,-0.0961,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.37,-70.06,17.5,-2.95,-0.0815,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.03,-70.07,17.05,-2.5,0.0355,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-95.02,-70.87,16.33,-1.735,-0.101,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-93.5,-69.88,18.12,-3.57,-0.0361,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-91.79,-70.0,16.78,-2.23,-0.0305,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-94.5,-70.42,16.95,-2.355,-0.0273,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-94.57,-70.35,16.87,-2.275,-0.0585,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-93.84,-69.77,17.73,-3.135,-0.099,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-91.61,-69.72,16.56,-2.01,0.069,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-94.1,-69.82,17.43,-2.835,-0.1476,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-93.43,-69.23,18.23,-3.68,-0.1253,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-91.37,-69.52,16.29,-1.74,-0.0019,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-93.24,-69.02,18.34,-3.79,0.0676,107   Maison,"V57 • Fanils • Arêtiers, faîtage et égouts"
+6,21,sort,-94.3,-69.51,17.22,-2.625,-0.044,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-94.74,-69.65,16.71,-2.115,-0.1349,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Volige et sous-face
+6,21,sort,-92.97,-68.74,18.03,-3.48,0.0109,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-93.65,-68.78,17.96,-3.41,-0.0697,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.73,-68.51,17.77,-3.22,0.0447,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.97,-68.32,18.02,-3.47,-0.0064,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-94.93,-69.19,16.5,-1.905,-0.1183,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-93.14,-68.2,18.09,-3.54,0.1258,107   Maison,"V57 • Fanils • Arêtiers, faîtage et égouts"
+6,21,sort,-95.06,-69.15,16.36,-1.765,-0.0917,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-93.56,-68.23,17.95,-3.4,-0.1127,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-91.98,-68.23,16.93,-2.38,-0.0143,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-94.86,-68.9,16.6,-2.005,-0.0971,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-93.18,-68.01,17.96,-3.41,-0.0357,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.4,-67.94,17.34,-2.79,0.0102,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-95.05,-68.79,16.4,-1.805,-0.1232,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-95.21,-68.77,16.24,-1.645,-0.1943,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-91.81,-67.83,16.69,-2.14,0.1015,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-94.66,-68.32,16.86,-2.31,-0.1118,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.91,-67.65,17.6,-3.05,0.0538,107   Maison,"V57 • Fanils • Arêtiers, faîtage et égouts"
+6,21,sort,-95.19,-68.55,16.25,-1.655,-0.0838,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.26,-67.56,17.09,-2.54,0.0415,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.78,-67.44,17.39,-2.84,-0.0036,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.77,-67.21,17.24,-2.69,0.0681,107   Maison,"V57 • Fanils • Arêtiers, faîtage et égouts"
+6,21,sort,-92.4,-67.08,16.91,-2.36,-0.0408,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-91.65,-66.98,16.31,-1.76,0.0503,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.06,-66.68,16.44,-1.89,-0.0196,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-91.76,-66.57,16.16,-1.61,0.0053,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-87.69,-60.89,18.83,-3.601,0.0012,Granite • éclat 03,V57 • Enclos • Ossature et couverture de tôle
+2,22,entre,96.77,-82.85,7.84,0.0364,9.0532,Pavés taillés • Avancée et Grande Rue,V57 • Bourg • 039 • Auvent • Couverture
+2,22,entre,97.12,-82.51,7.89,0.0164,9.0679,Pavés taillés • Avancée et Grande Rue,V57 • Bourg • 039 • Auvent • Couverture
+6,22,sort,96.07,-84.41,17.03,-9.2069,-0.0751,Pavés taillés • Avancée et Grande Rue,V57 • Bourg • 039 • Auvent • Couverture
+6,22,sort,96.82,-82.82,16.96,-9.0799,-0.0364,Pavés taillés • Avancée et Grande Rue,V57 • Bourg • 039 • Auvent • Couverture
+6,22,sort,97.13,-82.49,17.01,-9.1105,-0.0686,Pavés taillés • Avancée et Grande Rue,V57 • Bourg • 039 • Auvent • Couverture
+6,22,sort,97.38,-81.99,17.0,-9.0701,-0.0851,Pavés taillés • Avancée et Grande Rue,V57 • Bourg • 039 • Auvent • Couverture
+6,22,sort,97.58,-81.39,16.98,-9.0183,-0.1072,Pavés taillés • Avancée et Grande Rue.001,V57 • Bourg • 039 • Auvent • Couverture
+6,22,sort,102.28,-71.97,24.24,-15.5738,-0.1127,Pavés taillés • Avancée et Grande Rue.001,V57 • Bourg • 080 • Demi-croupe • Couverture
+6,22,sort,102.35,-71.71,24.14,-15.4591,-0.0291,Pavés taillés • Avancée et Grande Rue.001,V57 • Bourg • 080 • Demi-croupe • Couverture
+6,22,sort,102.18,-72.04,24.23,-15.5734,-0.163,Pavés taillés • Avancée et Grande Rue.001,V57 • Bourg • 080 • Demi-croupe • Couverture
+6,22,sort,96.51,-83.32,16.95,-9.0861,-0.0341,Pavés taillés • Avancée et Grande Rue,V57 • Bourg • 039 • Auvent • Couverture
+6,21,sort,102.55,-71.16,24.05,-15.3061,-0.0491,Pavés taillés • Avancée et Grande Rue.001,V57 • Bourg • 080 • Demi-croupe • Couverture
+2,21,entre,97.69,-81.12,7.93,0.0373,8.9405,Pavés taillés • Avancée et Grande Rue.001,V57 • Bourg • 039 • Auvent • Couverture
+2,21,entre,97.68,-81.72,7.92,0.0235,9.0544,Pavés taillés • Avancée et Grande Rue.001,V57 • Bourg • 039 • Auvent • Couverture
+6,21,sort,97.46,-81.5,16.96,-9.0159,-0.0772,Pavés taillés • Avancée et Grande Rue.001,V57 • Bourg • 039 • Auvent • Couverture
+6,21,sort,97.4,-81.76,17.01,-9.0695,-0.099,Pavés taillés • Avancée et Grande Rue.001,V57 • Bourg • 039 • Auvent • Couverture
+6,21,sort,97.37,-81.91,17.03,-9.1001,-0.1151,Pavés taillés • Avancée et Grande Rue,V57 • Bourg • 039 • Auvent • Couverture
+6,21,sort,97.39,-81.99,17.06,-9.1301,-0.1451,Pavés taillés • Avancée et Grande Rue,V57 • Bourg • 039 • Auvent • Couverture
+6,21,sort,97.21,-82.08,17.01,-9.0893,-0.1076,Pavés taillés • Avancée et Grande Rue,V57 • Bourg • 039 • Auvent • Couverture
+6,21,sort,96.71,-82.83,16.94,-9.0636,-0.0468,Pavés taillés • Avancée et Grande Rue,V57 • Bourg • 039 • Auvent • Couverture
+6,21,sort,96.74,-82.94,16.98,-9.0972,-0.0755,Pavés taillés • Avancée et Grande Rue,V57 • Bourg • 039 • Auvent • Couverture
+6,21,sort,96.58,-83.14,16.94,-9.0729,-0.0536,Pavés taillés • Avancée et Grande Rue,V57 • Bourg • 039 • Auvent • Couverture
+6,21,sort,96.52,-83.28,16.95,-9.0898,-0.0506,Pavés taillés • Avancée et Grande Rue,V57 • Bourg • 039 • Auvent • Couverture
+6,21,sort,96.45,-83.7,17.04,-9.191,-0.0884,Pavés taillés • Avancée et Grande Rue,V57 • Bourg • 039 • Auvent • Couverture
+6,21,sort,96.56,-83.77,17.11,-9.2568,-0.1295,Pavés taillés • Avancée et Grande Rue,V57 • Bourg • 039 • Auvent • Couverture
+6,21,sort,96.88,-83.0,17.09,-9.2168,-0.1357,Pavés taillés • Avancée et Grande Rue,V57 • Bourg • 039 • Auvent • Couverture
+6,21,sort,97.01,-82.25,16.97,-9.0551,-0.0923,Pavés taillés • Avancée et Grande Rue,V57 • Bourg • 039 • Auvent • Couverture
+6,21,sort,102.12,-71.94,24.1,-15.4352,-0.0937,Pavés taillés • Avancée et Grande Rue.001,V57 • Bourg • 080 • Demi-croupe • Couverture
+6,22,sort,-121.49,-51.65,18.31,1.11,0.2762,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,22,sort,-122.33,-48.44,18.0,1.42,0.2985,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,22,sort,-120.97,-50.94,19.91,-1.3465,-0.6101,Pierres de sentier • 4,V57 • Gabriel • Assise continue
+6,22,sort,-122.08,-48.17,18.25,1.17,0.332,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,22,entre,-117.75,-54.22,18.4,0.104,1.2473,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Crénelage et tablette
+6,22,entre,-120.65,-48.86,18.43,0.1184,1.223,Pavés et marches • réseau public,V57 • Gabriel • Crénelage et tablette
+6,22,entre,-119.55,-45.4,18.53,0.0327,1.1116,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,22,entre,-118.97,-44.59,18.54,0.0257,1.1121,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,22,entre,-111.3,-54.84,18.56,-0.0007,1.0936,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,22,entre,-118.32,-43.96,18.52,0.0336,1.1369,Pavés et marches • réseau public,V57 • Gabriel • Crénelage et tablette
+6,22,entre,-109.96,-55.66,17.82,0.7424,1.6838,Pierres de sentier • 4,V57 • Gabriel • Pierres des retours
+6,22,entre,-109.87,-55.25,18.3,0.2582,1.2043,Pierres de sentier • 4,V57 • Gabriel • Pierres des retours
+6,22,entre,-117.55,-43.46,18.5,0.07,1.1528,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,22,entre,-110.17,-53.93,18.5,0.92,1.0048,"Tours, échauguettes et clochetons",V57 • Gabriel • Pierres des retours
+6,22,entre,-110.34,-53.62,18.43,0.99,1.0748,"Tours, échauguettes et clochetons",V57 • Gabriel • Pierres des retours
+6,22,entre,-110.53,-53.29,18.39,0.114,1.014,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Liaison des deux retours
+6,22,entre,-109.86,-53.47,18.47,0.034,1.0358,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Pierres des retours
+2,22,entre,-116.66,-36.11,7.89,0.6655,1.262,Granite • éclat 12,"Murets, terrasses et garde-corps"
+6,22,entre,-116.12,-42.26,18.64,-0.0731,1.0122,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,22,entre,-112.91,-41.21,18.27,0.2894,1.2301,Pavés et marches • réseau public,V57 • Gabriel • Pierres des retours
+6,22,sort,-109.0,-46.15,20.63,-2.0979,0.002,Moellons • Pavés et marches • réseau public,V57 • Gabriel • Couverture de l’abri
+6,22,sort,-109.93,-44.56,20.4,-1.8481,-0.1016,Pavés et marches • réseau public,V57 • Gabriel • Couverture de l’abri
+6,22,sort,-110.08,-44.2,20.19,-1.6268,-0.0163,Pierres de sentier • 4,V57 • Gabriel • Couverture de l’abri
+6,22,sort,-117.51,-41.52,17.97,1.45,0.438,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,22,entre,-119.75,-45.75,18.49,0.0655,1.1661,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,22,entre,-119.99,-46.08,18.47,0.0981,1.1861,Pierres de sentier • 5,V57 • Gabriel • Crénelage et tablette
+6,22,entre,-120.21,-46.4,18.48,0.0791,1.1738,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,22,entre,-120.42,-46.72,18.44,0.1129,1.2056,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,22,entre,-120.63,-47.04,18.45,0.1146,1.1988,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,22,entre,-117.69,-43.58,18.48,0.0856,1.1728,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,22,entre,-120.52,-47.59,18.4,0.1661,1.2506,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,22,entre,-120.81,-48.81,18.43,0.1361,1.223,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,22,sort,-122.02,-50.37,17.97,1.45,0.436,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,22,entre,-120.53,-49.17,18.42,0.1411,1.2371,Pierres de sentier • 5,V57 • Gabriel • Crénelage et tablette
+6,22,entre,-112.74,-41.2,18.21,0.3494,1.2928,Pavés et marches • réseau public,V57 • Gabriel • Pierres des retours
+6,22,sort,-118.61,-53.8,19.71,-1.148,-0.0628,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,22,sort,-119.62,-54.44,18.33,1.09,0.1884,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,22,entre,-118.2,-54.05,18.38,0.1893,1.2707,Pierres de sentier • 5,V57 • Gabriel • Crénelage et tablette
+6,22,sort,-110.09,-44.3,20.19,-1.6242,0.0173,Pierres de sentier • 4,V57 • Gabriel • Couverture de l’abri
+6,22,sort,-110.31,-44.62,20.18,-1.6564,0.0522,Moellons • Pavés et marches • réseau public,V57 • Gabriel • Couverture de l’abri
+6,22,sort,-109.24,-44.79,20.55,-1.9886,-0.0177,Pierres de sentier • 4,V57 • Gabriel • Couverture de l’abri
+6,22,sort,-109.45,-45.13,20.59,-2.0266,0.0292,Pierres de sentier • 4,V57 • Gabriel • Couverture de l’abri
+6,22,sort,-108.88,-45.91,20.61,-2.0428,0.022,Pierres de sentier • 4,V57 • Gabriel • Couverture de l’abri
+6,22,entre,-112.13,-54.85,18.38,0.124,1.2727,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Crénelage et tablette
+6,22,entre,-109.27,-52.26,18.42,0.084,1.0746,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Pierres des retours
+6,22,entre,-108.3,-51.72,18.48,0.024,1.0228,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Pierres des retours
+6,21,entre,-112.91,-41.1,18.09,0.4823,1.4101,Pierres de sentier • 5,V57 • Gabriel • Pierres des retours
+6,21,sort,-117.31,-41.45,18.05,1.37,0.3549,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,21,sort,-117.54,-41.57,18.07,1.35,0.338,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,21,sort,-109.67,-44.51,20.44,-1.8766,-0.0702,Pierres de sentier • 4,V57 • Gabriel • Couverture de l’abri
+6,21,sort,-109.69,-44.66,20.51,-1.9595,-0.1066,Pavés et marches • réseau public,V57 • Gabriel • Couverture de l’abri
+6,21,sort,-110.54,-44.69,20.09,-1.586,0.0991,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Couverture de l’abri
+6,21,sort,-109.8,-44.81,20.53,-1.9716,-0.0831,Pierres de sentier • 4,V57 • Gabriel • Couverture de l’abri
+6,21,sort,-109.11,-45.1,20.51,-1.9446,0.122,Pierres de sentier • 4,V57 • Gabriel • Couverture de l’abri
+6,21,sort,-110.02,-44.93,20.55,-2.046,-0.1409,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Couverture de l’abri
+6,21,sort,-109.35,-45.19,20.59,-2.0272,0.042,Pierres de sentier • 4,V57 • Gabriel • Couverture de l’abri
+6,21,sort,-118.72,-42.5,18.41,1.01,0.2526,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,21,sort,-109.78,-45.23,20.61,-2.133,-0.0286,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Couverture de l’abri
+6,21,sort,-110.29,-45.26,20.57,-2.066,-0.1077,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Couverture de l’abri
+6,21,sort,-109.78,-45.66,20.64,-2.136,-0.008,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Couverture de l’abri
+6,21,sort,-109.83,-45.83,20.63,-2.126,0.002,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Couverture de l’abri
+6,21,sort,-109.16,-46.1,20.64,-2.136,-0.008,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Couverture de l’abri
+6,21,sort,-119.62,-43.06,18.25,1.17,0.2476,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,21,entre,-118.97,-44.61,18.51,0.0533,1.1421,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,21,entre,-119.97,-46.09,18.47,0.0981,1.1861,Pierres de sentier • 5,V57 • Gabriel • Crénelage et tablette
+6,21,entre,-120.6,-47.27,18.4,0.1623,1.2506,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,21,entre,-108.37,-51.83,18.49,0.014,1.0138,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Pierres des retours
+6,21,entre,-120.51,-47.5,18.4,0.1661,1.2506,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,21,entre,-108.61,-51.92,18.47,0.034,1.0338,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Pierres des retours
+6,21,sort,-122.03,-47.35,18.21,1.21,0.2875,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,21,entre,-108.97,-52.48,18.48,0.94,1.0213,"Tours, échauguettes et clochetons",V57 • Gabriel • Pierres des retours
+6,21,sort,-122.18,-47.92,18.13,1.29,0.3411,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,21,sort,-122.16,-48.35,18.21,1.21,0.2821,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,21,entre,-120.67,-48.86,18.4,0.1484,1.253,Pavés et marches • réseau public,V57 • Gabriel • Crénelage et tablette
+6,21,entre,-109.57,-53.34,18.5,0.004,1.0036,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Pierres des retours
+6,21,entre,-120.7,-49.53,18.42,0.1452,1.2269,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,21,entre,-110.53,-53.25,18.38,0.124,1.024,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Liaison des deux retours
+6,21,entre,-109.69,-53.51,18.49,0.014,1.0158,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Pierres des retours
+6,21,sort,-122.2,-49.27,18.1,1.32,0.37,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,21,entre,-120.57,-49.92,18.47,0.0935,1.1859,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,21,entre,-110.23,-53.68,18.45,0.97,1.0548,"Tours, échauguettes et clochetons",V57 • Gabriel • Pierres des retours
+6,21,entre,-120.56,-50.1,18.49,0.0693,1.156,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,21,entre,-110.49,-53.77,18.43,0.99,1.0748,"Tours, échauguettes et clochetons",V57 • Gabriel • Pierres des retours
+6,21,sort,-121.96,-49.82,18.37,1.05,0.2247,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,21,sort,-120.73,-50.34,19.63,-1.0671,0.016,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,21,sort,-121.12,-50.46,19.81,-1.2509,-0.5597,Pierres de sentier • 4,V57 • Gabriel • Assise continue
+6,21,sort,-121.82,-51.02,18.17,1.25,0.2474,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,21,sort,-120.83,-50.7,19.99,-1.4297,-0.5253,Pierres de sentier • 4,V57 • Gabriel • Fruit en appareil rayonnant
+6,21,entre,-111.44,-54.64,18.43,0.074,1.2236,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Crénelage et tablette
+6,21,entre,-109.86,-55.3,18.15,0.4087,1.3546,Pierres de sentier • 4,V57 • Gabriel • Pierres des retours
+6,21,sort,-121.03,-51.0,20.11,-1.5473,-0.9373,Pierres de sentier • 4,V57 • Gabriel • Assise continue
+6,21,entre,-111.62,-54.97,18.43,0.074,1.2275,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Crénelage et tablette
+6,21,entre,-112.17,-54.96,18.43,0.074,1.2227,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Crénelage et tablette
+6,21,entre,-110.77,-55.6,18.45,0.97,1.0515,"Tours, échauguettes et clochetons",V57 • Gabriel • Pierres des retours
+6,21,entre,-112.91,-55.07,18.4,0.104,1.2572,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Crénelage et tablette
+6,21,entre,-113.27,-55.31,18.48,0.0786,1.1767,Pierres de sentier • 5,V57 • Gabriel • Crénelage et tablette
+6,21,entre,-117.98,-53.91,18.41,0.067,1.2407,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Crénelage et tablette
+6,21,entre,-116.1,-55.13,18.33,0.2392,1.3255,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,21,entre,-115.43,-55.44,18.49,0.0724,1.1659,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,21,sort,-114.47,-56.7,18.25,1.17,0.1419,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,21,entre,-111.63,-55.16,18.44,0.123,1.2175,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,21,entre,-113.14,-55.4,18.62,-0.0564,1.0372,Pierres de sentier • 5,V57 • Gabriel • Crénelage et tablette
+6,21,entre,-111.81,-55.1,18.44,0.1081,1.2127,Pavés et marches • réseau public,V57 • Gabriel • Crénelage et tablette
+6,21,entre,-113.79,-55.25,18.35,0.154,1.3026,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Crénelage et tablette
+6,21,entre,-111.24,-54.44,18.44,0.064,1.0646,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Pierres des retours
+6,21,entre,-110.94,-54.14,18.44,0.064,1.0643,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Pierres des retours
+6,21,entre,-115.26,-55.33,18.3,0.2505,1.3559,Pavés et marches • réseau public,V57 • Gabriel • Crénelage et tablette
+6,21,entre,-116.28,-55.07,18.35,0.2146,1.3055,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,21,entre,-109.3,-52.86,18.47,0.95,1.0313,"Tours, échauguettes et clochetons",V57 • Gabriel • Pierres des retours
+6,21,entre,-109.52,-52.73,18.43,0.99,1.0736,"Tours, échauguettes et clochetons",V57 • Gabriel • Pierres des retours
+6,21,entre,-116.88,-54.83,18.45,0.1118,1.1964,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,21,entre,-109.41,-52.51,18.43,0.074,1.0713,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Pierres des retours
+6,21,entre,-108.38,-52.15,18.5,0.92,1.0038,"Tours, échauguettes et clochetons",V57 • Gabriel • Pierres des retours
+6,21,entre,-108.34,-51.97,18.49,0.93,1.0138,"Tours, échauguettes et clochetons",V57 • Gabriel • Pierres des retours
+6,21,sort,-108.84,-45.87,20.62,-2.0566,0.012,Pierres de sentier • 4,V57 • Gabriel • Couverture de l’abri
+6,21,sort,-109.22,-45.58,20.62,-2.0596,0.012,Pierres de sentier • 4,V57 • Gabriel • Couverture de l’abri
+6,21,sort,-109.25,-45.35,20.59,-2.0334,0.042,Pierres de sentier • 4,V57 • Gabriel • Couverture de l’abri
+6,21,sort,-109.82,-45.09,20.59,-2.086,-0.1357,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Couverture de l’abri
+6,21,entre,-120.69,-49.46,18.42,0.1413,1.2269,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,21,sort,-109.56,-44.81,20.52,-1.9618,-0.0255,Pierres de sentier • 4,V57 • Gabriel • Couverture de l’abri
+6,21,entre,-120.71,-49.27,18.42,0.1407,1.2371,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,21,sort,-110.06,-44.35,20.19,-1.6242,0.0173,Pierres de sentier • 4,V57 • Gabriel • Couverture de l’abri
+6,21,sort,-122.18,-48.54,18.22,1.2,0.2766,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,21,sort,-122.04,-47.87,18.34,1.08,0.2214,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,21,sort,-122.02,-47.67,18.32,1.1,0.2193,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,21,entre,-112.77,-41.27,18.27,0.2894,1.2328,Pavés et marches • réseau public,V57 • Gabriel • Pierres des retours
+6,21,sort,-118.76,-42.53,18.42,1.0,0.2426,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,21,sort,-119.13,-42.58,18.14,1.28,0.2933,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,21,sort,-118.67,-42.22,18.11,1.31,0.365,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,22,sort,-90.15,-58.15,18.88,-5.1719,-0.0475,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-89.29,-58.69,18.86,-5.108,-0.0248,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-89.48,-57.48,18.86,-5.0969,-0.0183,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-89.86,-56.91,18.88,-5.19,-0.0036,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-90.05,-56.62,18.88,-4.9125,-0.0369,Limbe • Lisière 0.001,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-87.83,-59.19,18.85,-2.7669,-0.0089,Granite • éclat 12,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-89.4,-56.74,18.88,-5.1728,-0.033,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-86.74,-59.99,18.84,-2.568,0.0031,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-87.35,-59.05,18.86,-2.764,-0.015,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-87.54,-58.75,18.87,-2.826,-0.0243,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-86.27,-59.85,18.85,-2.4303,-0.003,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-86.45,-59.55,18.85,-2.4595,0.0305,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-85.97,-59.37,18.83,-2.0879,0.0223,Limbe • Lisière 2.001,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-86.19,-59.04,18.85,-2.3082,0.0029,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-86.57,-58.4,18.84,-2.1545,0.0142,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-86.79,-58.1,18.87,-1.7617,-0.0151,Limbe • Lisière 1.001,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-86.97,-57.8,18.87,-1.7325,-0.0144,Limbe • Lisière 1.001,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-87.16,-57.49,18.87,-2.1399,-0.0131,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-87.57,-56.86,18.88,-2.5668,-0.0218,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-85.6,-59.07,18.83,-1.8313,0.0262,Limbe • Lisière 2.001,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-85.8,-58.76,18.85,-2.1294,0.0075,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-86.01,-58.45,18.85,-1.9993,0.0075,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-85.47,-58.43,18.85,-1.8068,0.0115,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-85.87,-57.8,18.85,-1.6569,0.0128,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-90.93,-57.79,18.84,-5.0911,-0.0101,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-89.17,-56.01,18.85,-5.1528,0.0029,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-89.8,-56.99,18.86,-5.1608,-0.0169,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-90.03,-57.33,18.85,-5.1412,-0.0115,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-90.47,-57.98,18.84,-5.1269,-0.0081,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-89.51,-57.4,18.84,-5.0889,0.0011,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-90.18,-58.42,18.85,-5.1618,-0.0194,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-89.84,-58.78,18.84,-5.1919,-0.0094,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-89.2,-58.67,18.84,-4.9766,-0.0042,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-87.31,-56.67,18.86,-2.2947,0.0008,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-87.98,-57.65,18.85,-2.305,0.0003,Granite • éclat 10,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-86.99,-57.01,18.85,-1.9013,0.0448,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-87.0,-57.83,18.85,-1.7125,0.0056,Limbe • Lisière 1.001,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-87.21,-58.16,18.85,-2.0058,0.0016,Limbe • Lisière 1.001,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-86.67,-58.2,18.84,-2.098,0.0149,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-87.12,-58.87,18.84,-2.2676,0.0077,Limbe • Lisière 0.001,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-87.55,-59.5,18.82,-2.7467,0.0204,Granite • éclat 03,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-86.45,-58.65,18.8,-2.1969,0.0536,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-86.67,-58.99,18.82,-2.1658,0.0303,Limbe • Lisière 0.001,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-87.08,-59.63,18.82,-2.6717,0.0231,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-86.77,-60.0,18.82,-2.5761,0.0224,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-87.4,-56.85,18.87,-2.2738,-0.0105,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-86.98,-57.17,18.85,-1.9187,0.0102,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-87.47,-57.18,18.86,-2.3768,-0.0031,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-86.67,-57.42,18.86,-1.9,0.0002,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-87.82,-57.22,18.86,-2.9986,-0.0064,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-87.03,-57.5,18.85,-2.0657,0.0409,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-86.24,-57.72,18.87,-1.8883,-0.0092,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-89.37,-56.89,18.86,-5.1381,-0.0136,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-86.78,-57.73,18.86,-1.9902,-0.0025,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-87.55,-57.66,18.87,-2.2186,0.0169,Granite • éclat 10,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-89.75,-57.28,18.88,-5.162,-0.0389,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-86.24,-58.44,18.87,-2.13,-0.0138,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-85.37,-58.73,18.86,-2.0717,0.2672,Versants et grève du Mont,V57 • Enclos • Prunus et cépées
+6,21,sort,-89.96,-57.37,18.88,-5.1708,-0.0409,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-85.55,-59.0,18.85,-2.2255,0.0409,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-90.23,-57.63,18.87,-5.1514,-0.0348,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-89.47,-57.88,18.85,-5.0813,0.0231,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-87.14,-58.64,18.86,-2.4779,-0.011,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-85.53,-59.16,18.85,-2.2613,0.0062,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-87.43,-58.71,18.85,-2.6907,-0.0036,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-86.58,-58.98,18.84,-2.3401,0.011,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-90.65,-57.81,18.86,-5.1343,-0.0288,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-89.84,-58.07,18.86,-5.146,-0.0248,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-85.8,-59.38,18.85,-2.0935,0.0036,Limbe • Lisière 2.001,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-89.83,-58.22,18.86,-5.1551,0.0079,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-86.7,-59.23,18.84,-2.3967,0.0083,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-87.6,-59.1,18.85,-2.7364,-0.0076,Granite • éclat 03,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-86.75,-59.38,18.85,-2.4322,-0.003,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-89.34,-58.69,18.87,-5.1682,-0.0355,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-89.74,-58.73,18.85,-5.1942,-0.0188,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-87.16,-59.7,18.85,-2.8442,-0.0083,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+2,21,sort,-101.66,-56.79,14.46,1.0134,0.9357,Murs • 050.0 • M144,V57 • Gabriel • Couvrement de la courtine
+6,21,sort,-87.31,-59.82,18.84,-2.9247,-0.0002,Granite • éclat 03,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-87.93,-59.83,18.84,-2.9128,-0.0042,Granite • éclat 03,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-86.39,-59.86,18.87,-2.4695,0.0104,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-87.04,-59.67,18.84,-2.6917,0.0031,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-85.8,-59.31,18.84,-2.0835,0.0136,Limbe • Lisière 2.001,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-87.23,-59.54,18.85,-2.8509,-0.0076,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-87.33,-59.41,18.85,-2.8232,-0.0076,Granite • éclat 03,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-87.45,-59.33,18.85,-2.7927,-0.0076,Granite • éclat 03,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-86.23,-58.99,18.83,-2.295,0.0229,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-86.82,-59.04,18.84,-2.3885,0.0083,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-86.11,-58.69,18.85,-2.1489,0.7889,Versants et grève du Mont,V57 • Enclos • Prunus et cépées
+6,21,sort,-87.02,-58.78,18.85,-2.3467,-0.001,Limbe • Lisière 0.001,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-85.83,-58.46,18.85,-1.9184,0.0088,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-86.77,-58.55,18.85,-2.2434,0.0363,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-87.4,-58.57,18.84,-2.5445,0.0083,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-86.04,-58.16,18.86,-1.8752,-0.0005,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-86.71,-57.98,18.86,-1.7774,-0.0038,Limbe • Lisière 1.001,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-87.7,-57.94,18.86,-2.554,-0.0097,Modèle • Fougères,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-89.59,-58.34,18.86,-5.1264,0.0092,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-87.8,-57.51,18.86,-2.3011,-0.0077,Granite • éclat 10,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-89.39,-57.81,18.84,-5.058,-0.0002,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-87.7,-57.15,18.85,-2.6528,0.0056,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-90.13,-57.67,18.86,-5.1409,-0.0242,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-90.0,-57.29,18.88,-5.1754,-0.0402,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-90.51,-57.29,18.87,-5.1582,-0.0342,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-89.54,-56.85,18.85,-5.1468,-0.005,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-89.97,-56.79,18.88,-5.2183,-0.0369,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,48.49,-48.83,44.06,5.85,-0.005,"Tours, échauguettes et clochetons",V57 • Jardin sud • Calottes et blocage
+6,22,sort,48.38,-47.03,44.06,5.85,-0.0216,"Tours, échauguettes et clochetons",V57 • Jardin sud • Calottes et blocage
+6,22,sort,46.85,-44.51,43.66,6.49,0.0174,"Tours, échauguettes et clochetons",V57 • Jardin sud • Calottes et blocage
+6,22,sort,47.54,-44.75,43.62,6.53,0.0292,"Tours, échauguettes et clochetons",V57 • Jardin sud • Calottes et blocage
+6,22,sort,46.7,-43.5,43.69,6.46,-0.0079,"Tours, échauguettes et clochetons",V57 • Jardin sud • Calottes et blocage
+6,22,sort,50.37,-48.37,43.97,5.94,0.0834,"Tours, échauguettes et clochetons",V57 • Jardin sud • Calottes et blocage
+6,22,sort,47.92,-39.27,41.78,-3.656,-0.0873,Versants et grève du Mont,V57 • Jardin sud • Deux pans d’ardoise
+6,22,sort,47.57,-38.64,41.67,-3.4704,-0.0324,Versants et grève du Mont,V57 • Jardin sud • Deux pans d’ardoise
+6,22,sort,47.34,-38.34,41.69,-3.4514,-0.0827,Versants et grève du Mont,V57 • Jardin sud • Deux pans d’ardoise
+6,22,sort,49.39,-40.3,41.37,-3.4844,0.0082,Versants et grève du Mont,V57 • Jardin sud • Deux pans d’ardoise
+6,22,sort,48.99,-39.7,41.31,-3.3569,0.0103,Versants et grève du Mont,V57 • Jardin sud • Deux pans d’ardoise
+6,22,sort,45.71,-43.43,43.64,6.51,-0.0013,"Tours, échauguettes et clochetons",V57 • Jardin sud • Calottes et blocage
+6,22,sort,45.47,-43.77,43.65,6.5,-0.0242,"Tours, échauguettes et clochetons",V57 • Jardin sud • Calottes et blocage
+6,22,sort,45.77,-44.16,43.68,6.47,-0.0339,"Tours, échauguettes et clochetons",V57 • Jardin sud • Calottes et blocage
+6,22,sort,45.96,-44.63,43.68,6.47,-0.0345,"Tours, échauguettes et clochetons",V57 • Jardin sud • Calottes et blocage
+6,22,sort,45.71,-44.96,43.65,6.5,-0.0277,"Tours, échauguettes et clochetons",V57 • Jardin sud • Calottes et blocage
+6,22,sort,48.58,-47.57,44.06,5.85,0.0107,"Tours, échauguettes et clochetons",V57 • Jardin sud • Calottes et blocage
+6,22,sort,48.72,-49.58,43.97,5.94,0.0449,"Tours, échauguettes et clochetons",V57 • Jardin sud • Calottes et blocage
+6,21,sort,47.72,-38.48,41.43,-3.2682,-0.0305,Versants et grève du Mont,V57 • Jardin sud • Deux pans d’ardoise
+6,21,sort,47.75,-38.65,41.51,-3.3482,-0.0057,Versants et grève du Mont,V57 • Jardin sud • Deux pans d’ardoise
+6,21,sort,48.21,-39.05,41.41,-3.3419,-0.0085,Versants et grève du Mont,V57 • Jardin sud • Deux pans d’ardoise
+6,21,sort,47.78,-38.98,41.67,-3.5082,-0.0192,Versants et grève du Mont,V57 • Jardin sud • Deux pans d’ardoise
+6,21,sort,47.8,-39.18,41.77,-3.4076,-0.0617,Versants et grève du Mont,V57 • Jardin sud • Deux pans d’ardoise
+6,21,sort,48.44,-39.52,41.51,-3.4791,0.0221,Versants et grève du Mont,V57 • Jardin sud • Deux pans d’ardoise
+6,21,sort,49.7,-40.74,41.36,-3.5472,-0.0248,Versants et grève du Mont,V57 • Jardin sud • Deux pans d’ardoise
+6,21,sort,46.32,-42.77,43.6,6.55,0.0308,"Tours, échauguettes et clochetons",V57 • Jardin sud • Calottes et blocage
+6,21,sort,46.15,-42.89,43.61,6.54,0.0209,"Tours, échauguettes et clochetons",V57 • Jardin sud • Calottes et blocage
+6,21,sort,46.85,-43.15,43.61,6.54,0.0531,"Tours, échauguettes et clochetons",V57 • Jardin sud • Calottes et blocage
+6,21,sort,46.15,-43.08,43.63,6.52,0.0119,"Tours, échauguettes et clochetons",V57 • Jardin sud • Calottes et blocage
+6,21,sort,46.25,-43.32,43.66,6.49,0.0014,"Tours, échauguettes et clochetons",V57 • Jardin sud • Calottes et blocage
+6,21,sort,45.5,-43.7,43.66,6.49,-0.0277,"Tours, échauguettes et clochetons",V57 • Jardin sud • Calottes et blocage
+6,21,sort,45.3,-43.81,43.66,6.49,-0.0443,"Tours, échauguettes et clochetons",V57 • Jardin sud • Calottes et blocage
+6,21,sort,46.01,-44.07,43.69,6.46,-0.0235,"Tours, échauguettes et clochetons",V57 • Jardin sud • Calottes et blocage
+6,21,sort,45.93,-44.21,43.69,6.46,-0.0325,"Tours, échauguettes et clochetons",V57 • Jardin sud • Calottes et blocage
+6,21,sort,45.22,-44.11,43.67,6.48,-0.0713,"Tours, échauguettes et clochetons",V57 • Jardin sud • Calottes et blocage
+6,21,sort,45.96,-44.38,43.69,6.46,-0.0347,"Tours, échauguettes et clochetons",V57 • Jardin sud • Calottes et blocage
+6,21,sort,45.99,-44.56,43.69,6.46,-0.0408,"Tours, échauguettes et clochetons",V57 • Jardin sud • Calottes et blocage
+6,21,sort,45.48,-44.58,43.67,6.48,-0.0549,"Tours, échauguettes et clochetons",V57 • Jardin sud • Calottes et blocage
+6,21,sort,46.02,-44.99,43.66,6.49,-0.0236,"Tours, échauguettes et clochetons",V57 • Jardin sud • Calottes et blocage
+6,21,sort,49.27,-48.93,44.03,5.88,0.0407,"Tours, échauguettes et clochetons",V57 • Jardin sud • Calottes et blocage
+6,21,sort,48.91,-49.12,44.02,5.89,0.0348,"Tours, échauguettes et clochetons",V57 • Jardin sud • Calottes et blocage
+6,21,sort,48.76,-48.68,44.05,5.86,0.0282,"Tours, échauguettes et clochetons",V57 • Jardin sud • Calottes et blocage
+6,21,sort,48.43,-48.35,44.08,5.83,-0.0073,"Tours, échauguettes et clochetons",V57 • Jardin sud • Calottes et blocage
+6,21,sort,48.51,-48.13,44.08,5.83,0.002,"Tours, échauguettes et clochetons",V57 • Jardin sud • Calottes et blocage
+6,21,sort,48.97,-47.65,44.07,5.84,0.0191,"Tours, échauguettes et clochetons",V57 • Jardin sud • Calottes et blocage
+6,21,sort,48.3,-47.68,44.07,5.84,-0.0072,"Tours, échauguettes et clochetons",V57 • Jardin sud • Calottes et blocage
+6,21,sort,48.23,-47.53,44.06,5.85,-0.0061,"Tours, échauguettes et clochetons",V57 • Jardin sud • Calottes et blocage
+6,21,sort,48.3,-46.96,44.03,5.88,0.0034,"Tours, échauguettes et clochetons",V57 • Jardin sud • Calottes et blocage
+6,21,sort,47.08,-45.55,43.57,6.58,0.0308,"Tours, échauguettes et clochetons",V57 • Jardin sud • Calottes et blocage
+6,21,sort,46.47,-44.03,43.71,6.44,-0.0258,"Tours, échauguettes et clochetons",V57 • Jardin sud • Calottes et blocage
+6,21,sort,47.57,-43.71,43.57,6.58,0.0985,"Tours, échauguettes et clochetons",V57 • Jardin sud • Calottes et blocage
+6,21,sort,45.97,-43.99,43.68,6.47,-0.02,"Tours, échauguettes et clochetons",V57 • Jardin sud • Calottes et blocage
+6,21,sort,45.78,-43.83,43.67,6.48,-0.0237,"Tours, échauguettes et clochetons",V57 • Jardin sud • Calottes et blocage
+6,21,sort,47.77,-43.21,43.52,6.63,0.1207,"Tours, échauguettes et clochetons",V57 • Jardin sud • Calottes et blocage
+6,21,sort,45.9,-43.58,43.67,6.48,-0.0166,"Tours, échauguettes et clochetons",V57 • Jardin sud • Calottes et blocage
+6,21,sort,46.99,-43.25,43.6,6.55,0.0691,"Tours, échauguettes et clochetons",V57 • Jardin sud • Calottes et blocage
+6,21,sort,45.88,-43.39,43.66,6.49,-0.0189,"Tours, échauguettes et clochetons",V57 • Jardin sud • Calottes et blocage
+6,21,sort,47.0,-43.04,43.57,6.58,0.0849,"Tours, échauguettes et clochetons",V57 • Jardin sud • Calottes et blocage
+6,21,sort,45.43,-43.37,43.63,6.52,-0.0198,"Tours, échauguettes et clochetons",V57 • Jardin sud • Calottes et blocage
+6,21,sort,47.38,-42.74,43.52,6.63,0.11,"Tours, échauguettes et clochetons",V57 • Jardin sud • Calottes et blocage
+6,21,sort,45.91,-43.02,43.62,6.53,0.0134,"Tours, échauguettes et clochetons",V57 • Jardin sud • Calottes et blocage
+6,21,sort,46.97,-42.69,43.54,6.61,0.0899,"Tours, échauguettes et clochetons",V57 • Jardin sud • Calottes et blocage
+6,21,sort,46.24,-42.75,43.59,6.56,0.0382,"Tours, échauguettes et clochetons",V57 • Jardin sud • Calottes et blocage
+6,21,sort,46.27,-42.58,43.57,6.58,0.0357,"Tours, échauguettes et clochetons",V57 • Jardin sud • Calottes et blocage
+6,21,sort,48.29,-41.19,41.42,-1.6192,-0.061,Versants et grève du Mont,V57 • Jardin sud • Deux pans d’ardoise
+6,21,sort,48.8,-40.23,41.65,-3.5776,-0.0045,Versants et grève du Mont,V57 • Jardin sud • Deux pans d’ardoise
+6,21,sort,49.0,-40.03,41.4,-3.4618,0.0171,Versants et grève du Mont,V57 • Jardin sud • Deux pans d’ardoise
+6,21,sort,48.03,-38.94,41.42,-3.309,0.0515,Versants et grève du Mont,V57 • Jardin sud • Deux pans d’ardoise
+6,21,sort,47.45,-38.84,41.75,-3.5315,0.0544,Versants et grève du Mont,V57 • Jardin sud • Deux pans d’ardoise
+6,21,sort,47.32,-38.2,41.49,-3.2514,0.0573,Versants et grève du Mont,V57 • Jardin sud • Deux pans d’ardoise
+6,22,sort,109.96,-52.24,22.5,-11.4324,0.0571,Pavés taillés • Avancée et Grande Rue.001,V57 • Bourg • 043 • Retour sur rue • Couverture
+6,22,sort,79.73,0.63,39.48,-3.5885,-0.008,Modèle • Broussailles 3,V57 • Maison 022 • Paliers et seuils
+6,22,sort,80.1,1.52,39.48,-3.4956,0.459,Versants et grève du Mont,V57 • Maison 022 • Fauteuils et bains de soleil
+6,22,sort,79.86,1.81,39.48,-3.4226,0.459,Versants et grève du Mont,V57 • Maison 022 • Fauteuils et bains de soleil
+6,22,sort,79.51,1.96,39.47,-3.4286,0.0191,Versants et grève du Mont,V57 • Maison 022 • Paliers et seuils
+6,22,sort,79.24,0.98,39.52,-3.5349,0.655,Modèle • Broussailles 3,V57 • Maison 022 • Fauteuils et bains de soleil
+6,22,sort,79.37,0.51,39.48,-3.3753,0.459,"Murets, terrasses et garde-corps",V57 • Maison 022 • Fauteuils et bains de soleil
+6,22,sort,110.69,-50.15,22.39,-11.0288,0.1628,Pavés taillés • Avancée et Grande Rue.001,V57 • Bourg • 043 • Retour sur rue • Couverture
+6,22,sort,110.5,-50.51,22.42,-11.1165,0.1466,Pavés taillés • Avancée et Grande Rue.001,V57 • Bourg • 043 • Retour sur rue • Couverture
+2,21,entre,84.21,2.06,36.18,-0.4174,1.045,Versants et grève du Mont,V57 • Maison 022 • Pierre des deux terrasses
+6,21,sort,79.68,2.12,39.49,-3.4025,-0.0009,Versants et grève du Mont,V57 • Maison 022 • Paliers et seuils
+6,21,sort,80.14,1.84,39.48,-3.3893,0.0086,Versants et grève du Mont,V57 • Maison 022 • Paliers et seuils
+6,21,sort,79.69,1.47,39.48,-3.5542,0.0091,Versants et grève du Mont,V57 • Maison 022 • Paliers et seuils
+6,21,sort,79.24,1.39,39.47,-3.5908,0.0162,Modèle • Broussailles 2,V57 • Maison 022 • Paliers et seuils
+6,21,sort,79.53,0.55,39.49,-3.4609,-0.0014,"Murets, terrasses et garde-corps",V57 • Maison 022 • Paliers et seuils
+6,21,sort,109.42,-53.72,22.53,-11.6776,0.0288,Pavés taillés • Avancée et Grande Rue.001,V57 • Bourg • 043 • Retour sur rue • Couverture
+6,21,sort,110.79,-49.93,22.52,-11.1305,0.0464,Pavés taillés • Avancée et Grande Rue.001,V57 • Bourg • 043 • Retour sur rue • Couverture
+6,22,sort,79.8,2.53,39.48,-3.355,-0.008,Versants et grève du Mont,V57 • Maison 022 • Paliers et seuils
+6,22,sort,80.27,3.22,39.48,-3.3769,0.0083,Versants et grève du Mont,V57 • Maison 022 • Paliers et seuils
+6,22,sort,80.74,5.82,39.48,-3.3576,0.0085,Versants et grève du Mont,V57 • Maison 022 • Paliers et seuils
+6,22,sort,80.6,6.69,39.51,-3.3607,0.429,Versants et grève du Mont,V57 • Maison 022 • Fauteuils et bains de soleil
+2,22,entre,84.91,5.52,36.14,-0.0066,1.085,Versants et grève du Mont,V57 • Maison 022 • Pierre des deux terrasses
+2,22,entre,85.18,6.5,36.16,-0.0615,1.065,Versants et grève du Mont,V57 • Maison 022 • Pierre des deux terrasses
+6,22,sort,80.68,8.09,39.7,-2.5983,0.685,"Murets, terrasses et garde-corps",V57 • Maison 022 • Retours maçonnés
+6,22,sort,81.0,7.89,39.51,-2.4079,-0.0226,Murs • 093.0 • M99,V57 • Maison 022 • Paliers et seuils
+6,22,sort,80.72,7.55,39.55,-3.2732,0.389,Versants et grève du Mont,V57 • Maison 022 • Fauteuils et bains de soleil
+6,22,sort,80.07,6.86,39.54,-3.3771,-0.0532,Versants et grève du Mont,V57 • Maison 022 • Paliers et seuils
+6,22,sort,80.51,6.15,39.47,-3.333,0.0181,Versants et grève du Mont,V57 • Maison 022 • Paliers et seuils
+6,22,sort,79.68,4.54,39.58,-3.4605,-0.0913,Versants et grève du Mont,V57 • Maison 022 • Paliers et seuils
+6,22,sort,80.2,4.54,39.58,-3.473,0.4904,Versants et grève du Mont,V57 • Maison 022 • Terre cuite et feuillages
+6,22,sort,80.08,3.86,39.5,-3.3874,0.5142,Versants et grève du Mont,V57 • Maison 022 • Terre cuite et feuillages
+6,22,sort,79.76,3.52,39.46,-3.3439,0.3423,Versants et grève du Mont,V57 • Maison 022 • Terre cuite et feuillages
+6,22,sort,80.04,3.21,39.46,-3.3528,0.0294,Versants et grève du Mont,V57 • Maison 022 • Paliers et seuils
+6,22,sort,79.45,2.54,39.47,-3.3437,0.0176,Versants et grève du Mont,V57 • Maison 022 • Paliers et seuils
+2,22,entre,83.02,7.75,36.15,0.8797,1.123,Murs • 093.0 • M99,V57 • Maison 022 • Retours maçonnés
+6,22,sort,80.1,2.65,39.46,-3.3477,0.0264,Versants et grève du Mont,V57 • Maison 022 • Paliers et seuils
+2,22,entre,84.93,7.34,36.21,-0.1141,1.015,Versants et grève du Mont,V57 • Maison 022 • Pierre des deux terrasses
+2,22,entre,85.15,6.42,36.13,-0.0315,1.095,Versants et grève du Mont,V57 • Maison 022 • Pierre des deux terrasses
+2,22,entre,84.85,6.07,36.13,0.0115,1.095,Versants et grève du Mont,V57 • Maison 022 • Pierre des deux terrasses
+2,21,entre,85.02,6.74,36.15,-0.0383,1.075,Versants et grève du Mont,V57 • Maison 022 • Pierre des deux terrasses
+2,21,entre,84.8,6.23,36.15,-0.0158,1.075,Versants et grève du Mont,V57 • Maison 022 • Pierre des deux terrasses
+2,21,entre,84.86,5.86,36.14,-0.0033,1.085,Versants et grève du Mont,V57 • Maison 022 • Pierre des deux terrasses
+2,21,entre,85.01,5.12,36.13,0.0002,1.095,Versants et grève du Mont,V57 • Maison 022 • Pierre des deux terrasses
+2,21,entre,80.92,6.76,36.17,-0.0212,3.769,Versants et grève du Mont,V57 • Maison 022 • Fauteuils et bains de soleil
+6,21,sort,81.0,7.81,39.5,-2.3979,-0.0126,Murs • 093.0 • M99,V57 • Maison 022 • Paliers et seuils
+6,21,sort,80.56,7.83,39.7,-3.3399,0.239,Versants et grève du Mont,V57 • Maison 022 • Fauteuils et bains de soleil
+6,21,sort,80.27,7.26,39.63,-3.4386,-0.1403,Versants et grève du Mont,V57 • Maison 022 • Paliers et seuils
+2,21,entre,80.99,5.31,36.08,0.0178,3.4064,Versants et grève du Mont,V57 • Maison 022 • Paliers et seuils
+6,21,sort,79.94,6.38,39.5,-3.352,0.012,Versants et grève du Mont,V57 • Maison 022 • Paliers et seuils
+6,21,sort,80.19,5.88,39.49,-3.3557,-0.0027,Versants et grève du Mont,V57 • Maison 022 • Paliers et seuils
+6,21,sort,79.92,5.47,39.53,-3.4086,-0.0413,Versants et grève du Mont,V57 • Maison 022 • Paliers et seuils
+6,21,sort,79.81,2.99,39.48,-3.3705,0.0062,Versants et grève du Mont,V57 • Maison 022 • Paliers et seuils
+6,21,sort,80.31,2.9,39.45,-3.3493,0.489,Versants et grève du Mont,V57 • Maison 022 • Fauteuils et bains de soleil
+2,21,entre,85.02,5.39,36.12,0.0141,1.105,Versants et grève du Mont,V57 • Maison 022 • Pierre des deux terrasses
+2,21,entre,85.02,5.69,36.12,0.0141,1.105,Versants et grève du Mont,V57 • Maison 022 • Pierre des deux terrasses
+6,21,sort,80.25,5.3,39.53,-3.4184,-0.0424,Versants et grève du Mont,V57 • Maison 022 • Paliers et seuils
+2,21,entre,84.99,6.63,36.13,-0.0016,1.095,Versants et grève du Mont,V57 • Maison 022 • Pierre des deux terrasses
+6,21,sort,80.33,5.64,39.48,-3.3577,0.0079,Versants et grève du Mont,V57 • Maison 022 • Paliers et seuils
+6,21,sort,80.53,7.46,39.57,-3.321,-0.0835,Versants et grève du Mont,V57 • Maison 022 • Paliers et seuils
+6,22,sort,4.36,14.74,88.27,2.3419,0.3301,Zinc • Relevés et solins,V57 • Absidiole • Ardoise et épi
+6,22,entre,4.43,13.89,90.89,-0.287,-2.5228,Zinc • Bacs à patine variable,V57 • Absidiole • Ardoise et épi
+6,22,entre,4.45,14.46,89.78,0.8209,-1.2814,Zinc • Bacs à patine variable,V57 • Absidiole • Ardoise et épi
+6,22,entre,4.69,14.19,90.89,-0.2878,-2.5984,Zinc • Bacs à patine variable,V57 • Absidiole • Ardoise et épi
+6,22,entre,4.48,14.47,90.78,-0.1791,-2.2814,Zinc • Bacs à patine variable,V57 • Absidiole • Ardoise et épi
+6,22,sort,0.2,18.8,94.5,-1.1092,-0.7658,"Bras du transept • couvertures, balustrades et pignons",V57 • Absidiole • Contrefort nord
+6,22,entre,37.05,35.78,92.71,0.6903,1.581,V49 • 07 · Réfectoire • volige et chéneaux,V57 • Réfectoire • Chaperon des rampants
+6,22,sort,2.14,17.21,88.66,4.673,0.033,"Bras du transept • couvertures, balustrades et pignons",V57 • Absidiole • Ardoise et épi
+6,22,sort,1.92,16.77,89.1,4.2457,-0.0065,"Bras du transept • couvertures, balustrades et pignons",V57 • Absidiole • Ardoise et épi
+6,22,sort,2.33,16.61,89.11,4.2213,0.0156,"Bras du transept • couvertures, balustrades et pignons",V57 • Absidiole • Ardoise et épi
+6,22,sort,2.58,15.38,89.72,3.6167,0.1973,"Bras du transept • couvertures, balustrades et pignons",V57 • Absidiole • Ardoise et épi
+6,22,sort,2.62,14.77,89.83,3.5089,0.107,"Bras du transept • couvertures, balustrades et pignons",V57 • Absidiole • Ardoise et épi
+6,22,sort,2.91,14.66,89.48,3.79,0.2088,"Bras du transept • couvertures, balustrades et pignons",V57 • Absidiole • Ardoise et épi
+6,22,sort,2.62,14.3,89.62,3.7239,0.1447,"Bras du transept • couvertures, balustrades et pignons",V57 • Absidiole • Ardoise et épi
+6,22,sort,2.97,14.24,89.32,4.0124,0.2457,"Bras du transept • couvertures, balustrades et pignons",V57 • Absidiole • Ardoise et épi
+6,22,sort,2.7,13.9,89.42,3.9241,0.0658,"Bras du transept • couvertures, balustrades et pignons",V57 • Absidiole • Ardoise et épi
+6,22,entre,36.86,35.66,92.56,0.8217,1.731,V49 • 07 · Réfectoire • volige et chéneaux,V57 • Réfectoire • Chaperon des rampants
+6,21,sort,2.15,17.19,88.62,4.714,0.1508,"Bras du transept • couvertures, balustrades et pignons",V57 • Absidiole • Ardoise et épi
+6,21,sort,2.37,16.84,88.89,4.38,0.08,"Bras du transept • couvertures, balustrades et pignons",V57 • Absidiole • Ardoise et épi
+6,21,sort,2.1,16.74,89.08,4.258,-0.0007,"Bras du transept • couvertures, balustrades et pignons",V57 • Absidiole • Ardoise et épi
+6,21,sort,2.53,16.28,89.25,4.02,0.117,"Bras du transept • couvertures, balustrades et pignons",V57 • Absidiole • Ardoise et épi
+6,21,sort,2.44,16.12,89.43,3.9025,0.0409,"Bras du transept • couvertures, balustrades et pignons",V57 • Absidiole • Ardoise et épi
+6,21,sort,2.29,16.0,89.61,3.7322,0.0676,"Bras du transept • couvertures, balustrades et pignons",V57 • Absidiole • Ardoise et épi
+6,21,sort,2.41,15.66,89.74,3.5975,0.0655,"Bras du transept • couvertures, balustrades et pignons",V57 • Absidiole • Ardoise et épi
+6,21,sort,2.59,15.25,89.78,3.5577,0.178,"Bras du transept • couvertures, balustrades et pignons",V57 • Absidiole • Ardoise et épi
+6,21,entre,4.19,14.47,90.89,-0.2893,-2.1622,Zinc • Bacs à patine variable,V57 • Absidiole • Ardoise et épi
+6,21,sort,2.4,14.83,90.02,3.3256,0.0865,"Bras du transept • couvertures, balustrades et pignons",V57 • Absidiole • Ardoise et épi
+6,21,sort,2.8,14.4,89.55,3.7853,0.1269,"Bras du transept • couvertures, balustrades et pignons",V57 • Absidiole • Ardoise et épi
+6,21,sort,3.17,13.96,88.98,4.29,0.3289,"Bras du transept • couvertures, balustrades et pignons",V57 • Absidiole • Ardoise et épi
+6,21,sort,2.8,13.99,89.3,4.0393,0.1845,"Bras du transept • couvertures, balustrades et pignons",V57 • Absidiole • Ardoise et épi
+6,21,sort,3.17,13.42,88.54,4.7928,0.5024,"Bras du transept • couvertures, balustrades et pignons",V57 • Absidiole • Ardoise et épi
+6,21,entre,4.39,13.6,90.83,-0.226,-2.491,Zinc • Bacs à patine variable,V57 • Absidiole • Ardoise et épi
+6,21,entre,4.28,14.12,90.79,-0.1882,-2.2187,Zinc • Bacs à patine variable,V57 • Absidiole • Ardoise et épi
+6,21,entre,4.83,14.77,90.06,0.5403,-1.8527,Zinc • Bacs à patine variable,V57 • Absidiole • Ardoise et épi
+6,21,sort,2.78,13.85,89.17,4.1741,0.3158,"Bras du transept • couvertures, balustrades et pignons",V57 • Absidiole • Ardoise et épi
+6,21,sort,2.61,14.33,89.62,3.7229,0.193,"Bras du transept • couvertures, balustrades et pignons",V57 • Absidiole • Ardoise et épi
+6,21,sort,4.11,14.53,88.29,2.3103,0.4503,Zinc • Bacs à patine variable,V57 • Absidiole • Ardoise et épi
+6,21,entre,36.88,35.61,92.63,0.7517,1.661,V49 • 07 · Réfectoire • volige et chéneaux,V57 • Réfectoire • Chaperon des rampants
+6,21,sort,2.63,14.73,89.79,3.5489,0.147,"Bras du transept • couvertures, balustrades et pignons",V57 • Absidiole • Ardoise et épi
+6,21,sort,2.56,14.96,89.81,3.5307,0.2114,"Bras du transept • couvertures, balustrades et pignons",V57 • Absidiole • Ardoise et épi
+6,21,sort,2.2,16.15,89.48,3.8602,0.0465,"Bras du transept • couvertures, balustrades et pignons",V57 • Absidiole • Ardoise et épi
+6,22,sort,-94.8,-73.27,16.43,-1.835,0.0605,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Volige et sous-face
+6,22,sort,-94.73,-72.54,16.55,-1.955,-0.028,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-94.87,-72.2,16.39,-1.795,0.0244,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-94.59,-71.08,16.73,-2.135,0.1237,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Souche et tabatière
+6,22,sort,-94.86,-70.44,16.46,-1.865,0.0083,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-95.0,-70.1,16.32,-1.725,0.0425,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-94.02,-71.64,17.41,-2.815,-0.0616,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-94.28,-70.98,17.13,-2.535,0.0962,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Souche et tabatière
+6,22,sort,-94.58,-70.27,16.79,-2.195,0.024,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-91.57,-73.67,15.74,-1.145,-0.28,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-93.18,-72.46,17.83,-3.235,-0.3963,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-93.36,-72.2,17.99,-3.395,-0.2576,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-93.8,-71.27,17.68,-3.085,0.0182,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-94.88,-68.61,16.51,-1.96,-0.0003,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-91.63,-73.03,16.24,-1.645,-0.1872,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.86,-72.13,17.89,-3.295,-0.3542,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-93.7,-70.62,17.83,-3.235,0.0003,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-94.11,-69.61,17.36,-2.765,-0.0707,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-94.24,-69.27,17.22,-2.67,-0.0349,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.63,-71.63,17.95,-3.355,-0.0908,Les Fanils • Retour ouest vers la tour Gabriel,"V57 • Fanils • Arêtiers, faîtage et égouts"
+6,22,sort,-93.77,-68.59,17.83,-3.28,-0.0576,107   Maison,V57 • Fanils • Volige et sous-face
+6,22,sort,-91.47,-70.68,16.52,-1.97,-0.076,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-91.73,-70.42,16.78,-2.23,-0.0179,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.22,-68.94,17.24,-2.69,0.0322,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-94.48,-69.05,16.92,-2.37,0.0421,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.67,-67.29,17.3,-2.75,-0.1065,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-93.4,-69.15,18.23,-3.68,-0.0085,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-93.74,-69.39,17.82,-3.27,-0.0638,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-94.71,-70.11,16.61,-2.015,-0.0225,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.64,-68.39,17.73,-3.18,-0.0381,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-93.57,-70.07,17.98,-3.385,-0.0175,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-94.84,-71.03,16.42,-1.825,0.0337,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-91.61,-66.46,16.04,-1.49,-0.0001,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-91.97,-67.59,16.88,-2.33,0.0132,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.11,-67.97,17.1,-2.55,0.0304,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.71,-69.4,17.81,-3.26,0.0356,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-93.38,-70.84,18.22,-3.625,-0.0566,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-91.75,-67.94,16.65,-2.1,0.0357,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-91.89,-68.3,16.83,-2.28,-0.0409,107   Maison,V57 • Fanils • Volige et sous-face
+6,22,sort,-92.05,-68.68,17.02,-2.47,0.0199,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-93.13,-71.25,18.29,-3.695,0.1285,Les Fanils • Retour ouest vers la tour Gabriel,"V57 • Fanils • Arêtiers, faîtage et égouts"
+6,22,sort,-92.11,-69.74,17.15,-2.6,0.0367,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-93.84,-72.82,17.54,-2.945,-0.0008,Les Fanils • Retour ouest vers la tour Gabriel,"V57 • Fanils • Arêtiers, faîtage et égouts"
+6,22,sort,-94.16,-73.09,17.19,-2.595,0.0003,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-91.52,-69.25,16.46,-1.91,0.0405,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-91.82,-69.95,16.82,-2.27,0.0386,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.11,-70.68,17.21,-2.66,0.0066,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.59,-71.82,17.77,-3.175,-0.135,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.13,-71.67,17.25,-2.655,0.0125,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.98,-72.99,17.15,-2.555,-0.2775,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.1,-72.39,17.05,-2.455,-0.0882,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.33,-72.73,16.95,-2.355,-0.2347,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.59,-73.05,16.83,-2.235,-0.2676,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-91.35,-71.67,16.41,-1.86,-0.0735,107   Maison,V57 • Fanils • Volige et sous-face
+6,22,sort,-91.53,-72.05,16.61,-2.015,-0.011,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-91.69,-72.4,16.71,-2.115,-0.1197,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-91.99,-66.29,16.15,-1.6,-0.0437,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.3,-67.1,16.89,-2.34,-0.0221,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-93.1,-67.6,17.6,-3.05,-0.1961,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-94.61,-68.12,16.87,-2.32,-0.044,107   Maison,"V57 • Fanils • Arêtiers, faîtage et égouts"
+6,21,sort,-92.82,-68.47,17.9,-3.35,0.0199,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.82,-68.86,17.95,-3.4,-0.0187,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-91.87,-69.51,16.88,-2.33,-0.0334,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.13,-69.46,17.2,-2.65,-0.0228,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-91.36,-70.64,16.37,-1.82,-0.041,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-94.26,-69.86,17.22,-2.625,-0.049,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-94.46,-70.05,16.98,-2.385,-0.0675,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Volige et sous-face
+6,21,sort,-94.83,-70.49,16.56,-1.965,-0.0917,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-91.94,-71.27,17.07,-2.52,-0.0509,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.18,-71.24,17.33,-2.78,-0.0805,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-93.14,-70.73,18.36,-3.765,0.0518,Les Fanils • Retour ouest vers la tour Gabriel,"V57 • Fanils • Arêtiers, faîtage et égouts"
+6,21,sort,-91.69,-71.77,16.82,-2.27,-0.1214,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-94.27,-71.32,17.14,-2.545,-0.0056,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-93.12,-71.13,18.36,-3.765,0.0572,Les Fanils • Retour ouest vers la tour Gabriel,"V57 • Fanils • Arêtiers, faîtage et égouts"
+6,21,sort,-91.71,-73.0,16.26,-1.665,-0.1441,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-94.69,-72.29,16.62,-2.025,0.0096,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Volige et sous-face
+6,21,sort,-94.32,-72.31,17.06,-2.465,-0.0797,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-94.18,-72.39,17.22,-2.625,-0.0135,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-94.25,-72.58,17.13,-2.535,-0.0416,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-93.16,-72.62,17.69,-3.095,-0.4439,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Volige et sous-face
+6,21,sort,-94.5,-73.24,16.78,-2.185,0.065,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.15,-72.97,16.6,-2.005,-0.1793,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-93.42,-71.74,18.13,-3.535,-0.1173,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-94.69,-71.52,16.66,-2.065,0.0094,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-93.79,-70.37,17.8,-3.205,-0.0707,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.74,-69.68,17.88,-3.33,-0.0268,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.41,-69.43,17.48,-2.93,0.0316,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.7,-68.95,17.76,-3.21,-0.0483,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-91.56,-68.89,16.44,-1.89,0.0502,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-94.29,-69.04,17.25,-2.7,-0.0592,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-94.64,-69.12,16.83,-2.235,-0.1014,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-91.31,-68.24,16.17,-1.62,0.0779,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-94.26,-68.37,17.35,-2.8,-0.1398,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.04,-67.88,16.96,-2.41,0.0522,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-91.74,-66.88,16.33,-1.78,0.0315,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.65,-66.79,16.87,-2.32,-0.1915,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.5,-66.43,16.57,-2.02,-0.1102,107   Maison,V57 • Fanils • Ardoises des quatre versants
+2,22,entre,95.92,-84.29,7.8,0.0275,9.0945,Pavés taillés • Avancée et Grande Rue,V57 • Bourg • 039 • Auvent • Couverture
+2,22,entre,102.2,-71.81,8.67,0.0034,15.3971,Pavés taillés • Avancée et Grande Rue.001,V57 • Bourg • 080 • Demi-croupe • Couverture
+6,22,sort,102.49,-71.35,24.14,-15.4126,-0.1397,Pavés taillés • Avancée et Grande Rue.001,V57 • Bourg • 080 • Demi-croupe • Couverture
+2,21,entre,102.67,-70.95,8.76,0.012,15.2338,Pavés taillés • Avancée et Grande Rue.001,V57 • Bourg • 080 • Demi-croupe • Couverture
+6,21,sort,95.99,-84.57,17.07,-9.2518,-0.1327,Pavés taillés • Avancée et Grande Rue,V57 • Bourg • 039 • Auvent • Couverture
+6,22,sort,-119.71,-54.43,18.29,1.13,0.1587,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,22,sort,-121.65,-51.32,18.19,1.23,0.3193,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,22,sort,-122.0,-50.63,17.95,1.47,0.482,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,22,sort,-121.71,-50.51,18.4,1.02,0.2488,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,22,sort,-122.02,-49.86,18.15,1.27,0.3471,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,22,sort,-122.02,-49.13,18.32,1.1,0.2548,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,22,sort,-118.82,-54.2,19.78,-1.2129,-0.5685,Pierres de sentier • 4,V57 • Gabriel • Assise continue
+6,22,sort,-122.21,-47.79,17.97,1.45,0.3866,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,22,sort,-118.31,-54.15,19.59,-1.0272,0.0607,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,22,sort,-118.63,-53.92,19.95,-1.3894,-0.3028,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,22,sort,-120.79,-50.56,19.98,-1.4145,-0.3334,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,22,sort,-122.15,-47.07,17.91,1.51,0.438,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,22,sort,-121.83,-47.01,18.37,1.05,0.2609,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,22,sort,-117.39,-49.29,19.51,-1.006,-0.94,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Dalles du moulin
+6,22,sort,-120.09,-43.37,18.0,1.42,0.4372,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,22,sort,-111.12,-55.9,18.41,1.01,0.994,"Tours, échauguettes et clochetons",V57 • Gabriel • Liaison des deux retours
+6,22,sort,-112.25,-54.92,19.59,-1.086,0.058,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Crénelage et tablette
+6,22,entre,-111.45,-54.49,18.4,0.104,1.1038,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Pierres des retours
+6,22,entre,-111.08,-54.23,18.39,0.114,1.1143,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Pierres des retours
+6,22,entre,-117.93,-43.72,18.51,0.0476,1.1395,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,22,entre,-110.64,-54.07,18.43,0.99,1.0756,"Tours, échauguettes et clochetons",V57 • Gabriel • Pierres des retours
+6,22,sort,-118.31,-42.11,18.19,1.23,0.3587,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,22,entre,-117.17,-43.14,18.5,0.0743,1.1496,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,22,sort,-117.89,-41.84,18.14,1.28,0.3911,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,22,sort,-110.04,-53.16,18.41,1.01,0.994,"Tours, échauguettes et clochetons",V57 • Gabriel • Liaison des deux retours
+6,22,entre,-109.52,-53.12,18.47,0.95,1.0336,"Tours, échauguettes et clochetons",V57 • Gabriel • Pierres des retours
+6,22,sort,-117.0,-41.35,18.03,1.39,0.4735,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,22,entre,-108.99,-52.29,18.47,0.034,1.0313,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Pierres des retours
+6,22,entre,-108.59,-52.1,18.49,0.93,1.0138,"Tours, échauguettes et clochetons",V57 • Gabriel • Pierres des retours
+6,22,entre,-113.47,-41.22,18.35,0.2092,1.1509,Pavés et marches • réseau public,V57 • Gabriel • Pierres des retours
+6,22,sort,-110.04,-45.44,20.63,-2.126,-0.0528,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Couverture de l’abri
+6,22,sort,-110.19,-45.04,20.42,-1.916,-0.0011,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Couverture de l’abri
+6,22,sort,-109.19,-45.85,20.64,-2.136,-0.008,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Couverture de l’abri
+6,22,sort,-109.58,-45.25,20.62,-2.0643,0.0064,Pierres de sentier • 4,V57 • Gabriel • Couverture de l’abri
+6,22,sort,-109.77,-44.95,20.58,-2.0136,-0.1355,Pierres de sentier • 4,V57 • Gabriel • Couverture de l’abri
+6,22,sort,-108.54,-45.99,20.58,-2.0126,0.052,Pierres de sentier • 4,V57 • Gabriel • Couverture de l’abri
+6,22,sort,-108.93,-45.37,20.59,-2.0273,0.042,Pierres de sentier • 4,V57 • Gabriel • Couverture de l’abri
+6,22,sort,-109.14,-45.05,20.58,-2.016,0.052,Pierres de sentier • 4,V57 • Gabriel • Couverture de l’abri
+6,22,sort,-109.55,-44.43,20.56,-1.9942,-0.2,Pierres de sentier • 4,V57 • Gabriel • Couverture de l’abri
+6,22,sort,-90.92,-57.74,18.86,-5.1111,-0.0301,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-89.58,-59.06,18.86,-5.2237,-0.0294,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-89.77,-58.74,18.86,-5.2042,-0.0288,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-90.33,-57.84,18.86,-5.1449,-0.0268,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-89.11,-59.01,18.87,-5.1004,-0.0368,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-89.68,-58.05,18.87,-5.1307,0.0005,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-89.86,-57.74,18.87,-5.1481,-0.0329,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-90.07,-57.45,18.86,-5.1466,-0.0222,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-90.24,-57.15,18.87,-5.1682,-0.0315,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-89.67,-57.19,18.87,-5.1472,-0.0276,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-87.44,-59.84,18.84,-2.8991,-0.0009,Granite • éclat 03,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-87.64,-59.53,18.84,-2.763,-0.0002,Granite • éclat 03,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-86.95,-59.67,18.84,-2.578,0.0037,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-87.15,-59.35,18.84,-2.665,0.0044,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-87.9,-58.15,18.88,-2.893,-0.0323,Granite • éclat 10,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-89.27,-55.99,18.87,-5.2287,-0.0171,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-86.63,-59.23,18.84,-2.3967,0.0083,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-86.84,-58.92,18.85,-2.1988,-0.001,Limbe • Lisière 0.001,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-87.05,-58.6,18.86,-2.1059,-0.0104,Limbe • Lisière 0.001,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-87.24,-58.28,18.86,-2.3921,-0.009,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-87.44,-57.98,18.87,-2.441,0.0156,Modèle • Fougères,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-87.79,-57.37,18.87,-2.3852,-0.0164,Granite • éclat 10,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-86.4,-58.72,18.85,-2.2826,0.0036,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-86.41,-57.8,18.87,-1.9741,-0.0112,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-86.6,-57.49,18.87,-1.91,-0.0098,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-86.78,-57.18,18.87,-1.8721,-0.0085,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-122.3,-47.51,17.84,1.58,0.4944,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,22,entre,-119.22,-44.34,18.6,-0.0331,1.0521,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,22,sort,-122.18,-48.3,18.12,1.3,0.3721,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,22,entre,-118.34,-43.8,18.51,0.0551,1.1469,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,22,entre,-118.58,-44.09,18.51,0.0434,1.1469,Pavés et marches • réseau public,V57 • Gabriel • Crénelage et tablette
+6,22,entre,-119.52,-45.41,18.51,0.0527,1.1316,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,22,entre,-120.85,-47.38,18.53,0.0289,1.1206,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,22,entre,-120.74,-47.92,18.41,0.1558,1.2363,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,22,entre,-121.15,-48.58,18.48,0.0785,1.0145,Pierres de sentier • 4,V57 • Gabriel • Fruit en appareil rayonnant
+6,22,sort,-121.21,-50.44,19.87,-1.304,-0.7159,Pierres de sentier • 4,V57 • Gabriel • Assise continue
+6,22,entre,-115.54,-42.13,18.57,0.0057,1.0799,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,22,entre,-120.73,-49.49,18.47,0.0785,1.1769,Pavés et marches • réseau public,V57 • Gabriel • Crénelage et tablette
+6,22,sort,-118.82,-53.5,19.99,-1.4295,-0.3394,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,22,sort,-118.78,-54.09,19.71,-1.1459,-0.2778,Pierres de sentier • 4,V57 • Gabriel • Assise continue
+6,22,entre,-118.43,-53.56,18.4,0.104,1.2472,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Crénelage et tablette
+6,22,entre,-117.73,-54.21,18.38,0.124,1.2673,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Crénelage et tablette
+6,22,sort,-110.1,-45.37,20.61,-2.106,-0.0665,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Couverture de l’abri
+6,22,sort,-109.11,-46.25,20.62,-2.116,0.012,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Couverture de l’abri
+6,22,sort,-109.35,-46.58,20.57,-2.066,0.062,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Couverture de l’abri
+6,22,entre,-110.47,-53.19,18.36,0.144,1.044,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Liaison des deux retours
+6,22,entre,-110.97,-55.71,18.47,0.95,1.0306,"Tours, échauguettes et clochetons",V57 • Gabriel • Pierres des retours
+6,22,entre,-108.91,-54.35,18.5,0.92,1.0058,"Tours, échauguettes et clochetons",V57 • Gabriel • Pierres des retours
+6,22,sort,-90.68,-57.45,18.85,-5.1247,-0.0161,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-89.37,-56.34,18.86,-5.2077,-0.0104,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-89.59,-56.66,18.87,-4.9208,0.0104,Modèle • Fougères,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-90.26,-57.65,18.85,-5.1314,-0.0148,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-89.28,-57.09,18.86,-5.0691,-0.0143,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-89.93,-58.1,18.87,-5.1631,-0.0361,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-89.41,-58.14,18.84,-5.0754,-0.0029,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-89.42,-59.01,18.85,-5.2141,-0.0188,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-87.52,-56.99,18.86,-2.5314,-0.0025,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-87.74,-57.32,18.85,-2.3652,0.0036,Granite • éclat 10,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-87.21,-57.33,18.85,-2.1754,0.0409,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-87.43,-57.65,18.85,-2.1683,0.0036,Granite • éclat 10,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-86.76,-57.51,18.86,-1.9366,-0.0012,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-87.83,-59.11,18.83,-2.7469,0.0111,Granite • éclat 12,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-87.34,-59.19,18.83,-2.7642,0.0484,Granite • éclat 03,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-86.57,-59.68,18.83,-2.4764,0.0491,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,entre,-113.71,-41.12,18.26,0.3132,1.2409,Pierres de sentier • 4,V57 • Gabriel • Pierres des retours
+6,21,entre,-115.22,-41.29,18.51,0.91,1.034,"Tours, échauguettes et clochetons",V57 • Gabriel • Fruit en appareil rayonnant
+6,21,sort,-117.35,-41.73,18.38,1.04,0.2902,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,21,sort,-109.84,-44.33,20.2,-1.6315,0.0549,Pierres de sentier • 4,V57 • Gabriel • Couverture de l’abri
+6,21,sort,-110.47,-44.52,20.06,-1.5283,0.1193,Moellons • Pavés et marches • réseau public,V57 • Gabriel • Couverture de l’abri
+6,21,sort,-109.07,-45.51,20.61,-2.0504,0.022,Pierres de sentier • 4,V57 • Gabriel • Couverture de l’abri
+6,21,sort,-118.93,-42.65,18.4,1.02,0.2295,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,21,sort,-109.62,-45.49,20.66,-2.156,-0.028,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Couverture de l’abri
+6,21,sort,-109.08,-45.93,20.64,-2.0902,-0.008,Pavés et marches • réseau public,V57 • Gabriel • Couverture de l’abri
+6,21,sort,-119.91,-43.33,18.26,1.16,0.2467,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,21,sort,-120.03,-43.58,18.4,1.02,0.1729,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,21,sort,-87.38,-56.51,18.86,-2.3101,0.0015,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-87.16,-56.75,18.86,-2.0583,0.0015,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-89.55,-56.3,18.87,-5.2328,-0.0217,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-85.87,-57.7,18.84,-1.6146,0.0235,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-85.93,-58.01,18.87,-1.7973,-0.0092,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-89.99,-56.83,18.89,-5.2154,-0.0476,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-86.72,-57.94,18.87,-1.7874,-0.0138,Limbe • Lisière 1.001,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-85.9,-58.2,18.87,-1.8143,-0.0098,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-89.95,-57.03,18.89,-5.1944,-0.0149,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-88.01,-57.86,18.87,-2.9969,-0.0217,Granite • éclat 10,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-87.12,-58.15,18.86,-2.0753,-0.0077,Limbe • Lisière 1.001,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-86.64,-58.47,18.86,-2.1948,0.0276,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-85.82,-58.74,18.85,-2.1535,0.5468,Versants et grève du Mont,V57 • Enclos • Prunus et cépées
+6,21,entre,-120.27,-46.82,18.43,0.133,1.2188,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,21,sort,-90.39,-57.4,18.88,-5.1677,-0.0102,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-87.15,-58.48,18.86,-2.4013,-0.0097,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-86.35,-58.74,18.85,-2.2826,0.0036,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-86.34,-58.91,18.84,-2.3203,0.0123,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-90.86,-57.58,18.86,-5.1171,-0.0281,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-90.01,-57.88,18.86,-5.1446,-0.0248,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-87.43,-58.86,18.85,-2.7309,-0.0043,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-86.63,-59.13,18.84,-2.3796,0.009,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-121.85,-46.97,18.41,1.01,0.1977,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,21,sort,-89.31,-58.54,18.87,-5.1506,-0.0348,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,entre,-120.61,-47.83,18.38,0.1849,1.2663,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,21,sort,-90.16,-58.41,18.87,-5.1818,-0.0394,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-87.67,-59.23,18.86,-2.7668,-0.0183,Granite • éclat 03,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-86.84,-59.5,18.85,-2.4922,-0.005,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-86.56,-59.74,18.86,-2.5141,-0.0143,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-122.07,-47.71,18.22,1.2,0.3304,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,21,sort,-89.78,-58.88,18.85,-5.208,-0.0194,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,entre,-110.33,-53.12,18.39,0.114,1.1158,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Pierres des retours
+6,21,sort,-122.28,-49.08,18.03,1.39,0.3551,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,21,entre,-110.13,-53.54,18.44,0.98,1.0658,"Tours, échauguettes et clochetons",V57 • Gabriel • Pierres des retours
+6,21,sort,-122.02,-49.43,18.33,1.09,0.219,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,21,entre,-120.46,-50.33,18.49,0.069,1.156,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,21,entre,-111.17,-53.93,18.37,0.134,1.034,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Liaison des deux retours
+6,21,sort,-121.28,-50.3,19.62,-1.054,-0.4414,Pierres de sentier • 4,V57 • Gabriel • Assise continue
+6,21,sort,-121.27,-50.76,19.95,-1.3869,-0.875,Pierres de sentier • 4,V57 • Gabriel • Assise continue
+6,21,entre,-111.62,-54.78,18.42,0.084,1.2375,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Crénelage et tablette
+6,21,entre,-110.17,-55.71,17.9,0.6586,1.644,Pierres de sentier • 4,V57 • Gabriel • Fruit en appareil rayonnant
+6,21,entre,-112.35,-55.05,18.48,0.024,1.168,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Crénelage et tablette
+6,21,entre,-113.43,-55.1,18.37,0.134,1.2867,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Crénelage et tablette
+6,21,entre,-113.39,-55.42,18.59,-0.0284,1.0667,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,21,entre,-114.98,-55.19,18.29,0.214,1.3613,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Crénelage et tablette
+6,21,entre,-118.14,-54.21,18.43,0.1288,1.197,Pierres de sentier • 4,V57 • Gabriel • Lits de couronnement
+6,21,entre,-116.59,-54.77,18.38,0.124,1.247,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Lits de couronnement
+6,21,entre,-118.33,-54.3,18.44,0.121,1.0094,Pierres de sentier • 4,V57 • Gabriel • Assise continue
+6,21,entre,-116.84,-54.81,18.44,0.1218,1.2064,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,21,entre,-115.32,-55.38,18.35,0.2121,1.3059,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,21,sort,-118.64,-53.94,19.61,-1.0494,0.0372,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,21,entre,-117.1,-54.83,18.58,-0.0188,1.0664,Pierres de sentier • 5,V57 • Gabriel • Crénelage et tablette
+6,21,entre,-116.29,-55.19,18.39,0.171,1.2655,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,21,entre,-116.27,-55.36,18.4,0.1649,1.2555,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,21,sort,-85.88,-59.17,18.83,-2.2694,0.0242,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-85.88,-59.02,18.84,-2.2306,0.0149,Limbe • 05 · visite,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-85.52,-58.65,18.85,-1.9938,0.0423,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-87.5,-59.08,18.85,-2.7613,-0.0056,Granite • éclat 03,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-88.98,-58.82,18.85,-4.8522,-0.0142,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-86.63,-58.14,18.86,-2.0854,-0.0044,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-89.3,-58.72,18.86,-5.1256,-0.0255,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-89.66,-58.66,18.85,-5.1695,-0.0175,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-87.19,-57.65,18.84,-1.9599,0.0496,Limbe • Lisière 1.001,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-90.57,-58.16,18.85,-5.136,-0.0201,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-88.21,-57.46,18.87,-3.1037,-0.0204,Granite • éclat 10,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-90.25,-57.89,18.85,-5.1345,-0.0161,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,entre,-111.89,-54.99,18.42,0.084,1.2375,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Crénelage et tablette
+6,21,entre,-112.58,-55.03,18.43,0.074,1.218,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Crénelage et tablette
+6,21,entre,-109.89,-53.77,18.49,0.014,1.0158,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Pierres des retours
+6,21,entre,-110.95,-53.79,18.38,0.124,1.024,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Liaison des deux retours
+6,21,sort,-120.93,-50.62,19.93,-1.3806,-0.5406,Pavés et marches • réseau public,V57 • Gabriel • Assise continue
+6,21,entre,-120.37,-50.6,18.52,0.042,1.1338,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,21,sort,-120.64,-50.1,19.6,-1.037,0.046,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,21,sort,-109.54,-45.91,20.63,-2.126,0.002,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Couverture de l’abri
+6,21,sort,-110.17,-44.86,20.4,-1.896,-0.0484,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Couverture de l’abri
+6,21,sort,-122.21,-49.73,18.05,1.37,0.2675,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,21,sort,-110.02,-44.63,20.36,-1.8079,-0.0518,Pavés et marches • réseau public,V57 • Gabriel • Couverture de l’abri
+6,21,sort,-109.78,-44.41,20.28,-1.7124,0.0324,Pierres de sentier • 4,V57 • Gabriel • Couverture de l’abri
+6,21,entre,-112.54,-41.39,18.37,0.1955,1.1328,Pierres de sentier • 4,V57 • Gabriel • Pierres des retours
+6,21,entre,-113.91,-41.21,18.38,0.1932,1.1235,Pierres de sentier • 4,V57 • Gabriel • Pierres des retours
+6,21,sort,-119.77,-43.2,18.26,1.16,0.3131,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,21,sort,-119.63,-42.97,18.14,1.28,0.2858,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,21,entre,-115.14,-41.22,18.38,0.189,1.164,Pierres de sentier • 4,V57 • Gabriel • Fruit en appareil rayonnant
+6,21,sort,-117.48,-41.6,18.14,1.28,0.3998,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,22,sort,-119.93,-54.15,18.38,1.04,0.1365,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,22,sort,-121.86,-50.2,18.31,1.11,0.31,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,22,sort,-122.17,-49.52,18.0,1.42,0.4399,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,22,sort,-122.17,-48.78,18.13,1.29,0.364,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,22,sort,-121.12,-50.57,19.64,-1.0771,-0.4142,Pierres de sentier • 4,V57 • Gabriel • Assise continue
+6,22,sort,-122.03,-47.44,18.19,1.23,0.3248,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,22,sort,-114.25,-56.83,18.09,1.33,0.2013,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,22,entre,-112.74,-55.01,18.39,0.114,1.258,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Crénelage et tablette
+6,22,sort,-119.73,-43.33,18.39,1.03,0.2541,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,22,sort,-119.43,-42.8,18.12,1.3,0.3582,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,22,sort,-119.03,-42.68,18.23,1.19,0.34,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,22,entre,-111.27,-53.91,18.36,0.144,1.044,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Liaison des deux retours
+6,22,sort,-118.68,-42.43,18.27,1.15,0.3692,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,22,sort,-117.46,-41.5,18.01,1.41,0.4421,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+2,22,entre,-115.69,-37.26,7.45,0.2091,1.2511,Versants et grève du Mont,"Murets, terrasses et garde-corps"
+6,22,entre,-116.35,-42.68,18.52,0.0484,1.1322,Pierres de sentier • 5,V57 • Gabriel • Crénelage et tablette
+6,22,entre,-109.28,-52.67,18.46,0.96,1.0413,"Tours, échauguettes et clochetons",V57 • Gabriel • Pierres des retours
+6,22,entre,-115.6,-41.31,18.4,0.1705,1.144,Pierres de sentier • 4,V57 • Gabriel • Fruit en appareil rayonnant
+6,22,sort,-109.83,-45.74,20.64,-2.136,-0.008,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Couverture de l’abri
+6,22,sort,-110.34,-44.68,20.22,-1.6964,0.0122,Moellons • Pavés et marches • réseau public,V57 • Gabriel • Couverture de l’abri
+6,22,sort,-109.39,-45.56,20.64,-2.0796,-0.008,Pierres de sentier • 4,V57 • Gabriel • Couverture de l’abri
+6,22,sort,-108.74,-45.69,20.6,-2.0373,0.032,Pierres de sentier • 5,V57 • Gabriel • Couverture de l’abri
+6,22,sort,-89.96,-58.45,18.87,-5.1905,-0.0381,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-89.59,-56.42,18.88,-5.232,-0.0323,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-87.98,-57.07,18.88,-3.1142,-0.0258,Granite • éclat 10,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-86.19,-58.11,18.85,-1.9205,0.0088,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-121.93,-47.27,18.31,1.11,0.266,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,22,entre,-118.8,-44.4,18.51,0.0542,1.1421,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,22,entre,-116.34,-42.47,18.54,0.0166,1.1122,Pavés et marches • réseau public,V57 • Gabriel • Crénelage et tablette
+6,22,entre,-120.61,-50.13,18.48,0.083,1.166,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,22,sort,-119.01,-53.78,20.02,-1.4671,-0.5695,Pierres de sentier • 4,V57 • Gabriel • Assise continue
+6,22,sort,-119.99,-54.15,18.31,1.11,0.2065,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,22,sort,-110.54,-44.94,20.17,-1.666,0.084,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Couverture de l’abri
+6,22,sort,-109.65,-44.65,20.53,-1.9795,-0.1266,Pavés et marches • réseau public,V57 • Gabriel • Couverture de l’abri
+6,22,sort,-109.88,-45.0,20.55,-2.046,-0.0957,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Couverture de l’abri
+6,22,sort,-109.69,-45.46,20.61,-2.106,0.022,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Couverture de l’abri
+6,22,sort,-109.28,-45.69,20.62,-2.0561,0.012,Pierres de sentier • 4,V57 • Gabriel • Couverture de l’abri
+6,22,sort,-113.57,-55.24,19.51,-1.006,0.1362,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Crénelage et tablette
+6,22,entre,-110.05,-55.18,18.46,0.1067,1.0446,Pierres de sentier • 4,V57 • Gabriel • Pierres des retours
+6,22,entre,-110.23,-55.85,17.73,0.8237,1.7715,Pierres de sentier • 4,V57 • Gabriel • Pierres des retours
+6,22,sort,-90.47,-57.1,18.84,-5.1362,-0.0029,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-89.72,-57.75,18.85,-5.1161,-0.0122,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-89.64,-58.46,18.84,-5.0445,0.0279,Modèle • Fougères,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-86.92,-58.53,18.82,-2.2768,0.031,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-87.75,-59.83,18.82,-2.8412,0.0171,Granite • éclat 03,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-86.88,-59.31,18.82,-2.4106,0.0264,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,entre,-113.04,-41.33,18.48,0.0903,1.0201,Pierres de sentier • 4,V57 • Gabriel • Pierres des retours
+6,21,entre,-113.75,-41.25,18.46,0.1113,1.0409,Pierres de sentier • 4,V57 • Gabriel • Pierres des retours
+6,21,sort,-116.91,-41.21,17.98,1.44,0.4387,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,21,sort,-108.94,-45.78,20.63,-2.0796,0.002,Pierres de sentier • 4,V57 • Gabriel • Couverture de l’abri
+6,21,sort,-109.47,-46.17,20.63,-2.126,0.002,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Couverture de l’abri
+6,21,sort,-89.41,-56.69,18.86,-5.1769,-0.013,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,entre,-120.04,-46.3,18.46,0.1022,1.196,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,21,sort,-87.59,-57.82,18.87,-2.1309,-0.0184,Granite • éclat 10,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-86.81,-58.08,18.87,-1.7527,-0.0151,Limbe • Lisière 1.001,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-89.58,-57.71,18.82,-5.062,0.0191,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,entre,-120.59,-47.1,18.4,0.1637,1.2506,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,21,sort,-85.74,-59.26,18.84,-1.9737,0.0482,Limbe • Lisière 2.001,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-87.48,-59.0,18.85,-2.7613,-0.0056,Granite • éclat 03,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-85.91,-59.5,18.85,-2.0606,0.001,Limbe • Lisière 2.001,V57 • Enclos • Ossature et couverture de tôle
+6,21,entre,-108.95,-52.14,18.46,0.044,1.0438,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Pierres des retours
+6,21,sort,-87.36,-59.48,18.86,-2.8332,-0.0176,Granite • éclat 03,V57 • Enclos • Ossature et couverture de tôle
+6,21,entre,-120.92,-48.98,18.48,0.0831,1.1771,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,21,entre,-120.7,-49.71,18.44,0.1231,1.2069,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,21,entre,-110.82,-54.18,18.49,0.014,1.0143,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Pierres des retours
+6,21,entre,-110.11,-55.36,18.24,0.3074,1.2646,Pavés et marches • réseau public,V57 • Gabriel • Pierres des retours
+6,21,entre,-118.26,-54.0,18.42,0.1431,1.2307,Pierres de sentier • 5,V57 • Gabriel • Crénelage et tablette
+6,21,entre,-115.84,-55.06,18.32,0.184,1.327,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Crénelage et tablette
+6,21,entre,-115.06,-55.31,18.32,0.2443,1.3313,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,21,sort,-86.82,-59.79,18.85,-2.5497,-0.0063,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-86.97,-57.89,18.86,-1.7225,-0.0044,Limbe • Lisière 1.001,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-87.79,-57.65,18.86,-2.2608,-0.0084,Granite • éclat 10,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-87.04,-57.12,18.84,-1.9827,0.0535,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,entre,-111.38,-54.67,18.44,0.064,1.2136,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Crénelage et tablette
+6,21,entre,-110.47,-53.81,18.43,0.99,1.0748,"Tours, échauguettes et clochetons",V57 • Gabriel • Pierres des retours
+6,21,entre,-116.0,-55.35,18.36,0.2066,1.287,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,21,sort,-120.9,-51.02,20.16,-1.6103,-0.7994,Pavés et marches • réseau public,V57 • Gabriel • Assise continue
+6,21,sort,-121.56,-51.62,18.27,1.15,0.2236,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,21,sort,-120.6,-50.69,19.91,-1.3502,-0.2562,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,21,entre,-120.34,-50.75,18.57,-0.006,1.0838,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,21,sort,-108.71,-46.03,20.62,-2.0588,0.012,Pierres de sentier • 4,V57 • Gabriel • Couverture de l’abri
+6,21,sort,-109.45,-45.19,20.59,-2.0266,0.0292,Pierres de sentier • 4,V57 • Gabriel • Couverture de l’abri
+6,21,sort,-122.11,-48.69,18.3,1.12,0.1961,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,21,entre,-112.82,-41.13,18.08,0.4937,1.4201,Pierres de sentier • 5,V57 • Gabriel • Pierres des retours
+6,21,sort,-119.81,-43.36,18.4,1.02,0.1762,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,21,entre,-114.73,-41.25,18.46,0.0992,1.0417,Pavés et marches • réseau public,V57 • Gabriel • Pierres des retours
+6,21,sort,-117.7,-41.81,18.3,1.12,0.3225,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+2,22,entre,109.46,-53.78,10.85,0.0024,11.7088,Pavés taillés • Avancée et Grande Rue.001,V57 • Bourg • 043 • Retour sur rue • Couverture
+6,22,sort,79.96,2.95,39.48,-3.3725,0.0094,Versants et grève du Mont,V57 • Maison 022 • Paliers et seuils
+6,22,sort,81.0,7.58,39.5,-3.2346,-0.0126,Versants et grève du Mont,V57 • Maison 022 • Paliers et seuils
+6,22,sort,1.7,17.5,88.38,4.9663,0.159,"Bras du transept • couvertures, balustrades et pignons",V57 • Absidiole • Ardoise et épi
+6,22,sort,2.11,16.16,89.55,3.794,-0.0017,"Bras du transept • couvertures, balustrades et pignons",V57 • Absidiole • Ardoise et épi
+6,22,sort,2.46,15.91,89.58,3.7545,0.0312,"Bras du transept • couvertures, balustrades et pignons",V57 • Absidiole • Ardoise et épi
+6,22,sort,2.85,15.15,89.56,3.71,0.2044,"Bras du transept • couvertures, balustrades et pignons",V57 • Absidiole • Ardoise et épi
+6,22,sort,80.14,7.39,39.84,-3.6238,-0.3503,Versants et grève du Mont,V57 • Maison 022 • Paliers et seuils
+6,22,sort,80.4,6.61,39.5,-3.3478,-0.0119,Versants et grève du Mont,V57 • Maison 022 • Paliers et seuils
+2,22,entre,80.74,7.03,36.15,0.0213,4.058,Versants et grève du Mont,V57 • Maison 022 • Guéridons
+2,22,entre,80.98,5.46,36.14,-0.0397,3.3464,Versants et grève du Mont,V57 • Maison 022 • Paliers et seuils
+6,22,sort,80.09,1.98,39.46,-3.3793,0.748,Versants et grève du Mont,V57 • Maison 022 • Guéridons
+2,22,entre,80.73,3.9,36.13,-0.0357,3.3572,Versants et grève du Mont,V57 • Maison 022 • Paliers et seuils
+6,22,sort,47.62,-48.1,44.05,5.86,-0.0425,"Tours, échauguettes et clochetons",V57 • Jardin sud • Calottes et blocage
+6,21,sort,80.62,6.3,39.48,-3.3422,0.0081,Versants et grève du Mont,V57 • Maison 022 • Paliers et seuils
+2,21,entre,80.63,2.95,36.09,-0.0006,4.0866,Versants et grève du Mont,V57 • Maison 022 • Fauteuils et bains de soleil
+6,21,sort,110.83,-49.63,22.47,-11.0317,0.0953,Pavés taillés • Avancée et Grande Rue.001,V57 • Bourg • 043 • Retour sur rue • Couverture
+6,21,sort,2.96,14.57,89.44,3.83,0.2256,"Bras du transept • couvertures, balustrades et pignons",V57 • Absidiole • Ardoise et épi
+6,21,sort,2.79,13.62,89.11,4.2361,0.2472,"Bras du transept • couvertures, balustrades et pignons",V57 • Absidiole • Ardoise et épi
+6,21,sort,47.38,-38.12,41.46,-3.2214,0.0384,Versants et grève du Mont,V57 • Jardin sud • Deux pans d’ardoise
+6,21,sort,47.54,-38.7,41.68,-3.4804,0.0094,Versants et grève du Mont,V57 • Jardin sud • Deux pans d’ardoise
+6,21,sort,48.43,-39.34,41.42,-3.3891,0.0083,Versants et grève du Mont,V57 • Jardin sud • Deux pans d’ardoise
+6,21,entre,113.64,-56.37,24.29,-0.9798,-1.0384,043   Maison,043   Maison
+6,21,sort,48.49,-47.27,44.05,5.86,0.0026,"Tours, échauguettes et clochetons",V57 • Jardin sud • Calottes et blocage
+6,21,sort,46.4,-43.05,43.61,6.54,0.0416,"Tours, échauguettes et clochetons",V57 • Jardin sud • Calottes et blocage
+6,21,sort,79.57,1.89,39.47,-3.4442,0.0191,Versants et grève du Mont,V57 • Maison 022 • Paliers et seuils
+6,21,sort,80.18,2.23,39.47,-3.3749,0.738,Versants et grève du Mont,V57 • Maison 022 • Guéridons
+6,21,sort,79.75,2.29,39.47,-3.3613,0.738,Versants et grève du Mont,V57 • Maison 022 • Guéridons
+2,21,entre,85.0,4.78,36.12,0.004,1.1008,Versants et grève du Mont,V57 • Maison 022 • Pierre des deux terrasses
+6,21,sort,80.39,7.19,39.93,-3.7534,0.278,Versants et grève du Mont,V57 • Maison 022 • Guéridons
+6,21,sort,3.3,12.67,89.28,4.0532,-0.8406,"Bras du transept • couvertures, balustrades et pignons",V57 • Absidiole • Ardoise et épi
+6,21,entre,4.26,13.8,90.8,-0.1968,-2.323,Zinc • Bacs à patine variable,V57 • Absidiole • Ardoise et épi
+6,21,entre,4.84,14.51,90.87,-0.269,-2.6691,Zinc • Bacs à patine variable,V57 • Absidiole • Ardoise et épi
+6,21,entre,4.3,14.22,90.17,0.4315,-1.6274,Zinc • Bacs à patine variable,V57 • Absidiole • Ardoise et épi
+6,21,entre,4.82,14.66,90.75,-0.1494,-2.5484,Zinc • Bacs à patine variable,V57 • Absidiole • Ardoise et épi
+6,21,sort,4.31,14.31,89.55,1.0512,-0.988,Zinc • Bacs à patine variable,V57 • Absidiole • Ardoise et épi
+6,21,sort,4.53,14.64,88.68,1.9203,-0.2366,Zinc • Bacs à patine variable,V57 • Absidiole • Ardoise et épi
+6,21,sort,2.66,15.27,89.65,3.6839,0.2339,"Bras du transept • couvertures, balustrades et pignons",V57 • Absidiole • Ardoise et épi
+6,21,sort,2.38,16.62,89.01,4.3213,0.1156,"Bras du transept • couvertures, balustrades et pignons",V57 • Absidiole • Ardoise et épi
+6,22,sort,-94.96,-72.91,16.26,-1.665,0.0253,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-94.6,-72.87,16.68,-2.085,-0.0535,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-95.29,-69.41,16.04,-1.445,-0.009,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-93.9,-71.95,17.53,-2.935,0.0271,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-94.86,-69.58,16.48,-1.885,0.0079,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.88,-72.69,17.41,-2.815,-0.3227,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-94.22,-70.23,17.19,-2.595,-0.0311,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-91.34,-68.75,16.25,-1.7,0.015,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-94.79,-69.3,16.54,-1.945,0.0678,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-93.21,-68.83,18.28,-3.73,0.1291,107   Maison,"V57 • Fanils • Arêtiers, faîtage et égouts"
+6,22,sort,-91.95,-66.18,16.11,-1.56,-0.0695,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.24,-70.1,17.38,-2.83,-0.069,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-91.6,-71.32,16.65,-2.1,0.0384,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-93.16,-67.88,17.88,-3.33,-0.2211,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-91.76,-68.92,16.74,-2.19,-0.0256,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-93.92,-68.67,17.69,-3.14,-0.1423,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-93.21,-69.7,18.38,-3.83,0.0165,107   Maison,"V57 • Fanils • Arêtiers, faîtage et égouts"
+6,21,sort,-91.18,-71.17,16.19,-1.64,-0.0701,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.52,-70.65,17.68,-3.13,-0.0149,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-93.23,-70.32,18.38,-3.785,-0.0224,Les Fanils • Retour ouest vers la tour Gabriel,"V57 • Fanils • Arêtiers, faîtage et égouts"
+6,21,sort,-93.1,-71.55,18.36,-3.765,-0.1194,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.16,-73.25,16.38,-1.785,-0.2236,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.53,-73.62,16.29,-1.695,-0.2675,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.85,-72.44,17.61,-3.015,-0.3378,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-91.27,-72.5,16.25,-1.655,0.0888,Les Fanils • Retour ouest vers la tour Gabriel,"V57 • Fanils • Arêtiers, faîtage et égouts"
+6,21,sort,-95.0,-71.83,16.31,-1.715,-0.0006,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-91.52,-71.02,16.52,-1.97,0.047,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-94.1,-70.37,17.43,-2.835,-0.1569,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.63,-69.61,17.74,-3.19,-0.0014,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-91.56,-67.38,16.37,-1.82,0.0765,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,96.61,-83.48,17.06,-9.1982,-0.1021,Pavés taillés • Avancée et Grande Rue,V57 • Bourg • 039 • Auvent • Couverture
+6,22,sort,-121.81,-50.98,18.08,1.34,0.3663,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,22,sort,-120.91,-50.19,19.71,-1.1561,-0.064,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,22,sort,-121.95,-46.64,18.06,1.36,0.3795,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,22,entre,-111.51,-56.09,18.37,0.1914,1.034,Pierres de sentier • 3,V57 • Gabriel • Liaison des deux retours
+6,22,entre,-110.83,-53.76,18.4,0.104,1.004,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Liaison des deux retours
+6,22,sort,-109.43,-46.35,20.62,-2.116,0.012,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Couverture de l’abri
+6,22,sort,-109.62,-46.05,20.63,-2.126,0.002,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Couverture de l’abri
+6,22,sort,-109.35,-44.72,20.58,-2.0196,-0.0715,Pierres de sentier • 4,V57 • Gabriel • Couverture de l’abri
+6,22,sort,-90.54,-57.54,18.87,-5.1488,-0.0361,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-87.35,-57.18,18.87,-2.2933,-0.0125,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-119.57,-43.14,18.33,1.09,0.305,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,22,entre,-118.11,-43.48,18.55,0.0153,1.0995,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,22,sort,-122.0,-49.01,18.36,1.06,0.3195,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,22,entre,-117.19,-42.95,18.56,0.0094,1.0896,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,22,entre,-117.45,-43.26,18.47,0.0936,1.1822,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,22,sort,-118.7,-53.04,19.57,-1.066,-0.999,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Dalles du moulin
+6,22,sort,-111.56,-54.76,19.51,-1.033,0.1475,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Crénelage et tablette
+6,22,entre,-109.95,-55.55,17.9,0.6614,1.6046,Pierres de sentier • 4,V57 • Gabriel • Pierres des retours
+2,22,sort,-101.38,-57.18,14.44,1.0117,0.938,Murs • 050.0 • M144,V57 • Gabriel • Couvrement de la courtine
+6,22,sort,-86.36,-59.36,18.82,-2.3695,0.0296,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,entre,-113.02,-41.2,18.28,0.2954,1.2201,Pierres de sentier • 4,V57 • Gabriel • Pierres des retours
+6,21,entre,-112.37,-41.43,18.38,0.177,1.1228,Pavés et marches • réseau public,V57 • Gabriel • Pierres des retours
+6,21,sort,-119.32,-42.92,18.4,1.02,0.2154,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,21,entre,-108.19,-51.54,18.5,0.004,1.0028,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Pierres des retours
+6,21,sort,-90.63,-57.97,18.85,-5.1259,-0.0194,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-90.18,-58.28,18.86,-5.1569,-0.0281,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-120.55,-50.97,20.07,-1.5039,-0.4162,Pierres de sentier • 4,V57 • Gabriel • Crénelage et tablette
+6,21,sort,-89.89,-57.42,18.86,-5.1422,-0.0209,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,entre,-113.79,-55.41,18.41,0.1419,1.2426,Pierres de sentier • 5,V57 • Gabriel • Crénelage et tablette
+6,21,entre,-110.44,-53.24,18.38,0.124,1.1206,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Pierres des retours
+6,21,sort,-122.11,-48.11,18.28,1.14,0.2045,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,22,sort,47.72,-38.97,41.73,-3.5682,-0.0792,Versants et grève du Mont,V57 • Jardin sud • Deux pans d’ardoise
+6,22,sort,4.16,14.43,88.33,2.2707,0.3978,Zinc • Bacs à patine variable,V57 • Absidiole • Ardoise et épi
+6,22,entre,4.77,14.69,90.92,-0.3195,-2.6355,Zinc • Bacs à patine variable,V57 • Absidiole • Ardoise et épi
+6,22,sort,80.6,7.76,39.86,-3.5302,0.079,Versants et grève du Mont,V57 • Maison 022 • Fauteuils et bains de soleil
+2,22,entre,81.12,7.93,36.38,0.8024,4.005,Murs • 093.0 • M99,V57 • Maison 022 • Retours maçonnés
+6,22,sort,79.51,1.31,39.47,-3.5934,0.0175,Versants et grève du Mont,V57 • Maison 022 • Paliers et seuils
+2,22,entre,80.49,2.42,36.1,0.0055,3.3886,Versants et grève du Mont,V57 • Maison 022 • Paliers et seuils
+2,22,entre,80.31,1.56,36.14,-0.1957,3.3467,Versants et grève du Mont,V57 • Maison 022 • Paliers et seuils
+6,21,sort,80.16,5.11,39.81,-3.6976,-0.3213,Versants et grève du Mont,V57 • Maison 022 • Paliers et seuils
+6,21,sort,2.05,16.57,89.24,4.1038,0.0035,"Bras du transept • couvertures, balustrades et pignons",V57 • Absidiole • Ardoise et épi
+6,21,entre,4.51,14.77,90.53,0.07,-2.0811,Zinc • Bacs à patine variable,V57 • Absidiole • Ardoise et épi
+6,21,sort,3.16,13.1,88.47,4.8668,0.3179,"Bras du transept • couvertures, balustrades et pignons",V57 • Absidiole • Ardoise et épi
+6,21,sort,3.1,12.84,88.5,4.8388,0.1549,"Bras du transept • couvertures, balustrades et pignons",V57 • Absidiole • Ardoise et épi
+6,22,sort,-94.45,-71.41,16.86,-2.265,0.0366,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-94.75,-68.94,16.65,-2.055,-0.031,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-93.97,-69.95,17.51,-2.915,-0.0011,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-88.1,-57.84,18.87,-3.0259,-0.0223,Granite • éclat 10,V57 • Enclos • Ossature et couverture de tôle
+6,22,sort,-109.6,-53.51,19.61,-1.106,-0.1042,Tour Gabriel • moulin et couronnement,V57 • Gabriel • Pierres des retours
+2,22,sort,-100.24,-58.81,14.37,1.0128,0.9364,Murs • 050.0 • M144,V57 • Gabriel • Couvrement de la courtine
+6,22,sort,-91.52,-70.17,16.52,-1.97,0.0093,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,22,sort,-92.3,-72.02,17.4,-2.805,-0.1133,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+2,22,entre,81.05,7.37,36.15,0.0591,3.3369,Versants et grève du Mont,V57 • Maison 022 • Paliers et seuils
+2,22,entre,80.86,5.95,36.15,-0.0254,3.3385,Versants et grève du Mont,V57 • Maison 022 • Paliers et seuils
+6,22,sort,45.98,-43.85,43.67,6.48,-0.0106,"Tours, échauguettes et clochetons",V57 • Jardin sud • Calottes et blocage
+6,21,sort,4.1,14.7,88.33,2.2776,0.424,Zinc • Relevés et solins,V57 • Absidiole • Ardoise et épi
+6,21,sort,2.59,14.96,89.85,3.4907,0.1714,"Bras du transept • couvertures, balustrades et pignons",V57 • Absidiole • Ardoise et épi
+6,21,sort,45.22,-43.95,43.66,6.49,-0.0599,"Tours, échauguettes et clochetons",V57 • Jardin sud • Calottes et blocage
+6,21,sort,-86.02,-58.33,18.87,-1.9721,-0.0118,Versants et grève du Mont,V57 • Enclos • Ossature et couverture de tôle
+6,21,sort,-122.08,-46.86,18.01,1.41,0.3858,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+6,21,sort,-118.83,-54.5,19.64,-1.0878,-0.6618,Pavés et marches • réseau public,V57 • Gabriel • Assise continue
+6,21,sort,-91.43,-67.56,16.3,-1.75,0.0437,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.43,-67.49,17.23,-2.68,-0.0493,107   Maison,V57 • Fanils • Volige et sous-face
+6,21,sort,-92.79,-74.4,15.81,-1.215,-0.3911,Les Fanils • Retour ouest vers la tour Gabriel,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,80.41,5.99,39.47,-3.3373,0.0179,Versants et grève du Mont,V57 • Maison 022 • Paliers et seuils
+6,21,sort,-121.8,-50.74,18.32,1.1,0.2791,"Tours, échauguettes et clochetons",V57 • Gabriel • Assise continue
+2,22,entre,-116.7,-36.17,7.71,0.8455,1.442,Granite • éclat 12,"Murets, terrasses et garde-corps"
+6,22,sort,-92.27,-68.35,17.28,-2.73,-0.0279,107   Maison,V57 • Fanils • Ardoises des quatre versants
+6,21,sort,-92.87,-70.38,18.07,-3.52,-0.0804,107   Maison,V57 • Fanils • Ardoises des quatre versants

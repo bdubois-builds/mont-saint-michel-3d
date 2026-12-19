@@ -1,0 +1,45 @@
+{
+  "Drone-V54.mp4": {
+    "sha256": "739accce60850bac06bfdec98bef43e52cec1c852a41ac2001b6933934852413",
+    "debut_s": 0,
+    "width": 704,
+    "height": 396,
+    "duration": "6.000000",
+    "nb_frames": "144",
+    "avg_frame_rate": "24/1",
+    "color_space": "bt709",
+    "pix_fmt": "yuv420p"
+  },
+  "Drone-V55.mp4": {
+    "sha256": "a12d062a0572c82d9f7a0d66b48ae0a32f8805b22495412d8e6e2d0a02540307",
+    "debut_s": 6,
+    "width": 896,
+    "height": 504,
+    "duration": "6.000000",
+    "nb_frames": "144",
+    "avg_frame_rate": "24/1",
+    "color_space": "bt709",
+    "pix_fmt": "yuv420p"
+  },
+  "Drone-V56.mp4": {
+    "sha256": "77f216deb851eefca37e744df1ebcbe09d6ac2a6b072c55f9859b4cfbd993e73",
+    "debut_s": 12,
+    "width": 960,
+    "height": 540,
+    "duration": "6.000000",
+    "nb_frames": "144",
+    "avg_frame_rate": "24/1",
+    "color_space": "bt709",
+    "pix_fmt": "yuv420p"
+  },
+  "Trois-survols.mp4": {
+    "sha256": "0d7ffcf047ea6954e4a43777557a8882357e092a6a0c65163d02f6e197b3b52d",
+    "width": 960,
+    "height": 540,
+    "duration": "18.000000",
+    "nb_frames": "432",
+    "avg_frame_rate": "24/1",
+    "color_space": "bt709",
+    "pix_fmt": "yuv420p"
+  }
+}

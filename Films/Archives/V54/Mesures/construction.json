@@ -1,0 +1,143 @@
+{
+  "camera": "V27 • Du jardin au parvis",
+  "frame": 1,
+  "anciens": 6838,
+  "source": "7a97da8ec75438691c2d897bbf2e115d955a821577e8ce04c3bec6e4b9dbc2ac",
+  "objets_ajoutes": [
+    [
+      "V54 • 01 · Blocage des éperons",
+      368,
+      276,
+      46
+    ],
+    [
+      "V54 • 02 · Grand contrefort",
+      58848,
+      44136,
+      2452
+    ],
+    [
+      "V54 • 03 · Glacis et larmiers",
+      17328,
+      12996,
+      722
+    ],
+    [
+      "V54 • 04 · Nervure de crête",
+      2640,
+      1980,
+      110
+    ],
+    [
+      "V54 • 05 · Petit contrefort",
+      19320,
+      14490,
+      805
+    ],
+    [
+      "V54 • 06 · Renfort oblique",
+      22704,
+      17028,
+      946
+    ],
+    [
+      "V54 • 07 · Laves du renfort",
+      7248,
+      5436,
+      302
+    ],
+    [
+      "V54 • 08 · Appuis, tableaux et claveaux",
+      4792,
+      3646,
+      299
+    ],
+    [
+      "V54 • 09 · Verres",
+      180,
+      102,
+      6
+    ],
+    [
+      "V54 • 10 · Croisées et volet",
+      1152,
+      820,
+      84
+    ],
+    [
+      "V54 • 11 · Barreaux et ferrures",
+      464,
+      304,
+      32
+    ],
+    [
+      "V54 • 12 · Assises de la courtine",
+      52000,
+      39000,
+      2270
+    ],
+    [
+      "V54 • 13 · Rejets d’eau et corniche",
+      1584,
+      1194,
+      71
+    ],
+    [
+      "V54 • 14 · Retour vers les arcades",
+      30648,
+      22986,
+      1369
+    ],
+    [
+      "V54 • 15 · Tables de couverture",
+      824,
+      620,
+      36
+    ],
+    [
+      "V54 • 16 · Couverture du palier",
+      216,
+      180,
+      18
+    ],
+    [
+      "V54 • 17 · Agrafes et rives de métal",
+      240,
+      190,
+      19
+    ],
+    [
+      "V54 • 18 · Lierre • rameaux",
+      20926,
+      14449,
+      1993
+    ],
+    [
+      "V54 • 19 · Lierre • feuillage",
+      89700,
+      53820,
+      4485
+    ]
+  ],
+  "reprises": {
+    "Tribunes et bâtiments monastiques": 20509,
+    "V27 • Socle • joints profonds": 10200,
+    "V27 • Socle • moellons et retours • arêtes": 7386,
+    "V27 • Socle • claveaux cintrés • arêtes": 9984,
+    "V27 • Socle • larmier • arêtes": 174,
+    "V48 • 01 · Mur percé de la galerie": 2,
+    "Terrasse ouest et soubassements": [
+      4,
+      6.59
+    ],
+    "Versants et grève du Mont": [
+      123,
+      13.788
+    ],
+    "V47 • 01 · Massif sous les deux arcades": [
+      24,
+      2.035
+    ]
+  },
+  "objets": 6857
+}

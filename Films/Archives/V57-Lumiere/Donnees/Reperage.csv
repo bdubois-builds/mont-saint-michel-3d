@@ -1,0 +1,37 @@
+﻿id,pixel_x,pixel_y,repere,objet,materiau,face_rayon,x_m,y_m,z_local_m,visible_camera,masque_rendu,modificateurs
+A07,2782,2071,Façade claire,"Descente • murs, lumière et ferronneries",Joints • chaux et sable,42960,18.94,22.181,81.436,1,0,0
+A07,2754,1962,Surface horizontale,"Descente • murs, lumière et ferronneries",Assises brunes • granit et veinures,44788,15.151,21.646,82.364,1,0,0
+A07,2867,1969,Pointe triangulaire,Merveille,"Granite, ardoise et jardins   ·   04",30162,18.147,23.628,83.126,1,0,11
+A07,2889,1864,Lame oblique,Merveille,"Granite, ardoise et jardins   ·   04",27014,10.592,24.132,83.166,1,0,11
+A07,2870,1770,Retombée de la couverture,Merveille,"Granite, ardoise et jardins   ·   04",12364,2.959,23.872,83.226,1,0,11
+A07,2640,2020,Bord gauche de la terrasse,Merveille,"Granite, ardoise et jardins   ·   04",28486,10.438,19.479,79.863,1,0,11
+A07,2982,1946,Retour de la terrasse,"Descente • murs, lumière et ferronneries",Assises brunes • granit et veinures,44788,13.332,25.797,82.364,1,0,0
+A07,3000,2112,Parement droit,"Descente • murs, lumière et ferronneries",Joints • chaux et sable,40676,18.551,25.971,80.766,1,0,0
+A07,1120,720,Pinacle de gauche,Pinacle • E03,Dentelle V37 • granite et patine de versant,1463,23.477,-6.309,105.123,1,0,1
+A07,1110,1340,Base de la pile,Escalier de dentelle,Dentelle V37 • granite et patine de versant,5196,23.241,-6.759,94.359,1,0,0
+A07,1860,750,Haut du chevet,"Élévation 05 • grande arcade, triforium et verrière",V39 • granite appareillé des baies,16958,20.45,6.011,104.575,1,0,0
+A07,2841,1954,Fragment en pointe,"Descente • murs, lumière et ferronneries",Assises brunes • granit et veinures,44788,14.328,23.219,82.364,1,0,0
+A07,2936,1838,Accroche de la lame,Merveille,"Granite, ardoise et jardins   ·   04",27009,10.389,25.005,83.657,1,0,11
+A07,2827,1865,Fragment au fond,Merveille,"Granite, ardoise et jardins   ·   04",12009,9.343,22.982,82.789,1,0,11
+J02,552,1440,Grand appareil,V29 • Parement • mur de la Grande Rue,Montée 29 • Diorite,1100,99.498,30.194,25.185,1,0,0
+J02,2303,1469,Retour de muret,V29 • Parement • coude et jardin,Montée 29 • Gris,45013,98.098,33.563,25.056,1,0,0
+J02,1870,1480,Retour du mur de gauche,V29 • Parement • mur de la Grande Rue,Montée 29 • Gris chaud,16523,99.002,31.519,25.118,1,0,0
+J01,86,1751,Petit appareil,"Murets, terrasses et garde-corps",Village  •  Moellons et joints de sable,16634,102.513,17.362,22.8,1,0,9
+J01,662,1498,Gros blocs,V29 • Parement • mur de la Grande Rue,Montée 29 • Gris chaud,8705,102.604,18.079,23.166,1,0,0
+V02,2120,1275,Vantail du porche,12  /  Vantail droit • chêne carmin et ferrures,Carmin1,288,100.453,10.148,24.95,1,0,1
+V02,1261,1780,Bord du palier,"Murets, terrasses et garde-corps",Village  •  Pierre taillée,16522,105.423,14.104,22.669,1,0,9
+B07,2020,1420,Mur ancien,V57 • Fanils • Front mer et pied de marée,V57 • Granit blond,4090,-95.457,-70.532,8.805,1,0,0
+B07,2340,1465,Soubassement,Les Fanils • Éperon du mur de grève,Fanils 38 • Pierre de taille • gris,2716,-93.288,-78.34,8.477,1,0,0
+B07,2820,1465,Pied de façade,Les Fanils • Éperon du mur de grève,Fanils 38 • Moellon • teintes ferrugineuses,7198,-86.123,-86.441,8.548,1,0,0
+I01,1925,1875,Allée centrale,Nef et collatéraux,"Dalles • feldspath, mica et quartz.001",28967,-18.778,-4.806,80.08,1,0,2
+I01,200,1730,Bas-côté gauche,Nef et collatéraux,"Dalles • feldspath, mica et quartz.001",29327,-18.865,1.773,80.079,1,0,2
+I01,3650,1730,Bas-côté droit,Nef et collatéraux,"Dalles • feldspath, mica et quartz.001",29255,-15.536,-10.54,80.08,1,0,2
+J07,1625,985,Bord du gazon,"Sud • Pré, quatre dégagements et deux allées",Sud • Pré tondu,41279,5.084,-69.514,35.664,1,0,0
+J07,2490,1300,Centre du gazon,"Sud • Pré, quatre dégagements et deux allées",Sud • Pré tondu,16378,-9.237,-70.241,35.795,1,0,0
+J07,1665,830,Sol près du banc,"Sud • Pré, quatre dégagements et deux allées",Sud • Sable et gravier,41114,6.357,-72.795,35.579,1,0,0
+J07,1898,1940,Muret au coude,Sud • Chaperons à coupe commune,Sud • Granite 05,1434,-7.178,-56.099,40.97,1,0,0
+J07,2082,1878,Retour au palier,Dalles de passage • 4,Sols • granit de chaussée,14794,-8.414,-58.038,39.865,1,0,0
+J07,1841,2017,Sol du passage,Sud • Murs du palier et enclos en moellons,Sud • Granite 06,40695,-6.714,-55.637,39.268,1,0,0
+F02,1815,830,Fût supérieur,Pinacle • E03,Dentelle V37 • granite et patine de versant,472,22.484,-6.892,108.54,1,0,1
+F02,1820,1710,Assise basse,Pinacle • E03,Dentelle V37 • granite et patine de versant,9863,23.006,-7.135,103.624,1,0,1
+F02,2485,1425,Mur en retrait,"Élévation 07 • grande arcade, triforium et verrière",V39 • granite appareillé des baies,16980,19.241,0.671,104.434,1,0,0
