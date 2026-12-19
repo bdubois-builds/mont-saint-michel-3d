@@ -1,0 +1,726 @@
+{
+ "A07": [
+  [
+   2782,
+   2071,
+   "Façade claire"
+  ],
+  [
+   2754,
+   1962,
+   "Surface horizontale"
+  ],
+  [
+   2867,
+   1969,
+   "Pointe triangulaire"
+  ],
+  [
+   2889,
+   1864,
+   "Lame oblique"
+  ],
+  [
+   2870,
+   1770,
+   "Retombée de la couverture"
+  ],
+  [
+   2640,
+   2020,
+   "Bord gauche de la terrasse"
+  ],
+  [
+   2982,
+   1946,
+   "Retour de la terrasse"
+  ],
+  [
+   3000,
+   2112,
+   "Parement droit"
+  ],
+  [
+   1120,
+   720,
+   "Pinacle de gauche"
+  ],
+  [
+   1110,
+   1340,
+   "Base de la pile"
+  ],
+  [
+   1860,
+   750,
+   "Haut du chevet"
+  ],
+  [
+   2841,
+   1954,
+   "Fragment en pointe"
+  ],
+  [
+   2936,
+   1838,
+   "Accroche de la lame"
+  ],
+  [
+   2827,
+   1865,
+   "Fragment au fond"
+  ],
+  [
+   2785,
+   1870,
+   "Bord de la nouvelle couverture"
+  ]
+ ],
+ "J02": [
+  [
+   552,
+   1440,
+   "Grand appareil"
+  ],
+  [
+   2303,
+   1469,
+   "Retour de muret"
+  ],
+  [
+   1870,
+   1480,
+   "Retour du mur de gauche"
+  ],
+  [
+   2110,
+   1530,
+   "Raccord"
+  ],
+  [
+   2100,
+   1270,
+   "Raccord"
+  ],
+  [
+   1700,
+   1310,
+   "Raccord"
+  ],
+  [
+   1090,
+   1095,
+   "Raccord"
+  ],
+  [
+   1500,
+   845,
+   "Raccord"
+  ],
+  [
+   1540,
+   1140,
+   "Raccord"
+  ],
+  [
+   1820,
+   1430,
+   "Raccord"
+  ],
+  [
+   1880,
+   1530,
+   "Raccord"
+  ],
+  [
+   2330,
+   1360,
+   "Raccord"
+  ]
+ ],
+ "J01": [
+  [
+   86,
+   1751,
+   "Petit appareil"
+  ],
+  [
+   662,
+   1498,
+   "Gros blocs"
+  ],
+  [
+   775,
+   1310,
+   "Contrôle local"
+  ],
+  [
+   454,
+   1550,
+   "Contrôle local"
+  ],
+  [
+   772,
+   1170,
+   "Contrôle local"
+  ],
+  [
+   1680,
+   1280,
+   "Contrôle local"
+  ],
+  [
+   2000,
+   1340,
+   "Contrôle local"
+  ]
+ ],
+ "V02": [
+  [
+   2120,
+   1275,
+   "Vantail du porche"
+  ],
+  [
+   1261,
+   1780,
+   "Bord du palier"
+  ],
+  [
+   1530,
+   1930,
+   "Raccord"
+  ],
+  [
+   1550,
+   1940,
+   "Raccord"
+  ],
+  [
+   1640,
+   1960,
+   "Raccord"
+  ],
+  [
+   1520,
+   1910,
+   "Raccord"
+  ],
+  [
+   1670,
+   2040,
+   "Raccord"
+  ],
+  [
+   1480,
+   1890,
+   "Raccord"
+  ],
+  [
+   1450,
+   1790,
+   "Raccord"
+  ],
+  [
+   1600,
+   1850,
+   "Raccord"
+  ],
+  [
+   1534,
+   1880,
+   "Raccord"
+  ],
+  [
+   1512,
+   1930,
+   "Raccord"
+  ],
+  [
+   1500,
+   1760,
+   "Raccord"
+  ],
+  [
+   1550,
+   1980,
+   "Raccord"
+  ],
+  [
+   2100,
+   1280,
+   "Raccord"
+  ],
+  [
+   470,
+   518,
+   "Raccord"
+  ],
+  [
+   412,
+   517,
+   "Raccord"
+  ],
+  [
+   510,
+   532,
+   "Pan de croupe"
+  ],
+  [
+   580,
+   534,
+   "Pan de croupe"
+  ],
+  [
+   632,
+   538,
+   "Pan de croupe"
+  ],
+  [
+   676,
+   545,
+   "Pan de croupe"
+  ],
+  [
+   688,
+   519,
+   "Pan de croupe"
+  ],
+  [
+   727,
+   490,
+   "Pan de croupe"
+  ],
+  [
+   653,
+   480,
+   "Pan de croupe"
+  ],
+  [
+   1600,
+   1930,
+   "Contrôle local"
+  ]
+ ],
+ "B07": [
+  [
+   2020,
+   1420,
+   "Mur ancien"
+  ],
+  [
+   2340,
+   1465,
+   "Soubassement"
+  ],
+  [
+   2820,
+   1465,
+   "Pied de façade"
+  ],
+  [
+   2570,
+   1430,
+   "Contrôle local"
+  ],
+  [
+   3000,
+   1420,
+   "Contrôle local"
+  ],
+  [
+   3264,
+   1491,
+   "Contrôle local"
+  ],
+  [
+   3650,
+   1478,
+   "Contrôle local"
+  ],
+  [
+   1900,
+   1475,
+   "Contrôle local"
+  ],
+  [
+   2300,
+   1520,
+   "Contrôle local"
+  ]
+ ],
+ "I01": [
+  [
+   1925,
+   1875,
+   "Allée centrale"
+  ],
+  [
+   200,
+   1730,
+   "Bas-côté gauche"
+  ],
+  [
+   3650,
+   1730,
+   "Bas-côté droit"
+  ]
+ ],
+ "J07": [
+  [
+   1625,
+   985,
+   "Bord du gazon"
+  ],
+  [
+   2490,
+   1300,
+   "Centre du gazon"
+  ],
+  [
+   1665,
+   830,
+   "Sol près du banc"
+  ],
+  [
+   1898,
+   1940,
+   "Muret au coude"
+  ],
+  [
+   2082,
+   1878,
+   "Retour au palier"
+  ],
+  [
+   1841,
+   2017,
+   "Sol du passage"
+  ]
+ ],
+ "E04": [
+  [
+   2000,
+   2080,
+   "Raccord"
+  ],
+  [
+   2220,
+   2060,
+   "Raccord"
+  ],
+  [
+   1810,
+   1830,
+   "Raccord"
+  ],
+  [
+   1600,
+   2030,
+   "Raccord"
+  ],
+  [
+   2410,
+   2060,
+   "Raccord"
+  ],
+  [
+   1325,
+   1805,
+   "Raccord"
+  ],
+  [
+   2060,
+   1500,
+   "Raccord"
+  ],
+  [
+   2250,
+   1740,
+   "Raccord"
+  ],
+  [
+   1820,
+   1690,
+   "Raccord"
+  ],
+  [
+   2440,
+   2000,
+   "Contrôle local"
+  ],
+  [
+   2450,
+   2000,
+   "Contrôle local"
+  ],
+  [
+   2460,
+   2000,
+   "Contrôle local"
+  ],
+  [
+   2470,
+   2000,
+   "Contrôle local"
+  ],
+  [
+   2480,
+   2000,
+   "Contrôle local"
+  ],
+  [
+   2490,
+   2000,
+   "Contrôle local"
+  ],
+  [
+   2500,
+   2000,
+   "Contrôle local"
+  ],
+  [
+   2510,
+   2000,
+   "Contrôle local"
+  ],
+  [
+   2520,
+   2000,
+   "Contrôle local"
+  ],
+  [
+   2530,
+   2000,
+   "Contrôle local"
+  ]
+ ],
+ "B05": [
+  [
+   1060,
+   1760,
+   "Raccord"
+  ],
+  [
+   1250,
+   1750,
+   "Raccord"
+  ],
+  [
+   1170,
+   1870,
+   "Raccord"
+  ],
+  [
+   2280,
+   1760,
+   "Raccord"
+  ],
+  [
+   2120,
+   1720,
+   "Raccord"
+  ],
+  [
+   2690,
+   1940,
+   "Raccord"
+  ],
+  [
+   1590,
+   1670,
+   "Raccord"
+  ],
+  [
+   1840,
+   1700,
+   "Raccord"
+  ],
+  [
+   355,
+   2020,
+   "Raccord"
+  ],
+  [
+   1270,
+   1540,
+   "Raccord"
+  ]
+ ],
+ "E02": [
+  [
+   2790,
+   1850,
+   "Raccord"
+  ],
+  [
+   2980,
+   1980,
+   "Raccord"
+  ],
+  [
+   3280,
+   2110,
+   "Raccord"
+  ],
+  [
+   3610,
+   2010,
+   "Raccord"
+  ],
+  [
+   3560,
+   1740,
+   "Raccord"
+  ],
+  [
+   3380,
+   1980,
+   "Raccord"
+  ],
+  [
+   3120,
+   1885,
+   "Raccord"
+  ],
+  [
+   3020,
+   1800,
+   "Raccord"
+  ],
+  [
+   2880,
+   1720,
+   "Contrôle local"
+  ],
+  [
+   3120,
+   1910,
+   "Contrôle local"
+  ],
+  [
+   3200,
+   2060,
+   "Contrôle local"
+  ],
+  [
+   3420,
+   1690,
+   "Contrôle local"
+  ],
+  [
+   3110,
+   1420,
+   "Contrôle local"
+  ],
+  [
+   2970,
+   1640,
+   "Contrôle local"
+  ],
+  [
+   2900,
+   1980,
+   "Contrôle local"
+  ]
+ ],
+ "G04": [
+  [
+   1820,
+   1320,
+   "Raccord"
+  ],
+  [
+   1910,
+   1580,
+   "Raccord"
+  ],
+  [
+   2370,
+   1480,
+   "Raccord"
+  ],
+  [
+   2600,
+   1360,
+   "Raccord"
+  ],
+  [
+   3010,
+   1380,
+   "Raccord"
+  ],
+  [
+   2280,
+   1970,
+   "Raccord"
+  ],
+  [
+   3230,
+   850,
+   "Raccord"
+  ],
+  [
+   2640,
+   1050,
+   "Contrôle local"
+  ],
+  [
+   2380,
+   1090,
+   "Contrôle local"
+  ],
+  [
+   2560,
+   1950,
+   "Contrôle local"
+  ],
+  [
+   3020,
+   1449,
+   "Contrôle local"
+  ],
+  [
+   2800,
+   1110,
+   "Contrôle local"
+  ]
+ ],
+ "J03": [
+  [
+   1920,
+   1740,
+   "Contrôle local"
+  ],
+  [
+   1750,
+   1480,
+   "Contrôle local"
+  ],
+  [
+   2000,
+   1560,
+   "Contrôle local"
+  ],
+  [
+   1904,
+   920,
+   "Contrôle local"
+  ],
+  [
+   1856,
+   933,
+   "Contrôle local"
+  ],
+  [
+   1903,
+   1200,
+   "Contrôle local"
+  ],
+  [
+   1730,
+   1320,
+   "Contrôle local"
+  ]
+ ]
+}

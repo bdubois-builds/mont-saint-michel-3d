@@ -1,0 +1,141 @@
+﻿id,x,y,repere,objet_avant,surface_avant,z_avant_m,objet_apres,surface_apres,z_apres_m
+A07,2782,2071,Façade claire,"Descente • murs, lumière et ferronneries",Joints • chaux et sable,81.4365,Terrasson • mur du fond et chéneau latéral,Montée 29 • Quartz,81.445
+A07,2754,1962,Surface horizontale,"Descente • murs, lumière et ferronneries",Assises brunes • granit et veinures,82.364,"V58 • Chevet • relevés, larmiers et feuilles à tasseaux",V58 • Métal patiné 00,82.382
+A07,2867,1969,Pointe triangulaire,Merveille,"Granite, ardoise et jardins   ·   04",83.1257,"V58 • Chevet • relevés, larmiers et feuilles à tasseaux",V58 • Métal patiné 03,82.4
+A07,2889,1864,Lame oblique,Merveille,"Granite, ardoise et jardins   ·   04",83.1659,"V58 • Chevet • relevés, larmiers et feuilles à tasseaux",V58 • Métal patiné 01,82.4119
+A07,2870,1770,Retombée de la couverture,Merveille,"Granite, ardoise et jardins   ·   04",83.226,Terrasson • mur du fond et chéneau latéral,Montée 29 • Gris clair,82.89
+A07,2640,2020,Bord gauche de la terrasse,Merveille,"Granite, ardoise et jardins   ·   04",79.8633,Terrasson • mur du fond et chéneau latéral,V58 • Métal patiné 01,81.428
+A07,2982,1946,Retour de la terrasse,"Descente • murs, lumière et ferronneries",Assises brunes • granit et veinures,82.364,"V58 • Chevet • relevés, larmiers et feuilles à tasseaux",V58 • Métal patiné 02,82.4206
+A07,3000,2112,Parement droit,"Descente • murs, lumière et ferronneries",Joints • chaux et sable,80.7655,Terrasson • mur du fond et chéneau latéral,Montée 29 • Gris chaud,80.7746
+A07,1120,720,Pinacle de gauche,Pinacle • E03,Dentelle V37 • granite et patine de versant,105.1234,Pinacle • E03,Dentelle V37 • granite et patine de versant,105.1234
+A07,1110,1340,Base de la pile,Escalier de dentelle,Dentelle V37 • granite et patine de versant,94.3587,Escalier de dentelle,Dentelle V37 • granite et patine de versant,94.3587
+A07,1860,750,Haut du chevet,"Élévation 05 • grande arcade, triforium et verrière",V39 • granite appareillé des baies,104.5748,"Élévation 05 • grande arcade, triforium et verrière",V39 • granite appareillé des baies,104.5748
+A07,2841,1954,Fragment en pointe,"Descente • murs, lumière et ferronneries",Assises brunes • granit et veinures,82.364,"V58 • Chevet • relevés, larmiers et feuilles à tasseaux",V58 • Métal patiné 02,82.3968
+A07,2936,1838,Accroche de la lame,Merveille,"Granite, ardoise et jardins   ·   04",83.6573,"V58 • Chevet • relevés, larmiers et feuilles à tasseaux",V58 • Repli des feuilles,82.4287
+A07,2827,1865,Fragment au fond,Merveille,"Granite, ardoise et jardins   ·   04",82.7892,"V58 • Chevet • relevés, larmiers et feuilles à tasseaux",V58 • Métal patiné 03,82.4009
+A07,2785,1870,Bord de la nouvelle couverture,"Descente • murs, lumière et ferronneries",Assises brunes • granit et veinures,82.364,"V58 • Chevet • relevés, larmiers et feuilles à tasseaux",V58 • Métal patiné 03,82.3932
+J02,552,1440,Grand appareil,V29 • Parement • mur de la Grande Rue,Montée 29 • Diorite,25.1846,V29 • Parement • mur de la Grande Rue,V58 • Granite et chaux du bourg · ntée 29 • Gris chaud,25.1847
+J02,2303,1469,Retour de muret,V29 • Parement • coude et jardin,Montée 29 • Gris,25.0564,V29 • Parement • coude et jardin,V58 • Granite et chaux du bourg · Montée 29 • Gris.001,25.0561
+J02,1870,1480,Retour du mur de gauche,V29 • Parement • mur de la Grande Rue,Montée 29 • Gris chaud,25.1184,V29 • Parement • mur de la Grande Rue,V58 • Granite et chaux du bourg · Montée 29 • Ardoise,25.1169
+J02,2110,1530,Raccord,V29 • Parement • mur de la Grande Rue,Montée 29 • Gris,25.0371,V29 • Parement • mur de la Grande Rue,V58 • Granite et chaux du bourg · ntée 29 • Gris clair,25.0337
+J02,2100,1270,Raccord,V29 • Ramures et arbustes • 1,Montée 29 • Laurier,25.3194,V29 • Ramures et arbustes • 1,Montée 29 • Lierre,25.3226
+J02,1700,1310,Raccord,V32 • 05 • Lierre et plantes des joints 1,V32 · Lierre,25.2578,V32 • 05 • Lierre et plantes des joints 1,V32 · Sauge,25.2584
+J02,1090,1095,Raccord,V29 • Ramures et arbustes • 1,Montée 29 • Bois,25.4575,V29 • Ramures et arbustes • 1,Montée 29 • Bois,25.4575
+J02,1500,845,Raccord,V29 • Ramures et arbustes • 1,Montée 29 • Frêne,25.6379,V29 • Ramures et arbustes • 1,Montée 29 • Frêne,25.7863
+J02,1540,1140,Raccord,"Murets, terrasses et garde-corps",Village  •  Moellons et joints de sable,25.4841,V32 • 05 • Lierre et plantes des joints 1,V32 · Ronce,25.3865
+J02,1820,1430,Raccord,V29 • Parement • mur de la Grande Rue,Montée 29 • Terre de Sienne,25.1647,V29 • Parement • mur de la Grande Rue,V58 • Granite et chaux du bourg · Montée 29 • Gris,25.1646
+J02,1880,1530,Raccord,V29 • Parement • mur de la Grande Rue,Montée 29 • Gris chaud,25.0727,V29 • Parement • mur de la Grande Rue,V58 • Granite et chaux du bourg · Montée 29 • Joints,25.069
+J02,2330,1360,Raccord,V29 • Parement • coude et jardin,Montée 29 • Gris,25.2402,V29 • Parement • coude et jardin,V58 • Granite et chaux du bourg · Montée 29 • Gris.001,25.2403
+J01,86,1751,Petit appareil,"Murets, terrasses et garde-corps",Village  •  Moellons et joints de sable,22.7995,"Murets, terrasses et garde-corps",Village  •  Moellons et joints de sable,22.7995
+J01,662,1498,Gros blocs,V29 • Parement • mur de la Grande Rue,Montée 29 • Gris chaud,23.1656,V29 • Parement • mur de la Grande Rue,V58 • Granite et chaux du bourg · Montée 29 • Gris,23.1657
+J01,775,1310,Contrôle local,V29 • Parement • mur de la Grande Rue,Montée 29 • Diorite,23.5097,V29 • Parement • mur de la Grande Rue,V58 • Granite et chaux du bourg · ntée 29 • Gris clair,23.511
+J01,454,1550,Contrôle local,V29 • Parement • mur de la Grande Rue,Montée 29 • Gris chaud,23.0807,V29 • Parement • mur de la Grande Rue,V58 • Granite et chaux du bourg · Montée 29 • Gris,23.0805
+J01,772,1170,Contrôle local,V29 • Parement • mur de la Grande Rue,Montée 29 • Gris clair,23.7698,V29 • Parement • mur de la Grande Rue,V58 • Granite et chaux du bourg · Montée 29 • Ardoise,23.7691
+J01,1680,1280,Contrôle local,V29 • Parement • mur de la Grande Rue,Montée 29 • Gris,23.8444,V29 • Parement • mur de la Grande Rue,V58 • Granite et chaux du bourg · ntée 29 • Gris clair,23.8453
+J01,2000,1340,Contrôle local,V29 • Parement • mur de la Grande Rue,Montée 29 • Gris,23.9998,V29 • Parement • mur de la Grande Rue,V58 • Granite et chaux du bourg · ntée 29 • Gris clair,24.0052
+V02,2120,1275,Vantail du porche,12  /  Vantail droit • chêne carmin et ferrures,Carmin1,24.9499,12  /  Vantail droit • chêne carmin et ferrures,V58 • Chêne de Saint-Pierre · Carmin1.001,24.9499
+V02,1261,1780,Bord du palier,"Murets, terrasses et garde-corps",Village  •  Pierre taillée,22.6694,"Murets, terrasses et garde-corps",Village  •  Pierre taillée,22.6694
+V02,1530,1930,Raccord,"Murets, terrasses et garde-corps",Village  •  Moellons et joints de sable,22.4292,V58 • Saint-Pierre • sommiers rampants et joints de rive,Montée 29 • Gris clair,22.4521
+V02,1550,1940,Raccord,Pavés et marches • réseau public,Village  •  Moellons de granit,22.4196,V58 • Saint-Pierre • sommiers rampants et joints de rive,Montée 29 • Gris clair,22.4449
+V02,1640,1960,Raccord,Marches • pierres et nez adoucis,Montée • granit bouchardé et usure du nez,22.4342,Marches • pierres et nez adoucis,Montée • granit bouchardé et usure du nez,22.4342
+V02,1520,1910,Raccord,"Murets, terrasses et garde-corps",Village  •  Pierre taillée,22.4699,V58 • Saint-Pierre • sommiers rampants et joints de rive,Montée 29 • Gris clair,22.4802
+V02,1670,2040,Raccord,Marches • pierres et nez adoucis,Montée • granit bouchardé et usure du nez,22.3278,V58 • Saint-Pierre • sommiers rampants et joints de rive,Montée 29 • Gris chaud,22.3373
+V02,1480,1890,Raccord,Pavés et marches • réseau public,Village  •  Moellons de granit,22.4741,V58 • Saint-Pierre • sommiers rampants et joints de rive,Montée 29 • Gris clair,22.497
+V02,1450,1790,Raccord,Pavés et marches • réseau public,Village  •  Moellons de granit,22.6483,Pavés et marches • réseau public,Village  •  Moellons de granit,22.6483
+V02,1600,1850,Raccord,Marches • pierres et nez adoucis,Montée • granit bouchardé et usure du nez,22.5883,Marches • pierres et nez adoucis,Montée • granit bouchardé et usure du nez,22.5883
+V02,1534,1880,Raccord,"Murets, terrasses et garde-corps",Village  •  Pierre taillée,22.5201,V58 • Saint-Pierre • sommiers rampants et joints de rive,Montée 29 • Gris clair,22.524
+V02,1512,1930,Raccord,Pavés et marches • réseau public,Village  •  Moellons de granit,22.4191,V58 • Saint-Pierre • sommiers rampants et joints de rive,Montée 29 • Gris clair,22.4442
+V02,1500,1760,Raccord,Pavés et marches • réseau public,Village  •  Moellons de granit,22.7168,Pavés et marches • réseau public,Village  •  Moellons de granit,22.7168
+V02,1550,1980,Raccord,"Murets, terrasses et garde-corps",Village  •  Pierre taillée,22.3766,V58 • Saint-Pierre • sommiers rampants et joints de rive,Montée 29 • Gris clair,22.3825
+V02,2100,1280,Raccord,12  /  Vantail droit • chêne carmin et ferrures,Carmin1,24.9506,12  /  Vantail droit • chêne carmin et ferrures,V58 • Chêne de Saint-Pierre · Carmin1.001,24.9506
+V02,470,518,Raccord,Couverture · Saint-Pierre • Chœur et passage voûté,Faîtages et solins • plomb patiné,29.8532,Couverture · Saint-Pierre • Chœur et passage voûté,Faîtages et solins • plomb patiné,29.8532
+V02,412,517,Raccord,,,,,,
+V02,510,532,Pan de croupe,Saint-Pierre • Chœur et passage voûté,Toitures du bourg • ardoise et lichens,29.7716,Saint-Pierre • ardoises des quatre pans,Croupe • ardoise 2,29.7532
+V02,580,534,Pan de croupe,Saint-Pierre • Chœur et passage voûté,Toitures du bourg • ardoise et lichens,29.7858,Saint-Pierre • ardoises des quatre pans,Croupe • ardoise 2,29.769
+V02,632,538,Pan de croupe,Saint-Pierre • Chœur et passage voûté,Toitures du bourg • ardoise et lichens,29.7594,Saint-Pierre • ardoises des quatre pans,Croupe • ardoise 1,29.7398
+V02,676,545,Pan de croupe,Saint-Pierre • Chœur et passage voûté,Toitures du bourg • ardoise et lichens,29.6843,Saint-Pierre • ardoises des quatre pans,Croupe • ardoise 0,29.6638
+V02,688,519,Pan de croupe,Saint-Pierre • Chœur et passage voûté,Toitures du bourg • ardoise et lichens,30.0831,Saint-Pierre • ardoises des quatre pans,Croupe • ardoise 1,30.0679
+V02,727,490,Pan de croupe,Saint-Pierre • Chœur et passage voûté,Toitures du bourg • ardoise et lichens,30.581,Saint-Pierre • ardoises des quatre pans,Croupe • ardoise 0,30.5646
+V02,653,480,Pan de croupe,Couverture · Saint-Pierre • Chœur et passage voûté,Faîtages et solins • plomb patiné,30.6366,Couverture · Saint-Pierre • Chœur et passage voûté,Faîtages et solins • plomb patiné,30.6366
+V02,1600,1930,Contrôle local,Marches • pierres et nez adoucis,Montée • granit bouchardé et usure du nez,22.4622,Marches • pierres et nez adoucis,Montée • granit bouchardé et usure du nez,22.4622
+B07,2020,1420,Mur ancien,V57 • Fanils • Front mer et pied de marée,V57 • Granit blond,8.8052,V57 • Fanils • Front mer et pied de marée,V58 • Pied de marée · V57 • Granit blond,8.8052
+B07,2340,1465,Soubassement,Les Fanils • Éperon du mur de grève,Fanils 38 • Pierre de taille • gris,8.4774,Les Fanils • Éperon du mur de grève,V58 • Pied de marée · rre de taille • gris,8.4774
+B07,2820,1465,Pied de façade,Les Fanils • Éperon du mur de grève,Fanils 38 • Moellon • teintes ferrugineuses,8.5475,Les Fanils • Éperon du mur de grève,V58 • Pied de marée · eintes ferrugineuses,8.5475
+B07,2570,1430,Contrôle local,Les Fanils • Éperon du mur de grève,Fanils 38 • Pierre de taille • gris,9.3273,Les Fanils • Éperon du mur de grève,V58 • Pied de marée · rre de taille • gris,9.3273
+B07,3000,1420,Contrôle local,Les Fanils • Éperon du mur de grève,Fanils 38 • Encadrement • granite blond,9.3307,Les Fanils • Éperon du mur de grève,V58 • Pied de marée · ment • granite blond,9.3307
+B07,3264,1491,Contrôle local,Les Fanils • Arc muré • pan de maçonnerie,Fanils 38 • Moellon • teintes ferrugineuses,7.5051,Les Fanils • Arc muré • pan de maçonnerie,V58 • Pied de marée · eintes ferrugineuses.002,7.5051
+B07,3650,1478,Contrôle local,Porte des Fanils • corps de garde,Fanils 38 • Soubassement de la maison,7.8817,Porte des Fanils • corps de garde,Fanils 38 • Soubassement de la maison,7.8817
+B07,1900,1475,Contrôle local,Versants et grève du Mont,"Versants • affleurements, mousse et herbes",7.2138,Versants et grève du Mont,"Versants • affleurements, mousse et herbes",7.2138
+B07,2300,1520,Contrôle local,Les Fanils • Éperon du mur de grève,Fanils 38 • Pierre de taille • gris,7.2297,Les Fanils • Éperon du mur de grève,V58 • Pied de marée · rre de taille • gris,7.2297
+I01,1925,1875,Allée centrale,Nef et collatéraux,"Dalles • feldspath, mica et quartz.001",80.0798,Nef et collatéraux,"V58 • Dallage de la nef · , mica et quartz.001",80.0769
+I01,200,1730,Bas-côté gauche,Nef et collatéraux,"Dalles • feldspath, mica et quartz.001",80.0793,Nef et collatéraux,"V58 • Dallage de la nef · , mica et quartz.001",80.0807
+I01,3650,1730,Bas-côté droit,Nef et collatéraux,"Dalles • feldspath, mica et quartz.001",80.0799,Nef et collatéraux,"V58 • Dallage de la nef · , mica et quartz.001",80.0815
+J07,1625,985,Bord du gazon,"Sud • Pré, quatre dégagements et deux allées",Sud • Pré tondu,35.6642,"Sud • Pré, quatre dégagements et deux allées",V58 • Lisière du pré · Sud • Pré tondu,35.6638
+J07,2490,1300,Centre du gazon,"Sud • Pré, quatre dégagements et deux allées",Sud • Pré tondu,35.7946,"Sud • Pré, quatre dégagements et deux allées",V58 • Lisière du pré · Sud • Pré tondu,35.7974
+J07,1665,830,Sol près du banc,"Sud • Pré, quatre dégagements et deux allées",Sud • Sable et gravier,35.5793,"Sud • Pré, quatre dégagements et deux allées",V58 • Lisière du pré · d • Sable et gravier,35.5824
+J07,1898,1940,Muret au coude,Sud • Chaperons à coupe commune,Sud • Granite 05,40.9703,Sud • Chaperons à coupe commune,Sud • Granite 05,40.9703
+J07,2082,1878,Retour au palier,Dalles de passage • 4,Sols • granit de chaussée,39.8654,Dalles de passage • 4,Sols • granit de chaussée,39.8654
+J07,1841,2017,Sol du passage,Sud • Murs du palier et enclos en moellons,Sud • Granite 06,39.2683,Sud • Murs du palier et enclos en moellons,Sud • Granite 06,39.2683
+E04,2000,2080,Raccord,V25 • Dalles de schiste • Est • arêtes,V25   ·   Schiste2,16.5607,V25 • Dalles de schiste • Est • arêtes,V58 • Schistes de la ronde · V25   ·   Schiste2,16.5607
+E04,2220,2060,Raccord,V25 • Dalles de schiste • Est • arêtes,V25   ·   Schiste2,16.5607,V25 • Dalles de schiste • Est • arêtes,V58 • Schistes de la ronde · V25   ·   Schiste2,16.5607
+E04,1810,1830,Raccord,V25 • Dalles de schiste • Est • arêtes,V25   ·   Schiste4,16.5762,V25 • Dalles de schiste • Est • arêtes,V58 • Schistes de la ronde · V25   ·   Schiste4.001,16.5762
+E04,1600,2030,Raccord,V25 • Dalles de schiste • Est • arêtes,V25   ·   Schiste3,16.5644,V25 • Dalles de schiste • Est • arêtes,V58 • Schistes de la ronde · V25   ·   Schiste3.001,16.5644
+E04,2410,2060,Raccord,V25 • Rive • fil d’eau • arêtes.001,V25   ·   Schiste0,16.5491,V25 • Rive • fil d’eau • arêtes.001,V58 • Schistes de la ronde · V25   ·   Schiste0,16.5491
+E04,1325,1805,Raccord,"Murets, terrasses et garde-corps",Village  •  Moellons de granit,17.0765,"Murets, terrasses et garde-corps",Village  •  Moellons de granit,17.0765
+E04,2060,1500,Raccord,V25 • Dalles de schiste • Est • arêtes,V25   ·   Schiste1,16.6181,V25 • Dalles de schiste • Est • arêtes,V58 • Schistes de la ronde · V25   ·   Schiste1.001,16.6181
+E04,2250,1740,Raccord,V25 • Rive • fil d’eau • arêtes.001,V25   ·   Schiste3,16.6048,V25 • Rive • fil d’eau • arêtes.001,V58 • Schistes de la ronde · V25   ·   Schiste3,16.6048
+E04,1820,1690,Raccord,V25 • Dalles de schiste • Est • arêtes,V25   ·   Schiste3,16.5909,V25 • Dalles de schiste • Est • arêtes,V58 • Schistes de la ronde · V25   ·   Schiste3.001,16.5909
+E04,2440,2000,Contrôle local,Pavés des venelles et courtines • 4,Sols • granit de chaussée,16.5501,Pavés des venelles et courtines • 4,Sols • granit de chaussée,16.5501
+E04,2450,2000,Contrôle local,V25 • Rive • fil d’eau • arêtes,V25   ·   Schiste5,16.5277,V58 • Ronde • fil d’eau en granite creusé,V58 • Écoulement · V25   ·   Schiste5,16.5104
+E04,2460,2000,Contrôle local,V25 • Rive • fil d’eau • arêtes,V25   ·   Schiste5,16.5277,V58 • Ronde • fil d’eau en granite creusé,V58 • Écoulement · V25   ·   Schiste5,16.5107
+E04,2470,2000,Contrôle local,V25 • Rive • fil d’eau • arêtes,V25   ·   Schiste5,16.5277,V58 • Ronde • fil d’eau en granite creusé,V58 • Écoulement · V25   ·   Schiste5,16.5126
+E04,2480,2000,Contrôle local,V25 • Rive • fil d’eau • arêtes,V25   ·   Schiste5,16.5276,V58 • Ronde • fil d’eau en granite creusé,V58 • Écoulement · V25   ·   Schiste5,16.5162
+E04,2490,2000,Contrôle local,V25 • Rive • fil d’eau • arêtes,V25   ·   Schiste5,16.5276,V58 • Ronde • fil d’eau en granite creusé,V58 • Écoulement · V25   ·   Schiste5,16.522
+E04,2500,2000,Contrôle local,V25 • Moellons • chemin de ronde,V25   ·   Granit2,16.5474,V25 • Moellons • chemin de ronde,V25   ·   Granit2,16.5474
+E04,2510,2000,Contrôle local,V25 • Moellons • chemin de ronde,V25   ·   Granit2,16.5727,V25 • Moellons • chemin de ronde,V25   ·   Granit2,16.5727
+E04,2520,2000,Contrôle local,V25 • Moellons • chemin de ronde,V25   ·   Granit2,16.5973,V25 • Moellons • chemin de ronde,V25   ·   Granit2,16.5973
+E04,2530,2000,Contrôle local,V25 • Moellons • chemin de ronde,V25   ·   Granit1,16.6212,V25 • Moellons • chemin de ronde,V25   ·   Granit1,16.6212
+B05,1060,1760,Raccord,Courtines et mâchicoulis,Estran • Murailles,12.5769,Courtines et mâchicoulis,V58 • Courtine orientale · Estran • Murailles,12.5769
+B05,1250,1750,Raccord,Courtines et mâchicoulis,Estran • Murailles,12.7826,Courtines et mâchicoulis,V58 • Courtine orientale · Estran • Murailles,12.7826
+B05,1170,1870,Raccord,Courtines et mâchicoulis,Estran • Murailles,10.9496,Courtines et mâchicoulis,V58 • Courtine orientale · Estran • Murailles,10.9496
+B05,2280,1760,Raccord,Courtines et mâchicoulis,Estran • Murailles,13.871,Courtines et mâchicoulis,V58 • Courtine orientale · Estran • Murailles,13.871
+B05,2120,1720,Raccord,Courtines et mâchicoulis,Estran • Murailles,14.1226,Courtines et mâchicoulis,V58 • Courtine orientale · Estran • Murailles,14.1226
+B05,2690,1940,Raccord,Tours de l'est • assises et embrasures,Estran • Murailles,10.9186,Tours de l'est • assises et embrasures,V58 • Courtine orientale · Estran • Murailles.001,10.9186
+B05,1590,1670,Raccord,Courtines et mâchicoulis,Estran • Murailles,13.8484,Courtines et mâchicoulis,V58 • Courtine orientale · Estran • Murailles,13.8484
+B05,1840,1700,Raccord,Courtines et mâchicoulis,Estran • Murailles,13.3906,Courtines et mâchicoulis,V58 • Courtine orientale · Estran • Murailles,13.3906
+B05,355,2020,Raccord,Courtines et mâchicoulis,Estran • Murailles,8.8027,Courtines et mâchicoulis,V58 • Courtine orientale · Estran • Murailles,8.8027
+B05,1270,1540,Raccord,Courtines et mâchicoulis,Estran • Murailles,15.8197,Courtines et mâchicoulis,V58 • Courtine orientale · Estran • Murailles,15.8197
+E02,2790,1850,Raccord,"Moellons • Murets, terrasses et garde-corps",Patine • moellons de granite,37.4839,"Moellons • Murets, terrasses et garde-corps",V58 • Perron haut ·  moellons de granite,37.4854
+E02,2980,1980,Raccord,"Moellons • Murets, terrasses et garde-corps",Patine • moellons de granite,36.8926,"Moellons • Murets, terrasses et garde-corps",V58 • Perron haut ·  moellons de granite,36.892
+E02,3280,2110,Raccord,"Moellons • Murets, terrasses et garde-corps",Patine • moellons de granite,36.5525,"Moellons • Murets, terrasses et garde-corps",V58 • Perron haut ·  moellons de granite,36.5519
+E02,3610,2010,Raccord,Murs • 105.0 • M10,V40 • Granite 01 • coupes,36.8784,Murs • 105.0 • M10,V40 • Granite 01 • coupes,36.8784
+E02,3560,1740,Raccord,Courtines et mâchicoulis,Estran • Murailles,37.8694,Courtines et mâchicoulis,V58 • Courtine orientale · Estran • Murailles,37.8694
+E02,3380,1980,Raccord,Murs • 105.0 • M10,V40 • Granite 01 • coupes,36.9415,Murs • 105.0 • M10,V40 • Granite 01 • coupes,36.9415
+E02,3120,1885,Raccord,Murs • 105.0 • M10,Village  •  Moellons et joints de sable,37.2322,Murs • 105.0 • M10,Village  •  Moellons et joints de sable,37.2322
+E02,3020,1800,Raccord,Murs • 105.0 • M10,V40 • Granite 01 • coupes,37.5597,Murs • 105.0 • M10,V40 • Granite 01 • coupes,37.5597
+E02,2880,1720,Contrôle local,"Moellons • Murets, terrasses et garde-corps",Patine • moellons de granite,37.9988,"Moellons • Murets, terrasses et garde-corps",V58 • Perron haut ·  moellons de granite,37.9988
+E02,3120,1910,Contrôle local,Murs • 105.0 • M10,Village  •  Moellons et joints de sable,37.1484,Murs • 105.0 • M10,Village  •  Moellons et joints de sable,37.1484
+E02,3200,2060,Contrôle local,Murs • 105.0 • M10,Village  •  Moellons et joints de sable,36.6719,Murs • 105.0 • M10,Village  •  Moellons et joints de sable,36.6719
+E02,3420,1690,Contrôle local,Courtines et mâchicoulis,Estran • Murailles,38.1809,Courtines et mâchicoulis,V58 • Courtine orientale · Estran • Murailles,38.1809
+E02,3110,1420,Contrôle local,Courtines et mâchicoulis,Estran • Pierres de taille,40.1603,Courtines et mâchicoulis,Estran • Pierres de taille,40.1603
+E02,2970,1640,Contrôle local,Murs • 105.0 • M10,V40 • Granite 01 • coupes,38.4407,Murs • 105.0 • M10,V40 • Granite 01 • coupes,38.4407
+E02,2900,1980,Contrôle local,Murs • 105.0 • M10,Village  •  Moellons et joints de sable,36.8766,V58 • Escalier • petits moellons de reprise,Montée 29 • Gris clair,36.8767
+G04,1820,1320,Raccord,V31 • Les Lutins • Vitrines à marinières 16,Rue 31 • Verre,9.3803,V31 • Les Lutins • Vitrines à marinières 16,V58 • Vitrine sur la rue · Rue 31 • Verre,9.3803
+G04,1910,1580,Raccord,V31 • Les Lutins • Vitrines à marinières 16,Rue 31 • Verre,8.6783,V31 • Les Lutins • Vitrines à marinières 16,V58 • Vitrine sur la rue · Rue 31 • Verre,8.6783
+G04,2370,1480,Raccord,V31 • Les Lutins • Vitrines à marinières 160,Rue 31 • Verre,9.0185,V31 • Les Lutins • Vitrines à marinières 160,V58 • Vitrine sur la rue · Rue 31 • Verre.001,9.0344
+G04,2600,1360,Raccord,V31 • Les Lutins • Vitrines à marinières 160,Rue 31 • Verre,9.2836,V31 • Les Lutins • Vitrines à marinières 160,V58 • Vitrine sur la rue · Rue 31 • Verre.001,9.2868
+G04,3010,1380,Raccord,V31 • Les Lutins • Menuiserie et soubassement 160,Rue 31 • Peinture,9.2427,V58 • Les Lutins • baie saillante et croisillons,V58 • Jade • boiserie,9.2469
+G04,2280,1970,Raccord,V31 • Les Lutins • Menuiserie et soubassement 160,Rue 31 • Émeraude,7.9633,V31 • Les Lutins • Menuiserie et soubassement 160,Rue 31 • Émeraude,7.9633
+G04,3230,850,Raccord,Moellons • 009   Maison,Patine • moellons de granite,10.5085,Moellons • 009   Maison,Patine • moellons de granite,10.5085
+G04,2640,1050,Contrôle local,V31 • Les Lutins • Fronton 160,Rue 31 • Émeraude,9.958,"V58 • Les Lutins • store, passepoil et lambrequin",V58 • Fer peint,9.8751
+G04,2380,1090,Contrôle local,V31 • Les Lutins • Vitrines à marinières 160,Rue 31 • Verre,9.8861,"V58 • Les Lutins • store, passepoil et lambrequin",Rue 31 • Ivoire,9.8056
+G04,2560,1950,Contrôle local,V31 • Les Lutins • Menuiserie et soubassement 160,Rue 31 • Émeraude,8.0196,V58 • Les Lutins • baie saillante et croisillons,Montée 29 • Gris chaud,8.0867
+G04,3020,1449,Contrôle local,V31 • Les Lutins • Menuiserie et soubassement 160,Rue 31 • Peinture,9.0959,V58 • Les Lutins • baie saillante et croisillons,V58 • Jade • boiserie,9.1076
+G04,2800,1110,Contrôle local,V31 • Les Lutins • Vitrines à marinières 160,Rue 31 • Verre,9.8333,V31 • Les Lutins • Vitrines à marinières 160,V58 • Vitrine sur la rue · Rue 31 • Verre.001,9.8103
+J03,1920,1740,Contrôle local,"V29 • Pelouse, glacis et cour des jardins",Montée 29 • Pelouse,38.4122,V58 • Croix • prairie et lisières,V58 • Fétuques 2,38.4176
+J03,1750,1480,Contrôle local,"V29 • Pelouse, glacis et cour des jardins",Montée 29 • Pelouse,38.4309,V58 • Croix • prairie et lisières,V58 • Fétuques 2,38.4511
+J03,2000,1560,Contrôle local,"V29 • Pelouse, glacis et cour des jardins",Montée 29 • Pelouse,38.4444,V58 • Croix • prairie et lisières,V58 • Fétuques 3,38.4568
+J03,1904,920,Contrôle local,V32 • 08 • Figure du calvaire • étain patiné,V32 · Étain,40.7433,V32 • 08 • Figure du calvaire • étain patiné,V58 • Étain grisé · V32 · Étain,40.7433
+J03,1856,933,Contrôle local,"V32 • 07 • Mur de la Croix • moellons, lits et joints",V32 · Granit brun,40.6752,"V32 • 07 • Mur de la Croix • moellons, lits et joints",V32 · Granit brun,40.6752
+J03,1903,1200,Contrôle local,"V29 • Pelouse, glacis et cour des jardins",Montée 29 • Gris clair,38.9823,"V29 • Pelouse, glacis et cour des jardins",Montée 29 • Gris clair,38.9823
+J03,1730,1320,Contrôle local,"V29 • Pelouse, glacis et cour des jardins",Montée 29 • Pelouse,38.497,"V29 • Pelouse, glacis et cour des jardins",V58 • Prairie du calvaire · Montée 29 • Pelouse,38.497
