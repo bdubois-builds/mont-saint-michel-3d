@@ -1,0 +1,33 @@
+{
+ "id": "VR01",
+ "titre": "Le chemin de ronde à la Liberté",
+ "eye": [
+  102.48,
+  -98.39,
+  18.07
+ ],
+ "look": [
+  104.33,
+  -96.3,
+  15.03
+ ],
+ "mm": 23,
+ "light": "matin",
+ "ev": 0.24,
+ "lieu": "Voirie",
+ "secondes": 81.25,
+ "blender": "4.5.17 LTS",
+ "spp": 80,
+ "taille": [
+  3840,
+  2160
+ ],
+ "octets": 4921096,
+ "soleil": [
+  -56.0,
+  47.856
+ ],
+ "ciel": "kloofendal_48d_partly_cloudy",
+ "exposition": 0.3499999940395355,
+ "sha256": "e93047b6e4a96222f7cd343c43f71771bc13df86d0cd6ddc51243391b4be6213"
+}

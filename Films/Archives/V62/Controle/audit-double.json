@@ -1,0 +1,9 @@
+{
+ "entree":"V61, extraction évaluée Controle/murs.json.gz. Contrôle avant et après le seul module doublons, avant les coupes d’onglet et le réglage des voies.",
+ "portee":"Prédicats géométriques conservateurs. L’absence de copie de face ne garantit pas l’absence de deux ouvrages distincts proches ou superposés.",
+ "objets":269, "faces":389048,
+ "superposition_exacte":{"seuil_aire_m2":0.003,"arrondi_xyz_m":0.0001,"faces_eligibles":246511,"paires_opposes":1100,"meme_sens_avant":0,"meme_sens_apres":0},
+ "dessus_par_objet":{"seuil_projection_m2":0.005,"seuil_normale_z":0.25,"rayon_centres_xy_m":2.2,"seuil_aire_commune_m2":0.0006,"hauteur_proche_m":0.19,"faces_eligibles":39773,"paires_objets_avant":171,"paires_objets_apres":169,"reserve":"Peut inclure des parements, assises et leurs propres chaperons. Test du croisement en projection avec les plans de deux faces, sur sous-ensemble de centres voisins."},
+ "jardin_sud":{"couvertines_V57_contre_ancien_reseau":{"avant":8,"apres":0},"couvertines_V57_contre_M157":{"avant":29,"apres":0},"M157_oriente_ferme":true,"M157_auto_intersections_BVH":0},
+ "reseau":{"couvertines":2663,"abouts_sous_le_niveau_de_l_appui":12,"abouts_au_niveau_de_l_appui":2,"residu_meme_filtre":0,"retrait_min_m":0.0645,"retrait_max_m":1.0326,"dessus_retailles_convexes":32}
+}

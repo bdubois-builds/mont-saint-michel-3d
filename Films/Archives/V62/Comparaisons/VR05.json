@@ -1,0 +1,33 @@
+{
+ "id": "VR05",
+ "titre": "L’angle du Tripot",
+ "eye": [
+  58.217,
+  -17.569,
+  45.197
+ ],
+ "look": [
+  59.533,
+  -18.112,
+  44.16
+ ],
+ "mm": 27,
+ "light": "ouest",
+ "ev": 0.24,
+ "lieu": "Voirie",
+ "secondes": 87.13,
+ "blender": "4.5.17 LTS",
+ "spp": 80,
+ "taille": [
+  3840,
+  2160
+ ],
+ "octets": 4545550,
+ "soleil": [
+  -126.0,
+  47.856
+ ],
+ "ciel": "kloofendal_48d_partly_cloudy",
+ "exposition": 0.4099999964237213,
+ "sha256": "ab4add41c02d95d62c64093a410c634260f191359ab0a29017c392692d6ae84d"
+}

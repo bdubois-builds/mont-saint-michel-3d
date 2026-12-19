@@ -1,0 +1,33 @@
+{
+ "id": "VR03",
+ "titre": "L’escalier de Gabriel",
+ "eye": [
+  -102.55,
+  -53.34,
+  16.32
+ ],
+ "look": [
+  -101.53,
+  -54.99,
+  14.47
+ ],
+ "mm": 26,
+ "light": "ouest",
+ "ev": 0.24,
+ "lieu": "Voirie",
+ "secondes": 94.11,
+ "blender": "4.5.17 LTS",
+ "spp": 80,
+ "taille": [
+  3840,
+  2160
+ ],
+ "octets": 4865983,
+ "soleil": [
+  -126.0,
+  47.856
+ ],
+ "ciel": "kloofendal_48d_partly_cloudy",
+ "exposition": 0.4099999964237213,
+ "sha256": "c59997f50deaefa50b325a233971eded05d057b5c944cb542e2210e89145a1fc"
+}

@@ -1,0 +1,36 @@
+﻿Voie;Nom;Motif;Bande;Début;Fin;Station témoin;X (m);Y (m);Z axe (m);Objet touché;Écart (m)
+w41663630;Escalier du Grand Degré;pente;gauche;5;8;5;50,0196;34,8086;50,3382;Marches • pierres et nez adoucis;0,0654
+w41663631;Chemin de Ronde Abbatial;pente;axe;290;291;291;48,5119;-29,0472;46,9366;Pierres de sentier • 4;0,0155
+w41665654;Chemin de Ronde de la Barbacane;pente;droite;133;134;134;60,2204;18,9966;44,8147;Dalles de passage • 4;0,0126
+w41666000;Venelle de Mal Clos;pente;axe;15;16;15;91,2850;-55,8739;15,1016;Marches • pierres et nez adoucis;-0,0614
+w41669735;;pente;droite;0;2;0;-20,3130;-63,7894;35,8312;Marches • pierres et nez adoucis;0,0819
+w41669745;;pente;droite;23;24;23;-34,7253;-63,8728;37,8712;Pavés des venelles et courtines • 3;-0,0117
+w41669746;Chemin de Ronde Abbatial;pente;droite;11;12;11;-15,0718;-55,3471;34,9525;Pavés des venelles et courtines • 4;0,0167
+w41669747;Chemin de Ronde Abbatial;pente;gauche;101;102;102;-12,8405;-55,6953;35,3211;Marches • pierres et nez adoucis;0,0751
+w211285902;Cours de l'Avancée;pente;droite;38;39;39;3,0761;-112,9300;6,7808;Pavés des venelles et courtines • 4;0,0317
+w537969261;Chemin des Remparts;haut;gauche;32;32;32;57,3909;66,6809;38,6533;V29 • Balustrade du jardin, yuccas et pied du mur;1,7207
+w537969279;Chemin de Ronde Abbatial;pente;droite;1;2;2;49,6908;26,9159;51,9190;Pavés des venelles et courtines • 6;0,0160
+w537969292;;pente;droite;36;37;36;55,9525;71,2692;42,6924;Marches • pierres et nez adoucis;0,0843
+w947821854;;pente;gauche;23;24;23;-32,1299;-85,9474;33,0895;Pierres de sentier • 4;0,0124
+w948249092;;pente;droite;195;196;195;-118,0780;-53,6037;18,5734;V57 • Gabriel • Dalles du moulin;-0,0042
+w948341886;;pente;droite;19;21;19;19,0681;-72,1184;33,8520;Marches • pierres et nez adoucis;0,0668
+w948635360;;haut;droite;24;24;24;94,4550;-21,4074;27,4628;V24 • 04   Croix et emmarchement • arêtes;0,4672
+w948635361;;pente;gauche;21;22;21;98,3915;-21,7960;26,6459;Pavés des venelles et courtines • 4;-0,0021
+w948635362;;pente;gauche;1;2;1;99,8227;-19,4336;26,2171;Marches • pierres et nez adoucis;0,0673
+w948956206;Chemin des Remparts;pente;droite;81;82;81;57,2832;-117,6117;14,6832;Pavés des venelles et courtines • 4;0,0085
+w948965564;Escalier de la Tour de la Liberté;pente;droite;9;11;9;96,9081;-99,9720;14,8892;Pavés des venelles et courtines • 4;0,0215
+w948973056;Chemin des Remparts;pente;axe;72;73;73;107,1789;-91,2666;15,0973;V25 • Dalles de schiste • Sud • arêtes;0,0268
+w949025769;;pente;droite;13;14;13;98,0832;33,2618;23,5539;Pavés et marches • réseau public;-0,0210
+w949025770;Grande Rue;pente;droite;11;12;12;96,8360;37,9832;24,3534;Marches • pierres et nez adoucis;-0,0351
+w949028513;Ruelle de l’Église;ressaut;droite;17;17;17;108,5713;5,4958;19,7819;Pavés et marches • réseau public;-0,2721
+w949131547;Chemin des Remparts;pente;gauche;6;8;6;104,3120;51,4501;25,9441;Marches • pierres et nez adoucis;-0,0623
+w949131549;Chemin des Remparts;pente;droite;53;55;55;116,3945;42,0667;19,4951;Marches • pierres et nez adoucis;0,0503
+w949337139;Escalier du Grand Degré;pente;gauche;54;56;54;50,5087;55,9441;42,0728;Marches • pierres et nez adoucis;0,0661
+w949649978;Escalier des Monteux;pente;gauche;38;39;39;40,1254;-103,0428;18,3688;Pavés des venelles et courtines • 4;0,0101
+w949681037;;ressaut;gauche;4;4;4;-34,2929;33,4062;59,5501;Marches • pierres et nez adoucis;-0,2785
+w949712892;;ressaut;gauche;23;23;23;-34,2675;33,5304;59,9151;Marches • pierres et nez adoucis;-0,2652
+w949713956;;ressaut;droite;13;13;13;-37,2259;32,6664;58,2196;V26 • Jardin haut • parement sous la promenade;0,2502
+w949713957;;pente;axe;241;242;242;-73,7286;15,5267;55,1776;Pierres de sentier • 4;0,0072
+w1416099780;Chemin de la Montée aux Poulains;pente;droite;37;38;38;-87,4205;-67,0387;12,6785;Pavés des venelles et courtines • 4;0,0097
+w1416099781;Montée aux Poulains;pente;axe;286;287;287;-66,9296;-64,8357;21,2251;Pavés des venelles et courtines • 4;0,0133
+w1539813856;Chemin des Remparts;pente;droite;53;54;53;134,2552;19,4219;18,1410;V25 • Dalles de schiste • Est • arêtes;0,0307

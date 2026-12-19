@@ -1,0 +1,33 @@
+{
+ "id": "VR08",
+ "titre": "Le portillon de la terrasse haute",
+ "eye": [
+  58.61,
+  62.63,
+  39.81
+ ],
+ "look": [
+  59.27,
+  60.25,
+  38.79
+ ],
+ "mm": 26,
+ "light": "matin",
+ "ev": 0.24,
+ "lieu": "Voirie",
+ "secondes": 151.58,
+ "blender": "4.5.17 LTS",
+ "spp": 80,
+ "taille": [
+  3840,
+  2160
+ ],
+ "octets": 4619714,
+ "soleil": [
+  -56.0,
+  47.856
+ ],
+ "ciel": "kloofendal_48d_partly_cloudy",
+ "exposition": 0.3499999940395355,
+ "sha256": "8a0e259e1a415a1d00622257b5ce48a40e609d0d582e38b8f8f2925e22298021"
+}

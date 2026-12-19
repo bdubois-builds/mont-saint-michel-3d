@@ -1,0 +1,146 @@
+[
+ {
+  "id": "VR01",
+  "titre": "Le chemin de ronde à la Liberté",
+  "eye": [
+   102.48,
+   -98.39,
+   18.07
+  ],
+  "look": [
+   104.33,
+   -96.3,
+   15.03
+  ],
+  "mm": 23,
+  "light": "matin",
+  "ev": 0.24,
+  "lieu": "Voirie"
+ },
+ {
+  "id": "VR02",
+  "titre": "Le palier de la courtine orientale",
+  "eye": [
+   111.23,
+   -85.86,
+   18.94
+  ],
+  "look": [
+   113.33,
+   -85.19,
+   16.02
+  ],
+  "mm": 27,
+  "light": "levant",
+  "ev": 0.24,
+  "lieu": "Voirie"
+ },
+ {
+  "id": "VR03",
+  "titre": "L’escalier de Gabriel",
+  "eye": [
+   -102.55,
+   -53.34,
+   16.32
+  ],
+  "look": [
+   -101.53,
+   -54.99,
+   14.47
+  ],
+  "mm": 26,
+  "light": "ouest",
+  "ev": 0.24,
+  "lieu": "Voirie"
+ },
+ {
+  "id": "VR04",
+  "titre": "Le jardin du versant sud",
+  "eye": [
+   49.67,
+   -37.8,
+   43.46
+  ],
+  "look": [
+   50.762,
+   -34.72,
+   39.79
+  ],
+  "mm": 25,
+  "light": "matin",
+  "ev": 0.24,
+  "lieu": "Voirie"
+ },
+ {
+  "id": "VR05",
+  "titre": "L’angle du Tripot",
+  "eye": [
+   58.217,
+   -17.569,
+   45.197
+  ],
+  "look": [
+   59.533,
+   -18.112,
+   44.16
+  ],
+  "mm": 27,
+  "light": "ouest",
+  "ev": 0.24,
+  "lieu": "Voirie"
+ },
+ {
+  "id": "VR06",
+  "titre": "Les marches du calvaire",
+  "eye": [
+   90.88,
+   -23.07,
+   29.31
+  ],
+  "look": [
+   94,
+   -20.72,
+   27.86
+  ],
+  "mm": 24,
+  "light": "matin",
+  "ev": 0.24,
+  "lieu": "Voirie"
+ },
+ {
+  "id": "VR07",
+  "titre": "La montée aux Poulains",
+  "eye": [
+   -57.687,
+   -73.03,
+   24.859
+  ],
+  "look": [
+   -59.278,
+   -74.751,
+   24.055
+  ],
+  "mm": 27,
+  "light": "ouest",
+  "ev": 0.24,
+  "lieu": "Voirie"
+ },
+ {
+  "id": "VR08",
+  "titre": "Le portillon de la terrasse haute",
+  "eye": [
+   58.61,
+   62.63,
+   39.81
+  ],
+  "look": [
+   59.27,
+   60.25,
+   38.79
+  ],
+  "mm": 26,
+  "light": "matin",
+  "ev": 0.24,
+  "lieu": "Voirie"
+ }
+]

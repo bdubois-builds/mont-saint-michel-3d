@@ -1,0 +1,33 @@
+{
+ "id": "VR04",
+ "titre": "Le jardin du versant sud",
+ "eye": [
+  49.67,
+  -37.8,
+  43.46
+ ],
+ "look": [
+  50.762,
+  -34.72,
+  39.79
+ ],
+ "mm": 25,
+ "light": "matin",
+ "ev": 0.24,
+ "lieu": "Voirie",
+ "secondes": 183.77,
+ "blender": "4.5.17 LTS",
+ "spp": 80,
+ "taille": [
+  3840,
+  2160
+ ],
+ "octets": 5663698,
+ "soleil": [
+  -56.0,
+  47.856
+ ],
+ "ciel": "kloofendal_48d_partly_cloudy",
+ "exposition": 0.3499999940395355,
+ "sha256": "d8e5039ef30fd42e6e2563374c117fd0263e8999a2fa83ad47fc9de385488d9f"
+}

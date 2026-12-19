@@ -1,0 +1,57 @@
+﻿Voie;Station;Bande;Classe;X (m);Y (m);Z axe (m);Appui jusqu’à 12 m;Distance verticale (m);Objet entre axe et sonde
+w41667881;21;rive_gauche;vide;-106,5495;-47,2581;14,9368;Versants et grève du Mont;0,9360;Pavés et marches • réseau public
+w41667881;26;rive_gauche;vide;-106,8377;-46,9208;15,2657;Versants et grève du Mont;2,2427;Pavés et marches • réseau public
+w41667881;27;rive_gauche;vide;-106,9335;-46,7720;15,3227;Versants et grève du Mont;2,1388;Pavés et marches • réseau public
+w41667881;40;rive_droite;vide;-106,5999;-45,1293;16,1294;Tours, échauguettes et clochetons;0,6080;Tours, échauguettes et clochetons
+w41667881;42;rive_droite;vide;-106,6692;-44,9821;16,2635;Tours, échauguettes et clochetons;1,8451;Tours, échauguettes et clochetons
+w41667881;43;rive_droite;vide;-106,7020;-44,8999;16,3204;Tours, échauguettes et clochetons;2,4567;Tours, échauguettes et clochetons
+w41667881;44;rive_droite;vide;-106,8026;-44,6917;16,3773;Versants et grève du Mont;3,1992;Tours, échauguettes et clochetons
+w41667881;45;rive_droite;vide;-106,9688;-44,5294;16,4391;Tours, échauguettes et clochetons;2,6300;Tours, échauguettes et clochetons
+w41667881;46;rive_droite;vide;-107,0461;-44,4716;16,5015;Tours, échauguettes et clochetons;2,0406;Tours, échauguettes et clochetons
+w41667881;47;rive_droite;vide;-107,0678;-44,4538;16,5650;Tours, échauguettes et clochetons;1,9434;Tours, échauguettes et clochetons
+w41667881;48;rive_droite;vide;-107,0936;-44,4153;16,6304;Tours, échauguettes et clochetons;2,0735;Tours, échauguettes et clochetons
+w41667881;49;rive_droite;vide;-107,1293;-44,3702;16,6958;Tours, échauguettes et clochetons;2,1047;Tours, échauguettes et clochetons
+w41667881;50;rive_droite;vide;-107,1539;-44,3215;16,7610;Tours, échauguettes et clochetons;2,4038;Tours, échauguettes et clochetons
+w41667881;51;rive_droite;vide;-107,2364;-44,1712;16,8263;Tours, échauguettes et clochetons;3,0686;Tours, échauguettes et clochetons
+w41667881;52;rive_droite;vide;-107,3893;-44,0061;16,8588;Tours, échauguettes et clochetons;2,5530;Tours, échauguettes et clochetons
+w41667881;53;rive_droite;vide;-107,4610;-43,9606;16,8662;Tours, échauguettes et clochetons;1,8356;Tours, échauguettes et clochetons
+w41667881;54;rive_droite;vide;-107,4579;-43,9561;16,9334;Tours, échauguettes et clochetons;2,0292;Tours, échauguettes et clochetons
+w50505949;27;rive_gauche;bas;92,6650;31,1985;25,1963;Marches • pierres et nez adoucis;0,3673;
+w50505949;28;rive_gauche;bas;92,6713;31,0993;25,2453;Marches • pierres et nez adoucis;0,4160;
+w948973056;176;rive_droite;vide;99,8318;-98,1512;15,0123;Pavés des venelles et courtines • 4;1,1763;
+w948973056;177;rive_droite;vide;99,7459;-98,2197;15,0111;Pavés des venelles et courtines • 4;1,1760;
+w948973056;178;rive_droite;vide;99,6667;-98,2847;15,0099;Pavés des venelles et courtines • 5;1,1774;
+w948973056;179;rive_droite;vide;99,6255;-98,3204;15,0087;Pavés des venelles et courtines • 5;1,1721;
+w948973056;180;rive_droite;vide;99,5786;-98,3481;15,0076;Pavés et marches • réseau public;1,1767;
+w948973056;181;rive_droite;vide;99,4988;-98,3979;15,0064;Pavés des venelles et courtines • 4;1,1640;
+w948973056;182;rive_droite;vide;99,4139;-98,4509;15,0053;Pavés des venelles et courtines • 4;1,1626;
+w948973056;183;rive_droite;vide;99,3291;-98,5039;15,0041;Pavés des venelles et courtines • 4;1,1572;V62 • Liberté • Plinthe et main courante du palier haut
+w948973056;184;rive_droite;vide;99,2444;-98,5568;15,0029;Pavés des venelles et courtines • 4;1,1529;
+w948973056;185;rive_droite;vide;99,1597;-98,6096;15,0017;Pavés des venelles et courtines • 4;1,1346;
+w948973056;186;rive_droite;vide;99,0750;-98,6624;15,0005;Pavés des venelles et courtines • 4;1,1120;
+w948973056;187;rive_droite;vide;98,9903;-98,7153;14,9993;Pavés des venelles et courtines • 4;1,0817;
+w948973056;188;rive_droite;vide;98,9055;-98,7682;14,9982;Marches • pierres et nez adoucis;0,9789;
+w948973056;189;rive_droite;vide;98,8208;-98,8211;14,9970;Marches • pierres et nez adoucis;0,9775;
+w948973056;190;rive_droite;vide;98,7359;-98,8740;14,9958;Marches • pierres et nez adoucis;0,9762;
+w948973056;191;rive_droite;vide;98,6511;-98,9269;14,9946;Marches • pierres et nez adoucis;0,8061;
+w948973056;192;rive_droite;vide;98,5663;-98,9798;14,9934;Marches • pierres et nez adoucis;0,8045;
+w948973056;193;rive_droite;vide;98,4816;-99,0327;14,9922;Marches • pierres et nez adoucis;0,8029;
+w948973056;194;rive_droite;vide;98,3968;-99,0856;14,9910;Marches • pierres et nez adoucis;0,6358;V24 • 11   Liberté • palier haut
+w948973056;195;rive_droite;vide;98,3120;-99,1385;14,9898;Marches • pierres et nez adoucis;0,6342;V24 • 11   Liberté • palier haut
+w948973056;196;rive_droite;bas;98,2273;-99,1914;14,9886;Marches • pierres et nez adoucis;0,4736;
+w948973056;197;rive_droite;bas;98,1425;-99,2443;14,9874;Marches • pierres et nez adoucis;0,4645;V24 • 11   Liberté • palier haut
+w948973056;198;rive_droite;bas;98,0577;-99,2972;14,9862;Marches • pierres et nez adoucis;0,4639;
+w949337143;6;rive_droite;bas;48,6268;41,9738;47,7191;Pavés des venelles et courtines • 5;0,4027;
+w949337143;7;rive_droite;bas;48,6234;41,8755;47,7709;Pavés des venelles et courtines • 5;0,4553;
+w949712892;19;rive_gauche;bas;-34,4358;33,0337;59,9678;Marches • pierres et nez adoucis;0,4665;
+w949712892;20;rive_gauche;bas;-34,4743;33,1232;59,9546;Marches • pierres et nez adoucis;0,4543;
+w949712892;21;rive_gauche;bas;-34,5129;33,2126;59,9415;Marches • pierres et nez adoucis;0,4425;
+w949712892;22;rive_gauche;bas;-34,5514;33,3021;59,9283;Marches • pierres et nez adoucis;0,4313;
+w949712892;23;rive_gauche;bas;-34,5899;33,3917;59,9151;Marches • pierres et nez adoucis;0,4237;
+w949712892;24;rive_gauche;bas;-34,6285;33,4811;59,9020;Marches • pierres et nez adoucis;0,4148;
+w949712892;25;rive_gauche;bas;-34,6670;33,5706;59,8888;Marches • pierres et nez adoucis;0,4033;
+w1106360815;4;rive_droite;bas;85,8492;-2,3206;31,4726;Marches • pierres et nez adoucis;0,4323;
+w1106360815;5;rive_droite;bas;85,7603;-2,2794;31,4818;Marches • pierres et nez adoucis;0,4410;
+w1106360815;6;rive_droite;bas;85,6715;-2,2382;31,4910;Marches • pierres et nez adoucis;0,4498;
+w1106360815;7;rive_droite;bas;85,5827;-2,1970;31,5001;Marches • pierres et nez adoucis;0,4585;
+w1106360815;8;rive_droite;bas;85,4937;-2,1558;31,5093;Marches • pierres et nez adoucis;0,4673;

@@ -1,0 +1,33 @@
+{
+ "id": "VR06",
+ "titre": "Les marches du calvaire",
+ "eye": [
+  90.88,
+  -23.07,
+  29.31
+ ],
+ "look": [
+  94,
+  -20.72,
+  27.86
+ ],
+ "mm": 24,
+ "light": "matin",
+ "ev": 0.24,
+ "lieu": "Voirie",
+ "secondes": 81.9,
+ "blender": "4.5.17 LTS",
+ "spp": 80,
+ "taille": [
+  3840,
+  2160
+ ],
+ "octets": 4312167,
+ "soleil": [
+  -56.0,
+  47.856
+ ],
+ "ciel": "kloofendal_48d_partly_cloudy",
+ "exposition": 0.3499999940395355,
+ "sha256": "4ffadd21b344d63c82ab1f2aa4a58dfd2f77db0978059c15d4be3cdc5b5654aa"
+}

@@ -1,0 +1,228 @@
+{
+ "interventions": [
+  {
+   "titre": "La Liberté • retour de la tour",
+   "xyz": [
+    104.3546,
+    -96.1539,
+    15.06
+   ],
+   "texte": "Un lit continu et 42 dalles suivent le bord de la courtine jusqu’au-delà du coude.",
+   "photo": "VR01"
+  },
+  {
+   "titre": "Le palier oriental",
+   "xyz": [
+    113.3164,
+    -85.1465,
+    16.05
+   ],
+   "texte": "Le calepinage reprend le biais du mur. Quinze pierres ferment la lacune près de la première marche.",
+   "photo": "VR02"
+  },
+  {
+   "titre": "Le degré de Gabriel",
+   "xyz": [
+    -101.525,
+    -55.0754,
+    14.43
+   ],
+   "texte": "Le sol rapporté couvrait une moitié de marche. Le chant du palier et la contremarche ont été repris.",
+   "photo": "VR03"
+  },
+  {
+   "titre": "Le jardin sud du Tripot",
+   "xyz": [
+    50.762,
+    -34.72,
+    40.0522
+   ],
+   "texte": "Le couronnement en double est retiré. Un retour en pierre et une bande plantée relient les deux soutènements décalés.",
+   "photo": "VR04"
+  },
+  {
+   "titre": "La venelle du Tripot",
+   "xyz": [
+    59.533,
+    -18.112,
+    44.26
+   ],
+   "texte": "La coupe d’onglet ferme la pointe ouverte à l’extérieur du virage.",
+   "photo": "VR05"
+  },
+  {
+   "titre": "Le calvaire",
+   "xyz": [
+    94.31,
+    -20.53,
+    27.62
+   ],
+   "texte": "Les quatre pots et leurs bouquets reposent sur le plateau de granite. Le chemin contourne le socle de la croix.",
+   "photo": "VR06"
+  },
+  {
+   "titre": "La montée aux Poulains",
+   "xyz": [
+    -59.278,
+    -74.751,
+    24.055
+   ],
+   "texte": "Les deux tronçons du chaperon se rejoignent sur une coupe commune.",
+   "photo": "VR07"
+  },
+  {
+   "titre": "Le portillon du jardin",
+   "xyz": [
+    59.28,
+    60.27,
+    38.68
+   ],
+   "texte": "Les deux vantaux ouvrent vers le jardin. Cette disposition est proposée pour la visite. Les piles sont conservées.",
+   "photo": "VR08"
+  },
+  {
+   "titre": "La Liberté • deux niveaux",
+   "xyz": [
+    99.36,
+    -98.72,
+    15.02
+   ],
+   "texte": "La rive haute est bordée d’une plinthe et d’une main courante. La volée inférieure rejoint le palier à son extrémité."
+  },
+  {
+   "titre": "Ruelle des Cocus",
+   "xyz": [
+    94.27,
+    -56.96,
+    14.28
+   ],
+   "texte": "La rive du toit de la maison 062 est rentrée localement. La façade conserve son implantation."
+  },
+  {
+   "titre": "Gabriel • le fût",
+   "xyz": [
+    -108.18,
+    -44.52,
+    18.07
+   ],
+   "texte": "L’arête côté escalier est rentrée de 16,5 cm. Trois pierres ferment le raccord du côté opposé."
+  },
+  {
+   "titre": "Gabriel • la baie",
+   "xyz": [
+    -110.4,
+    -47.2,
+    19.61
+   ],
+   "texte": "Le renfoncement de la baie redonne du passage entre la tour et l’abri. La base et le sommet de la tour restent en place."
+  },
+  {
+   "titre": "Escalier du jardin haut",
+   "xyz": [
+    -36.0465,
+    33.0716,
+    58.4
+   ],
+   "texte": "Les pierres de parement sont resserrées au pied des marches en suivant le mur de soutènement."
+  },
+  {
+   "titre": "Gabriel • le palier du moulin",
+   "xyz": [
+    -108.92,
+    -43.23,
+    18.573
+   ],
+   "texte": "Le bord des dalles est ajusté du côté de la montée, sans déplacer les marches."
+  },
+  {
+   "titre": "Parvis du Châtelet",
+   "xyz": [
+    51.7,
+    25.6,
+    52.01
+   ],
+   "texte": "Deux potelets se superposaient aux bornes en fer de la corde. Les bornes et leur corde restent en place."
+  },
+  {
+   "titre": "Le logis des remparts",
+   "xyz": [
+    134.29,
+    43.25,
+    17.95
+   ],
+   "texte": "Le tracé passe devant la saillie du logis, en empruntant les pavés existants."
+  },
+  {
+   "titre": "La placette du Grand Degré",
+   "xyz": [
+    56.53,
+    66.33,
+    38.704
+   ],
+   "texte": "Le pupitre est tourné et décalé sur une assise stable."
+  },
+  {
+   "titre": "Le perron occidental",
+   "xyz": [
+    -53.8606,
+    8.6061,
+    63.1745
+   ],
+   "texte": "Le trajet emprunte le degré existant. Les deux embranchements sont conservés."
+  },
+  {
+   "titre": "Le second angle du jardin sud",
+   "xyz": [
+    55.34,
+    -43.15,
+    37.81
+   ],
+   "texte": "La fondation en place est conservée sous la reprise du parapet."
+  },
+  {
+   "titre": "Dégagement du feuillage · 1",
+   "xyz": [
+    16.467,
+    -73.628,
+    34.6467
+   ],
+   "texte": "Seule la partie basse du feuillage qui traversait le passage est reprise sur cet arbre."
+  },
+  {
+   "titre": "Dégagement du feuillage · 2",
+   "xyz": [
+    -31.155,
+    -63.0727,
+    38.055
+   ],
+   "texte": "Seule la partie basse du feuillage qui traversait le passage est reprise sur cet arbre."
+  },
+  {
+   "titre": "Dégagement du feuillage · 3",
+   "xyz": [
+    3.0179,
+    -88.3753,
+    29.1894
+   ],
+   "texte": "Seule la partie basse du feuillage qui traversait le passage est reprise sur cet arbre."
+  },
+  {
+   "titre": "Dégagement du feuillage · 4",
+   "xyz": [
+    40.492,
+    -62.2277,
+    35.0313
+   ],
+   "texte": "Seule la partie basse du feuillage qui traversait le passage est reprise sur cet arbre."
+  },
+  {
+   "titre": "Dégagement du feuillage · 5",
+   "xyz": [
+    -83.0751,
+    9.0977,
+    56.8036
+   ],
+   "texte": "Seule la partie basse du feuillage qui traversait le passage est reprise sur cet arbre."
+  }
+ ]
+}
