@@ -11,7 +11,7 @@ Tour Denis : aucune photo dans le jeu.
 | Wikimedia Commons (CC) | 0 | dossier commons/ |
 | Commons : images extraites de vidéos CC | 0 | dossier commons/ ; usage interne, non versionné |
 | Panoramax (CC BY-SA) | 0 | dossier panoramax/ ; URL dans le manifest |
-| Images de vidéos YouTube | 0 | dossier video/ ; **jamais versionnées**, URL + horodatage dans le manifest |
+| Images de vidéos YouTube | 2 | dossier video/ ; **jamais versionnées**, URL + horodatage dans le manifest |
 
 Photos exploitables (Commons + Panoramax, hors « à confirmer ») : **0** sur 0 ; incertaines : 0.
 
@@ -67,3 +67,9 @@ Gout écrit « Tour DENIS (tour Basse) » : la tour Basse actuelle (n° 45 du pl
 - `contact_sheet.jpg` : 0 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.
 - `manifest_partie.csv` : une ligne par image (licence, URL, horodatage).
 - Les fichiers de commons/, panoramax/, video/ sont des liens physiques vers les originaux (pas de copie).
+
+<!-- PASSE5-20261218-BEGIN -->
+## Complément du 18 déc. 2026 (5e passe)
+
+Aucune image libre nouvelle de la tour Denis n'a été identifiée. La tour ayant été démolie en 1732, seules des vues anciennes ou des relevés de fouille pourraient la montrer ; rien de tel n'a été trouvé en accès libre. Voir la note sur l'identité des tours (Gout : « Tour DENIS (tour Basse) ») plus haut.
+<!-- PASSE5-20261218-END -->

@@ -69,3 +69,12 @@ Source : LiDAR HD IGN, dalle 0367-6847 (mission 25LHDEE, 4 mars 2026, Licence Ou
 
 3 images POP Mémoire sont listées dans « manifest_partie.csv » (source « pop-memoire » ; 0 en rôle primaire, 3 à confirmer). Les fichiers ne sont pas copiés ici : ils sont dans « ../../../documents/pop-memoire/images/ » (nom = référence de la notice, par exemple « AP07R06433.jpg »). Crédit : © Ministère de la Culture (France), Médiathèque du patrimoine et de la photographie, publiées avec l'accord du ministère.
 <!-- POP-20261215-END -->
+
+<!-- PASSE4-20261217-BEGIN -->
+## Ajout 4e passe — 17 décembre 2026 (pinacles de l'abbaye, +2 photos Wikimedia Commons)
+
+Ajout de 2 photos libres/vérifiées dans `commons/pinacles/` (`cc4_*.jpg`, redimensionnées à 1920 px max) centrées sur les pinacles, arcs-boutants, crochets, fleurons, gargouilles, gâbles, balustrades et clochetons :
+
+- `abbaye/exterieur/tourelle-escalier/commons/pinacles/cc4_a4bdec5a99.jpg` : détail rapproché de la tourelle d'escalier et des contreforts adjacents (1704x2272) (Wikimedia Commons, Kamel15, CC BY-SA 3.0)
+- `abbaye/exterieur/tourelle-escalier/commons/pinacles/cc4_1e056c8a69.jpg` : détail rapproché des gargouilles, galerie supérieure et tourelle d'escalier (3456x2304) (Wikimedia Commons, Crochet.david ( talk ), CC BY-SA 3.0)
+<!-- PASSE4-20261217-END -->

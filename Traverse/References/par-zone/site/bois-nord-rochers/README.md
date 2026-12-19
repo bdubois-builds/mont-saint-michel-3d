@@ -11,7 +11,7 @@ Versant nord : bois de l'abbaye, rochers, base de la Merveille vue du sentier ex
 | Wikimedia Commons (CC) | 3 | dossier commons/ |
 | Commons : images extraites de vidéos CC | 0 | dossier commons/ ; usage interne, non versionné |
 | Panoramax (CC BY-SA) | 0 | dossier panoramax/ ; URL dans le manifest |
-| Images de vidéos YouTube | 9 | dossier video/ ; **jamais versionnées**, URL + horodatage dans le manifest |
+| Images de vidéos YouTube | 12 | dossier video/ ; **jamais versionnées**, URL + horodatage dans le manifest |
 
 Photos exploitables (Commons + Panoramax, hors « à confirmer ») : **0** sur 3 ; incertaines : 3.
 
@@ -29,7 +29,7 @@ _Sélection automatique (rôle, confiance du classement, résolution, cap/GPS, n
 
 Secteur de la caméra par rapport au Mont (GPS Commons/Panoramax, caméra à plus de 60 m du centre ; indicatif, GPS à ±10–50 m) : E:1, SE:1, SO:1
 
-Images vidéo (9) : orientation inconnue, déduite à l'œil ; voir la colonne flag du manifest.
+Images vidéo (12) : orientation inconnue, déduite à l'œil ; voir la colonne flag du manifest.
 
 **Secteurs sans photo GPS : N, NE, S, O, NO**
 
@@ -81,3 +81,36 @@ Source : LiDAR HD IGN, dalle 0367-6847 (mission 25LHDEE, 4 mars 2026, Licence Ou
 - `contact_sheet.jpg` : 12 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.
 - `manifest_partie.csv` : une ligne par image (licence, URL, horodatage).
 - Les fichiers de commons/, panoramax/, video/ sont des liens physiques vers les originaux (pas de copie).
+
+<!-- AJOUT-20261216-PONT3-BEGIN -->
+## Ajout du 16 décembre 2026 : gravures, dessins et photos anciennes de histoirepontorson.eu
+
+2 image(s) ajoutée(s) à cette partie, indexée(s) dans manifest.csv et manifest_partie.csv :
+
+| Rôle | Source | Titre | Fichier | Taille |
+|---|---|---|---|---|
+| primaire | pontorson-ad50 | Un mur dans les rochers au Mont Saint-Michel, Louis-Émile Durandelle (1872-1888) [28 Fi 151] | plans/ad50_28-fi-151_mur-dans-les-rochers.jpg | 3946×5341 |
+| secondaire | pontorson-ad50 | Le rocher entre l’abbaye et la tour Gabriel (au milieu, le phare) (1872-1888) [28 Fi 217] | plans/ad50_28-fi-217_rocher-entre-abbaye-et-tour-gabriel-phare.jpg | 3864×5454 |
+
+Fichiers originaux sans suffixe, téléchargés depuis histoirepontorson.eu (reproductions de documents des Archives départementales de la Manche, de la BnF, des bibliothèques municipales de Grenoble, Rouen et du Havre, de l’IGN, des Archives nationales et d’une collection privée). Les conditions de réutilisation de ces reproductions n’ont pas été vérifiées. Trois images sont la même image qu’une image POP déjà présente, en plus haute définition : 1 Fi 5-523 (Bouet, extérieur de l’abside) pour AP07R06572 (508×750), 1 Fi 5-533 (côté Est) pour AP07R06365 (750×506) et 28 Fi 89 (terrasse de l’ouest) pour AP66N00024 (674×512). Sur la planche de Bouet 1 Fi 5-525, le dessin de droite est le même que AP07R06570 (541×750) ; le dessin de gauche (porte d’entrée de l’abbaye) est nouveau. Non ajoutés : 1 Fi 5-1215 (3820×2863), copie plus petite et coloriée de la gravure de Jollain 1 Fi 5-426 (7231×5540) ajoutée ici ; 1 Fi 6-544, image de confrérie de saint Michel terrassant le dragon, qui ne montre pas le monument ; 5 Fi 88, lithographie des « Vues pittoresques de la Manche » qui montre Pontorson et non le Mont.
+<!-- AJOUT-20261216-PONT3-END -->
+
+<!-- PASSE2-20261217-START -->
+## Complément du 17 déc. 2026 (2e passe)
+
+Photos ajoutées : 11 Wikimedia Commons. Source, auteur et licence de chacune dans `manifest_partie.csv` (repère « ajout 2e passe 17/12/2026 »).
+
+- `site/bois-nord-rochers/commons/arbres/cc2_3ff9f44e9d.jpg` : Arbres et murs du versant boisé (Wikimedia Commons, Georges Seguin (Okki), CC BY-SA 4.0)
+- `site/bois-nord-rochers/commons/arbres/cc2_30c0ea5e98.jpg` : Arbres en hiver vus depuis le Mont (Wikimedia Commons, John Samuel, CC BY-SA 4.0)
+- `site/bois-nord-rochers/commons/arbres/cc2_3c013b88bc.jpg` : Arbres en hiver contre le rocher et les murs (Wikimedia Commons, John Samuel, CC BY-SA 4.0)
+- `site/bois-nord-rochers/commons/arbres/cc2_3343c307be.jpg` : Arbre en hiver, silhouette complète (Wikimedia Commons, John Samuel, CC BY-SA 4.0)
+- `site/bois-nord-rochers/commons/base-merveille/cc2_5f80fb2c44.jpg` : Contreforts moussus vus d'en bas (base de la Merveille ; à confirmer) (Wikimedia Commons, Jorge Láscar from Melbourne, Australia, CC BY 2.0)
+- `site/bois-nord-rochers/commons/base-merveille/cc2_33208550dc.jpg` : Murs de l'abbaye vus d'en bas, contreforts (à confirmer) (Wikimedia Commons, Jorge Láscar from Melbourne, Australia, CC BY 2.0)
+- `site/bois-nord-rochers/commons/arbres/cc2_1e0468d135.jpg` : Grand arbre au pied d'un mur de rempart (Wikimedia Commons, Jorge Láscar from Melbourne, Australia, CC BY 2.0)
+- `site/bois-nord-rochers/commons/arbres/cc2_010439b93a.jpg` : Vue depuis le Mont : arbres du versant et baie (Wikimedia Commons, Jorge Láscar from Melbourne, Australia, CC BY 2.0)
+- `site/bois-nord-rochers/commons/fontaine-saint-aubert/cc2_b689a7e1dc.jpg` : Fontaine Saint-Aubert (photo ancienne) (Wikimedia Commons, Mormiche, CC BY-SA 4.0)
+- `site/bois-nord-rochers/commons/murs-vegetation/cc2_fc0054d337.jpg` : Murs de l'abbaye et végétation du versant (Wikimedia Commons, Jorge Láscar from Melbourne, Australia, CC BY 2.0)
+- `site/bois-nord-rochers/commons/murs-vegetation/cc2_403635cd1e.jpg` : Murs de l'abbaye, escalier et arbres (Wikimedia Commons, Jorge Láscar from Melbourne, Australia, CC BY 2.0)
+
+Images de vidéos YouTube rangées dans `video/` (hors dépôt, jamais versionnées) : 2 (cleared=yes : 2, cleared=no : 0). URL, horodatage, chaîne et statut dans `documents/video-refs/frames.csv`.
+<!-- PASSE2-20261217-END -->

@@ -101,3 +101,22 @@ Pas d'analyse LiDAR dédiée à cette partie (non listée comme lacune). Vue d'e
 
 Les plans des Archives départementales de la Manche et l'estampe de Belot sont des reproductions publiées par histoirepontorson.eu (fichier original sans suffixe). Les fichiers POP restent dans `documents/pop-memoire/images/`.
 <!-- AJOUT-20261215-NUIT-END -->
+
+<!-- AJOUT-20261216-PONT3-BEGIN -->
+## Ajout du 16 décembre 2026 : gravures, dessins et photos anciennes de histoirepontorson.eu
+
+8 image(s) ajoutée(s) à cette partie, indexée(s) dans manifest.csv et manifest_partie.csv :
+
+| Rôle | Source | Titre | Fichier | Taille |
+|---|---|---|---|---|
+| primaire | pontorson-ad50 | L’échafaudage construit sur les ruines de l’hôtellerie pour monter les matériaux de restauration (1873-1888) [28 Fi 123] | plans/ad50_28-fi-123_echafaudage-ruines-hotellerie.jpg | 3886×4884 |
+| primaire | pontorson-ad50 | La terrasse de l’ouest lors des fouilles (1875) [28 Fi 149] | plans/ad50_28-fi-149_terrasse-ouest-fouilles-1875.jpg | 2886×2049 |
+| primaire | pontorson-ad50 | Deux squelettes trouvés contre le bas-côté nord de la façade romane (1875) [28 Fi 237] | plans/ad50_28-fi-237_deux-squelettes-bas-cote-nord-facade-romane-1875.jpg | 3568×5270 |
+| primaire | pontorson-ad50 | Squelettes trouvés dans les fouilles (1875) [28 Fi 86] | plans/ad50_28-fi-86_squelettes-fouilles-1875.jpg | 3475×4882 |
+| primaire | pontorson-ad50 | La sépulture de Robert de Torigni et celle de Martin de Furmendeio (1875) [28 Fi 87] | plans/ad50_28-fi-87_sepulture-robert-de-torigni-martin-de-furmendeio-1875.jpg | 3448×5066 |
+| primaire | pontorson-ad50 | La sépulture de Martin de Furmendeio (1875) [28 Fi 88] | plans/ad50_28-fi-88_sepulture-martin-de-furmendeio-1875.jpg | 2352×3430 |
+| primaire | pontorson-ad50 | La terrasse de l’ouest – Les bases de la façade romane et celles des tours de Robert de Torigni (vers 1875) [28 Fi 89] | plans/ad50_28-fi-89_terrasse-ouest-bases-facade-romane-tours-robert-de-torigni.jpg | 2499×1780 |
+| primaire | pontorson-bm-rouen | Collection de dessins de Louis Deglatigny – Mont-Saint-Michel (façade), Jean-Jacques Champin (04) [Est. T. Degl. 163-1] | plans/bmrouen_est-t-degl-163-1_champin-04-facade.jpg | 4473×3015 |
+
+Fichiers originaux sans suffixe, téléchargés depuis histoirepontorson.eu (reproductions de documents des Archives départementales de la Manche, de la BnF, des bibliothèques municipales de Grenoble, Rouen et du Havre, de l’IGN, des Archives nationales et d’une collection privée). Les conditions de réutilisation de ces reproductions n’ont pas été vérifiées. Trois images sont la même image qu’une image POP déjà présente, en plus haute définition : 1 Fi 5-523 (Bouet, extérieur de l’abside) pour AP07R06572 (508×750), 1 Fi 5-533 (côté Est) pour AP07R06365 (750×506) et 28 Fi 89 (terrasse de l’ouest) pour AP66N00024 (674×512). Sur la planche de Bouet 1 Fi 5-525, le dessin de droite est le même que AP07R06570 (541×750) ; le dessin de gauche (porte d’entrée de l’abbaye) est nouveau. Non ajoutés : 1 Fi 5-1215 (3820×2863), copie plus petite et coloriée de la gravure de Jollain 1 Fi 5-426 (7231×5540) ajoutée ici ; 1 Fi 6-544, image de confrérie de saint Michel terrassant le dragon, qui ne montre pas le monument ; 5 Fi 88, lithographie des « Vues pittoresques de la Manche » qui montre Pontorson et non le Mont.
+<!-- AJOUT-20261216-PONT3-END -->

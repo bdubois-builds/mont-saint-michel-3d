@@ -11,7 +11,7 @@ Tour du Roy et pavillon (porte du Roy voisine).
 | Wikimedia Commons (CC) | 19 | dossier commons/ |
 | Commons : images extraites de vidéos CC | 0 | dossier commons/ ; usage interne, non versionné |
 | Panoramax (CC BY-SA) | 0 | dossier panoramax/ ; URL dans le manifest |
-| Images de vidéos YouTube | 0 | dossier video/ ; **jamais versionnées**, URL + horodatage dans le manifest |
+| Images de vidéos YouTube | 4 | dossier video/ ; **jamais versionnées**, URL + horodatage dans le manifest |
 
 Photos exploitables (Commons + Panoramax, hors « à confirmer ») : **19** sur 19 ; incertaines : 0.
 
@@ -67,3 +67,19 @@ Source : LiDAR HD IGN, dalle 0367-6847 (mission 25LHDEE, 4 mars 2026, Licence Ou
 
 Les plans des Archives départementales de la Manche et l'estampe de Belot sont des reproductions publiées par histoirepontorson.eu (fichier original sans suffixe). Les fichiers POP restent dans `documents/pop-memoire/images/`.
 <!-- AJOUT-20261215-NUIT-END -->
+
+<!-- AJOUT-20261216-PONT3-BEGIN -->
+## Ajout du 16 décembre 2026 : gravures, dessins et photos anciennes de histoirepontorson.eu
+
+5 image(s) ajoutée(s) à cette partie, indexée(s) dans manifest.csv et manifest_partie.csv :
+
+| Rôle | Source | Titre | Fichier | Taille |
+|---|---|---|---|---|
+| secondaire | pontorson-ad50 | Croquis d’architecture – Chaire extérieure du Mont-Saint-Michel, tour du Guet, porte de la Herse – Adrien Chancel (1884) [1 Fi 5-683] | plans/ad50_1-fi-5-683_chancel-croquis-chaire-exterieure-tour-guet-porte-herse.jpg | 3910×2528 |
+| primaire | pontorson-ad50 | La tour du Roi et la tour de l’Arcade (avant remblai), Louis-Émile Durandelle (1879) [28 Fi 152] | plans/ad50_28-fi-152_tour-du-roi-tour-arcade-avant-remblai.jpg | 3976×2758 |
+| primaire | pontorson-ad50 | Le mur de la Barbacane, la tour du Roi et la tour de l’Arcade (avant remblai), Louis-Émile Durandelle (1879) [28 Fi 153] | plans/ad50_28-fi-153_mur-barbacane-tour-roi-tour-arcade-avant-remblai.jpg | 3985×2656 |
+| primaire | pontorson-ad50 | La tour du Roi et la tour de l’Arcade (après remblai) (1885) [28 Fi 154] | plans/ad50_28-fi-154_tour-du-roi-tour-arcade-apres-remblai-1885.jpg | 3984×3279 |
+| secondaire | pontorson-ad50 | Les remparts de la porte de l’Avancée à la tour du Roi (1872-1888) [28 Fi 54] | plans/ad50_28-fi-54_remparts-porte-avancee-tour-du-roi.jpg | 3956×3073 |
+
+Fichiers originaux sans suffixe, téléchargés depuis histoirepontorson.eu (reproductions de documents des Archives départementales de la Manche, de la BnF, des bibliothèques municipales de Grenoble, Rouen et du Havre, de l’IGN, des Archives nationales et d’une collection privée). Les conditions de réutilisation de ces reproductions n’ont pas été vérifiées. Trois images sont la même image qu’une image POP déjà présente, en plus haute définition : 1 Fi 5-523 (Bouet, extérieur de l’abside) pour AP07R06572 (508×750), 1 Fi 5-533 (côté Est) pour AP07R06365 (750×506) et 28 Fi 89 (terrasse de l’ouest) pour AP66N00024 (674×512). Sur la planche de Bouet 1 Fi 5-525, le dessin de droite est le même que AP07R06570 (541×750) ; le dessin de gauche (porte d’entrée de l’abbaye) est nouveau. Non ajoutés : 1 Fi 5-1215 (3820×2863), copie plus petite et coloriée de la gravure de Jollain 1 Fi 5-426 (7231×5540) ajoutée ici ; 1 Fi 6-544, image de confrérie de saint Michel terrassant le dragon, qui ne montre pas le monument ; 5 Fi 88, lithographie des « Vues pittoresques de la Manche » qui montre Pontorson et non le Mont.
+<!-- AJOUT-20261216-PONT3-END -->

@@ -11,7 +11,7 @@ Bâtiments de la Merveille (face nord sur la mer, faces est/ouest), contreforts,
 | Wikimedia Commons (CC) | 44 | dossier commons/ |
 | Commons : images extraites de vidéos CC | 0 | dossier commons/ ; usage interne, non versionné |
 | Panoramax (CC BY-SA) | 0 | dossier panoramax/ ; URL dans le manifest |
-| Images de vidéos YouTube | 4 | dossier video/ ; **jamais versionnées**, URL + horodatage dans le manifest |
+| Images de vidéos YouTube | 8 | dossier video/ ; **jamais versionnées**, URL + horodatage dans le manifest |
 
 Photos exploitables (Commons + Panoramax, hors « à confirmer ») : **34** sur 44 ; incertaines : 10.
 
@@ -29,7 +29,7 @@ _Sélection automatique (rôle, confiance du classement, résolution, cap/GPS, n
 
 Secteur de la caméra par rapport au Mont (GPS Commons/Panoramax, caméra à plus de 60 m du centre ; indicatif, GPS à ±10–50 m) : N:1, NE:1, SE:2, SO:2
 
-Images vidéo (4) : orientation inconnue, déduite à l'œil ; voir la colonne flag du manifest.
+Images vidéo (8) : orientation inconnue, déduite à l'œil ; voir la colonne flag du manifest.
 
 **Secteurs sans photo GPS : E, S, O, NO**
 
@@ -130,3 +130,24 @@ Source : LiDAR HD IGN, dalle 0367-6847 (mission 25LHDEE, 4 mars 2026, Licence Ou
 
 Les plans des Archives départementales de la Manche et l'estampe de Belot sont des reproductions publiées par histoirepontorson.eu (fichier original sans suffixe). Les fichiers POP restent dans `documents/pop-memoire/images/`.
 <!-- AJOUT-20261215-NUIT-END -->
+
+<!-- AJOUT-20261216-PONT3-BEGIN -->
+## Ajout du 16 décembre 2026 : gravures, dessins et photos anciennes de histoirepontorson.eu
+
+2 image(s) ajoutée(s) à cette partie, indexée(s) dans manifest.csv et manifest_partie.csv :
+
+| Rôle | Source | Titre | Fichier | Taille |
+|---|---|---|---|---|
+| primaire | pontorson-ad50 | Mont Saint-Michel – Vue de la Merveille, G. Bouet (vers 1847), n° 4 [1 Fi 5-521] | plans/ad50_1-fi-5-521_bouet-vue-de-la-merveille.jpg | 2875×3631 |
+| primaire | pontorson-ad50 | La restauration du chartrier – Échafaudages et ouvriers sur les murs extérieurs (vers 1880) [28 Fi 63] | plans/ad50_28-fi-63_restauration-chartrier-echafaudages.jpg | 2524×1769 |
+
+Fichiers originaux sans suffixe, téléchargés depuis histoirepontorson.eu (reproductions de documents des Archives départementales de la Manche, de la BnF, des bibliothèques municipales de Grenoble, Rouen et du Havre, de l’IGN, des Archives nationales et d’une collection privée). Les conditions de réutilisation de ces reproductions n’ont pas été vérifiées. Trois images sont la même image qu’une image POP déjà présente, en plus haute définition : 1 Fi 5-523 (Bouet, extérieur de l’abside) pour AP07R06572 (508×750), 1 Fi 5-533 (côté Est) pour AP07R06365 (750×506) et 28 Fi 89 (terrasse de l’ouest) pour AP66N00024 (674×512). Sur la planche de Bouet 1 Fi 5-525, le dessin de droite est le même que AP07R06570 (541×750) ; le dessin de gauche (porte d’entrée de l’abbaye) est nouveau. Non ajoutés : 1 Fi 5-1215 (3820×2863), copie plus petite et coloriée de la gravure de Jollain 1 Fi 5-426 (7231×5540) ajoutée ici ; 1 Fi 6-544, image de confrérie de saint Michel terrassant le dragon, qui ne montre pas le monument ; 5 Fi 88, lithographie des « Vues pittoresques de la Manche » qui montre Pontorson et non le Mont.
+<!-- AJOUT-20261216-PONT3-END -->
+
+<!-- PASSE4-20261217-BEGIN -->
+## Ajout 4e passe — 17 décembre 2026 (pinacles de l'abbaye, +1 photos Wikimedia Commons)
+
+Ajout de 1 photos libres/vérifiées dans `commons/pinacles/` (`cc4_*.jpg`, redimensionnées à 1920 px max) centrées sur les pinacles, arcs-boutants, crochets, fleurons, gargouilles, gâbles, balustrades et clochetons :
+
+- `abbaye/exterieur/merveille-faces/commons/pinacles/cc4_cdbd93bf4e.jpg` : tourelle sommitale, gargouille et arcature extérieure (3264x4928) (Wikimedia Commons, Uwe Brodrecht, CC BY-SA 2.0)
+<!-- PASSE4-20261217-END -->

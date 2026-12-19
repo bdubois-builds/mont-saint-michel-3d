@@ -85,3 +85,16 @@ Ajouts : 13 photos Commons, 3 plans/planches (avant : 10 photos Commons, 1 plans
 
 Les plans des Archives départementales de la Manche et l'estampe de Belot sont des reproductions publiées par histoirepontorson.eu (fichier original sans suffixe). Les fichiers POP restent dans `documents/pop-memoire/images/`.
 <!-- AJOUT-20261215-NUIT-END -->
+
+<!-- PASSE5-20261218-BEGIN -->
+## Complément du 18 déc. 2026 (5e passe) : escaliers d'accès et entrée
+
+Recherche de photos libres des escaliers de descente, du couloir d'accès et de l'entrée ouest de Notre-Dame-sous-Terre (Wikimedia Commons : catégories « Notre-Dame-sous-Terre » et « Escalier nord-sud », recherches par mots-clés ; POP Mémoire). Toutes les images de ces deux catégories Commons sont déjà dans le jeu. Aucune photo libre nouvelle n'a été trouvée.
+
+L'accès reste documenté par deux photos déjà présentes, vérifiées à l'œil :
+
+- `commons/wce226_mont-saint-michel-abbaye-nd-sous-terre-e.jpg` : « Mont Saint-Michel - Abbaye - ND Sous Terre - Entree (01).jpg » (CC BY 4.0), classée aussi dans « Escalier nord-sud » : escalier voûté montant, porte en plein cintre dans le mur de droite.
+- `commons/wce227_mont-saint-michel-abbaye-nd-sous-terre-e.jpg` : « Mont Saint-Michel - Abbaye - ND Sous Terre - Entree (02).jpg » (CC BY 4.0) : porte à deux vantaux sous un arc en plein cintre, dans un mur en moellons.
+
+Attention : `AP07R06512` est l'escalier de la crypte de l'Aquilon, pas celui de Notre-Dame-sous-Terre ; il n'a pas été utilisé ici.
+<!-- PASSE5-20261218-END -->

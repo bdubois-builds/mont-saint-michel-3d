@@ -96,3 +96,51 @@ Source : LiDAR HD IGN, dalle 0367-6847 (mission 25LHDEE, 4 mars 2026, Licence Ou
 - `contact_sheet.jpg` : 36 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.
 - `manifest_partie.csv` : une ligne par image (licence, URL, horodatage).
 - Les fichiers de commons/, panoramax/, video/ sont des liens physiques vers les originaux (pas de copie).
+
+<!-- AJOUT-20261216-PONT3-BEGIN -->
+## Ajout du 16 décembre 2026 : gravures, dessins et photos anciennes de histoirepontorson.eu
+
+4 image(s) ajoutée(s) à cette partie, indexée(s) dans manifest.csv et manifest_partie.csv :
+
+| Rôle | Source | Titre | Fichier | Taille |
+|---|---|---|---|---|
+| primaire | pontorson-ad50 | Album photos familiaux Adrien Javary, Saint-Malo et le Mont-Saint-Michel [06] : tour et maisons du village (1875-1900) [1 Num 2009 / 69 à 127] | plans/ad50_1-num-2009-69-127_javary-saint-malo-06-tour-et-maisons.jpg | 2036×2863 |
+| primaire | pontorson-ad50 | Album photos familiaux Adrien Javary, Saint-Malo et le Mont-Saint-Michel [07] : escalier sous voûte (1875-1900) [1 Num 2009 / 69 à 127] | plans/ad50_1-num-2009-69-127_javary-saint-malo-07-escalier-voute.jpg | 2000×3029 |
+| primaire | pontorson-bnf | Mont-Saint-Michel – La fille devant une pompe à eau, photographie de presse, agence Rol (22/09/1922) [EI-13 (944)] | plans/bnf_ei-13-944_rol-1922-fille-pompe-a-eau.jpg | 5757×8180 |
+| primaire | pontorson-ad50 | Une rue du Mont Saint-Michel (1872-1888) [28 Fi 181] | plans/ad50_28-fi-181_une-rue-du-mont.jpg | 2416×3250 |
+
+Fichiers originaux sans suffixe, téléchargés depuis histoirepontorson.eu (reproductions de documents des Archives départementales de la Manche, de la BnF, des bibliothèques municipales de Grenoble, Rouen et du Havre, de l’IGN, des Archives nationales et d’une collection privée). Les conditions de réutilisation de ces reproductions n’ont pas été vérifiées. Trois images sont la même image qu’une image POP déjà présente, en plus haute définition : 1 Fi 5-523 (Bouet, extérieur de l’abside) pour AP07R06572 (508×750), 1 Fi 5-533 (côté Est) pour AP07R06365 (750×506) et 28 Fi 89 (terrasse de l’ouest) pour AP66N00024 (674×512). Sur la planche de Bouet 1 Fi 5-525, le dessin de droite est le même que AP07R06570 (541×750) ; le dessin de gauche (porte d’entrée de l’abbaye) est nouveau. Non ajoutés : 1 Fi 5-1215 (3820×2863), copie plus petite et coloriée de la gravure de Jollain 1 Fi 5-426 (7231×5540) ajoutée ici ; 1 Fi 6-544, image de confrérie de saint Michel terrassant le dragon, qui ne montre pas le monument ; 5 Fi 88, lithographie des « Vues pittoresques de la Manche » qui montre Pontorson et non le Mont.
+<!-- AJOUT-20261216-PONT3-END -->
+
+<!-- VILLAGE-20261217-START -->
+## Ajout du 17 déc. 2026 (passe village)
+
+57 photos ajoutées (20 Wikimedia Commons, 37 Panoramax), rangées par sous-zone : `chemin-des-remparts/` (15), `chemin-des-remparts-interieur/` (5), `escalier-tour-de-la-liberte/` (2), `escaliers-truie-qui-file/` (5), `impasse-tour-basse/` (4), `impasse-tour-boucle/` (3), `ruelle/` (6), `ruelle-des-cocus/` (2), `ruelles-non-nommees/` (9), `venelle-de-mal-clos/` (1), `venelle-du-tripot/` (5). Photos Commons + Panoramax : 5 → 62. Lignes marquées « ajout village 17/12/2026 » dans le manifest. Voir la section village de `INDEX.md`.
+<!-- VILLAGE-20261217-END -->
+
+<!-- PASSE2-20261217-START -->
+## Complément du 17 déc. 2026 (2e passe)
+
+
+Images de vidéos YouTube rangées dans `video/` (hors dépôt, jamais versionnées) : 9 (cleared=yes : 0, cleared=no : 9). URL, horodatage, chaîne et statut dans `documents/video-refs/frames.csv`.
+<!-- PASSE2-20261217-END -->
+
+<!-- PASSE3-20261217-START -->
+## Complément du 17 déc. 2026 (3e passe) : vues vers le bas (type B)
+
+1 photo Wikimedia Commons ajoutée dans `commons/vues-vers-le-bas/` : vue prise en hauteur, regardant vers le bas le long du chemin au pied du rempart. Aucune vue libre prise depuis un palier et regardant vers le bas des marches n'a été confirmée sur Commons, Panoramax ou POP lors de cette passe (les escaliers y sont photographiés en montée). Ligne marquée « ajout 3e passe 17/12/2026 (type B) » dans les manifests.
+
+- `village/ruelles-escaliers/commons/vues-vers-le-bas/cc3_4278ce2836.jpg` : vue prise en hauteur, regardant vers le bas le long du chemin au pied du rempart : mur haut, végétation, promeneurs en contrebas (Wikimedia Commons, Kamel15, CC BY-SA 3.0)
+<!-- PASSE3-20261217-END -->
+
+<!-- PASSE5-20261218-BEGIN -->
+## Complément du 18 déc. 2026 (5e passe)
+
+**Ruelles nommées** : recherches sur Wikimedia Commons (recherches et géolocalisation), Panoramax (séquences du bourg) et POP Mémoire. Aucune photo libre nouvelle n'a pu être rattachée avec certitude à la ruelle des Cocus, à la venelle de Mal Clos, à la ruelle des Pieds Rouges ou à l'escalier de la Poste. Les vues Panoramax non encore utilisées sont surtout des devantures de boutiques de la Grande Rue.
+
+**Vues vers le bas (type B)** : 1 photo Wikimedia Commons ajoutée dans `commons/vues-vers-le-bas/`.
+
+- `village/ruelles-escaliers/commons/vues-vers-le-bas/cc5_2a9c88ff4f.jpg` : vue plongeante sur le Grand Degré le long de la muraille de l'abbaye, prise en hauteur depuis le chemin de ronde ou la terrasse : longue volée de marches, parapets, passage latéral et porche en haut des marches (Wikimedia Commons, « Le Mont-Saint-Michel entlang der Stadtmauer 08.jpg », Zairon, CC BY-SA 4.0, 1920×1340). Ce n'est pas une vue prise depuis un palier d'escalier.
+
+Les autres clichés d'escaliers examinés (Grand Degré, escalier du chemin de ronde, escaliers de l'abbaye) sont pris en montée ou de côté. Aucune vue libre prise depuis un palier et regardant vers le bas des marches n'a été confirmée.
+<!-- PASSE5-20261218-END -->

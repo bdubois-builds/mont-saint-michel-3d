@@ -11,7 +11,7 @@ Tour de la Liberté et son escalier.
 | Wikimedia Commons (CC) | 3 | dossier commons/ |
 | Commons : images extraites de vidéos CC | 0 | dossier commons/ ; usage interne, non versionné |
 | Panoramax (CC BY-SA) | 0 | dossier panoramax/ ; URL dans le manifest |
-| Images de vidéos YouTube | 0 | dossier video/ ; **jamais versionnées**, URL + horodatage dans le manifest |
+| Images de vidéos YouTube | 2 | dossier video/ ; **jamais versionnées**, URL + horodatage dans le manifest |
 
 Photos exploitables (Commons + Panoramax, hors « à confirmer ») : **3** sur 3 ; incertaines : 0.
 
@@ -56,3 +56,30 @@ Source : LiDAR HD IGN, dalle 0367-6847 (mission 25LHDEE, 4 mars 2026, Licence Ou
 - `contact_sheet.jpg` : 3 meilleures images, toutes sources (usage local ; contient des images YouTube). `contact_sheet_cc.jpg` : même planche sans YouTube (versionnée). Légende : numéro, C=Commons, Cv=Commons-vidéo, P=Panoramax, V=YouTube, * = rôle secondaire, ? = à confirmer.
 - `manifest_partie.csv` : une ligne par image (licence, URL, horodatage).
 - Les fichiers de commons/, panoramax/, video/ sont des liens physiques vers les originaux (pas de copie).
+
+<!-- AJOUT-20261216-PONT3-BEGIN -->
+## Ajout du 16 décembre 2026 : gravures, dessins et photos anciennes de histoirepontorson.eu
+
+2 image(s) ajoutée(s) à cette partie, indexée(s) dans manifest.csv et manifest_partie.csv :
+
+| Rôle | Source | Titre | Fichier | Taille |
+|---|---|---|---|---|
+| secondaire | pontorson-ad50 | Les remparts entre la tour de l’Arcade et la tour de la Liberté (affouillements au pied des murailles) (1885) [28 Fi 155] | plans/ad50_28-fi-155_remparts-arcade-liberte-affouillements-1885.jpg | 3975×3306 |
+| primaire | pontorson-ad50 | Les remparts et la tour de la Liberté (1885) [28 Fi 158] | plans/ad50_28-fi-158_remparts-tour-liberte-1885.jpg | 3960×3263 |
+
+Fichiers originaux sans suffixe, téléchargés depuis histoirepontorson.eu (reproductions de documents des Archives départementales de la Manche, de la BnF, des bibliothèques municipales de Grenoble, Rouen et du Havre, de l’IGN, des Archives nationales et d’une collection privée). Les conditions de réutilisation de ces reproductions n’ont pas été vérifiées. Trois images sont la même image qu’une image POP déjà présente, en plus haute définition : 1 Fi 5-523 (Bouet, extérieur de l’abside) pour AP07R06572 (508×750), 1 Fi 5-533 (côté Est) pour AP07R06365 (750×506) et 28 Fi 89 (terrasse de l’ouest) pour AP66N00024 (674×512). Sur la planche de Bouet 1 Fi 5-525, le dessin de droite est le même que AP07R06570 (541×750) ; le dessin de gauche (porte d’entrée de l’abbaye) est nouveau. Non ajoutés : 1 Fi 5-1215 (3820×2863), copie plus petite et coloriée de la gravure de Jollain 1 Fi 5-426 (7231×5540) ajoutée ici ; 1 Fi 6-544, image de confrérie de saint Michel terrassant le dragon, qui ne montre pas le monument ; 5 Fi 88, lithographie des « Vues pittoresques de la Manche » qui montre Pontorson et non le Mont.
+<!-- AJOUT-20261216-PONT3-END -->
+
+<!-- PASSE2-20261217-START -->
+## Complément du 17 déc. 2026 (2e passe)
+
+Photos ajoutées : 2 Wikimedia Commons, 5 Panoramax. Source, auteur et licence de chacune dans `manifest_partie.csv` (repère « ajout 2e passe 17/12/2026 »).
+
+- `remparts/tour-de-la-liberte/commons/vues-1948/cc2_1a1d47f5c1.jpg` : Vue de 1948 depuis le rempart sur la tour et la grève (Wikimedia Commons, Jean Bazard, CC BY-SA 3.0)
+- `remparts/tour-de-la-liberte/commons/vues-1948/cc2_395930125a.jpg` : Vue de 1948 depuis le rempart sur la tour et la grève (2) (Wikimedia Commons, Jean Bazard, CC BY-SA 3.0)
+- `remparts/tour-de-la-liberte/panoramax/greve-sud/panoramax_d0ebdf91.jpg` : Front sud vu de la grève, tour de la Liberté au premier plan à droite (Panoramax, thosam, CC BY-SA 4.0)
+- `remparts/tour-de-la-liberte/panoramax/greve-sud/panoramax_604a709b.jpg` : Front sud vu de la grève vers l'ouest, courtine et tour de la Liberté (Panoramax, thosam, CC BY-SA 4.0)
+- `remparts/tour-de-la-liberte/panoramax/greve-sud/panoramax_b2950662.jpg` : Front sud vu de la grève vers le sud-ouest, tour de la Liberté (Panoramax, thosam, CC BY-SA 4.0)
+- `remparts/tour-de-la-liberte/panoramax/greve-sud-est/panoramax_7a55174a.jpg` : Angle sud-est vu de la grève, tours en enfilade (Liberté au centre, à confirmer) (Panoramax, thosam, CC BY-SA 4.0)
+- `remparts/tour-de-la-liberte/panoramax/greve-sud-est/panoramax_7375f424.jpg` : Angle sud-est vu de la grève, tours en enfilade (à confirmer) (Panoramax, thosam, CC BY-SA 4.0)
+<!-- PASSE2-20261217-END -->

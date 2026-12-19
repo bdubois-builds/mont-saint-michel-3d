@@ -115,3 +115,21 @@ Les plans des Archives départementales de la Manche et l'estampe de Belot sont 
 
 Fichiers originaux sans suffixe, téléchargés depuis histoirepontorson.eu. Les plans de Desquesmes (1833), de Sagot (1850) et de Jaussaud dit Labé (1757) publiés sur ce site n'ont pas été ajoutés : le dépôt a déjà leurs originaux pleine définition (gallicahd_*), plus grands.
 <!-- AJOUT-20261215-NUIT2-END -->
+
+<!-- AJOUT-20261216-PONT3-BEGIN -->
+## Ajout du 16 décembre 2026 : gravures, dessins et photos anciennes de histoirepontorson.eu
+
+7 image(s) ajoutée(s) à cette partie, indexée(s) dans manifest.csv et manifest_partie.csv :
+
+| Rôle | Source | Titre | Fichier | Taille |
+|---|---|---|---|---|
+| primaire | pontorson-ad50 | Le Mont Saint-Michel à marée basse, vu d’un avion venant du large (1923) [1 Fi 5-542] | plans/ad50_1-fi-5-542_maree-basse-vu-d-avion-1923.jpg | 3290×2034 |
+| primaire | pontorson-ad50 | Le Mont-Saint-Michel, vue ouest, vue aérienne (1960-1980) [1 Fi 5-545] | plans/ad50_1-fi-5-545_vue-ouest-vue-aerienne-1960-1980.jpg | 3952×2973 |
+| primaire | pontorson-ad50 | L’Illustration – Maquette en relief du Mont-Saint-Michel exécutée vers 1700 par un moine de l’abbaye et conservée au musée des Invalides [1 Fi 5-557] | plans/ad50_1-fi-5-557_illustration-maquette-relief-vers-1700.jpg | 3000×2211 |
+| primaire | pontorson-ign | Vue aérienne du Mont-Saint-Michel (28/05/1921), mission IGN CF00A-635, cliché 1 [Mission CF00A-635] | plans/ign_mission-cf00a-635_vue-aerienne-1921-05-28-1.jpg | 6622×4790 |
+| primaire | pontorson-ign | Vue aérienne du Mont-Saint-Michel (28/05/1921), mission IGN CF00A-635, cliché 2 [Mission CF00A-635] | plans/ign_mission-cf00a-635_vue-aerienne-1921-05-28-2.jpg | 6748×4670 |
+| primaire | pontorson-ign | Vue aérienne du Mont-Saint-Michel (28/05/1921), mission IGN CF00A-635, cliché 4 [Mission CF00A-635] | plans/ign_mission-cf00a-635_vue-aerienne-1921-05-28-4.jpg | 6544×4592 |
+| primaire | pontorson-ign | Vue aérienne du Mont-Saint-Michel (28/05/1921), mission IGN CF00A-635, cliché 4 bis [Mission CF00A-635] | plans/ign_mission-cf00a-635_vue-aerienne-1921-05-28-4bis.jpg | 6604×4790 |
+
+Fichiers originaux sans suffixe, téléchargés depuis histoirepontorson.eu (reproductions de documents des Archives départementales de la Manche, de la BnF, des bibliothèques municipales de Grenoble, Rouen et du Havre, de l’IGN, des Archives nationales et d’une collection privée). Les conditions de réutilisation de ces reproductions n’ont pas été vérifiées. Trois images sont la même image qu’une image POP déjà présente, en plus haute définition : 1 Fi 5-523 (Bouet, extérieur de l’abside) pour AP07R06572 (508×750), 1 Fi 5-533 (côté Est) pour AP07R06365 (750×506) et 28 Fi 89 (terrasse de l’ouest) pour AP66N00024 (674×512). Sur la planche de Bouet 1 Fi 5-525, le dessin de droite est le même que AP07R06570 (541×750) ; le dessin de gauche (porte d’entrée de l’abbaye) est nouveau. Non ajoutés : 1 Fi 5-1215 (3820×2863), copie plus petite et coloriée de la gravure de Jollain 1 Fi 5-426 (7231×5540) ajoutée ici ; 1 Fi 6-544, image de confrérie de saint Michel terrassant le dragon, qui ne montre pas le monument ; 5 Fi 88, lithographie des « Vues pittoresques de la Manche » qui montre Pontorson et non le Mont.
+<!-- AJOUT-20261216-PONT3-END -->
