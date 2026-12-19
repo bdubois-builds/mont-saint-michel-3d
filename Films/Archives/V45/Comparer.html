@@ -1,0 +1,37 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mont-Saint-Michel · Façade sur la barbacane V45</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;width:min(93%,1050px);background:#faf9f4;color:#163733;font:16px/1.5 system-ui}header,footer,.controle{display:flex;align-items:center;justify-content:space-between;gap:14px}
+header,footer{padding:18px 0;border-bottom:1px solid #becfc6;color:#47675d;font-size:.81rem}footer{margin-top:22px;border-top:1px solid #becfc6;border-bottom:0}a{color:#13685b}h1{font:normal clamp(1.7rem,5vw,2.7rem) Georgia,serif;margin:18px 0 12px}
+select,button{padding:10px 12px;background:none;border:1px solid #84a294;color:inherit;font:inherit;border-radius:4px;cursor:pointer}select{width:100%;max-width:100%;margin-bottom:14px}button:hover,button:focus{background:#163733;color:white}
+figure{margin:0;position:relative;cursor:ew-resize;aspect-ratio:5/3;touch-action:pan-y;--c:50%;background:#dfebe2;user-select:none;overflow:hidden}
+img{position:absolute;width:100%;height:100%;pointer-events:none}#pre{clip-path:inset(0 calc(100% - var(--c)) 0 0)}
+i{position:absolute;top:0;bottom:0;left:var(--c);border-left:2px solid #fff;box-shadow:0 0 8px #0005}i::after{content:'↔';position:absolute;top:50%;left:-1px;transform:translate(-50%,-50%);background:#163733;color:white;width:2em;line-height:2em;border-radius:100%;font:normal 20px/2 system-ui;text-align:center}
+b{position:absolute;top:.7rem;left:.7rem;padding:.3em .6em;background:#173631ed;color:white;font-size:.8rem}b+b{left:auto;right:.7rem}
+.controle{margin:12px auto}input{width:100%;min-width:40px;accent-color:#13685b}p{margin:16px auto}small{color:#4b665e}strong{font-variant-numeric:tabular-nums}button{white-space:nowrap} @media(max-width:500px){.controle{gap:6px}button{font-size:.84rem;padding:10px 7px}footer{display:block}}
+</style>
+<header><span>MONT-SAINT-MICHEL　 /　 ATELIER V45</span><a href="Coupes.html">Coupes LiDAR</a><a href="Releve.html">Cour en 3D</a> <a href="Mont-V45.pdf">Carnet PDF</a></header>
+<main><h1>Du Châtelet à la Merveille</h1>
+<select id="choix" aria-label="Vue de contrôle"></select>
+<figure id="coupe"><img id="post" alt="Maquette recalée"><img id="pre" alt="État précédent"><i></i><b>V44</b><b>V45</b></figure>
+<div class="controle"><button id="g">Voir la V44</button><input id="regle" type="range" min="0" max="100" value="50" aria-label="Part de la V44 visible à gauche"><button id="d">Voir la V45</button></div>
+<p aria-live="polite"><strong id="mesure"></strong>　<span id="note"></span></p>
+<small>Faites glisser le trait pour comparer les deux états. Les vues Cycles utilisent la même lumière et une palette de contrôle. Les objets en bordure sont isolés du reste du Mont.</small>
+</main><footer><span>© IGN · LiDAR HD 0367-6847 · 4 mars 2026 · édition du 20 novembre 2026</span><a href="Mesures/residus.csv">Mesures LiDAR</a> · <a href="Mesures/passage.csv">Passage sous la porte</a></footer>
+<script>
+
+const vues=[
+['Cour','01   /   Depuis la barbacane','Un contrefort et cinq jours','La photographie 028 donne les deux alignements de petites baies et la traverse de la plus grande ouverture.'],
+['Est','02   /   Élévation orientale','Les niveaux du parement','Le cordon du Châtelet se prolonge vers la tour. Le contrefort se rétrécit par paliers avant de porter le parapet.'],
+['Aplomb','03   /   Plan des deux niveaux','Le vide derrière le parapet','Les 40 retours bâtis des six cellules de la zone L42 donnent un écart vertical médian absolu de 14,13 m en V44 et de 4 cm en V45.'],
+['Ronde','04   /   Sur le chemin de ronde','Un chaperon incliné','Le dallage se trouve vers 71,34 m. La pente du couronnement intérieur et le tracé du parapet suivent les deux bandes du vol IGN.'],
+['Bandeau','05   /   Les ouvertures','Ébrasements et appuis','Les proportions reprennent la vue de face. La profondeur des tableaux, les grilles et les joints relèvent de la restitution.'],
+['Ensemble','06   /   Vue oblique','La liaison au nord','Les tourelles du Châtelet et la tour polygonale conservent leur géométrie. Le raccord et le mur intermédiaire ont changé.']];
+const el=x=>document.getElementById(x), s=el('choix'), f=el('coupe'), r=el('regle');
+vues.forEach(([n,t],i)=>s.add(new Option(t,i)));
+function set(v){r.value=v;f.style.setProperty('--c',r.value+'%')}
+function choisir(){const [n,t,m,d]=vues[+s.value];const label='V44';f.querySelector('b').textContent=label;el('g').textContent='Voir '+label;r.setAttribute('aria-label','Part de '+label+' visible à gauche');el('pre').src='Images/'+n+'-avant.jpg';el('post').src='Images/'+n+'-apres.jpg';el('mesure').textContent=m;el('note').textContent=d;el('pre').alt=t+' en V44';el('post').alt=t+' en V45';set(50)}
+function glisser(e){let rect=f.getBoundingClientRect();set((e.clientX-rect.left)*100/rect.width)}
+s.onchange=choisir;r.oninput=()=>set(r.value);el('g').onclick=()=>set(100);el('d').onclick=()=>set(0);
+f.onpointerdown=e=>{f.setPointerCapture(e.pointerId);glisser(e)};f.onpointermove=e=>{if(f.hasPointerCapture(e.pointerId))glisser(e)};choisir()
+</script></html>

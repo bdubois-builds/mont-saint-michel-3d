@@ -1,0 +1,63 @@
+{
+  "objets_extraits": 162,
+  "anciens_identiques": 146,
+  "raccords": {
+    "sous_rive": 40,
+    "ronde": {
+      "points": 2782,
+      "min": 71.312,
+      "max": 71.37,
+      "hors_plage": 0
+    },
+    "cour": {
+      "points": 11160,
+      "min": 61.101,
+      "max": 61.3322,
+      "hors_plage": 0
+    },
+    "degre": {
+      "points": 3895,
+      "min": 64.7137,
+      "max": 66.971,
+      "hors_plage": 0
+    }
+  },
+  "masque": "V44 • 10 · Raccord au logis ouest",
+  "objets_modifies": [
+    "Merveille",
+    "Merveille • logis et contreforts à l’est",
+    "V44 • 04 · Tablettes et chaperons"
+  ],
+  "objets_neufs": [
+    "V45 • 01 · Soubassement et palier",
+    "V45 • 02 · Parement à cinq jours",
+    "V45 • 03 · Contrefort à retraits",
+    "V45 • 04 · Larmiers et cordons",
+    "V45 • 05 · Piédroits et traverses",
+    "V45 • 06 · Fonds et grilles",
+    "V45 • 07 · Chemin de ronde",
+    "V45 • 08 · Merlons et embrasures",
+    "V45 • 09 · Chaperon rampant",
+    "V45 • 10 · Assises côté barbacane",
+    "V45 • 11 · Dalles du fond de cour",
+    "V45 • 12 · Solins et caniveau",
+    "V45 • 13 · Retour de la Merveille"
+  ],
+  "contacts": 63,
+  "triangles_identiques": 0,
+  "seuil": {
+    "positions": 20925,
+    "vides44": 0,
+    "vides45": 0,
+    "ecart_bas_hors_vides": 0.0,
+    "ecart_haut": 0.0
+  },
+  "camera": {
+    "images": 2304,
+    "distance_min_m": 75.874
+  },
+  "v26": {
+    "images": 2880,
+    "distance_min_m": 23.1046
+  }
+}
