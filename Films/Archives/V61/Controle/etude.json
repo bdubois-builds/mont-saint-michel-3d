@@ -1,0 +1,411 @@
+{
+ "maison": {
+  "objets": 14,
+  "decoupes": [
+   {
+    "objet": "057   Maison",
+    "volumes": 3,
+    "faces": 1
+   },
+   {
+    "objet": "Versants et grève du Mont",
+    "volumes": 1,
+    "faces": 92
+   }
+  ],
+  "details": {
+   "seuil": [
+    69.28759765625,
+    -65.84500122070312,
+    22.95599937438965
+   ],
+   "contour": [
+    [
+     65.8851089477539,
+     -68.41776275634766,
+     22.95599937438965
+    ],
+    [
+     72.16769409179688,
+     -62.698402404785156,
+     22.95599937438965
+    ],
+    [
+     69.273681640625,
+     -59.5193977355957,
+     22.95599937438965
+    ],
+    [
+     62.99109649658203,
+     -65.23876190185547,
+     22.95599937438965
+    ]
+   ],
+   "source": "Appuis, porte cintrée et deux fenêtres du modèle 057 sur la terrasse CO1/CO2 V60.",
+   "statut": "Reconstitution hypothétique du séjour normand. Distribution, mobilier et décor interprétés.",
+   "surface_utile_rectangulaire_m2": 36.524,
+   "hauteur_m": 3.125,
+   "dormant": "Bâti et grilles du modèle conservés, vantail existant pivoté de 108 degrés vers le séjour.",
+   "baies": {
+    "Baies   ·   Maison.021": [
+     292,
+     4
+    ],
+    "Vitrage et détails · Baies   ·   Maison.021": [
+     0,
+     2
+    ]
+   },
+   "racines_retires": {
+    "Fougères": 1,
+    "Graminées": 1
+   },
+   "faces": {
+    "Seuil, jours et tomettes": 28314,
+    "Cheminée et crémaillère": 6059,
+    "Vaisselier de chêne": 19502,
+    "Horloge de parquet": 1679,
+    "Table de la salle commune": 14681,
+    "Coffre et livres": 1000,
+    "Vestiaire et cuivres": 6027,
+    "Opalines": 2117
+   }
+  }
+ },
+ "office": {
+  "objets": 9,
+  "decoupes": [
+   {
+    "objet": "041   Maison",
+    "volumes": 2,
+    "faces": 1
+   },
+   {
+    "objet": "Versants et grève du Mont",
+    "volumes": 1,
+    "faces": 34
+   }
+  ],
+  "details": {
+   "seuil": [
+    78.44874572753906,
+    -75.90069580078125,
+    13.607651710510254
+   ],
+   "contour": [
+    [
+     78.35830688476562,
+     -75.3566665649414,
+     13.607651710510254
+    ],
+    [
+     80.12987518310547,
+     -77.58277130126953,
+     13.607651710510254
+    ],
+    [
+     83.30511474609375,
+     -75.05587768554688,
+     13.607651710510254
+    ],
+    [
+     81.5335464477539,
+     -72.82977294921875,
+     13.607651710510254
+    ]
+   ],
+   "trajet": "CO3",
+   "maison": "041",
+   "surfaces": {
+    "Murs et charpente": 7606,
+    "Tonneaux et tireuse": 8746,
+    "Tri des pommes et vaisselle": 70731,
+    "Suspension en cuivre": 1230,
+    "Linge et laurier": 2980
+   },
+   "battant_sommets": 572,
+   "semis_retires": {
+    "Graminées": 1
+   },
+   "statut": "Le percement, le cellier à cidre et son mobilier sont une interprétation de la cour V60 sous le toit existant."
+  }
+ },
+ "armure": {
+  "objets": 5,
+  "decoupes": [],
+  "details": {
+   "sources": [
+    "village-grande-rue_122.jpg",
+    "village-grande-rue_123.jpg",
+    "village-grande-rue_126.jpg"
+   ],
+   "interprete": "Volumes, échelle et parties hors champ, dont les jambes. Petits motifs peints simplifiés.",
+   "sommets_v60": {
+    "étoffe": 784,
+    "dossier": 128,
+    "écu": 184,
+    "porte": 840
+   },
+   "garde": 18160,
+   "dossier": 723,
+   "oriflamme": 7268,
+   "ecu": 831,
+   "portail": 1486
+  }
+ },
+ "parvis": {
+  "objets": 8,
+  "decoupes": [
+   {
+    "objet": "Saint-Pierre • Parvis et fenêtres jumelles",
+    "volumes": 1,
+    "faces": 24
+   },
+   {
+    "objet": "Murets, terrasses et garde-corps",
+    "volumes": 2,
+    "faces": 328
+   }
+  ],
+  "details": {
+   "points_larmier": 104,
+   "faces_ancienne_vitrine": 24,
+   "affiches": 6,
+   "faces_anciens_murets": 328,
+   "appuis": 9,
+   "tirants": 2,
+   "fougeres": 17,
+   "pierres_glacis": 26
+  }
+ },
+ "portillon": {
+  "objets": 2,
+  "decoupes": [
+   {
+    "objet": "Versants et grève du Mont",
+    "volumes": 1,
+    "faces": 18
+   }
+  ],
+  "details": {
+   "implantations_retirees": {
+    "Graminées": 1,
+    "Estran • Jardins 06": 1,
+    "Estran • Jardins 07": 2,
+    "Estran • Jardins 09": 2,
+    "Estran • Jardins 05": 1,
+    "Estran • Prairies fleuries 11": 1,
+    "Estran • Jardins 08": 2
+   },
+   "seuil": [
+    75.24451446533203,
+    -61.544532775878906,
+    23.226999282836914
+   ],
+   "provenance": "Extrémités de CO1 et CO4 en V60",
+   "interpretation": "Deux degrés en pierre, grille à volutes et position du vantail proposés en V61."
+  }
+ },
+ "bilan": {
+  "objets": 7755,
+  "remplacements": [
+   [
+    "PO1 • La devanture sur la cour du Boulevard",
+    null
+   ],
+   [
+    "PO2 • Les deux battants de la Mère Poulard",
+    null
+   ],
+   [
+    "PO3 • Du seuil à la batterie de cuisine",
+    null
+   ],
+   [
+    "PO4 • La cour vue depuis le passe",
+    null
+   ],
+   [
+    "SP1 • Le porche de Saint-Pierre depuis le parvis",
+    null
+   ],
+   [
+    "SP2 • Les vantaux ouverts sur les verrières",
+    null
+   ],
+   [
+    "SP3 • Du passage latéral au chœur",
+    null
+   ],
+   [
+    "SP4 • Les lustres de la nef et le retable",
+    null
+   ],
+   [
+    "TI1 • Les marches du logis",
+    null
+   ],
+   [
+    "TI2 • La porte et l’armure",
+    null
+   ],
+   [
+    "TI3 • Du cintre à la chambre",
+    null
+   ],
+   [
+    "TI4 • La table du cabinet",
+    null
+   ],
+   [
+    "CO1 • La terrasse au-dessus de l’escalier de la Poste",
+    null
+   ],
+   [
+    "CO2 • Le banc et le seuil de la maison 057",
+    null
+   ],
+   [
+    "CO3 • Les deux paliers entre les maisons 008 et 070",
+    null
+   ],
+   [
+    "CO4 • La ruelle du Cimetière au pied de la maison 058",
+    null
+   ],
+   [
+    "FA1 • La ruelle des Cocus",
+    null
+   ],
+   [
+    "FA2 • Le lin derrière les grilles",
+    null
+   ],
+   [
+    "FA3 • Les croisées de la ruelle de l’Église",
+    null
+   ],
+   [
+    "Marche • PO",
+    null
+   ],
+   [
+    "Marche • PO-C",
+    null
+   ],
+   [
+    "Marche • SP1",
+    null
+   ],
+   [
+    "Marche • SP2",
+    null
+   ],
+   [
+    "Marche • TI",
+    null
+   ],
+   [
+    "Marche • CO1",
+    null
+   ],
+   [
+    "Marche • CO3",
+    null
+   ],
+   [
+    "Marche • CO4",
+    null
+   ],
+   [
+    "Baies   ·   Maison.021",
+    "Baies   ·   Maison.021"
+   ],
+   [
+    "Vitrage et détails · Baies   ·   Maison.021",
+    "Vitrage et détails · Baies   ·   Maison.021"
+   ],
+   [
+    "057   Maison",
+    "057   Maison"
+   ],
+   [
+    "Versants et grève du Mont",
+    "Versants et grève du Mont"
+   ],
+   [
+    "Fougères",
+    "Fougères"
+   ],
+   [
+    "Graminées",
+    "Graminées"
+   ],
+   [
+    "V60 • Cour en contrebas • deux niveaux et onze marches",
+    "V60 • Cour en contrebas • deux niveaux et onze marches"
+   ],
+   [
+    "041   Maison",
+    "041   Maison"
+   ],
+   [
+    "V60 • Logis • Fer et polychromie",
+    "V60 • Logis • Fer et polychromie"
+   ],
+   [
+    "V60 • Logis • L’armure du palier",
+    null
+   ],
+   [
+    "Saint-Pierre • Parvis et fenêtres jumelles",
+    "Saint-Pierre • Parvis et fenêtres jumelles"
+   ],
+   [
+    "Statue du parvis • socle de granit",
+    null
+   ],
+   [
+    "Saint-Pierre • Nef, bas-côtés et portail",
+    "Saint-Pierre • Nef, bas-côtés et portail"
+   ],
+   [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   [
+    "Estran • Jardins 06",
+    "Estran • Jardins 06"
+   ],
+   [
+    "Estran • Jardins 07",
+    "Estran • Jardins 07"
+   ],
+   [
+    "Estran • Jardins 09",
+    "Estran • Jardins 09"
+   ],
+   [
+    "Estran • Jardins 05",
+    "Estran • Jardins 05"
+   ],
+   [
+    "Estran • Prairies fleuries 11",
+    "Estran • Prairies fleuries 11"
+   ],
+   [
+    "Estran • Jardins 08",
+    "Estran • Jardins 08"
+   ]
+  ],
+  "bibliotheques": [
+   "Mont-V58-Finition.blend",
+   "Mont-V58-Passage.blend",
+   "Mont-V58.blend",
+   "Seuils.blend",
+   "Traverse-Tournage.blend",
+   "Village.blend"
+  ],
+  "vues": 26
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "id": "CO1",
+ "titre": "La terrasse au-dessus de l’escalier de la Poste",
+ "eye": [
+  66.25950622558594,
+  -71.22511291503906,
+  24.469999313354492
+ ],
+ "look": [
+  69.7225112915039,
+  -66.38216400146484,
+  24.0939998626709
+ ],
+ "mm": 20,
+ "ev": 0.19,
+ "shift": 0.015,
+ "light": "matin",
+ "lieu": "Revers des maisons",
+ "secondes": 94.05,
+ "blender": "4.5.17 LTS",
+ "spp": 80,
+ "taille": [
+  3840,
+  2160
+ ],
+ "octets": 4169749,
+ "soleil": [
+  -56.0,
+  47.856
+ ],
+ "ciel": "kloofendal_48d_partly_cloudy",
+ "exposition": 0.30000001192092896,
+ "sha256": "66318d8de9f547bd3d4a6e5aaeeb71aae1f079020f4a7bd3768c1e4ac01b7740"
+}

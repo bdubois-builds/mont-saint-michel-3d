@@ -1,0 +1,34 @@
+{
+ "id": "OF2",
+ "titre": "Le cellier à cidre",
+ "eye": [
+  79.08087921142578,
+  -75.6800765991211,
+  14.972651481628418
+ ],
+ "look": [
+  81.14439392089844,
+  -74.89417266845703,
+  14.747652053833008
+ ],
+ "mm": 16.2,
+ "ev": -0.11,
+ "shift": 0,
+ "light": "nacre",
+ "lieu": "Cellier sous les combles",
+ "secondes": 85.53,
+ "blender": "4.5.17 LTS",
+ "spp": 80,
+ "taille": [
+  3840,
+  2160
+ ],
+ "octets": 2378466,
+ "soleil": [
+  -91.0,
+  28.521
+ ],
+ "ciel": "kloofendal_28d_misty",
+ "exposition": 0.05999999865889549,
+ "sha256": "befc2525a52745f196ca3167f2321038aed5d4f68e6150c30a0f2404e0160691"
+}
