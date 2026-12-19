@@ -1,0 +1,33 @@
+{
+ "id": "VR02",
+ "titre": "Le palier de la courtine orientale",
+ "eye": [
+  111.23,
+  -85.86,
+  18.94
+ ],
+ "look": [
+  113.33,
+  -85.19,
+  16.02
+ ],
+ "mm": 27,
+ "light": "levant",
+ "ev": 0.24,
+ "lieu": "Voirie",
+ "secondes": 86.48,
+ "blender": "4.5.17 LTS",
+ "spp": 80,
+ "taille": [
+  3840,
+  2160
+ ],
+ "octets": 4337974,
+ "soleil": [
+  -23.0,
+  20.171
+ ],
+ "ciel": "qwantani_morning",
+ "exposition": 0.5400000214576721,
+ "sha256": "449fc89d4763684f0cd70cf93d793fb692969d016cd80a67f7b6c913884ce68b"
+}

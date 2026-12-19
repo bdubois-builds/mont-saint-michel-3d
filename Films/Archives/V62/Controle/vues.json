@@ -1,0 +1,640 @@
+[
+ {
+  "id": "VR01",
+  "titre": "Le chemin de ronde à la Liberté",
+  "eye": [
+   102.48,
+   -98.39,
+   18.07
+  ],
+  "look": [
+   104.33,
+   -96.3,
+   15.03
+  ],
+  "mm": 23,
+  "light": "matin",
+  "ev": 0.24,
+  "lieu": "Voirie"
+ },
+ {
+  "id": "VR02",
+  "titre": "Le palier de la courtine orientale",
+  "eye": [
+   111.23,
+   -85.86,
+   18.94
+  ],
+  "look": [
+   113.33,
+   -85.19,
+   16.02
+  ],
+  "mm": 27,
+  "light": "levant",
+  "ev": 0.24,
+  "lieu": "Voirie"
+ },
+ {
+  "id": "VR03",
+  "titre": "L’escalier de Gabriel",
+  "eye": [
+   -102.55,
+   -53.34,
+   16.32
+  ],
+  "look": [
+   -101.53,
+   -54.99,
+   14.47
+  ],
+  "mm": 26,
+  "light": "ouest",
+  "ev": 0.24,
+  "lieu": "Voirie"
+ },
+ {
+  "id": "VR04",
+  "titre": "Le jardin du versant sud",
+  "eye": [
+   49.67,
+   -37.8,
+   43.46
+  ],
+  "look": [
+   50.762,
+   -34.72,
+   39.79
+  ],
+  "mm": 25,
+  "light": "matin",
+  "ev": 0.24,
+  "lieu": "Voirie"
+ },
+ {
+  "id": "VR05",
+  "titre": "L’angle du Tripot",
+  "eye": [
+   58.217,
+   -17.569,
+   45.197
+  ],
+  "look": [
+   59.533,
+   -18.112,
+   44.16
+  ],
+  "mm": 27,
+  "light": "ouest",
+  "ev": 0.24,
+  "lieu": "Voirie"
+ },
+ {
+  "id": "VR06",
+  "titre": "Les marches du calvaire",
+  "eye": [
+   90.88,
+   -23.07,
+   29.31
+  ],
+  "look": [
+   94,
+   -20.72,
+   27.86
+  ],
+  "mm": 24,
+  "light": "matin",
+  "ev": 0.24,
+  "lieu": "Voirie"
+ },
+ {
+  "id": "VR07",
+  "titre": "La montée aux Poulains",
+  "eye": [
+   -57.687,
+   -73.03,
+   24.859
+  ],
+  "look": [
+   -59.278,
+   -74.751,
+   24.055
+  ],
+  "mm": 27,
+  "light": "ouest",
+  "ev": 0.24,
+  "lieu": "Voirie"
+ },
+ {
+  "id": "VR08",
+  "titre": "Le portillon de la terrasse haute",
+  "eye": [
+   58.61,
+   62.63,
+   39.81
+  ],
+  "look": [
+   59.27,
+   60.25,
+   38.79
+  ],
+  "mm": 26,
+  "light": "matin",
+  "ev": 0.24,
+  "lieu": "Voirie"
+ },
+ {
+  "id": "CO5",
+  "titre": "Le portillon depuis la ruelle",
+  "eye": [
+   76.2915267944336,
+   -60.08020782470703,
+   24.812000274658203
+  ],
+  "look": [
+   73.47349548339844,
+   -63.684181213378906,
+   23.854999542236328
+  ],
+  "mm": 18.5,
+  "ev": 0.44,
+  "shift": 0.015,
+  "light": "matin",
+  "lieu": "De la ruelle à la maison"
+ },
+ {
+  "id": "CO1",
+  "titre": "La terrasse au-dessus de l’escalier de la Poste",
+  "eye": [
+   66.25950622558594,
+   -71.22511291503906,
+   24.469999313354492
+  ],
+  "look": [
+   69.7225112915039,
+   -66.38216400146484,
+   24.0939998626709
+  ],
+  "mm": 20,
+  "ev": 0.19,
+  "shift": 0.015,
+  "light": "matin",
+  "lieu": "Revers des maisons"
+ },
+ {
+  "id": "CO2",
+  "titre": "Le banc et le seuil de la maison 057",
+  "eye": [
+   75.2159194946289,
+   -65.92499542236328,
+   25.965999603271484
+  ],
+  "look": [
+   70.23188781738281,
+   -65.63447570800781,
+   23.790000915527344
+  ],
+  "mm": 26,
+  "ev": 0.11,
+  "shift": 0.022,
+  "light": "matin",
+  "lieu": "Revers des maisons"
+ },
+ {
+  "id": "MH1",
+  "titre": "Depuis la terrasse, la cheminée",
+  "eye": [
+   70.70691680908203,
+   -67.76060485839844,
+   24.562000274658203
+  ],
+  "look": [
+   67.04238891601562,
+   -62.77855682373047,
+   24.61699867248535
+  ],
+  "mm": 28,
+  "ev": 0.13,
+  "shift": 0.004,
+  "light": "matin",
+  "lieu": "Séjour sur la terrasse"
+ },
+ {
+  "id": "MH2",
+  "titre": "Le couvert et le vaisselier",
+  "eye": [
+   71.47898864746094,
+   -62.470706939697266,
+   24.573999404907227
+  ],
+  "look": [
+   66.67390441894531,
+   -63.571083068847656,
+   24.11199951171875
+  ],
+  "mm": 20,
+  "ev": 0.28,
+  "shift": 0.018,
+  "light": "matin",
+  "lieu": "Séjour sur la terrasse"
+ },
+ {
+  "id": "MH3",
+  "titre": "Le retour vers la cour haute",
+  "eye": [
+   67.52073669433594,
+   -62.405296325683594,
+   24.48499870300293
+  ],
+  "look": [
+   69.00065612792969,
+   -65.68429565429688,
+   24.19099998474121
+  ],
+  "mm": 19,
+  "ev": 0.308,
+  "shift": 0.019,
+  "light": "matin",
+  "lieu": "Séjour sur la terrasse"
+ },
+ {
+  "id": "CO3",
+  "titre": "Les deux paliers entre les maisons 008 et 070",
+  "eye": [
+   73.8882827758789,
+   -76.03334045410156,
+   15.366000175476074
+  ],
+  "look": [
+   76.745,
+   -75.495,
+   13.383
+  ],
+  "mm": 16.2,
+  "ev": 3.24,
+  "shift": 0.016,
+  "light": "nacre",
+  "lieu": "Revers des maisons"
+ },
+ {
+  "id": "OF1",
+  "titre": "La cour et le soupirail",
+  "eye": [
+   78.15225219726562,
+   -76.1737060546875,
+   15.035652160644531
+  ],
+  "look": [
+   80.65885162353516,
+   -74.70802307128906,
+   14.704651832580566
+  ],
+  "mm": 19.5,
+  "ev": 0.21,
+  "shift": 0,
+  "light": "nacre",
+  "lieu": "Cellier sous les combles"
+ },
+ {
+  "id": "OF2",
+  "titre": "Le cellier à cidre",
+  "eye": [
+   79.08087921142578,
+   -75.6800765991211,
+   14.972651481628418
+  ],
+  "look": [
+   81.14439392089844,
+   -74.89417266845703,
+   14.747652053833008
+  ],
+  "mm": 16.2,
+  "ev": -0.11,
+  "shift": 0,
+  "light": "nacre",
+  "lieu": "Cellier sous les combles"
+ },
+ {
+  "id": "OF3",
+  "titre": "Les pommes et la porte sur cour",
+  "eye": [
+   81.01286315917969,
+   -75.08702850341797,
+   14.916651725769043
+  ],
+  "look": [
+   79.03299713134766,
+   -76.3265151977539,
+   14.801651954650879
+  ],
+  "mm": 17.4,
+  "ev": -0.08,
+  "shift": 0,
+  "light": "nacre",
+  "lieu": "Cellier sous les combles"
+ },
+ {
+  "id": "CO4",
+  "titre": "La ruelle du Cimetière au pied de la maison 058",
+  "eye": [
+   76.32915496826172,
+   -60.66614532470703,
+   24.927000045776367
+  ],
+  "look": [
+   78.1026611328125,
+   -55.0890007019043,
+   25.22800064086914
+  ],
+  "mm": 19,
+  "ev": 0.48,
+  "shift": 0.012,
+  "light": "nacre",
+  "lieu": "Revers des maisons"
+ },
+ {
+  "id": "FA3",
+  "titre": "Les croisées de la ruelle de l’Église",
+  "eye": [
+   101.86,
+   -19.01,
+   25.39
+  ],
+  "look": [
+   102.08,
+   -12.11,
+   24.88
+  ],
+  "mm": 17,
+  "ev": 1.24,
+  "shift": 0.015,
+  "light": "nacre",
+  "lieu": "Tableaux et vitrages"
+ },
+ {
+  "id": "SP1",
+  "titre": "Le porche de Saint-Pierre depuis le parvis",
+  "eye": [
+   102.9777812,
+   14.081830800000002,
+   24.37
+  ],
+  "look": [
+   101.2483008,
+   9.8086384,
+   25.39
+  ],
+  "mm": 17,
+  "ev": 0.51,
+  "shift": 0.005,
+  "light": "nacre",
+  "lieu": "Saint-Pierre et le parvis"
+ },
+ {
+  "id": "TI1",
+  "titre": "Les marches du logis",
+  "eye": [
+   92.785,
+   26.92,
+   28.986
+  ],
+  "look": [
+   90.83612060546875,
+   22.565841674804688,
+   29.715999603271484
+  ],
+  "mm": 24,
+  "ev": 0.54,
+  "shift": 0,
+  "light": "matin",
+  "lieu": "Du verger au logis"
+ },
+ {
+  "id": "TI2",
+  "titre": "La porte et l’armure",
+  "eye": [
+   93.24822998046875,
+   23.168577194213867,
+   29.51799964904785
+  ],
+  "look": [
+   90.16203308105469,
+   22.883272171020508,
+   29.613000869750977
+  ],
+  "mm": 17,
+  "ev": 0.53,
+  "shift": 0,
+  "light": "matin",
+  "lieu": "Du verger au logis"
+ },
+ {
+  "id": "PO1",
+  "titre": "La devanture sur la cour du Boulevard",
+  "eye": [
+   34.8300895690918,
+   -115.85363006591797,
+   9.89799976348877
+  ],
+  "look": [
+   36.232887268066406,
+   -110.58811950683594,
+   10.300999641418457
+  ],
+  "mm": 19.8,
+  "ev": 0.43,
+  "shift": 0.018,
+  "light": "matin",
+  "lieu": "L’auberge sur le boulevard"
+ },
+ {
+  "id": "PO2",
+  "titre": "Les deux battants de la Mère Poulard",
+  "eye": [
+   35.90792465209961,
+   -113.60026550292969,
+   9.751999855041504
+  ],
+  "look": [
+   36.6975212097168,
+   -110.50275421142578,
+   9.51200008392334
+  ],
+  "mm": 18.6,
+  "ev": 0.3,
+  "shift": -0.016,
+  "light": "matin",
+  "lieu": "L’auberge sur le boulevard"
+ },
+ {
+  "id": "PO3",
+  "titre": "Du seuil à la batterie de cuisine",
+  "eye": [
+   36.279014587402344,
+   -110.06471252441406,
+   9.98900032043457
+  ],
+  "look": [
+   34.031333923339844,
+   -107.08318328857422,
+   9.906000137329102
+  ],
+  "mm": 20,
+  "ev": -0.09,
+  "shift": 0,
+  "light": "matin",
+  "lieu": "L’auberge sur le boulevard"
+ },
+ {
+  "id": "PO4",
+  "titre": "La cour vue depuis le passe",
+  "eye": [
+   35.62404251098633,
+   -105.96749114990234,
+   10.01300048828125
+  ],
+  "look": [
+   36.429813385009766,
+   -110.42435455322266,
+   9.694000244140625
+  ],
+  "mm": 19,
+  "ev": 0.08,
+  "shift": 0.016,
+  "light": "matin",
+  "lieu": "L’auberge sur le boulevard"
+ },
+ {
+  "id": "SP2",
+  "titre": "Les vantaux ouverts sur les verrières",
+  "eye": [
+   101.2270556,
+   10.69157465,
+   25.35
+  ],
+  "look": [
+   100.3634043,
+   3.2967637000000005,
+   25.49
+  ],
+  "mm": 17,
+  "ev": 0.23,
+  "shift": 0.01,
+  "light": "nacre",
+  "lieu": "Saint-Pierre et le parvis"
+ },
+ {
+  "id": "SP3",
+  "titre": "Du passage latéral au chœur",
+  "eye": [
+   100.47170839999998,
+   6.8469771,
+   25.37
+  ],
+  "look": [
+   103.82935509999999,
+   2.9765634,
+   26.22
+  ],
+  "mm": 17,
+  "ev": 0.08,
+  "shift": 0.042,
+  "light": "nacre",
+  "lieu": "Saint-Pierre et le parvis"
+ },
+ {
+  "id": "SP4",
+  "titre": "Les lustres de la nef et le retable",
+  "eye": [
+   91.0641132,
+   4.8077903,
+   25.36
+  ],
+  "look": [
+   103.98234319999999,
+   3.3517903000000002,
+   27.39
+  ],
+  "mm": 21,
+  "ev": -0.03,
+  "shift": 0.049,
+  "light": "nacre",
+  "lieu": "Saint-Pierre et le parvis"
+ },
+ {
+  "id": "TI3",
+  "titre": "Du cintre à la chambre",
+  "eye": [
+   90.63410949707031,
+   23.472545623779297,
+   29.615999221801758
+  ],
+  "look": [
+   87.18052673339844,
+   23.634204864501953,
+   29.506900787353516
+  ],
+  "mm": 17,
+  "ev": 0.54,
+  "shift": 0,
+  "light": "matin",
+  "lieu": "Du verger au logis"
+ },
+ {
+  "id": "TI4",
+  "titre": "La table du cabinet",
+  "eye": [
+   85.5319595336914,
+   25.736892700195312,
+   29.490530014038086
+  ],
+  "look": [
+   84.40699005126953,
+   23.39735984802246,
+   29.237260818481445
+  ],
+  "mm": 20,
+  "ev": 0.61,
+  "shift": 0,
+  "light": "matin",
+  "lieu": "Du verger au logis"
+ },
+ {
+  "id": "FA1",
+  "titre": "La ruelle des Cocus",
+  "eye": [
+   98.4,
+   -59.51,
+   14.42
+  ],
+  "look": [
+   93.46,
+   -56.78,
+   15.44
+  ],
+  "mm": 15.5,
+  "ev": 1.54,
+  "shift": 0.015,
+  "light": "nacre",
+  "lieu": "Tableaux et vitrages"
+ },
+ {
+  "id": "FA2",
+  "titre": "Le lin derrière les grilles",
+  "eye": [
+   97.91,
+   -59.086,
+   14.285
+  ],
+  "look": [
+   97.1,
+   -59.36,
+   14.23
+  ],
+  "mm": 19,
+  "ev": 2.48,
+  "shift": 0,
+  "light": "nacre",
+  "lieu": "Tableaux et vitrages"
+ }
+]

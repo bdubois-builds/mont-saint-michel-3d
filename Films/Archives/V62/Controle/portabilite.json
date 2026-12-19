@@ -1,0 +1,34 @@
+{
+ "scene": "ee5e21982a46c6ca7b89a3387ba291363f16e13e8e640a8bb7a63a1d0ac0fea7",
+ "objets": 7770,
+ "liaisons": [
+  {
+   "bibliotheque": "Accords/Scenes/Mont-V58-Finition.blend",
+   "taille": 13277913
+  },
+  {
+   "bibliotheque": "Accords/Scenes/Mont-V58-Passage.blend",
+   "taille": 264162
+  },
+  {
+   "bibliotheque": "Accords/Scenes/Mont-V58.blend",
+   "taille": 596825845
+  },
+  {
+   "bibliotheque": "Village/Scenes/Seuils.blend",
+   "taille": 54052173
+  },
+  {
+   "bibliotheque": "Tournage/Traverse-Tournage.blend",
+   "taille": 759759727
+  },
+  {
+   "bibliotheque": "Village/Scenes/Venelles.blend",
+   "taille": 27963602
+  },
+  {
+   "bibliotheque": "Village/Scenes/Village.blend",
+   "taille": 32819258
+  }
+ ]
+}
