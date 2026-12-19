@@ -1,0 +1,160 @@
+{
+  "objets": 7024,
+  "nouvelles_pieces": [
+    "V58 • Chevet • relevés, larmiers et feuilles à tasseaux",
+    "V58 • Ronde • fil d’eau en granite creusé",
+    "V58 • Croix • prairie et lisières",
+    "V58 • Escalier • petits moellons de reprise",
+    "V58 • Perron • cymbalaire des murs",
+    "V58 • Saint-Pierre • sommiers rampants et joints de rive",
+    "V58 • Saint-Pierre • fermeture de la croupe",
+    "V58 • Les Lutins • baie saillante et croisillons",
+    "V58 • Les Lutins • store, passepoil et lambrequin"
+  ],
+  "reprises": [
+    "12  /  Vantail droit • chêne carmin et ferrures",
+    "12  /  Vantail gauche • chêne carmin et ferrures",
+    "Au seuil de l’église",
+    "Courtines et mâchicoulis",
+    "Descente • murs, lumière et ferronneries",
+    "Doucine du berceau",
+    "Doucine du berceau.001",
+    "Les Fanils • Arc muré • pan de maçonnerie",
+    "Les Fanils • Arc muré • voussoirs",
+    "Les Fanils • Contrefort du quai et glacis",
+    "Les Fanils • Éperon du mur de grève",
+    "Marches • pierres et nez adoucis",
+    "Merveille",
+    "Moellons • Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps",
+    "Nef et collatéraux",
+    "Reflet des verrières",
+    "Reflet des verrières.001",
+    "Reflet des verrières.002",
+    "Reflet des verrières.003",
+    "Reflet des verrières.004",
+    "Reflet des verrières.005",
+    "Reflet des verrières.006",
+    "Réverbération • face occidentale",
+    "Sud • Brins de pelouse et lisières",
+    "Sud • Chaperons à coupe commune",
+    "Sud • Fougères en pied du talus",
+    "Sud • Gravillons de surface",
+    "Sud • Murs du palier et enclos en moellons",
+    "Sud • Pré, quatre dégagements et deux allées",
+    "Sud • Sous-face des paliers et de la volée",
+    "Tours de l'est • assises et embrasures",
+    "V25 • Dalles de schiste • Est • arêtes",
+    "V25 • Rive • fil d’eau • arêtes",
+    "V25 • Rive • fil d’eau • arêtes.001",
+    "V29 • Parement • coude et jardin",
+    "V29 • Parement • mur de la Grande Rue",
+    "V29 • Pelouse, glacis et cour des jardins",
+    "V29 • Ramures et arbustes • 1",
+    "V29 • Ramures et arbustes • 2",
+    "V31 • Les Lutins • Vitrines à marinières 16",
+    "V31 • Les Lutins • Vitrines à marinières 160",
+    "V32 • 05 • Lierre et plantes des joints 1",
+    "V32 • 05 • Lierre et plantes des joints 2",
+    "V32 • 08 • Croix claire • consoles et ferrures",
+    "V32 • 08 • Figure du calvaire • étain patiné",
+    "V57 • Fanils • Front mer et pied de marée",
+    "V58 • Chevet • relevés, larmiers et feuilles à tasseaux",
+    "V58 • Croix • prairie et lisières",
+    "V58 • Escalier • petits moellons de reprise",
+    "V58 • Les Lutins • baie saillante et croisillons",
+    "V58 • Les Lutins • store, passepoil et lambrequin",
+    "V58 • Perron • cymbalaire des murs",
+    "V58 • Ronde • fil d’eau en granite creusé",
+    "V58 • Saint-Pierre • fermeture de la croupe",
+    "V58 • Saint-Pierre • sommiers rampants et joints de rive"
+  ],
+  "details": {
+    "A07": {
+      "points_releve_masques": 959,
+      "feuilles": 46,
+      "rives": 13,
+      "emprise_m": [
+        14.102,
+        5.265
+      ]
+    },
+    "I01": {
+      "dalles": 574,
+      "patinees": 73,
+      "appoints_W": {
+        "Au seuil de l’église": 345.61,
+        "Doucine du berceau": 84.99,
+        "Doucine du berceau.001": 118.37,
+        "Réverbération • face occidentale": 403.74,
+        "Reflet des verrières": 139.1,
+        "Reflet des verrières.001": 139.1,
+        "Reflet des verrières.002": 139.1,
+        "Reflet des verrières.003": 139.1,
+        "Reflet des verrières.004": 139.1,
+        "Reflet des verrières.005": 139.1,
+        "Reflet des verrières.006": 139.1
+      }
+    },
+    "B05": {
+      "parements": 2
+    },
+    "B07": {
+      "blocs_refendus": 318,
+      "hauteur_transition": [
+        6.38,
+        8.3
+      ]
+    },
+    "E04": {
+      "dalles_creusees": 18,
+      "creux_mm": 21
+    },
+    "J03": {
+      "touffes": 50123,
+      "brins": 250615,
+      "lit_nu": 13
+    },
+    "J07": {
+      "deplacement_max_m": {
+        "Sud • Murs du palier et enclos en moellons": 0.293,
+        "Sud • Chaperons à coupe commune": 0.292,
+        "Sud • Sous-face des paliers et de la volée": 0.296,
+        "Sud • Fougères en pied du talus": 0.296
+      },
+      "chaperons": 215,
+      "jonctions_continues": 207,
+      "pas_min_mm": 6.76,
+      "banquettes": 4
+    },
+    "J01": {
+      "moellons": 1704,
+      "axe_m": 15.448
+    },
+    "J02": {
+      "moellons": 3200,
+      "largeur_sur_axe_m": 1.191,
+      "nez_repris": 6,
+      "sommets_vegetaux_degages": 13067
+    },
+    "E02": {
+      "pierres_reprofilees": 515,
+      "refendues": 222,
+      "faces_des_marches": 6542,
+      "limbes": 198
+    },
+    "V02": {
+      "bois": 5,
+      "assises": 6,
+      "ardoises": 257
+    },
+    "G04": {
+      "vitrine_avancee_m": 0.193,
+      "store_depuis_nu_m": 0.584,
+      "largeur_vitrine_m": 1.4499999999999993,
+      "hauteur_libre_m": 2.09
+    }
+  },
+  "sha256": "132a28bc12d26723182e609dca62b7d26720ea22652557cb76d7fe315c621cb7",
+  "octets": 596825845
+}
