@@ -1,0 +1,34 @@
+{
+ "id": "PO4",
+ "titre": "La cour vue depuis le passe",
+ "eye": [
+  35.62404251098633,
+  -105.96749114990234,
+  10.01300048828125
+ ],
+ "look": [
+  36.429813385009766,
+  -110.42435455322266,
+  9.694000244140625
+ ],
+ "mm": 19,
+ "ev": 0.08,
+ "shift": 0.016,
+ "light": "matin",
+ "lieu": "L’auberge sur le boulevard",
+ "secondes": 93.65,
+ "blender": "4.5.17 LTS",
+ "spp": 80,
+ "taille": [
+  3840,
+  2160
+ ],
+ "octets": 2735088,
+ "soleil": [
+  -56.0,
+  47.856
+ ],
+ "ciel": "kloofendal_48d_partly_cloudy",
+ "exposition": 0.1899999976158142,
+ "sha256": "363e73f3fc6fe898ad5691cad51ab4cafac81187c0bc41a4466d46de48e778ce"
+}

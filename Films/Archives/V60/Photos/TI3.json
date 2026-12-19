@@ -1,0 +1,34 @@
+{
+ "id": "TI3",
+ "titre": "Du cintre à la chambre",
+ "eye": [
+  90.63410949707031,
+  23.472545623779297,
+  29.615999221801758
+ ],
+ "look": [
+  87.18052673339844,
+  23.634204864501953,
+  29.506900787353516
+ ],
+ "mm": 17,
+ "ev": 0.54,
+ "shift": 0,
+ "light": "matin",
+ "lieu": "Du verger au logis",
+ "secondes": 87.85,
+ "blender": "4.5.17 LTS",
+ "spp": 80,
+ "taille": [
+  3840,
+  2160
+ ],
+ "octets": 2799671,
+ "soleil": [
+  -56.0,
+  47.856
+ ],
+ "ciel": "kloofendal_48d_partly_cloudy",
+ "exposition": 0.6499999761581421,
+ "sha256": "bdd05041c34d47163fb47791bd1a3a46798b99ef7730b0a525e83b5809924355"
+}

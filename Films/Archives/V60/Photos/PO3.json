@@ -1,0 +1,34 @@
+{
+ "id": "PO3",
+ "titre": "Du seuil à la batterie de cuisine",
+ "eye": [
+  36.279014587402344,
+  -110.06471252441406,
+  9.98900032043457
+ ],
+ "look": [
+  34.031333923339844,
+  -107.08318328857422,
+  9.906000137329102
+ ],
+ "mm": 20,
+ "ev": -0.09,
+ "shift": 0,
+ "light": "matin",
+ "lieu": "L’auberge sur le boulevard",
+ "secondes": 101.0,
+ "blender": "4.5.17 LTS",
+ "spp": 80,
+ "taille": [
+  3840,
+  2160
+ ],
+ "octets": 2396851,
+ "soleil": [
+  -56.0,
+  47.856
+ ],
+ "ciel": "kloofendal_48d_partly_cloudy",
+ "exposition": 0.019999999552965164,
+ "sha256": "a9f2eb5bcff21f531eefff2178f7945c2c0e0501fdab016f2ea93b6ff89514cb"
+}

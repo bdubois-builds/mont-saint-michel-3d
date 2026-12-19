@@ -1,0 +1,164 @@
+[
+ {
+  "id": "PO1",
+  "camera": "PO1 • La devanture sur la cour du Boulevard",
+  "debut": 1,
+  "fin": 25
+ },
+ {
+  "id": "PO2",
+  "camera": "PO2 • Les deux battants de la Mère Poulard",
+  "debut": 26,
+  "fin": 50
+ },
+ {
+  "id": "PO3",
+  "camera": "PO3 • Du seuil à la batterie de cuisine",
+  "debut": 51,
+  "fin": 75
+ },
+ {
+  "id": "PO4",
+  "camera": "PO4 • La cour vue depuis le passe",
+  "debut": 76,
+  "fin": 100
+ },
+ {
+  "id": "SP1",
+  "camera": "SP1 • Le porche de Saint-Pierre depuis le parvis",
+  "debut": 101,
+  "fin": 125
+ },
+ {
+  "id": "SP2",
+  "camera": "SP2 • Les vantaux ouverts sur les verrières",
+  "debut": 126,
+  "fin": 150
+ },
+ {
+  "id": "SP3",
+  "camera": "SP3 • Du passage latéral au chœur",
+  "debut": 151,
+  "fin": 175
+ },
+ {
+  "id": "SP4",
+  "camera": "SP4 • Les lustres de la nef et le retable",
+  "debut": 176,
+  "fin": 200
+ },
+ {
+  "id": "TI1",
+  "camera": "TI1 • Les marches du logis",
+  "debut": 201,
+  "fin": 225
+ },
+ {
+  "id": "TI2",
+  "camera": "TI2 • La porte et l’armure",
+  "debut": 226,
+  "fin": 250
+ },
+ {
+  "id": "TI3",
+  "camera": "TI3 • Du cintre à la chambre",
+  "debut": 251,
+  "fin": 275
+ },
+ {
+  "id": "TI4",
+  "camera": "TI4 • La table du cabinet",
+  "debut": 276,
+  "fin": 300
+ },
+ {
+  "id": "CO1",
+  "camera": "CO1 • La terrasse au-dessus de l’escalier de la Poste",
+  "debut": 301,
+  "fin": 325
+ },
+ {
+  "id": "CO2",
+  "camera": "CO2 • Le banc et le seuil de la maison 057",
+  "debut": 326,
+  "fin": 350
+ },
+ {
+  "id": "CO3",
+  "camera": "CO3 • Les deux paliers entre les maisons 008 et 070",
+  "debut": 351,
+  "fin": 375
+ },
+ {
+  "id": "CO4",
+  "camera": "CO4 • La ruelle du Cimetière au pied de la maison 058",
+  "debut": 376,
+  "fin": 400
+ },
+ {
+  "id": "FA1",
+  "camera": "FA1 • La ruelle des Cocus",
+  "debut": 401,
+  "fin": 425
+ },
+ {
+  "id": "FA2",
+  "camera": "FA2 • Le lin derrière les grilles",
+  "debut": 426,
+  "fin": 450
+ },
+ {
+  "id": "FA3",
+  "camera": "FA3 • Les croisées de la ruelle de l’Église",
+  "debut": 451,
+  "fin": 475
+ },
+ {
+  "id": "Marche PO",
+  "camera": "Marche • PO",
+  "debut": 476,
+  "fin": 810
+ },
+ {
+  "id": "Marche PO-C",
+  "camera": "Marche • PO-C",
+  "debut": 811,
+  "fin": 894
+ },
+ {
+  "id": "Marche SP1",
+  "camera": "Marche • SP1",
+  "debut": 895,
+  "fin": 1373
+ },
+ {
+  "id": "Marche SP2",
+  "camera": "Marche • SP2",
+  "debut": 1374,
+  "fin": 1867
+ },
+ {
+  "id": "Marche TI",
+  "camera": "Marche • TI",
+  "debut": 1868,
+  "fin": 2619
+ },
+ {
+  "id": "Marche CO1",
+  "camera": "Marche • CO1",
+  "debut": 2620,
+  "fin": 2772
+ },
+ {
+  "id": "Marche CO3",
+  "camera": "Marche • CO3",
+  "debut": 2773,
+  "fin": 2889
+ },
+ {
+  "id": "Marche CO4",
+  "camera": "Marche • CO4",
+  "debut": 2890,
+  "fin": 3228
+ }
+]
