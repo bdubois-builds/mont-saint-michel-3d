@@ -1,0 +1,107 @@
+{
+  "blender": "4.5.17 LTS",
+  "images_embarquees": 30,
+  "fichiers_externes": 0,
+  "maillages_ajoutes": 25,
+  "poses": {
+    "Jardin": 1,
+    "Muret": 2,
+    "Palier": 3,
+    "Clos": 4,
+    "Retour": 5
+  },
+  "bancs": [
+    {
+      "numero": 1,
+      "hauteurs_sur_sol_m": [
+        0.4454,
+        0.4637
+      ]
+    },
+    {
+      "numero": 2,
+      "hauteurs_sur_sol_m": [
+        0.4547,
+        0.4534
+      ]
+    },
+    {
+      "numero": 3,
+      "hauteurs_sur_sol_m": [
+        0.454,
+        0.4555
+      ]
+    },
+    {
+      "numero": 4,
+      "hauteurs_sur_sol_m": [
+        0.4578,
+        0.4459
+      ]
+    }
+  ],
+  "masques": {
+    "Versants et grève du Mont": "NODES",
+    "Pavés et marches • réseau public": "NODES",
+    "Murets, terrasses et garde-corps": "NODES",
+    "Broussailles 1": "NODES",
+    "Graminées": "NODES",
+    "Fougères": "NODES",
+    "Broussailles 0": "NODES",
+    "Broussailles 3": "NODES",
+    "Broussailles 2": "NODES",
+    "Estran • Jardins 06": "NODES",
+    "Estran • Jardins 08": "NODES",
+    "Estran • Jardins 04": "NODES",
+    "Estran • Jardins 07": "NODES",
+    "Estran • Jardins 09": "NODES",
+    "Estran • Jardins 05": "NODES",
+    "Estran • Prairies fleuries 11": "NODES",
+    "Estran • Prairies fleuries 10": "NODES"
+  },
+  "couronnements": {
+    "Mur du quai": {
+      "dalles": 8,
+      "assemblages": 7,
+      "ecart_max_mm": 0.0
+    },
+    "Épi du quai": {
+      "dalles": 6,
+      "assemblages": 5,
+      "ecart_max_mm": 0.0
+    },
+    "Rampe du pré": {
+      "dalles": 65,
+      "assemblages": 64,
+      "ecart_max_mm": 0.0
+    },
+    "Mur médian": {
+      "dalles": 23,
+      "assemblages": 22,
+      "ecart_max_mm": 0.0
+    },
+    "Belvédère": {
+      "dalles": 49,
+      "assemblages": 48,
+      "ecart_max_mm": 0.0
+    },
+    "Clos de la maison": {
+      "dalles": 54,
+      "assemblages": 53,
+      "ecart_max_mm": 0.0
+    },
+    "Retour du portillon": {
+      "dalles": 4,
+      "assemblages": 3,
+      "ecart_max_mm": 0.0
+    },
+    "Raccord de rive": {
+      "dalles": 6,
+      "assemblages": 5,
+      "ecart_max_mm": 0.0
+    }
+  },
+  "dalles_controlees": 215,
+  "coupes_communes": 207,
+  "paves_sur_lit_continu": 882
+}

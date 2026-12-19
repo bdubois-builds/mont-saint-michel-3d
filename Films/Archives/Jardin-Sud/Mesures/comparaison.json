@@ -1,0 +1,13 @@
+{
+  "paires_identiques_hors_image": [
+    "Jardin",
+    "Muret",
+    "Palier",
+    "Clos"
+  ],
+  "controle_scene_reouverte": {
+    "vue": "Jardin",
+    "moyenne_ecarts_absolus_RVB_8bits": 0.55281,
+    "p95": 2.0
+  }
+}
