@@ -1,0 +1,48 @@
+{
+  "id": "A07",
+  "origine": "Photo • ChevetEst",
+  "eye": [
+    111.0,
+    22.0,
+    108.0
+  ],
+  "look": [
+    96.29704570770264,
+    19.57329821586609,
+    106.28703727573156
+  ],
+  "mm": 49.7,
+  "light": "levant",
+  "ev": -0.15,
+  "w": 3840,
+  "spp": 144,
+  "noise": 0.013000000268220901,
+  "shift": 0.021,
+  "blender": "4.5.17 LTS",
+  "gpu": [
+    "NVIDIA RTX 6000 Ada Generation"
+  ],
+  "seconds": 91.39,
+  "file": "Photos/A07.jpg",
+  "sha256": "d9c69a5fa00d377f9213f68bd98d8c498691b590ec0ad9d487f8e31e42770c75",
+  "size": 4693867,
+  "resolution": [
+    3840,
+    2160
+  ],
+  "exposure": 0.15000000596046448,
+  "parameters": [
+    "qwantani_morning",
+    -23,
+    0.66,
+    5.8,
+    [
+      1.0,
+      0.805,
+      0.61
+    ],
+    1.08,
+    0.3,
+    0.84
+  ]
+}
