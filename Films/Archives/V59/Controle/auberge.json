@@ -1,0 +1,146 @@
+{
+ "nom": "La Mère Poulard, la cuisine et la salle basse",
+ "source": [
+  "P099",
+  "P101",
+  "P103",
+  "P104",
+  "https://www.aubergelamerepoulard.com/",
+  "https://www.aubergelamerepoulard.com/meilleur-restaurant-mont-saint-michel/",
+  "Traverse/Construction/Rue/zones/entree/rue-entree.json",
+  "Traverse/Controle/Rue/journaux/rue-entree.journal.json"
+ ],
+ "repere": {
+  "batiment": "003",
+  "seuil": [
+   0,
+   0,
+   0
+  ],
+  "sortie": [
+   0,
+   -1,
+   0
+  ],
+  "seuil_mont": [
+   35.845,
+   -110.876,
+   8.4
+  ],
+  "normale_mont": [
+   -0.201,
+   -0.98,
+   0
+  ],
+  "largeur": 8.7,
+  "profondeur": 7.7,
+  "hauteur": 3.37
+ },
+ "observations": "Menuiseries carmin et piliers, cheminée à gauche, batterie de cuivres sur deux registres, poêles à long manche, hotte martelée, passe carrelé, solives sombres, billot et vichy. Les photos de l’auberge montrent aussi les nappes claires, chaises à croisillons, portraits encadrés, horloge rouge et arc en pierre.",
+ "hypotheses": "Visite autonome. Rapprochement de la cuisine et de la salle sur un même niveau, disposition, dimensions et palier supposés. Affiches, silhouettes et mobilier recréés. Le seuil projeté sur la cour du Boulevard sert au repérage. Le passage vers le village doit changer de scène.",
+ "chemin": [
+  [
+   0,
+   0,
+   1.55
+  ],
+  [
+   0.113,
+   1.332,
+   1.55
+  ],
+  [
+   0.148,
+   3.38,
+   1.55
+  ],
+  [
+   0.176,
+   5.36,
+   1.55
+  ]
+ ],
+ "vues": [
+  {
+   "id": "H01",
+   "titre": "La batterie de cuivre",
+   "eye": [
+    0.035,
+    1.161,
+    1.555
+   ],
+   "look": [
+    -2.42,
+    3.158,
+    1.49
+   ],
+   "mm": 20,
+   "ev": 0.13,
+   "az": 288,
+   "alt": 26,
+   "lieu": "La Mère Poulard"
+  },
+  {
+   "id": "H02",
+   "titre": "La salle au seuil de la cour",
+   "eye": [
+    0.196,
+    0.87,
+    1.536
+   ],
+   "look": [
+    0.182,
+    4.061,
+    1.475
+   ],
+   "mm": 16.5,
+   "ev": 0.27,
+   "az": 288,
+   "alt": 26,
+   "lieu": "La Mère Poulard"
+  },
+  {
+   "id": "H03",
+   "titre": "Le service sous les solives",
+   "eye": [
+    3.862,
+    0.381,
+    1.537
+   ],
+   "look": [
+    2.017,
+    4.263,
+    1.251
+   ],
+   "mm": 22,
+   "ev": 0.51,
+   "az": 288,
+   "alt": 26,
+   "lieu": "La Mère Poulard"
+  },
+  {
+   "id": "H04",
+   "titre": "Les poêles à long manche",
+   "eye": [
+    -1.321,
+    1.164,
+    1.519
+   ],
+   "look": [
+    -3.05,
+    2.666,
+    0.937
+   ],
+   "mm": 33,
+   "ev": 0.34,
+   "az": 288,
+   "alt": 26,
+   "lieu": "La Mère Poulard"
+  }
+ ],
+ "lumieres": 18,
+ "sommets": 185431,
+ "faces": 154729,
+ "materiaux": 49,
+ "objets": 57
+}

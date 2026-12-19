@@ -1,0 +1,34 @@
+{
+ "id": "R15",
+ "titre": "L’église au débouché des marches",
+ "lieu": "Village",
+ "eye": [
+  106.086,
+  17.9984,
+  22.91
+ ],
+ "look": [
+  101.80997483203606,
+  10.32630091384289,
+  24.87328917256888
+ ],
+ "mm": 16.8,
+ "light": "matin",
+ "ev": 0.48,
+ "shift": 0.046,
+ "secondes": 77.34,
+ "blender": "4.5.17 LTS",
+ "spp": 80,
+ "taille": [
+  3840,
+  2160
+ ],
+ "octets": 4540494,
+ "soleil": [
+  -56.0,
+  47.856
+ ],
+ "ciel": "kloofendal_48d_partly_cloudy",
+ "exposition": 1.0856959819793701,
+ "sha256": "d8a92fb4f3454adebc0901acea3acd919d2a9e7763efd5f8523e65374d5fa1ab"
+}

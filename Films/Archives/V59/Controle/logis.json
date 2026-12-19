@@ -1,0 +1,165 @@
+{
+ "statut": "Intérieurs du musée interprétés. Distribution, cotes et objets hors champ hypothétiques.",
+ "sources": [
+  "village-grande-rue_124.jpg",
+  "village-grande-rue_125.jpg",
+  "village-grande-rue_127.jpg",
+  "village-grande-rue_128.jpg",
+  "village-grande-rue_129.jpg",
+  "village-grande-rue_130.jpg",
+  "village-grande-rue_131.jpg",
+  "village-grande-rue_132.jpg"
+ ],
+ "parcours": [
+  [
+   0.34,
+   -0.62,
+   1.58
+  ],
+  [
+   1.17,
+   0.76,
+   1.58
+  ],
+  [
+   1.69,
+   1.62,
+   1.58
+  ],
+  [
+   1.69,
+   2.6,
+   1.58
+  ],
+  [
+   1.715,
+   3.65,
+   1.58
+  ],
+  [
+   1.776,
+   4.062,
+   1.58
+  ],
+  [
+   1.795,
+   4.289,
+   1.58
+  ],
+  [
+   1.864,
+   4.401,
+   1.58
+  ],
+  [
+   2.106,
+   4.596,
+   1.58
+  ],
+  [
+   2.186,
+   4.74,
+   1.58
+  ],
+  [
+   2.307,
+   5.85,
+   1.58
+  ],
+  [
+   2.247,
+   6.634,
+   1.58
+  ],
+  [
+   1.579,
+   7.476,
+   1.58
+  ],
+  [
+   0.646,
+   7.492,
+   1.58
+  ]
+ ],
+ "objets": 28,
+ "faces": 91944,
+ "vues": [
+  {
+   "id": "T01",
+   "titre": "La chambre de Tiphaine",
+   "eye": [
+    0.341,
+    -0.922,
+    1.443
+   ],
+   "look": [
+    -0.086,
+    3.937,
+    1.51
+   ],
+   "mm": 20,
+   "ev": 0.66,
+   "az": -19,
+   "alt": 17,
+   "lieu": "Logis Tiphaine"
+  },
+  {
+   "id": "T02",
+   "titre": "Le foyer et les armures",
+   "eye": [
+    -0.022,
+    0.193,
+    1.427
+   ],
+   "look": [
+    -1.274,
+    3.396,
+    1.34
+   ],
+   "mm": 18,
+   "ev": 0.69,
+   "az": -19,
+   "alt": 17,
+   "lieu": "Logis Tiphaine"
+  },
+  {
+   "id": "T03",
+   "titre": "La croisée et la niche",
+   "eye": [
+    0.454,
+    1.09,
+    1.536
+   ],
+   "look": [
+    2.203,
+    3.476,
+    1.393
+   ],
+   "mm": 16,
+   "ev": 0.62,
+   "az": -19,
+   "alt": 17,
+   "lieu": "Logis Tiphaine"
+  },
+  {
+   "id": "T04",
+   "titre": "Le cabinet aux boiseries",
+   "eye": [
+    0.731,
+    5.577,
+    1.388
+   ],
+   "look": [
+    0.422,
+    8.48,
+    1.343
+   ],
+   "mm": 18,
+   "ev": 0.18,
+   "az": -19,
+   "alt": 17,
+   "lieu": "Logis Tiphaine"
+  }
+ ]
+}

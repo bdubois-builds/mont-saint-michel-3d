@@ -1,0 +1,34 @@
+{
+ "id": "R07",
+ "titre": "L’escalier de la Poste",
+ "lieu": "Village",
+ "eye": [
+  70.26,
+  -99.96,
+  11.14
+ ],
+ "look": [
+  67.41,
+  -93.28,
+  13.48
+ ],
+ "mm": 16,
+ "light": "nacre",
+ "ev": 0.6,
+ "shift": 0.015,
+ "secondes": 90.44,
+ "blender": "4.5.17 LTS",
+ "spp": 80,
+ "taille": [
+  3840,
+  2160
+ ],
+ "octets": 4795272,
+ "soleil": [
+  -91.0,
+  28.521
+ ],
+ "ciel": "kloofendal_28d_misty",
+ "exposition": 1.3200000524520874,
+ "sha256": "44f651314c1c7821a9338687c3b32e7ad8e9df9fecb2fedd1876bbb97ad5421f"
+}

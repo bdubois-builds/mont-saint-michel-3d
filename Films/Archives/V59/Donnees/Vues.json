@@ -1,0 +1,1764 @@
+[
+ {
+  "id": "R01",
+  "titre": "Les toits du bourg",
+  "lieu": "Village",
+  "eye": [
+   244.0,
+   -156.0,
+   146.0
+  ],
+  "look": [
+   233.22146886587143,
+   -148.59352952241898,
+   138.6537451148033
+  ],
+  "mm": 46.6,
+  "light": "matin",
+  "ev": 1.0856959819793701,
+  "shift": 0,
+  "secondes": 182.96,
+  "blender": "4.5.17 LTS",
+  "spp": 80,
+  "taille": [
+   3840,
+   2160
+  ],
+  "octets": 5624943,
+  "soleil": [
+   -56.0,
+   47.856
+  ],
+  "ciel": "kloofendal_48d_partly_cloudy",
+  "exposition": 1.0856959819793701,
+  "sha256": "05ce76f32823a81c37e54ee486ce2abe157026d176c1d3847a5cea63bf585854",
+  "legende": "Les maisons s’étagent entre la courtine et les jardins. Suivre la ligne des faîtages pour lire les changements de pente et de matériau.",
+  "temoins": [
+   {
+    "src": "References/P025.jpg",
+    "titre": "50170 Mont Saint-Michel, France - panoramio (2).jpg",
+    "auteur": "Андрей Бобровский",
+    "licence": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:50170_Mont_Saint-Michel,_France_-_panoramio_(2).jpg",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+    "sha256": "beddc74b11cdff03b8f4b14a2b8a7100b986bfc4f0e4484ae159fe2ddd59fc32",
+    "sha256_inventaire": "beddc74b11cdff03b8f4b14a2b8a7100b986bfc4f0e4484ae159fe2ddd59fc32",
+    "largeur": 900,
+    "hauteur": 598,
+    "origine": "JPEG du dépôt de travail",
+    "fichier_original": "https://upload.wikimedia.org/wikipedia/commons/e/ee/50170_Mont_Saint-Michel%2C_France_-_panoramio_%282%29.jpg"
+   }
+  ]
+ },
+ {
+  "id": "R02",
+  "titre": "Devant la porte du Roy",
+  "lieu": "Village",
+  "eye": [
+   28.41444969177246,
+   -111.68395233154297,
+   9.730634689331055
+  ],
+  "look": [
+   43.19636195898056,
+   -112.42304787784815,
+   12.169653624296188
+  ],
+  "mm": 17.2,
+  "light": "matin",
+  "ev": 1.0856959819793701,
+  "shift": 0.033,
+  "secondes": 80.38,
+  "blender": "4.5.17 LTS",
+  "spp": 80,
+  "taille": [
+   3840,
+   2160
+  ],
+  "octets": 4009299,
+  "soleil": [
+   -56.0,
+   47.856
+  ],
+  "ciel": "kloofendal_48d_partly_cloudy",
+  "exposition": 1.0856959819793701,
+  "sha256": "d509ea238088071dad6ae3298a20e45cd12196a930b05911c1210dc675ce2842",
+  "legende": "Les menuiseries de l’auberge bordent la cour du Boulevard. Les chaînes du pont et la grande porte donnent l’axe de la traversée.",
+  "temoins": [
+   {
+    "src": "References/P099.jpg",
+    "titre": "Mont-Saint-Michel - Hôtel Poulard 01.jpg",
+    "auteur": "Tylwyth Eldar",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Mont-Saint-Michel_-_H%C3%B4tel_Poulard_01.jpg",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sha256": "580ea90a2e451c63834bc98d54072e4431c920acded3a597621e95311d6b60ed",
+    "sha256_inventaire": "580ea90a2e451c63834bc98d54072e4431c920acded3a597621e95311d6b60ed",
+    "largeur": 900,
+    "hauteur": 600,
+    "origine": "JPEG du dépôt de travail",
+    "fichier_original": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Mont-Saint-Michel_-_H%C3%B4tel_Poulard_01.jpg"
+   }
+  ]
+ },
+ {
+  "id": "R03",
+  "titre": "Le front rouge de l’auberge",
+  "lieu": "Village",
+  "eye": [
+   34.3,
+   -118.78,
+   10.14
+  ],
+  "look": [
+   36.05,
+   -110.78,
+   12.65
+  ],
+  "mm": 23,
+  "light": "matin",
+  "ev": 1.0856959819793701,
+  "shift": 0.015,
+  "secondes": 180.37,
+  "blender": "4.5.17 LTS",
+  "spp": 80,
+  "taille": [
+   3840,
+   2160
+  ],
+  "octets": 4038363,
+  "soleil": [
+   -56.0,
+   47.856
+  ],
+  "ciel": "kloofendal_48d_partly_cloudy",
+  "exposition": 1.0856959819793701,
+  "sha256": "6efd4375719ccfdff2f15d4c8de86b925de762762c788f95bf91150903b2dc80",
+  "legende": "La galerie vitrée surplombe les baies du rez-de-chaussée. La trame rouge de la devanture passe derrière une chaîne du pont-levis.",
+  "temoins": [
+   {
+    "src": "References/P099.jpg",
+    "titre": "Mont-Saint-Michel - Hôtel Poulard 01.jpg",
+    "auteur": "Tylwyth Eldar",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Mont-Saint-Michel_-_H%C3%B4tel_Poulard_01.jpg",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sha256": "580ea90a2e451c63834bc98d54072e4431c920acded3a597621e95311d6b60ed",
+    "sha256_inventaire": "580ea90a2e451c63834bc98d54072e4431c920acded3a597621e95311d6b60ed",
+    "largeur": 900,
+    "hauteur": 600,
+    "origine": "JPEG du dépôt de travail",
+    "fichier_original": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Mont-Saint-Michel_-_H%C3%B4tel_Poulard_01.jpg"
+   }
+  ]
+ },
+ {
+  "id": "R04",
+  "titre": "Vers la poste",
+  "lieu": "Village",
+  "eye": [
+   61.86363,
+   -108.117955,
+   10.175
+  ],
+  "look": [
+   68.47102553225105,
+   -102.00961346802897,
+   10.349579345887973
+  ],
+  "mm": 17.5,
+  "light": "nacre",
+  "ev": 1.0856959819793701,
+  "shift": 0.05,
+  "secondes": 78.62,
+  "blender": "4.5.17 LTS",
+  "spp": 80,
+  "taille": [
+   3840,
+   2160
+  ],
+  "octets": 4607546,
+  "soleil": [
+   -91.0,
+   28.521
+  ],
+  "ciel": "kloofendal_28d_misty",
+  "exposition": 1.0856959819793701,
+  "sha256": "dcd5e0d58b3f2f7d79d0b4d1d238886c2f3ba23a959d6d11d4ae29d37797dad2",
+  "legende": "Au droit de la poste, le pavage se resserre vers la maison qui enjambe la rue. Le passage central ouvre sur les devantures suivantes.",
+  "temoins": [
+   {
+    "src": "References/P053.jpg",
+    "titre": "Street in Mont Saint-Michel 01.jpg",
+    "auteur": "John Samuel",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Street_in_Mont_Saint-Michel_01.jpg",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sha256": "4de2e3b2eeeaaf70f4de0ff36688631c5e601f01ad6e172ee9defc750e17e864",
+    "sha256_inventaire": "798fd16e79e476ed3801c322be0cc0e6c2057bb78a1e5ff825098820fc0e17e6",
+    "largeur": 4272,
+    "hauteur": 2848,
+    "origine": "Commons",
+    "fichier_original": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Street_in_Mont_Saint-Michel_01.jpg",
+    "etag_commons": "e1ffc1d236a928fad9d734c074953357"
+   }
+  ]
+ },
+ {
+  "id": "R05",
+  "titre": "Le coude de la Grande Rue",
+  "lieu": "Village",
+  "eye": [
+   91.09056700000001,
+   -92.115676,
+   9.408999999999999
+  ],
+  "look": [
+   92.1166072698028,
+   -83.23558944855003,
+   10.453656591329018
+  ],
+  "mm": 17.0,
+  "light": "nacre",
+  "ev": 1.0856959819793701,
+  "shift": 0.033,
+  "secondes": 84.2,
+  "blender": "4.5.17 LTS",
+  "spp": 80,
+  "taille": [
+   3840,
+   2160
+  ],
+  "octets": 3467833,
+  "soleil": [
+   -91.0,
+   28.521
+  ],
+  "ciel": "kloofendal_28d_misty",
+  "exposition": 1.0856959819793701,
+  "sha256": "e3332882d93a8d6a538d2e133d5124a11a5dfa8e2f261619ae5c08eed7ade6d7",
+  "legende": "Entre les enseignes en fer, les petits bois des vitrines et les colombages, le passage le plus fréquenté dessine une bande plus claire.",
+  "temoins": [
+   {
+    "src": "References/P053.jpg",
+    "titre": "Street in Mont Saint-Michel 01.jpg",
+    "auteur": "John Samuel",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Street_in_Mont_Saint-Michel_01.jpg",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sha256": "4de2e3b2eeeaaf70f4de0ff36688631c5e601f01ad6e172ee9defc750e17e864",
+    "sha256_inventaire": "798fd16e79e476ed3801c322be0cc0e6c2057bb78a1e5ff825098820fc0e17e6",
+    "largeur": 4272,
+    "hauteur": 2848,
+    "origine": "Commons",
+    "fichier_original": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Street_in_Mont_Saint-Michel_01.jpg",
+    "etag_commons": "e1ffc1d236a928fad9d734c074953357"
+   }
+  ]
+ },
+ {
+  "id": "R06",
+  "titre": "Le retour vers le Mouton Blanc",
+  "lieu": "Village",
+  "eye": [
+   112.1590032,
+   -40.4180864,
+   14.653099999999998
+  ],
+  "look": [
+   113.1056270792549,
+   -49.339108270322455,
+   13.932524210801985
+  ],
+  "mm": 16.5,
+  "light": "nacre",
+  "ev": 1.0856959819793701,
+  "shift": 0.03,
+  "secondes": 87.12,
+  "blender": "4.5.17 LTS",
+  "spp": 80,
+  "taille": [
+   3840,
+   2160
+  ],
+  "octets": 3502371,
+  "soleil": [
+   -91.0,
+   28.521
+  ],
+  "ciel": "kloofendal_28d_misty",
+  "exposition": 1.0856959819793701,
+  "sha256": "766ad6317d0b28ecaea4d98276f21de6f8e66c317ba8ecbcdbe476440568fb2d",
+  "legende": "Les arcs de granite portent les étages en saillie. La photographie témoin montre un autre exemple de baies en arc dans le village.",
+  "temoins": [
+   {
+    "src": "References/P128.jpg",
+    "titre": "Façade ouest de la maison de la Truie-qui-file (Le Mont-Saint-Michel, Manche, France).jpg",
+    "auteur": "EdouardHue",
+    "licence": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Fa%C3%A7ade_ouest_de_la_maison_de_la_Truie-qui-file_(Le_Mont-Saint-Michel,_Manche,_France).jpg",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sha256": "6e5b7ebaf210baef1a3358c14055713f3f915c88868fdc3c89a9e72987bc67eb",
+    "sha256_inventaire": "6e5b7ebaf210baef1a3358c14055713f3f915c88868fdc3c89a9e72987bc67eb",
+    "largeur": 900,
+    "hauteur": 600,
+    "origine": "JPEG du dépôt de travail",
+    "fichier_original": "https://upload.wikimedia.org/wikipedia/commons/3/34/Fa%C3%A7ade_ouest_de_la_maison_de_la_Truie-qui-file_%28Le_Mont-Saint-Michel%2C_Manche%2C_France%29.jpg"
+   }
+  ]
+ },
+ {
+  "id": "R07",
+  "titre": "L’escalier de la Poste",
+  "lieu": "Village",
+  "eye": [
+   70.26,
+   -99.96,
+   11.14
+  ],
+  "look": [
+   67.41,
+   -93.28,
+   13.48
+  ],
+  "mm": 16,
+  "light": "nacre",
+  "ev": 1.32,
+  "shift": 0.015,
+  "secondes": 90.44,
+  "blender": "4.5.17 LTS",
+  "spp": 80,
+  "taille": [
+   3840,
+   2160
+  ],
+  "octets": 4795272,
+  "soleil": [
+   -91.0,
+   28.521
+  ],
+  "ciel": "kloofendal_28d_misty",
+  "exposition": 1.3200000524520874,
+  "sha256": "44f651314c1c7821a9338687c3b32e7ad8e9df9fecb2fedd1876bbb97ad5421f",
+  "legende": "Les nez de marche prennent la lumière entre les deux façades. Les parapets de pierre guident la montée vers les arbres.",
+  "temoins": [
+   {
+    "src": "References/P223.jpg",
+    "titre": "Escaliers du mont st michel - panoramio.jpg",
+    "auteur": "chisloup",
+    "licence": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Escaliers_du_mont_st_michel_-_panoramio.jpg",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+    "sha256": "c335d68ca33ee40bcc9ca143a6a69b9854f7b80fadeaf9ef2506d4ae8caf6ba1",
+    "sha256_inventaire": "6497b2ede85a4fbebd175f3bafaed3a60ed772a539597d449d8ea78bdfaf5cca",
+    "largeur": 3000,
+    "hauteur": 4000,
+    "origine": "Commons",
+    "fichier_original": "https://upload.wikimedia.org/wikipedia/commons/6/69/Escaliers_du_mont_st_michel_-_panoramio.jpg",
+    "etag_commons": "2819ab7c837af896c98a3a3fe712728b"
+   }
+  ]
+ },
+ {
+  "id": "R08",
+  "titre": "La ruelle des Cocus",
+  "lieu": "Village",
+  "eye": [
+   98.4,
+   -59.51,
+   14.42
+  ],
+  "look": [
+   93.46,
+   -56.78,
+   15.44
+  ],
+  "mm": 15.5,
+  "light": "nacre",
+  "ev": 1.71,
+  "shift": 0.015,
+  "secondes": 84.16,
+  "blender": "4.5.17 LTS",
+  "spp": 80,
+  "taille": [
+   3840,
+   2160
+  ],
+  "octets": 4352368,
+  "soleil": [
+   -91.0,
+   28.521
+  ],
+  "ciel": "kloofendal_28d_misty",
+  "exposition": 1.7100000381469727,
+  "sha256": "361717c3fc105bb4658dfb4cab0f15ca0a961042731a3c2146327d2f591ff443",
+  "legende": "Les grilles et la maçonnerie laissent peu de jour dans la ruelle. L’exposition de la caméra a été relevée pour lire les ouvertures latérales.",
+  "temoins": [
+   {
+    "src": "References/P222.jpg",
+    "titre": "Alley in Mont Saint Michel.jpg",
+    "auteur": "Pumpdurd",
+    "licence": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Alley_in_Mont_Saint_Michel.jpg",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "23c1e8621aee1e0899f8257c389484f145e0055483a9df44d497dd7c75df7680",
+    "sha256_inventaire": "23c1e8621aee1e0899f8257c389484f145e0055483a9df44d497dd7c75df7680",
+    "largeur": 600,
+    "hauteur": 900,
+    "origine": "JPEG du dépôt de travail",
+    "fichier_original": "https://upload.wikimedia.org/wikipedia/commons/0/09/Alley_in_Mont_Saint_Michel.jpg"
+   }
+  ]
+ },
+ {
+  "id": "R10",
+  "titre": "La ruelle des Pieds Rouges",
+  "lieu": "Village",
+  "eye": [
+   65.23,
+   -45.68,
+   34.86
+  ],
+  "look": [
+   73.18,
+   -38.61,
+   33.08
+  ],
+  "mm": 18,
+  "light": "matin",
+  "ev": 1.35,
+  "shift": 0.015,
+  "secondes": 94.42,
+  "blender": "4.5.17 LTS",
+  "spp": 80,
+  "taille": [
+   3840,
+   2160
+  ],
+  "octets": 4398884,
+  "soleil": [
+   -56.0,
+   47.856
+  ],
+  "ciel": "kloofendal_48d_partly_cloudy",
+  "exposition": 1.350000023841858,
+  "sha256": "0b9a78af30231203f23ff3a6d42a4730d3913937a3eb798dce1eca3b07ca01d2",
+  "legende": "Sur la pente, le muret fait face aux baies basses. Les grilles et les appuis donnent la mesure du passage.",
+  "temoins": [
+   {
+    "src": "References/P222.jpg",
+    "titre": "Alley in Mont Saint Michel.jpg",
+    "auteur": "Pumpdurd",
+    "licence": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Alley_in_Mont_Saint_Michel.jpg",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "23c1e8621aee1e0899f8257c389484f145e0055483a9df44d497dd7c75df7680",
+    "sha256_inventaire": "23c1e8621aee1e0899f8257c389484f145e0055483a9df44d497dd7c75df7680",
+    "largeur": 600,
+    "hauteur": 900,
+    "origine": "JPEG du dépôt de travail",
+    "fichier_original": "https://upload.wikimedia.org/wikipedia/commons/0/09/Alley_in_Mont_Saint_Michel.jpg"
+   }
+  ]
+ },
+ {
+  "id": "R11",
+  "titre": "La ruelle du Cimetière",
+  "lieu": "Village",
+  "eye": [
+   84.39,
+   -42.58,
+   27.47
+  ],
+  "look": [
+   88.37,
+   -35.13,
+   28.2
+  ],
+  "mm": 16,
+  "light": "nacre",
+  "ev": 1.32,
+  "shift": 0.015,
+  "secondes": 77.74,
+  "blender": "4.5.17 LTS",
+  "spp": 80,
+  "taille": [
+   3840,
+   2160
+  ],
+  "octets": 3753224,
+  "soleil": [
+   -91.0,
+   28.521
+  ],
+  "ciel": "kloofendal_28d_misty",
+  "exposition": 1.3200000524520874,
+  "sha256": "d97f579dbdea94e19602217416530f39706320e9381cb17ce3ae2d18ce0d4494",
+  "legende": "Le toit bas passe sous le regard tandis que les appuis de la façade suivent le niveau supérieur. Le muret sépare les deux plans.",
+  "temoins": [
+   {
+    "src": "References/P222.jpg",
+    "titre": "Alley in Mont Saint Michel.jpg",
+    "auteur": "Pumpdurd",
+    "licence": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Alley_in_Mont_Saint_Michel.jpg",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "23c1e8621aee1e0899f8257c389484f145e0055483a9df44d497dd7c75df7680",
+    "sha256_inventaire": "23c1e8621aee1e0899f8257c389484f145e0055483a9df44d497dd7c75df7680",
+    "largeur": 600,
+    "hauteur": 900,
+    "origine": "JPEG du dépôt de travail",
+    "fichier_original": "https://upload.wikimedia.org/wikipedia/commons/0/09/Alley_in_Mont_Saint_Michel.jpg"
+   }
+  ]
+ },
+ {
+  "id": "R12",
+  "titre": "Le zinc et l’ardoise",
+  "lieu": "Village",
+  "eye": [
+   147,
+   -31,
+   53
+  ],
+  "look": [
+   110,
+   1,
+   27
+  ],
+  "mm": 40,
+  "light": "matin",
+  "ev": 0.76,
+  "shift": 0,
+  "secondes": 80.73,
+  "blender": "4.5.17 LTS",
+  "spp": 80,
+  "taille": [
+   3840,
+   2160
+  ],
+  "octets": 5325443,
+  "soleil": [
+   -56.0,
+   47.856
+  ],
+  "ciel": "kloofendal_48d_partly_cloudy",
+  "exposition": 0.7599999904632568,
+  "sha256": "7a5c95fc7483d45d46d299eef6ad703e4dedee6826bb2e86057b2f932a04f88f",
+  "legende": "Au premier plan, les joints debout du zinc contrastent avec les rangs courts de l’ardoise. À l’arrière, le clocher domine les bas-côtés.",
+  "temoins": [
+   {
+    "src": "References/P025.jpg",
+    "titre": "50170 Mont Saint-Michel, France - panoramio (2).jpg",
+    "auteur": "Андрей Бобровский",
+    "licence": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:50170_Mont_Saint-Michel,_France_-_panoramio_(2).jpg",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+    "sha256": "beddc74b11cdff03b8f4b14a2b8a7100b986bfc4f0e4484ae159fe2ddd59fc32",
+    "sha256_inventaire": "beddc74b11cdff03b8f4b14a2b8a7100b986bfc4f0e4484ae159fe2ddd59fc32",
+    "largeur": 900,
+    "hauteur": 598,
+    "origine": "JPEG du dépôt de travail",
+    "fichier_original": "https://upload.wikimedia.org/wikipedia/commons/e/ee/50170_Mont_Saint-Michel%2C_France_-_panoramio_%282%29.jpg"
+   }
+  ]
+ },
+ {
+  "id": "R13",
+  "titre": "Les cheminées de l’îlot sud",
+  "lieu": "Village",
+  "eye": [
+   89,
+   -97,
+   35
+  ],
+  "look": [
+   104,
+   -79,
+   21
+  ],
+  "mm": 36,
+  "light": "levant",
+  "ev": 1.2,
+  "shift": 0,
+  "secondes": 70.47,
+  "blender": "4.5.17 LTS",
+  "spp": 80,
+  "taille": [
+   3840,
+   2160
+  ],
+  "octets": 3970493,
+  "soleil": [
+   -23.0,
+   20.171
+  ],
+  "ciel": "qwantani_morning",
+  "exposition": 1.2000000476837158,
+  "sha256": "e9a64c9516ea12b8abb9cbbce238d2eaa0bd3714c34d8f726465cb44c7719caa",
+  "legende": "Les mitrons en terre cuite prolongent les souches. Les lucarnes et les solins interrompent les rangs d’ardoise.",
+  "temoins": [
+   {
+    "src": "References/P025.jpg",
+    "titre": "50170 Mont Saint-Michel, France - panoramio (2).jpg",
+    "auteur": "Андрей Бобровский",
+    "licence": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:50170_Mont_Saint-Michel,_France_-_panoramio_(2).jpg",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+    "sha256": "beddc74b11cdff03b8f4b14a2b8a7100b986bfc4f0e4484ae159fe2ddd59fc32",
+    "sha256_inventaire": "beddc74b11cdff03b8f4b14a2b8a7100b986bfc4f0e4484ae159fe2ddd59fc32",
+    "largeur": 900,
+    "hauteur": 598,
+    "origine": "JPEG du dépôt de travail",
+    "fichier_original": "https://upload.wikimedia.org/wikipedia/commons/e/ee/50170_Mont_Saint-Michel%2C_France_-_panoramio_%282%29.jpg"
+   }
+  ]
+ },
+ {
+  "id": "R14",
+  "titre": "Dans le creux des toits",
+  "lieu": "Village",
+  "eye": [
+   69,
+   -87,
+   28
+  ],
+  "look": [
+   84,
+   -71,
+   19
+  ],
+  "mm": 50,
+  "light": "matin",
+  "ev": 1.08,
+  "shift": 0,
+  "secondes": 76.26,
+  "blender": "4.5.17 LTS",
+  "spp": 80,
+  "taille": [
+   3840,
+   2160
+  ],
+  "octets": 3354291,
+  "soleil": [
+   -56.0,
+   47.856
+  ],
+  "ciel": "kloofendal_48d_partly_cloudy",
+  "exposition": 1.0800000429153442,
+  "sha256": "c49e321a083ec98ec19fe42783c7fa7abee289736e129f803a3e078cbd2d7d4f",
+  "legende": "Le pan de zinc révèle les rives de deux cours étroites. Châssis et détails d’appui restent une interprétation des faces peu documentées.",
+  "temoins": [
+   {
+    "src": "References/P025.jpg",
+    "titre": "50170 Mont Saint-Michel, France - panoramio (2).jpg",
+    "auteur": "Андрей Бобровский",
+    "licence": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:50170_Mont_Saint-Michel,_France_-_panoramio_(2).jpg",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+    "sha256": "beddc74b11cdff03b8f4b14a2b8a7100b986bfc4f0e4484ae159fe2ddd59fc32",
+    "sha256_inventaire": "beddc74b11cdff03b8f4b14a2b8a7100b986bfc4f0e4484ae159fe2ddd59fc32",
+    "largeur": 900,
+    "hauteur": 598,
+    "origine": "JPEG du dépôt de travail",
+    "fichier_original": "https://upload.wikimedia.org/wikipedia/commons/e/ee/50170_Mont_Saint-Michel%2C_France_-_panoramio_%282%29.jpg"
+   }
+  ]
+ },
+ {
+  "id": "R15",
+  "titre": "L’église au débouché des marches",
+  "lieu": "Village",
+  "eye": [
+   106.086,
+   17.9984,
+   22.91
+  ],
+  "look": [
+   101.80997483203606,
+   10.32630091384289,
+   24.87328917256888
+  ],
+  "mm": 16.8,
+  "light": "matin",
+  "ev": 1.0856959819793701,
+  "shift": 0.046,
+  "secondes": 77.34,
+  "blender": "4.5.17 LTS",
+  "spp": 80,
+  "taille": [
+   3840,
+   2160
+  ],
+  "octets": 4540494,
+  "soleil": [
+   -56.0,
+   47.856
+  ],
+  "ciel": "kloofendal_48d_partly_cloudy",
+  "exposition": 1.0856959819793701,
+  "sha256": "d8a92fb4f3454adebc0901acea3acd919d2a9e7763efd5f8523e65374d5fa1ab",
+  "legende": "Le degré conduit au porche de Saint-Pierre. Le changement de scène permet de franchir le seuil et de découvrir la nef.",
+  "temoins": [
+   {
+    "src": "References/P338.jpg",
+    "titre": "Faces nord de l'abside et du transept de l'église Saint-Pierre (Le Mont-Saint-Michel, Manche, France).jpg",
+    "auteur": "EdouardHue",
+    "licence": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Faces_nord_de_l%27abside_et_du_transept_de_l%27%C3%A9glise_Saint-Pierre_(Le_Mont-Saint-Michel,_Manche,_France).jpg",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sha256": "271ee569878546a42b9306b83f0b7527328fe84bc8a3a376250c5bb5618a210f",
+    "sha256_inventaire": "0db1d4e604cd7d011bc83c96ed1239529a6a33c53bcceeeecd95edf0a199c850",
+    "largeur": 5184,
+    "hauteur": 3456,
+    "origine": "Commons",
+    "fichier_original": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Faces_nord_de_l%27abside_et_du_transept_de_l%27%C3%A9glise_Saint-Pierre_%28Le_Mont-Saint-Michel%2C_Manche%2C_France%29.jpg",
+    "etag_commons": "99428fb8c43b765a50252b5b12ac1f33"
+   }
+  ]
+ },
+ {
+  "id": "R16",
+  "titre": "La montée des jardins",
+  "lieu": "Village",
+  "eye": [
+   106.4,
+   16.2,
+   23.15
+  ],
+  "look": [
+   101.67310480991301,
+   23.710022146578225,
+   24.65200509481074
+  ],
+  "mm": 19.0,
+  "light": "nacre",
+  "ev": 1.0856959819793701,
+  "shift": 0.022,
+  "secondes": 85.12,
+  "blender": "4.5.17 LTS",
+  "spp": 80,
+  "taille": [
+   3840,
+   2160
+  ],
+  "octets": 4294471,
+  "soleil": [
+   -91.0,
+   28.521
+  ],
+  "ciel": "kloofendal_28d_misty",
+  "exposition": 1.0856959819793701,
+  "sha256": "67fdeb74c16e403b1097e14013a258b59860b15f95d6297692c7c80376f3f138",
+  "legende": "Du côté des jardins, le feuillage déborde du mur sur la montée. Le logis est repéré dans ce quartier à titre indicatif.",
+  "temoins": [
+   {
+    "src": "References/P223.jpg",
+    "titre": "Escaliers du mont st michel - panoramio.jpg",
+    "auteur": "chisloup",
+    "licence": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Escaliers_du_mont_st_michel_-_panoramio.jpg",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+    "sha256": "c335d68ca33ee40bcc9ca143a6a69b9854f7b80fadeaf9ef2506d4ae8caf6ba1",
+    "sha256_inventaire": "6497b2ede85a4fbebd175f3bafaed3a60ed772a539597d449d8ea78bdfaf5cca",
+    "largeur": 3000,
+    "hauteur": 4000,
+    "origine": "Commons",
+    "fichier_original": "https://upload.wikimedia.org/wikipedia/commons/6/69/Escaliers_du_mont_st_michel_-_panoramio.jpg",
+    "etag_commons": "2819ab7c837af896c98a3a3fe712728b"
+   }
+  ]
+ },
+ {
+  "id": "R17",
+  "titre": "Le chemin des Remparts",
+  "lieu": "Village",
+  "eye": [
+   129.75833129882812,
+   -53.00846862792969,
+   18.189929962158203
+  ],
+  "look": [
+   132.95304138958454,
+   -38.36525160074234,
+   17.58163122087717
+  ],
+  "mm": 22,
+  "light": "matin",
+  "ev": 1.0856959819793701,
+  "shift": 0,
+  "secondes": 65.95,
+  "blender": "4.5.17 LTS",
+  "spp": 80,
+  "taille": [
+   3840,
+   2160
+  ],
+  "octets": 2967790,
+  "soleil": [
+   -56.0,
+   47.856
+  ],
+  "ciel": "kloofendal_48d_partly_cloudy",
+  "exposition": 1.0856959819793701,
+  "sha256": "3df312ba884932fd875891f2aa3b76123f47daa8c6f53038c0c81f883e847580",
+  "legende": "Le chemin de ronde retrouve la ligne des toits. Rives, fil d’eau et parapet permettent de situer la circulation haute.",
+  "temoins": [
+   {
+    "src": "References/P223.jpg",
+    "titre": "Escaliers du mont st michel - panoramio.jpg",
+    "auteur": "chisloup",
+    "licence": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Escaliers_du_mont_st_michel_-_panoramio.jpg",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+    "sha256": "c335d68ca33ee40bcc9ca143a6a69b9854f7b80fadeaf9ef2506d4ae8caf6ba1",
+    "sha256_inventaire": "6497b2ede85a4fbebd175f3bafaed3a60ed772a539597d449d8ea78bdfaf5cca",
+    "largeur": 3000,
+    "hauteur": 4000,
+    "origine": "Commons",
+    "fichier_original": "https://upload.wikimedia.org/wikipedia/commons/6/69/Escaliers_du_mont_st_michel_-_panoramio.jpg",
+    "etag_commons": "2819ab7c837af896c98a3a3fe712728b"
+   }
+  ]
+ },
+ {
+  "id": "R18",
+  "titre": "La ruelle de l’Église",
+  "lieu": "Village",
+  "eye": [
+   101.86,
+   -19.01,
+   25.39
+  ],
+  "look": [
+   102.08,
+   -12.11,
+   24.88
+  ],
+  "mm": 17,
+  "light": "nacre",
+  "ev": 1.41,
+  "shift": 0.015,
+  "secondes": 83.0,
+  "blender": "4.5.17 LTS",
+  "spp": 80,
+  "taille": [
+   3840,
+   2160
+  ],
+  "octets": 4818843,
+  "soleil": [
+   -91.0,
+   28.521
+  ],
+  "ciel": "kloofendal_28d_misty",
+  "exposition": 1.409999966621399,
+  "sha256": "5408cd62ab5027d316320a44d505d0c398f6a6122162c96f327710b3c8a4a816",
+  "legende": "Le mur de soutènement et la façade forment un couloir jusqu’à la baie de l’église. La lumière rasante détache le granite de la végétation.",
+  "temoins": [
+   {
+    "src": "References/P222.jpg",
+    "titre": "Alley in Mont Saint Michel.jpg",
+    "auteur": "Pumpdurd",
+    "licence": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Alley_in_Mont_Saint_Michel.jpg",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "23c1e8621aee1e0899f8257c389484f145e0055483a9df44d497dd7c75df7680",
+    "sha256_inventaire": "23c1e8621aee1e0899f8257c389484f145e0055483a9df44d497dd7c75df7680",
+    "largeur": 600,
+    "hauteur": 900,
+    "origine": "JPEG du dépôt de travail",
+    "fichier_original": "https://upload.wikimedia.org/wikipedia/commons/0/09/Alley_in_Mont_Saint_Michel.jpg"
+   }
+  ]
+ },
+ {
+  "id": "R19",
+  "titre": "L’escalier des Monteux",
+  "lieu": "Village",
+  "eye": [
+   32.96,
+   -89.27,
+   25.86
+  ],
+  "look": [
+   37.71,
+   -94.77,
+   21.79
+  ],
+  "mm": 18,
+  "light": "matin",
+  "ev": 1.0856959819793701,
+  "shift": 0.015,
+  "secondes": 100.14,
+  "blender": "4.5.17 LTS",
+  "spp": 80,
+  "taille": [
+   3840,
+   2160
+  ],
+  "octets": 3794331,
+  "soleil": [
+   -56.0,
+   47.856
+  ],
+  "ciel": "kloofendal_48d_partly_cloudy",
+  "exposition": 1.0856959819793701,
+  "sha256": "d25cf6f74aa75d47c50908564c6cea0e4ecd32e1cc98ee33fa6b795b22c252c1",
+  "legende": "L’escalier tourne entre les pignons. Les ressauts des marches et le changement d’altitude du chemin rythment la descente.",
+  "temoins": [
+   {
+    "src": "References/P223.jpg",
+    "titre": "Escaliers du mont st michel - panoramio.jpg",
+    "auteur": "chisloup",
+    "licence": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Escaliers_du_mont_st_michel_-_panoramio.jpg",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+    "sha256": "c335d68ca33ee40bcc9ca143a6a69b9854f7b80fadeaf9ef2506d4ae8caf6ba1",
+    "sha256_inventaire": "6497b2ede85a4fbebd175f3bafaed3a60ed772a539597d449d8ea78bdfaf5cca",
+    "largeur": 3000,
+    "hauteur": 4000,
+    "origine": "Commons",
+    "fichier_original": "https://upload.wikimedia.org/wikipedia/commons/6/69/Escaliers_du_mont_st_michel_-_panoramio.jpg",
+    "etag_commons": "2819ab7c837af896c98a3a3fe712728b"
+   }
+  ]
+ },
+ {
+  "id": "R20",
+  "titre": "La venelle du Tripot",
+  "lieu": "Village",
+  "eye": [
+   58.31,
+   -47.56,
+   36.31
+  ],
+  "look": [
+   55.57,
+   -44.64,
+   38.4
+  ],
+  "mm": 16.5,
+  "light": "matin",
+  "ev": 1.0856959819793701,
+  "shift": 0.015,
+  "secondes": 93.53,
+  "blender": "4.5.17 LTS",
+  "spp": 80,
+  "taille": [
+   3840,
+   2160
+  ],
+  "octets": 4436418,
+  "soleil": [
+   -56.0,
+   47.856
+  ],
+  "ciel": "kloofendal_48d_partly_cloudy",
+  "exposition": 1.0856959819793701,
+  "sha256": "cf7763b2e083d1a1a34d94950d6676e4694dc0bcf67ca7c7137c6fa38c475095",
+  "legende": "Une volée très courte franchit la rupture de pente au débouché de la venelle.",
+  "temoins": [
+   {
+    "src": "References/P223.jpg",
+    "titre": "Escaliers du mont st michel - panoramio.jpg",
+    "auteur": "chisloup",
+    "licence": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Escaliers_du_mont_st_michel_-_panoramio.jpg",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+    "sha256": "c335d68ca33ee40bcc9ca143a6a69b9854f7b80fadeaf9ef2506d4ae8caf6ba1",
+    "sha256_inventaire": "6497b2ede85a4fbebd175f3bafaed3a60ed772a539597d449d8ea78bdfaf5cca",
+    "largeur": 3000,
+    "hauteur": 4000,
+    "origine": "Commons",
+    "fichier_original": "https://upload.wikimedia.org/wikipedia/commons/6/69/Escaliers_du_mont_st_michel_-_panoramio.jpg",
+    "etag_commons": "2819ab7c837af896c98a3a3fe712728b"
+   }
+  ]
+ },
+ {
+  "id": "R21",
+  "titre": "Les fenêtres sur la cour",
+  "lieu": "Village",
+  "eye": [
+   94,
+   -44,
+   44
+  ],
+  "look": [
+   70,
+   -58,
+   23
+  ],
+  "mm": 42,
+  "light": "ouest",
+  "ev": 1.38,
+  "shift": 0,
+  "secondes": 121.09,
+  "blender": "4.5.17 LTS",
+  "spp": 80,
+  "taille": [
+   3840,
+   2160
+  ],
+  "octets": 5085105,
+  "soleil": [
+   -126.0,
+   47.856
+  ],
+  "ciel": "kloofendal_48d_partly_cloudy",
+  "exposition": 1.3799999952316284,
+  "sha256": "c944f9c63500c5a6586a08456257ca205d5b007f9a08a31963c513801eb47861",
+  "legende": "Dans cette cour, les jardinières accompagnent les baies. Les garde-corps forgés et les voilages varient d’une ouverture à l’autre.",
+  "temoins": [
+   {
+    "src": "References/P025.jpg",
+    "titre": "50170 Mont Saint-Michel, France - panoramio (2).jpg",
+    "auteur": "Андрей Бобровский",
+    "licence": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:50170_Mont_Saint-Michel,_France_-_panoramio_(2).jpg",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+    "sha256": "beddc74b11cdff03b8f4b14a2b8a7100b986bfc4f0e4484ae159fe2ddd59fc32",
+    "sha256_inventaire": "beddc74b11cdff03b8f4b14a2b8a7100b986bfc4f0e4484ae159fe2ddd59fc32",
+    "largeur": 900,
+    "hauteur": 598,
+    "origine": "JPEG du dépôt de travail",
+    "fichier_original": "https://upload.wikimedia.org/wikipedia/commons/e/ee/50170_Mont_Saint-Michel%2C_France_-_panoramio_%282%29.jpg"
+   }
+  ]
+ },
+ {
+  "id": "H01",
+  "titre": "La batterie de cuivre",
+  "eye": [
+   0.035,
+   1.161,
+   1.555
+  ],
+  "look": [
+   -2.42,
+   3.158,
+   1.49
+  ],
+  "mm": 20,
+  "ev": 0.13,
+  "az": 288,
+  "alt": 26,
+  "lieu": "La Mère Poulard",
+  "secondes": 15.9,
+  "blender": "4.5.17 LTS",
+  "spp": 88,
+  "taille": [
+   3840,
+   2160
+  ],
+  "octets": 2152829,
+  "soleil": [
+   288.0,
+   26.0
+  ],
+  "ciel": "kloofendal_48d_partly_cloudy",
+  "exposition": 0.23999999463558197,
+  "sha256": "0c5c4ad6ae908d061f37e4487df490d5fbcc9a0b5de605e9c36283a523731b44",
+  "seuil": [
+   35.845,
+   -110.876,
+   8.4
+  ],
+  "legende": "Devant l’âtre, les poêlons de cuivre reposent sur le billot. Les deux rangs d’ustensiles et le passe carrelé reprennent la vue de la cuisine.",
+  "temoins": [
+   {
+    "src": "References/P104.jpg",
+    "titre": "La Mere Poulard, Mont St Michel - panoramio.jpg",
+    "auteur": "Koichi Shibata",
+    "licence": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:La_Mere_Poulard,_Mont_St_Michel_-_panoramio.jpg",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sha256": "b1433257693203b11007e4802fd4af283b65f480b8d05b52e139499cf303ee32",
+    "sha256_inventaire": "08fa294d02bd847e646cc000b9c9609e05234fdc92ff0e22e5aec59c7df82a68",
+    "largeur": 2272,
+    "hauteur": 1704,
+    "origine": "Commons",
+    "fichier_original": "https://upload.wikimedia.org/wikipedia/commons/e/e1/La_Mere_Poulard%2C_Mont_St_Michel_-_panoramio.jpg",
+    "etag_commons": "2707915ea52d272ae1c4b5bba824e79f"
+   }
+  ]
+ },
+ {
+  "id": "H02",
+  "titre": "La cuisine ouverte sur la salle",
+  "eye": [
+   0.196,
+   0.87,
+   1.536
+  ],
+  "look": [
+   0.182,
+   4.061,
+   1.475
+  ],
+  "mm": 16.5,
+  "ev": 0.27,
+  "az": 288,
+  "alt": 26,
+  "lieu": "La Mère Poulard",
+  "secondes": 15.56,
+  "blender": "4.5.17 LTS",
+  "spp": 88,
+  "taille": [
+   3840,
+   2160
+  ],
+  "octets": 2568566,
+  "soleil": [
+   288.0,
+   26.0
+  ],
+  "ciel": "kloofendal_48d_partly_cloudy",
+  "exposition": 0.3799999952316284,
+  "sha256": "7b5098de75762356e4a4f80ea7099772a513257cc06f0d48323e98ad0f3df502",
+  "seuil": [
+   35.845,
+   -110.876,
+   8.4
+  ],
+  "legende": "Le passage entre le feu, l’horloge et les tables est une hypothèse. Les documents retenus montrent la cuisine et la façade.",
+  "temoins": [
+   {
+    "src": "References/P099.jpg",
+    "titre": "Mont-Saint-Michel - Hôtel Poulard 01.jpg",
+    "auteur": "Tylwyth Eldar",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Mont-Saint-Michel_-_H%C3%B4tel_Poulard_01.jpg",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sha256": "580ea90a2e451c63834bc98d54072e4431c920acded3a597621e95311d6b60ed",
+    "sha256_inventaire": "580ea90a2e451c63834bc98d54072e4431c920acded3a597621e95311d6b60ed",
+    "largeur": 900,
+    "hauteur": 600,
+    "origine": "JPEG du dépôt de travail",
+    "fichier_original": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Mont-Saint-Michel_-_H%C3%B4tel_Poulard_01.jpg"
+   },
+   {
+    "src": "References/P104.jpg",
+    "titre": "La Mere Poulard, Mont St Michel - panoramio.jpg",
+    "auteur": "Koichi Shibata",
+    "licence": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:La_Mere_Poulard,_Mont_St_Michel_-_panoramio.jpg",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sha256": "b1433257693203b11007e4802fd4af283b65f480b8d05b52e139499cf303ee32",
+    "sha256_inventaire": "08fa294d02bd847e646cc000b9c9609e05234fdc92ff0e22e5aec59c7df82a68",
+    "largeur": 2272,
+    "hauteur": 1704,
+    "origine": "Commons",
+    "fichier_original": "https://upload.wikimedia.org/wikipedia/commons/e/e1/La_Mere_Poulard%2C_Mont_St_Michel_-_panoramio.jpg",
+    "etag_commons": "2707915ea52d272ae1c4b5bba824e79f"
+   }
+  ]
+ },
+ {
+  "id": "H03",
+  "titre": "Sous les solives de la salle basse",
+  "eye": [
+   3.862,
+   0.381,
+   1.537
+  ],
+  "look": [
+   2.017,
+   4.263,
+   1.251
+  ],
+  "mm": 22,
+  "ev": 0.51,
+  "az": 288,
+  "alt": 26,
+  "lieu": "La Mère Poulard",
+  "secondes": 15.59,
+  "blender": "4.5.17 LTS",
+  "spp": 88,
+  "taille": [
+   3840,
+   2160
+  ],
+  "octets": 2646563,
+  "soleil": [
+   288.0,
+   26.0
+  ],
+  "ciel": "kloofendal_48d_partly_cloudy",
+  "exposition": 0.6200000047683716,
+  "sha256": "58626221530b8c5c054065ce88cc95ed9ca7b4a8396371493522e46c83121f5e",
+  "seuil": [
+   35.845,
+   -110.876,
+   8.4
+  ],
+  "legende": "Boiseries rouges, nappes claires et portraits encadrés composent la salle imaginée à partir des vues de l’auberge. La disposition des tables est libre.",
+  "temoins": [
+   {
+    "src": "References/P104.jpg",
+    "titre": "La Mere Poulard, Mont St Michel - panoramio.jpg",
+    "auteur": "Koichi Shibata",
+    "licence": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:La_Mere_Poulard,_Mont_St_Michel_-_panoramio.jpg",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sha256": "b1433257693203b11007e4802fd4af283b65f480b8d05b52e139499cf303ee32",
+    "sha256_inventaire": "08fa294d02bd847e646cc000b9c9609e05234fdc92ff0e22e5aec59c7df82a68",
+    "largeur": 2272,
+    "hauteur": 1704,
+    "origine": "Commons",
+    "fichier_original": "https://upload.wikimedia.org/wikipedia/commons/e/e1/La_Mere_Poulard%2C_Mont_St_Michel_-_panoramio.jpg",
+    "etag_commons": "2707915ea52d272ae1c4b5bba824e79f"
+   },
+   {
+    "src": "References/P099.jpg",
+    "titre": "Mont-Saint-Michel - Hôtel Poulard 01.jpg",
+    "auteur": "Tylwyth Eldar",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Mont-Saint-Michel_-_H%C3%B4tel_Poulard_01.jpg",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sha256": "580ea90a2e451c63834bc98d54072e4431c920acded3a597621e95311d6b60ed",
+    "sha256_inventaire": "580ea90a2e451c63834bc98d54072e4431c920acded3a597621e95311d6b60ed",
+    "largeur": 900,
+    "hauteur": 600,
+    "origine": "JPEG du dépôt de travail",
+    "fichier_original": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Mont-Saint-Michel_-_H%C3%B4tel_Poulard_01.jpg"
+   }
+  ]
+ },
+ {
+  "id": "H04",
+  "titre": "Les poêles à long manche",
+  "eye": [
+   -1.321,
+   1.164,
+   1.519
+  ],
+  "look": [
+   -3.05,
+   2.666,
+   0.937
+  ],
+  "mm": 33,
+  "ev": 0.34,
+  "az": 288,
+  "alt": 26,
+  "lieu": "La Mère Poulard",
+  "secondes": 14.17,
+  "blender": "4.5.17 LTS",
+  "spp": 88,
+  "taille": [
+   3840,
+   2160
+  ],
+  "octets": 1927174,
+  "soleil": [
+   288.0,
+   26.0
+  ],
+  "ciel": "kloofendal_48d_partly_cloudy",
+  "exposition": 0.44999998807907104,
+  "sha256": "6ff7d6b1531a3bb2ccfa0029ca3d100a001425d89d1f6688f1966fe2aa0153bc",
+  "seuil": [
+   35.845,
+   -110.876,
+   8.4
+  ],
+  "legende": "Les manches s’allongent au-dessus du feu. La brique du foyer, la suie et les cuivres sont travaillés dans des matériaux distincts.",
+  "temoins": [
+   {
+    "src": "References/P104.jpg",
+    "titre": "La Mere Poulard, Mont St Michel - panoramio.jpg",
+    "auteur": "Koichi Shibata",
+    "licence": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:La_Mere_Poulard,_Mont_St_Michel_-_panoramio.jpg",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sha256": "b1433257693203b11007e4802fd4af283b65f480b8d05b52e139499cf303ee32",
+    "sha256_inventaire": "08fa294d02bd847e646cc000b9c9609e05234fdc92ff0e22e5aec59c7df82a68",
+    "largeur": 2272,
+    "hauteur": 1704,
+    "origine": "Commons",
+    "fichier_original": "https://upload.wikimedia.org/wikipedia/commons/e/e1/La_Mere_Poulard%2C_Mont_St_Michel_-_panoramio.jpg",
+    "etag_commons": "2707915ea52d272ae1c4b5bba824e79f"
+   }
+  ]
+ },
+ {
+  "id": "T01",
+  "titre": "La chambre de Tiphaine",
+  "eye": [
+   0.341,
+   -0.922,
+   1.443
+  ],
+  "look": [
+   -0.086,
+   3.937,
+   1.51
+  ],
+  "mm": 20,
+  "ev": 0.66,
+  "az": -19,
+  "alt": 17,
+  "lieu": "Logis Tiphaine",
+  "secondes": 12.88,
+  "blender": "4.5.17 LTS",
+  "spp": 88,
+  "taille": [
+   3840,
+   2160
+  ],
+  "octets": 2907778,
+  "soleil": [
+   -19.0,
+   17.0
+  ],
+  "ciel": "kloofendal_48d_partly_cloudy",
+  "exposition": 0.7699999809265137,
+  "sha256": "1e622f3491fb357502b83f158fb348213e820073d95022653b1a9d64ddffb57c",
+  "seuil": [
+   85.7,
+   27.2,
+   27.0
+  ],
+  "legende": "La travée du lit est calée entre les solives. Le baldaquin et le dais brodé reprennent les grands motifs des photographies du musée.",
+  "temoins": [
+   {
+    "src": "References/P109.jpg",
+    "titre": "Mont Saint Michel Logis Tiphaine Raguenel 01.jpg",
+    "auteur": "Selmoval",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Mont_Saint_Michel_Logis_Tiphaine_Raguenel_01.jpg",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sha256": "cabad98595b7de4d2e529b8ad557443ba6e8c7e7a3f89f0884f041007b6aab60",
+    "sha256_inventaire": "cabad98595b7de4d2e529b8ad557443ba6e8c7e7a3f89f0884f041007b6aab60",
+    "largeur": 900,
+    "hauteur": 675,
+    "origine": "JPEG du dépôt de travail",
+    "fichier_original": "https://upload.wikimedia.org/wikipedia/commons/7/75/Mont_Saint_Michel_Logis_Tiphaine_Raguenel_01.jpg"
+   }
+  ]
+ },
+ {
+  "id": "T02",
+  "titre": "Le foyer et les armures",
+  "eye": [
+   -0.022,
+   0.193,
+   1.427
+  ],
+  "look": [
+   -1.274,
+   3.396,
+   1.34
+  ],
+  "mm": 18,
+  "ev": 0.69,
+  "az": -19,
+  "alt": 17,
+  "lieu": "Logis Tiphaine",
+  "secondes": 26.17,
+  "blender": "4.5.17 LTS",
+  "spp": 88,
+  "taille": [
+   3840,
+   2160
+  ],
+  "octets": 2987530,
+  "soleil": [
+   -19.0,
+   17.0
+  ],
+  "ciel": "kloofendal_48d_partly_cloudy",
+  "exposition": 0.800000011920929,
+  "sha256": "3e4967146c0dc80e257d48cdc0e47c7d882edd905c3d2a50d9b26a82a08ffcea",
+  "seuil": [
+   85.7,
+   27.2,
+   27.0
+  ],
+  "legende": "L’armure, le coffre sculpté et les colonnes torses sont des objets en volume. La figurine du foyer est une interprétation.",
+  "temoins": [
+   {
+    "src": "References/P115.jpg",
+    "titre": "Mont-Saint-Michel - Logis Tiphaine Raguenel 02.jpg",
+    "auteur": "Tylwyth Eldar",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Mont-Saint-Michel_-_Logis_Tiphaine_Raguenel_02.jpg",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sha256": "67838559092db5df1caa212fc4e8a60c204e9e6e36e7b8fa55c5c3f77400892b",
+    "sha256_inventaire": "67838559092db5df1caa212fc4e8a60c204e9e6e36e7b8fa55c5c3f77400892b",
+    "largeur": 900,
+    "hauteur": 600,
+    "origine": "JPEG du dépôt de travail",
+    "fichier_original": "https://upload.wikimedia.org/wikipedia/commons/9/91/Mont-Saint-Michel_-_Logis_Tiphaine_Raguenel_02.jpg"
+   },
+   {
+    "src": "References/P110.jpg",
+    "titre": "Museum at the Logis Tiphaine Raguenel (Mont-Saint-Michel) 01.JPG",
+    "auteur": "Jordiferrer",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Museum_at_the_Logis_Tiphaine_Raguenel_(Mont-Saint-Michel)_01.JPG",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sha256": "cc25fd30701349e4b613bc709c583cf66e0dfc7238827e1feeea2ccc75ae3218",
+    "sha256_inventaire": "cc25fd30701349e4b613bc709c583cf66e0dfc7238827e1feeea2ccc75ae3218",
+    "largeur": 900,
+    "hauteur": 675,
+    "origine": "JPEG du dépôt de travail",
+    "fichier_original": "https://upload.wikimedia.org/wikipedia/commons/2/22/Museum_at_the_Logis_Tiphaine_Raguenel_%28Mont-Saint-Michel%29_01.JPG"
+   }
+  ]
+ },
+ {
+  "id": "T03",
+  "titre": "La croisée et la niche",
+  "eye": [
+   0.454,
+   1.09,
+   1.536
+  ],
+  "look": [
+   2.203,
+   3.476,
+   1.393
+  ],
+  "mm": 16,
+  "ev": 0.62,
+  "az": -19,
+  "alt": 17,
+  "lieu": "Logis Tiphaine",
+  "secondes": 21.23,
+  "blender": "4.5.17 LTS",
+  "spp": 88,
+  "taille": [
+   3840,
+   2160
+  ],
+  "octets": 3208268,
+  "soleil": [
+   -19.0,
+   17.0
+  ],
+  "ciel": "kloofendal_48d_partly_cloudy",
+  "exposition": 0.7300000190734863,
+  "sha256": "9d0879a2df98bc25cb5c59a0d4434e4f57d9c678c4c2a46f964182c7ee3e6a4b",
+  "seuil": [
+   85.7,
+   27.2,
+   27.0
+  ],
+  "legende": "Le coffre sous la croisée et la niche latérale suivent la photographie du logis. Le vitrage diffuse le jour sur la pierre.",
+  "temoins": [
+   {
+    "src": "References/P116.jpg",
+    "titre": "Mont Saint Michel Logis Tiphaine Raguenel 02.jpg",
+    "auteur": "Selmoval",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Mont_Saint_Michel_Logis_Tiphaine_Raguenel_02.jpg",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sha256": "ed5fa6d37a905272b18029f53b4351eceffd87c0e39c6750dddef249efed88d7",
+    "sha256_inventaire": "ed5fa6d37a905272b18029f53b4351eceffd87c0e39c6750dddef249efed88d7",
+    "largeur": 900,
+    "hauteur": 675,
+    "origine": "JPEG du dépôt de travail",
+    "fichier_original": "https://upload.wikimedia.org/wikipedia/commons/9/91/Mont_Saint_Michel_Logis_Tiphaine_Raguenel_02.jpg"
+   }
+  ]
+ },
+ {
+  "id": "T04",
+  "titre": "Le cabinet aux boiseries",
+  "eye": [
+   0.731,
+   5.577,
+   1.388
+  ],
+  "look": [
+   0.422,
+   8.48,
+   1.343
+  ],
+  "mm": 18,
+  "ev": 0.18,
+  "az": -19,
+  "alt": 17,
+  "lieu": "Logis Tiphaine",
+  "secondes": 14.03,
+  "blender": "4.5.17 LTS",
+  "spp": 88,
+  "taille": [
+   3840,
+   2160
+  ],
+  "octets": 2640004,
+  "soleil": [
+   -19.0,
+   17.0
+  ],
+  "ciel": "kloofendal_48d_partly_cloudy",
+  "exposition": 0.28999999165534973,
+  "sha256": "3f434bcc68ca9e622fa646baf934dd23625b697c05a8541899d648b7a713eb78",
+  "seuil": [
+   85.7,
+   27.2,
+   27.0
+  ],
+  "legende": "Les deux meubles et le siège s’inscrivent dans un cabinet boisé. La communication avec la chambre reste hypothétique.",
+  "temoins": [
+   {
+    "src": "References/P117.jpg",
+    "titre": "Museum at the Logis Tiphaine Raguenel (Mont-Saint-Michel) 02.JPG",
+    "auteur": "Jordiferrer",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Museum_at_the_Logis_Tiphaine_Raguenel_(Mont-Saint-Michel)_02.JPG",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sha256": "1099aebf9e63e06100f29dd25f616a4b344d8bb3de5aaea360b67d21121aeb0d",
+    "sha256_inventaire": "1099aebf9e63e06100f29dd25f616a4b344d8bb3de5aaea360b67d21121aeb0d",
+    "largeur": 900,
+    "hauteur": 675,
+    "origine": "JPEG du dépôt de travail",
+    "fichier_original": "https://upload.wikimedia.org/wikipedia/commons/6/66/Museum_at_the_Logis_Tiphaine_Raguenel_%28Mont-Saint-Michel%29_02.JPG"
+   }
+  ]
+ },
+ {
+  "id": "S01",
+  "titre": "La nef et ses caissons",
+  "eye": [
+   0.038,
+   -11.46,
+   1.524
+  ],
+  "look": [
+   0.039,
+   1.71,
+   3.92
+  ],
+  "mm": 22,
+  "ev": 0.03,
+  "az": 16,
+  "alt": 24,
+  "lieu": "Église Saint-Pierre",
+  "secondes": 27.67,
+  "blender": "4.5.17 LTS",
+  "spp": 88,
+  "taille": [
+   3840,
+   2160
+  ],
+  "octets": 2651144,
+  "soleil": [
+   16.0,
+   24.000000000000004
+  ],
+  "ciel": "kloofendal_48d_partly_cloudy",
+  "exposition": 0.14000000059604645,
+  "sha256": "93c07c22b386859dacefaf483b6e229b29c85721bfe42c1b9cf9cd2c8d4ba432",
+  "seuil": [
+   101.173998,
+   10.310116,
+   23.795
+  ],
+  "legende": "La nef sous les caissons mène au retable. Deux lustres et les bancs rythment l’allée centrale. La tribune se trouve derrière le regard.",
+  "temoins": [
+   {
+    "src": "References/P371.jpg",
+    "titre": "Kirche Saint-Pierre in Mont-Saint-Michel 01.jpg",
+    "auteur": "Olaf Meister",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Kirche_Saint-Pierre_in_Mont-Saint-Michel_01.jpg",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sha256": "36fb9e2253434c2be7145003dc5910415d03d0491261a5c53a704e186c0c9369",
+    "sha256_inventaire": "5991235561641e7c316150faa843de44f07e97f1c9ddf532501837ccbc8da5dd",
+    "largeur": 2859,
+    "hauteur": 3867,
+    "origine": "Commons",
+    "fichier_original": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Kirche_Saint-Pierre_in_Mont-Saint-Michel_01.jpg",
+    "etag_commons": "8b169c3717518044aeaf705d2ebd5df4"
+   },
+   {
+    "src": "References/P380.jpg",
+    "titre": "Interior of Saint-Pierre church - Mont Saint-Michel 02.JPG",
+    "auteur": "Jordiferrer",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Interior_of_Saint-Pierre_church_-_Mont_Saint-Michel_02.JPG",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sha256": "1384df681b81c15ac0df736acf4d492492883ee724d87c8534caf004791deb41",
+    "sha256_inventaire": "1384df681b81c15ac0df736acf4d492492883ee724d87c8534caf004791deb41",
+    "largeur": 900,
+    "hauteur": 675,
+    "origine": "JPEG du dépôt de travail",
+    "fichier_original": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Interior_of_Saint-Pierre_church_-_Mont_Saint-Michel_02.JPG"
+   }
+  ]
+ },
+ {
+  "id": "S02",
+  "titre": "Sous les arcades de granite",
+  "eye": [
+   -3.336,
+   -7.356,
+   1.61
+  ],
+  "look": [
+   2.483,
+   -1.623,
+   3.612
+  ],
+  "mm": 16,
+  "ev": 0.09,
+  "az": 16,
+  "alt": 24,
+  "lieu": "Église Saint-Pierre",
+  "secondes": 32.18,
+  "blender": "4.5.17 LTS",
+  "spp": 88,
+  "taille": [
+   3840,
+   2160
+  ],
+  "octets": 2919581,
+  "soleil": [
+   16.0,
+   24.000000000000004
+  ],
+  "ciel": "kloofendal_48d_partly_cloudy",
+  "exposition": 0.20000000298023224,
+  "sha256": "31730a62546eec6280851a4dabfab7e0f09ea98fc8f18bbf446237442e165260",
+  "seuil": [
+   101.173998,
+   10.310116,
+   23.795
+  ],
+  "legende": "Les arcades séparent le vaisseau principal du bas-côté. Les profils des arcs et le nombre de travées sont interprétés.",
+  "temoins": [
+   {
+    "src": "References/P362.jpg",
+    "titre": "Église Paroissiale Saint-Pierre - Mont St Michel (32106935053).jpg",
+    "auteur": "Jorge Láscar from Melbourne, Australia",
+    "licence": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:%C3%89glise_Paroissiale_Saint-Pierre_-_Mont_St_Michel_(32106935053).jpg",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+    "sha256": "3d7e0f27d648ac3571f4c36938c699325e1d7d5f2d26353c8813d02ccb19c533",
+    "sha256_inventaire": "3d7e0f27d648ac3571f4c36938c699325e1d7d5f2d26353c8813d02ccb19c533",
+    "largeur": 900,
+    "hauteur": 600,
+    "origine": "JPEG du dépôt de travail",
+    "fichier_original": "https://upload.wikimedia.org/wikipedia/commons/f/f3/%C3%89glise_Paroissiale_Saint-Pierre_-_Mont_St_Michel_%2832106935053%29.jpg"
+   }
+  ]
+ },
+ {
+  "id": "S03",
+  "titre": "Le retable et les deux verrières",
+  "eye": [
+   -0.076,
+   -1.816,
+   1.535
+  ],
+  "look": [
+   0.007,
+   4.873,
+   3.442
+  ],
+  "mm": 18,
+  "ev": -0.17,
+  "az": 42,
+  "alt": 32,
+  "lieu": "Église Saint-Pierre",
+  "secondes": 16.08,
+  "blender": "4.5.17 LTS",
+  "spp": 88,
+  "taille": [
+   3840,
+   2160
+  ],
+  "octets": 3091685,
+  "soleil": [
+   42.0,
+   32.0
+  ],
+  "ciel": "kloofendal_48d_partly_cloudy",
+  "exposition": -0.05999999865889549,
+  "sha256": "7e0ecd9e619a5057c2ee60feaf480298ff077c3ca67b5aa18e979eb553ceca04",
+  "seuil": [
+   101.173998,
+   10.310116,
+   23.795
+  ],
+  "legende": "L’état avec la croix du chœur a été retenu. Les baies de verre coloré sont reconstruites pièce par pièce. Les figures restent stylisées.",
+  "temoins": [
+   {
+    "src": "References/P374.jpg",
+    "titre": "Mont St Michel église intérieur.jpg",
+    "auteur": "Thomon",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Mont_St_Michel_%C3%A9glise_int%C3%A9rieur.jpg",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sha256": "23b789b11704e9444dad2150839a736dbe9fbc11014adcb903e549f690075bac",
+    "sha256_inventaire": "a8678bdf2667327c31f8fdd1afca0a66413a74273e41cc91425989d6df1566e2",
+    "largeur": 2048,
+    "hauteur": 1536,
+    "origine": "Commons",
+    "fichier_original": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Mont_St_Michel_%C3%A9glise_int%C3%A9rieur.jpg",
+    "etag_commons": "7ce832130240c75a41d3dce18a9e05df"
+   }
+  ]
+ },
+ {
+  "id": "S04",
+  "titre": "La chapelle latérale",
+  "eye": [
+   4.813,
+   -0.947,
+   1.497
+  ],
+  "look": [
+   5.029,
+   4.431,
+   2.196
+  ],
+  "mm": 21,
+  "ev": 0.07,
+  "az": -16,
+  "alt": 22,
+  "lieu": "Église Saint-Pierre",
+  "secondes": 16.07,
+  "blender": "4.5.17 LTS",
+  "spp": 88,
+  "taille": [
+   3840,
+   2160
+  ],
+  "octets": 2563020,
+  "soleil": [
+   -16.0,
+   22.0
+  ],
+  "ciel": "kloofendal_48d_partly_cloudy",
+  "exposition": 0.18000000715255737,
+  "sha256": "b105c5ad994029425769386d32e622c98cced1d79b1bf7f46c1a02485bf3f5a7",
+  "seuil": [
+   101.173998,
+   10.310116,
+   23.795
+  ],
+  "legende": "La niche de pierre, les cierges et les petites statues encadrent la verrière. Les inscriptions et une partie de la statuaire restent à documenter.",
+  "temoins": [
+   {
+    "src": "References/P378.jpg",
+    "titre": "Église Paroissiale Saint-Pierre - Mont St Michel (32542568660).jpg",
+    "auteur": "Jorge Láscar from Melbourne, Australia",
+    "licence": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:%C3%89glise_Paroissiale_Saint-Pierre_-_Mont_St_Michel_(32542568660).jpg",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+    "sha256": "51096d0cc95d5097e039d557a51a282d5d36d22fad3aaa357249b6851e9c4e90",
+    "sha256_inventaire": "51096d0cc95d5097e039d557a51a282d5d36d22fad3aaa357249b6851e9c4e90",
+    "largeur": 900,
+    "hauteur": 600,
+    "origine": "JPEG du dépôt de travail",
+    "fichier_original": "https://upload.wikimedia.org/wikipedia/commons/3/3b/%C3%89glise_Paroissiale_Saint-Pierre_-_Mont_St_Michel_%2832542568660%29.jpg"
+   }
+  ]
+ }
+]

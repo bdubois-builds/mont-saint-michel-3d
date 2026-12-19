@@ -1,0 +1,34 @@
+{
+ "id": "R14",
+ "titre": "Cours intérieures",
+ "lieu": "Village",
+ "eye": [
+  69,
+  -87,
+  28
+ ],
+ "look": [
+  84,
+  -71,
+  19
+ ],
+ "mm": 50,
+ "light": "matin",
+ "ev": 0,
+ "shift": 0,
+ "secondes": 76.26,
+ "blender": "4.5.17 LTS",
+ "spp": 80,
+ "taille": [
+  3840,
+  2160
+ ],
+ "octets": 3354291,
+ "soleil": [
+  -56.0,
+  47.856
+ ],
+ "ciel": "kloofendal_48d_partly_cloudy",
+ "exposition": 1.0800000429153442,
+ "sha256": "c49e321a083ec98ec19fe42783c7fa7abee289736e129f803a3e078cbd2d7d4f"
+}

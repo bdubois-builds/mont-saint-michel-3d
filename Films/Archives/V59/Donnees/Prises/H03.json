@@ -1,0 +1,34 @@
+{
+ "id": "H03",
+ "titre": "Le service sous les solives",
+ "eye": [
+  3.862,
+  0.381,
+  1.537
+ ],
+ "look": [
+  2.017,
+  4.263,
+  1.251
+ ],
+ "mm": 22,
+ "ev": 0.51,
+ "az": 288,
+ "alt": 26,
+ "lieu": "La Mère Poulard",
+ "secondes": 15.59,
+ "blender": "4.5.17 LTS",
+ "spp": 88,
+ "taille": [
+  3840,
+  2160
+ ],
+ "octets": 2646563,
+ "soleil": [
+  288.0,
+  26.0
+ ],
+ "ciel": "kloofendal_48d_partly_cloudy",
+ "exposition": 0.6200000047683716,
+ "sha256": "58626221530b8c5c054065ce88cc95ed9ca7b4a8396371493522e46c83121f5e"
+}

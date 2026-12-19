@@ -1,0 +1,34 @@
+{
+ "id": "H02",
+ "titre": "La salle au seuil de la cour",
+ "eye": [
+  0.196,
+  0.87,
+  1.536
+ ],
+ "look": [
+  0.182,
+  4.061,
+  1.475
+ ],
+ "mm": 16.5,
+ "ev": 0.27,
+ "az": 288,
+ "alt": 26,
+ "lieu": "La Mère Poulard",
+ "secondes": 15.56,
+ "blender": "4.5.17 LTS",
+ "spp": 88,
+ "taille": [
+  3840,
+  2160
+ ],
+ "octets": 2568566,
+ "soleil": [
+  288.0,
+  26.0
+ ],
+ "ciel": "kloofendal_48d_partly_cloudy",
+ "exposition": 0.3799999952316284,
+ "sha256": "7b5098de75762356e4a4f80ea7099772a513257cc06f0d48323e98ad0f3df502"
+}

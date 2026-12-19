@@ -1,0 +1,548 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f6f2e9">
+<title>Le village du Mont-Saint-Michel</title>
+<style>
+:root{--paper:#f6f2e9;--ink:#272a24;--earth:#8b4728;--light:#e0d9cb;--mist:#615f54;--line:#d7cfbf;--page:clamp(20px,3.6vw,72px);--g:clamp(23px,2.7vw,55px);--serif:'Iowan Old Style','Palatino Linotype','Book Antiqua',Palatino,Georgia,'Times New Roman',serif;--accent:#aa5830}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;margin:0}
+h1,h2,h3,p,figure{margin:0}
+a,button{color:inherit;background:none;border:0;cursor:pointer;font:inherit;text-decoration:none;padding:0;touch-action:manipulation}
+button,a,select{-webkit-tap-highlight-color:transparent}
+a:hover,button:hover{color:var(--earth)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round;flex:none;display:block}
+img{display:block;max-width:100%;user-select:none;-webkit-user-drag:none}
+.wrap{max-width:1990px;margin:auto;padding-inline:var(--page)}
+header{border-bottom:1px solid var(--line)}
+.head,.chapter,.brand,.tools,.icon,.caption,.sail,.count,.row,.index,.small,.dialogHead,.sideNav,.meta,footer,.location,.doors,.reference{display:flex;align-items:center}
+.head,.chapter,.caption,.row,.dialogHead,footer,.location,.sideNav{justify-content:space-between}
+.head{height:79px;gap:18px}
+.brand{font:normal clamp(22px,2.1vw,34px) var(--serif);gap:14px;letter-spacing:-.02em}
+.brand svg{width:69px;height:54px;color:var(--earth);stroke-width:1.3}
+.tools{gap:clamp(16px,2.8vw,46px)}
+.icon{gap:9px;min-height:40px;font-size:14px;font-weight:500;justify-content:center}
+.icons{display:none}
+#help{width:38px;margin-inline:-10px}
+#help svg{width:20px;height:20px}
+.chapter{gap:20px;margin:0 auto 22px;border-bottom:1px solid var(--line)}
+.chapter nav{display:flex;align-items:stretch;gap:clamp(22px,2.75vw,55px)}
+.chapter nav button,.chapter nav a{display:flex;align-items:center;gap:8px;font-size:15px;min-height:62px;position:relative;white-space:nowrap}
+.chapter nav button:after{content:"";position:absolute;bottom:-1px;left:0;right:0;height:2px;background:transparent}
+.chapter nav button[aria-current=true]{color:var(--earth);font-weight:550}
+.chapter nav button[aria-current=true]:after{background:currentColor}
+.chapter nav span{font-size:11px;font-weight:500;color:var(--earth);font-variant-numeric:tabular-nums;align-self:center}
+.kicker,.code,.status,.serial,.count{font-size:11px;font-weight:600;letter-spacing:.15em;text-transform:uppercase}
+.kicker,.status,.code{color:var(--earth)}
+.serial{color:var(--mist);font-weight:500}
+.compact{display:none}
+.spread{display:grid;grid-template-columns:minmax(0,1fr) clamp(252px,22vw,385px);align-items:start;gap:0 var(--g)}
+#frame{position:relative;overflow:hidden;aspect-ratio:16/9;background:#262722;touch-action:pan-y pinch-zoom;cursor:zoom-in;user-select:none;-webkit-user-select:none}
+#picture{width:100%;height:100%;object-fit:contain;pointer-events:none}
+#picture.loading{opacity:.72}
+.caption{gap:10px;min-height:61px;font-size:13px;color:var(--mist)}
+.caption .icon{font-size:13px}
+.caption span{font-variant-numeric:tabular-nums}
+.sail{gap:15px}
+.count{gap:7px;font-size:12px;letter-spacing:.07em;color:var(--mist);font-variant-numeric:tabular-nums}
+.count b{color:var(--ink)}
+.count i{font-family:var(--serif);font-size:16px;color:#98917c;font-weight:400}
+.caption button svg{width:19px}
+.sail button{height:36px;width:36px;display:grid;place-items:center;border-radius:50%;border:1px solid #bcb6a7;color:var(--ink)}
+.sail button:hover{border-color:var(--earth);color:var(--earth)}
+.sail button svg{width:21px;height:21px}
+.meta{gap:22px}
+.meta a{color:var(--earth)}
+.icon:hover span,.refLink:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+aside{grid-column:2;grid-row:1;min-width:0;padding-block:6px 20px}
+.location{gap:10px;color:var(--earth)}
+.location .kicker{letter-spacing:.14em;font-size:11px;line-height:1.5}
+.code{border-left:1px solid #c9b591;padding-left:14px;font-size:11px;line-height:1}
+h1,h2,h3{font-family:var(--serif);font-weight:normal;letter-spacing:-.026em}
+h1{font-size:clamp(33px,3vw,56px);line-height:1.045;margin:19px 0 17px;text-wrap:balance;overflow-wrap:anywhere}
+.description{line-height:1.6;color:#45463d;max-width:66ch;font-size:clamp(15px,1.09vw,19px);text-wrap:pretty}
+.note{margin-top:13px;max-width:43ch;font:italic clamp(15px,1.12vw,19px)/1.4 var(--serif);color:var(--earth)}
+.locator{font-size:13px;border-top:1px solid var(--line);margin-top:22px;padding:14px 0 0;align-items:baseline;color:var(--mist)}
+.coords{display:flex;align-items:center;flex-wrap:wrap;gap:5px 13px;font-size:12px;letter-spacing:.02em;font-variant-numeric:tabular-nums}
+.reference{margin-top:20px;width:100%;gap:14px;border-block:1px solid var(--line);padding:14px 0;text-align:left}
+.reference img,.refpic{width:90px;height:61px;object-fit:cover}
+.reference div{flex:1}
+.reference strong{font-size:14px;font-weight:550}
+.reference small{display:block;color:var(--mist);font-size:12px;margin-top:2px}
+.reference svg{width:16px}
+.doors{margin-top:18px;gap:9px;flex-wrap:wrap}
+.doors a{display:inline-flex;gap:8px;align-items:center;font-size:14px;line-height:1.4;padding:10px 0;text-align:left;color:var(--earth);font-weight:500}
+.doors a:hover{text-decoration:underline;text-underline-offset:4px}
+.doors svg{width:17px}
+#strip{display:grid;grid-template-columns:repeat(auto-fill,minmax(clamp(105px,8.2vw,152px),1fr));gap:11px;padding-block:20px 29px;border-top:1px solid var(--line);margin-top:3px}
+#strip button{position:relative;background:#282821;display:block;isolation:isolate;aspect-ratio:16/9;overflow:hidden}
+#strip img{width:100%;height:100%;object-fit:cover;opacity:.83}
+#strip button:hover img,#strip button[aria-current=true] img{opacity:1}
+#strip button[aria-current=true]{outline:2px solid var(--earth);outline-offset:2px}
+#strip button span{position:absolute;bottom:0;left:0;padding:2px 6px;background:#221f1ac4;color:white;font-weight:500;font-size:11px;letter-spacing:.06em}
+#strip button[aria-current=true] span{background:var(--earth)}
+footer{gap:10px;border-top:1px solid var(--line);font-size:12px;color:var(--mist);padding:17px 0 27px;flex-wrap:wrap}
+footer button,footer a,.refLink{text-decoration:underline;text-underline-offset:4px}
+dialog{padding:0;background:var(--paper);border:0;max-width:calc(100% - 32px);width:1040px;max-height:calc(100dvh - 46px);color:var(--ink);overscroll-behavior:contain}
+dialog::backdrop{background:rgba(19,20,17,.76)}
+.dialogHead{position:sticky;top:0;z-index:2;padding:16px 24px;border-bottom:1px solid var(--line);background:var(--paper);gap:15px}
+.dialogHead h2{font-size:clamp(24px,2.15vw,35px);line-height:1.1}
+.close{display:grid;place-items:center;width:41px;height:41px;flex-shrink:0}
+.close svg{width:24px;height:24px}
+body:has(dialog[open]){overflow:hidden}
+#tips{width:600px}
+.prose{padding:24px;line-height:1.63}
+.prose p+p{margin-top:10px}
+.prose dl{margin:0 0 20px}
+.prose dl div{display:flex;align-items:center;justify-content:space-between;padding-block:9px;border-bottom:1px solid var(--line)}
+kbd{display:inline-block;background:#efe9db;font-family:inherit;min-width:27px;text-align:center;border:1px solid var(--line);border-radius:4px;font-size:13px;padding:2px 6px}
+#mapGrid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(290px,1fr);align-items:start}
+#mapGrid figure{padding:14px;background:#ebe5d6}
+#plan{width:100%;height:auto;max-height:calc(100dvh - 278px);min-height:340px;stroke:none;overflow:hidden}
+#plan text{font-size:3.5px;font-family:Arial,sans-serif;fill:var(--mist)}
+#plan .bat{fill:#d4c7b1;stroke:#b9aa91;stroke-width:.13}
+#plan .rues,#plan .steps{stroke:#91897b;stroke-width:.77}
+#plan .steps{stroke-dasharray:.35 1}
+#plan .artere{stroke:#a6542c;stroke-width:1.3}
+#plan .marker{cursor:pointer;outline:none}
+#plan .marker circle{fill:var(--ink);stroke:var(--paper);stroke-width:.5}
+#guides{stroke:var(--ink);stroke-width:.5;fill:var(--ink);pointer-events:none}
+#plan .marker text{font-size:3.5px;fill:white;pointer-events:none;font-weight:600}
+#plan .marker:is(.selected,:hover,:focus-visible) circle{fill:var(--earth);stroke:var(--earth)}
+#plan .marker.selected text{fill:#fff}
+#verger{stroke:var(--earth);stroke-width:.75;stroke-dasharray:1.35 1.8;fill:#a6542c;fill-opacity:.09;pointer-events:none}
+#plan .marker.orchard circle{stroke:var(--paper);stroke-width:.65;stroke-dasharray:1 1.2}
+#mapGrid figcaption{font-size:12px;color:var(--mist);margin:8px 8px 0}
+#mapGrid figcaption b{font-weight:500;color:var(--earth)}
+#mapGrid figcaption a{text-decoration:underline;text-underline-offset:2px}
+#reading{display:block;margin-bottom:4px;font-variant-numeric:tabular-nums;color:var(--ink)}
+#places{max-height:calc(100dvh - 140px);overflow-y:auto;padding:0px 24px 20px}
+#places button{display:flex;width:100%;align-items:center;gap:14px;min-height:45px;font-size:14px;border-bottom:1px solid var(--line);text-align:left;line-height:1.25;padding:9px 0}
+#places button[aria-current=true],#places button.hot{color:var(--earth);font-weight:600}
+#places h3{font-size:23px;margin:18px 0 5px;line-height:1.1}
+#places button b{font-size:12px;color:var(--earth);min-width:1.4em}
+#places button span{margin-left:auto;flex-shrink:0;font-size:10px;text-transform:uppercase;letter-spacing:.06em}
+#sources{width:min(96vw,1460px)}
+#sourceGrid{display:grid;grid-template-columns:1.35fr 1fr;gap:12px;padding:20px 24px 0;align-items:stretch}
+#sourceGrid figure{min-width:0;display:flex;flex-direction:column;gap:9px}
+#sourceGrid figure>div{display:flex;flex:1;align-items:center;justify-content:center;background:#e8e2d6;overflow:hidden}
+#sourceGrid figure img{max-height:57dvh;max-width:100%;object-fit:contain}
+#sourceGrid figcaption{color:var(--earth);letter-spacing:.1em;font-size:11px;font-weight:600;text-transform:uppercase}
+#sourceBar{padding:17px 24px 24px;display:flex;align-items:center;gap:14px;justify-content:space-between;flex-wrap:wrap}
+#credit{max-width:90ch;overflow-wrap:anywhere;font-size:13px;color:var(--mist)}
+#credit a{font-size:14px;color:var(--ink);font-weight:500}
+#credit p a{font-size:inherit;color:var(--earth)}
+#credit p{margin-top:4px}
+#immersiveTools{display:none}
+body.immersive{overflow:hidden;background:#121311}
+body.immersive header,body.immersive .chapter,body.immersive aside,body.immersive .caption,body.immersive #strip,body.immersive footer{display:none}
+body.immersive .spread{display:block}
+body.immersive #frame{position:fixed;z-index:5;inset:0;width:100%;height:100dvh;background:#121311;cursor:zoom-out}
+body.immersive #immersiveTools{position:fixed;inset:0;z-index:6;pointer-events:none;display:flex;align-items:flex-end;justify-content:space-between;padding:20px 24px max(20px,env(safe-area-inset-bottom));background:linear-gradient(transparent 78%,#141512b0);gap:15px;color:#fff}
+#immersiveTools button{color:white;border:1px solid #fff8;width:42px;height:42px;pointer-events:auto;border-radius:50%;background:#221e19a6}
+#immersiveTools .close{position:absolute;right:20px;top:max(18px,env(safe-area-inset-top))}
+#immersiveTools span{font-size:clamp(18px,2vw,34px);font-family:var(--serif);text-shadow:0 1px 5px #0009;line-height:1.07}
+#immersiveTools small{display:block;margin-top:6px;font:normal 12px/1.3 -apple-system,BlinkMacSystemFont,Arial,sans-serif;letter-spacing:.02em}
+#immersiveTools button:hover{background:#161612}
+[hidden]{display:none!important}
+@media(max-width:1080px){.spread{grid-template-columns:minmax(0,1fr) 244px}.caption{min-height:56px}.serial{display:none}h1{font-size:31px;margin:14px 0}.description{font-size:15px;line-height:1.5}.reference{margin-top:15px;padding:11px 0}.reference img{width:66px;height:45px}.reference strong{font-size:13px}.doors{margin-top:10px}.meta{gap:12px}.sail{gap:9px}.locate{display:none}}
+@media(max-width:920px){.spread{display:block}.head{height:68px}.chapter{margin-bottom:17px}.chapter nav{gap:17px}.chapter nav button{min-height:55px;font-size:14px}.brand svg{width:52px}.caption{min-height:65px}.description{font-size:16px}.reference{justify-content:flex-start}.reference img{width:95px;height:57px}.reference strong{font-size:15px}h1{font-size:39px;margin-block:12px}.location{justify-content:flex-start;gap:15px}#strip{grid-template-columns:repeat(5,1fr)}.doors{margin-top:7px}.locator{margin-top:15px}.meta{gap:20px}.sail{gap:14px}}
+@media(max-width:720px){:root{--page:16px}.head{height:61px}.brand{font-size:21px;gap:9px}.brand svg{width:45px}.tools{gap:8px}.tools .icon{width:35px}.tools .icon span,#help{display:none}.tools svg{width:20px;height:20px}.chapter{margin-bottom:0;border:0}.chapter nav{display:none}.chapter .compact{display:flex;justify-content:space-between;width:100%;height:52px;align-items:center}.compact select{appearance:none;color:var(--earth);border:0;font:500 15px -apple-system,BlinkMacSystemFont,Arial,sans-serif;background:none;padding:10px 29px 10px 0;max-width:100%}.compact label{max-width:70%;position:relative;display:flex}.compact label svg{pointer-events:none;color:var(--earth);position:absolute;right:1px;top:11px}.compact .serial{display:block;letter-spacing:.1em;font-size:10px}.sail{gap:9px}.meta{gap:17px}.hd span{display:none}.sail button{width:38px;height:38px}#frame{margin-inline:calc(-1*var(--page))}.caption{min-height:64px;margin-bottom:15px;border-bottom:1px solid var(--line)}h1{font-size:clamp(31px,8vw,41px)}.note{font-size:16px}.description{font-size:15px}#strip{grid-template-columns:repeat(4,1fr);gap:8px}.coords{font-size:12px}.icon{gap:6px}.caption .icon{font-size:13px}.count{font-size:11px}.description{max-width:none}.dialogHead{padding:11px 12px 11px 16px}.prose{padding:17px;font-size:14px}dialog{max-width:calc(100% - 16px);max-height:calc(100dvh - 16px)}#mapGrid{display:flex;flex-direction:column}#mapGrid figure{width:100%}#places{max-height:none;overflow:visible;width:100%;padding-inline:17px}#plan{height:52dvh}#sourceGrid{display:flex;flex-direction:column;padding:12px 13px;gap:16px}#sourceGrid figure img{max-height:33dvh}#sourceBar{padding:6px 14px 14px}body.immersive #frame{margin:0}body.immersive #immersiveTools{padding-inline:17px}#immersiveTools .sail{gap:6px}#immersiveTools .close{right:15px}#immersiveTools button{width:38px;height:38px}}
+@media(max-width:380px){.brand{font-size:18px}.brand svg{width:39px}.tools{gap:4px}.caption .sail{gap:6px}.meta{gap:12px}#strip{grid-template-columns:repeat(3,1fr)}.compact .serial{font-size:9px}.caption .meta button span{display:none}.compact select{font-size:14px}.compact .serial{letter-spacing:.05em}}
+@media (max-height:500px) and (orientation:landscape){.head{height:48px}.brand svg{height:40px}.chapter nav button,.chapter .compact{height:42px;min-height:0}.spread,.caption{margin-inline:auto}.spread{display:block}#frame{width:auto;height:min(68dvh,54vw);margin-inline:auto}#mapGrid{display:grid;grid-template-columns:1fr 1fr}.dialogHead{padding-block:4px}#places{max-height:none;overflow:visible}}
+@media(prefers-reduced-motion:no-preference){#picture{transition:opacity .14s}#strip img,a,button{transition:color .15s,opacity .15s,border-color .15s}}
+</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+ <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+ <symbol id="back" viewBox="0 0 24 24"><path d="M21 12H4m7-7-7 7 7 7"/></symbol>
+ <symbol id="exit" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+ <symbol id="map" viewBox="0 0 24 24"><path d="m2 6 6-3 8 3 6-3v15l-6 3-8-3-6 3ZM8 3v15m8-12v15"/></symbol>
+</svg>
+<header><div class="head wrap">
+<div class="brand">
+<svg viewBox="0 0 100 64" aria-hidden="true">
+ <path d="M2 53h96m-87 5h26m4 0h42M5 52v-6l6-2 4-6 4 2 6-3 1-8 4-3 4 4v-9l6-2v-6l3 5 2-4 2 3L50 2l3 16 2-4 1 5 5-3v9h5l4 2v7l9 2v7l8-2 5 6v6M46 5h8M23 53v-7l8-4v-8l8-1v-9l18-1v12l7 2v6l7 1v9m-29 0v-7q0-6 4-6t4 6v7m-26-7h6m13-17v4m5-4v4m5-4v4m2 6v4m4-4v4m21 4v3"/>
+</svg>
+<span>Le Mont-Saint-Michel</span>
+</div>
+<div class="tools">
+ <button class="icon" id="openPlan" title="Plan du village (P)" aria-label="Plan du village"><svg aria-hidden="true"><use href="#map"/></svg><span>Plan du village</span></button>
+ <a class="icon" id="pdf" target="_blank" rel="noopener" title="Lire le carnet" aria-label="Lire le carnet" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6C8 4 5 4 2 5v14c3-1 6-1 10 1 4-2 7-2 10-1V5c-3-1-6-1-10 1v14"/></svg><span>Lire le carnet</span></a>
+ <button class="icon" id="help" aria-label="Aide à la visite" title="Aide à la visite (?)"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M9 9c0-4 6-4 6 0 0 2.3-3 2.5-3 5m0 2.6v.2"/></svg></button>
+</div></div></header>
+<main class="wrap">
+<div class="chapter">
+ <nav id="nav" aria-label="Lieux de la visite"></nav>
+ <span class="serial">Restitution 3D · V59</span>
+ <div class="compact">
+  <label><select id="mobile" aria-label="Changer de lieu"></select><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></label>
+  <span class="serial">Visite 3D · V59</span>
+ </div>
+</div>
+<div class="spread">
+ <figure>
+ <div id="frame" title="Cliquer pour agrandir">
+  <img id="picture" alt="" draggable="false">
+ </div>
+ <figcaption class="caption">
+  <div class="sail">
+   <button data-step="-1" aria-label="Vue précédente" title="Vue précédente (←)"><svg><use href="#back"/></svg></button>
+   <span class="count"><b id="i"></b><i>/</i><span id="n"></span></span>
+   <button data-step="1" aria-label="Vue suivante" title="Vue suivante (→)"><svg><use href="#arrow"/></svg></button>
+  </div>
+  <div class="meta">
+   <button class="icon" id="expand" title="Mode immersif (F)" aria-label="Mode immersif"><svg viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg><span>Agrandir</span></button>
+   <a id="hd" class="icon hd" download title="Télécharger le rendu HD" aria-label="Télécharger le rendu HD"><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg><span>Original </span>HD</a>
+  </div>
+ </figcaption>
+ </figure>
+ <aside>
+  <div class="location"><span class="kicker" id="where"></span><span class="code" id="code"></span></div>
+  <h1 id="title" aria-live="polite"></h1>
+  <p class="description" id="desc"></p>
+  <p class="note" id="note">Restitution intérieure interprétée · plan non relevé</p>
+  <button class="reference" id="openRefs" hidden>
+   <img id="refpic" alt="">
+   <div><strong id="refText"></strong><small>Comparer au rendu</small></div>
+   <svg aria-hidden="true"><use href="#arrow"/></svg>
+  </button>
+  <div class="doors" id="doors"></div>
+  <div class="locator"><div class="coords"><span id="focale"></span><span id="dimension"></span></div></div>
+ </aside>
+</div>
+<nav id="strip" aria-label="Vignettes du lieu"></nav>
+<footer>
+ <span>Le village · Atelier de restitution 3D</span>
+ <span id="resolution">Aperçus de 1 440 px</span>
+ <a id="notice" target="_blank" rel="noopener noreferrer" title="Consulter la notice de restitution (README.md)">Notice de restitution</a>
+ <button id="more">Aide et raccourcis</button>
+</footer>
+</main>
+<div id="immersiveTools">
+ <button class="close" id="reduce" aria-label="Quitter le mode immersif" title="Réduire (Échap)"><svg><use href="#exit"/></svg></button>
+ <div><span id="legend"></span><small id="immersiveNote" hidden>Restitution intérieure interprétée · plan non relevé</small></div>
+ <div class="sail">
+  <button data-step="-1" aria-label="Vue précédente"><svg><use href="#back"/></svg></button>
+  <button data-step="1" aria-label="Vue suivante"><svg><use href="#arrow"/></svg></button>
+ </div>
+</div>
+<dialog id="planDialog" aria-labelledby="plTitle">
+ <div class="dialogHead"><h2 id="plTitle">Les étapes du village</h2><button class="close" aria-label="Fermer le plan"><svg><use href="#exit"/></svg></button></div>
+ <div id="mapGrid">
+  <figure>
+   <svg id="plan" viewBox="-5 -75 175 210" aria-label="Plan des emprises et points de vue du village">
+    <defs><pattern id="grid" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" stroke="#d6cebd" stroke-width=".25" fill="none"/></pattern></defs>
+    <rect x="-5" y="-75" width="175" height="210" fill="url(#grid)"/>
+    <!--PLAN-->
+    <path d="M6 -49 9-61 12-49 9-52Z" fill="#46493a"/>
+    <text x="9" y="-64" text-anchor="middle">N</text>
+    <path d="M128 124v2h25v-2" stroke="#46493a" stroke-width=".6"/>
+    <text x="140.5" y="121" text-anchor="middle">25 m</text>
+    <path id="angle" fill="#b4612d" fill-opacity=".2" stroke="#914a27" stroke-width=".4"/>
+    <g id="verger"></g>
+    <g id="guides"></g><g id="pins"></g>
+   </svg>
+   <figcaption><span id="reading"></span><b id="grandeRue">Grande Rue en ocre. </b>Les numéros indiquent les caméras ou les entrées supposées. <span id="orchardNote" hidden>Le cercle pointillé situe le logis Tiphaine près du verger, sans attribution cadastrale. </span>Les vues lointaines figurent dans la liste.<br>Tracés du modèle · <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© contributeurs OpenStreetMap, ODbL</a> · IGN</figcaption>
+  </figure>
+  <nav id="places" aria-label="Liste des étapes"></nav>
+ </div>
+</dialog>
+<dialog id="sources" aria-labelledby="sTitle">
+ <div class="dialogHead"><h2 id="sTitle">La photographie et le modèle</h2><button class="close" aria-label="Fermer la comparaison"><svg><use href="#exit"/></svg></button></div>
+ <div id="sourceGrid">
+  <figure><figcaption>Rendu 3D · V59</figcaption><div><img id="duo" alt=""></div></figure>
+  <figure><figcaption>Photo témoin · Point de vue distinct</figcaption><div><img id="source" alt=""></div></figure>
+ </div>
+ <div id="sourceBar">
+  <div id="credit"></div>
+  <div class="sail" id="refSail"><button id="prevRef" aria-label="Photo précédente"><svg><use href="#back"/></svg></button><div class="count" id="refCount"></div><button id="nextRef" aria-label="Photo suivante"><svg><use href="#arrow"/></svg></button></div>
+ </div>
+</dialog>
+<dialog id="tips" aria-labelledby="tipTitle">
+ <div class="dialogHead"><h2 id="tipTitle">Parcourir le village</h2><button class="close" aria-label="Fermer l’aide"><svg><use href="#exit"/></svg></button></div>
+ <div class="prose">
+  <dl>
+   <div><dt>Vue précédente ou suivante</dt><dd><kbd>←</kbd> <kbd>→</kbd></dd></div>
+   <div><dt>Changer de lieu</dt><dd id="keys"></dd></div>
+   <div><dt>Plan du village</dt><dd><kbd>P</kbd></dd></div>
+   <div><dt>Agrandir la vue</dt><dd><kbd>F</kbd></dd></div>
+   <div><dt>Revenir à la visite</dt><dd><kbd>Échap</kbd></dd></div>
+  </dl>
+  <p>Sur un écran tactile, balayez l’image horizontalement pour avancer ou revenir. Touchez-la pour l’agrandir.</p>
+  <p>Sur le plan, le secteur coloré indique l’orientation de la caméra et son angle de champ horizontal. Les coordonnées se lisent dans le repère de la maquette.</p>
+  <p>Les vues sont des rendus fixes. Les liens entre la rue et les pièces proposent un parcours de visite. La distribution intérieure reste une hypothèse.</p>
+  <p id="offline"></p>
+ </div>
+</dialog>
+<noscript>Pour utiliser la visite, activez JavaScript dans votre navigateur. Les images originales sont dans le dossier Photos.</noscript>
+<script type="application/json" id="data">/*DONNEES*/</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), all=s=>Array.from(document.querySelectorAll(s));
+const {views,lieux,prefix,refs,pdf}=JSON.parse($('data').textContent);
+$('data').remove();
+const chapters=lieux.filter(g=>views.some(v=>v.lieu===g)).map(g=>({name:g,views:views.filter(v=>v.lieu===g)}));
+const ext=chapters.find(c=>c.name==='Village'), route=chapters.flatMap(c=>c.views);
+const plan=$('planDialog'),compare=$('sources'),help=$('tips'),frame=$('frame'),pic=$('picture');
+const intro=route[0], positions=new Map(), selectors=new Map(), markers=new Map(), buttons=new Map();
+let current=null,immersive=false,room=null,photoIndex=0,start=null,slideAt=0;
+function add(parent,name,txt='',cls=''){
+ const tag=document.createElement(name);
+ if(txt)tag.textContent=txt;
+ if(cls)tag.className=cls;
+ parent.append(tag);
+ return tag;
+}
+function svg(parent,tag,attrs){
+ const el=document.createElementNS('http://www.w3.org/2000/svg',tag);
+ Object.entries(attrs).forEach(([k,val])=>el.setAttribute(k,val));
+ parent.append(el);return el;
+}
+const text=(id,val)=>$(id).textContent=val,fmt=v=>String(v).padStart(2,'0');
+const selected=(b,state)=>b.setAttribute('aria-current',state?'true':'false');
+const sep=n=>Number(n).toLocaleString('fr-FR',{maximumFractionDigits:1});
+const byCode=new Map(route.map(v=>[v.id,v]));
+const isOrchard=v=>v.lieu==='Logis Tiphaine';
+const orchardLabel='Logis Tiphaine · Position indicative près du verger';
+const coord=v=>v.lieu==='Village'?v.eye:v.seuil||(isOrchard(v)?byCode.get('R16')?.look:null);
+function reading(v){
+ const pt=coord(v);
+ const repere=v.lieu==='Village'?'Caméra '+v.id:'Seuil indicatif';
+ text('reading',isOrchard(v)?orchardLabel:pt?[repere,...pt.map((n,i)=>'XYZ'[i]+' '+sep(n)+' m')].join(' · '):'');
+ // La caméra Blender utilise un capteur de 36 mm et un cadrage horizontal.
+ const path=$('angle');
+ path.removeAttribute('d');
+ if(v.lieu!=='Village'||!positions.has(v)||!(v.mm>0))return;
+ const dx=v.look[0]-pt[0],dy=pt[1]-v.look[1];
+ if(Math.hypot(dx,dy)<.01)return;
+ const a=Math.atan2(dy,dx),half=Math.atan(18/v.mm);
+ const ray=t=>[pt[0]+20*Math.cos(t),-pt[1]+20*Math.sin(t)].join(',');
+ path.setAttribute('d','M'+pt[0]+','+-pt[1]+' L'+ray(a-half)+' A20 20 0 0 1 '+ray(a+half)+' Z');
+}
+const dist=(a,b)=>a&&b?Math.hypot(a[0]-b[0],a[1]-b[1]):Infinity;
+function nearest(views,point){
+ return views.reduce((best,v)=>dist(coord(v),point)<dist(coord(best),point)?v:best,views[0]);
+}
+// Les liens changent de scène sans supposer une continuité géométrique des pièces.
+const thresholds=[
+ ['H01','R02','R03'],['S01','R15'],['T01','R16']
+].map(([id,...street])=>({
+ first:byCode.get(id),outside:street.map(k=>byCode.get(k)).filter(Boolean)
+})).filter(t=>t.first&&t.outside.length);
+const arrivals=new Map();
+function door(title,v){
+ const b=add($('doors'),'a',title);
+ b.href='#'+v.id;b.title=v.id+' · '+v.titre;
+ const ic=svg(b,'svg',{'aria-hidden':'true'});svg(ic,'use',{href:'#arrow'});
+}
+function drawDoors(){
+ $('doors').replaceChildren();
+ if(!ext)return;
+ if(current.lieu!=='Village'){
+  const place=thresholds.find(t=>t.first.lieu===current.lieu);
+  const back=arrivals.get(current.lieu)||place?.outside[0]||nearest(ext.views,coord(current));
+  door('Revenir dans la rue · '+back.id,back);
+ }else{
+  const indoors=chapters.filter(c=>c!==ext);
+  for(const c of indoors){
+   const place=thresholds.find(t=>t.first.lieu===c.name),point=coord(c.views[0]);
+   const entry=place?place.outside.includes(current):point&&current===nearest(ext.views,point);
+   if(entry)door('Visiter · '+c.name,place?.first||c.views[0]);
+  }
+ }
+ $('doors').hidden=!$('doors').childElementCount;
+}
+function attribution(parent,title,url){
+ const link=add(parent,url?'a':'span',title,url?'refLink':'');
+ if(url){link.href=url;link.target='_blank';link.rel='noopener noreferrer'}
+}
+function setPhoto(delta){
+ const refsList=current.temoins,n=refsList.length;
+ photoIndex=(photoIndex+n+delta)%n;
+ const r=refsList[photoIndex];
+ $('source').src=refs[r.src];$('source').alt=r.titre||'Photographie témoin';
+ $('duo').src=current.preview;$('duo').alt=current.titre;
+ $('credit').replaceChildren();
+ attribution($('credit'),r.titre||'Photographie témoin',r.url);
+ const credit=add($('credit'),'p');
+ if(r.auteur)credit.append(r.auteur+' · ');
+ if(r.licence||r.licence_url){
+  attribution(credit,r.licence||'Licence',r.licence_url);
+  credit.append(' · ');
+ }
+ credit.append('Copie recompressée pour la visite.');
+ $('refSail').hidden=n===1;text('refCount',fmt(photoIndex+1)+' / '+fmt(n));
+}
+function enter(v){
+ const id=route.indexOf(v);
+ if(id<0||v===current)return;
+ const arrival=thresholds.find(t=>t.first.lieu===v.lieu&&t.outside.includes(current));
+ if(arrival)arrivals.set(v.lieu,current);
+ current=v;
+ const chapter=chapters.find(c=>c.name===v.lieu),i=chapter.views.indexOf(v);
+ if(room!==chapter){
+  room=chapter;
+  selectors.forEach((b,c)=>selected(b,c===room));
+  $('mobile').value=room.name;
+  $('strip').replaceChildren();
+  room.views.forEach((q,n)=>{
+   const b=add($('strip'),'button');b.onclick=()=>go(q);b.title=q.titre;
+   b.setAttribute('aria-label',q.titre);
+   const thumb=add(b,'img');thumb.alt='';thumb.src=q.thumb;
+   add(b,'span',fmt(n+1));
+  });
+ }
+ Array.from($('strip').children).forEach((b,n)=>selected(b,n===i));
+ buttons.forEach((b,q)=>selected(b,v===q));
+ markers.forEach((g,q)=>g.classList.toggle('selected',v===q||(v.lieu!=='Village'&&v.lieu===q.lieu)));
+ text('where',v.lieu==='Village'?'Le village':v.lieu);
+ text('code',v.id);text('title',v.titre);text('legend',v.titre);
+ text('i',fmt(i+1));text('n',fmt(room.views.length));
+ text('desc',v.legende);$('immersiveNote').hidden=$('note').hidden=v.lieu==='Village';
+ reading(v);
+ text('focale',sep(v.mm)+' mm');
+ text('dimension',sep(v.w)+' × '+sep(v.h)+' px');
+ $('hd').href=prefix+'Photos/'+v.id+'.jpg';
+ $('hd').download=v.id+'.jpg';
+ if(prefix){$('hd').target='_blank';$('hd').rel='noopener'}
+ document.title=v.titre+' · Le Mont-Saint-Michel';
+ const n=v.temoins.length;
+ $('openRefs').hidden=!n;
+ if(n){
+  $('refpic').src=refs[v.temoins[0].src];
+  text('refText',n===1?'Photo témoin':n+' photos témoins');
+ }else $('refpic').removeAttribute('src');
+ drawDoors();
+ pic.classList.add('loading');
+ pic.alt=v.titre+' · '+v.lieu;pic.src=v.preview;
+ pic.decode().catch(()=>{}).finally(()=>{if(v===current)pic.classList.remove('loading')});
+ if(location.hash!=='#'+v.id){
+  try{history.replaceState(null,'','#'+v.id)}catch{location.hash=v.id}
+ }
+}
+function go(v,up=true){
+ if(plan.open)plan.close();
+ if(compare.open)compare.close();
+ enter(v);
+ if(up&&!immersive)window.scrollTo(0,0);
+}
+function step(n){
+ go(route[(route.indexOf(current)+n+route.length)%route.length],false);
+}
+function enlarge(v){
+ immersive=v;document.body.classList.toggle('immersive',v);
+ frame.title=v?'Cliquer pour revenir':'Cliquer pour agrandir';
+ if(v)$('reduce').focus({preventScroll:true});
+ else $('expand').focus({preventScroll:true});
+}
+function decodeHash(){
+ const v=byCode.get(location.hash.slice(1));
+ if(v!==current)go(v||intro);
+}
+function addMapPin(view,n,indoor){
+ const pt=coord(view);if(!pt)return;
+ const [x0,y0]=pt,x=x0,y=-y0;
+ if(x< -2||x>166||y< -70||y>129)return;
+ let tx=x,ty=y,found=false;
+ for(let r=0;r<66&&!found;r+=4.75){
+  for(let k=0;k<24&&!found;k++){
+   const angle=k*Math.PI/12;
+   tx=x+r*Math.cos(angle);ty=y+r*Math.sin(angle);
+   found=tx>=1&&tx<=164&&ty>=-69&&ty<=128&&!(tx<18&&ty<-42)&&!(tx>121&&ty>115)&&
+    !Array.from(positions.values()).some(other=>Math.hypot(tx-other[0],ty-other[1])<10.4);
+  }
+ }
+ positions.set(view,[tx,ty]);
+ const orchard=isOrchard(view);
+ const label=orchard?orchardLabel:(indoor?view.lieu+' · Seuil estimé':view.titre)+' · X '+sep(x0)+' m · Y '+sep(y0)+' m';
+ const g=svg($('pins'),'g',{class:orchard?'marker orchard':'marker',tabindex:'0',role:'button','aria-label':fmt(n)+' '+label});
+ g.onclick=()=>go(view);
+ g.onkeydown=e=>{if(['Enter',' '].includes(e.key)){e.preventDefault();go(view)}};
+ if(orchard){
+  $('orchardNote').hidden=false;
+  svg($('verger'),'circle',{cx:x,cy:y,r:Math.max(11,Math.hypot(tx-x,ty-y)+6)});
+ }else if(Math.hypot(tx-x,ty-y)>1){
+  svg($('guides'),'line',{x1:x,y1:y,x2:tx,y2:ty});svg($('guides'),'circle',{cx:x,cy:y,r:1.1});
+ }
+ svg(g,'circle',{cx:tx,cy:ty,r:'4.65'});
+ svg(g,'text',{x:tx,y:ty+1.2,'text-anchor':'middle'}).textContent=fmt(n);
+ svg(g,'title',{}).textContent=label;
+ markers.set(view,g);
+ const b=buttons.get(view);
+ b.title=label;
+ function hot(on){reading(on?view:current);b.classList.toggle('hot',on);g.classList.toggle('selected',on||view===current||(indoor&&current?.lieu===view.lieu))}
+ for(const el of [g,b]){
+  el.addEventListener('mouseenter',()=>hot(true));
+  el.addEventListener('mouseleave',()=>hot(false));
+  el.addEventListener('focus',()=>hot(true));
+  el.addEventListener('blur',()=>hot(false));
+ }
+}
+let station=0;
+$('grandeRue').hidden=!$('plan').querySelector('.artere');
+chapters.forEach((chapter,j)=>{
+ const indoor=chapter.name!=='Village';
+ const b=add($('nav'),'button');add(b,'span',fmt(j+1));b.append(indoor?chapter.name:'Dans les rues');
+ const option=add($('mobile'),'option',fmt(j+1)+'  ·  '+(indoor?chapter.name:'Dans les rues'));option.value=chapter.name;
+ selectors.set(chapter,b);b.onclick=()=>go(chapter.views[0]);
+ if(j)$('keys').append(' ');add($('keys'),'kbd',String(j+1));
+ add($('places'),'h3',indoor?chapter.name:'Dans les rues');
+ chapter.views.forEach((v,i)=>{
+  if(!indoor||i===0)station++;
+  const e=add($('places'),'button');add(e,'b',fmt(station));e.append(v.titre);
+  e.onclick=()=>go(v);buttons.set(v,e);
+  if(!indoor||i===0)addMapPin(v,station,indoor);
+  if(!indoor&&!positions.has(v))add(e,'span','Hors plan');
+ });
+});
+$('mobile').onchange=e=>go(chapters.find(c=>c.name===e.target.value).views[0]);
+if(pdf){$('pdf').href=prefix+'Carnet.pdf';$('pdf').hidden=false}
+$('notice').href=prefix+'README.md';
+text('resolution','Aperçus jusqu’à 1 440 px · HD '+(prefix?'en ligne':'dans le dossier Photos'));
+text('offline','La visite et ses aperçus fonctionnent hors ligne. '+(prefix?'Les liens HD et le carnet ouvrent les documents en ligne.':'Pour ouvrir les originaux, conservez la galerie et le dossier Photos au même endroit.'));
+$('openRefs').onclick=()=>{photoIndex=0;setPhoto(0);compare.showModal();compare.scrollTop=0};
+$('prevRef').onclick=()=>setPhoto(-1);$('nextRef').onclick=()=>setPhoto(1);
+$('openPlan').onclick=()=>{
+ plan.showModal();plan.scrollTop=0;
+ const nav=$('places'),b=buttons.get(current);
+ nav.scrollTop=nav.scrollHeight>nav.clientHeight?b.offsetTop-nav.offsetTop-60:0;
+};
+$('help').onclick=$('more').onclick=()=>help.showModal();
+for(const d of [compare,plan,help]){
+ d.querySelector('.close').onclick=()=>d.close();
+ d.addEventListener('click',e=>{
+  const r=d.getBoundingClientRect();
+  if(e.target===d&&(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom))d.close();
+ });
+}
+all('[data-step]').forEach(b=>b.onclick=()=>step(Number(b.dataset.step)));
+$('expand').onclick=()=>enlarge(true);$('reduce').onclick=()=>enlarge(false);
+frame.onclick=()=>{if(performance.now()-slideAt>390)enlarge(!immersive)};
+frame.onpointerdown=e=>{start=e.isPrimary&&e.button===0?[e.clientX,e.clientY]:null};
+frame.onpointercancel=()=>{start=null};
+frame.onpointerup=e=>{
+ if(!start)return;
+ const x=e.clientX-start[0],y=e.clientY-start[1];start=null;
+ if(Math.abs(x)>45&&Math.abs(x)>Math.abs(y)*1.45){slideAt=performance.now();step(x<0?1:-1)}
+};
+window.addEventListener('keydown',e=>{
+ if(e.altKey||e.ctrlKey||e.metaKey||e.target.tagName==='SELECT')return;
+ const key=e.key.toLowerCase(),dir=key==='arrowleft'?-1:key==='arrowright'?1:0;
+ if(compare.open){if(dir)setPhoto(dir);return}
+ if(plan.open||help.open)return;
+ if(dir){e.preventDefault();step(dir);return}
+ if(key==='escape'&&immersive)enlarge(false);
+ if(key==='f')enlarge(!immersive);
+ if(key==='p')$('openPlan').click();
+ if(key==='?')help.showModal();
+ if(key>='1'&&key<='9'&&chapters[Number(key)-1])go(chapters[Number(key)-1].views[0]);
+});
+window.addEventListener('hashchange',decodeHash);decodeHash();
+</script>
+</body>
+</html>

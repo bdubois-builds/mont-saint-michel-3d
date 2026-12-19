@@ -1,0 +1,4839 @@
+{
+ "sondes": [
+  [
+   "w34589636",
+   3,
+   "sol",
+   "Pavés et marches • réseau public",
+   2e-05,
+   0.992
+  ],
+  [
+   "w34589637",
+   18,
+   "sol",
+   "Pavés et marches • réseau public",
+   -3e-05,
+   1.0
+  ],
+  [
+   "w34589637",
+   56,
+   "sol",
+   "Pavés des venelles et courtines • 4",
+   -0.0,
+   1.0
+  ],
+  [
+   "w34589637",
+   65,
+   "sol",
+   "Pavés des venelles et courtines • 4",
+   5e-05,
+   1.0
+  ],
+  [
+   "w34589637",
+   91,
+   "sol",
+   "Pavés des venelles et courtines • 4",
+   3e-05,
+   1.0
+  ],
+  [
+   "w34589641",
+   8,
+   "sol",
+   "Pavés des venelles et courtines • 4",
+   5e-05,
+   0.999
+  ],
+  [
+   "w34589641",
+   39,
+   "sol",
+   "Pavés des venelles et courtines • 5",
+   -2e-05,
+   0.839
+  ],
+  [
+   "w34589644",
+   18,
+   "sol",
+   "Pavés des venelles et courtines • 4",
+   -3e-05,
+   0.992
+  ],
+  [
+   "w34589644",
+   22,
+   "sol",
+   "Pavés et marches • réseau public",
+   -3e-05,
+   0.994
+  ],
+  [
+   "w34589645",
+   36,
+   "sol",
+   "Pavés et marches • réseau public",
+   2e-05,
+   0.997
+  ],
+  [
+   "w34589645",
+   74,
+   "sol",
+   "Pavés et marches • réseau public",
+   1e-05,
+   0.998
+  ],
+  [
+   "w41663217",
+   11,
+   "sol",
+   "Dalles de passage • 4",
+   -3e-05,
+   0.996
+  ],
+  [
+   "w41663217",
+   24,
+   "sol",
+   "Pavés et marches • réseau public",
+   -0.0,
+   0.998
+  ],
+  [
+   "w41663217",
+   49,
+   "sol",
+   "Pavés et marches • réseau public",
+   3e-05,
+   0.996
+  ],
+  [
+   "w41663217",
+   54,
+   "sol",
+   "Dalles de passage • 4",
+   1e-05,
+   0.749
+  ],
+  [
+   "w41663630",
+   1,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   -3e-05,
+   0.963
+  ],
+  [
+   "w41663631",
+   187,
+   "sol",
+   "Pavés et marches • réseau public",
+   -5e-05,
+   0.998
+  ],
+  [
+   "w41663631",
+   308,
+   "sol",
+   "Pavés et marches • réseau public",
+   3e-05,
+   0.987
+  ],
+  [
+   "w41665111",
+   2,
+   "sol",
+   "Pavés des venelles et courtines • 3",
+   4e-05,
+   0.992
+  ],
+  [
+   "w41665654",
+   8,
+   "sol",
+   "Pavés et marches • réseau public",
+   -2e-05,
+   1.0
+  ],
+  [
+   "w41665654",
+   16,
+   "sol",
+   "Pavés et marches • réseau public",
+   -5e-05,
+   1.0
+  ],
+  [
+   "w41665654",
+   37,
+   "sol",
+   "Pavés et marches • réseau public",
+   4e-05,
+   1.0
+  ],
+  [
+   "w41665999",
+   29,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   2e-05,
+   0.946
+  ],
+  [
+   "w41665999",
+   30,
+   "sol",
+   "Pavés et marches • réseau public",
+   -3e-05,
+   1.0
+  ],
+  [
+   "w41666000",
+   7,
+   "sol",
+   "Pavés et marches • réseau public",
+   2e-05,
+   1.0
+  ],
+  [
+   "w41666008",
+   10,
+   "sol",
+   "Pavés et marches • réseau public",
+   0.0,
+   0.998
+  ],
+  [
+   "w41666845",
+   40,
+   "sol",
+   "Pavés et marches • réseau public",
+   -5e-05,
+   0.988
+  ],
+  [
+   "w41666847",
+   7,
+   "sol",
+   "Pavés et marches • réseau public",
+   3e-05,
+   0.995
+  ],
+  [
+   "w41667863",
+   50,
+   "sol",
+   "Pavés et marches • réseau public",
+   -4e-05,
+   0.999
+  ],
+  [
+   "w41667868",
+   468,
+   "sol",
+   "Pavés des venelles et courtines • 6",
+   3e-05,
+   0.982
+  ],
+  [
+   "w41667879",
+   2,
+   "sol",
+   "Pavés et marches • réseau public",
+   3e-05,
+   0.992
+  ],
+  [
+   "w41667881",
+   0,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   -0.00054,
+   1.0
+  ],
+  [
+   "w41667881",
+   1,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   4e-05,
+   1.0
+  ],
+  [
+   "w41667881",
+   2,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   4e-05,
+   1.0
+  ],
+  [
+   "w41667881",
+   3,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   -2e-05,
+   0.998
+  ],
+  [
+   "w41667881",
+   4,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   2e-05,
+   1.0
+  ],
+  [
+   "w41667881",
+   5,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   -0.0,
+   1.0
+  ],
+  [
+   "w41667881",
+   6,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   1e-05,
+   0.996
+  ],
+  [
+   "w41667881",
+   7,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   -4e-05,
+   1.0
+  ],
+  [
+   "w41667881",
+   8,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   3e-05,
+   0.999
+  ],
+  [
+   "w41667881",
+   9,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   0.0,
+   1.0
+  ],
+  [
+   "w41667881",
+   10,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   0.0,
+   1.0
+  ],
+  [
+   "w41667881",
+   11,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   2e-05,
+   0.748
+  ],
+  [
+   "w41667881",
+   12,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   -0.0,
+   0.996
+  ],
+  [
+   "w41667881",
+   13,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   0.0,
+   0.999
+  ],
+  [
+   "w41667881",
+   14,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   4e-05,
+   1.0
+  ],
+  [
+   "w41667881",
+   15,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   -2e-05,
+   1.0
+  ],
+  [
+   "w41667881",
+   16,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   2e-05,
+   1.0
+  ],
+  [
+   "w41667881",
+   17,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   -5e-05,
+   1.0
+  ],
+  [
+   "w41667881",
+   18,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   -5e-05,
+   1.0
+  ],
+  [
+   "w41667881",
+   19,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   0.0,
+   0.663
+  ],
+  [
+   "w41667881",
+   20,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   1e-05,
+   0.833
+  ],
+  [
+   "w41667881",
+   21,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   2e-05,
+   0.983
+  ],
+  [
+   "w41667881",
+   22,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   2e-05,
+   0.77
+  ],
+  [
+   "w41667881",
+   23,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   2e-05,
+   1.0
+  ],
+  [
+   "w41667881",
+   24,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   -4e-05,
+   1.0
+  ],
+  [
+   "w41667881",
+   25,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   2e-05,
+   1.0
+  ],
+  [
+   "w41667881",
+   26,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   5e-05,
+   0.995
+  ],
+  [
+   "w41667881",
+   27,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   -3e-05,
+   0.998
+  ],
+  [
+   "w41667881",
+   28,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   2e-05,
+   1.0
+  ],
+  [
+   "w41667881",
+   29,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   -5e-05,
+   1.0
+  ],
+  [
+   "w41667881",
+   30,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   -5e-05,
+   1.0
+  ],
+  [
+   "w41667881",
+   31,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   -4e-05,
+   0.995
+  ],
+  [
+   "w41667881",
+   32,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   -4e-05,
+   1.0
+  ],
+  [
+   "w41667881",
+   33,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   3e-05,
+   0.999
+  ],
+  [
+   "w41667881",
+   34,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   -3e-05,
+   1.0
+  ],
+  [
+   "w41668723",
+   12,
+   "sol",
+   "Pavés et marches • réseau public",
+   -3e-05,
+   0.996
+  ],
+  [
+   "w41669738",
+   79,
+   "sol",
+   "Pavés des venelles et courtines • 4",
+   -5e-05,
+   0.986
+  ],
+  [
+   "w41669745",
+   22,
+   "sol",
+   "Pavés des venelles et courtines • 4",
+   0.01221,
+   0.999
+  ],
+  [
+   "w41669745",
+   23,
+   "sol",
+   "Pavés des venelles et courtines • 4",
+   0.00888,
+   0.999
+  ],
+  [
+   "w41669745",
+   24,
+   "sol",
+   "Pavés des venelles et courtines • 4",
+   0.00193,
+   0.999
+  ],
+  [
+   "w41669745",
+   25,
+   "sol",
+   "Pavés des venelles et courtines • 4",
+   0.00047,
+   0.998
+  ],
+  [
+   "w41669745",
+   26,
+   "sol",
+   "Pavés des venelles et courtines • 4",
+   0.00108,
+   0.998
+  ],
+  [
+   "w41669745",
+   27,
+   "sol",
+   "Pavés des venelles et courtines • 4",
+   0.01329,
+   0.997
+  ],
+  [
+   "w41669745",
+   28,
+   "sol",
+   "Pavés et marches • réseau public",
+   5e-05,
+   0.999
+  ],
+  [
+   "w41669745",
+   44,
+   "sol",
+   "Pavés et marches • réseau public",
+   -3e-05,
+   0.999
+  ],
+  [
+   "w41669746",
+   45,
+   "sol",
+   "Pavés et marches • réseau public",
+   4e-05,
+   0.994
+  ],
+  [
+   "w41669746",
+   47,
+   "sol",
+   "Pavés et marches • réseau public",
+   -4e-05,
+   0.994
+  ],
+  [
+   "w41676646",
+   22,
+   "sol",
+   "Pavés des venelles et courtines • 4",
+   -2e-05,
+   0.998
+  ],
+  [
+   "w50505939",
+   6,
+   "sol",
+   "Pavés des venelles et courtines • 5",
+   -4e-05,
+   0.997
+  ],
+  [
+   "w50505939",
+   11,
+   "sol",
+   "Pavés des venelles et courtines • 4",
+   -2e-05,
+   0.992
+  ],
+  [
+   "w71128553",
+   13,
+   "sol",
+   "Pavés des venelles et courtines • 4",
+   2e-05,
+   0.999
+  ],
+  [
+   "w71128567",
+   18,
+   "sol",
+   "Pavés et marches • réseau public",
+   1e-05,
+   0.997
+  ],
+  [
+   "w71128585",
+   6,
+   "sol",
+   "Pavés et marches • réseau public",
+   4e-05,
+   1.0
+  ],
+  [
+   "w71128587",
+   7,
+   "sol",
+   "Pavés des venelles et courtines • 4",
+   -4e-05,
+   0.714
+  ],
+  [
+   "w211285902",
+   11,
+   "sol",
+   "Pavés et marches • réseau public",
+   -2e-05,
+   0.998
+  ],
+  [
+   "w211319851",
+   8,
+   "sol",
+   "Pavés des venelles et courtines • 4",
+   -2e-05,
+   1.0
+  ],
+  [
+   "w537969270",
+   4,
+   "sol",
+   "Pavés et marches • réseau public",
+   3e-05,
+   1.0
+  ],
+  [
+   "w537969270",
+   9,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   3e-05,
+   0.988
+  ],
+  [
+   "w537969285",
+   0,
+   "sol",
+   "Pavés et marches • réseau public",
+   -1e-05,
+   0.997
+  ],
+  [
+   "w547762252",
+   5,
+   "sol",
+   "Pavés et marches • réseau public",
+   4e-05,
+   1.0
+  ],
+  [
+   "w547762253",
+   15,
+   "sol",
+   "Pavés et marches • réseau public",
+   4e-05,
+   0.996
+  ],
+  [
+   "w547762253",
+   64,
+   "sol",
+   "Pavés des venelles et courtines • 4",
+   -5e-05,
+   0.996
+  ],
+  [
+   "w547762253",
+   73,
+   "sol",
+   "Pavés des venelles et courtines • 4",
+   0.0,
+   0.657
+  ],
+  [
+   "w947821854",
+   6,
+   "sol",
+   "Pavés et marches • réseau public",
+   -0.0,
+   0.999
+  ],
+  [
+   "w947914792",
+   44,
+   "sol",
+   "Pavés des venelles et courtines • 4",
+   1e-05,
+   0.988
+  ],
+  [
+   "w947914792",
+   63,
+   "sol",
+   "Pavés des venelles et courtines • 5",
+   -0.0,
+   0.995
+  ],
+  [
+   "w948229043",
+   7,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   -0.00054,
+   1.0
+  ],
+  [
+   "w948247971",
+   42,
+   "sol",
+   "Pavés et marches • réseau public",
+   -1e-05,
+   0.999
+  ],
+  [
+   "w948247971",
+   53,
+   "sol",
+   "Pavés et marches • réseau public",
+   -1e-05,
+   0.999
+  ],
+  [
+   "w948247971",
+   61,
+   "sol",
+   "Pavés des venelles et courtines • 4",
+   -2e-05,
+   0.999
+  ],
+  [
+   "w948247974",
+   7,
+   "sol",
+   "Pavés et marches • réseau public",
+   -0.0,
+   1.0
+  ],
+  [
+   "w948247978",
+   3,
+   "sol",
+   "Pavés des venelles et courtines • 4",
+   5e-05,
+   1.0
+  ],
+  [
+   "w948247978",
+   6,
+   "sol",
+   "Pavés et marches • réseau public",
+   -3e-05,
+   0.997
+  ],
+  [
+   "w948249092",
+   0,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   -3e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   1,
+   "sol",
+   "Pierres de sentier • 5",
+   -2e-05,
+   0.999
+  ],
+  [
+   "w948249092",
+   2,
+   "sol",
+   "Pierres de sentier • 4",
+   4e-05,
+   0.998
+  ],
+  [
+   "w948249092",
+   3,
+   "sol",
+   "Pierres de sentier • 4",
+   -4e-05,
+   0.999
+  ],
+  [
+   "w948249092",
+   4,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -5e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.0,
+   1.0
+  ],
+  [
+   "w948249092",
+   6,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   1e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   7,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   3e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   8,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   3e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   9,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -0.0,
+   1.0
+  ],
+  [
+   "w948249092",
+   10,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -0.0,
+   1.0
+  ],
+  [
+   "w948249092",
+   11,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -0.0,
+   1.0
+  ],
+  [
+   "w948249092",
+   12,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -4e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   13,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   2e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   14,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -3e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   15,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -3e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   16,
+   "sol",
+   "Pierres de sentier • 4",
+   -1e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   17,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -4e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   18,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -4e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   19,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   4e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   20,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   4e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   21,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   1e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   22,
+   "sol",
+   "Pierres de sentier • 4",
+   2e-05,
+   0.999
+  ],
+  [
+   "w948249092",
+   23,
+   "sol",
+   "Pierres de sentier • 4",
+   2e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   24,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -1e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   25,
+   "sol",
+   "Pierres de sentier • 4",
+   -1e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   26,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   2e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   27,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -2e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   28,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -2e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   29,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -2e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   30,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.0,
+   1.0
+  ],
+  [
+   "w948249092",
+   31,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.0,
+   1.0
+  ],
+  [
+   "w948249092",
+   32,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -2e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   33,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.0,
+   1.0
+  ],
+  [
+   "w948249092",
+   34,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.0,
+   1.0
+  ],
+  [
+   "w948249092",
+   35,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -3e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   36,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -3e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   37,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -3e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   38,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -3e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   39,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   3e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   40,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   3e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   41,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   3e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   42,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.0,
+   1.0
+  ],
+  [
+   "w948249092",
+   43,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.0,
+   1.0
+  ],
+  [
+   "w948249092",
+   44,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.0,
+   1.0
+  ],
+  [
+   "w948249092",
+   45,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   4e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   46,
+   "sol",
+   "Pierres de sentier • 4",
+   0.0,
+   0.999
+  ],
+  [
+   "w948249092",
+   47,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   1e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   48,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   3e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   49,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   3e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   50,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -3e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   51,
+   "sol",
+   "Pierres de sentier • 4",
+   -2e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   52,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   5e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   53,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   5e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   54,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -4e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   55,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -4e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   56,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -4e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   57,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.0,
+   1.0
+  ],
+  [
+   "w948249092",
+   58,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.0,
+   1.0
+  ],
+  [
+   "w948249092",
+   59,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   5e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   60,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   5e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   61,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   4e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   62,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   4e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   63,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   4e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   64,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   5e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   65,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   5e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   66,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -3e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   67,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -3e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   68,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   2e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   69,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   2e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   70,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   4e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   71,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   4e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   72,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   4e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   73,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   4e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   74,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   3e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   75,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   3e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   76,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   1e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   77,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   1e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   78,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   3e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   79,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   3e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   80,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -2e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   81,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -2e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   82,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -1e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   83,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -2e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   84,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -2e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   85,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -0.0,
+   1.0
+  ],
+  [
+   "w948249092",
+   86,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -2e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   87,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -2e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   88,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   4e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   89,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -2e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   90,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -2e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   91,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   3e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   92,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   3e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   93,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -2e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   94,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -2e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   95,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   1e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   96,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   1e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   97,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -1e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   98,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -0.0,
+   1.0
+  ],
+  [
+   "w948249092",
+   99,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -0.0,
+   1.0
+  ],
+  [
+   "w948249092",
+   100,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -1e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   101,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -1e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   102,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -3e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   103,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -5e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   104,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -5e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   105,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -4e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   106,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -3e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   107,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   2e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   108,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   4e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   109,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -1e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   110,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -1e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   111,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -3e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   112,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   1e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   113,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   4e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   114,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -5e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   115,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   5e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   116,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   5e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   117,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -3e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   118,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -2e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   119,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -2e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   120,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   2e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   121,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   2e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   122,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   3e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   123,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -3e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   124,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   2e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   125,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   2e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   126,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   5e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   127,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   2e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   128,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   2e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   129,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   5e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   130,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -2e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   131,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.0,
+   1.0
+  ],
+  [
+   "w948249092",
+   132,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.0,
+   1.0
+  ],
+  [
+   "w948249092",
+   133,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -1e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   134,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -1e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   135,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -1e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   136,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   2e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   137,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   2e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   138,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -1e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   139,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -1e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   140,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   4e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   141,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   4e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   142,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   1e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   143,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   1e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   144,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -2e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   145,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -2e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   146,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   3e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   147,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   3e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   148,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   5e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   149,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -2e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   150,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -2e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   151,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   1e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   152,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   1e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   153,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   4e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   154,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -1e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   155,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -1e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   156,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -1e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   157,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   3e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   158,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   3e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   159,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   2e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   160,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   2e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   161,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   2e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   162,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   4e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   163,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   4e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   164,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   4e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   165,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.0,
+   1.0
+  ],
+  [
+   "w948249092",
+   166,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.0,
+   1.0
+  ],
+  [
+   "w948249092",
+   167,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -4e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   168,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -4e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   169,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   3e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   170,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   3e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   171,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   3e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   172,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   5e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   173,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -2e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   174,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.0,
+   1.0
+  ],
+  [
+   "w948249092",
+   175,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   2e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   176,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   5e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   177,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -4e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   178,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   4e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   179,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -0.0,
+   1.0
+  ],
+  [
+   "w948249092",
+   180,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -0.0,
+   1.0
+  ],
+  [
+   "w948335742",
+   6,
+   "sol",
+   "Pavés des venelles et courtines • 4",
+   2e-05,
+   0.657
+  ],
+  [
+   "w948335742",
+   18,
+   "sol",
+   "Pavés des venelles et courtines • 4",
+   5e-05,
+   0.993
+  ],
+  [
+   "w948341885",
+   2,
+   "sol",
+   "Pavés des venelles et courtines • 4",
+   -3e-05,
+   0.997
+  ],
+  [
+   "w948341885",
+   42,
+   "sol",
+   "Pavés et marches • réseau public",
+   5e-05,
+   1.0
+  ],
+  [
+   "w948341885",
+   148,
+   "sol",
+   "Pavés et marches • réseau public",
+   -2e-05,
+   0.993
+  ],
+  [
+   "w948342896",
+   5,
+   "sol",
+   "Pavés et marches • réseau public",
+   -0.01335,
+   0.999
+  ],
+  [
+   "w948342896",
+   6,
+   "sol",
+   "Pavés et marches • réseau public",
+   -0.01358,
+   0.999
+  ],
+  [
+   "w948342896",
+   7,
+   "sol",
+   "Pavés et marches • réseau public",
+   -0.00543,
+   0.999
+  ],
+  [
+   "w948342896",
+   8,
+   "sol",
+   "Pavés et marches • réseau public",
+   -0.00507,
+   0.999
+  ],
+  [
+   "w948342896",
+   9,
+   "sol",
+   "Pavés et marches • réseau public",
+   -0.00421,
+   0.999
+  ],
+  [
+   "w948342896",
+   10,
+   "sol",
+   "Pavés et marches • réseau public",
+   -0.0041,
+   0.999
+  ],
+  [
+   "w948342896",
+   11,
+   "sol",
+   "Pavés et marches • réseau public",
+   0.00138,
+   1.0
+  ],
+  [
+   "w948342896",
+   12,
+   "sol",
+   "Pavés et marches • réseau public",
+   0.00415,
+   0.999
+  ],
+  [
+   "w948587905",
+   0,
+   "sol",
+   "Pavés des venelles et courtines • 5",
+   -2e-05,
+   0.839
+  ],
+  [
+   "w948587915",
+   4,
+   "sol",
+   "Pavés et marches • réseau public",
+   -0.0,
+   0.998
+  ],
+  [
+   "w948597646",
+   11,
+   "sol",
+   "Pavés et marches • réseau public",
+   2e-05,
+   0.99
+  ],
+  [
+   "w948629877",
+   25,
+   "sol",
+   "Pavés et marches • réseau public",
+   -3e-05,
+   0.999
+  ],
+  [
+   "w948635360",
+   7,
+   "sol",
+   "V24 • 01   Allées de granite décomposé",
+   0.00344,
+   0.999
+  ],
+  [
+   "w948635360",
+   8,
+   "sol",
+   "V24 • 04   Croix et emmarchement • arêtes",
+   0.1671,
+   1.0
+  ],
+  [
+   "w948635360",
+   9,
+   "sol",
+   "V24 • 01   Allées de granite décomposé",
+   0.0214,
+   0.995
+  ],
+  [
+   "w948635360",
+   10,
+   "sol",
+   "V24 • 01   Allées de granite décomposé",
+   4e-05,
+   0.995
+  ],
+  [
+   "w948635360",
+   11,
+   "sol",
+   "V24 • 01   Allées de granite décomposé",
+   -0.085,
+   0.999
+  ],
+  [
+   "w948635360",
+   12,
+   "sol",
+   "V24 • 04   Croix et emmarchement • arêtes",
+   0.0909,
+   1.0
+  ],
+  [
+   "w948635360",
+   13,
+   "sol",
+   "V24 • 04   Croix et emmarchement • arêtes",
+   0.0719,
+   1.0
+  ],
+  [
+   "w948635367",
+   2,
+   "sol",
+   "Pavés et marches • réseau public",
+   3e-05,
+   0.99
+  ],
+  [
+   "w948635370",
+   39,
+   "sol",
+   "V24 • 04   Croix et emmarchement • arêtes",
+   0.0719,
+   1.0
+  ],
+  [
+   "w948635372",
+   39,
+   "sol",
+   "Pavés et marches • réseau public",
+   1e-05,
+   0.991
+  ],
+  [
+   "w948635373",
+   0,
+   "sol",
+   "Pavés et marches • réseau public",
+   1e-05,
+   1.0
+  ],
+  [
+   "w948635374",
+   9,
+   "sol",
+   "Pavés et marches • réseau public",
+   1e-05,
+   1.0
+  ],
+  [
+   "w948640439",
+   19,
+   "sol",
+   "Pavés et marches • réseau public",
+   1e-05,
+   0.997
+  ],
+  [
+   "w948645126",
+   0,
+   "sol",
+   "Pavés et marches • réseau public",
+   2e-05,
+   1.0
+  ],
+  [
+   "w948645139",
+   19,
+   "sol",
+   "Pavés et marches • réseau public",
+   -2e-05,
+   0.993
+  ],
+  [
+   "w948840565",
+   5,
+   "sol",
+   "Pavés et marches • réseau public",
+   -3e-05,
+   1.0
+  ],
+  [
+   "w948840570",
+   11,
+   "sol",
+   "Pavés des venelles et courtines • 4",
+   -4e-05,
+   0.999
+  ],
+  [
+   "w948840570",
+   15,
+   "sol",
+   "Pavés des venelles et courtines • 5",
+   2e-05,
+   0.999
+  ],
+  [
+   "w948846342",
+   4,
+   "sol",
+   "Pavés des venelles et courtines • 6",
+   -1e-05,
+   0.991
+  ],
+  [
+   "w948846342",
+   6,
+   "sol",
+   "Pavés des venelles et courtines • 5",
+   -1e-05,
+   0.956
+  ],
+  [
+   "w948846343",
+   7,
+   "sol",
+   "Pavés des venelles et courtines • 3",
+   -2e-05,
+   0.999
+  ],
+  [
+   "w948956206",
+   32,
+   "sol",
+   "Pavés et marches • réseau public",
+   1e-05,
+   1.0
+  ],
+  [
+   "w948973056",
+   6,
+   "sol",
+   "Pavés et marches • réseau public",
+   4e-05,
+   0.999
+  ],
+  [
+   "w948973056",
+   53,
+   "sol",
+   "Pavés et marches • réseau public",
+   -1e-05,
+   1.0
+  ],
+  [
+   "w948973056",
+   159,
+   "sol",
+   "Pavés et marches • réseau public",
+   4e-05,
+   1.0
+  ],
+  [
+   "w948973056",
+   186,
+   "sol",
+   "Pavés et marches • réseau public",
+   -0.0,
+   1.0
+  ],
+  [
+   "w948976177",
+   4,
+   "sol",
+   "Pavés des venelles et courtines • 4",
+   -5e-05,
+   0.99
+  ],
+  [
+   "w948976177",
+   20,
+   "sol",
+   "Pavés des venelles et courtines • 4",
+   -3e-05,
+   0.989
+  ],
+  [
+   "w949028511",
+   7,
+   "sol",
+   "Pavés taillés • Avancée et Grande Rue.005",
+   -4e-05,
+   0.992
+  ],
+  [
+   "w949032468",
+   39,
+   "sol",
+   "Pavés et marches • réseau public",
+   5e-05,
+   0.992
+  ],
+  [
+   "w949032468",
+   52,
+   "sol",
+   "Pavés des venelles et courtines • 4",
+   2e-05,
+   0.9
+  ],
+  [
+   "w949032470",
+   10,
+   "sol",
+   "Pavés des venelles et courtines • 4",
+   1e-05,
+   0.987
+  ],
+  [
+   "w949032472",
+   1,
+   "sol",
+   "Pavés des venelles et courtines • 4",
+   4e-05,
+   0.995
+  ],
+  [
+   "w949128743",
+   135,
+   "sol",
+   "Pavés des venelles et courtines • 4",
+   5e-05,
+   0.828
+  ],
+  [
+   "w949128743",
+   198,
+   "sol",
+   "Pavés des venelles et courtines • 4",
+   -2e-05,
+   0.999
+  ],
+  [
+   "w949131545",
+   17,
+   "sol",
+   "Pavés des venelles et courtines • 4",
+   3e-05,
+   0.999
+  ],
+  [
+   "w949317396",
+   23,
+   "sol",
+   "Pavés des venelles et courtines • 4",
+   -1e-05,
+   0.978
+  ],
+  [
+   "w949337145",
+   21,
+   "sol",
+   "Pavés des venelles et courtines • 4",
+   3e-05,
+   0.997
+  ],
+  [
+   "w949649980",
+   2,
+   "sol",
+   "Pavés et marches • réseau public",
+   1e-05,
+   0.988
+  ],
+  [
+   "w949680064",
+   8,
+   "sol",
+   "Pavés des venelles et courtines • 4",
+   -0.01238,
+   0.763
+  ],
+  [
+   "w949680064",
+   9,
+   "sol",
+   "Pavés des venelles et courtines • 4",
+   -0.01698,
+   0.998
+  ],
+  [
+   "w949680064",
+   10,
+   "sol",
+   "Pavés des venelles et courtines • 4",
+   -0.02682,
+   0.602
+  ],
+  [
+   "w949680064",
+   11,
+   "sol",
+   "Pavés des venelles et courtines • 4",
+   -0.02583,
+   0.998
+  ],
+  [
+   "w949680064",
+   12,
+   "sol",
+   "Pavés des venelles et courtines • 4",
+   -0.01539,
+   0.997
+  ],
+  [
+   "w949680064",
+   13,
+   "sol",
+   "Pavés et marches • réseau public",
+   -0.02325,
+   0.998
+  ],
+  [
+   "w949680064",
+   14,
+   "sol",
+   "Pavés des venelles et courtines • 4",
+   2e-05,
+   0.998
+  ],
+  [
+   "w949680064",
+   15,
+   "sol",
+   "Pavés des venelles et courtines • 4",
+   -1e-05,
+   0.998
+  ],
+  [
+   "w949680064",
+   16,
+   "sol",
+   "Pavés des venelles et courtines • 5",
+   -3e-05,
+   0.997
+  ],
+  [
+   "w949680065",
+   6,
+   "sol",
+   "Pavés des venelles et courtines • 4",
+   -0.01698,
+   0.998
+  ],
+  [
+   "w949681036",
+   29,
+   "sol",
+   "Pierres de sentier • 4",
+   -2e-05,
+   0.994
+  ],
+  [
+   "w949681037",
+   2,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   -3e-05,
+   0.999
+  ],
+  [
+   "w949681037",
+   9,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   -2e-05,
+   0.995
+  ],
+  [
+   "w949681037",
+   10,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   1e-05,
+   1.0
+  ],
+  [
+   "w949712906",
+   36,
+   "sol",
+   "Pavés et marches • réseau public",
+   -3e-05,
+   0.997
+  ],
+  [
+   "w949713956",
+   0,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   1e-05,
+   1.0
+  ],
+  [
+   "w949713956",
+   1,
+   "sol",
+   "Pierres de sentier • 4",
+   -1e-05,
+   0.994
+  ],
+  [
+   "w949713956",
+   114,
+   "sol",
+   "Pavés et marches • réseau public",
+   0.0,
+   0.999
+  ],
+  [
+   "w949713956",
+   168,
+   "sol",
+   "Pavés et marches • réseau public",
+   5e-05,
+   0.978
+  ],
+  [
+   "w949713956",
+   170,
+   "sol",
+   "Pierres de sentier • 4",
+   -2e-05,
+   0.994
+  ],
+  [
+   "w949713957",
+   0,
+   "sol",
+   "Pierres de sentier • 4",
+   -2e-05,
+   0.994
+  ],
+  [
+   "w949713957",
+   8,
+   "sol",
+   "Pavés et marches • réseau public",
+   -3e-05,
+   0.981
+  ],
+  [
+   "w949713957",
+   49,
+   "sol",
+   "Pavés et marches • réseau public",
+   4e-05,
+   0.979
+  ],
+  [
+   "w949713957",
+   78,
+   "sol",
+   "Pierres de sentier • 4",
+   3e-05,
+   0.994
+  ],
+  [
+   "w949713957",
+   91,
+   "sol",
+   "Pierres de sentier • 4",
+   1e-05,
+   0.957
+  ],
+  [
+   "w949713957",
+   163,
+   "sol",
+   "Pavés et marches • réseau public",
+   2e-05,
+   0.986
+  ],
+  [
+   "w949713957",
+   179,
+   "sol",
+   "Pavés et marches • réseau public",
+   -4e-05,
+   0.988
+  ],
+  [
+   "w949713957",
+   195,
+   "sol",
+   "Pavés et marches • réseau public",
+   0.0,
+   0.989
+  ],
+  [
+   "w949713957",
+   228,
+   "sol",
+   "Pavés et marches • réseau public",
+   -3e-05,
+   0.992
+  ],
+  [
+   "w949713957",
+   237,
+   "sol",
+   "Pavés et marches • réseau public",
+   -1e-05,
+   0.997
+  ],
+  [
+   "w1106362179",
+   13,
+   "sol",
+   "V29 • Pelouse, glacis et cour des jardins",
+   -4e-05,
+   1.0
+  ],
+  [
+   "w1106362179",
+   14,
+   "sol",
+   "V29 • Pelouse, glacis et cour des jardins",
+   2e-05,
+   1.0
+  ],
+  [
+   "w1279858824",
+   0,
+   "sol",
+   "V25 • Dalles de schiste • Est • arêtes",
+   0.03386,
+   1.0
+  ],
+  [
+   "w1279858824",
+   1,
+   "sol",
+   "V25 • Dalles de schiste • Est • arêtes",
+   0.03453,
+   1.0
+  ],
+  [
+   "w1416099779",
+   7,
+   "sol",
+   "Pavés des venelles et courtines • 4",
+   -2e-05,
+   0.999
+  ],
+  [
+   "w1416099780",
+   16,
+   "sol",
+   "Pavés et marches • réseau public",
+   -4e-05,
+   0.992
+  ],
+  [
+   "w1416099780",
+   26,
+   "sol",
+   "Pavés des venelles et courtines • 4",
+   -5e-05,
+   0.994
+  ],
+  [
+   "w1416099781",
+   3,
+   "sol",
+   "Pavés des venelles et courtines • 4",
+   3e-05,
+   0.989
+  ],
+  [
+   "w1416099781",
+   174,
+   "sol",
+   "Pavés des venelles et courtines • 4",
+   1e-05,
+   0.989
+  ],
+  [
+   "w1416099781",
+   249,
+   "sol",
+   "Pavés des venelles et courtines • 4",
+   3e-05,
+   0.983
+  ],
+  [
+   "w1416099781",
+   264,
+   "sol",
+   "Pavés et marches • réseau public",
+   -0.0,
+   0.993
+  ],
+  [
+   "w1416099781",
+   269,
+   "sol",
+   "Pavés des venelles et courtines • 4",
+   2e-05,
+   0.983
+  ],
+  [
+   "w1416099781",
+   274,
+   "sol",
+   "Pavés des venelles et courtines • 4",
+   2e-05,
+   0.989
+  ],
+  [
+   "w1416182172",
+   5,
+   "sol",
+   "Pavés des venelles et courtines • 4",
+   -0.0,
+   0.999
+  ],
+  [
+   "w1539813855",
+   14,
+   "sol",
+   "Pavés des venelles et courtines • 4",
+   4e-05,
+   0.996
+  ],
+  [
+   "w1539813856",
+   55,
+   "sol",
+   "Pavés des venelles et courtines • 4",
+   4e-05,
+   1.0
+  ],
+  [
+   "w1539813916",
+   0,
+   "sol",
+   "Pavés des venelles et courtines • 5",
+   -2e-05,
+   0.839
+  ]
+ ],
+ "intervalles": [
+  [
+   "w41667881",
+   0.5,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   0.00057,
+   1.0
+  ],
+  [
+   "w41667881",
+   1.5,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   0.08038,
+   1.0
+  ],
+  [
+   "w41667881",
+   2.5,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   0.07971,
+   0.999
+  ],
+  [
+   "w41667881",
+   3.5,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   0.07833,
+   0.796
+  ],
+  [
+   "w41667881",
+   4.5,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   -0.0801,
+   1.0
+  ],
+  [
+   "w41667881",
+   5.5,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   -0.0815,
+   1.0
+  ],
+  [
+   "w41667881",
+   6.5,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   0.00097,
+   1.0
+  ],
+  [
+   "w41667881",
+   7.5,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   0.07922,
+   1.0
+  ],
+  [
+   "w41667881",
+   8.5,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   0.07882,
+   0.847
+  ],
+  [
+   "w41667881",
+   9.5,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   -0.08136,
+   1.0
+  ],
+  [
+   "w41667881",
+   10.5,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   -0.07624,
+   1.0
+  ],
+  [
+   "w41667881",
+   11.5,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   -0.07827,
+   1.0
+  ],
+  [
+   "w41667881",
+   12.5,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   -0.00053,
+   1.0
+  ],
+  [
+   "w41667881",
+   13.5,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   0.08169,
+   0.998
+  ],
+  [
+   "w41667881",
+   14.5,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   -0.08021,
+   1.0
+  ],
+  [
+   "w41667881",
+   15.5,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   -0.08052,
+   1.0
+  ],
+  [
+   "w41667881",
+   16.5,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   -0.08027,
+   1.0
+  ],
+  [
+   "w41667881",
+   17.5,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   -0.08055,
+   1.0
+  ],
+  [
+   "w41667881",
+   18.5,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   -0.07501,
+   1.0
+  ],
+  [
+   "w41667881",
+   19.5,
+   "sol",
+   "Pavés et marches • réseau public",
+   -0.08307,
+   1.0
+  ],
+  [
+   "w41667881",
+   20.5,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   -0.07764,
+   1.0
+  ],
+  [
+   "w41667881",
+   21.5,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   -0.07218,
+   1.0
+  ],
+  [
+   "w41667881",
+   22.5,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   0.00606,
+   0.829
+  ],
+  [
+   "w41667881",
+   23.5,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   0.07869,
+   0.999
+  ],
+  [
+   "w41667881",
+   24.5,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   -0.07758,
+   1.0
+  ],
+  [
+   "w41667881",
+   25.5,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   -0.07836,
+   1.0
+  ],
+  [
+   "w41667881",
+   26.5,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   -0.07599,
+   0.995
+  ],
+  [
+   "w41667881",
+   27.5,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   -0.07572,
+   1.0
+  ],
+  [
+   "w41667881",
+   28.5,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   -0.07669,
+   1.0
+  ],
+  [
+   "w41667881",
+   29.5,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   -0.0766,
+   1.0
+  ],
+  [
+   "w41667881",
+   30.5,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   -0.0783,
+   0.999
+  ],
+  [
+   "w41667881",
+   31.5,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   -0.08453,
+   1.0
+  ],
+  [
+   "w41667881",
+   32.5,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   -0.08455,
+   1.0
+  ],
+  [
+   "w41667881",
+   33.5,
+   "sol",
+   "Marches • pierres et nez adoucis",
+   0.00069,
+   1.0
+  ],
+  [
+   "w948249092",
+   0.5,
+   "sol",
+   "Pierres de sentier • 5",
+   0.04739,
+   0.999
+  ],
+  [
+   "w948249092",
+   1.5,
+   "sol",
+   "Pierres de sentier • 4",
+   -0.00052,
+   0.998
+  ],
+  [
+   "w948249092",
+   2.5,
+   "sol",
+   "Pierres de sentier • 4",
+   -0.00287,
+   1.0
+  ],
+  [
+   "w948249092",
+   3.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.0107,
+   1.0
+  ],
+  [
+   "w948249092",
+   4.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -0.0003,
+   1.0
+  ],
+  [
+   "w948249092",
+   5.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.00191,
+   1.0
+  ],
+  [
+   "w948249092",
+   6.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -0.00127,
+   1.0
+  ],
+  [
+   "w948249092",
+   7.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   3e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   8.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -0.0012,
+   1.0
+  ],
+  [
+   "w948249092",
+   9.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -0.0,
+   1.0
+  ],
+  [
+   "w948249092",
+   10.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -0.0,
+   1.0
+  ],
+  [
+   "w948249092",
+   11.5,
+   "sol",
+   "Pierres de sentier • 4",
+   -0.00013,
+   1.0
+  ],
+  [
+   "w948249092",
+   12.5,
+   "sol",
+   "Pierres de sentier • 4",
+   -0.00393,
+   1.0
+  ],
+  [
+   "w948249092",
+   13.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.00042,
+   1.0
+  ],
+  [
+   "w948249092",
+   14.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -3e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   15.5,
+   "sol",
+   "Pierres de sentier • 4",
+   0.00413,
+   1.0
+  ],
+  [
+   "w948249092",
+   16.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.00251,
+   1.0
+  ],
+  [
+   "w948249092",
+   17.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -4e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   18.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.00091,
+   1.0
+  ],
+  [
+   "w948249092",
+   19.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   4e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   20.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.00139,
+   1.0
+  ],
+  [
+   "w948249092",
+   21.5,
+   "sol",
+   "Pierres de sentier • 4",
+   0.00023,
+   0.999
+  ],
+  [
+   "w948249092",
+   22.5,
+   "sol",
+   "Pierres de sentier • 4",
+   0.00166,
+   1.0
+  ],
+  [
+   "w948249092",
+   23.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -0.00074,
+   1.0
+  ],
+  [
+   "w948249092",
+   24.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -0.00126,
+   1.0
+  ],
+  [
+   "w948249092",
+   25.5,
+   "sol",
+   "Pierres de sentier • 4",
+   0.0022,
+   1.0
+  ],
+  [
+   "w948249092",
+   26.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -0.00113,
+   1.0
+  ],
+  [
+   "w948249092",
+   27.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -2e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   28.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -2e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   29.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   8e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   30.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.0,
+   1.0
+  ],
+  [
+   "w948249092",
+   31.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -0.00022,
+   1.0
+  ],
+  [
+   "w948249092",
+   32.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.00083,
+   1.0
+  ],
+  [
+   "w948249092",
+   33.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.0,
+   1.0
+  ],
+  [
+   "w948249092",
+   34.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -0.00014,
+   1.0
+  ],
+  [
+   "w948249092",
+   35.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -3e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   36.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -0.00033,
+   1.0
+  ],
+  [
+   "w948249092",
+   37.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -3e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   38.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.00087,
+   1.0
+  ],
+  [
+   "w948249092",
+   39.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   3e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   40.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   3e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   41.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -0.00076,
+   1.0
+  ],
+  [
+   "w948249092",
+   42.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.0,
+   1.0
+  ],
+  [
+   "w948249092",
+   43.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.0,
+   1.0
+  ],
+  [
+   "w948249092",
+   44.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.00039,
+   1.0
+  ],
+  [
+   "w948249092",
+   45.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.00534,
+   1.0
+  ],
+  [
+   "w948249092",
+   46.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.00596,
+   1.0
+  ],
+  [
+   "w948249092",
+   47.5,
+   "sol",
+   "Pierres de sentier • 4",
+   -0.00719,
+   1.0
+  ],
+  [
+   "w948249092",
+   48.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   3e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   49.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -0.00172,
+   1.0
+  ],
+  [
+   "w948249092",
+   50.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.00647,
+   1.0
+  ],
+  [
+   "w948249092",
+   51.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.00445,
+   1.0
+  ],
+  [
+   "w948249092",
+   52.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   5e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   53.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.00031,
+   1.0
+  ],
+  [
+   "w948249092",
+   54.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -0.002,
+   1.0
+  ],
+  [
+   "w948249092",
+   55.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -4e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   56.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   5e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   57.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.0,
+   1.0
+  ],
+  [
+   "w948249092",
+   58.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -0.00075,
+   1.0
+  ],
+  [
+   "w948249092",
+   59.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   5e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   60.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -0.00496,
+   0.643
+  ],
+  [
+   "w948249092",
+   61.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   4e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   62.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   4e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   63.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -0.0016,
+   1.0
+  ],
+  [
+   "w948249092",
+   64.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   5e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   65.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.00232,
+   1.0
+  ],
+  [
+   "w948249092",
+   66.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -3e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   67.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.00222,
+   1.0
+  ],
+  [
+   "w948249092",
+   68.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   2e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   69.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -0.00159,
+   1.0
+  ],
+  [
+   "w948249092",
+   70.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   4e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   71.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.00069,
+   1.0
+  ],
+  [
+   "w948249092",
+   72.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   4e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   73.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -0.00017,
+   1.0
+  ],
+  [
+   "w948249092",
+   74.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   3e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   75.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -0.00129,
+   1.0
+  ],
+  [
+   "w948249092",
+   76.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   1e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   77.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -0.00052,
+   1.0
+  ],
+  [
+   "w948249092",
+   78.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   3e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   79.5,
+   "sol",
+   "Pierres de sentier • 4",
+   -0.01144,
+   1.0
+  ],
+  [
+   "w948249092",
+   80.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -2e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   81.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.00029,
+   1.0
+  ],
+  [
+   "w948249092",
+   82.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.00124,
+   1.0
+  ],
+  [
+   "w948249092",
+   83.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -2e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   84.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -0.00052,
+   1.0
+  ],
+  [
+   "w948249092",
+   85.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -0.00195,
+   1.0
+  ],
+  [
+   "w948249092",
+   86.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -2e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   87.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -0.00046,
+   1.0
+  ],
+  [
+   "w948249092",
+   88.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.00129,
+   1.0
+  ],
+  [
+   "w948249092",
+   89.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -2e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   90.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -0.00092,
+   1.0
+  ],
+  [
+   "w948249092",
+   91.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   3e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   92.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -0.00095,
+   0.585
+  ],
+  [
+   "w948249092",
+   93.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -2e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   94.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -0.00027,
+   1.0
+  ],
+  [
+   "w948249092",
+   95.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   1e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   96.5,
+   "sol",
+   "Pierres de sentier • 4",
+   -0.0095,
+   0.999
+  ],
+  [
+   "w948249092",
+   97.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.0013,
+   1.0
+  ],
+  [
+   "w948249092",
+   98.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -0.0,
+   1.0
+  ],
+  [
+   "w948249092",
+   99.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -0.00076,
+   1.0
+  ],
+  [
+   "w948249092",
+   100.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -1e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   101.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -0.00168,
+   1.0
+  ],
+  [
+   "w948249092",
+   102.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -0.00233,
+   1.0
+  ],
+  [
+   "w948249092",
+   103.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -5e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   104.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -0.00039,
+   1.0
+  ],
+  [
+   "w948249092",
+   105.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -4e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   106.5,
+   "pente",
+   "V57 • Gabriel • Dalles du moulin",
+   -0.00054,
+   0.405
+  ],
+  [
+   "w948249092",
+   107.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.00067,
+   1.0
+  ],
+  [
+   "w948249092",
+   108.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -0.00081,
+   1.0
+  ],
+  [
+   "w948249092",
+   109.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.00214,
+   1.0
+  ],
+  [
+   "w948249092",
+   110.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -0.00175,
+   1.0
+  ],
+  [
+   "w948249092",
+   111.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.00157,
+   1.0
+  ],
+  [
+   "w948249092",
+   112.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.00049,
+   1.0
+  ],
+  [
+   "w948249092",
+   113.5,
+   "sol",
+   "Tour Gabriel • moulin et couronnement",
+   -0.06695,
+   1.0
+  ],
+  [
+   "w948249092",
+   114.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.00205,
+   1.0
+  ],
+  [
+   "w948249092",
+   115.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   5e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   116.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -0.00123,
+   1.0
+  ],
+  [
+   "w948249092",
+   117.5,
+   "pente",
+   "V57 • Gabriel • Dalles du moulin",
+   -0.00386,
+   0.542
+  ],
+  [
+   "w948249092",
+   118.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -2e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   119.5,
+   "sol",
+   "Tour Gabriel • moulin et couronnement",
+   -0.06775,
+   1.0
+  ],
+  [
+   "w948249092",
+   120.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   2e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   121.5,
+   "pente",
+   "V57 • Gabriel • Dalles du moulin",
+   -0.00175,
+   0.486
+  ],
+  [
+   "w948249092",
+   122.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -0.00202,
+   1.0
+  ],
+  [
+   "w948249092",
+   123.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.00282,
+   1.0
+  ],
+  [
+   "w948249092",
+   124.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   2e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   125.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.0014,
+   1.0
+  ],
+  [
+   "w948249092",
+   126.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.0003,
+   1.0
+  ],
+  [
+   "w948249092",
+   127.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   2e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   128.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.00065,
+   1.0
+  ],
+  [
+   "w948249092",
+   129.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.00079,
+   1.0
+  ],
+  [
+   "w948249092",
+   130.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.00183,
+   1.0
+  ],
+  [
+   "w948249092",
+   131.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.0,
+   1.0
+  ],
+  [
+   "w948249092",
+   132.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   5e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   133.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -1e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   134.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -1e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   135.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.00162,
+   1.0
+  ],
+  [
+   "w948249092",
+   136.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   2e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   137.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -0.00345,
+   0.683
+  ],
+  [
+   "w948249092",
+   138.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -1e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   139.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -0.00291,
+   1.0
+  ],
+  [
+   "w948249092",
+   140.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   4e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   141.5,
+   "sol",
+   "Tour Gabriel • moulin et couronnement",
+   -0.0681,
+   1.0
+  ],
+  [
+   "w948249092",
+   142.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   1e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   143.5,
+   "sol",
+   "Tour Gabriel • moulin et couronnement",
+   -0.07005,
+   1.0
+  ],
+  [
+   "w948249092",
+   144.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -2e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   145.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.00063,
+   1.0
+  ],
+  [
+   "w948249092",
+   146.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   3e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   147.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -0.00135,
+   1.0
+  ],
+  [
+   "w948249092",
+   148.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.00085,
+   1.0
+  ],
+  [
+   "w948249092",
+   149.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.00073,
+   1.0
+  ],
+  [
+   "w948249092",
+   150.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.00266,
+   1.0
+  ],
+  [
+   "w948249092",
+   151.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   1e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   152.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.00164,
+   1.0
+  ],
+  [
+   "w948249092",
+   153.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.00154,
+   1.0
+  ],
+  [
+   "w948249092",
+   154.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -1e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   155.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -1e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   156.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.00229,
+   1.0
+  ],
+  [
+   "w948249092",
+   157.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   3e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   158.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -0.00238,
+   1.0
+  ],
+  [
+   "w948249092",
+   159.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   2e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   160.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   2e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   161.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.00094,
+   1.0
+  ],
+  [
+   "w948249092",
+   162.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   4e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   163.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   4e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   164.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -0.00289,
+   0.69
+  ],
+  [
+   "w948249092",
+   165.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.0,
+   1.0
+  ],
+  [
+   "w948249092",
+   166.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.00398,
+   1.0
+  ],
+  [
+   "w948249092",
+   167.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -4e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   168.5,
+   "sol",
+   "Tour Gabriel • moulin et couronnement",
+   -0.09485,
+   1.0
+  ],
+  [
+   "w948249092",
+   169.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   3e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   170.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -0.00137,
+   1.0
+  ],
+  [
+   "w948249092",
+   171.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.00205,
+   1.0
+  ],
+  [
+   "w948249092",
+   172.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.00033,
+   1.0
+  ],
+  [
+   "w948249092",
+   173.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -0.0011,
+   1.0
+  ],
+  [
+   "w948249092",
+   174.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -0.00038,
+   1.0
+  ],
+  [
+   "w948249092",
+   175.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   0.00195,
+   1.0
+  ],
+  [
+   "w948249092",
+   176.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -9e-05,
+   1.0
+  ],
+  [
+   "w948249092",
+   177.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -0.00076,
+   1.0
+  ],
+  [
+   "w948249092",
+   178.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -0.00185,
+   1.0
+  ],
+  [
+   "w948249092",
+   179.5,
+   "sol",
+   "V57 • Gabriel • Dalles du moulin",
+   -0.0,
+   1.0
+  ]
+ ],
+ "format": [
+  "tronçon",
+  "rang",
+  "qualification",
+  "contact",
+  "écart vertical",
+  "normale Z"
+ ],
+ "bilan": {
+  "sol": 388
+ },
+ "intermediaires": {
+  "sol": 211,
+  "pente": 3
+ },
+ "lignes_modifiees": 90,
+ "limites": "Sondage vertical des seuls points modifiés, de la butée de la tour Basse et des milieux de la montée et de la boucle Gabriel. Ni la largeur piétonne, ni un accès public ne sont garantis."
+}
