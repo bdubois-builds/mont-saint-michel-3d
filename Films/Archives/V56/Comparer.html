@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="fr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Les arcatures du levant · Mont-Saint-Michel</title>
+<style>
+:root{--pine:#133d36;--line:#c2c9ba;--ink:#273b36;--clay:#924321;--ivory:#f8f6ef;--p:50%;color:var(--ink);background:var(--ivory);font:16px system-ui,sans-serif}
+*{box-sizing:border-box}body{margin:0 auto;max-width:1600px;padding:0 3vw 28px}
+header,footer,.bar,.actions,.tools{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header,footer{padding:17px 0;border-bottom:1px solid var(--line)}
+header span,small,.index,.number,.mark{font:bold .71rem system-ui,sans-serif;letter-spacing:.13em;text-transform:uppercase}
+header a,footer a,.tools a{color:var(--pine);text-underline-offset:4px;font-size:.85rem}
+h1,h2{font:normal clamp(1.9rem,4vw,3.65rem)/1.04 Georgia,serif;letter-spacing:-.034em;color:var(--pine);margin:0}
+h2{font-size:clamp(1.7rem,2vw,2.4rem);margin:.7rem 0 .9rem}
+button,select{font:inherit;cursor:pointer;border:1px solid var(--line);color:var(--pine);background:transparent;min-height:42px;border-radius:5px;padding:.58em .9em}
+button:hover,button[aria-pressed=true]{background:var(--pine);color:white;border-color:var(--pine)}
+button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid #bb6d37;outline-offset:4px}
+.bar{margin:22px 0}.number,.index{color:var(--clay)}
+#scene{position:relative;margin:auto;aspect-ratio:var(--aspect,1.26);width:min(100%,calc(78vh * var(--aspect,1.26)));overflow:hidden;border-radius:4px;background:#233835;user-select:none}
+#scene img{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;object-fit:contain}
+#old{clip-path:inset(0 calc(100% - var(--p)) 0 0)}
+#handle{width:2px;background:white;position:absolute;inset:0 auto 0 var(--p);box-shadow:0 0 7px #0008}
+#handle:before{content:'‹  ›';position:absolute;left:1px;top:50%;transform:translate(-50%,-50%);color:white;border:2px solid;border-radius:50%;width:40px;height:40px;text-align:center;line-height:35px;background:#183934b5;font-size:1.25rem;font-weight:500}
+.mark{position:absolute;top:.9rem;padding:.56rem .7rem;color:white;background:#15261fcf;border-radius:3px;left:.9rem;letter-spacing:.06em}
+#right{right:.9rem;left:auto}
+input[type=range]{position:absolute;inset:0;display:block;width:100%;height:100%;margin:0;cursor:ew-resize;opacity:0;touch-action:pan-y}
+#scene:focus-within{outline:3px solid var(--clay);outline-offset:4px}
+main{display:grid;grid-template-columns:minmax(0,1fr) minmax(247px,23%);gap:3vw}
+.tools{margin-top:12px;flex-wrap:wrap}.tools button{font-size:.88rem;padding:.6em .87em}
+aside p{font-size:1rem;line-height:1.55;margin:.2rem 0 1.4rem}
+nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+nav button{font-size:.87rem;text-align:left;min-height:40px;padding:6px 8px}
+.actions button{font-size:1.15rem;padding:0 .91em}
+footer{margin-top:18px;border-top:1px solid var(--line);border-bottom:none;flex-wrap:wrap;font-size:.78rem;color:#455955}
+[hidden]{display:none!important}
+@media(max-width:950px){main{grid-template-columns:1fr;gap:22px}nav{grid-template-columns:repeat(auto-fit,minmax(125px,1fr))}aside p{max-width:44rem;margin-bottom:12px}h2{margin:.4rem 0}header span{font-size:.62rem}.bar{margin:15px 0}.tools button{padding:.4em .6em}.tools .actions{gap:6px}}
+@media(max-width:570px){body{padding:0 12px 25px}.actions{gap:6px}.actions button{padding:0 .66em}.mark{top:.5rem;left:.5rem;font-size:.63rem}#right{right:.5rem}.tools{gap:6px}.tools a{font-size:.79rem}h1{font-size:1.85rem}.bar{gap:3px}header{padding:12px 0}.bar .index{display:none}header span{max-width:62%}header a{font-size:.78rem}.tools button{font-size:.76rem}nav{grid-template-columns:repeat(2,minmax(0,1fr))}}
+footer{flex-wrap:wrap}footer span{max-width:42rem}
+#projection{margin:3rem auto;max-width:920px;text-align:center}#projection a{display:inline-block;margin-top:.8rem;color:var(--pine)}video{display:block;margin:1rem auto 0;width:min(100%,768px);border-radius:3px}
+#scene:has(input:focus-visible){outline:4px solid var(--clay)}
+@media(max-width:860px){#projection{margin:2rem auto}nav{grid-template-columns:repeat(2,1fr)}}
+#pierre{margin:3rem auto;padding-top:2.4rem;border-top:1px solid var(--line);display:grid;grid-template-columns:1.6fr 1fr;gap:3vw;align-items:center}
+#temoin{position:relative}#temoin img{display:block;width:100%;border-radius:3px}
+#pierre p{max-width:42ch;line-height:1.58}
+#zones span{position:absolute;outline:2px solid white;box-shadow:0 0 0 3px #12362d;width:6.15385%;height:4.8077%}
+.lecture{min-width:0}#pierre a{color:var(--pine);text-underline-offset:4px}
+.modes{display:flex;gap:.5rem;flex-wrap:wrap}#pierre button{font-size:.88rem}
+@media(max-width:860px){#pierre{grid-template-columns:1fr;gap:1.2rem}.lecture{width:100%}#pierre p{max-width:100%}}
+@media(max-width:670px){header{flex-wrap:wrap;gap:.6rem}header span{min-width:100%}header a{white-space:nowrap}.commande{flex-wrap:wrap}}
+#accord{width:100%;font-size:.91rem;margin:0 0 1rem}
+</style></head>
+<body>
+<header><span>Mont-Saint-Michel &nbsp; / &nbsp; Étude 56</span><a href="#projection">Voir le vol ↓</a><a href="#pierre">Matières ↓</a><a href="Mont-V56.pdf">Ouvrir le carnet ↗</a></header>
+<div class="bar"><h1>Les arcatures du levant</h1><div class="actions"><span class="index" id="page"></span><button id="prev" aria-label="Vue précédente">←</button><button id="next" aria-label="Vue suivante">→</button></div></div>
+<main>
+<div>
+<div id="scene">
+<img id="new" alt=""><img id="old" alt=""><div id="handle"></div>
+<div id="left" class="mark">V55 · Avant</div><div id="right" class="mark">V56 · Après</div>
+<input id="ratio" type="range" value="50" min="0" max="100" aria-label="Part visible de la version précédente">
+</div>
+<div class="tools"><div class="actions"><button data-percent="100">Avant</button><button data-percent="50" aria-pressed="true">Comparer</button><button data-percent="0">Après</button></div>
+<a id="open" href="Images/V56-Logis.jpg">Vue V56 ↗</a></div>
+</div>
+<aside>
+<div aria-live="polite"><div class="number" id="lighting"></div><h2 id="title"></h2><p id="text"></p></div>
+<button id="accord" aria-pressed="false">Comparer l’essai de teinte</button>
+<nav id="list" aria-label="Points de vue"></nav>
+</aside>
+</main>
+<section id="pierre" aria-labelledby="diagnostic">
+  <div id="temoin"><img id="analyse" src="Images/V56-Logis.jpg" alt="Façade est dans la lumière de jour"><div id="zones" aria-hidden="true" hidden></div></div>
+  <div class="lecture">
+    <div class="number">À cadrage fixe &nbsp; / &nbsp; V56</div>
+    <h2 id="diagnostic">La pierre et l’ombre</h2>
+    <div class="modes">
+      <button id="jour" aria-pressed="true">Rendu</button><button id="couleur">Couleur diffuse</button><button id="relief">Matière uniforme</button><button id="essai">Essai de teinte</button>
+    </div>
+    <p id="remarque" aria-live="polite"></p>
+    <button id="reperes" aria-pressed="false">Repérer les six échantillons</button>
+    <p>Les rectangles vont par paires à droite des arcatures. À gauche, les assises des logis. À droite, la courtine conservée.</p>
+    <a href="Mesures/teintes.csv">Relevé des teintes ↓</a>
+  </div>
+</section>
+<section id="projection" aria-labelledby="film"><h2 id="film">Du faîte aux arcatures</h2>
+<video controls playsinline preload="metadata" poster="Images/Survol.jpg" src="Drone-V56.mp4" aria-label="Survol muet de six secondes">Télécharger le film au lien suivant.</video>
+<a href="Drone-V56.mp4" download>Enregistrer le film de 6 s</a><br>
+<a href="Survol.html">Voir les trois survols et leurs comparaisons · 18 s ↗</a></section>
+<footer><span>Fais glisser la séparation ou utilise les flèches du clavier. Les deux versions partagent le même cadrage et le même éclairage.</span>
+<a href="Images/Grand-Arcatures.jpg">Voir les arcatures ↗</a><a href="Mesures/lidar.csv">LiDAR ↓</a><a href="Mesures/coutures.csv">Raccords ↓</a><a href="Droits/Levant.md">Sources ↗</a></footer>
+<script>
+const aspects={"Logis": 1.25, "Arcatures": 1.27, "Chatelet": 1.65, "Gardes": 1.32, "Oculus": 1.26, "Porte": 1.04, "Retour": 1.27, "Fenetres": 1.12, "Gable": 1.35, "Corniche": 1.58, "Croupe": 1.46, "Couverture": 1.44, "Epi": 1.01, "Cheminee": 1.17, "Pavillon": 1.38, "Profil": 0.827, "Diffus": 1.46, "Matin": 1.61}
+const scenes=[
+ [
+  "Logis",
+  "Les logis",
+  "Au-dessus de la salle des Gardes",
+  "La lumière matinale sépare les colonnettes du fond des niches. Suivre le décalage entre la tour en retrait, la façade et le retour crénelé vers le Châtelet."
+ ],
+ [
+  "Arcatures",
+  "Les huit travées",
+  "Quatre travées éclairées, quatre aveugles",
+  "La disposition vient du relevé Drones-Center de 2022. Les panneaux en retrait alternent avec quatre hautes fenêtres à traverse. Six jours plus petits occupent le registre inférieur."
+ ],
+ [
+  "Chatelet",
+  "Depuis le nord",
+  "Une courtine entre les deux volumes",
+  "Repérer le petit jour sous le chemin de ronde et le retour biais du parement. Le tracé des assises et les nuances du granite sont une proposition."
+ ],
+ [
+  "Gardes",
+  "Les Gardes",
+  "L’oculus et la baie basse",
+  "Le mur est ramené au niveau du relevé et les deux contreforts sont plus larges en pied. La nouvelle géométrie est limitée à l’enveloppe extérieure."
+ ],
+ [
+  "Oculus",
+  "L’oculus",
+  "Trois moulures, un vitrage en retrait",
+  "Le jour circulaire est visible depuis la salle. Les bagues de pierre, les joints et la serrurerie sont interprétés à partir des vues disponibles."
+ ],
+ [
+  "Porte",
+  "La grille",
+  "Le remplissage sous l’oculus",
+  "La projection montre une surface sombre protégée par des barreaux. Le choix d’un vantail fermé, ses lames et ses attaches restent des hypothèses."
+ ],
+ [
+  "Retour",
+  "Le décroché",
+  "Au creux du contrefort",
+  "Le palier, les joues de pierre et le mur arrière remplacent le bloc en saillie. Le dessin des petites baies est plus incertain que leur position."
+ ],
+ [
+  "Fenetres",
+  "Les fenêtres",
+  "De la grille au verre",
+  "À hauteur de la traverse, le recul des vitrages et les tiges métalliques dessinent chacun une ombre distincte. Les losanges du réseau de plomb sont indicatifs."
+ ],
+ [
+  "Gable",
+  "Les ogives",
+  "Naissance des arcs",
+  "Les fûts aboutissent aux chapiteaux. La forme générale des arcs suit les images, le détail de mouluration reste une interprétation."
+ ],
+ [
+  "Corniche",
+  "La corniche",
+  "Le profil des consoles",
+  "Les consoles portent la corniche au-dessus des huit arcatures. La saillie de deux sorties d’eau est lisible dans la projection de face."
+ ],
+ [
+  "Croupe",
+  "La croupe",
+  "La jonction des trois pans",
+  "Suivre les arêtiers depuis les angles vers le pied de l’épi. Le front et les deux versants se terminent sur les mêmes lignes."
+ ],
+ [
+  "Couverture",
+  "La couverture",
+  "Un examen par le dessus",
+  "La vue plongeante permet de vérifier la disparition de la découpe irrégulière de la couverture. La partie arrière reste reliée aux ardoises antérieures."
+ ],
+ [
+  "Epi",
+  "L’épi",
+  "Une silhouette au-dessus du faîte",
+  "La tige et sa collerette sont présentes sur le relevé. Les facettes de la girouette et la finition du métal ne sont pas documentées avec la même précision."
+ ],
+ [
+  "Cheminee",
+  "La cheminée",
+  "Le raccord du versant nord",
+  "La haute souche à huit pans occupe le bord du rampant. Observer les bandeaux et le couronnement au-dessus des arbres."
+ ],
+ [
+  "Pavillon",
+  "Le pavillon",
+  "Le second toit",
+  "La petite pyramide de couverture est raccordée au retour des logis. Son épi antérieur est conservé. Le profil des rives est estimé."
+ ],
+ [
+  "Profil",
+  "De face",
+  "Du pied du mur à la girouette",
+  "La façade se lit sur trois registres. La courtine à droite rejoint le Châtelet. Les arrière-plans proviennent des passes antérieures."
+ ],
+ [
+  "Diffus",
+  "Ciel diffus",
+  "La texture sans soleil direct",
+  "Regarder la teinte des claveaux, des assises et des piles lorsque les ombres portées se font plus douces. Le contraste change avec le ciel."
+ ],
+ [
+  "Matin",
+  "Jour rasant",
+  "La lumière longe la façade",
+  "Le relief des colonnettes et des feuillures se lit aux ombres obliques. Le soleil est une convention de comparaison et ne représente pas une date précise."
+ ]
+]
+const $=id=>document.getElementById(id),controls=[...document.querySelectorAll('[data-percent]')];let current=0
+const buttons=scenes.map(([id,nom],i)=>{const b=document.createElement('button');b.textContent=nom;b.onclick=()=>show(i);$('list').appendChild(b);return b})
+function divide(x){
+ $('ratio').value=x;$('scene').style.setProperty('--p',x+'%');$('ratio').setAttribute('aria-valuetext',x+' % avant, '+(100-x)+' % après')
+ $('left').hidden=x<25;$('right').hidden=x>75;$('handle').hidden=x===0||x===100
+ controls.forEach(el=>el.setAttribute('aria-pressed',String(Number(el.dataset.percent)===x)))
+}
+const tests=['Logis','Chatelet','Diffus','Matin']
+let variante=false
+$('accord').onclick=()=>{variante=!variante;show(current);divide(50)}
+function show(i){
+ current=(i+scenes.length)%scenes.length
+ const [id,nom,title,text]=scenes[current]
+ $('scene').style.setProperty('--aspect',aspects[id])
+ $('new').src='Images/V56-'+id+'.jpg';$('old').src='Images/V55-'+id+'.jpg'
+ $('new').alt=title+' en V56';$('old').alt=title+' en V55';$('page').textContent=String(current+1).padStart(2,'0')+' / '+scenes.length
+ $('open').href=['Logis','Arcatures','Croupe'].includes(id)?'Images/Grand-'+id+'.jpg':$('new').src
+ $('open').textContent=['Logis','Arcatures','Croupe'].includes(id)?'V56 en 1 610 px ↗':'Vue V56 ↗'
+ $('left').textContent='V55 · Avant'
+ $('right').textContent='V56 · Après'
+ $('accord').hidden=!tests.includes(id)
+ if ($('accord').hidden) variante=false
+ $('accord').setAttribute('aria-pressed',String(variante))
+ $('accord').textContent=variante?'Revenir à la comparaison V55 / V56':'Comparer l’essai de teinte'
+ $('lighting').textContent=id==='Diffus'?'Ciel diffus':id==='Matin'?'Soleil rasant':'Lumière de jour'
+ $('title').textContent=title;$('text').textContent=text
+ if(variante){
+    $('left').textContent='V56 · Film'
+    $('right').textContent='Essai · Pierre'
+    $('old').src='Images/V56-'+id+'.jpg'
+    $('new').src='Images/Accord-'+id+'.jpg'
+    $('old').alt=title+' avec les teintes du film'
+    $('new').alt=title+' avec la nuance proposée'
+    $('open').href=$('new').src
+    $('open').textContent='Voir l’essai ↗'
+    $('text').textContent='Cet essai réchauffe les granits des logis et leur mortier. La courtine voisine conserve sa matière. Les quatre vues disponibles sont Les logis, Depuis le nord, Ciel diffus et Jour rasant. Le film et le modèle gardent la teinte de gauche.'
+ }
+ buttons.forEach((b,k)=>b.setAttribute('aria-pressed',String(k===current)))
+}
+$('ratio').oninput=e=>divide(+e.target.value)
+$('prev').onclick=()=>show(current-1);$('next').onclick=()=>show(current+1)
+controls.forEach(el=>el.onclick=()=>divide(+el.dataset.percent))
+show(0);divide(50)
+$('scene').addEventListener('keydown', e=>{
+ if(e.key==='PageDown'||e.key==='PageUp'){show(current+(e.key==='PageDown'?1:-1));e.preventDefault()}
+})
+const modes=[
+ ['jour','V56-Logis','Lumière de jour','Sur la droite, les grandes assises des logis paraissent plus grises que les moellons de la courtine.'],
+ ['couleur','Analyse-Couleur','Couleur diffuse','Sans l’éclairage de la scène, les pierres des logis restent plus sombres que celles de la courtine à droite. Les anciennes textures peuvent conserver des ombres.'],
+ ['relief','Analyse-Relief','Matière uniforme','Sous une même matière mate, la différence de clarté entre les six repères devient négligeable. Le dessin des joints reste visible sur les assises des logis.'],
+ ['essai','Accord-Logis','Essai de teinte','Variante de travail avec les mêmes ombres. Pour déplacer la séparation, remonte à la vue Les logis et choisis Comparer l’essai de teinte.']
+]
+function examiner(i){
+ const [id,nom,texte,legende]=modes[i]
+ $('analyse').src='Images/'+nom+'.jpg'
+ $('analyse').alt='Façade est · '+texte
+ $('remarque').textContent=legende
+ modes.forEach(([nom],n)=>$(nom).setAttribute('aria-pressed',String(i===n)))
+}
+modes.forEach(([id],i)=>$(id).onclick=()=>examiner(i))
+for(const x of [742,838]) for(const y of [465,558,677]){
+ const zone=document.createElement('span')
+ zone.style.left=(100*x/1040)+'%'
+ zone.style.top=(100*y/832)+'%'
+ $('zones').appendChild(zone)
+}
+$('reperes').onclick=()=>{
+ $('zones').hidden=!$('zones').hidden
+ $('reperes').setAttribute('aria-pressed',String(!$('zones').hidden))
+ $('reperes').textContent=$('zones').hidden?'Repérer les six échantillons':'Masquer les repères'
+}
+examiner(0)
+</script></body></html>
+

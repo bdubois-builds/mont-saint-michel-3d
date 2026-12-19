@@ -1,0 +1,244 @@
+{
+  "batiment": {
+    "Ensemble": {
+      "V55": {
+        "points": 3547,
+        "mediane_m": 0.1588,
+        "p90_m": 0.252,
+        "plus_50cm": 56
+      },
+      "V56": {
+        "points": 3547,
+        "mediane_m": 0.0092,
+        "p90_m": 0.0499,
+        "plus_50cm": 0
+      }
+    },
+    "Salle": {
+      "V55": {
+        "points": 213,
+        "mediane_m": 0.2565,
+        "p90_m": 0.5735,
+        "plus_50cm": 33
+      },
+      "V56": {
+        "points": 213,
+        "mediane_m": 0.0353,
+        "p90_m": 0.1049,
+        "plus_50cm": 0
+      }
+    },
+    "Arcatures": {
+      "V55": {
+        "points": 228,
+        "mediane_m": 0.1024,
+        "p90_m": 0.2602,
+        "plus_50cm": 8
+      },
+      "V56": {
+        "points": 228,
+        "mediane_m": 0.0218,
+        "p90_m": 0.0927,
+        "plus_50cm": 0
+      }
+    },
+    "Corniche": {
+      "V55": {
+        "points": 116,
+        "mediane_m": 0.0941,
+        "p90_m": 0.1964,
+        "plus_50cm": 0
+      },
+      "V56": {
+        "points": 116,
+        "mediane_m": 0.0158,
+        "p90_m": 0.0499,
+        "plus_50cm": 0
+      }
+    },
+    "Croupe": {
+      "V55": {
+        "points": 2957,
+        "mediane_m": 0.1628,
+        "p90_m": 0.231,
+        "plus_50cm": 0
+      },
+      "V56": {
+        "points": 2957,
+        "mediane_m": 0.0079,
+        "p90_m": 0.0431,
+        "plus_50cm": 0
+      }
+    },
+    "Tour": {
+      "V55": {
+        "points": 33,
+        "mediane_m": 0.3384,
+        "p90_m": 1.0773,
+        "plus_50cm": 15
+      },
+      "V56": {
+        "points": 33,
+        "mediane_m": 0.0269,
+        "p90_m": 0.0591,
+        "plus_50cm": 0
+      }
+    }
+  },
+  "non_classes": {
+    "Ensemble": {
+      "V55": {
+        "points": 174,
+        "mediane_m": 0.1246,
+        "p90_m": 0.4473,
+        "plus_50cm": 12
+      },
+      "V56": {
+        "points": 174,
+        "mediane_m": 0.0302,
+        "p90_m": 0.0911,
+        "plus_50cm": 0
+      }
+    },
+    "Salle": {
+      "V55": {
+        "points": 8,
+        "mediane_m": 0.1468,
+        "p90_m": 0.1898,
+        "plus_50cm": 0
+      },
+      "V56": {
+        "points": 8,
+        "mediane_m": 0.0232,
+        "p90_m": 0.0625,
+        "plus_50cm": 0
+      }
+    },
+    "Arcatures": {
+      "V55": {
+        "points": 9,
+        "mediane_m": 0.0644,
+        "p90_m": 0.1254,
+        "plus_50cm": 0
+      },
+      "V56": {
+        "points": 9,
+        "mediane_m": 0.0155,
+        "p90_m": 0.0408,
+        "plus_50cm": 0
+      }
+    },
+    "Corniche": {
+      "V55": {
+        "points": 12,
+        "mediane_m": 0.0864,
+        "p90_m": 0.1395,
+        "plus_50cm": 0
+      },
+      "V56": {
+        "points": 12,
+        "mediane_m": 0.0044,
+        "p90_m": 0.0358,
+        "plus_50cm": 0
+      }
+    },
+    "Croupe": {
+      "V55": {
+        "points": 112,
+        "mediane_m": 0.1319,
+        "p90_m": 0.3022,
+        "plus_50cm": 3
+      },
+      "V56": {
+        "points": 112,
+        "mediane_m": 0.0364,
+        "p90_m": 0.0984,
+        "plus_50cm": 0
+      }
+    },
+    "Tour": {
+      "V55": {
+        "points": 33,
+        "mediane_m": 0.163,
+        "p90_m": 0.9603,
+        "plus_50cm": 9
+      },
+      "V56": {
+        "points": 33,
+        "mediane_m": 0.0293,
+        "p90_m": 0.0553,
+        "plus_50cm": 0
+      }
+    }
+  },
+  "baies": {
+    "V55": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "V56": [
+      48,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48
+    ]
+  },
+  "bandes": {
+    "21": {
+      "V55": {
+        "points": 1730,
+        "mediane_m": 0.0714,
+        "p90_m": 0.2703,
+        "plus_50cm": 18
+      },
+      "V56": {
+        "points": 1730,
+        "mediane_m": 0.0085,
+        "p90_m": 0.0508,
+        "plus_50cm": 0
+      }
+    },
+    "22": {
+      "V55": {
+        "points": 1817,
+        "mediane_m": 0.175,
+        "p90_m": 0.2264,
+        "plus_50cm": 38
+      },
+      "V56": {
+        "points": 1817,
+        "mediane_m": 0.0097,
+        "p90_m": 0.049,
+        "plus_50cm": 0
+      }
+    }
+  }
+}
