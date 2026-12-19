@@ -1,0 +1,281 @@
+{
+ "(47.44, 18.67)": [
+  [
+   "Châtelet • porte, tourelles et machicoulis",
+   -1,
+   [
+    73.18000030517578,
+    53.33000183105469
+   ]
+  ],
+  [
+   "La baie • relief et côtes IGN",
+   -1,
+   [
+    5.105999946594238
+   ]
+  ],
+  [
+   "Marches • pierres et nez adoucis",
+   -1,
+   [
+    53.70199966430664
+   ]
+  ],
+  [
+   "Grand Degré • 156 marches, paliers et terrasse",
+   -1,
+   [
+    53.68899917602539,
+    53.67900085449219,
+    53.63399887084961,
+    53.26900100708008
+   ]
+  ],
+  [
+   "Versants et grève du Mont",
+   0,
+   [
+    47.4370002746582
+   ]
+  ],
+  [
+   "Versants et grève du Mont",
+   1,
+   [
+    47.4370002746582
+   ]
+  ]
+ ],
+ "(-92.87, -70.38)": [
+  [
+   "107   Maison",
+   -1,
+   [
+    14.550000190734863
+   ]
+  ],
+  [
+   "La baie • relief et côtes IGN",
+   -1,
+   [
+    5.252999782562256
+   ]
+  ],
+  [
+   "Versants et grève du Mont",
+   0,
+   [
+    10.491000175476074
+   ]
+  ],
+  [
+   "Versants et grève du Mont",
+   1,
+   [
+    10.491000175476074
+   ]
+  ]
+ ],
+ "(138.88, -34.74)": [
+  [
+   "La baie • relief et côtes IGN",
+   -1,
+   [
+    4.863999843597412
+   ]
+  ],
+  [
+   "Pavés des venelles et courtines • 4",
+   -1,
+   [
+    16.756999969482422
+   ]
+  ],
+  [
+   "Pavés et marches • réseau public",
+   0,
+   [
+    16.746999740600586
+   ]
+  ],
+  [
+   "Versants et grève du Mont",
+   0,
+   [
+    6.0279998779296875
+   ]
+  ],
+  [
+   "Versants et grève du Mont",
+   1,
+   [
+    6.0279998779296875
+   ]
+  ],
+  [
+   "Pavés et marches • réseau public",
+   1,
+   [
+    16.746999740600586
+   ]
+  ]
+ ],
+ "(126.38, -19.93)": [
+  [
+   "La baie • relief et côtes IGN",
+   -1,
+   [
+    4.683000087738037
+   ]
+  ],
+  [
+   "Versants et grève du Mont",
+   0,
+   [
+    13.246000289916992
+   ]
+  ],
+  [
+   "Versants et grève du Mont",
+   1,
+   [
+    13.246000289916992
+   ]
+  ]
+ ],
+ "(131.79, -17.93)": [
+  [
+   "La baie • relief et côtes IGN",
+   -1,
+   [
+    4.691999912261963
+   ]
+  ],
+  [
+   "Versants et grève du Mont",
+   0,
+   [
+    6.318999767303467
+   ]
+  ],
+  [
+   "Versants et grève du Mont",
+   1,
+   [
+    6.318999767303467
+   ]
+  ]
+ ],
+ "(84.78, 21.6)": [
+  [
+   "La baie • relief et côtes IGN",
+   -1,
+   [
+    5.019999980926514
+   ]
+  ],
+  [
+   "Versants et grève du Mont",
+   0,
+   [
+    36.06399917602539
+   ]
+  ],
+  [
+   "Versants et grève du Mont",
+   1,
+   [
+    36.06399917602539
+   ]
+  ]
+ ],
+ "(41.42, 47.51)": [
+  [
+   "La baie • relief et côtes IGN",
+   -1,
+   [
+    5.014999866485596
+   ]
+  ],
+  [
+   "Pavés des venelles et courtines • 4",
+   -1,
+   [
+    46.61399841308594
+   ]
+  ],
+  [
+   "Pavés et marches • réseau public",
+   0,
+   [
+    46.5989990234375
+   ]
+  ],
+  [
+   "Versants et grève du Mont",
+   0,
+   [
+    46.25400161743164
+   ]
+  ],
+  [
+   "Versants et grève du Mont",
+   1,
+   [
+    46.25400161743164
+   ]
+  ],
+  [
+   "Pavés et marches • réseau public",
+   1,
+   [
+    46.5989990234375
+   ]
+  ]
+ ],
+ "(102.18, -71.57)": [
+  [
+   "La baie • relief et côtes IGN",
+   -1,
+   [
+    4.853000164031982
+   ]
+  ],
+  [
+   "Pavés taillés • Avancée et Grande Rue.001",
+   -1,
+   [
+    8.694000244140625
+   ]
+  ],
+  [
+   "Pavés et marches • réseau public",
+   0,
+   [
+    8.682000160217285
+   ]
+  ],
+  [
+   "Versants et grève du Mont",
+   0,
+   [
+    8.321000099182129
+   ]
+  ],
+  [
+   "Versants et grève du Mont",
+   1,
+   [
+    8.321000099182129
+   ]
+  ],
+  [
+   "Pavés et marches • réseau public",
+   1,
+   [
+    8.682000160217285
+   ]
+  ]
+ ]
+}

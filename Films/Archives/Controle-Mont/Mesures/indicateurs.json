@@ -1,0 +1,38 @@
+{
+  "version": "V39 et jardin sud de la PR 38",
+  "controle": {
+    "objets_mailles": 4203,
+    "polygones": 31321900,
+    "faces_verticales": 239305,
+    "triangles_projection": 45086718
+  },
+  "geometries_repetees": {
+    "Pelouse tondue": 312
+  },
+  "coincidences_sens": {
+    "-1": 4565,
+    "1": 4
+  },
+  "axes": 6554,
+  "zones": 182,
+  "comparaisons": 1273,
+  "paires_anciennes": 1182,
+  "memes_axes": 20,
+  "collisions": 87,
+  "zones_murs": {
+    "Intersection 3D": 41,
+    "Jonction à vérifier": 10,
+    "Décalage de niveau": 19,
+    "Proximité": 112
+  },
+  "priorites": {
+    "02 • Vérifier le recouvrement partiellement masqué": 4,
+    "01 • Rencontre en volume": 37,
+    "04 • Examiner le raccord de générations différentes": 15,
+    "05 • Relire les niveaux au changement de pente": 25,
+    "03 • Examiner la double ligne depuis le chemin": 27,
+    "06 • Conserver en observation": 74
+  },
+  "groupes_laser": 53,
+  "sur_deux_bandes": 38
+}
