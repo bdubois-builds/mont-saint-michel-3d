@@ -1,0 +1,88 @@
+{
+  "images_integrees": 20,
+  "materiaux": [
+    "Faîtages et solins • plomb patiné",
+    "L’atelier • fer",
+    "L’atelier • noir",
+    "V49 • Ardoise du Mont 01",
+    "V49 • Ardoise du Mont 02",
+    "V49 • Ardoise du Mont 03",
+    "V49 • Ardoise du Mont 04",
+    "V49 • Ardoise du Mont 05",
+    "V49 • Ardoise du Mont 06",
+    "Village  •  Bois ancien",
+    "Village  •  Moellons de granit",
+    "Village  •  Pierre taillée"
+  ],
+  "cameras": 7,
+  "objets": {
+    "V49 • 01 · Petit pignon • sud": {
+      "triangles": 14088,
+      "distance": 17.6543,
+      "image": 75
+    },
+    "V49 • 02 · Petit pignon • nord": {
+      "triangles": 13608,
+      "distance": 19.2841,
+      "image": 72
+    },
+    "V49 • 03 · Retour • support et arases": {
+      "triangles": 712,
+      "distance": 17.3714,
+      "image": 74
+    },
+    "V49 • 04 · Retour • chatière et crête": {
+      "triangles": 1052,
+      "distance": 17.6616,
+      "image": 74
+    },
+    "V49 • 05 · Réfectoire • versant sud": {
+      "triangles": 210776,
+      "distance": 40.4984,
+      "image": 1
+    },
+    "V49 • 06 · Réfectoire • versant nord": {
+      "triangles": 210776,
+      "distance": 40.2283,
+      "image": 1
+    },
+    "V49 • 07 · Réfectoire • volige et chéneaux": {
+      "triangles": 3612,
+      "distance": 40.1252,
+      "image": 1
+    },
+    "V49 • 08 · Réfectoire • plomb": {
+      "triangles": 1992,
+      "distance": 40.2465,
+      "image": 1
+    },
+    "V49 • 09 · Saint-Pierre • côté nef": {
+      "triangles": 19184,
+      "distance": 128.1442,
+      "image": 1
+    },
+    "V49 • 10 · Saint-Pierre • côté sente": {
+      "triangles": 26036,
+      "distance": 128.1438,
+      "image": 1
+    },
+    "V49 • 11 · Saint-Pierre • croupe": {
+      "triangles": 5200,
+      "distance": 134.6343,
+      "image": 1
+    },
+    "V49 • 12 · Saint-Pierre • égouts et assises": {
+      "triangles": 131,
+      "distance": 128.1458,
+      "image": 1
+    },
+    "V49 • 13 · Saint-Pierre • arêtiers et solins": {
+      "triangles": 2792,
+      "distance": 128.0909,
+      "image": 1
+    }
+  },
+  "image_proche": 74,
+  "distance_minimale_m": 17.3714,
+  "positions": 2304
+}

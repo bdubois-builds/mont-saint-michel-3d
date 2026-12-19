@@ -1,0 +1,32 @@
+{
+  "points": 5922,
+  "hors": 0,
+  "ressaut": 0.172,
+  "objets": {
+    "V47 • 11 · Double volée en granit": 5922
+  },
+  "triangles": 71448,
+  "doublons": {},
+  "baies": {
+    "Logis V35 • Embrasures et traverses": 27
+  },
+  "sols": {
+    "V48 • 02 · Dalles des deux travées": 330
+  },
+  "voutes": {
+    "V48 • 03 · Berceaux et piédroits": 280,
+    "Terrasse ouest • claveaux et retours des arcades étagées": 22,
+    "V48 • 01 · Mur percé de la galerie": 28
+  },
+  "hauteur_min": 2.8001,
+  "ecart_sol": [
+    -0.0004,
+    0.0131
+  ],
+  "rails_mm": [
+    0.0019,
+    0.0,
+    0.0,
+    0.0
+  ]
+}

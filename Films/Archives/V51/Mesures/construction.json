@@ -1,0 +1,152 @@
+{
+  "camera": "V27 • Du jardin au parvis",
+  "frame": 1,
+  "anciens": 6774,
+  "source": "008976f63fbe9465f5e10b3f3ba5c75b94865cfda0aadc3f90f9c5b0668c79e2",
+  "objets_ajoutes": [
+    [
+      "V51 • 01 · Assises de la nef",
+      13320,
+      9702,
+      603
+    ],
+    [
+      "V51 • 02 · Jambages, arcs et appuis",
+      4656,
+      3496,
+      244
+    ],
+    [
+      "V51 • 03 · Contreforts du clair-étage",
+      1760,
+      1320,
+      76
+    ],
+    [
+      "V51 • 04 · Cames et fers",
+      3844,
+      2900,
+      454
+    ],
+    [
+      "V51 • 05 · Ardoises de la nef",
+      67992,
+      45328,
+      5666
+    ],
+    [
+      "V51 • 06 · Ardoises du collatéral",
+      33648,
+      22432,
+      2804
+    ],
+    [
+      "V51 • 07 · Solin et couvre-joints",
+      2808,
+      2052,
+      297
+    ],
+    [
+      "V51 • 08 · Appareil du collatéral",
+      7796,
+      5776,
+      358
+    ],
+    [
+      "V51 • 09 · Glacis et contrefort est",
+      808,
+      606,
+      35
+    ],
+    [
+      "V51 • 10 · Corniche et comble cintré",
+      4352,
+      3264,
+      192
+    ],
+    [
+      "V51 • 11 · Pureau des infirmeries",
+      36648,
+      24496,
+      3086
+    ],
+    [
+      "V51 • 12 · Zinc et chéneau",
+      1020,
+      780,
+      90
+    ],
+    [
+      "V51 • 13 · Lucarne et souches",
+      1358,
+      1037,
+      78
+    ],
+    [
+      "V51 • 14 · Maçonnerie des infirmeries",
+      31232,
+      23424,
+      1334
+    ],
+    [
+      "V51 • 15 · Tableaux et appuis",
+      3000,
+      2250,
+      133
+    ],
+    [
+      "V51 • 16 · Menuiseries et grilles",
+      1952,
+      1452,
+      184
+    ],
+    [
+      "V51 • 17 · Mur et corniche de l’oratoire",
+      23692,
+      17866,
+      1061
+    ],
+    [
+      "V51 • 18 · Baies trilobées et colonnettes",
+      13284,
+      9254,
+      698
+    ],
+    [
+      "V51 • 19 · Couverture de l’oratoire",
+      576,
+      410,
+      57
+    ],
+    [
+      "V51 • 20 · Retour sur la tourelle",
+      1840,
+      1380,
+      78
+    ],
+    [
+      "V51 • 21 · Parement autour de la baie de l’orgue",
+      16268,
+      12190,
+      737
+    ],
+    [
+      "V51 • 22 · Retour d’ardoise sur le pignon ouest",
+      3516,
+      2652,
+      164
+    ]
+  ],
+  "reprises": {
+    "Retour": {
+      "sommets": 1421,
+      "decalage_en_tete_m": 0.759,
+      "limite_m": 15.604
+    },
+    "Abbatiale": 8001,
+    "Tribunes et bâtiments monastiques": 9482,
+    "Murs nord • chapelles, transept et escalier": 1942,
+    "Cour de l’église • contreforts et oratoire": 1326
+  },
+  "objets": 6796
+}

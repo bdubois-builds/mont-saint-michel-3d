@@ -1,0 +1,139 @@
+{
+  "camera": "V27 • Du jardin au parvis",
+  "frame": 1,
+  "anciens": 6817,
+  "source": "82fc0738586bf2fcde3ac7dede686b5a3108cf00ca1e1218572f86414c04ae9e",
+  "objets_ajoutes": [
+    [
+      "V53 • 01 · Parement de la nef",
+      12672,
+      9216,
+      576
+    ],
+    [
+      "V53 • 02 · Claveaux et appuis",
+      4656,
+      3496,
+      244
+    ],
+    [
+      "V53 • 03 · Contreforts de la nef",
+      1760,
+      1320,
+      76
+    ],
+    [
+      "V53 • 04 · Résille et barlotières",
+      2032,
+      1544,
+      244
+    ],
+    [
+      "V53 • 05 · Corniche et raccord",
+      512,
+      426,
+      43
+    ],
+    [
+      "V53 • 06 · Modillons de la nef",
+      5256,
+      3942,
+      219
+    ],
+    [
+      "V53 • 07 · Mur de la coursière",
+      14508,
+      10838,
+      622
+    ],
+    [
+      "V53 • 08 · Cintre et tableaux",
+      780,
+      586,
+      45
+    ],
+    [
+      "V53 • 09 · Verrière de la coursière",
+      698,
+      471,
+      54
+    ],
+    [
+      "V53 • 10 · Culées et glacis",
+      6324,
+      4746,
+      271
+    ],
+    [
+      "V53 • 11 · Retour sur le collatéral",
+      5640,
+      4236,
+      244
+    ],
+    [
+      "V53 • 12 · Corbeaux et larmiers",
+      2952,
+      2214,
+      123
+    ],
+    [
+      "V53 • 13 · Pureau du bras nord",
+      45192,
+      30128,
+      3766
+    ],
+    [
+      "V53 • 14 · Pureau de la croisée",
+      18648,
+      12432,
+      1554
+    ],
+    [
+      "V53 • 15 · Pureau du bas-côté",
+      28008,
+      18672,
+      2334
+    ],
+    [
+      "V53 • 16 · Plombs et faîtages",
+      2640,
+      1646,
+      163
+    ],
+    [
+      "V53 • 17 · Pignon intermédiaire",
+      7908,
+      5932,
+      336
+    ],
+    [
+      "V53 • 18 · Rampants et noquets",
+      756,
+      630,
+      63
+    ],
+    [
+      "V53 • 19 · Jouées et volets",
+      1860,
+      1480,
+      190
+    ],
+    [
+      "V53 • 20 · Croupes des cinq lucarnes",
+      10342,
+      7759,
+      1294
+    ],
+    [
+      "V53 • 21 · Arêtiers, bavettes et chatières",
+      3392,
+      2176,
+      226
+    ]
+  ],
+  "reprises": {
+    "Abbatiale": 5587,
+    "Arcatures du transept • ouest": 1798
+  },
+  "objets": 6838
+}

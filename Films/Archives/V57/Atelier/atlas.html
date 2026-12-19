@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Le Mont-Saint-Michel · Atlas des reprises</title>
+<style>
+:root{color-scheme:light;--ink:#19383a;--brick:#a24426;--cream:#f7f4ec;--line:#d4d4c9;--sand:#e9c18b;--green:#006f5a}
+*{box-sizing:border-box}
+body{background:var(--cream);color:var(--ink);font:16px/1.52 system-ui,sans-serif;margin:0}
+button,select,a{color:inherit;cursor:pointer;font:inherit}
+button,select{background:none;border:1px solid #96a29a;border-radius:4px;padding:.49em .87em;min-height:42px}
+button:hover,select:hover,button[aria-pressed=true]{background:#e2e9de}
+a{color:var(--green);text-underline-offset:.23em}
+:focus-visible{outline:3px solid #d5953b;outline-offset:3px}
+header{background:var(--ink);color:#fffdf5;border-bottom:3px solid #be8756}
+.bar,main,footer{max-width:1500px;margin:auto;padding:0 clamp(17px,4vw,60px)}
+.bar{padding-block:16px;display:flex;align-items:center;gap:22px;flex-wrap:wrap;justify-content:space-between}
+.brand{font:26px Georgia,serif;letter-spacing:-.7px}
+.brand small{margin-left:14px;font:600 12px system-ui,sans-serif;letter-spacing:2px;color:var(--sand)}
+nav,.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+nav button{border-color:transparent;font-weight:550;font-size:15px}
+nav button:hover,nav button[aria-pressed=true]{background:#385655;color:#ffebc8}
+nav a{color:#e0c799;margin-left:10px}
+main{padding-block:32px 42px}
+[hidden]{display:none!important}
+.layout{display:grid;grid-template-columns:minmax(0,1.91fr) minmax(300px,1fr);gap:clamp(20px,3vw,56px);align-items:start}
+.left,.right{min-width:0}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font-family:Georgia,serif;font-weight:normal;line-height:1.08}
+h1,h2{font-size:clamp(32px,3.45vw,55px);letter-spacing:-1.4px;margin:10px 0 16px}
+h3{font-size:22px;margin-top:22px}
+.kicker,.meta{font-weight:700;text-transform:uppercase;font-size:12px;color:var(--brick);letter-spacing:1.75px}
+.copy{font-size:clamp(16px,1.3vw,20px);margin:15px 0 25px;line-height:1.55}
+.petite,small,footer{color:#485e5e;font-size:14px}
+.br{border-top:1px solid var(--line);padding-top:18px;margin-top:20px}
+#duo{margin:auto;background:#1d393c;position:relative;overflow:hidden;touch-action:pan-y;--split:49%;line-height:0}
+#duo img{width:100%;height:100%;object-fit:fill;user-select:none;-webkit-user-drag:none;display:block}
+#duo #old{clip-path:inset(0 calc(100% - var(--split)) 0 0);position:absolute;inset:0}
+#needle{position:absolute;top:0;bottom:0;left:var(--split);background:white;width:2px;box-shadow:0 0 6px #10192180;pointer-events:none}
+#needle:before{content:'↔';font-size:26px;display:grid;place-items:center;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:43px;height:43px;background:#173638;color:white;border-radius:50%;border:2px solid white}
+#split{position:absolute;inset:0;opacity:0;width:100%;height:100%;margin:0;cursor:ew-resize}
+#duo:focus-within{outline:3px solid #a76a37;outline-offset:3px}
+.tag{position:absolute;bottom:15px;background:#102c2cea;color:#fff8ea;font-size:12px;line-height:1.55;padding:5px 10px;border-radius:2px;letter-spacing:1px}
+#avant{left:13px}#apres{right:13px}
+.under{justify-content:space-between;margin:14px 0 0;gap:12px}
+#choice,#zone{width:100%;margin:10px 0 22px;max-width:100%;background:#fffef8}
+#bottom{justify-content:space-between}
+#map{position:relative;line-height:0;overflow:hidden;min-width:500px}
+#carte-wrap{overflow:auto}
+#map>img{width:100%}
+#map button{display:grid;place-items:center;background:#33475b;color:white;position:absolute;transform:translate(-50%,-50%);width:3.03%;min-height:0;aspect-ratio:1;border-radius:100%;padding:0;border:1.5px solid white;font:bold clamp(10px,1vw,16px)/1 system-ui}
+#map button[data-hue="0"],.sw0{background:var(--green)}
+#map button[data-hue="1"],.sw1{background:var(--brick)}
+.sw2{background:#33475b}
+#map button.sel,#map button:hover{outline:4px solid #facc75;z-index:4;color:#102e30;background:white;border-color:#132f33}
+.legend{display:flex;gap:7px 16px;flex-wrap:wrap;font-size:14px;margin:12px 0}
+.legend i{display:inline-block;width:.8em;height:.8em;margin-right:6px;border-radius:50%;vertical-align:baseline}
+#repere{width:100%;display:block}
+.labels{display:grid;grid-template-columns:1fr 1fr 1fr;text-align:center;margin:10px 0 5px;font-size:13px;font-weight:650}
+#profile{width:100%;height:auto;display:block;background:#fffef7}
+.numbers{display:grid;grid-template-columns:1fr 1fr;align-items:baseline;gap:.5em;margin:16px 0}
+.numbers b{display:block;font:clamp(26px,2.45vw,39px)/1.3 Georgia,serif}
+#film video{width:100%;background:#102d31;display:block;aspect-ratio:16/9}
+#film button{margin-bottom:.4em}
+#diag .layout{grid-template-columns:minmax(0,1.3fr) minmax(330px,1fr)}
+#diag h2{font-size:clamp(26px,2.65vw,45px)}
+footer{border-top:1px solid var(--line);padding-block:18px 30px}
+@media(max-width:870px){.layout,#diag .layout{grid-template-columns:1fr}.bar{gap:12px}.brand{font-size:22px}.brand small{font-size:11px}
+nav{gap:5px}nav button{padding:.41em .6em}main{padding-block:17px}
+#map button{font-size:11px}#diag .right{display:contents}#diag #selZone{grid-row:1}#zone{margin-bottom:0}
+#duo img{max-height:69vh}#duo{max-width:100%}.under{font-size:14px}
+}
+#murs .right{min-width:0}
+#pointmur{margin:10px 0 16px;width:100%;min-width:0;background:#fffef7}
+#murs .cartes{display:grid;grid-template-columns:1.12fr 1fr;gap:14px}
+#murs svg{display:block;width:100%;height:auto}
+#murs h2{font-size:clamp(27px,2.85vw,44px)}
+#profilmur{background:#fffef9}
+#repMur{font-size:15px;font-variant-numeric:tabular-nums}
+#axeM,#nouvMur{margin-bottom:.8em}
+#secteurMur{color:var(--brick);font-weight:650}
+@media(max-width:870px){#murs .right{display:contents}#choixMur{grid-row:1}#pointmur{margin-bottom:0}#murs .layout{gap:16px}#murs .cartes{gap:6px}}
+</style>
+</head>
+<body>
+<header><div class="bar"><div class="brand">Le Mont-Saint-Michel <small>ATLAS &nbsp;57</small></div>
+<nav aria-label="Parcours"><button data-tab="vues">Avant / après</button><button data-tab="diag">Carte et coupes</button><button data-tab="murs">Murets</button><button data-tab="film">Survol</button><a href="Mont-V57.pdf">PDF</a></nav></div></header>
+<main>
+<section id="vues" class="layout">
+<div class="left">
+<div id="duo"><img id="new" alt=""><img id="old" alt=""><span class="tag" id="avant">V56</span><span class="tag" id="apres">V57</span><span id="needle"></span>
+<input type="range" min="0" max="100" value="49" id="split" aria-label="Part de la version précédente à gauche"></div>
+<div class="under row"><div class="row"><button id="past">Avant</button><button id="half">Comparer</button><button id="future">Après</button></div>
+<div class="row"><a id="openOld" target="_blank" rel="noopener">Image V56</a><a id="openNew" target="_blank" rel="noopener">Image V57</a></div></div>
+</div>
+<div class="right">
+<div class="row" id="bottom"><span id="num" class="kicker"></span><span class="row"><button id="prec" aria-label="Vue précédente">←</button><button id="suiv" aria-label="Vue suivante">→</button></span></div>
+<select id="choice" aria-label="Choisir une vue"></select>
+<div id="band" class="meta"></div><h1 id="titre"></h1><p id="desc" class="copy"></p>
+<button id="verszone">Voir la coupe du secteur</button>
+<p class="petite br">Glisser la barre pour comparer les deux versions. Les prises de vue utilisent le même objectif, la même position et la même lumière par paire. Le contexte est limité au cadrage. Sur les vues de détail, des arbres en avant-plan sont masqués.</p>
+</div>
+</section>
+<section id="diag" hidden>
+<div class="layout"><div class="left"><div id="carte-wrap"><div id="map"><img alt="Vue verticale du Mont. Nord en haut, échelle et repères numérotés." src="Images/Relief.jpg"></div></div>
+<div class="legend"><span><i class="sw0"></i>Bâti repris</span><span><i class="sw1"></i>Bâti à contrôler</span><span><i class="sw2"></i>Sol ou mesure à confirmer</span></div>
+<p class="petite">Les numéros sont ceux des 54 alertes de la V56. La V57 en conserve 42. Le sol sous la tour Gabriel reste à contrôler même si la zone 4 sort de la détection. Sur petit écran, faire glisser la carte ou choisir le repère dans la liste.</p>
+<div class="labels"><span>V56</span><span>CMN · 2022</span><span>V57</span></div>
+<a id="largerep" target="_blank" rel="noopener"><img id="repere" alt="Les trois relevés vus du dessus"></a>
+<p class="petite">Chaque carré jaune représente un mètre de côté. Le relief du centre provient du relevé Drones-Center / CMN, CC BY 4.0.</p>
+</div>
+<div class="right"><div id="selZone"><label for="zone" class="kicker">Les 54 constats de départ</label><select id="zone"></select></div>
+<div><span id="etiquette" class="kicker"></span><h2 id="nom"></h2>
+<div class="numbers"><div>V56<b id="a0"></b></div><div>V57<b id="a1"></b></div></div>
+<p id="nb" class="petite"></p>
+<p id="note" style="margin:14px 0"></p><button id="versvue">Comparer les rendus</button>
+<h3>Profil sur 18 mètres</h3>
+<div class="legend"><span><i style="background:#bd573b"></i>V56</span><span><i style="background:#7a6f99"></i>CMN</span><span><i class="sw0"></i>V57</span><span><i style="background:#112b32"></i>LiDAR</span></div>
+<svg id="profile" viewBox="0 0 480 244" role="img" aria-label="Premières surfaces vues du ciel et retours du laser"></svg>
+<p class="petite" id="axes"></p>
+<p class="petite br">Les points correspondent aux premiers retours classés sol ou bâtiment à moins de 50 cm du profil. Les courbes suivent les surfaces supérieures. Les échelles verticale et horizontale diffèrent. Lorsque les versions se superposent, la courbe verte recouvre la rouge.</p></div>
+</div></div></section>
+<section id="murs" hidden><div class="layout">
+<div class="left">
+<div class="cartes">
+<div><svg viewBox="0 0 1920 1716" role="img" aria-label="Position de la coupe sur le Mont, nord en haut"><image href="Images/Relief.jpg" width="1920" height="1716"/><g id="localisation" stroke="#fffaf4" fill="#972e16"><circle r="37" stroke-width="11"/><circle r="58" fill="none" stroke="#812913" stroke-width="8"/></g></svg></div>
+<div><svg id="rapproche" viewBox="0 0 108 108" role="img" aria-label="Détail de la coupe sur un carré de 18 mètres"><image href="Images/Relief.jpg" width="1920" height="1716"/><g id="traitMur"><path stroke="white" stroke-width="2.25" d="M-18 0H18"/><path stroke="#9d3019" stroke-width="1.1" d="M-18 0H18"/><path fill="#9d3019" d="M18 0l-4 2v-4z"/><circle r="1.55" stroke="white" stroke-width=".65" fill="#9d3019"/></g></svg></div>
+</div>
+<div class="legend"><span><i style="background:#bd573b"></i>V56</span><span><i style="background:#7a6f99"></i>CMN</span><span><i style="background:#007360"></i>V57</span><span><i style="background:#112b32"></i>LiDAR</span></div>
+<svg id="profilmur" viewBox="0 0 480 243" role="img" aria-label="Profil des deux rives au centre de la coupe"></svg>
+<p class="petite" id="axeM"></p>
+</div>
+<div class="right">
+<div id="choixMur"><div class="row" style="justify-content:space-between"><span class="kicker" id="idMur"></span><span class="row"><button id="preMur" aria-label="Coupe précédente">←</button><button id="postMur" aria-label="Coupe suivante">→</button></span></div>
+<select id="pointmur" aria-label="Examiner un rapprochement de murets"></select></div>
+<div><div class="meta">Crêtes rapprochées</div><h2 id="titreMur">Murets du Mont</h2>
+<p id="repMur"></p>
+<div class="numbers"><div>Intervalle médian<b id="distanceMur"></b></div><div>Écart en hauteur<b id="hauteurMur"></b></div></div>
+<p id="nouvMur"></p>
+<p class="petite br">La bande dorée repère le creux entre deux crêtes de la maquette. Une double ligne peut correspondre à deux murs, à une marche, à un parapet ou à un passage. Vérifier de côté avant de retirer une rive. Les largeurs mesurées sur la grille ne donnent pas la largeur utile d’un chemin.</p>
+<p class="petite br"><a href="Mesures/murs.csv">Tableau des 75 coupes</a> · <a href="Mesures/paralleles-apres.csv">Groupes de crêtes</a></p>
+</div></div>
+</div></section>
+<section id="film" class="layout" hidden>
+<div class="left"><video controls preload="none" playsinline id="video" poster="Images/Grand-Ile.jpg" src="Drone-V57.mp4"></video><div class="row under"><a href="Drone-V57.mp4" download>Enregistrer le film</a><button id="lent">Vitesse × 0,5</button></div></div>
+<div class="right"><div class="kicker">Étude de mouvement</div><h2>De la baie au chevet</h2><p class="copy">Trois mouvements de caméra tournés dans la V57. Observer les silhouettes à distance, puis les raccords de pierre dans chaque plan.</p><div id="chap"></div><p class="petite br">Aperçu de contrôle en définition réduite. Pour les détails de texture, ouvrir les vues fixes dans l’onglet Avant / après.</p></div>
+</section>
+</main>
+<footer>Atelier de restitution · Étude 57 · Modèle de travail. Sources et conditions dans <a href="Droits/Atlas.md">les crédits</a> et <a href="DROITS.md">la notice du projet</a>. <a href="Mesures/trois-releves.csv">Tableau des mesures</a>.</footer>
+<script>
+const murs=__MURS__,data=__DUOS__, sites=__SITES__,plans=__PLANS__;
+const $=id=>document.getElementById(id), video=$('video');
+function afficher(id){
+  if(id!=='film')video.pause();
+  document.querySelectorAll('[data-tab]').forEach(e=>{
+    const on=e.dataset.tab===id;$(e.dataset.tab).hidden=!on;e.setAttribute('aria-pressed',String(on))
+  });
+  window.scrollTo(0,0)
+}
+document.querySelectorAll('[data-tab]').forEach(e=>e.onclick=()=>afficher(e.dataset.tab))
+let rang=0,lieu=0;
+function coupe(v){
+  $('split').value=v;$('duo').style.setProperty('--split',v+'%');
+  $('avant').hidden=v<18;$('apres').hidden=v>82;$('needle').hidden=v===0||v===100
+}
+$('split').oninput=e=>coupe(+e.target.value)
+$('past').onclick=()=>coupe(100);$('future').onclick=()=>coupe(0);$('half').onclick=()=>coupe(50)
+function taille(){
+  const i=$('new');
+  if(i.naturalWidth){$('duo').style.maxWidth=(i.naturalWidth/i.naturalHeight*69)+'vh'}
+}
+$('new').onload=taille;
+function paire(k){
+  rang=(k+data.length)%data.length;
+  const [key,h,t,txt,p]=data[rang];
+  $('choice').value=rang;$('titre').textContent=h;$('band').textContent=t;$('desc').textContent=txt;
+  $('num').textContent='Vue  '+String(rang+1).padStart(2,'0')+' / '+data.length;
+  for(const [id,pr,anc] of [['old','Avant','V56'],['new','Apres','V57']]){
+    $(id).src='Images/'+pr+'-'+key+'.jpg';$(id).alt=h+' · '+anc;
+    $(id==='new'?'openNew':'openOld').href=$(id).src
+  }
+  $('verszone').hidden=!p;
+  $('verszone').onclick=()=>{afficher('diag');zone(p-1)};
+  coupe(49)
+}
+data.forEach((d,k)=>$('choice').add(new Option((k+1)+' · '+d[1],k)));
+$('choice').onchange=e=>paire(+e.target.value);
+$('prec').onclick=()=>paire(rang-1);$('suiv').onclick=()=>paire(rang+1)
+function trace(g,cible="profile",r=9){
+  const y=v=>205-(v-g.min)*178/(g.max-g.min), x=t=>49+(t+r)*206/r;
+  let out=r===3?'<rect x="'+x(g.lo/10)+'" y="25" width="'+(x(g.hi/10)-x(g.lo/10))+'" height="180" fill="#f2dfb4"/>':'';
+  for(let i=0;i<5;i++){
+    const v=g.min+(g.max-g.min)*i/4;
+    out+='<path d="M49 '+y(v)+'h412" stroke="#d4d9d4"/><text x="43" y="'+(y(v)+4)+'" text-anchor="end" font-size="13" fill="#314547">'+Number(v.toFixed(1))+'</text>'
+  }
+  for(let t=-r;t<=r;t+=r/3)out+='<text x="'+x(t)+'" y="229" text-anchor="middle" font-size="13" fill="#314547">'+t+'</text>';
+  out+='<path d="M255 25v180" stroke="#9aacc0" stroke-dasharray="5 4"/>';
+  g.courbes.forEach((c,j)=>{
+    let path='',begin=true;
+    c.forEach((v,i)=>{if(v==null){begin=true;return}path+=(begin?'M':'L')+x(i/10-r).toFixed(2)+' '+y(v).toFixed(2);begin=false});
+    out+='<path fill="none" stroke="'+['#bd573b','#7a6f99','#007360'][j]+'" stroke-width="'+[3.5,2.7,2.2][j]+'" d="'+path+'" '+(j===1?'stroke-dasharray="6 3"':'')+'/>'
+  });
+  g.tirs.forEach(([t,h])=>{out+='<circle cx="'+x(t)+'" cy="'+y(h)+'" r="2.55" fill="#112b32" stroke="#f5f3e8" stroke-width=".7"/>'});
+  $(cible).innerHTML=out
+}
+const m=v=>(+v).toFixed(3).replace('.',',')+' m';
+function zone(k){
+  lieu=k;const d=sites[k];$('zone').value=k;
+  $('nom').textContent=d.nom;$('etiquette').textContent=d.id+'  /  '+['Bâti repris','Bâti à contrôler','À confirmer'][d.etat];
+  $('note').textContent=d.texte;$('a0').textContent=m(d.abs_avant);$('a1').textContent=m(d.abs_apres);
+  $('nb').textContent='Écart absolu médian en hauteur sur les mêmes '+d.n+' points '+(d.classe==='6'?'de bâtiment':'de sol')+'. '+(d.bandes==='1'?'Les deux bandes concordaient en V56.':'Concordance initiale à confirmer.');
+  $('repere').src='Reperes/'+d.id+'.jpg';$('largerep').href=$('repere').src;
+  $('axes').textContent='Altitude NGF et distance en mètres. Axe à '+String(d.profil.deg).replace('.',',')+'° depuis l’est, dans le sens antihoraire. Centre local ('+d.x+' / '+d.y+').';
+  const i=data.findIndex(t=>t[0]===d.vue);$('versvue').hidden=i<0;
+  $('versvue').onclick=()=>{afficher('vues');paire(i)};
+  Array.from($('map').querySelectorAll('button')).forEach((b,j)=>b.classList.toggle('sel',k===j));
+  $('carte-wrap').scrollLeft=d.xy[0]*$('map').clientWidth/1920-$('carte-wrap').clientWidth/2;
+  trace(d.profil)
+}
+sites.forEach((d,k)=>{
+  const b=document.createElement('button');b.textContent=k+1;b.title=d.nom;b.dataset.hue=d.etat;b.setAttribute('aria-label',d.id+' '+d.nom);
+  b.style.left=d.xy[0]/19.2+'%';b.style.top=d.xy[1]/17.16+'%';b.onclick=()=>zone(k);$('map').append(b);
+  $('zone').add(new Option(d.id+' · '+d.nom,k))
+});
+$('zone').onchange=e=>zone(+e.target.value);
+$('lent').onclick=()=>{video.playbackRate=video.playbackRate===1?.5:1;$('lent').textContent=video.playbackRate===1?'Vitesse × 0,5':'Vitesse normale'};
+plans.forEach(([n,t])=>{const b=document.createElement('button');b.textContent=n;b.onclick=()=>{video.currentTime=t;video.play().catch(()=>{})};$('chap').append(b,document.createElement('br'))});
+const mt=v=>(+v).toFixed(2).replace('.',',')+' m'
+let imin=0;
+function mur(k){
+  imin=(k+murs.length)%murs.length;
+  const d=murs[imin],p=d.profil, x=(160+d.x)*6, y=(139-d.y)*6
+  $('pointmur').value=imin;
+  $('idMur').textContent='COUPE '+(imin+1)+' / '+murs.length;
+  $('titreMur').textContent=d.n+' · '+(d.vertical?'Du sud au nord':'D’ouest en est');
+  $('repMur').textContent=d.a+(d.a===d.b?'':' et '+d.b)+' · Groupe suivi sur '+mt(d.portee_m)+' en projection.';
+  $('distanceMur').textContent=mt(d.intervalle_projete_m);
+  $('hauteurMur').textContent=mt(d.difference_z_m);
+  const profondeur=d.ecarts[2],ref=d.ecarts[1];
+  $('nouvMur').textContent='Sur la coupe choisie, la V57 descend de '+mt(profondeur)+' sous la plus basse des deux crêtes. '+(ref==null?'Le relevé CMN est incomplet à cet endroit.':ref<=0?'Le relevé CMN ne reproduit pas ce creux aux mêmes coordonnées.':'Au même endroit, le creux du relevé CMN mesure '+mt(ref)+'.');
+  const cmn=p.courbes[1][30],z=p.courbes[2][30]
+  if(cmn!==null&&z!==null&&Math.abs(cmn-z)>1)$('nouvMur').textContent+=' Au centre, les surfaces diffèrent en altitude de '+mt(Math.abs(cmn-z))+'. Vérifier que le relevé voit le même niveau.'
+  $('localisation').setAttribute('transform','translate('+x+' '+y+')');
+  $('rapproche').setAttribute('viewBox',[x-54,y-54,108,108].join(' '));
+  $('traitMur').setAttribute('transform','translate('+x+' '+y+') rotate('+(d.vertical?-90:0)+')');
+  $('axeM').textContent='Détail de 18 m de côté, nord en haut. Coupe de 6 m dans le sens de la flèche. Altitude NGF et distances en mètres. '+p.tirs.length+' point'+(p.tirs.length===1?'':'s')+' de sol ou de bâtiment à moins de 20 cm de la ligne. Centre local ('+d.x+' / '+d.y+').';
+  trace(p,'profilmur',3)
+}
+murs.forEach((d,i)=>$('pointmur').add(new Option(d.n+' · '+mt(d.portee_m)+' · '+d.a,i)));
+$('preMur').onclick=()=>mur(imin-1);$('postMur').onclick=()=>mur(imin+1);
+$('pointmur').onchange=e=>mur(+e.target.value);mur(0)
+afficher(location.hash==='#murs'?'murs':location.hash==='#film'?'film':location.hash==='#carte'?'diag':'vues');paire(0);zone(1)
+</script>
+</body></html>

@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Les façades hautes de l’abbaye · Mont-Saint-Michel</title>
+<style>
+:root {color-scheme:light;--ink:#173a35;--leaf:#235b4f;--pale:#f7f5ed;--rule:#caccbf}
+*{box-sizing:border-box}
+body{background:var(--pale);color:var(--ink);font:16px/1.5 system-ui;margin:0 auto;max-width:1080px;padding:2vh 4vw 5vh}
+h1{font:normal clamp(31px,5.1vw,62px)/1.04 Georgia,serif;letter-spacing:-.03em;margin:15px 0}
+header,nav,.control,footer,.legend{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+header,footer {justify-content:space-between;border-bottom:1px solid var(--rule);font-size:13px;padding:12px 0}
+footer{border-top:1px solid var(--rule);border-bottom:0;margin-top:25px}
+header b {letter-spacing:.12em;font-size:11px}
+a{color:inherit;text-underline-offset:4px}
+nav{padding:4px 0 14px}
+button,select{appearance:auto;background:transparent;font:inherit;font-size:14px;cursor:pointer;border:1px solid var(--rule);border-radius:6px;color:var(--ink);padding:7px 12px}
+button[aria-pressed=true]{background:var(--leaf);color:#fff;border-color:var(--leaf)}
+button:hover{border-color:var(--leaf)}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #a13c13;outline-offset:2px}
+figure{margin:0}
+#view{position:relative;aspect-ratio:5/3;overflow:hidden;background:#143531;isolation:isolate}
+#view img{position:absolute;width:100%;height:100%;display:block;object-fit:contain}
+#split{position:absolute;left:50%;inset-block:0;border-left:2px solid #fff;box-shadow:0 0 4px #0008;pointer-events:none}
+#split:after{content:"◀  ▶";position:absolute;top:50%;transform:translate(-50%,-50%);font:14px/32px system-ui;border-radius:22px;width:50px;text-align:center;color:var(--ink);background:white;box-shadow:0 2px 8px #0004}
+#slider{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;cursor:ew-resize}
+#view:focus-within{outline:3px solid #a13c13;outline-offset:3px}
+.control{justify-content:space-between;font-size:13px;margin-top:9px}
+figcaption{font:normal 20px/1.45 Georgia,serif;margin:15px 0}
+#atlas{max-width:660px;margin:auto}
+#atlas figure{max-width:min(100%,66vh);margin:auto}
+#atlas #view{aspect-ratio:610/554}
+.legend span{display:flex;align-items:center;gap:6px;font-size:13px}
+.legend span:before{content:"";width:11px;height:11px;background:var(--c)}
+p{margin:.7em 0}
+[hidden]{display:none!important}
+@media(max-width:550px){button{font-size:13px;padding:6px 9px}nav{gap:6px}figcaption{font-size:17px}.control a{font-size:12px}.control #hint{order:3;width:100%;text-align:center}header b{font-size:10px}}
+#cible{position:absolute;width:23px;height:23px;border:2px solid white;outline:2px solid #a04724;background:#ba562333;border-radius:50%;pointer-events:none;transform:translate(-50%,-50%);box-shadow:0 2px 4px #0005}
+#reperage{border-top:1px solid var(--rule);margin:1.2em 0 .5em;padding:.8em 0 0}
+#reperage label{font-size:14px;font-weight:600;display:flex;align-items:center;gap:.8em;flex-wrap:wrap}
+#choix{max-width:100%;font-weight:400}
+#donnees{display:grid;grid-template-columns:1fr 1fr;gap:.6em 1.8em;margin-top:.75em}
+#donnees p{margin:0;font-size:14px;white-space:pre-line;overflow-wrap:anywhere}
+#donnees span{font-size:12px;color:#515e57;grid-column:1/-1}
+@media(max-width:600px){#donnees{grid-template-columns:1fr}#cible{width:16px;height:16px}}
+</style>
+<header><b>MONT-SAINT-MICHEL &nbsp; / &nbsp; V48</b><a href="Mont-V48.pdf">Carnet PDF</a></header>
+<h1>Les façades hautes de l’abbaye</h1>
+<nav aria-label="Cadrages">
+<button data-shot="Galerie">Galerie ouest</button>
+<button data-shot="GalerieHaute">Élévation</button>
+<button data-shot="Poulain">Saut-Gaultier</button>
+<button data-shot="Traîneau">Voie du Poulain</button>
+<button data-shot="Logis">Logis</button>
+<button data-shot="Corniche">Corniche</button>
+<button data-shot="Toiture">Ardoises</button>
+<button data-shot="Atlas">Atlas du Mont</button>
+</nav>
+<section id="body">
+<div id="options" hidden>
+<label>Orientation <select id="direction">
+<option>Vue de dessus</option><option>Nord</option><option>Nord-est</option><option>Est</option>
+<option>Sud-est</option><option>Sud</option><option>Sud-ouest</option><option>Ouest</option><option>Nord-ouest</option>
+</select></label>
+<p class="legend"><span style="--c:#375ac4">Tribunes</span><span style="--c:#c13886">Logis</span><span style="--c:#2b8e7e">Abbatiale</span><span style="--c:#fd792c">Merveille</span><span style="--c:#c43e26">Flèche</span></p>
+</div>
+<figure>
+<div id="view">
+<img id="new" alt="Version 48">
+<img id="old" alt="Version 47">
+<div id="split"></div>
+<div id="cible" hidden></div>
+<input type="range" min="0" max="100" value="50" id="slider" aria-label="Part visible de la V47, en pourcentage">
+</div>
+<div class="control"><a href="#" id="left">V47 · avant</a><span id="hint">Glisser sur la vue ou utiliser les flèches</span><a href="#" id="right">V48 · après</a></div>
+<figcaption id="description" aria-live="polite"></figcaption>
+</figure>
+<div id="reperage" hidden>
+<label>Repères dans Blender <select id="choix"></select></label>
+<div id="donnees" aria-live="polite" hidden>
+<p id="pointA"></p><p id="pointB"></p>
+<span>Premier objet rencontré dans le cadrage, en mètres dans le repère du Mont. Le cercle indique le pixel testé dans les deux images.</span>
+</div></div>
+</section>
+<footer><span id="method"></span><a href="Mesures/bilan.json">Mesures</a></footer>
+<script>
+const get=id=>document.getElementById(id);
+const buttons=[...document.querySelectorAll('button[data-shot]')];
+const description={
+ Galerie:"Les deux berceaux s’appuient sur les archivoltes existantes. Les sols recouvrent le soubassement. La porte fermée est une hypothèse.",
+ GalerieHaute:"Vue des deux registres depuis la baie. Le détail des fenêtres hautes demeure à préciser. La campagne porte surtout sur les deux grandes arcades du bas.",
+ Poulain:"Sous le Saut-Gaultier, les trois arcs d’origine reçoivent un fond maçonné. Les deux jours étroits sont ouverts en profondeur.",
+ Traîneau:"À la coupure de la pente, les quatre arêtes supérieures se rejoignent. La caisse et ses ferrures sont une évocation du dispositif de levage.",
+ Logis:"Le front du jardin reprend les neuf baies de la campagne V35. Le contrefort est percé sur deux niveaux et couvert par un glacis à deux pentes.",
+ Corniche:"La maçonnerie s’arrête derrière les modillons et les petites arcades du bandeau. Les baies sont testées par trois rayons chacune.",
+ Toiture:"Les deux versants portent des ardoises individuelles. La souche se termine par deux orifices. Le détail des joints et la patine sont interprétés.",
+ Atlas:"Chaque couleur repère une ancienne matière photographique encore visible. La comparaison aide à choisir les prochains secteurs. La présence d’une couleur ne suffit pas à conclure que la géométrie est incomplète."
+};
+const slider=get('slider'),orient=get('direction');
+slider.oninput=()=>{get('split').style.left=slider.value+'%';get('old').style.clipPath='inset(0 '+(100-slider.value)+'% 0 0)'};
+const points={"GalerieHaute": [{"titre": "Retour de gauche", "x": 307, "y": 450, "avant": ["Tribunes et bâtiments monastiques", [-52.951, -27.103, 67.507]], "apres": ["V48 • 01 · Mur percé de la galerie", [-52.95, -27.129, 67.512]]}, {"titre": "Angle du parapet", "x": 393, "y": 383, "avant": ["Tribunes et bâtiments monastiques", [-50.539, -26.725, 69.284]], "apres": ["V48 • 01 · Mur percé de la galerie", [-50.545, -26.94, 69.316]]}, {"titre": "Rive droite du parapet", "x": 785, "y": 395, "avant": ["Tribunes et bâtiments monastiques", [-39.822, -29.184, 69.078]], "apres": ["V48 • 01 · Mur percé de la galerie", [-39.838, -29.217, 69.084]]}, {"titre": "Arc supérieur", "x": 616, "y": 168, "avant": ["Terrasse ouest • claveaux et retours des arcades étagées", [-43.754, -25.645, 75.529]], "apres": ["Terrasse ouest • claveaux et retours des arcades étagées", [-43.754, -25.645, 75.529]]}, {"titre": "Contrefort à reprendre", "x": 76, "y": 377, "avant": ["Tribunes et bâtiments monastiques", [-58.384, -29.278, 69.991]], "apres": ["Tribunes et bâtiments monastiques", [-58.384, -29.278, 69.991]]}], "Poulain": [{"titre": "Pilier à gauche de la voie", "x": 350, "y": 390, "avant": ["Tribunes et bâtiments monastiques", [-22.476, -29.71, 70.864]], "apres": ["V48 • 12 · Saut-Gaultier • fond des trois arches", [-22.259, -30.976, 70.984]]}, {"titre": "Raccord à droite des arcs", "x": 877, "y": 264, "avant": ["Tribunes et bâtiments monastiques", [-7.391, -29.307, 74.455]], "apres": ["V48 • 12 · Saut-Gaultier • fond des trois arches", [-7.393, -29.311, 74.455]]}, {"titre": "Aile occidentale à reprendre", "x": 162, "y": 423, "avant": ["Tribunes et bâtiments monastiques", [-28.596, -27.629, 69.652]], "apres": ["Tribunes et bâtiments monastiques", [-28.596, -27.629, 69.652]]}], "Logis": [{"titre": "Pied du pignon", "x": 113, "y": 517, "avant": ["V47 • 06 · Soubassement sous les logis", [36.996, -22.418, 65.238]], "apres": ["Logis abbatiaux • front méridional", [36.836, -22.402, 65.191]]}, {"titre": "Rive de toiture", "x": 658, "y": 109, "avant": ["Châtelet et logis", [41.309, -4.97, 78.168]], "apres": ["V48 • 09 · Logis • couverture à deux versants", [39.898, -3.694, 78.485]]}, {"titre": "Tourelle à reprendre", "x": 952, "y": 382, "avant": ["Châtelet et logis", [49.635, -0.422, 69.141]], "apres": ["Châtelet et logis", [49.635, -0.422, 69.141]]}, {"titre": "Retour du soubassement", "x": 711, "y": 487, "avant": ["V47 • 06 · Soubassement sous les logis", [44.816, -5.66, 65.488]], "apres": ["V47 • 06 · Soubassement sous les logis", [44.816, -5.66, 65.488]]}]};
+const choix=get('choix');
+function marquer(key){
+ const liste=points[key]||[];
+ get('reperage').hidden=!liste.length;
+ choix.innerHTML='<option value="">Voir sans repère</option>'+liste.map((v,i)=>'<option value="'+i+'">'+v.titre+'</option>').join('');
+ choix.selectedIndex=0;
+ choix.onchange=()=>{
+   const p=liste[choix.selectedIndex-1];
+   get('donnees').hidden=get('cible').hidden=!p;
+   if(!p)return;
+   get('cible').style.left=(p.x+.5)/1020*100+'%';
+   get('cible').style.top=(p.y+.5)/612*100+'%';
+   for(const [id,nom,ligne] of [['pointA','V47',p.avant],['pointB','V48',p.apres]]){
+     const [ob,xyz]=ligne;
+     get(id).textContent=nom+'   /   '+(xyz?ob+'\n'+xyz.map((v,i)=>'XYZ'[i]+' '+v.toFixed(2).replace('.',',')).join('   ·   '):'Hors du volume contrôlé');
+   }
+ };
+ choix.onchange();
+}
+function show(key){
+ marquer(key);
+ const isMap=key==='Atlas';
+ buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.shot===key)));
+ get('options').hidden=!isMap;
+ get('options').parentNode.id=isMap?'atlas':'body';
+ get('description').textContent=description[key];
+ get('method').textContent=isMap?'Neuf projections orthographiques · image 398':'Cycles · cadrages sélectifs · image 398 · même lumière par paire';
+ const ref=isMap?'Atlas-'+orient.selectedIndex:key;
+ for(const [id,side,tag] of [['new','right','V48'],['old','left','V47']]){
+  const path='Images/'+tag+'-'+ref+'.jpg';
+  get(id).src=path;get(id).alt=tag+' · '+ref;get(side).href=path;
+ }
+ slider.oninput();
+}
+buttons.forEach(b=>b.onclick=()=>show(b.dataset.shot));
+orient.onchange=()=>show('Atlas');
+show('Galerie');
+</script>
+</html>

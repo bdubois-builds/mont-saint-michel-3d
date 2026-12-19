@@ -1,0 +1,66 @@
+{
+ "V54": {
+  "front": {
+   "total": 172014,
+   "directions": [
+    31595,
+    0,
+    70823,
+    64224,
+    5372
+   ]
+  },
+  "loge": {
+   "total": 3205,
+   "directions": [
+    44,
+    0,
+    3161,
+    0,
+    0
+   ]
+  },
+  "glacis": {
+   "total": 1654,
+   "directions": [
+    290,
+    0,
+    664,
+    687,
+    13
+   ]
+  }
+ },
+ "V55": {
+  "front": {
+   "total": 4,
+   "directions": [
+    0,
+    0,
+    4,
+    0,
+    0
+   ]
+  },
+  "loge": {
+   "total": 0,
+   "directions": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "glacis": {
+   "total": 0,
+   "directions": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ }
+}

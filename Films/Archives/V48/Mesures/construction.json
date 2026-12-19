@@ -1,0 +1,102 @@
+{
+  "camera": "V27 • Du jardin au parvis",
+  "frame": 1,
+  "anciens": 6733,
+  "source": "6cf9b66bffe5b0c1ddffba6b7b80885d69b23817d1fcd8fe8714dd88667137d9",
+  "objets_ajoutes": [
+    [
+      "V48 • 01 · Mur percé de la galerie",
+      1846,
+      545
+    ],
+    [
+      "V48 • 02 · Dalles des deux travées",
+      1272,
+      318
+    ],
+    [
+      "V48 • 03 · Berceaux et piédroits",
+      7940,
+      2212
+    ],
+    [
+      "V48 • 04 · Fermetures et petits jours",
+      5432,
+      1548
+    ],
+    [
+      "V48 • 05 · Logis • maçonnerie à neuf baies",
+      844,
+      246
+    ],
+    [
+      "V48 • 06 · Logis • retour du contrefort",
+      3720,
+      930
+    ],
+    [
+      "V48 • 07 · Logis • talons et liaisons",
+      248,
+      62
+    ],
+    [
+      "V48 • 08 · Logis • jours en retrait",
+      950,
+      275
+    ],
+    [
+      "V48 • 09 · Logis • couverture à deux versants",
+      111400,
+      27850
+    ],
+    [
+      "V48 • 10 · Logis • faîtage et solins",
+      308,
+      76
+    ],
+    [
+      "V48 • 11 · Logis • souche et mitre",
+      696,
+      174
+    ],
+    [
+      "V48 • 12 · Saut-Gaultier • fond des trois arches",
+      3888,
+      1148
+    ],
+    [
+      "V48 • 13 · Saut-Gaultier • baies et cordons",
+      4308,
+      1108
+    ],
+    [
+      "V48 • 14 · Saut-Gaultier • barreaudages",
+      1272,
+      366
+    ],
+    [
+      "V48 • 15 · Poulain • raccord du glacis",
+      384,
+      96
+    ],
+    [
+      "V48 • 16 · Poulain • traverses et traîneau",
+      984,
+      246
+    ],
+    [
+      "V48 • 17 · Poulain • rails et ferrures",
+      660,
+      152
+    ]
+  ],
+  "reprises": {
+    "Tribunes et bâtiments monastiques": 7165,
+    "Châtelet et logis": 4357,
+    "Abbatiale": 27,
+    "V47 • 01 · Massif sous les deux arcades": 96,
+    "V47 • 06 · Soubassement sous les logis": 6,
+    "V47 • 13 · Rochers sous le Poulain et le parvis": 6
+  },
+  "objets": 6750
+}
