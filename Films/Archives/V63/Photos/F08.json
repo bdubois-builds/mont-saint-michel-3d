@@ -1,0 +1,36 @@
+{
+ "id": "F08",
+ "lieu": "Marche",
+ "titre": "De la Poste au cimetière",
+ "eye": [
+  93.80377,
+  -17.45092,
+  29.08855
+ ],
+ "look": [
+  94.25074226929152,
+  -13.511979350645737,
+  28.554731349755368
+ ],
+ "mm": 19.302636780444285,
+ "light": "matin",
+ "ev": 0.42,
+ "plan": "P025",
+ "image": 1139,
+ "t": 75.86666666666666,
+ "secondes": 37.48,
+ "blender": "4.5.17 LTS",
+ "spp": 40,
+ "taille": [
+  1920,
+  1080
+ ],
+ "octets": 1245137,
+ "soleil": [
+  -56.0,
+  47.856
+ ],
+ "ciel": "kloofendal_48d_partly_cloudy",
+ "exposition": 0.5299999713897705,
+ "sha256": "6ba094eb3bcceaa2febbf2b1b839920b267202fb5a33c4231085dd56b92914aa"
+}

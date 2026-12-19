@@ -1,0 +1,36 @@
+{
+ "id": "F09",
+ "lieu": "Marche",
+ "titre": "Le circuit des allées du cimetière",
+ "eye": [
+  88.68437,
+  -13.07743,
+  29.44069
+ ],
+ "look": [
+  88.13084949640866,
+  -17.00553572116962,
+  28.92726961141138
+ ],
+ "mm": 19.302636780444285,
+ "light": "ouest",
+ "ev": 0.42,
+ "plan": "P032",
+ "image": 59,
+ "t": 3.8666666666666667,
+ "secondes": 37.54,
+ "blender": "4.5.17 LTS",
+ "spp": 40,
+ "taille": [
+  1920,
+  1080
+ ],
+ "octets": 1026517,
+ "soleil": [
+  -126.0,
+  47.856
+ ],
+ "ciel": "kloofendal_48d_partly_cloudy",
+ "exposition": 0.5899999737739563,
+ "sha256": "4b962a2eede697bde6e695e5fcd418022f9a9e0d06105dff5211f1c809ef0684"
+}

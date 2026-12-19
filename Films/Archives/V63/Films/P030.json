@@ -1,0 +1,15 @@
+{
+ "id": "P030",
+ "images": 199,
+ "fps": 15,
+ "duree_s": 13.266666666666667,
+ "octets": 2476887,
+ "sha256": "75aa5ff39f3ab5e395c233e062496e911366368c063531f1ab1787bfd1c52df8",
+ "format": "H.264, 1024 × 576, BT.709",
+ "rendu": [
+  1280,
+  720
+ ],
+ "cameras": "052178f9433ccade10efb81f1892aad884c3ff801057073b5eb5eee28a40ac1c",
+ "moteur": "2d61a76c8d9d59ee4c89dc594acff07108aa0bd99724b4e9953755dc070dac5c"
+}

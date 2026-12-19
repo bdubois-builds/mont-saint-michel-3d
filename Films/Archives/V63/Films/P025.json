@@ -1,0 +1,15 @@
+{
+ "id": "P025",
+ "images": 1242,
+ "fps": 15,
+ "duree_s": 82.8,
+ "octets": 14910132,
+ "sha256": "8c7d25236afa6de76c6c28b2b32d3c5e63af152adf9423bac33e1d7a16b1107e",
+ "format": "H.264, 1024 × 576, BT.709",
+ "rendu": [
+  1280,
+  720
+ ],
+ "cameras": "052178f9433ccade10efb81f1892aad884c3ff801057073b5eb5eee28a40ac1c",
+ "moteur": "2d61a76c8d9d59ee4c89dc594acff07108aa0bd99724b4e9953755dc070dac5c"
+}

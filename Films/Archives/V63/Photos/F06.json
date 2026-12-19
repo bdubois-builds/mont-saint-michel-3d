@@ -1,0 +1,36 @@
+{
+ "id": "F06",
+ "lieu": "Marche",
+ "titre": "Par les terrasses vers les Pieds Rouges",
+ "eye": [
+  14.66777,
+  -74.39106,
+  36.27371
+ ],
+ "look": [
+  18.31841625429739,
+  -72.84401463654669,
+  35.74509618122296
+ ],
+ "mm": 19.302636780444285,
+ "light": "matin",
+ "ev": 0.42,
+ "plan": "P020",
+ "image": 524,
+ "t": 34.86666666666667,
+ "secondes": 40.4,
+ "blender": "4.5.17 LTS",
+ "spp": 40,
+ "taille": [
+  1920,
+  1080
+ ],
+ "octets": 927241,
+ "soleil": [
+  -56.0,
+  47.856
+ ],
+ "ciel": "kloofendal_48d_partly_cloudy",
+ "exposition": 0.5299999713897705,
+ "sha256": "b7a16f0545fdda1db76c86dca2d45f44456e182aa959431602b94e10f61b31a1"
+}

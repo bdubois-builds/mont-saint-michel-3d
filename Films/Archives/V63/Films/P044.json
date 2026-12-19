@@ -1,0 +1,15 @@
+{
+ "id": "P044",
+ "images": 1335,
+ "fps": 15,
+ "duree_s": 89.0,
+ "octets": 16039541,
+ "sha256": "33ca4645f8504d772488666e74045c09475a2263d836cbee809324d32aa75234",
+ "format": "H.264, 1024 × 576, BT.709",
+ "rendu": [
+  1280,
+  720
+ ],
+ "cameras": "052178f9433ccade10efb81f1892aad884c3ff801057073b5eb5eee28a40ac1c",
+ "moteur": "2d61a76c8d9d59ee4c89dc594acff07108aa0bd99724b4e9953755dc070dac5c"
+}

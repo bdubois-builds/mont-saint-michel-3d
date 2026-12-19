@@ -1,0 +1,15 @@
+{
+ "id": "P007",
+ "images": 595,
+ "fps": 15,
+ "duree_s": 39.666666666666664,
+ "octets": 7179500,
+ "sha256": "fe72b6287caf2fe821c1b2ec4d9b914324151a8cf03b106a3f65d72d7ce663da",
+ "format": "H.264, 1024 × 576, BT.709",
+ "rendu": [
+  1280,
+  720
+ ],
+ "cameras": "052178f9433ccade10efb81f1892aad884c3ff801057073b5eb5eee28a40ac1c",
+ "moteur": "2d61a76c8d9d59ee4c89dc594acff07108aa0bd99724b4e9953755dc070dac5c"
+}

@@ -1,0 +1,36 @@
+{
+ "id": "F11",
+ "lieu": "Marche",
+ "titre": "Le parvis de l’église",
+ "eye": [
+  103.51445,
+  17.15981,
+  23.21855
+ ],
+ "look": [
+  103.77047553252528,
+  21.099677819994746,
+  22.576761493040753
+ ],
+ "mm": 19.302636780444285,
+ "light": "levant",
+ "ev": 0.42,
+ "plan": "P039",
+ "image": 91,
+ "t": 6.0,
+ "secondes": 39.73,
+ "blender": "4.5.17 LTS",
+ "spp": 40,
+ "taille": [
+  1920,
+  1080
+ ],
+ "octets": 1073669,
+ "soleil": [
+  -23.0,
+  20.171
+ ],
+ "ciel": "qwantani_morning",
+ "exposition": 0.7200000286102295,
+ "sha256": "4fc640af8ba6134bbd4b0fa7d7de9e7123bdbd7312326722ba2bc8de5d865732"
+}

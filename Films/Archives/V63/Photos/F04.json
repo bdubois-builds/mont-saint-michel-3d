@@ -1,0 +1,36 @@
+{
+ "id": "F04",
+ "lieu": "Marche",
+ "titre": "La longue montée des remparts",
+ "eye": [
+  109.10757,
+  47.70057,
+  24.36527
+ ],
+ "look": [
+  105.88805739331596,
+  49.978127557528005,
+  25.03420209487183
+ ],
+ "mm": 19.302636780444285,
+ "light": "matin",
+ "ev": 0.42,
+ "plan": "P013",
+ "image": 1226,
+ "t": 81.66666666666667,
+ "secondes": 39.16,
+ "blender": "4.5.17 LTS",
+ "spp": 40,
+ "taille": [
+  1920,
+  1080
+ ],
+ "octets": 1061050,
+ "soleil": [
+  -56.0,
+  47.856
+ ],
+ "ciel": "kloofendal_48d_partly_cloudy",
+ "exposition": 0.5299999713897705,
+ "sha256": "69434746be9e873cb235e5123fededb403ab6d5b0232d3b9d44eb125f0c5148c"
+}

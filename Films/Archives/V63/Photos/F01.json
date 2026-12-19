@@ -1,0 +1,36 @@
+{
+ "id": "F01",
+ "lieu": "Marche",
+ "titre": "Par la barbacane de la Ville",
+ "eye": [
+  12.26914,
+  -107.98584,
+  9.04338
+ ],
+ "look": [
+  16.243833934651786,
+  -107.69004022436816,
+  8.705281466169303
+ ],
+ "mm": 19.302636780444285,
+ "light": "matin",
+ "ev": 0.42,
+ "plan": "P001",
+ "image": 178,
+ "t": 11.8,
+ "secondes": 121.94,
+ "blender": "4.5.17 LTS",
+ "spp": 40,
+ "taille": [
+  1920,
+  1080
+ ],
+ "octets": 1163056,
+ "soleil": [
+  -56.0,
+  47.856
+ ],
+ "ciel": "kloofendal_48d_partly_cloudy",
+ "exposition": 0.5299999713897705,
+ "sha256": "decc0e7b57485fdfb56d1ca9da4a3580de52f6f173f32f7e416dcf6de1f971ef"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "P031",
+ "images": 191,
+ "fps": 15,
+ "duree_s": 12.733333333333333,
+ "octets": 2375847,
+ "sha256": "386275710dd12a802a6a17b6e2f3ec52ea0969d0f4029fe404a4f42218f24390",
+ "format": "H.264, 1024 × 576, BT.709",
+ "rendu": [
+  1280,
+  720
+ ],
+ "cameras": "24a9e7c7d66cdc15be7521042deabcf126edde014272ed3460db014abdbb4b36",
+ "moteur": "2d61a76c8d9d59ee4c89dc594acff07108aa0bd99724b4e9953755dc070dac5c"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "P010",
+ "images": 214,
+ "fps": 15,
+ "duree_s": 14.266666666666667,
+ "octets": 2656617,
+ "sha256": "9c390609b6d2f13c77ab76dcb5b08298a1a4031eddef63bc1b05d9847253531d",
+ "format": "H.264, 1024 × 576, BT.709",
+ "rendu": [
+  1280,
+  720
+ ],
+ "cameras": "052178f9433ccade10efb81f1892aad884c3ff801057073b5eb5eee28a40ac1c",
+ "moteur": "2d61a76c8d9d59ee4c89dc594acff07108aa0bd99724b4e9953755dc070dac5c"
+}

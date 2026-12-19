@@ -1,0 +1,15 @@
+{
+ "id": "P015",
+ "images": 1414,
+ "fps": 15,
+ "duree_s": 94.26666666666667,
+ "octets": 16965231,
+ "sha256": "9663765bd740f3b5eb61ca6cdbedef132a6f81e011701747d9d586e2ee18645d",
+ "format": "H.264, 1024 × 576, BT.709",
+ "rendu": [
+  1280,
+  720
+ ],
+ "cameras": "052178f9433ccade10efb81f1892aad884c3ff801057073b5eb5eee28a40ac1c",
+ "moteur": "2d61a76c8d9d59ee4c89dc594acff07108aa0bd99724b4e9953755dc070dac5c"
+}

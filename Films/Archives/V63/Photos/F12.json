@@ -1,0 +1,36 @@
+{
+ "id": "F12",
+ "lieu": "Marche",
+ "titre": "Le chemin des jardins de l’ouest",
+ "eye": [
+  -71.8427,
+  12.15915,
+  58.07968
+ ],
+ "look": [
+  -75.08658508433531,
+  9.82134073084065,
+  57.97078839950009
+ ],
+ "mm": 19.302636780444285,
+ "light": "matin",
+ "ev": 0.42,
+ "plan": "P045",
+ "image": 907,
+ "t": 60.4,
+ "secondes": 38.1,
+ "blender": "4.5.17 LTS",
+ "spp": 40,
+ "taille": [
+  1920,
+  1080
+ ],
+ "octets": 1046670,
+ "soleil": [
+  -56.0,
+  47.856
+ ],
+ "ciel": "kloofendal_48d_partly_cloudy",
+ "exposition": 0.5299999713897705,
+ "sha256": "7055112f9b12fc70104b42a7c2bfa5918f679d4cc69d8f68d743b30f4337b096"
+}

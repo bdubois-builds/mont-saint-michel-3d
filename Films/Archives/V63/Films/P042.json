@@ -1,0 +1,15 @@
+{
+ "id": "P042",
+ "images": 768,
+ "fps": 15,
+ "duree_s": 51.2,
+ "octets": 9244303,
+ "sha256": "b5d04fe34a32a2e1645ab6f96cdab14f7470a7b624602718c571bd11a566ff62",
+ "format": "H.264, 1024 × 576, BT.709",
+ "rendu": [
+  1280,
+  720
+ ],
+ "cameras": "052178f9433ccade10efb81f1892aad884c3ff801057073b5eb5eee28a40ac1c",
+ "moteur": "2d61a76c8d9d59ee4c89dc594acff07108aa0bd99724b4e9953755dc070dac5c"
+}
