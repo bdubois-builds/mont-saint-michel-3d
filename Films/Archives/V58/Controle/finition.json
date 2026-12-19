@@ -1,0 +1,17 @@
+{
+  "sha256": "bc0958fdf528c07ad1a203c0ae9dff39acb2728b5d487177246578e61e9c216e",
+  "octets": 13277913,
+  "ardoises": 420,
+  "raccord": {
+    "points_masques": 1758,
+    "pierres_du_fond": 147
+  },
+  "objets": 7025,
+  "pans": [
+    2906,
+    503,
+    2930,
+    504
+  ],
+  "source": "132a28bc12d26723182e609dca62b7d26720ea22652557cb76d7fe315c621cb7"
+}
