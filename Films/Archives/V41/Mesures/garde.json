@@ -1,0 +1,28 @@
+{
+  "objets": 59,
+  "triangles": 238292,
+  "positions": 1881,
+  "objets_proches": {
+    "V41 • Bastion • chape du parapet": [
+      1278.5,
+      0.5032367706298828
+    ]
+  },
+  "sols": {
+    "V25 • Dalles de schiste • Est • arêtes": 2,
+    "Pavés des venelles et courtines • 4": 426,
+    "Pavés et marches • réseau public": 5,
+    "Pavés des venelles et courtines • 5": 15,
+    "Pavés des venelles et courtines • 6": 1,
+    "V41 • Coupe 01 • Pavés et marches • réseau public": 22
+  },
+  "degagement_min_m": 0.5032367706298828,
+  "borne_continue_m": 0.4905075058202457,
+  "image": 1278.5,
+  "objet": "V41 • Bastion • chape du parapet",
+  "appuis_sous_camera": 471,
+  "hauteurs_m": [
+    1.6248029470443726,
+    1.8950576782226562
+  ]
+}

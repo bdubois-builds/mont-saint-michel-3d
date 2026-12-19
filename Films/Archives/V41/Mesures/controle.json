@@ -1,0 +1,23 @@
+{
+ "parapet": {
+  "echos": 1722,
+  "mediane": -0.07,
+  "mediane_abs": 0.108,
+  "p90_abs": 0.242,
+  "part_sous_20cm": 0.836
+ },
+ "guérite": {
+  "echos": 270,
+  "mediane": -0.11,
+  "mediane_abs": 0.123,
+  "p90_abs": 2.139,
+  "part_sous_20cm": 0.611
+ },
+ "toit du logis": {
+  "echos": 2755,
+  "mediane": -0.007,
+  "mediane_abs": 0.095,
+  "p90_abs": 0.379,
+  "part_sous_20cm": 0.797
+ }
+}

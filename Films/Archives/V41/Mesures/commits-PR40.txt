@@ -1,0 +1,4 @@
+7e46a8aa12241a5759318c1147a7adbcd71856ad Tour Boucle : logis sous comble, parapet à canonnières et guérite (V40)
+484bc804286d5889b42212548fdacced8d26eeab Tour Boucle : guérite de l'éperon refaite, parapet relevé à glacis, croupe
+63bcf956dfbdcefa4d36a19d1415ce6018943a87 Tour Boucle : bastion, logis, parapet et guérite calés sur le LiDAR HD
+02c97185b3c3084170800ef0ae1a63acef591a88 Front de mer : contrôle de la maquette V39 sur le LiDAR HD

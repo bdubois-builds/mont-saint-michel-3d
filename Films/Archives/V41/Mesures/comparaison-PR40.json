@@ -1,0 +1,119 @@
+{
+  "parapet": {
+    "PR40": {
+      "n": 1722,
+      "vides": 0,
+      "med": 0.0701,
+      "abs": 0.1077,
+      "p90": 0.2423,
+      "moins20": 0.8357
+    },
+    "V41": {
+      "n": 1722,
+      "vides": 0,
+      "med": 0.0001,
+      "abs": 0.0869,
+      "p90": 0.2305,
+      "moins20": 0.8444
+    },
+    "modification_verticale_mediane": -0.07
+  },
+  "guérite": {
+    "PR40": {
+      "n": 270,
+      "vides": 0,
+      "med": 0.1096,
+      "abs": 0.1225,
+      "p90": 2.1392,
+      "moins20": 0.6111
+    },
+    "V41": {
+      "n": 270,
+      "vides": 0,
+      "med": 0.0396,
+      "abs": 0.1203,
+      "p90": 2.0692,
+      "moins20": 0.6481
+    },
+    "modification_verticale_mediane": -0.07
+  },
+  "toit du logis": {
+    "PR40": {
+      "n": 2755,
+      "vides": 0,
+      "med": 0.0068,
+      "abs": 0.0949,
+      "p90": 0.3788,
+      "moins20": 0.7975
+    },
+    "V41": {
+      "n": 2755,
+      "vides": 0,
+      "med": 0.0068,
+      "abs": 0.0949,
+      "p90": 0.3788,
+      "moins20": 0.7975
+    },
+    "modification_verticale_mediane": 0.0
+  },
+  "parapet_3D": {
+    "PR40": {
+      "n": 1722,
+      "mediane": 0.0315,
+      "p90": 0.1183,
+      "moins20": 1692
+    },
+    "V41": {
+      "n": 1722,
+      "mediane": 0.0334,
+      "p90": 0.1541,
+      "moins20": 1653
+    },
+    "V41_sur_ecarts_verticaux_sup_1m": {
+      "n": 12,
+      "mediane": 1.5585,
+      "p90": 2.1424,
+      "moins20": 0
+    }
+  },
+  "guérite_3D": {
+    "PR40": {
+      "n": 270,
+      "mediane": 0.0409,
+      "p90": 0.1106,
+      "moins20": 267
+    },
+    "V41": {
+      "n": 270,
+      "mediane": 0.0466,
+      "p90": 0.1228,
+      "moins20": 267
+    },
+    "V41_sur_ecarts_verticaux_sup_1m": {
+      "n": 63,
+      "mediane": 0.0599,
+      "p90": 0.1448,
+      "moins20": 61
+    }
+  },
+  "toit du logis_3D": {
+    "PR40": {
+      "n": 2755,
+      "mediane": 0.0292,
+      "p90": 0.2134,
+      "moins20": 2466
+    },
+    "V41": {
+      "n": 2755,
+      "mediane": 0.0292,
+      "p90": 0.2134,
+      "moins20": 2466
+    },
+    "V41_sur_ecarts_verticaux_sup_1m": {
+      "n": 85,
+      "mediane": 0.8803,
+      "p90": 2.0591,
+      "moins20": 0
+    }
+  }
+}

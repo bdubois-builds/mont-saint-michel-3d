@@ -1,0 +1,9 @@
+{
+  "verger_marge_chemin_m": 0.8588,
+  "verger_marge_muret_m": 0.2042,
+  "boucle_coupe_m": 11.137,
+  "boucle_distance_intersections_depuis_extremites_m": [
+    0.0769,
+    0.3734
+  ]
+}
