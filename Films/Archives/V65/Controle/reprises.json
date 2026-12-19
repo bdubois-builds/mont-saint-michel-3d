@@ -1,0 +1,317 @@
+{
+ "calvaire": {
+  "objets": 1,
+  "decoupes": [],
+  "details": {
+   "passage": {
+    "axe": "w948635360",
+    "longueurs_m": [
+     3.98446,
+     4.28807
+    ],
+    "decalage_max_m": 0.43091,
+    "images": 58
+   },
+   "granulats": 840
+  }
+ },
+ "ruelle": {
+  "objets": 1,
+  "decoupes": [],
+  "details": {
+   "materiau": "V59 • Montée • Sols • granit de chaussée",
+   "aire_dessus_m2": 0.11768,
+   "cote_m": 19.75399,
+   "longueur_reprise_m": 0.496,
+   "principe": "Compléter le giron à la pointe où la volée débouche de biais. Respecter le nez de marche et le niveau du sentier inférieur."
+  }
+ },
+ "ronde": {
+  "objets": 0,
+  "decoupes": [],
+  "details": {
+   "angles": 2,
+   "raccords": 6,
+   "details": {
+    "A": {
+     "entree": {
+      "fut": {
+       "avant_m2": 0.01596,
+       "apres_m2": 0.0
+      },
+      "couvertine": {
+       "avant_m2": 0.01834,
+       "apres_m2": 0.0
+      },
+      "joint_xyz": [
+       [
+        54.15909,
+        -117.5619,
+        15.81019
+       ],
+       [
+        53.98166,
+        -116.93139,
+        15.81019
+       ]
+      ]
+     },
+     "angle": {
+      "fut": {
+       "avant_m2": 0.232621,
+       "apres_m2": 0.0
+      },
+      "couvertine": {
+       "avant_m2": 0.268133,
+       "apres_m2": 0.0
+      },
+      "joint_xyz": [
+       [
+        54.58921,
+        -117.44087,
+        15.80559
+       ],
+       [
+        54.84031,
+        -116.68976,
+        15.80559
+       ]
+      ]
+     },
+     "sortie": {
+      "fut": {
+       "avant_m2": 0.003448,
+       "apres_m2": 0.0
+      },
+      "couvertine": {
+       "avant_m2": 0.004769,
+       "apres_m2": 0.0
+      },
+      "joint_xyz": [
+       [
+        54.84444,
+        -117.77575,
+        15.80151
+       ],
+       [
+        55.34188,
+        -117.34787,
+        15.80151
+       ]
+      ]
+     }
+    },
+    "B": {
+     "entree": {
+      "fut": {
+       "avant_m2": 0.002821,
+       "apres_m2": 0.0
+      },
+      "couvertine": {
+       "avant_m2": 0.004176,
+       "apres_m2": 0.0
+      },
+      "joint_xyz": [
+       [
+        64.01427,
+        -115.99673,
+        15.89084
+       ],
+       [
+        63.36317,
+        -115.91077,
+        15.89084
+       ]
+      ]
+     },
+     "angle": {
+      "fut": {
+       "avant_m2": 0.198179,
+       "apres_m2": 0.0
+      },
+      "couvertine": {
+       "avant_m2": 0.228277,
+       "apres_m2": 0.0
+      },
+      "joint_xyz": [
+       [
+        64.0467,
+        -115.44076,
+        15.93251
+       ],
+       [
+        63.41462,
+        -115.02889,
+        15.93251
+       ]
+      ]
+     },
+     "sortie": {
+      "fut": {
+       "avant_m2": 0.037675,
+       "apres_m2": 0.0
+      },
+      "couvertine": {
+       "avant_m2": 0.043307,
+       "apres_m2": 0.0
+      },
+      "joint_xyz": [
+       [
+        64.40856,
+        -115.25509,
+        15.97994
+       ],
+       [
+        64.14926,
+        -114.65195,
+        15.97994
+       ]
+      ]
+     }
+    }
+   },
+   "sommets_soudes": 48,
+   "aretes_jointives": 42,
+   "sous_faces": 16,
+   "deplacement_max_m": 0.4269
+  }
+ },
+ "degre": {
+  "objets": 1,
+  "decoupes": [],
+  "details": {
+   "palier": [
+    {
+     "objet": "Pavés et marches • réseau public",
+     "sommets": 8,
+     "faces": 13,
+     "deport_max_m": 0.10142
+    },
+    {
+     "objet": "V26 • Jardin haut • lits du pignon",
+     "sommets": 18,
+     "faces": 39,
+     "deport_max_m": 0.10142
+    },
+    {
+     "objet": "Pavés des venelles et courtines • 4",
+     "sommets": 423,
+     "faces": 382,
+     "deport_max_m": 0.10103
+    },
+    {
+     "objet": "Pavés des venelles et courtines • 5",
+     "sommets": 60,
+     "faces": 48,
+     "deport_max_m": 0.09861
+    }
+   ],
+   "parement": {
+    "objet": "V26 • Jardin haut • parement sous la promenade",
+    "sommets": 34,
+    "faces": 41,
+    "deport_max_m": 0.34
+   },
+   "liaison": {
+    "sources": [
+     "w41668720",
+     "w949712893"
+    ],
+    "dalles": 50,
+    "denivele_max_m": 0.3505,
+    "troncons": [
+     25,
+     26
+    ],
+    "largeur_m": [
+     0.2305,
+     0.2527
+    ],
+    "longueur_m": 34.3598
+   }
+  }
+ },
+ "poulains": {
+  "objets": 2,
+  "decoupes": [],
+  "details": {
+   "ouest": {
+    "sources": [
+     "w41669307",
+     "w947914797"
+    ],
+    "dalles": 14,
+    "denivele_max_m": 0.0598,
+    "troncons": [
+     7,
+     8
+    ],
+    "largeur_m": [
+     0.2536,
+     0.2601
+    ],
+    "longueur_m": 9.2124
+   },
+   "est": {
+    "sources": [
+     "w41669307",
+     "w947914798"
+    ],
+    "dalles": 10,
+    "denivele_max_m": 0.0949,
+    "troncons": [
+     5,
+     6
+    ],
+    "largeur_m": [
+     0.2437,
+     0.2598
+    ],
+    "longueur_m": 6.5799
+   }
+  }
+ },
+ "bilan": {
+  "objets": 7882,
+  "remplacements": [
+   [
+    "w948635360 • footway",
+    "w948635360 • footway"
+   ],
+   [
+    "Courtines et mâchicoulis",
+    "Courtines et mâchicoulis"
+   ],
+   [
+    "Pavés et marches • réseau public",
+    "Pavés et marches • réseau public"
+   ],
+   [
+    "V26 • Jardin haut • lits du pignon",
+    "V26 • Jardin haut • lits du pignon"
+   ],
+   [
+    "Pavés des venelles et courtines • 4",
+    "Pavés des venelles et courtines • 4.001"
+   ],
+   [
+    "Pavés des venelles et courtines • 5",
+    "Pavés des venelles et courtines • 5.001"
+   ],
+   [
+    "V26 • Jardin haut • parement sous la promenade",
+    "V26 • Jardin haut • parement sous la promenade"
+   ]
+  ],
+  "bibliotheques": [
+   "Mont-V58-Finition.blend",
+   "Mont-V58-Passage.blend",
+   "Mont-V58.blend",
+   "Seuils.blend",
+   "Traverse-Tournage.blend",
+   "Venelles.blend",
+   "Village.blend",
+   "Voirie.blend"
+  ]
+ }
+}

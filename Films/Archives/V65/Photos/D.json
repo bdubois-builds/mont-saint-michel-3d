@@ -1,0 +1,36 @@
+{
+ "id": "D",
+ "titre": "La promenade et son muret",
+ "lieu": "Passages",
+ "plan": "P049",
+ "image": 463,
+ "eye": [
+  -38.47372,
+  32.05124,
+  59.74284
+ ],
+ "look": [
+  -36.74,
+  32.78,
+  58.78
+ ],
+ "mm": 21,
+ "light": "ouest",
+ "ev": 0.32,
+ "secondes": 110.46,
+ "blender": "4.5.17 LTS",
+ "spp": 80,
+ "taille": [
+  3840,
+  2160
+ ],
+ "octets": 5106766,
+ "soleil": [
+  -126.0,
+  47.856
+ ],
+ "ciel": "kloofendal_48d_partly_cloudy",
+ "exposition": 0.49000000953674316,
+ "sha256": "e776f93f80a10800f00d071a80a34e421eb61d71c7099d3d664f5afb8cd3d8d2",
+ "scene": "7ad99d5744d4e55dc46d945cc0a88bad77876aa3485d63f76c14f6d2a9a791cf"
+}

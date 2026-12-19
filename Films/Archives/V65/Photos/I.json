@@ -1,0 +1,36 @@
+{
+ "id": "I",
+ "titre": "Les Poulains, côté ouest",
+ "lieu": "Passages",
+ "plan": "P015",
+ "image": 480,
+ "eye": [
+  -67.59202,
+  -64.24815,
+  22.67608
+ ],
+ "look": [
+  -70.33,
+  -67.04,
+  21.94
+ ],
+ "mm": 32,
+ "light": "matin",
+ "ev": 0.26,
+ "secondes": 86.4,
+ "blender": "4.5.17 LTS",
+ "spp": 80,
+ "taille": [
+  3840,
+  2160
+ ],
+ "octets": 3450982,
+ "soleil": [
+  -56.0,
+  47.856
+ ],
+ "ciel": "kloofendal_48d_partly_cloudy",
+ "exposition": 0.3700000047683716,
+ "sha256": "eb03f09aa87e702f050901cef3b96412dee5bdf16a79c4911e61d3c42396e677",
+ "scene": "7ad99d5744d4e55dc46d945cc0a88bad77876aa3485d63f76c14f6d2a9a791cf"
+}

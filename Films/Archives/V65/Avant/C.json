@@ -1,0 +1,36 @@
+{
+ "id": "C",
+ "titre": "Le tournant du jardin haut",
+ "lieu": "Passages",
+ "plan": "P049",
+ "image": 493,
+ "eye": [
+  -36.18002,
+  32.78236,
+  59.95783
+ ],
+ "look": [
+  -34.29,
+  33.46,
+  59.78
+ ],
+ "mm": 22,
+ "light": "ouest",
+ "ev": 0.32,
+ "secondes": 83.03,
+ "blender": "4.5.17 LTS",
+ "spp": 80,
+ "taille": [
+  3840,
+  2160
+ ],
+ "octets": 5088130,
+ "soleil": [
+  -126.0,
+  47.856
+ ],
+ "ciel": "kloofendal_48d_partly_cloudy",
+ "exposition": 0.49000000953674316,
+ "sha256": "d515a953f7bf48ec2f854825699ef89c8cce24a81f6b3960115900c0e986d597",
+ "scene": "3310469f30f9a6ca6a484885693e0a429c48583c689ae87f094d60e8934b7087"
+}

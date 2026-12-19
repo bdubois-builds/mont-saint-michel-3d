@@ -1,0 +1,36 @@
+{
+ "id": "A",
+ "titre": "Au pied du calvaire",
+ "lieu": "Passages",
+ "plan": "P034",
+ "image": 58,
+ "eye": [
+  96.92866,
+  -21.41082,
+  28.81336
+ ],
+ "look": [
+  94.13,
+  -21.02,
+  27.94
+ ],
+ "mm": 23,
+ "light": "matin",
+ "ev": 0.28,
+ "secondes": 225.66,
+ "blender": "4.5.17 LTS",
+ "spp": 80,
+ "taille": [
+  3840,
+  2160
+ ],
+ "octets": 4787516,
+ "soleil": [
+  -56.0,
+  47.856
+ ],
+ "ciel": "kloofendal_48d_partly_cloudy",
+ "exposition": 0.38999998569488525,
+ "sha256": "114f16abded5361020782dc15ab57de983279022b5fccf5ab1e1d4590b15096f",
+ "scene": "3310469f30f9a6ca6a484885693e0a429c48583c689ae87f094d60e8934b7087"
+}
