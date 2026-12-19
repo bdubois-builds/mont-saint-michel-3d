@@ -1,0 +1,119 @@
+{
+ "source": "8790991f39f391c8f132d29b0c880e7d8e1a3e20fc8444438c8b7f90b2507144",
+ "objet_initial": 6452,
+ "objets": 6603,
+ "jardin": {
+  "moellons": 694,
+  "bancs": [
+   [
+    -6.797,
+    -79.134,
+    36.065
+   ],
+   [
+    -0.075,
+    -76.422,
+    36.017
+   ],
+   [
+    6.815,
+    -73.726,
+    36.013
+   ],
+   [
+    13.185,
+    -71.157,
+    36.046
+   ]
+  ],
+  "pre_m2": 486.6,
+  "massifs": 3,
+  "brins": 94683,
+  "gravillons": 4400,
+  "raccords": {
+   "Mur du quai": {
+    "dalles": 8,
+    "longueur_m": 5.461
+   },
+   "Épi du quai": {
+    "dalles": 6,
+    "longueur_m": 3.568
+   },
+   "Rampe du pré": {
+    "dalles": 65,
+    "longueur_m": 40.74
+   },
+   "Mur médian": {
+    "dalles": 23,
+    "longueur_m": 14.273
+   },
+   "Belvédère": {
+    "dalles": 49,
+    "longueur_m": 27.427
+   },
+   "Clos de la maison": {
+    "dalles": 54,
+    "longueur_m": 32.811
+   },
+   "Retour du portillon": {
+    "dalles": 4,
+    "longueur_m": 2.821
+   },
+   "Raccord de rive": {
+    "dalles": 6,
+    "longueur_m": 3.561
+   }
+  },
+  "clos": {
+   "paves": 882,
+   "parterres": 5,
+   "bancs": 2,
+   "portillon": 1
+  },
+  "sommets_abaisses": 1782,
+  "faces_mur_reservees": 2450,
+  "revetement_masque": 235,
+  "semis": {
+   "Broussailles 1": 4,
+   "Graminées": 135,
+   "Fougères": 33,
+   "Broussailles 0": 4,
+   "Broussailles 3": 2,
+   "Broussailles 2": 12,
+   "Blocs du rivage • 08": 1,
+   "Blocs du rivage • 17": 1,
+   "Estran • Jardins 06": 159,
+   "Estran • Jardins 08": 163,
+   "Estran • Jardins 04": 168,
+   "Estran • Jardins 07": 173,
+   "Estran • Jardins 09": 177,
+   "Estran • Jardins 05": 138,
+   "Estran • Prairies fleuries 11": 18,
+   "Estran • Prairies fleuries 10": 32
+  },
+  "semis_total": 1220,
+  "arbres_masques": [
+   "Arbre • terrasses du sud-est • 000",
+   "Arbre • terrasses du sud-est • 004",
+   "Arbre • terrasses du sud-est • 006",
+   "Arbre • terrasses du sud-est • 008",
+   "Arbre • terrasses du sud-est • 009",
+   "Buisson 579",
+   "Buisson 812",
+   "Buisson 592",
+   "Buisson 671",
+   "Buisson 704",
+   "Buisson 733"
+  ]
+ },
+ "origine": 4282,
+ "masques": 1475,
+ "restants": 2807,
+ "faces_masquees": 14748,
+ "pierres": 11,
+ "volumes": 126,
+ "faces": 57624,
+ "auto": [],
+ "frame": 1,
+ "camera": "V27 • Du jardin au parvis"
+}
