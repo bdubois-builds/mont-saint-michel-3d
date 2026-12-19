@@ -1,0 +1,34 @@
+{
+ "id": "T04",
+ "titre": "Le cabinet aux boiseries",
+ "eye": [
+  0.731,
+  5.577,
+  1.388
+ ],
+ "look": [
+  0.422,
+  8.48,
+  1.343
+ ],
+ "mm": 18,
+ "ev": 0.18,
+ "az": -19,
+ "alt": 17,
+ "lieu": "Logis Tiphaine",
+ "secondes": 14.03,
+ "blender": "4.5.17 LTS",
+ "spp": 88,
+ "taille": [
+  3840,
+  2160
+ ],
+ "octets": 2640004,
+ "soleil": [
+  -19.0,
+  17.0
+ ],
+ "ciel": "kloofendal_48d_partly_cloudy",
+ "exposition": 0.28999999165534973,
+ "sha256": "3f434bcc68ca9e622fa646baf934dd23625b697c05a8541899d648b7a713eb78"
+}

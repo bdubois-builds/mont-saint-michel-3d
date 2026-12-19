@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f8f6ef">
+<title>Le bourg, maison par maison · Mont-Saint-Michel</title>
+<style>
+:root{--paper:#faf9f4;--ink:#173734;--muted:#566866;--line:#d9dbd2;--accent:#ab4828;--green:#236257;--wash:#eaf0e7;--water:#dae8e6;--slate:#246457;--old:#ab773d;--zinc:#567b91;--road:#384d54;--step:#984f29;--issue:#bc3c1b;--selected:#e85022;--serif:Georgia,"Times New Roman",serif;--sans:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:14px/1.48 var(--sans);font-variant-numeric:tabular-nums}button,input,select{font:inherit;color:inherit}button{background:none;border:0;padding:0;cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible,#window:focus-visible{outline:3px solid #b85635;outline-offset:-3px}button:disabled{opacity:.35;cursor:default}button:not(:disabled):hover{background:var(--wash)}h1,h2,h3,p{margin:0}h1,h2{font-family:var(--serif);font-weight:400;line-height:1.1}h1{font-size:clamp(26px,2.5vw,39px);letter-spacing:-.04em}h2{font-size:27px;letter-spacing:-.025em}h3{font-size:14px;margin:14px 0 5px}small,.small{font-size:12px;color:var(--muted)}.eyebrow{display:block;color:var(--green);font-size:10px;letter-spacing:.16em;text-transform:uppercase;font-weight:700}.icon{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}header,.row,.tool,.brand{display:flex;align-items:center;gap:10px}header{padding:17px 26px;justify-content:space-between;border-bottom:1px solid #becac1;min-height:89px;gap:20px}.brand{gap:18px}.brand .eyebrow{margin-bottom:5px}.crest{color:#235449;width:57px;height:57px;flex:none}header nav{display:flex;gap:18px;align-items:center}.tool{border:1px solid #cbd5cc;justify-content:center;gap:7px;font:600 12px var(--sans);padding:10px 13px;border-radius:6px;min-height:38px;background:var(--paper)}#app{height:100vh;height:100dvh;display:flex;flex-direction:column}main{display:grid;grid-template-columns:minmax(0,1fr) clamp(344px,29.5vw,455px);min-height:0;flex:1}
+#map{min-height:0;position:relative;overflow:hidden;background:var(--water);isolation:isolate}#window{position:absolute;inset:0;width:100%;height:100%;cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}#window.drag{cursor:grabbing}#window.drag [data-key]{cursor:grabbing}#window [data-key]{cursor:pointer}#land path,.roof path,.way path,.halo{stroke-linejoin:round;stroke-linecap:round;vector-effect:non-scaling-stroke}#land path{stroke:#927c55;stroke-opacity:.28;stroke-width:.68;fill-rule:evenodd}.roof path{stroke:#f4f0da;stroke-width:.65;fill:var(--slate)}.roof.ancien path{fill:var(--old)}.roof path.metal{fill:var(--zinc)}.way{fill:none;color:var(--road)}.way.steps{color:var(--step)}.way .base{stroke:#fcf9e7;stroke-width:4.5px}.way .line{stroke:currentColor;stroke-width:2px}.way.service .line{stroke-width:2.7px}.way.steps .line{stroke-width:2.65px;stroke-dasharray:1.3 3.7}.way .hit{stroke:transparent;stroke-width:10px}.dim{opacity:.18;pointer-events:none}.roof.hover path{fill:#bd5b2d}.way.hover .line{stroke:#f06228;stroke-width:4px}.roof.hot path{fill:var(--selected);stroke:#fff4de;stroke-width:1.6px}.way.hot .base{stroke:#fff;stroke-width:8px}.way.hot .line{stroke:var(--selected);stroke-width:4.5px;stroke-dasharray:none}#inks,#marks,#txt,#grid,#land{pointer-events:none}.noLabels #txt,.noLabels #marks,.noSurface #land path:not(:first-child),.hideChecks #issues{display:none}.num{font:bold 10px var(--sans);fill:white;paint-order:stroke;stroke:#294843;stroke-width:2px;stroke-linejoin:round;text-anchor:middle;dominant-baseline:central}.landmark{font:italic 14px var(--serif);text-anchor:middle;fill:#254443;paint-order:stroke;stroke:#f4f2db;stroke-linejoin:round;stroke-width:3px}.water{fill:#516e74;letter-spacing:.16em;font:italic 16px var(--serif);text-anchor:middle}.point{fill:#fff2d0;stroke:var(--issue);stroke-width:1.9;pointer-events:none}.labelsel{font:600 11px var(--sans);text-anchor:middle;fill:#fff}
+#tip{position:absolute;pointer-events:none;color:#fff;background:#152f2f;padding:7px 10px;border-radius:5px;font-size:12px;max-width:260px;box-shadow:0 3px 10px #143d3824}#map .overlay{background:#fdfbf4f5;box-shadow:0 2px 10px #29434115;border:1px solid #24382f28;border-radius:7px}#opts{position:absolute;left:16px;top:16px;z-index:3}#opts summary{list-style:none;font-size:12px;font-weight:650;display:flex;align-items:center;gap:8px;padding:10px 13px;cursor:pointer}summary::-webkit-details-marker{display:none}#opts[open] summary{border-bottom:1px solid var(--line)}#opts label{display:flex;align-items:center;gap:7px;padding:8px 14px 8px 10px;font-size:12px;cursor:pointer}input[type=checkbox]{accent-color:var(--green)}#north{position:absolute;top:16px;right:20px;color:#254a48;pointer-events:none;width:37px}#zoom{display:flex;flex-direction:column;position:absolute;right:17px;bottom:78px;overflow:hidden}#zoom button{width:39px;height:39px;display:grid;place-items:center}#zoom button+button{border-top:1px solid var(--line)}#measure{position:absolute;right:17px;bottom:33px;font:600 11px var(--sans);text-align:right;color:#173836;pointer-events:none;text-shadow:0 1px #fff}#bar{height:6px;border:solid currentColor;border-width:0 1.5px 2px;margin-top:3px}#xy{position:absolute;bottom:10px;right:15px;font-size:10px;color:#425e61;pointer-events:none}.credits{position:absolute;left:16px;bottom:8px;color:#35514f;font-size:10px;line-height:1.3;pointer-events:none}#legend{position:absolute;left:16px;bottom:34px;max-width:calc(100% - 142px);display:flex;flex-wrap:wrap;gap:6px 15px;font-size:11px;font-weight:550;padding:10px 13px;pointer-events:none}#legend span{white-space:nowrap}.swatch{display:inline-block;width:11px;height:11px;background:var(--slate);border-radius:2px;margin-right:6px;vertical-align:-1px}.swatch.ancien{background:var(--old)}.swatch.zinc{background:var(--zinc)}.swatch.street,.swatch.stair{height:3px;width:17px;vertical-align:3px;background:var(--road)}.swatch.stair{background:repeating-linear-gradient(90deg,var(--step) 0 3px,transparent 3px 5px)}.swatch.issue{border-radius:50%;border:2px solid var(--issue);background:#fff2d0}
+aside{display:flex;flex-direction:column;min-height:0;border-left:1px solid #b9c9c4;padding:19px 0 0;background:var(--paper)}.filterbar{padding:0 20px}.search{display:flex;align-items:center;gap:9px;border-radius:7px;border:1px solid #b8c8bd;background:white;padding:0 11px;color:#415e59}.search:focus-within{box-shadow:0 0 0 2px #408574}.search input{font-size:14px;color:var(--ink);border:none;height:44px;width:100%;padding:0;outline:0}.search button{height:34px;width:26px;font-size:19px}.tabs{display:flex;justify-content:space-between;gap:4px;margin-top:8px}.tabs button{padding:10px 6px;border-bottom:3px solid transparent;font-size:13px;font-weight:600;text-align:center;flex:1;color:var(--muted)}.tabs button[aria-pressed=true]{color:var(--green);border-color:var(--green)}.tabs .warn{color:#a24427}aside section{flex:1;min-height:0;overflow:auto;border-top:1px solid var(--line);scrollbar-color:#a6b9b2 transparent;scrollbar-width:thin;padding:0 20px 20px}.intro{padding:22px 0 17px}.intro .eyebrow{margin-bottom:8px}.intro p{color:var(--muted);font-size:13px;margin-top:9px}.countgrid{display:grid;grid-template-columns:1fr 1fr 1.25fr;margin-top:16px}.countgrid>div{padding:4px 6px 4px 13px;border-left:1px solid var(--line)}.countgrid>div:first-child{border:0;padding-left:0}.countgrid b{font:normal 25px/1 var(--serif);display:block;white-space:nowrap}.countgrid small{display:block;font-size:11px;margin-top:4px;line-height:1.35}.attention{padding:11px 12px;text-align:left;font-size:12px;font-weight:500;background:#f4eadf;color:#843719;border-radius:5px;display:flex;align-items:center;gap:9px;width:100%}.attention:hover{background:#eee2d5!important}.attention span{flex:1}.attention b{display:block;font-size:13px}.hint{background:var(--wash);border-radius:6px;padding:12px;margin:13px 0 3px;font-size:12px}.heading{justify-content:space-between;padding:17px 0 8px;gap:6px}.heading select{max-width:64%;background:var(--paper);font-size:12px;border:1px solid #cdd5cc;border-radius:5px;padding:6px}.item{display:flex;width:100%;gap:10px;align-items:center;text-align:left;padding:11px 0;border-top:1px solid var(--line)}.item b{font-size:13px;font-weight:600}.item small{display:block;font-size:11.5px}.item .stub{display:grid;place-items:center;min-width:38px;height:32px;border-radius:4px;background:var(--green);font-size:12px;color:#fff;font-weight:700}.stub.ancien{background:var(--old)}.stub.zinc{background:var(--zinc)}.stub.path{background:#e8ece7;color:var(--road)}.stub.steps{color:#813a21;background:#efe4d9}.item .arrow{margin-left:auto;opacity:.7}.pager{display:flex;align-items:center;margin:13px 0 19px;gap:5px}.pager .tool{padding:8px}.pager button:first-child{margin-right:auto}.link{font-size:12px;color:var(--green);text-decoration:underline;text-underline-offset:4px;padding:5px 0}.detail .eyebrow{margin-bottom:9px}.detail h2{font-size:27px;line-height:1.12}.detail .badge{display:inline-block;margin:10px 0 4px;padding:5px 9px;background:var(--wash);border-radius:4px;font-size:12px;color:var(--green);font-weight:600}.detail dl{margin:11px 0 0}.detail dl div{display:flex;justify-content:space-between;align-items:baseline;gap:10px;border-top:1px solid var(--line);padding:7px 0;font-size:13px}.detail dt{color:var(--muted)}.detail dd{margin:0;text-align:right;font-weight:600}.detail p{font-size:13px;color:#425d58;margin:8px 0}.detail h3{margin-top:18px}.detail .error{color:#943d1e;background:#f6e9de}.detail .jump{font-size:12px;line-height:1.45;border-bottom:1px solid var(--line);padding:8px 5px;text-align:left;display:block;width:100%}.detail .jump b{margin-right:6px}.chart{display:block;width:100%;margin:6px 0}.chart text{font:11px var(--sans);fill:currentColor}
+dialog{max-width:600px;width:calc(100% - 30px);max-height:85dvh;color:var(--ink);border:0;border-radius:10px;background:var(--paper);padding:25px 29px;box-shadow:0 10px 44px #0002}dialog::backdrop{background:#082d3480}dialog p{font-size:14px;line-height:1.55;margin:9px 0}dialog h3{margin-top:20px;color:var(--green)}dialog .row{justify-content:space-between}dialog footer{margin-top:14px;padding-top:12px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}[hidden]{display:none!important}
+@media(max-width:950px){header{padding:14px 18px;min-height:76px}.brand{gap:13px}.crest{width:42px;height:42px}header nav .small{display:none}#legend{gap:6px 11px;max-width:calc(100% - 110px)}#xy{display:none}main{grid-template-columns:minmax(0,1fr) 329px}.filterbar,aside section{padding-left:15px;padding-right:15px}}
+@media(max-width:720px){header{padding:10px 13px;gap:6px;min-height:66px}.crest{display:none}h1{font-size:clamp(20px,5.7vw,28px);letter-spacing:-.035em}.brand .eyebrow{font-size:8px;letter-spacing:.15em;margin-bottom:3px}header .tool{width:37px;padding:8px}header .tool span{display:none}main{grid-template-columns:1fr;grid-template-rows:clamp(250px,47dvh,490px) minmax(275px,1fr)}#app{min-height:610px}aside{border:0;border-top:1px solid #b9c9c4;padding-top:10px}.filterbar,aside section{padding-left:14px;padding-right:14px}.search input{height:37px;font-size:16px}.tabs{margin-top:3px}.tabs button{font-size:12px;padding:7px}.intro{padding:14px 0}.intro h2,.detail h2{font-size:23px}.intro p{margin-top:6px}.countgrid{margin-top:11px}.countgrid b{font-size:23px}.pager{margin:7px 0 12px}.pager .tool{min-height:31px;padding:5px 8px}#opts{left:8px;top:8px}#opts summary{padding:7px 9px;font-size:11px}#north{top:8px;right:11px;width:28px}#legend{bottom:20px;left:7px;max-width:calc(100% - 84px);gap:2px 8px;font-size:9.5px;padding:5px 7px}#legend i{margin-right:4px}.swatch{width:8px;height:8px}.swatch.street,.swatch.stair{width:12px;height:2px}#zoom{bottom:59px;right:7px}#zoom button{height:34px;width:34px}.credits{font-size:8px;bottom:4px;left:8px}#measure{bottom:20px;right:9px;font-size:10px}.landmark{font-size:12px}.water{font-size:12px}.way .hit{stroke-width:12px}#tip{display:none}.num{font-size:9px}}
+@media(max-height:570px) and (min-width:560px){header{min-height:50px;padding:6px 13px}.brand .eyebrow,.crest{display:none}h1{font-size:22px}#app{min-height:335px}main{grid-template-columns:minmax(0,1fr) 300px;grid-template-rows:1fr}#legend{font-size:9px;left:6px;bottom:22px;max-width:calc(100% - 83px);padding:6px}#zoom{bottom:60px}#zoom button{height:32px;width:32px}.credits{font-size:8px;left:7px;bottom:4px}#measure{right:8px;bottom:21px}aside{padding-top:8px}}
+.swatch.visit{background:#623abc;width:16px;height:3px;vertical-align:3px}.variantsOff #variants,.variantsOff .swatch.visit{display:none}.comparisons{display:flex;gap:4px;flex-wrap:wrap;margin:7px 0 2px}.comparisons button{padding:6px 9px;border:1px solid #c8bfde;color:#50348a;border-radius:4px;font-weight:600;font-size:11px}.comparisons button[aria-pressed=true]{color:white;background:#57369d}.focusBox{border-left:3px solid #6241a7;background:#eeeaf6;border-radius:4px;padding:9px 11px;margin:7px 0 12px;font-size:12px;color:#433263}.focusBox b{display:block;margin-bottom:3px}.focusBox button{font-size:12px;font-weight:600;text-decoration:underline;text-underline-offset:3px;padding:4px 0}.focusBox button:hover{background:#d8d0e8!important}.intro3d{margin-top:11px;display:flex;gap:6px;align-items:center;flex-wrap:wrap}.intro3d b{font-size:12px;color:#583994}.intro3d button{padding:5px 8px;font-size:12px;border-radius:5px;background:#eeeaf6;color:#4f367c;font-weight:600}.activeSpot{fill:none;stroke:#aa3918;stroke-width:2.4}.jump[aria-current=true]{background:#f6e9de}
+@media(max-width:720px){#legend{column-gap:7px}#legend i{width:9px}}
+.focusBox .comparisons button{padding:6px 10px;text-decoration:none}.focusBox .comparisons button[aria-pressed=true]:hover{background:#57369d}.credits{background:#e7efead9;padding:1px 4px;border-radius:3px}#xy{background:#e7efead9;border-radius:3px}#xy:not(:empty){padding:1px 4px}#measure{padding:1px 4px;background:#f9f7ecd8;border-radius:3px}.swatch.hot{background:#e85022}
+</style>
+</head>
+<body>
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+<symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7v.4"/></symbol>
+<symbol id="search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.75"/><path d="M15 15l6 6"/></symbol>
+<symbol id="layers" viewBox="0 0 24 24"><path d="M2 8l10-5 10 5-10 5zM2 12l10 5 10-5M2 16l10 5 10-5"/></symbol>
+<symbol id="forward" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+<symbol id="back" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+<symbol id="walk" viewBox="0 0 24 24"><path d="M6 20h8a4 4 0 0 0 0-8H9a4 4 0 0 1 0-8h8"/><circle cx="4" cy="20" r="2"/><circle cx="19" cy="4" r="2"/></symbol>
+<symbol id="stairs" viewBox="0 0 24 24"><path d="M2 20h5v-5h5v-5h5V5h5"/></symbol>
+<symbol id="fit" viewBox="0 0 24 24"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/><circle cx="12" cy="12" r="2.5"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol><symbol id="minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18L18 6"/></symbol>
+</defs></svg>
+<div id="app">
+<header>
+<div class="brand"><svg class="crest" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M4 50h56M7 55h19m4 0h27M19 60h26M6 47l10-6v-4l6-2V24l5-4v-6l3 3L33 4l3 13 2-3v7l7 5v7l5 3v5l8 6Z"/><path d="M21 36l12-5 13 5v9M33 31V19m-7 7v5m13-6v6M11 47l11-7 6 3 6-5 5 4v5m-17 0v-6m6 2v4m6-7v7m-17-4v4M3 30h11m-8-5h8m32-9h14m-11 5h6"/></svg>
+<div><span class="eyebrow">Mont-Saint-Michel &nbsp; / &nbsp; Atlas de contrôle &nbsp; · &nbsp; V59</span><h1>Le bourg, <em>maison par maison</em></h1></div></div>
+<nav><span class="small">76 maisons &nbsp; · &nbsp; 348 tronçons</span><button class="tool" id="help" aria-label="Méthode et sources"><svg class="icon"><use href="#info"/></svg><span>Méthode et sources</span></button></nav></header>
+<main>
+<div id="map">
+<svg id="window" tabindex="0" aria-label="Carte du Mont. Flèches pour déplacer, touches plus et moins pour zoomer, zéro pour revenir à l’emprise entière. Toutes les fiches sont accessibles dans l’index.">
+<defs><pattern id="mesh" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" stroke="#719295" opacity=".25" fill="none" stroke-width=".45" vector-effect="non-scaling-stroke"/></pattern></defs>
+<g id="scene"><g id="land"></g><rect id="grid" x="-540" y="-440" width="1080" height="880" fill="url(#mesh)"/><g id="roofs"></g><g id="paths"></g><g id="inks"></g></g><g id="marks"></g><g id="txt"></g><g id="issues"></g><g id="variants" pointer-events="none"></g><g id="annotation" pointer-events="none"></g>
+</svg>
+<details class="overlay" id="opts"><summary><svg class="icon"><use href="#layers"/></svg>Affichage</summary>
+<label><input type="checkbox" id="rel" checked> Relief et bâti IGN</label>
+<label><input type="checkbox" id="labels" checked> Repères et numéros</label>
+<label><input type="checkbox" id="checks" checked> Points hors axe</label><label><input type="checkbox" id="variant" checked> Variantes de visite 3D</label>
+</details>
+<svg id="north" viewBox="0 0 40 67" aria-label="Nord de la grille Lambert"><text x="20" y="11" text-anchor="middle" fill="currentColor" font-family="Georgia" font-weight="bold" font-size="13">N</text><circle cx="20" cy="40" r="14" fill="#fdfbf4" fill-opacity=".5" stroke="currentColor" stroke-width=".7"/><path d="M20 17L27 49 20 43 13 49Z" fill="#fdfbf4" stroke="currentColor"/><path d="M20 17V43L13 49Z" fill="currentColor"/><path d="M20 43V61M1 40H14m12 0h13" stroke="currentColor" stroke-width=".7"/></svg>
+<div class="overlay" id="zoom"><button id="zin" aria-label="Zoom avant" title="Zoom avant"><svg class="icon"><use href="#plus"/></svg></button><button id="zout" aria-label="Zoom arrière" title="Zoom arrière"><svg class="icon"><use href="#minus"/></svg></button><button id="fitall" aria-label="Vue d’ensemble" title="Vue d’ensemble"><svg class="icon"><use href="#fit"/></svg></button></div>
+<div class="overlay" id="legend"><span><i class="swatch"></i>Ardoise V59</span><span><i class="swatch ancien"></i>Ardoise V30</span><span><i class="swatch zinc"></i>Zinc</span><span><i class="swatch street"></i>Voie</span><span><i class="swatch stair"></i>Escalier</span><span><i class="swatch issue"></i>Hors axe</span><span><i class="swatch visit"></i>Visite 3D</span></div>
+<div id="measure"><span></span><div id="bar"></div></div><div id="xy"></div>
+<div class="credits">© contributeurs OpenStreetMap · ODbL 1.0 &nbsp; / &nbsp; © IGN · LiDAR HD · 20.11.2026</div>
+<div id="tip" hidden></div>
+</div>
+<aside aria-label="Index du bourg">
+<div class="filterbar"><div class="search"><svg class="icon"><use href="#search"/></svg><input id="query" type="search" autocomplete="off" placeholder="Nom, n° de maison, voie…" aria-label="Rechercher une maison ou une voie"><button id="reset" aria-label="Effacer la recherche" hidden>×</button></div>
+<div class="tabs" role="group" aria-label="Filtrer les fiches"><button data-mode="all">Tout</button><button data-mode="houses">Maisons</button><button data-mode="roads">Voies</button><button data-mode="issues" class="warn">Écarts</button></div></div>
+<section id="panel" aria-label="Résultats et détail"></section>
+</aside>
+</main>
+</div>
+<dialog id="method" aria-labelledby="methodtitle"><div class="row"><h2 id="methodtitle">Lire le plan</h2><button class="tool" id="closebtn" aria-label="Fermer"><svg class="icon"><use href="#close"/></svg></button></div>
+<p>Choisissez un toit ou un tracé sur la carte, ou ouvrez sa fiche dans l’index. Déplacez la carte à la souris ou au doigt. Utilisez la molette, le pincement ou les boutons pour changer d’échelle. Au clavier, sur la carte, utilisez les flèches, +, − et 0.</p>
+<h3>Les 76 maisons de la maquette</h3>
+<p>Le dessin reprend les pans de toiture projetés à l’image 398 du modèle V58, avant les ajouts V59. Leurs contours incluent les débords et les lucarnes. Les surfaces en fiche suivent la pente. Les numéros désignent les objets de la scène et ne correspondent pas aux adresses postales.</p>
+<p id="houseInfo"></p><p id="facInfo"></p>
+<h3>Contrôler les voies</h3>
+<p>Les longueurs sont mesurées en plan. L’altitude et la largeur proviennent des axes du projet. Le contrôle cherche un support à ±27 cm de l’altitude prévue, sur l’axe et à deux positions latérales décalées de 24 % de la largeur. La colonne « Profil » compte les points trouvés sur au moins une des trois lignes. Les écarts verticaux sont des valeurs absolues, calculées sur les seuls appuis trouvés au centre.</p>
+<p id="roadInfo"></p>
+<p>Un cercle marque un point sans appui dans la fenêtre initiale. Un nouvel essai peut trouver un sol décalé de 1 à 55 cm, ou plus haut. Le taux sur axe reste inchangé. Le test ne valide ni la largeur utile, ni l’absence d’obstacles, ni l’accessibilité réelle. Les liens de proximité entre fiches sont calculés en plan, sans garantie de passage.</p>
+<h3>Variantes de visite dans Blender</h3><p>Trois courbes de visite V59 figurent en violet. La montée et la boucle de la tour Gabriel se rejoignent au même point. À la tour Basse, la variante s’arrête au second point et raccourcit l’éperon. Les courbes proviennent des révisions de chemins.json. Elles sont masquées dans les rendus 3D. Les longueurs, profils et résultats des sondages affichés conservent les valeurs du tracé initial. Ces variantes ne constituent pas des itinéraires de visite sur place.</p><h3>Repère et provenance</h3>
+<p>Nord de la grille Lambert‑93, carreaux de 25 m. Origine locale à E 367 760 m et N 6 846 810 m. Les courbes indicatives du fond représentent la surface lissée à partir des premiers échos classés sol, eau et bâti, dès 7,5 m, puis de 10 à 100 m par pas de 5 m. Elles incluent les toits. Elles servent au repérage et ne mesurent pas l’écart entre le modèle et le LiDAR.</p>
+<footer>Mont-Saint-Michel 3D, V59. Contrôles de couverture, de façade et de voirie, relevé des pans et axes du projet. Consultation hors ligne.<br><br>Axes adaptés des données © contributeurs OpenStreetMap, sous licence ODbL 1.0. www.openstreetmap.org/copyright<br><br>Fond dérivé de © IGN, LiDAR HD, mission 25LHDEE, dalle 0367‑6847, bandes 21 et 22. Acquisition du 4 mars 2026, édition du 20 novembre 2026. Licence Ouverte 2.0.</footer></dialog>
+<script type="application/json" id="relief">@@RELIEF@@</script>
+<script type="application/json" id="data">@@DATA@@</script>
+<script>
+'use strict';
+const $ = id=>document.getElementById(id);
+const {houses, roads, total:T} = JSON.parse($('data').textContent);
+const atlas = [...houses,...roads], find = new Map(atlas.map(q=>[q.id,q]));
+const fr = (n,d=0)=>Number(n).toLocaleString('fr-FR',{maximumFractionDigits:d,minimumFractionDigits:d});
+const norm = s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/œ/g,'oe').replace(/[^a-z0-9]+/g,' ').trim();
+const esc = s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+const ico = (id,c='')=>'<svg aria-hidden="true" class="icon '+c+'"><use href="#'+id+'"/></svg>';
+const pos = q=>q.xyz ? q.xyz[q.xyz.length>>1] : q.center;
+const tone={reprise:'Ardoise V59', ancien:'Ardoise V30 conservée', zinc:'Zinc conservé', footway:'Chemin piéton',steps:'Escalier',service:'Voie de service'};
+const materials={sett:'Pavés',paving_stones:'Dalles',unhewn_cobblestone:'Pavés bruts',concrete:'Béton',compacted:'Sol stabilisé',dirt:'Terre',wood:'Bois',pebblestone:'Galets',rock:'Roche',unpaved:'Sol non revêtu'};
+const support={lit:'Lit de pose',grande_rue:'Pavage de la Grande Rue',venelles:'Pavés des venelles',sentiers_dalles:'Dalles',marches:'Marches',ronde:'Chemin de ronde',seuils:'Seuils',allees_sud:'Allées du sud',herbe:'Herbe',paves_des_tours:'Pavés des tours'};
+const title = q=>q.variante || q.name || tone[q.type]+' sans nom';
+const caption = q=>(q.xyz?'':'N° ')+q.id+' · '+title(q);
+const pick = s=>s?esc(s):'';
+const box=$('window'),panel=$('panel'),query=$('query'), map=$('map');
+const here=matchMedia('(max-width:720px)');
+let mode='all',filter='',active=null,hovered=null,matched=atlas,ids=new Set(),lastScroll=0;
+let spot=null;
+let W=0,H=0,scale=1,origin=[],base=1,frame=0;
+const compact=()=>W<540;
+const project=([x,y])=>[origin[0]+x*scale,origin[1]-y*scale];
+const local=(x,y)=>[(x-origin[0])/scale,(origin[1]-y)/scale];
+const strong=q=>q.extra?.length>0;
+const renderPath=q=>q.xyz.map(([x,y],i)=>(i?'L':'M')+x+','+(-y)).join('');
+const roadLabel=q=>q.type==='steps'?'stairs':'walk';
+const roofLegend=q=>q.type==='reprise'&&q.roof.zinc_m2>0?'Ardoise V59 et zinc':q.type==='ancien'&&q.roof.zinc_m2>0?'Ardoise V30 et zinc':tone[q.type];
+const old=JSON.parse($('relief').textContent);
+$('land').innerHTML=old.map(([z,d],i)=>'<path fill="'+['#f3eedb','#eee9d6','#ece6d2','#eae4ca','#e6dfc5','#e3dabf','#ded6b9','#dcd3b6','#d7ceb1','#d3c9ab','#cec5a7','#ccc3a4','#c8bf9f','#c5bc9b','#c2b695','#bbb191','#b4a986','#aa9e7f','#a09376','#8b826b'][i]+'" d="'+d+'"/>').join('');
+$('roofs').innerHTML=houses.map(q=>'<g id="obj'+q.id+'" data-key="'+q.id+'" class="roof '+q.type+'">'+q.paths.map(([z,d])=>'<path '+(z?'class="metal"':'')+' d="'+d+'"/>').join('')+'</g>').join('');
+$('paths').innerHTML=roads.map(q=>{
+  let d=renderPath(q);
+  return '<g id="obj'+q.id+'" data-key="'+q.id+'" class="way '+q.type+'"><path class="base" d="'+d+'"/><path class="line" d="'+d+'"/><path class="hit" d="'+d+'"/></g>';
+}).join('');
+for (const q of atlas) {
+  q.node=$('obj'+q.id);
+  q.key=norm([title(q),q.id, q.xyz?'voie':'maison',tone[q.type],materials[q.sol],q.roof?.zinc_m2?'zinc':'',strong(q)?'ecart':'',q.facade?.jardinieres?'jardiniere':'',q.facade?.petits_chassis?'chassis hypothese':''].join(' '));
+}
+const areas=[
+ [0,4,'Abbaye'], [-113,-37,'Tour Gabriel'], [89,5,'Saint-Pierre'], [-70,-68,'Les Fanils'],
+ [25,-123,'Porte du Roy'], [1,39,'La Merveille'], [53,-70,'Jardins'],[-126,49,'Saint-Aubert'],
+ [125,49,'Tour Boucle'],[77,-113,'Artichaut'],[-47,3,'Terrasse ouest']
+];
+function paint(){
+ frame=0;
+ $('scene').setAttribute('transform','translate('+origin[0]+' '+origin[1]+')scale('+scale+')');
+ document.querySelector('#mesh path').setAttribute('stroke-width',1.1/scale);
+ const maxM=(compact()?50:82)/scale;
+ const n=Math.pow(10,Math.floor(Math.log10(maxM)));
+ const m=[5,2,1].find(k=>k*n<=maxM)*n;
+ $('bar').style.width=m*scale+'px';$('measure').firstElementChild.textContent=fr(m,m<1?1:0)+' m';
+ $('zin').disabled=scale>=Math.max(145,base*38)-.001;$('zout').disabled=scale<=base*.7+.001;
+ let labels='',dots='',marks='',taken=[],anno='';
+ const visible=(x,y)=>x>=0&&x<=W&&y>=0&&y<=H;
+ const free=(x,y,w,h)=>{
+  if(x-w/2<1||x+w/2>W-1||y-h/2<1||y+h/2>H-5||taken.some(([a,b,c,d])=>Math.abs(a-x)<(w+c)*.5&&Math.abs(y-b)<(d+h)*.5))return false;
+  taken.push([x,y,w,h]);return true;
+ };
+ if(active){
+   let [x,y]=project(pos(active));
+   const content=active.xyz?active.id:'N° '+active.id;
+   const w=active.xyz?93:59;
+   if(visible(x,y)){
+     x=Math.max(w/2+1,Math.min(W-w/2-1,x));
+     y=y>45?y-25:y+25;
+     taken.push([x,y,w+2,23]);
+     anno+='<rect fill="#96371b" x="'+(x-w/2)+'" y="'+(y-11)+'" width="'+w+'" height="22" rx="5"/><text class="labelsel" x="'+x+'" y="'+(y+4)+'">'+content+'</text>';
+   }
+ }
+ for(const q of roads){
+   if(!q.extra.length||!ids.has(q.id))continue;
+   const rr=active===q?4.3:compact()?2.2:2.9;
+   for(const [j] of q.extra){
+     const [x,y]=project(q.xyz[j]);
+     if(visible(x,y))dots+='<circle class="point" cx="'+x+'" cy="'+y+'" r="'+rr+'"/>';
+   }
+ }
+ let showNum= scale>=2.75 || (mode==='houses'&&scale>1.6);
+ if(showNum)for(const q of houses){
+   if(!ids.has(q.id)||q===active)continue;
+   const [x,y]=project(q.center);
+   if(free(x,y,22,13))marks+='<text class="num" x="'+x+'" y="'+y+'">'+q.id+'</text>';
+ }
+ if(scale<base*3.8)for(const [a,b,name] of areas){
+    if(compact() && scale<base*1.8 && !['Abbaye','Les Fanils','Saint-Pierre','Tour Gabriel','Saint-Aubert'].includes(name))continue;
+    const [x,y]=project([a,b]);
+    if(free(x,y,name.length*6.7+8,20))labels+='<text class="landmark" x="'+x+'" y="'+(y+4)+'">'+esc(name)+'</text>';
+ }
+ if(scale<base*1.8){
+    const [x,y]=project([-98,85]);
+    if(free(x,y,80,22))labels+='<text class="water" x="'+x+'" y="'+y+'">La baie</text>';
+ }
+ let paths='';
+ for(const q of roads.filter(o=>o.visite)){
+   if(!ids.has(q.id)&&!(active?.variante?.startsWith('Tour Gabriel')&&q.variante.startsWith('Tour Gabriel')))continue;
+   const pts=q.visite.map(project),line=pts.map(v=>v.join(',')).join(' ');
+   const size=active===q?3.5:2.5;
+   paths+='<polyline points="'+line+'" fill="none" stroke="#fff" stroke-width="'+(size+1.5)+'" stroke-linecap="round" stroke-linejoin="round"/><polyline points="'+line+'" fill="none" stroke="#6536bc" stroke-width="'+size+'" stroke-linecap="round" stroke-linejoin="round"/>';
+   const [x,y]=pts[pts.length-1];
+   paths+='<circle cx="'+x+'" cy="'+y+'" r="'+(active===q?4.4:3.1)+'" stroke="#fff" stroke-width="1.3" fill="#6536bc"/>';
+ }
+ if(spot!==null&&active?.xyz){
+   const [x,y]=project(active.xyz[spot]);
+   anno+='<circle cx="'+x+'" cy="'+y+'" r="10" class="activeSpot"/><rect x="'+(x-40)+'" y="'+(y+16)+'" width="80" height="20" rx="4" fill="#96371b"/><text class="labelsel" x="'+x+'" y="'+(y+30)+'">Point '+(spot+1)+'</text>';
+ }
+ $('annotation').innerHTML=anno;$('variants').innerHTML=paths;
+ $('txt').innerHTML=labels;$('marks').innerHTML=marks;$('issues').innerHTML=dots;
+}
+function refresh(){ if(!frame)frame=requestAnimationFrame(paint); }
+function center(x,y,s){
+  scale=Math.max(base*.7,Math.min(Math.max(145,base*38),s));
+  origin=[W/2-x*scale, H/2+y*scale-(compact()?6:9)];
+  refresh();
+}
+function fitAll(){
+  center(3,-14,base);
+}
+function focusOn(q){
+ if(!q)return fitAll();
+ let [x,y]=pos(q),s=12;
+ if(q.xyz){
+   const pts=q.visite?[...q.xyz,...q.visite]:q.xyz;
+   const xs=pts.map(v=>v[0]),ys=pts.map(v=>v[1]);
+   const ax=Math.min(...xs),bx=Math.max(...xs),ay=Math.min(...ys),by=Math.max(...ys);
+   x=(ax+bx)/2;y=(ay+by)/2;
+   const border=q.id==='w1279858824'?1.6:q.visite?5:10;
+   s=Math.min((W-30)/(bx-ax+border),Math.max(145,H-106)/(by-ay+border),q.visite?145:29);
+ }else s=Math.min(W/35,(H-90)/29,24);
+ center(x,y,s);
+}
+function zoom(z,x=W/2,y=H/2){
+ let pt=local(x,y);
+ scale=Math.max(base*.7,Math.min(Math.max(145,base*38),scale*z));
+ origin=[x-pt[0]*scale,y+pt[1]*scale];refresh();
+}
+function resize(){
+ const prev=W?local(W/2,H/2):null,oldscale=scale/base;
+ W=map.clientWidth; H=map.clientHeight;
+ base=Math.min((W-(compact()?24:60))/303,(H-(compact()?65:90))/266);
+ if(prev&&oldscale>1.2)center(prev[0],prev[1],base*oldscale);else fitAll();
+}
+function emphasize(q){
+ if(q===hovered)return;
+ if(hovered)hovered.node.classList.remove('hover');
+ hovered=q;
+ if(hovered)hovered.node.classList.add('hover');
+}
+function clearTip(){emphasize(null);$('tip').hidden=true}
+function coord(e){
+ let r=box.getBoundingClientRect();
+ return [e.clientX-r.left,e.clientY-r.top];
+}
+const pointers=new Map();
+let moved=false,down=null,choice=null;
+box.addEventListener('pointerdown',e=>{
+ if(e.button!==0&&e.pointerType==='mouse')return;
+ $('opts').open=false;
+ clearTip();
+ if(!pointers.size){moved=false;down=coord(e);choice=e.target.closest('[data-key]')?.dataset.key;}
+ else moved=true;
+ pointers.set(e.pointerId,coord(e));box.setPointerCapture(e.pointerId);box.classList.add('drag');
+});
+box.addEventListener('pointermove',e=>{
+ const [x,y]=coord(e);
+ const [u,v]=local(x,y);
+ $('xy').textContent='X '+fr(u,1)+'   ·   Y '+fr(v,1)+' m';
+ if(pointers.has(e.pointerId)){
+   const [a,b]=pointers.get(e.pointerId);
+   if(Math.hypot(x-down[0],y-down[1])>4)moved=true;
+   if(pointers.size===1&&moved){
+     origin[0]+=x-a; origin[1]+=y-b; refresh();
+   }else if(pointers.size===2){
+     const [k,l]=[...pointers].find(([id])=>id!==e.pointerId)[1];
+     const last=Math.hypot(k-a,l-b);
+     if(last>1)zoom(Math.hypot(k-x,l-y)/last,k,l);
+   }
+   pointers.set(e.pointerId,[x,y]);return;
+ }
+ if(e.pointerType==='touch')return;
+ const q=find.get(e.target.closest('[data-key]')?.dataset.key);
+ if(!q||!ids.has(q.id))return clearTip();
+ emphasize(q);
+ const tip=$('tip');tip.textContent=caption(q);tip.hidden=false;
+ tip.style.left=Math.max(4,Math.min(W-tip.offsetWidth-6,x+13))+'px';
+ tip.style.top=(y>tip.offsetHeight+23?y-tip.offsetHeight-10:y+16)+'px';
+});
+function release(e){
+ if(!pointers.has(e.pointerId))return;
+ pointers.delete(e.pointerId);
+ if(pointers.size)return;
+ box.classList.remove('drag');
+ if(e.type==='pointerup'&&!moved&&choice&&ids.has(choice))select(choice,false);
+}
+for(const ev of ['pointerup','pointercancel','lostpointercapture'])box.addEventListener(ev,release);
+box.addEventListener('pointerleave',()=>{clearTip();$('xy').textContent=''});
+box.addEventListener('wheel',e=>{e.preventDefault();zoom(Math.exp(-Math.max(-240,Math.min(240,e.deltaY*(e.deltaMode===1?17:1)))*.0024),...coord(e));},{passive:false});
+box.addEventListener('dblclick',e=>zoom(1.7,...coord(e)));
+box.addEventListener('keydown',e=>{
+ const d={ArrowUp:[0,48],ArrowDown:[0,-48],ArrowLeft:[48,0],ArrowRight:[-48,0]}[e.key];
+ if(d){origin[0]+=d[0];origin[1]+=d[1];refresh();}
+ else if(e.key==='+'||e.key==='=')zoom(1.55);
+ else if(e.key==='-')zoom(1/1.55);
+ else if(e.key==='0')fitAll();
+ else return;
+ e.preventDefault();
+});
+$('zin').onclick=()=>zoom(1.65);$('zout').onclick=()=>zoom(1/1.65);$('fitall').onclick=fitAll;
+$('rel').onchange=e=>map.classList.toggle('noSurface',!e.target.checked);
+$('labels').onchange=e=>map.classList.toggle('noLabels',!e.target.checked);
+$('checks').onchange=e=>map.classList.toggle('hideChecks',!e.target.checked);
+function visite(on){$('variant').checked=on;map.classList.toggle('variantsOff',!on);const btn=$('vers');if(btn)btn.textContent=on?'Masquer la variante':'Afficher la variante';refresh()}
+$('variant').onchange=e=>visite(e.target.checked);
+$('help').onclick=()=>$('method').showModal();$('closebtn').onclick=()=>$('method').close();
+$('method').addEventListener('click',e=>{if(e.target===$('method')&&(e.clientX<$('method').getBoundingClientRect().left||e.clientX>$('method').getBoundingClientRect().right))$('method').close()});
+$('houseInfo').textContent=T.nouveaux+' maisons ont reçu '+fr(T.ardoises)+' ardoises individuelles. '+T.anciens+' conservent leurs ardoises V30, '+T.zinc+' leur couverture tout zinc. Les joints debout, gouttières et faîtages existants sont conservés. Les dimensions et patines des nouvelles ardoises sont interprétées. Les dix annexes étudiées à part ne sont pas comptées dans ces 76 fiches.';
+$('facInfo').textContent=fr(T.facades.mesures)+' mesures de façade ont été examinées. Seules les interventions recensées sont indiquées. '+T.texte;
+$('roadInfo').textContent=fr(T.axe)+' des '+fr(T.controles)+' points trouvent un appui sur l’axe. '+fr(T.profil)+' en trouvent un dans le profil. Dans le jardin sud, '+T.supportsHerbe+' appuis sur herbe correspondent au sol sous l’ancien parcours de terre.';
+function numberGrid(items){
+ return '<div class="countgrid">'+items.map(([n,s])=>'<div><b>'+n+'</b><small>'+s+'</small></div>').join('')+'</div>';
+}
+function rows(items){
+ return '<dl>'+items.map(([k,v])=>'<div><dt>'+k+'</dt><dd>'+v+'</dd></div>').join('')+'</dl>';
+}
+function tagged(q,detail){
+ const prefix=q.xyz?'<span class="stub path '+q.type+'">'+ico(roadLabel(q))+'</span>':'<span class="stub '+q.type+'">'+q.id+'</span>';
+ const desc=q.xyz? q.id+' · '+fr(q.length,1)+' m'+(strong(q)?' · '+q.extra.length+' hors axe':''):roofLegend(q);
+ return '<button class="item" data-id="'+q.id+'"'+(detail?' data-related':'')+'>'+prefix+'<span><b>'+pick(title(q))+'</b><small>'+desc+'</small></span>'+ico('forward','arrow')+'</button>';
+}
+const overview=()=>'<div class="intro"><span class="eyebrow">Vue d’ensemble</span><h2>Explorer la maquette</h2><p>Choisissez un toit ou une voie sur le plan pour consulter les travaux et les contrôles.</p>'+numberGrid([[T.nb,'maisons'],[T.voies,'tronçons'],[fr(T.longueur/1000,2)+' km','en plan']])+'</div><button class="attention" data-action="issues"><i class="swatch issue"></i><span><b>'+fr(T.voies-T.nbVoiesAxe)+' tronçons à examiner</b>'+fr(T.sorties)+' points hors axe avec appui complémentaire</span>'+ico('forward')+'</button><div class="intro3d"><b><i class="swatch visit"></i>Visite 3D</b><button data-id="w948249092">Tour Gabriel</button><button data-id="w1279858824">Tour Basse</button></div>';
+const sets={
+ houses:[['','Toutes les maisons'],['reprise','Ardoises V59'],['ancien','Ardoises V30'],['zinc','Zinc seul'],['mixte','Ardoise et zinc'],['facade','Façades détaillées'],['chassis','Petits châssis']],
+ roads:[['','Tous les types'],['footway','Chemins piétons'],['steps','Escaliers'],['service','Voies de service'],['complete','Axe complet'],['partial','Profil incomplet']],
+ issues:[['','Tous les écarts'],['variant','Variantes de visite'],['partial','Profil incomplet'],['side','Profil complet'],['shift','Appui en décalage'],['higher','Appui en hauteur']]
+};
+function accept(q){
+ if(mode==='houses'&&q.xyz ||mode==='roads'&&!q.xyz||mode==='issues'&&!strong(q))return false;
+ if(filter&&!(filter===q.type|| filter==='variant'&&q.visite || filter==='mixte'&&q.roof.pans&&q.roof.zinc_m2
+    || filter==='chassis'&&q.facade.petits_chassis
+    || filter==='facade'&&(q.facade.voilages||q.facade.barres||q.facade.jardinieres||q.facade.petits_chassis)
+    || filter==='partial'&&q.near<q.xyz.length||filter==='complete'&&q.ok===q.xyz.length
+    || filter==='side'&&q.near===q.xyz.length||filter==='shift'&&q.extra.some(o=>o[1]>0)
+    || filter==='higher'&&q.extra.some(o=>o[1]===0)))return false;
+ const value=norm(query.value);
+ if(/^\d{1,3}$/.test(value))return q.id===value.padStart(3,'0');
+ return value.split(' ').every(part=>q.key.includes(part));
+}
+function drawList(keep=false){
+ if(active)active.node.classList.remove('hot');
+ active=null;spot=null;clearTip();
+ matched=atlas.filter(accept);
+ if(mode==='issues')matched.sort((a,b)=>b.extra.length-a.extra.length);
+ ids=new Set(matched.map(q=>q.id));
+ for(const q of atlas)q.node.classList.toggle('dim',!ids.has(q.id));
+ $('reset').hidden=!query.value;
+ document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.mode===mode));
+ let html='';
+ if(mode==='all'&&!query.value)html=overview();
+ if(mode==='issues')html+='<div class="hint">Au moins un point a demandé un second sondage. Les cercles signalent sa position initiale. Un appui voisin ne garantit pas la continuité du passage.</div>';
+ if(mode==='houses')html+='<div class="hint">Les numéros suivent la scène 3D. Zoomez pour afficher les maisons les plus serrées.</div>';
+ if(mode==='roads')html+='<div class="hint">Les '+T.marches+' escaliers sont distingués des chemins et voies de service selon le type du tracé.</div>';
+ html+='<div class="row heading"><span class="eyebrow" aria-live="polite">'+matched.length+' fiche'+(matched.length===1?'':'s')+'</span>';
+ if(sets[mode])html+='<select id="subtype" aria-label="Affiner le filtre">'+sets[mode].map(([s,label])=>'<option value="'+s+'" '+(filter===s?'selected':'')+'>'+label+'</option>').join('')+'</select>';
+ html+='</div>';
+ if(!matched.length)html+='<p>Aucun résultat dans cette sélection.</p><button class="link" data-action="reset">Voir toutes les fiches</button>';
+ html+=matched.map(q=>tagged(q,false)).join('');
+ panel.innerHTML=html;panel.scrollTop=keep?lastScroll:0;
+ refresh();
+}
+function setMode(s){
+ mode=s;filter='';drawList();fitAll();
+}
+function reset(){query.value='';setMode('all')}
+function detailHouse(q){
+ const r=q.roof,f=q.facade;
+ const infos=[];
+ if(r.pans)infos.push(['Pans d’ardoise',fr(r.pans)],['Ardoise, surface des pans',fr(r.ardoise_m2,1)+' m²']);
+ if(r.zinc_m2)infos.push(['Zinc à joints debout',fr(r.zinc_m2,1)+' m²']);
+ if(r.ardoises)infos.push(['Ardoises ajoutées',fr(r.ardoises)],['Surface posée',fr(r.surface_posee_m2,1)+' m²'],['Largeur / pureau cible',r.largeur_mm+' / '+r.pureau_cible_mm+' mm']);
+ infos.push(['Altitude des pans',fr(q.z[0],1)+' – '+fr(q.z[1],1)+' m']);
+ let cover=r.ardoises?'Ardoises taillées sur les pans existants. Les rives et faîtages sont conservés.':r.pureau_V30?'Les ardoises individuelles posées en V30 restent en place.':'La couverture en zinc et ses joints debout restent en place.';
+ if(r.ardoises&&r.zinc_m2)cover+=' Les pans de zinc restent en place.';
+ const work=[['voilages','Voilages'],['barres','Barres'],['jardinieres','Jardinières'],['petits_chassis','Petits châssis de cour']].filter(([k])=>f[k]).map(([k,n])=>[n,fr(f[k])]);
+ const m=[['mesures','Mesures de façade'],['rejets','Mesures écartées'],['habillages_preserves','Habillages préservés'],['vitrines_reservees','Vitrines réservées']].filter(([k])=>f[k]).map(([k,n])=>[n,fr(f[k])]);
+ return '<span class="badge">'+roofLegend(q)+'</span><p>'+cover+'</p>'+rows(infos)+'<h3>Façades</h3>'+
+  (work.length?'<p>Ajouts interprétés d’après les références du village.</p>'+rows(work):'<p>Pas d’ajout de façade recensé dans cette passe.</p>')+
+  (f.petits_chassis?'<p class="hint">L’emplacement des petits châssis de cour est hypothétique.</p>':'')+(m.length?rows(m):'');
+}
+function profile(q){
+ let distance=0;
+ const pts=q.xyz.map(([x,y,z],i)=>{
+   if(i)distance+=Math.hypot(q.xyz[i-1][0]-x,q.xyz[i-1][1]-y);
+   return [distance,z];
+ });
+ const z=pts.map(v=>v[1]),lo=Math.min(...z),hi=Math.max(...z);
+ const p=pts.map(([d,z])=>[5+295*d/Math.max(.001,distance),63-49*(z-lo)/Math.max(.35,hi-lo)]);
+ const line=p.map(v=>v.join(',')).join(' ');
+ let svg='<svg viewBox="0 0 306 89" class="chart" role="img" aria-label="Profil indicatif de '+fr(lo,1)+' à '+fr(hi,1)+' mètres"><path d="M5 66H300M5 11H300" stroke="#d3d9d1" fill="none"/><polygon fill="#e0eade" points="5,66 '+line+' 300,66"/><polyline stroke="#306759" stroke-width="1.8" fill="none" points="'+line+'"/>';
+ for(const [j] of q.extra)svg+='<circle class="point" cx="'+p[j][0]+'" cy="'+p[j][1]+'" r="2.35"/>';
+ return svg+'<text x="5" y="82">0 m</text><text x="300" y="82" text-anchor="end">'+fr(q.length,1)+' m</text></svg>';
+}
+function detailRoad(q){
+ const n=q.xyz.length, z=q.xyz.map(v=>v[2]);
+ const alt=t=>t===null?'—':fr(100*t,1)+' cm';
+ let extra='';
+ if(q.extra.length)extra='<h3>Contre-épreuves</h3><p>Ouvrez un point pour le situer. La valeur Δz est l’écart signé entre l’appui complémentaire et le tracé.</p><details '+(q.extra.length<=3?'open':'')+'><summary>'+q.extra.length+' point'+(q.extra.length>1?'s':'')+' hors axe</summary>'+
+  q.extra.map(([j,d,dz,m])=>'<button class="jump" data-point="'+j+'"><b>Point '+(j+1)+'</b> '+(d===null?'Sans appui retrouvé':(d>0?'À '+fr(d*100)+' cm de l’axe':'Sur l’axe, plus haut')+' · Δz '+(dz>0?'+':'')+fr(dz*100,1)+' cm<br>'+esc(support[m]||m))+'</button>').join('')+'</details>';
+ let review='';
+ if(q.visite){
+   const n=q.id==='w41667881', gabriel=q.id!=='w1279858824';
+   review='<div class="focusBox"><b>Variante de visite Blender</b>'+(gabriel?'La montée et la boucle se rejoignent en violet. L’orange indique le tracé initial sélectionné.':'L’éperon violet s’arrête au deuxième point de l’axe initial orange.')+' Les chiffres et le profil ci-dessous décrivent le tracé initial.<br><button id="vers" data-action="variant">Masquer la variante</button>'+
+   (gabriel?'<div class="comparisons"><button data-id="w41667881" aria-pressed="'+n+'">Montée</button><button data-id="w948249092" aria-pressed="'+(!n)+'">Boucle</button></div>':'')+'</div>';
+ }
+ return review+'<span class="badge '+(q.extra.length?'error':'')+'">'+(q.ok===n?'Appui complet sur l’axe':q.near===n?'Axe incomplet · profil complet':'Profil incomplet')+'</span>'+
+ rows([['Type de tracé',tone[q.type]],['Longueur en plan',fr(q.length,2)+' m'],['Largeur du tracé',fr(q.w,2)+' m'],['Sol indiqué',materials[q.sol]||'Non renseigné']])+
+ '<h3>Profil du tracé</h3><small>De '+fr(Math.min(...z),1)+' à '+fr(Math.max(...z),1)+' m · échelle verticale adaptée</small>'+profile(q)+
+ '<h3>Appuis dans la maquette</h3>'+rows([['Sur l’axe',q.ok+' / '+n],['Profil, au moins une ligne',q.near+' / '+n],['Trois lignes simultanées',q.three+' / '+n],['Écart vertical médian',alt(q.med)],['Écart vertical maximal',alt(q.max)]])+
+ '<p>Fenêtre de ±27 cm. Les appuis complémentaires restent séparés.</p>'+extra+
+ '<h3>Supports sur l’axe</h3>'+rows(Object.entries(q.types).map(([k,v])=>[esc(support[k]||k),fr(v)]))+'<p>Les profils existants sont conservés. L’usure et les joints sont interprétés à l’échelle du réseau.</p>';
+}
+function select(id,focus=true){
+ let q=find.get(id);
+ if(!q)return;
+ if(!ids.has(id))reset();
+ if(!active)lastScroll=panel.scrollTop;
+ if(active)active.node.classList.remove('hot');
+ active=q;spot=null;clearTip();if(q.visite)visite(true);q.node.classList.add('hot');
+ const idx=matched.indexOf(q);
+ panel.innerHTML='<div class="pager"><button class="tool" data-action="list">'+ico('back')+'Index</button><button class="tool" data-action="focus">'+ico('fit')+'Centrer</button><button aria-label="Fiche précédente" class="tool" data-action="prev" '+(!idx?'disabled':'')+'>'+ico('back')+'</button><button aria-label="Fiche suivante" class="tool" data-action="next" '+(idx===matched.length-1?'disabled':'')+'>'+ico('forward')+'</button></div>'+
+  '<article class="detail"><span class="eyebrow">'+(q.xyz?'Tronçon '+id:'Maison n° '+id)+'</span><h2 tabindex="-1">'+pick(title(q))+'</h2>'+(q.xyz?detailRoad(q):detailHouse(q))+
+  (q.close?'<h3>À proximité en plan</h3>'+tagged(find.get(q.close),true):'')+'</article>';
+ panel.scrollTop=0;
+ if(focus)focusOn(q);else refresh();
+}
+panel.addEventListener('click',e=>{
+ let b=e.target.closest('button');
+ if(!b)return;
+ if(b.dataset.id)return select(b.dataset.id);
+ if(b.dataset.point){
+  spot=Number(b.dataset.point);panel.querySelectorAll('[data-point]').forEach(o=>o.setAttribute('aria-current',o===b));const [x,y]=active.xyz[spot];
+  center(x,y,base*30);return;
+ }
+ switch(b.dataset.action){
+  case 'variant':visite(!$('variant').checked);break;
+  case 'issues':query.value='';setMode('issues');break;
+  case 'reset':reset();break;
+  case 'focus':focusOn(active);break;
+  case 'list':drawList(true);fitAll();break;
+  case 'prev':select(matched[matched.indexOf(active)-1]?.id);break;
+  case 'next':select(matched[matched.indexOf(active)+1]?.id);break;
+ }
+});
+panel.addEventListener('change',e=>{if(e.target.id==='subtype'){filter=e.target.value;drawList();fitAll();$('subtype').focus()}});
+panel.addEventListener('mouseover',e=>{let b=e.target.closest('[data-id]');if(b)emphasize(find.get(b.dataset.id))});
+panel.addEventListener('mouseout',e=>{if(e.target.closest('[data-id]'))clearTip()});
+document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>setMode(b.dataset.mode));
+query.oninput=()=>{drawList();fitAll()};
+query.addEventListener('keydown',e=>{if(e.key==='Enter'&&matched.length){query.blur();select(matched[0].id)}});
+$('reset').onclick=()=>{query.value='';drawList();fitAll();query.focus()};
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('method').open&&document.activeElement!==query){
+ if($('opts').open)$('opts').open=false;else if(active){drawList(true);fitAll()}else reset();
+}});
+new ResizeObserver(resize).observe(map);
+drawList();resize();
+</script>
+</body>
+</html>
+

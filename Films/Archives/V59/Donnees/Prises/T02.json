@@ -1,0 +1,34 @@
+{
+ "id": "T02",
+ "titre": "Le foyer et les armures",
+ "eye": [
+  -0.022,
+  0.193,
+  1.427
+ ],
+ "look": [
+  -1.274,
+  3.396,
+  1.34
+ ],
+ "mm": 18,
+ "ev": 0.69,
+ "az": -19,
+ "alt": 17,
+ "lieu": "Logis Tiphaine",
+ "secondes": 26.17,
+ "blender": "4.5.17 LTS",
+ "spp": 88,
+ "taille": [
+  3840,
+  2160
+ ],
+ "octets": 2987530,
+ "soleil": [
+  -19.0,
+  17.0
+ ],
+ "ciel": "kloofendal_48d_partly_cloudy",
+ "exposition": 0.800000011920929,
+ "sha256": "3e4967146c0dc80e257d48cdc0e47c7d882edd905c3d2a50d9b26a82a08ffcea"
+}

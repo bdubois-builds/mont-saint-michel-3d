@@ -1,0 +1,34 @@
+{
+ "id": "R05",
+ "titre": "Le coude de la Grande Rue",
+ "lieu": "Village",
+ "eye": [
+  91.09056700000001,
+  -92.115676,
+  9.408999999999999
+ ],
+ "look": [
+  92.1166072698028,
+  -83.23558944855003,
+  10.453656591329018
+ ],
+ "mm": 17.0,
+ "light": "nacre",
+ "ev": 0.74,
+ "shift": 0.033,
+ "secondes": 84.2,
+ "blender": "4.5.17 LTS",
+ "spp": 80,
+ "taille": [
+  3840,
+  2160
+ ],
+ "octets": 3467833,
+ "soleil": [
+  -91.0,
+  28.521
+ ],
+ "ciel": "kloofendal_28d_misty",
+ "exposition": 1.0856959819793701,
+ "sha256": "e3332882d93a8d6a538d2e133d5124a11a5dfa8e2f261619ae5c08eed7ade6d7"
+}

@@ -1,0 +1,137 @@
+{
+ "statut": "Église paroissiale Saint-Pierre, intérieur autonome. Le repère commun concerne le seuil du parvis V02.",
+ "sources": [
+  "P362",
+  "P363",
+  "P365",
+  "P367",
+  "P370",
+  "P371",
+  "P372",
+  "P374",
+  "P376",
+  "P378",
+  "P379",
+  "P380",
+  "P382",
+  "P383",
+  "P384",
+  "P386"
+ ],
+ "filiation": "Passage-Saint-Pierre V23, paroisse, porche et métiers. Contrôle du porche par les limites de percements.py et le repère de parcours.py.",
+ "hypotheses": [
+  "Le plafond à caissons de la nef, le berceau du bas-côté et la tribune suivent P362, P372 et P380. Leurs dimensions et le nombre de travées restent interprétés.",
+  "État avec croix du chœur selon P374 et P386. L’état avec tableau de P383 n’est pas superposé.",
+  "Verrières, décors, luminaires, bouquets et mobilier interprétés. Les statuettes de la chapelle sont stylisées selon P378. Les inscriptions et le reste de la statuaire ne sont pas restitués.",
+  "Vantaux repliés pour le passage comme en V23. La vue extérieure V02 conserve les vantaux fermés. Les volumes de la scène indépendante ne sont pas découpés dans le bourg."
+ ],
+ "seuil": {
+  "local": [
+   -6.6,
+   -2.11,
+   -0.015
+  ],
+  "bourg": [
+   101.173998,
+   10.310116,
+   23.795
+  ],
+  "largeur_m": 1.52,
+  "hauteur_sommet_m": 2.78,
+  "axe_entree_local": [
+   1,
+   0,
+   0
+  ],
+  "axe_entree_bourg": [
+   -0.112,
+   -0.99371,
+   0
+  ],
+  "axe_nef_bourg": [
+   0.99371,
+   -0.112,
+   0
+  ]
+ },
+ "objets": 146,
+ "faces": 209192,
+ "vues": [
+  {
+   "id": "S01",
+   "titre": "La nef et ses caissons",
+   "eye": [
+    0.038,
+    -11.46,
+    1.524
+   ],
+   "look": [
+    0.039,
+    1.71,
+    3.92
+   ],
+   "mm": 22,
+   "ev": 0.03,
+   "az": 16,
+   "alt": 24,
+   "lieu": "Église Saint-Pierre"
+  },
+  {
+   "id": "S02",
+   "titre": "Sous les arcades de granite",
+   "eye": [
+    -3.336,
+    -7.356,
+    1.61
+   ],
+   "look": [
+    2.483,
+    -1.623,
+    3.612
+   ],
+   "mm": 16,
+   "ev": 0.09,
+   "az": 16,
+   "alt": 24,
+   "lieu": "Église Saint-Pierre"
+  },
+  {
+   "id": "S03",
+   "titre": "Le retable et les deux verrières",
+   "eye": [
+    -0.076,
+    -1.816,
+    1.535
+   ],
+   "look": [
+    0.007,
+    4.873,
+    3.442
+   ],
+   "mm": 18,
+   "ev": -0.17,
+   "az": 42,
+   "alt": 32,
+   "lieu": "Église Saint-Pierre"
+  },
+  {
+   "id": "S04",
+   "titre": "Les veilleuses de la chapelle",
+   "eye": [
+    4.813,
+    -0.947,
+    1.497
+   ],
+   "look": [
+    5.029,
+    4.431,
+    2.196
+   ],
+   "mm": 21,
+   "ev": 0.07,
+   "az": -16,
+   "alt": 22,
+   "lieu": "Église Saint-Pierre"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "id": "R01",
+ "titre": "Les toits du bourg",
+ "lieu": "Village",
+ "eye": [
+  244.0,
+  -156.0,
+  146.0
+ ],
+ "look": [
+  233.22146886587143,
+  -148.59352952241898,
+  138.6537451148033
+ ],
+ "mm": 46.6,
+ "light": "matin",
+ "ev": -0.05,
+ "shift": 0,
+ "secondes": 182.96,
+ "blender": "4.5.17 LTS",
+ "spp": 80,
+ "taille": [
+  3840,
+  2160
+ ],
+ "octets": 5624943,
+ "soleil": [
+  -56.0,
+  47.856
+ ],
+ "ciel": "kloofendal_48d_partly_cloudy",
+ "exposition": 1.0856959819793701,
+ "sha256": "05ce76f32823a81c37e54ee486ce2abe157026d176c1d3847a5cea63bf585854"
+}

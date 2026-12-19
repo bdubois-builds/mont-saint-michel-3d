@@ -1,0 +1,177 @@
+[
+ {
+  "numero": 60,
+  "titre": "V58 · Reprendre les douze cadrages du Mont et comparer les rendus 4K à la V57",
+  "base": "etude/lumiere-v57",
+  "initial": "f528fe49c964327be4078b0afa4e5b4d538b538e",
+  "merge": "639ac3cc597ce92e7b15579be135be4651fc6abf"
+ },
+ {
+  "numero": 59,
+  "titre": "Les heures du Mont · 50 rendus 4K et leurs photographies de référence avant le prochain vol",
+  "base": "etude/atlas-v57",
+  "initial": "145c9e733515c996713088cc837e08a4288dee75",
+  "merge": "1bdfa9805641d618b605879cab57e23f74e45cc4"
+ },
+ {
+  "numero": 58,
+  "titre": "V57 · Auditer le Mont et reprendre les raccords des Fanils au chevet",
+  "base": "etude/arcatures-v56",
+  "initial": "45305d74c71fffe626095cc3577212b488091869",
+  "merge": "144610d6626abe9da61261db6c93ce3303125824"
+ },
+ {
+  "numero": 57,
+  "titre": "V56 · Restituer les arcatures du levant et réunir les trois survols de contrôle",
+  "base": "etude/infirmeries-v55",
+  "initial": "cad7372f5464c784b1f54bed5368595ace46705f",
+  "merge": "8b6057f250f1fc657df598044a0d7d79b08768ca"
+ },
+ {
+  "numero": 56,
+  "titre": "V55 • Rétablir les lancettes des infirmeries et le glacis du Poulain",
+  "base": "etude/eperons-v54",
+  "initial": "6d0ded07a7cfcff8167b89546a042dc0ade912ee",
+  "merge": "1685f744c8bb0624ab40a0424dbd8ce5cfc8d8c3"
+ },
+ {
+  "numero": 55,
+  "titre": "V54 · Restituer les éperons, les six baies et le palier de la terrasse ouest",
+  "base": "etude/croisillon-v53",
+  "initial": "8be694955b647f32ed0e8cf576ff8515ec431cfa",
+  "merge": "f30b53db8232b6d49409e7d334e27c3b0f508a60"
+ },
+ {
+  "numero": 54,
+  "titre": "V53 · Reconstituer le croisillon nord et dégager les verrières de la nef",
+  "base": "etude/fleche-v52",
+  "initial": "772f3f04d6a164535d82a944b51dc69331b3cad6",
+  "merge": "fda0569f4c2e56677c7d5a1d8df37b8e8796dd41"
+ },
+ {
+  "numero": 53,
+  "titre": "V52 · Reconstruire la flèche de la croisée et filmer l’ascension du comble aux clochetons",
+  "base": "etude/versant-sud-v51",
+  "initial": "a21152ccd432303c33ad04d8744e1e698850dbde",
+  "merge": "0c5167572dbb21296befc77a5d48f90ff510406f"
+ },
+ {
+  "numero": 52,
+  "titre": "V51 · Restituer la nef sud, l’oratoire du Grand Degré et les anciennes infirmeries",
+  "base": "etude/parvis-v50",
+  "initial": "e47bcb6fb20ee382d0c6c45b830476fddcb0728e",
+  "merge": "4788c4f6718d553610a7aebafe563597b8d12f9e"
+ },
+ {
+  "numero": 51,
+  "titre": "V50 · Rétablir les deux escaliers et les niveaux de la terrasse ouest",
+  "base": "etude/toits-v49",
+  "initial": "b24f6ee62012a20b767de164e7f7c3f0d2cbee0d",
+  "merge": "1e6438a450d9a1849bcfa72d71791b9c55ff5145"
+ },
+ {
+  "numero": 50,
+  "titre": "V49 · Recaler les toitures du cloître, du réfectoire et de Saint-Pierre",
+  "base": "etude/facades-logis-v48",
+  "initial": "be03a8646d847a2d8f765fd4235895443337d716",
+  "merge": "2f40ae9f2f4158e50e4064fba799db987b90a3d4"
+ },
+ {
+  "numero": 49,
+  "titre": "V48 · Reconstruire la galerie ouest, le seuil du Poulain et les façades des logis",
+  "base": "etude/terrasses-logis-v47",
+  "initial": "ad56687c987a2482bb67f35300d6e6332a527601",
+  "merge": "16ac48587c7c41b8e878c9dc41fcf75d5cd9cfbf"
+ },
+ {
+  "numero": 48,
+  "titre": "V47 · Rebâtir le jardin des logis, le degré et les soutènements du Poulain",
+  "base": "etude/cours-merveille-v46",
+  "initial": "b3f69c1ac3925fd069301c6cb1cab4b7e804fb50",
+  "merge": "f8f550a0a485046a21a3b7429347b25118a523f0"
+ },
+ {
+  "numero": 47,
+  "titre": "V46 · Le jardin du puits et le retour du degré derrière le Châtelet",
+  "base": "main",
+  "initial": "415d6ca382299c25f0f29bb7eddd1bd32b237fd6",
+  "merge": "6f675308f3ae8f13a1bda6cade24328690d61bbb"
+ },
+ {
+  "numero": 46,
+  "titre": "Mont V45 · Recaler le logis et le chemin de ronde entre le Châtelet et la Merveille",
+  "base": "main",
+  "initial": "be56631437248bc7ed70410f88a1cefafdd434e9",
+  "merge": "02ecb61a4728ad59a8327ec4c5751d6c95b0cbb6"
+ },
+ {
+  "numero": 45,
+  "titre": "V44 · Recaler les deux tourelles du Châtelet et combler les vides du seuil",
+  "base": "main",
+  "initial": "69a5ea84657b53dd710c61a3c7a224c21e9a83ba",
+  "merge": "af4731d6c906f70c4a0c5f996d03d5fd3eb23547"
+ },
+ {
+  "numero": 44,
+  "titre": "V43 · Recaler la barbacane du Châtelet sur le LiDAR et raccorder ses deux murs",
+  "base": "main",
+  "initial": "c10d8c53e95ee347dd899873bd0aaa90079e0784",
+  "merge": "fd81ead0fb6278dbd02b47f1949de8c2f3d3fbb1"
+ },
+ {
+  "numero": 43,
+  "titre": "V42 · Passage nord-est de la Merveille et raccord du chemin de ronde",
+  "base": "main",
+  "initial": "783395677143a048da5fec64cab5f64d3de9cc72",
+  "merge": "b1887aecae05e27ba6c92a8cc21759761bcb099a"
+ },
+ {
+  "numero": 42,
+  "titre": "Mont V41 · Intégrer la tour Boucle de la PR 40 et recaler le front est sur le LiDAR",
+  "base": "main",
+  "initial": "55f00f5f973ec25090b7ea610ac24c91f660a6bf",
+  "merge": "0a018608db6a228ad96c3645a287a35910af9d9a"
+ },
+ {
+  "numero": 41,
+  "titre": "V40 · Reprendre les murets doubles de Saint-Pierre, de la Grande Rue et des jardins du Mont",
+  "base": "main",
+  "initial": "34a75a539be84362219a1e4ee42e56c34092376a",
+  "merge": "1af5b23b4ca0f20cc3ce259fe97b7c5854d6f915"
+ },
+ {
+  "numero": 40,
+  "titre": "Tour Boucle · Refaire le bastion, le logis et la guérite sur le LiDAR HD (V40)",
+  "base": "main",
+  "initial": "02c97185b3c3084170800ef0ae1a63acef591a88",
+  "merge": "b7c98b2f3d1373441ad7b4ef7638ba40751c6f22"
+ },
+ {
+  "numero": 39,
+  "titre": "Mont-Saint-Michel · Localiser les doubles murets et les écarts avec le LiDAR IGN",
+  "base": "main",
+  "initial": "cf8b1cc9bc1b6cecbd4eb49bde74cbbb3345a705",
+  "merge": "4126df1358d405170ad3ceb49fc11a79f7c6108e"
+ },
+ {
+  "numero": 38,
+  "titre": "Jardin sud · Reprendre les murets et restituer le jardin clos à côté du pré des quatre bancs",
+  "base": "main",
+  "initial": "90572f378e4e6a0bf6d6d5494fa2698c44848712",
+  "merge": "5a70fc661adc559b5c4a9b996d1761ba4420565b"
+ },
+ {
+  "numero": 37,
+  "titre": "Chevet · Étude de la couverture et des ajours entre quatre pinacles",
+  "base": "main",
+  "initial": "22c14352d672223524dcc29cdaa379a27ff42c1f",
+  "merge": "af932a753b706fb2f7a4865c655c5dd6a32dd417"
+ },
+ {
+  "numero": 29,
+  "titre": "Références par zone : gravures anciennes, passe village et zones minces (remparts, tours, bois du nord)",
+  "base": "main",
+  "initial": "8a6e83c4f9f4e4a5991df14d5159719834753a8d",
+  "merge": "77a8dbe972d70d38a22f8c78fa492202938d747a"
+ }
+]

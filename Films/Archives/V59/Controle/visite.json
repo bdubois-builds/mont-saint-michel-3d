@@ -1,0 +1,65 @@
+{
+ "sha256": "f46aabddcfa1426ba6d2ba090a0bb18125a6adf7d1dd0799402157eaffd41512",
+ "tailles_octets": 32819258,
+ "scenes": {
+  "01 • Village": {
+   "nb_objets": 7519,
+   "cameras": {
+    "R01": 398,
+    "R02": 399,
+    "R03": 400,
+    "R04": 401,
+    "R05": 402,
+    "R06": 403,
+    "R07": 404,
+    "R08": 405,
+    "R10": 406,
+    "R11": 407,
+    "R12": 408,
+    "R13": 409,
+    "R14": 410,
+    "R15": 411,
+    "R16": 412,
+    "R17": 413,
+    "R18": 414,
+    "R19": 415,
+    "R20": 416,
+    "R21": 417
+   }
+  },
+  "02 • La Mère Poulard": {
+   "nb_objets": 57,
+   "cameras": {
+    "H01": 1,
+    "H02": 2,
+    "H03": 3,
+    "H04": 4
+   }
+  },
+  "03 • Logis Tiphaine": {
+   "nb_objets": 28,
+   "cameras": {
+    "T01": 1,
+    "T02": 2,
+    "T03": 3,
+    "T04": 4
+   }
+  },
+  "04 • Église Saint-Pierre": {
+   "nb_objets": 146,
+   "cameras": {
+    "S01": 1,
+    "S02": 2,
+    "S03": 3,
+    "S04": 4
+   }
+  }
+ },
+ "bibliotheques": [
+  "//Demeures.blend",
+  "//../../Accords/Scenes/Mont-V58-Finition.blend",
+  "//../../Accords/Scenes/Mont-V58-Passage.blend",
+  "//../../Accords/Scenes/Mont-V58.blend",
+  "//../../Tournage/Traverse-Tournage.blend"
+ ]
+}

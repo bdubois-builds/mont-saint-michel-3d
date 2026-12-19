@@ -1,0 +1,451 @@
+{
+ "total": {
+  "faces": 31773,
+  "mesures": 1178,
+  "rejets": 606,
+  "vitrines_reservees": 113,
+  "habillages_preserves": 459,
+  "voilages": 129,
+  "barres": 54,
+  "jardinieres": 27,
+  "petits_chassis": 4
+ },
+ "maisons": {
+  "003   Hôtel principal des Établissements Poulard": {
+   "mesures": 91,
+   "rejets": 74,
+   "vitrines_reservees": 6,
+   "habillages_preserves": 11
+  },
+  "005   Maison": {
+   "mesures": 44,
+   "habillages_preserves": 6,
+   "rejets": 38,
+   "voilages": 16,
+   "barres": 4,
+   "jardinieres": 3
+  },
+  "006   Maison": {
+   "mesures": 17,
+   "rejets": 10,
+   "voilages": 2,
+   "vitrines_reservees": 7,
+   "barres": 1
+  },
+  "007   La Poste": {
+   "mesures": 26,
+   "habillages_preserves": 15,
+   "rejets": 11
+  },
+  "008   Maison": {
+   "mesures": 49,
+   "rejets": 35,
+   "vitrines_reservees": 4,
+   "jardinieres": 3,
+   "habillages_preserves": 10,
+   "voilages": 12,
+   "barres": 4
+  },
+  "009   Maison": {
+   "mesures": 10,
+   "habillages_preserves": 8,
+   "rejets": 2
+  },
+  "010   Restaurant L'Auberge Saint-Pierre": {
+   "mesures": 17,
+   "habillages_preserves": 11,
+   "rejets": 6
+  },
+  "011   Hôtel - Restaurant Le Mouton Blanc": {
+   "mesures": 41,
+   "habillages_preserves": 10,
+   "rejets": 26,
+   "voilages": 9,
+   "vitrines_reservees": 5,
+   "jardinieres": 1,
+   "barres": 3
+  },
+  "012   Archéoscope": {
+   "mesures": 22,
+   "rejets": 13,
+   "vitrines_reservees": 9,
+   "jardinieres": 2,
+   "voilages": 4
+  },
+  "013   Stella Maris / Logis Saint Symphorien": {
+   "mesures": 13,
+   "habillages_preserves": 13
+  },
+  "014   Maison Mal-Clos": {
+   "mesures": 22,
+   "habillages_preserves": 22
+  },
+  "015   Maison": {
+   "mesures": 3,
+   "habillages_preserves": 3
+  },
+  "016   Maison": {
+   "mesures": 9,
+   "rejets": 7,
+   "habillages_preserves": 2,
+   "voilages": 1
+  },
+  "017   Maison": {
+   "mesures": 41,
+   "rejets": 20,
+   "voilages": 9,
+   "vitrines_reservees": 6,
+   "habillages_preserves": 15,
+   "barres": 2
+  },
+  "018   Maisons Ponceau et Eudes": {
+   "mesures": 17,
+   "rejets": 13,
+   "voilages": 2,
+   "barres": 2,
+   "habillages_preserves": 4
+  },
+  "019   Maison": {
+   "mesures": 17,
+   "rejets": 11,
+   "barres": 4,
+   "habillages_preserves": 6,
+   "voilages": 2,
+   "jardinieres": 1
+  },
+  "020   Maison": {
+   "mesures": 7,
+   "habillages_preserves": 7
+  },
+  "021   Villa Bellevue": {
+   "mesures": 20,
+   "habillages_preserves": 20
+  },
+  "022   Maison": {
+   "mesures": 12,
+   "rejets": 5,
+   "voilages": 1,
+   "habillages_preserves": 7
+  },
+  "023   Maison de la Truie qui File": {
+   "mesures": 9,
+   "rejets": 6,
+   "jardinieres": 2,
+   "barres": 1,
+   "habillages_preserves": 3
+  },
+  "024   Maison": {
+   "mesures": 16,
+   "rejets": 16,
+   "barres": 3,
+   "voilages": 2
+  },
+  "027   Maison": {},
+  "031   Maison": {
+   "mesures": 19,
+   "habillages_preserves": 8,
+   "rejets": 11
+  },
+  "032   Villa Saint-Michel": {
+   "mesures": 21,
+   "habillages_preserves": 21
+  },
+  "033   Maison et jardin du Curé": {
+   "mesures": 24,
+   "habillages_preserves": 23,
+   "rejets": 1
+  },
+  "034   Maison": {
+   "mesures": 16,
+   "habillages_preserves": 4,
+   "rejets": 12,
+   "voilages": 3,
+   "jardinieres": 2,
+   "barres": 3
+  },
+  "035   Maison": {
+   "mesures": 12,
+   "habillages_preserves": 12
+  },
+  "037   Hôtel - Restaurant La Vieille Auberge": {
+   "mesures": 21,
+   "habillages_preserves": 12,
+   "rejets": 1,
+   "vitrines_reservees": 8
+  },
+  "039   Maison": {
+   "mesures": 25,
+   "habillages_preserves": 8,
+   "rejets": 12,
+   "jardinieres": 1,
+   "barres": 1,
+   "voilages": 3,
+   "vitrines_reservees": 5
+  },
+  "040   Maison": {
+   "mesures": 2,
+   "habillages_preserves": 2
+  },
+  "041   Maison": {
+   "mesures": 8,
+   "vitrines_reservees": 5,
+   "habillages_preserves": 2,
+   "rejets": 1,
+   "voilages": 1
+  },
+  "042   Maison": {
+   "mesures": 10,
+   "habillages_preserves": 10
+  },
+  "043   Maison": {
+   "mesures": 49,
+   "habillages_preserves": 4,
+   "rejets": 38,
+   "jardinieres": 2,
+   "barres": 5,
+   "voilages": 13,
+   "vitrines_reservees": 7
+  },
+  "044   Maison": {
+   "mesures": 34,
+   "rejets": 14,
+   "vitrines_reservees": 4,
+   "voilages": 2,
+   "habillages_preserves": 16
+  },
+  "056   Centre d'incendie et de secours du Mont-Saint-Michel": {},
+  "057   Maison": {
+   "mesures": 13,
+   "rejets": 13,
+   "voilages": 4,
+   "jardinieres": 2,
+   "barres": 1
+  },
+  "058   Maison": {
+   "mesures": 27,
+   "habillages_preserves": 12,
+   "rejets": 15,
+   "voilages": 6,
+   "jardinieres": 2,
+   "barres": 1
+  },
+  "059   Maison": {
+   "mesures": 12,
+   "rejets": 9,
+   "voilages": 3,
+   "habillages_preserves": 3,
+   "barres": 1
+  },
+  "060   Maison": {
+   "mesures": 6,
+   "habillages_preserves": 6
+  },
+  "061   Maison": {
+   "mesures": 19,
+   "habillages_preserves": 16,
+   "rejets": 3,
+   "voilages": 1,
+   "barres": 1
+  },
+  "062   Maison": {
+   "mesures": 6,
+   "rejets": 3,
+   "voilages": 1,
+   "vitrines_reservees": 3
+  },
+  "063   Chapelle Saint-Sébastien": {
+   "mesures": 1,
+   "rejets": 1,
+   "voilages": 1
+  },
+  "064   Crêperie du Chapeau Rouge": {
+   "mesures": 8,
+   "vitrines_reservees": 4,
+   "habillages_preserves": 3,
+   "rejets": 1,
+   "voilages": 1
+  },
+  "065   Hôtel - Restaurant Le Saint-Michel": {
+   "mesures": 12,
+   "habillages_preserves": 8,
+   "rejets": 1,
+   "voilages": 1,
+   "vitrines_reservees": 3
+  },
+  "066   Maison": {
+   "mesures": 8,
+   "rejets": 4,
+   "habillages_preserves": 3,
+   "vitrines_reservees": 1
+  },
+  "067   Maison": {
+   "mesures": 3,
+   "habillages_preserves": 1,
+   "rejets": 2,
+   "jardinieres": 1
+  },
+  "068   Maison": {
+   "mesures": 7,
+   "rejets": 3,
+   "vitrines_reservees": 2,
+   "habillages_preserves": 2
+  },
+  "069   Maison": {
+   "petits_chassis": 3
+  },
+  "070   Maison": {
+   "mesures": 9,
+   "habillages_preserves": 9
+  },
+  "071   Maison": {
+   "petits_chassis": 1
+  },
+  "072   Maison": {
+   "mesures": 2,
+   "habillages_preserves": 2
+  },
+  "073   Maison": {
+   "mesures": 10,
+   "rejets": 1,
+   "vitrines_reservees": 3,
+   "habillages_preserves": 6
+  },
+  "074   Café La Mère Poulard": {
+   "mesures": 9,
+   "rejets": 3,
+   "vitrines_reservees": 4,
+   "habillages_preserves": 2,
+   "voilages": 1
+  },
+  "075   Maison": {
+   "mesures": 2,
+   "vitrines_reservees": 2
+  },
+  "076   Maison": {
+   "mesures": 1,
+   "habillages_preserves": 1
+  },
+  "077   Maison": {
+   "mesures": 3,
+   "rejets": 1,
+   "voilages": 1,
+   "vitrines_reservees": 2
+  },
+  "079   Maison": {
+   "mesures": 15,
+   "rejets": 9,
+   "habillages_preserves": 6,
+   "voilages": 3,
+   "barres": 3,
+   "jardinieres": 1
+  },
+  "080   Maison": {
+   "mesures": 23,
+   "rejets": 18,
+   "habillages_preserves": 3,
+   "vitrines_reservees": 2
+  },
+  "081   Maison": {
+   "mesures": 13,
+   "habillages_preserves": 4,
+   "rejets": 7,
+   "vitrines_reservees": 2
+  },
+  "082   Hôtel - Bar - Restaurant La Croix Blanche": {
+   "mesures": 34,
+   "habillages_preserves": 7,
+   "rejets": 24,
+   "barres": 4,
+   "voilages": 5,
+   "vitrines_reservees": 3,
+   "jardinieres": 3
+  },
+  "083   Maison": {
+   "mesures": 15,
+   "habillages_preserves": 3,
+   "rejets": 12,
+   "voilages": 6,
+   "barres": 2
+  },
+  "084   Les Terrasses Poulard": {
+   "mesures": 17,
+   "vitrines_reservees": 5,
+   "habillages_preserves": 12
+  },
+  "085   Maison": {
+   "mesures": 1,
+   "rejets": 1
+  },
+  "086   Maison": {
+   "mesures": 1,
+   "habillages_preserves": 1
+  },
+  "087   Maison": {
+   "mesures": 6,
+   "habillages_preserves": 4,
+   "rejets": 2,
+   "barres": 2
+  },
+  "088   Maison": {
+   "mesures": 24,
+   "rejets": 4,
+   "vitrines_reservees": 5,
+   "habillages_preserves": 15
+  },
+  "089   Maison": {
+   "mesures": 8,
+   "rejets": 6,
+   "habillages_preserves": 2
+  },
+  "090   Maison": {
+   "mesures": 11,
+   "habillages_preserves": 5,
+   "rejets": 6
+  },
+  "091   Maison": {
+   "mesures": 39,
+   "habillages_preserves": 5,
+   "rejets": 34
+  },
+  "092   Maison": {
+   "mesures": 5,
+   "vitrines_reservees": 3,
+   "habillages_preserves": 2
+  },
+  "093   La Nouvelle Terrasse": {
+   "mesures": 8,
+   "habillages_preserves": 5,
+   "vitrines_reservees": 3
+  },
+  "094   Maison": {
+   "mesures": 7,
+   "rejets": 7,
+   "barres": 1,
+   "voilages": 2
+  },
+  "103   Maison": {
+   "mesures": 10,
+   "habillages_preserves": 6,
+   "rejets": 4,
+   "barres": 1,
+   "voilages": 1
+  },
+  "104   Maison": {
+   "mesures": 1,
+   "habillages_preserves": 1
+  },
+  "105   Maison": {
+   "mesures": 2,
+   "habillages_preserves": 2
+  },
+  "107   Maison": {
+   "mesures": 36,
+   "habillages_preserves": 7,
+   "rejets": 29,
+   "voilages": 10,
+   "barres": 4,
+   "jardinieres": 1
+  }
+ },
+ "observation": "Les appuis, tentures et pots sont une évocation localisée. Les quatre petits châssis de cour sur 069 et 071 sont hypothétiques. Les ouvertures au droit de retours et boiseries complexes sont préservées."
+}

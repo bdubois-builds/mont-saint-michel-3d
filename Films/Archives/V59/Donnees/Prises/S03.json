@@ -1,0 +1,34 @@
+{
+ "id": "S03",
+ "titre": "Le retable et les deux verrières",
+ "eye": [
+  -0.076,
+  -1.816,
+  1.535
+ ],
+ "look": [
+  0.007,
+  4.873,
+  3.442
+ ],
+ "mm": 18,
+ "ev": -0.17,
+ "az": 42,
+ "alt": 32,
+ "lieu": "Église Saint-Pierre",
+ "secondes": 16.08,
+ "blender": "4.5.17 LTS",
+ "spp": 88,
+ "taille": [
+  3840,
+  2160
+ ],
+ "octets": 3091685,
+ "soleil": [
+  42.0,
+  32.0
+ ],
+ "ciel": "kloofendal_48d_partly_cloudy",
+ "exposition": -0.05999999865889549,
+ "sha256": "7e0ecd9e619a5057c2ee60feaf480298ff077c3ca67b5aa18e979eb553ceca04"
+}

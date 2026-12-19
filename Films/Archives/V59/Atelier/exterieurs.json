@@ -1,0 +1,458 @@
+[
+ {
+  "id": "R01",
+  "titre": "Les toits du bourg",
+  "lieu": "Village",
+  "eye": [
+   244.0,
+   -156.0,
+   146.0
+  ],
+  "look": [
+   233.22146886587143,
+   -148.59352952241898,
+   138.6537451148033
+  ],
+  "mm": 46.6,
+  "light": "matin",
+  "ev": -0.05,
+  "shift": 0
+ },
+ {
+  "id": "R02",
+  "titre": "La cour de l’Avancée",
+  "lieu": "Village",
+  "eye": [
+   28.41444969177246,
+   -111.68395233154297,
+   9.730634689331055
+  ],
+  "look": [
+   43.19636195898056,
+   -112.42304787784815,
+   12.169653624296188
+  ],
+  "mm": 17.2,
+  "light": "matin",
+  "ev": 0.88,
+  "shift": 0.033
+ },
+ {
+  "id": "R03",
+  "titre": "La Mère Poulard",
+  "lieu": "Village",
+  "eye": [
+   34.3,
+   -118.78,
+   10.14
+  ],
+  "look": [
+   36.05,
+   -110.78,
+   12.65
+  ],
+  "mm": 23,
+  "light": "matin",
+  "ev": 0.22,
+  "shift": 0.015
+ },
+ {
+  "id": "R04",
+  "titre": "Vers la poste",
+  "lieu": "Village",
+  "eye": [
+   61.86363,
+   -108.117955,
+   10.175
+  ],
+  "look": [
+   68.47102553225105,
+   -102.00961346802897,
+   10.349579345887973
+  ],
+  "mm": 17.5,
+  "light": "nacre",
+  "ev": 0.79,
+  "shift": 0.05
+ },
+ {
+  "id": "R05",
+  "titre": "Le coude de la Grande Rue",
+  "lieu": "Village",
+  "eye": [
+   91.09056700000001,
+   -92.115676,
+   9.408999999999999
+  ],
+  "look": [
+   92.1166072698028,
+   -83.23558944855003,
+   10.453656591329018
+  ],
+  "mm": 17.0,
+  "light": "nacre",
+  "ev": 0.74,
+  "shift": 0.033
+ },
+ {
+  "id": "R06",
+  "titre": "Les étages en encorbellement",
+  "lieu": "Village",
+  "eye": [
+   112.1590032,
+   -40.4180864,
+   14.653099999999998
+  ],
+  "look": [
+   113.1056270792549,
+   -49.339108270322455,
+   13.932524210801985
+  ],
+  "mm": 16.5,
+  "light": "nacre",
+  "ev": 0.75,
+  "shift": 0.03
+ },
+ {
+  "id": "R07",
+  "titre": "L’escalier de la Poste",
+  "lieu": "Village",
+  "eye": [
+   70.26,
+   -99.96,
+   11.14
+  ],
+  "look": [
+   67.41,
+   -93.28,
+   13.48
+  ],
+  "mm": 16,
+  "light": "nacre",
+  "ev": 0.6,
+  "shift": 0.015
+ },
+ {
+  "id": "R08",
+  "titre": "La ruelle des Cocus",
+  "lieu": "Village",
+  "eye": [
+   98.4,
+   -59.51,
+   14.42
+  ],
+  "look": [
+   93.46,
+   -56.78,
+   15.44
+  ],
+  "mm": 15.5,
+  "light": "nacre",
+  "ev": 0.6,
+  "shift": 0.015
+ },
+ {
+  "id": "R09",
+  "titre": "La venelle de Mal Clos",
+  "lieu": "Village",
+  "eye": [
+   90.49,
+   -60.76,
+   17.76
+  ],
+  "look": [
+   91.86,
+   -56.63,
+   17.1
+  ],
+  "mm": 16.5,
+  "light": "nacre",
+  "ev": 0.6,
+  "shift": 0.015
+ },
+ {
+  "id": "R10",
+  "titre": "La ruelle des Pieds Rouges",
+  "lieu": "Village",
+  "eye": [
+   65.23,
+   -45.68,
+   34.86
+  ],
+  "look": [
+   73.18,
+   -38.61,
+   33.08
+  ],
+  "mm": 18,
+  "light": "matin",
+  "ev": 0.22,
+  "shift": 0.015
+ },
+ {
+  "id": "R11",
+  "titre": "Au-dessus du cimetière",
+  "lieu": "Village",
+  "eye": [
+   84.39,
+   -42.58,
+   27.47
+  ],
+  "look": [
+   88.37,
+   -35.13,
+   28.2
+  ],
+  "mm": 16,
+  "light": "nacre",
+  "ev": 0.6,
+  "shift": 0.015
+ },
+ {
+  "id": "R12",
+  "titre": "Saint-Pierre et les logis voisins",
+  "lieu": "Village",
+  "eye": [
+   147,
+   -31,
+   53
+  ],
+  "look": [
+   110,
+   1,
+   27
+  ],
+  "mm": 40,
+  "light": "matin",
+  "ev": 0,
+  "shift": 0
+ },
+ {
+  "id": "R13",
+  "titre": "Les cheminées de l’îlot sud",
+  "lieu": "Village",
+  "eye": [
+   89,
+   -97,
+   35
+  ],
+  "look": [
+   104,
+   -79,
+   21
+  ],
+  "mm": 36,
+  "light": "levant",
+  "ev": -0.14,
+  "shift": 0
+ },
+ {
+  "id": "R14",
+  "titre": "Cours intérieures",
+  "lieu": "Village",
+  "eye": [
+   69,
+   -87,
+   28
+  ],
+  "look": [
+   84,
+   -71,
+   19
+  ],
+  "mm": 50,
+  "light": "matin",
+  "ev": 0,
+  "shift": 0
+ },
+ {
+  "id": "R15",
+  "titre": "L’église au débouché des marches",
+  "lieu": "Village",
+  "eye": [
+   106.086,
+   17.9984,
+   22.91
+  ],
+  "look": [
+   101.80997483203606,
+   10.32630091384289,
+   24.87328917256888
+  ],
+  "mm": 16.8,
+  "light": "matin",
+  "ev": 0.48,
+  "shift": 0.046
+ },
+ {
+  "id": "R16",
+  "titre": "La montée des jardins",
+  "lieu": "Village",
+  "eye": [
+   106.4,
+   16.2,
+   23.15
+  ],
+  "look": [
+   101.67310480991301,
+   23.710022146578225,
+   24.65200509481074
+  ],
+  "mm": 19.0,
+  "light": "nacre",
+  "ev": 0.73,
+  "shift": 0.022
+ },
+ {
+  "id": "R17",
+  "titre": "Les remparts à hauteur de marche",
+  "lieu": "Village",
+  "eye": [
+   129.75833129882812,
+   -53.00846862792969,
+   18.189929962158203
+  ],
+  "look": [
+   132.95304138958454,
+   -38.36525160074234,
+   17.58163122087717
+  ],
+  "mm": 22,
+  "light": "matin",
+  "ev": 0.41,
+  "shift": 0
+ },
+ {
+  "id": "R18",
+  "titre": "La ruelle de l’Église",
+  "lieu": "Village",
+  "eye": [
+   101.86,
+   -19.01,
+   25.39
+  ],
+  "look": [
+   102.08,
+   -12.11,
+   24.88
+  ],
+  "mm": 17,
+  "light": "nacre",
+  "ev": 0.6,
+  "shift": 0.015
+ },
+ {
+  "id": "R19",
+  "titre": "L’escalier des Monteux",
+  "lieu": "Village",
+  "eye": [
+   32.96,
+   -89.27,
+   25.86
+  ],
+  "look": [
+   37.71,
+   -94.77,
+   21.79
+  ],
+  "mm": 18,
+  "light": "matin",
+  "ev": 0.11,
+  "shift": 0.015
+ },
+ {
+  "id": "R20",
+  "titre": "La venelle du Tripot",
+  "lieu": "Village",
+  "eye": [
+   58.31,
+   -47.56,
+   36.31
+  ],
+  "look": [
+   55.57,
+   -44.64,
+   38.4
+  ],
+  "mm": 16.5,
+  "light": "matin",
+  "ev": 0.16,
+  "shift": 0.015
+ },
+ {
+  "id": "R21",
+  "titre": "Pentes et souches",
+  "lieu": "Village",
+  "eye": [
+   94,
+   -44,
+   44
+  ],
+  "look": [
+   70,
+   -58,
+   23
+  ],
+  "mm": 42,
+  "light": "ouest",
+  "ev": 0.07,
+  "shift": 0
+ },
+ {
+  "id": "R22",
+  "titre": "Le chevet de Saint-Pierre",
+  "lieu": "Village",
+  "eye": [
+   138,
+   13,
+   43
+  ],
+  "look": [
+   101,
+   9,
+   30
+  ],
+  "mm": 46,
+  "light": "levant",
+  "ev": 0,
+  "shift": 0
+ },
+ {
+  "id": "R23",
+  "titre": "Les étages de la rue",
+  "lieu": "Village",
+  "eye": [
+   87.2531,
+   -95.46975,
+   9.352
+  ],
+  "look": [
+   95.26410815746549,
+   -91.40874278153017,
+   9.928154297246293
+  ],
+  "mm": 16.8,
+  "light": "nacre",
+  "ev": 0.71,
+  "shift": 0.035
+ },
+ {
+  "id": "R24",
+  "titre": "Aux deux versants",
+  "lieu": "Village",
+  "eye": [
+   72,
+   -124,
+   43
+  ],
+  "look": [
+   74,
+   -76,
+   18
+  ],
+  "mm": 52,
+  "light": "matin",
+  "ev": -0.04,
+  "shift": 0
+ }
+]
