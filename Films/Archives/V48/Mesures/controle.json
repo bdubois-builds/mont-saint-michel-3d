@@ -1,0 +1,113 @@
+{
+  "images_integrees": 14,
+  "materiaux": [
+    "Arcs-boutants • pierre grise et lichens des glacis",
+    "Châtelet  •  Assises et encorbellement",
+    "Logis V35 • Vitre en retrait",
+    "L’atelier • fer",
+    "L’atelier • noir",
+    "V40 • Plomb de noue",
+    "V46 • Granit de la margelle",
+    "V48 • Ardoise des logis 01",
+    "V48 • Ardoise des logis 02",
+    "V48 • Ardoise des logis 03",
+    "V48 • Ardoise des logis 04",
+    "V48 • Ardoise des logis 05",
+    "V48 • Ardoise des logis 06",
+    "Village  •  Bois ancien",
+    "Village  •  Moellons de granit",
+    "Village  •  Moellons et joints de sable",
+    "Village  •  Pierre taillée"
+  ],
+  "cameras": 7,
+  "objets": {
+    "V48 • 01 · Mur percé de la galerie": {
+      "triangles": 756,
+      "distance": 12.4544,
+      "image": 1798
+    },
+    "V48 • 02 · Dalles des deux travées": {
+      "triangles": 636,
+      "distance": 19.5234,
+      "image": 1835
+    },
+    "V48 • 03 · Berceaux et piédroits": {
+      "triangles": 3516,
+      "distance": 16.0732,
+      "image": 1817
+    },
+    "V48 • 04 · Fermetures et petits jours": {
+      "triangles": 2336,
+      "distance": 11.7394,
+      "image": 1847
+    },
+    "V48 • 05 · Logis • maçonnerie à neuf baies": {
+      "triangles": 352,
+      "distance": 67.7769,
+      "image": 2304
+    },
+    "V48 • 06 · Logis • retour du contrefort": {
+      "triangles": 1860,
+      "distance": 71.5054,
+      "image": 2304
+    },
+    "V48 • 07 · Logis • talons et liaisons": {
+      "triangles": 124,
+      "distance": 70.7204,
+      "image": 2304
+    },
+    "V48 • 08 · Logis • jours en retrait": {
+      "triangles": 400,
+      "distance": 77.0517,
+      "image": 2304
+    },
+    "V48 • 09 · Logis • couverture à deux versants": {
+      "triangles": 55700,
+      "distance": 63.9956,
+      "image": 2304
+    },
+    "V48 • 10 · Logis • faîtage et solins": {
+      "triangles": 156,
+      "distance": 63.8854,
+      "image": 2304
+    },
+    "V48 • 11 · Logis • souche et mitre": {
+      "triangles": 348,
+      "distance": 71.5368,
+      "image": 2304
+    },
+    "V48 • 12 · Saut-Gaultier • fond des trois arches": {
+      "triangles": 1592,
+      "distance": 21.2627,
+      "image": 2304
+    },
+    "V48 • 13 · Saut-Gaultier • baies et cordons": {
+      "triangles": 2092,
+      "distance": 21.5799,
+      "image": 2304
+    },
+    "V48 • 14 · Saut-Gaultier • barreaudages": {
+      "triangles": 540,
+      "distance": 23.7204,
+      "image": 2304
+    },
+    "V48 • 15 · Poulain • raccord du glacis": {
+      "triangles": 192,
+      "distance": 26.8466,
+      "image": 2304
+    },
+    "V48 • 16 · Poulain • traverses et traîneau": {
+      "triangles": 492,
+      "distance": 25.6315,
+      "image": 2304
+    },
+    "V48 • 17 · Poulain • rails et ferrures": {
+      "triangles": 356,
+      "distance": 24.9524,
+      "image": 2304
+    }
+  },
+  "image_proche": 1847,
+  "distance_minimale_m": 11.7394,
+  "positions": 2304
+}

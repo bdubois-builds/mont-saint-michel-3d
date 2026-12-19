@@ -1,0 +1,243 @@
+{
+  "positions_visite": 722,
+  "distance_visite_m": 7.6762,
+  "images_integrees": 14,
+  "materiaux": [
+    "V56 • Ardoise • Bleuté",
+    "V56 • Ardoise • Cendré",
+    "V56 • Ardoise • Foncé",
+    "V56 • Ardoise • Glauque",
+    "V56 • Ardoise • Graphite",
+    "V56 • Barlotières",
+    "V56 • Bistre",
+    "V56 • Chaux vieillie",
+    "V56 • Chêne vieilli",
+    "V56 • Fond des jours",
+    "V56 • Granit blond",
+    "V56 • Granite rosé",
+    "V56 • Gris bleu",
+    "V56 • Gris de rive",
+    "V56 • Gris lin",
+    "V56 • Gris perle",
+    "V56 • Laiton patiné",
+    "V56 • Lichen",
+    "V56 • Ocre clair",
+    "V56 • Patine brune",
+    "V56 • Pierre fauve",
+    "V56 • Plomb des verres",
+    "V56 • Plomb du raccord",
+    "V56 • Sable",
+    "V56 • Schiste de soubassement",
+    "V56 • Verre gris vert 1",
+    "V56 • Verre gris vert 2",
+    "V56 • Verre gris vert 3",
+    "V56 • Volet grisé",
+    "V56 • Zinc patiné"
+  ],
+  "cameras": 14,
+  "objets": {
+    "V56 • 01 · Huit travées de granit": {
+      "triangles": 68736,
+      "distance": 83.1274,
+      "image": 1
+    },
+    "V56 • 02 · Voussoirs, seuils et tableaux": {
+      "triangles": 24416,
+      "distance": 84.866,
+      "image": 1
+    },
+    "V56 • 03 · Colonnettes et chapiteaux": {
+      "triangles": 21852,
+      "distance": 85.0287,
+      "image": 1
+    },
+    "V56 • 04 · Verres des huit fenêtres": {
+      "triangles": 484,
+      "distance": 84.7439,
+      "image": 1
+    },
+    "V56 • 05 · Plombs et barlotières": {
+      "triangles": 6740,
+      "distance": 85.0977,
+      "image": 1
+    },
+    "V56 • 06 · Pentes des appuis": {
+      "triangles": 352,
+      "distance": 84.7162,
+      "image": 1
+    },
+    "V56 • 07 · Corniche et larmier": {
+      "triangles": 13264,
+      "distance": 84.0985,
+      "image": 1
+    },
+    "V56 • 08 · Consoles étagées": {
+      "triangles": 3740,
+      "distance": 85.5613,
+      "image": 1
+    },
+    "V56 • 09 · Gargouilles et rejet d’angle": {
+      "triangles": 572,
+      "distance": 85.4076,
+      "image": 1
+    },
+    "V56 • 10 · Façade de la salle des Gardes": {
+      "triangles": 32696,
+      "distance": 83.9125,
+      "image": 1
+    },
+    "V56 • 11 · Oculus à trois moulures": {
+      "triangles": 11520,
+      "distance": 85.0028,
+      "image": 1
+    },
+    "V56 • 12 · Verres bas et fond du vantail": {
+      "triangles": 264,
+      "distance": 84.886,
+      "image": 1
+    },
+    "V56 • 13 · Croix, barres et clous": {
+      "triangles": 2556,
+      "distance": 85.2378,
+      "image": 1
+    },
+    "V56 • 14 · Vantail de chêne": {
+      "triangles": 748,
+      "distance": 85.0656,
+      "image": 1
+    },
+    "V56 • 15 · Fruit et cordon de la salle": {
+      "triangles": 21532,
+      "distance": 83.9596,
+      "image": 1
+    },
+    "V56 • 16 · Deux contreforts": {
+      "triangles": 20984,
+      "distance": 82.48,
+      "image": 1
+    },
+    "V56 • 17 · Joues des contreforts": {
+      "triangles": 26956,
+      "distance": 82.7223,
+      "image": 1
+    },
+    "V56 • 18 · Tour en retrait et palier": {
+      "triangles": 32404,
+      "distance": 82.6908,
+      "image": 2304
+    },
+    "V56 • 19 · Barreaux de la tour": {
+      "triangles": 476,
+      "distance": 84.4536,
+      "image": 2304
+    },
+    "V56 • 20 · Jours de la tour": {
+      "triangles": 72,
+      "distance": 83.5745,
+      "image": 2304
+    },
+    "V56 • 21 · Volige, égouts et coyaux": {
+      "triangles": 164,
+      "distance": 72.7935,
+      "image": 1
+    },
+    "V56 • 22 · Ardoises de la croupe": {
+      "triangles": 12144,
+      "distance": 82.5948,
+      "image": 1
+    },
+    "V56 • 23 · Ardoises du versant sud": {
+      "triangles": 27108,
+      "distance": 74.2632,
+      "image": 2304
+    },
+    "V56 • 24 · Ardoises du versant nord": {
+      "triangles": 27204,
+      "distance": 72.9101,
+      "image": 1
+    },
+    "V56 • 25 · Arêtiers, faîte et raccords": {
+      "triangles": 5360,
+      "distance": 72.7398,
+      "image": 1
+    },
+    "V56 • 26 · Rives et retours": {
+      "triangles": 14572,
+      "distance": 72.7511,
+      "image": 1
+    },
+    "V56 • 27 · Chaperons de rive": {
+      "triangles": 6600,
+      "distance": 72.7832,
+      "image": 1
+    },
+    "V56 • 28 · Petite souche": {
+      "triangles": 328,
+      "distance": 83.5663,
+      "image": 2304
+    },
+    "V56 • 29 · Épi ouvragé": {
+      "triangles": 248,
+      "distance": 82.7886,
+      "image": 1
+    },
+    "V56 • 30 · Embase et collerette": {
+      "triangles": 632,
+      "distance": 82.3344,
+      "image": 1
+    },
+    "V56 • 31 · Élévation de la tour": {
+      "triangles": 38488,
+      "distance": 78.8223,
+      "image": 2304
+    },
+    "V56 • 32 · Raccords du pavillon": {
+      "triangles": 4688,
+      "distance": 82.7619,
+      "image": 2304
+    },
+    "V56 • 33 · Courtine biaise": {
+      "triangles": 38392,
+      "distance": 81.8353,
+      "image": 1
+    },
+    "V56 • 34 · Créneaux vers le Châtelet": {
+      "triangles": 4616,
+      "distance": 82.3297,
+      "image": 1
+    },
+    "V56 • 35 · Haute souche octogonale": {
+      "triangles": 2372,
+      "distance": 72.8998,
+      "image": 1
+    },
+    "V56 • 36 · Bandeaux et mitre": {
+      "triangles": 456,
+      "distance": 73.1716,
+      "image": 1
+    },
+    "V56 • 37 · Foyer de la souche": {
+      "triangles": 28,
+      "distance": 74.2099,
+      "image": 1
+    },
+    "V56 • 38 · Ardoises du pavillon": {
+      "triangles": 16308,
+      "distance": 78.5672,
+      "image": 2304
+    },
+    "V56 • 39 · Appareil sous le pavillon": {
+      "triangles": 2144,
+      "distance": 78.5666,
+      "image": 2304
+    },
+    "V56 • 40 · Rives du pavillon": {
+      "triangles": 1152,
+      "distance": 78.5051,
+      "image": 2304
+    }
+  },
+  "image_proche": 1,
+  "distance_minimale_m": 72.7398,
+  "positions": 2304
+}

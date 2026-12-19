@@ -1,0 +1,173 @@
+{
+  "Cloître": {
+    "ensemble": {
+      "n": 120,
+      "avant": [
+        1.2087,
+        1.2087,
+        1.3926,
+        24.5756
+      ],
+      "apres": [
+        0.0199,
+        0.0679,
+        0.1911,
+        23.3613
+      ]
+    },
+    "21": {
+      "n": 58,
+      "avant": [
+        1.198,
+        1.198,
+        1.4078,
+        24.5756
+      ],
+      "apres": [
+        0.0174,
+        0.0643,
+        0.269,
+        23.3613
+      ]
+    },
+    "22": {
+      "n": 62,
+      "avant": [
+        1.2389,
+        1.2389,
+        1.377,
+        1.5298
+      ],
+      "apres": [
+        0.022,
+        0.0712,
+        0.1532,
+        0.2682
+      ]
+    },
+    "avant_objets": {
+      "Cloître • Couverture du petit pignon": 120
+    },
+    "apres_objets": {
+      "V49 • 01 · Petit pignon • sud": 53,
+      "V49 • 04 · Retour • chatière et crête": 12,
+      "V49 • 02 · Petit pignon • nord": 55
+    }
+  },
+  "Réfectoire": {
+    "ensemble": {
+      "n": 2708,
+      "avant": [
+        0.5713,
+        0.572,
+        0.7231,
+        1.0754
+      ],
+      "apres": [
+        0.0019,
+        0.0599,
+        0.1332,
+        1.5159
+      ]
+    },
+    "21": {
+      "n": 1187,
+      "avant": [
+        0.5582,
+        0.5583,
+        0.7242,
+        1.0754
+      ],
+      "apres": [
+        -0.0053,
+        0.061,
+        0.1376,
+        1.5159
+      ]
+    },
+    "22": {
+      "n": 1521,
+      "avant": [
+        0.5838,
+        0.5839,
+        0.722,
+        0.9589
+      ],
+      "apres": [
+        0.0057,
+        0.0595,
+        0.1301,
+        1.3414
+      ]
+    },
+    "avant_objets": {
+      "Pignon du réfectoire • oculus, tourelle et cheminées": 2708
+    },
+    "apres_objets": {
+      "V49 • 06 · Réfectoire • versant nord": 1456,
+      "V49 • 08 · Réfectoire • plomb": 104,
+      "V49 • 05 · Réfectoire • versant sud": 1133,
+      "V49 • 07 · Réfectoire • volige et chéneaux": 15
+    }
+  },
+  "Saint-Pierre": {
+    "ensemble": {
+      "n": 164,
+      "avant": [
+        -0.5846,
+        0.5934,
+        1.1234,
+        1.3568
+      ],
+      "apres": [
+        0.0041,
+        0.0484,
+        0.1339,
+        0.5701
+      ]
+    },
+    "21": {
+      "n": 88,
+      "avant": [
+        -0.5618,
+        0.5731,
+        1.1137,
+        1.3568
+      ],
+      "apres": [
+        0.0111,
+        0.0446,
+        0.1546,
+        0.5701
+      ]
+    },
+    "22": {
+      "n": 76,
+      "avant": [
+        -0.6807,
+        0.6807,
+        1.1533,
+        1.3107
+      ],
+      "apres": [
+        -0.0112,
+        0.0504,
+        0.1232,
+        0.1622
+      ]
+    },
+    "avant_objets": {
+      "Versants et grève du Mont": 47,
+      "Saint-Pierre • Nef, bas-côtés et portail": 82,
+      "Couverture · Saint-Pierre • Nef, bas-côtés et portail": 8,
+      "Saint-Pierre • Parvis et fenêtres jumelles": 10,
+      "Sanitaires près du parvis": 17
+    },
+    "apres_objets": {
+      "V49 • 09 · Saint-Pierre • côté nef": 72,
+      "V49 • 13 · Saint-Pierre • arêtiers et solins": 28,
+      "V49 • 10 · Saint-Pierre • côté sente": 37,
+      "V49 • 11 · Saint-Pierre • croupe": 27
+    }
+  }
+}

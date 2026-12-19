@@ -1,0 +1,33 @@
+{
+ "objets": 6923,
+ "types": {
+  "CAMERA": 568,
+  "MESH": 4842,
+  "LIGHT": 385,
+  "EMPTY": 1108,
+  "FONT": 20
+ },
+ "images": {
+  "embarquée": 338
+ },
+ "matieres": {
+  "procédural": 948,
+  "autre": 347,
+  "images": 344,
+  "relevé": 7
+ },
+ "statuts": {
+  "hors géométrie": 2061,
+  "vu": 2105,
+  "photographie visible": 5,
+  "hors projection": 71,
+  "non vu": 2638,
+  "hors rendu": 43
+ },
+ "projections": 17,
+ "instances": 46206,
+ "triangles": 89632742,
+ "pixels_releve": 100473,
+ "groupes_doubles": 26,
+ "objets_sans_matiere": 0
+}

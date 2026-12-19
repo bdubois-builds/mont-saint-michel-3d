@@ -1,0 +1,198 @@
+{
+ "A07": [
+  [
+   2782,
+   2071,
+   "Façade claire"
+  ],
+  [
+   2754,
+   1962,
+   "Surface horizontale"
+  ],
+  [
+   2867,
+   1969,
+   "Pointe triangulaire"
+  ],
+  [
+   2889,
+   1864,
+   "Lame oblique"
+  ],
+  [
+   2870,
+   1770,
+   "Retombée de la couverture"
+  ],
+  [
+   2640,
+   2020,
+   "Bord gauche de la terrasse"
+  ],
+  [
+   2982,
+   1946,
+   "Retour de la terrasse"
+  ],
+  [
+   3000,
+   2112,
+   "Parement droit"
+  ],
+  [
+   1120,
+   720,
+   "Pinacle de gauche"
+  ],
+  [
+   1110,
+   1340,
+   "Base de la pile"
+  ],
+  [
+   1860,
+   750,
+   "Haut du chevet"
+  ],
+  [
+   2841,
+   1954,
+   "Fragment en pointe"
+  ],
+  [
+   2936,
+   1838,
+   "Accroche de la lame"
+  ],
+  [
+   2827,
+   1865,
+   "Fragment au fond"
+  ]
+ ],
+ "J02": [
+  [
+   552,
+   1440,
+   "Grand appareil"
+  ],
+  [
+   2303,
+   1469,
+   "Retour de muret"
+  ],
+  [
+   1870,
+   1480,
+   "Retour du mur de gauche"
+  ]
+ ],
+ "J01": [
+  [
+   86,
+   1751,
+   "Petit appareil"
+  ],
+  [
+   662,
+   1498,
+   "Gros blocs"
+  ]
+ ],
+ "V02": [
+  [
+   2120,
+   1275,
+   "Vantail du porche"
+  ],
+  [
+   1261,
+   1780,
+   "Bord du palier"
+  ]
+ ],
+ "B07": [
+  [
+   2020,
+   1420,
+   "Mur ancien"
+  ],
+  [
+   2340,
+   1465,
+   "Soubassement"
+  ],
+  [
+   2820,
+   1465,
+   "Pied de façade"
+  ]
+ ],
+ "I01": [
+  [
+   1925,
+   1875,
+   "Allée centrale"
+  ],
+  [
+   200,
+   1730,
+   "Bas-côté gauche"
+  ],
+  [
+   3650,
+   1730,
+   "Bas-côté droit"
+  ]
+ ],
+ "J07": [
+  [
+   1625,
+   985,
+   "Bord du gazon"
+  ],
+  [
+   2490,
+   1300,
+   "Centre du gazon"
+  ],
+  [
+   1665,
+   830,
+   "Sol près du banc"
+  ],
+  [
+   1898,
+   1940,
+   "Muret au coude"
+  ],
+  [
+   2082,
+   1878,
+   "Retour au palier"
+  ],
+  [
+   1841,
+   2017,
+   "Sol du passage"
+  ]
+ ],
+ "F02": [
+  [
+   1815,
+   830,
+   "Fût supérieur"
+  ],
+  [
+   1820,
+   1710,
+   "Assise basse"
+  ],
+  [
+   2485,
+   1425,
+   "Mur en retrait"
+  ]
+ ]
+}

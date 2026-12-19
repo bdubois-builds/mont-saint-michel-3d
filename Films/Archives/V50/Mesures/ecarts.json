@@ -1,0 +1,308 @@
+{
+  "Terrasse entière": {
+    "ensemble": {
+      "n": 5669,
+      "avant": [
+        -0.0023,
+        0.0451,
+        0.1571,
+        17.3725
+      ],
+      "apres": [
+        -0.0026,
+        0.011,
+        0.0311,
+        17.3224
+      ]
+    },
+    "21": {
+      "n": 2808,
+      "avant": [
+        -0.0034,
+        0.0459,
+        0.1579,
+        17.3725
+      ],
+      "apres": [
+        -0.0031,
+        0.0112,
+        0.031,
+        17.3224
+      ]
+    },
+    "22": {
+      "n": 2861,
+      "avant": [
+        -0.0013,
+        0.0441,
+        0.1561,
+        1.6345
+      ],
+      "apres": [
+        -0.0018,
+        0.011,
+        0.0311,
+        1.7844
+      ]
+    },
+    "avant_objets": {
+      "Terrasse • dallage et marches": 5311,
+      "Parvis de l’Ouest • dallage et belvédère": 255,
+      "V27 • Parvis • joues appareillées • arêtes.001": 33,
+      "V27 • Parvis • joues appareillées • arêtes.002": 16,
+      "V27 • Parvis • couronnement des cinq girons • arêtes": 54
+    },
+    "apres_objets": {
+      "V50 • 02 · Terrasse basse et belvédères": 1290,
+      "V50 • 01 · Forme continue du parvis": 421,
+      "V50 • 04 · Passage de la Merveille": 1272,
+      "V50 • 10 · Marches côté Merveille": 11,
+      "V50 • 05 · Chaperons des deux ailes": 235,
+      "V50 • 07 · Ressauts de la nef et retour nord": 416,
+      "V50 • 08 · Assises des murs de la terrasse": 24,
+      "V50 • 06 · Retour au midi": 198,
+      "V50 • 03 · Parvis devant les trois portes": 1777,
+      "V50 • 09 · Marches devant le portail": 25
+    }
+  },
+  "Degré central": {
+    "ensemble": {
+      "n": 562,
+      "avant": [
+        0.0997,
+        0.1401,
+        0.5989,
+        1.6087
+      ],
+      "apres": [
+        -0.0031,
+        0.0152,
+        0.0777,
+        1.8321
+      ]
+    },
+    "21": {
+      "n": 279,
+      "avant": [
+        0.1013,
+        0.1384,
+        0.587,
+        1.3004
+      ],
+      "apres": [
+        -0.0041,
+        0.0144,
+        0.0671,
+        1.8321
+      ]
+    },
+    "22": {
+      "n": 283,
+      "avant": [
+        0.0813,
+        0.1427,
+        0.6046,
+        1.6087
+      ],
+      "apres": [
+        -0.0017,
+        0.0173,
+        0.0865,
+        1.7844
+      ]
+    },
+    "avant_objets": {
+      "Terrasse • dallage et marches": 467,
+      "Parvis de l’Ouest • dallage et belvédère": 20,
+      "V27 • Parvis • joues appareillées • arêtes.002": 16,
+      "V27 • Parvis • joues appareillées • arêtes.001": 5,
+      "V27 • Parvis • couronnement des cinq girons • arêtes": 54
+    },
+    "apres_objets": {
+      "V50 • 02 · Terrasse basse et belvédères": 338,
+      "V50 • 05 · Chaperons des deux ailes": 67,
+      "V50 • 01 · Forme continue du parvis": 30,
+      "V50 • 07 · Ressauts de la nef et retour nord": 24,
+      "V50 • 06 · Retour au midi": 24,
+      "V50 • 08 · Assises des murs de la terrasse": 5,
+      "V50 • 09 · Marches devant le portail": 25,
+      "V50 • 03 · Parvis devant les trois portes": 49
+    }
+  },
+  "Passage nord": {
+    "ensemble": {
+      "n": 41,
+      "avant": [
+        -0.0068,
+        0.1481,
+        0.3814,
+        1.3327
+      ],
+      "apres": [
+        0.0005,
+        0.033,
+        0.3616,
+        1.373
+      ]
+    },
+    "21": {
+      "n": 21,
+      "avant": [
+        -0.0151,
+        0.1612,
+        0.4134,
+        1.3327
+      ],
+      "apres": [
+        -0.0011,
+        0.0247,
+        0.8744,
+        1.3293
+      ]
+    },
+    "22": {
+      "n": 20,
+      "avant": [
+        -0.0056,
+        0.1131,
+        0.3205,
+        0.6621
+      ],
+      "apres": [
+        0.0191,
+        0.038,
+        0.0857,
+        1.373
+      ]
+    },
+    "avant_objets": {
+      "Parvis de l’Ouest • dallage et belvédère": 4,
+      "Terrasse • dallage et marches": 31,
+      "V27 • Parvis • joues appareillées • arêtes.001": 6
+    },
+    "apres_objets": {
+      "V50 • 02 · Terrasse basse et belvédères": 15,
+      "V50 • 10 · Marches côté Merveille": 11,
+      "V50 • 04 · Passage de la Merveille": 7,
+      "V50 • 05 · Chaperons des deux ailes": 7,
+      "V50 • 01 · Forme continue du parvis": 1
+    }
+  },
+  "Ressauts": {
+    "ensemble": {
+      "n": 547,
+      "avant": [
+        -0.1046,
+        0.1129,
+        0.1947,
+        1.6991
+      ],
+      "apres": [
+        -0.0044,
+        0.0182,
+        0.1014,
+        1.6633
+      ]
+    },
+    "21": {
+      "n": 274,
+      "avant": [
+        -0.1074,
+        0.1171,
+        0.1969,
+        1.6991
+      ],
+      "apres": [
+        -0.0065,
+        0.0184,
+        0.0943,
+        1.6633
+      ]
+    },
+    "22": {
+      "n": 273,
+      "avant": [
+        -0.1008,
+        0.1116,
+        0.1916,
+        0.2414
+      ],
+      "apres": [
+        -0.0032,
+        0.0176,
+        0.1059,
+        0.2436
+      ]
+    },
+    "avant_objets": {
+      "Terrasse • dallage et marches": 483,
+      "Parvis de l’Ouest • dallage et belvédère": 64
+    },
+    "apres_objets": {
+      "V50 • 04 · Passage de la Merveille": 200,
+      "V50 • 07 · Ressauts de la nef et retour nord": 158,
+      "V50 • 05 · Chaperons des deux ailes": 115,
+      "V50 • 08 · Assises des murs de la terrasse": 11,
+      "V50 • 01 · Forme continue du parvis": 30,
+      "V50 • 03 · Parvis devant les trois portes": 33
+    }
+  },
+  "Carré initial": {
+    "ensemble": {
+      "n": 106,
+      "avant": [
+        0.5246,
+        0.531,
+        0.6019,
+        0.9668
+      ],
+      "apres": [
+        -0.0058,
+        0.0123,
+        0.0823,
+        1.5839
+      ]
+    },
+    "21": {
+      "n": 51,
+      "avant": [
+        0.533,
+        0.5387,
+        0.6007,
+        0.836
+      ],
+      "apres": [
+        -0.0125,
+        0.0136,
+        0.0584,
+        1.4006
+      ]
+    },
+    "22": {
+      "n": 55,
+      "avant": [
+        0.5197,
+        0.5274,
+        0.6021,
+        0.9668
+      ],
+      "apres": [
+        -0.0014,
+        0.0106,
+        0.0985,
+        1.5839
+      ]
+    },
+    "avant_objets": {
+      "Terrasse • dallage et marches": 106
+    },
+    "apres_objets": {
+      "V50 • 02 · Terrasse basse et belvédères": 74,
+      "V50 • 07 · Ressauts de la nef et retour nord": 18,
+      "V50 • 05 · Chaperons des deux ailes": 3,
+      "V50 • 01 · Forme continue du parvis": 9,
+      "V50 • 09 · Marches devant le portail": 1,
+      "V50 • 08 · Assises des murs de la terrasse": 1
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "avant": {
+    "total": 238284,
+    "objets": 46008,
+    "triangles": 85542953,
+    "lots": {
+      "Flèche et clocher": 19072,
+      "Merveille": 21476,
+      "Abbatiale": 50629,
+      "Châtelet et logis": 35060,
+      "Tribunes et bâtiments monastiques": 112047
+    },
+    "est": 15193,
+    "ouest": 76494
+  },
+  "apres": {
+    "total": 155005,
+    "objets": 46024,
+    "triangles": 86015176,
+    "lots": {
+      "Flèche et clocher": 19072,
+      "Merveille": 21476,
+      "Abbatiale": 50629,
+      "Châtelet et logis": 19857,
+      "Tribunes et bâtiments monastiques": 43971
+    },
+    "est": 18,
+    "ouest": 8856
+  },
+  "lidar": {
+    "echos": 228,
+    "tranches": 19,
+    "mediane": 0.125,
+    "maximum": 0.562,
+    "deplacements": 320,
+    "medianes_sol": [
+      0.167,
+      0.0
+    ],
+    "hausse_max": 2.302
+  },
+  "faces": 441067,
+  "marches": {
+    "points": 5922,
+    "hors": 0,
+    "ressaut": 0.172,
+    "objets": {
+      "V47 • 11 · Double volée en granit": 5922
+    },
+    "triangles": 516954,
+    "doublons": {}
+  }
+}

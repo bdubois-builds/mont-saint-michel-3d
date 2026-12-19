@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="fr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Les éperons de l’ouest · Mont-Saint-Michel</title>
+<style>
+:root{--pine:#133d36;--line:#c2c9ba;--ink:#273b36;--clay:#924321;--ivory:#f8f6ef;--p:50%;color:var(--ink);background:var(--ivory);font:16px system-ui,sans-serif}
+*{box-sizing:border-box}body{margin:0 auto;max-width:1600px;padding:0 3vw 28px}
+header,footer,.bar,.actions,.tools{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header,footer{padding:17px 0;border-bottom:1px solid var(--line)}
+header span,small,.index,.number,.mark{font:bold .71rem system-ui,sans-serif;letter-spacing:.13em;text-transform:uppercase}
+header a,footer a,.tools a{color:var(--pine);text-underline-offset:4px;font-size:.85rem}
+h1,h2{font:normal clamp(1.9rem,4vw,3.65rem)/1.04 Georgia,serif;letter-spacing:-.034em;color:var(--pine);margin:0}
+h2{font-size:clamp(1.7rem,2vw,2.4rem);margin:.7rem 0 .9rem}
+button,select{font:inherit;cursor:pointer;border:1px solid var(--line);color:var(--pine);background:transparent;min-height:42px;border-radius:5px;padding:.58em .9em}
+button:hover,button[aria-pressed=true]{background:var(--pine);color:white;border-color:var(--pine)}
+button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid #bb6d37;outline-offset:4px}
+.bar{margin:22px 0}.number,.index{color:var(--clay)}
+#scene{position:relative;margin:auto;aspect-ratio:var(--aspect,1.26);width:min(100%,calc(78vh * var(--aspect,1.26)));overflow:hidden;border-radius:4px;background:#233835;user-select:none}
+#scene img{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;object-fit:contain}
+#old{clip-path:inset(0 calc(100% - var(--p)) 0 0)}
+#handle{width:2px;background:white;position:absolute;inset:0 auto 0 var(--p);box-shadow:0 0 7px #0008}
+#handle:before{content:'‹  ›';position:absolute;left:1px;top:50%;transform:translate(-50%,-50%);color:white;border:2px solid;border-radius:50%;width:40px;height:40px;text-align:center;line-height:35px;background:#183934b5;font-size:1.25rem;font-weight:500}
+.mark{position:absolute;top:.9rem;padding:.56rem .7rem;color:white;background:#15261fcf;border-radius:3px;left:.9rem;letter-spacing:.06em}
+#right{right:.9rem;left:auto}
+input[type=range]{position:absolute;inset:0;display:block;width:100%;height:100%;margin:0;cursor:ew-resize;opacity:0;touch-action:pan-y}
+#scene:focus-within{outline:3px solid var(--clay);outline-offset:4px}
+main{display:grid;grid-template-columns:minmax(0,1fr) minmax(247px,23%);gap:3vw}
+.tools{margin-top:12px;flex-wrap:wrap}.tools button{font-size:.88rem;padding:.6em .87em}
+aside p{font-size:1rem;line-height:1.55;margin:.2rem 0 1.4rem}
+nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+nav button{font-size:.87rem;text-align:left;min-height:40px;padding:6px 8px}
+.actions button{font-size:1.15rem;padding:0 .91em}
+footer{margin-top:18px;border-top:1px solid var(--line);border-bottom:none;flex-wrap:wrap;font-size:.78rem;color:#455955}
+[hidden]{display:none!important}
+@media(max-width:950px){main{grid-template-columns:1fr;gap:22px}nav{grid-template-columns:repeat(auto-fit,minmax(125px,1fr))}aside p{max-width:44rem;margin-bottom:12px}h2{margin:.4rem 0}header span{font-size:.62rem}.bar{margin:15px 0}.tools button{padding:.4em .6em}.tools .actions{gap:6px}}
+@media(max-width:570px){body{padding:0 12px 25px}.actions{gap:6px}.actions button{padding:0 .66em}.mark{top:.5rem;left:.5rem;font-size:.63rem}#right{right:.5rem}.tools{gap:6px}.tools a{font-size:.79rem}h1{font-size:1.85rem}.bar{gap:3px}header{padding:12px 0}.bar .index{display:none}header span{max-width:62%}header a{font-size:.78rem}.tools button{font-size:.76rem}nav{grid-template-columns:repeat(2,minmax(0,1fr))}}
+footer{flex-wrap:wrap}footer span{max-width:42rem}
+#projection{margin:3rem auto;max-width:920px;text-align:center}#projection a{display:inline-block;margin-top:.8rem;color:var(--pine)}video{display:block;margin:1rem auto 0;width:min(100%,768px);border-radius:3px}
+#scene:has(input:focus-visible){outline:4px solid var(--clay)}
+@media(max-width:860px){#projection{margin:2rem auto}nav{grid-template-columns:repeat(2,1fr)}}
+</style></head>
+<body>
+<header><span>Mont-Saint-Michel &nbsp; / &nbsp; Étude 54</span><a href="#projection">Voir le vol ↓</a><a href="Mont-V54.pdf">Ouvrir le carnet ↗</a></header>
+<div class="bar"><h1>Les éperons de l’ouest</h1><div class="actions"><span class="index" id="page"></span><button id="prev" aria-label="Vue précédente">←</button><button id="next" aria-label="Vue suivante">→</button></div></div>
+<main>
+<div>
+<div id="scene">
+<img id="new" alt=""><img id="old" alt=""><div id="handle"></div>
+<div id="left" class="mark">V53 · Avant</div><div id="right" class="mark">V54 · Après</div>
+<input id="ratio" type="range" value="50" min="0" max="100" aria-label="Part visible de la version précédente">
+</div>
+<div class="tools"><div class="actions"><button data-percent="100">Avant</button><button data-percent="50" aria-pressed="true">Comparer</button><button data-percent="0">Après</button></div>
+<a id="open" href="Images/V54-Eperon.jpg">Vue V54 ↗</a></div>
+</div>
+<aside>
+<div aria-live="polite"><div class="number" id="lighting"></div><h2 id="title"></h2><p id="text"></p></div>
+<nav id="list" aria-label="Points de vue"></nav>
+</aside>
+</main>
+<section id="projection" aria-labelledby="film"><h2 id="film">Du contrefort aux croisées</h2>
+<video controls playsinline preload="metadata" poster="Images/Survol.jpg" src="Drone-V54.mp4" aria-label="Survol muet de six secondes">Télécharger le film au lien suivant.</video>
+<a href="Drone-V54.mp4" download>Enregistrer le film de 6 s</a></section>
+<footer><span>Fais glisser la séparation ou utilise les flèches du clavier. Les deux versions partagent le même cadrage et le même éclairage.</span>
+<a href="Images/Grand-Courtine.jpg">Voir la courtine ↗</a><a href="Mesures/lidar.csv">LiDAR ↓</a><a href="Mesures/baies.csv">Raccords ↓</a><a href="Droits/Terrasse.md">Sources ↗</a></footer>
+<script>
+const aspects={"Eperon": 1.35, "Courtine": 1.41, "Sud": 1.34, "Appuis": 1.61, "Verrieres": 1.48, "Archeres": 1.56, "Glacis": 1.52, "Fruit": 1.3, "Tuyaux": 1.68, "Ressaut": 1.42, "Raccord": 1.42, "Volet": 1.43, "Seuil": 1.51, "Soir": 1.55}
+const scenes=[
+ [
+  "Eperon",
+  "Éperons",
+  "Les appuis de la terrasse",
+  "Depuis le sud-ouest, on suit le grand éperon du rocher jusqu’au parapet. Ses retraits successifs découpent maintenant une ombre qui varie avec la position du soleil."
+ ],
+ [
+  "Courtine",
+  "Courtine",
+  "Six ouvertures sur la baie",
+  "Deux croisées, deux ouvertures barrées et deux fentes se répartissent entre les appuis. Le petit arc au milieu du mur reste aveugle, comme sur le relevé."
+ ],
+ [
+  "Sud",
+  "Vers le sud",
+  "La jonction avec la galerie",
+  "Le retour oblique rejoint la galerie sans redresser son tracé. La grille existante reste en place. Le modèle distingue la maçonnerie neuve du parement ancien à sa droite."
+ ],
+ [
+  "Appuis",
+  "Vue haute",
+  "La crête des contreforts",
+  "Les deux contreforts présentent des largeurs et des hauteurs différentes. Leur couronnement rejoint les dalles du parvis conservées dans le modèle."
+ ],
+ [
+  "Verrieres",
+  "Croisées",
+  "Au fond des embrasures",
+  "Les petits bois sont placés devant le verre. Les profils et la teinte des menuiseries sont proposés d’après les vues disponibles."
+ ],
+ [
+  "Archeres",
+  "Jours bas",
+  "Deux fentes superposées",
+  "Les tableaux suivent le fruit du mur. La profondeur des fentes et la section des barreaux sont interprétées."
+ ],
+ [
+  "Glacis",
+  "Glacis",
+  "Les deux pentes de la tête",
+  "Le dessus du massif ne forme plus un seul plan. Les rampants se rejoignent autour de la nervure et font varier l’éclairement de la pierre."
+ ],
+ [
+  "Fruit",
+  "Au pied",
+  "La roche et le lierre",
+  "Le terrain montait sous les ouvertures. Le raccord a été repris à cet endroit. Le lierre est composé de rameaux et de feuilles en relief, avec une répartition indicative."
+ ],
+ [
+  "Tuyaux",
+  "Évacuation",
+  "Trois rejets sous le parapet",
+  "Les pierres en saillie se détachent du bandeau au sommet de la courtine. On distingue leur dessous et l’ombre sur les assises."
+ ],
+ [
+  "Ressaut",
+  "Retour",
+  "Les changements de pente",
+  "Le front de pierre se rétrécit à mesure qu’il monte. Les lits en saillie soulignent les deux ruptures observées en coupe."
+ ],
+ [
+  "Raccord",
+  "Galerie",
+  "La baie voisine",
+  "Le pan de mur du palier se retourne sous les dalles. La grande grille conservée sert de repère pour contrôler la jonction avec la galerie."
+ ],
+ [
+  "Volet",
+  "Palier",
+  "La fermeture basse",
+  "Un petit volet apparaît juste au-dessus de la couverture. Son dessin et la nature exacte du métal bleuté sont des hypothèses de restitution."
+ ],
+ [
+  "Seuil",
+  "Parvis",
+  "Le haut du mur",
+  "La table supérieure sert de repère pour examiner la rencontre du glacis et du belvédère. Le sol de la promenade reste celui de la version précédente."
+ ],
+ [
+  "Soir",
+  "Soir",
+  "Le même granit au soleil bas",
+  "L’éclairage rasant accentue le relief des assises et les ressauts. Les matériaux du nouvel ouvrage sont identiques à ceux des autres vues."
+ ]
+]
+const $=id=>document.getElementById(id),controls=[...document.querySelectorAll('[data-percent]')];let current=0
+const buttons=scenes.map(([id,nom],i)=>{const b=document.createElement('button');b.textContent=nom;b.onclick=()=>show(i);$('list').appendChild(b);return b})
+function divide(x){
+ $('ratio').value=x;$('scene').style.setProperty('--p',x+'%');$('ratio').setAttribute('aria-valuetext',x+' % avant, '+(100-x)+' % après')
+ $('left').hidden=x<25;$('right').hidden=x>75;$('handle').hidden=x===0||x===100
+ controls.forEach(el=>el.setAttribute('aria-pressed',String(Number(el.dataset.percent)===x)))
+}
+function show(i){
+ current=(i+scenes.length)%scenes.length
+ const [id,nom,title,text]=scenes[current]
+ $('scene').style.setProperty('--aspect',aspects[id])
+ $('new').src='Images/V54-'+id+'.jpg';$('old').src='Images/V53-'+id+'.jpg'
+ $('new').alt=title+' en V54';$('old').alt=title+' en V53';$('page').textContent=String(current+1).padStart(2,'0')+' / '+scenes.length
+ $('open').href=['Eperon','Courtine'].includes(id)?'Images/Grand-'+id+'.jpg':$('new').src
+ $('open').textContent=['Eperon','Courtine'].includes(id)?'V54 en 1 560 px ↗':'Vue V54 ↗'
+ $('lighting').textContent=id==='Diffus'?'Ciel diffus':id==='Soir'?'Soleil rasant':'Lumière de jour'
+ $('title').textContent=title;$('text').textContent=text;buttons.forEach((b,k)=>b.setAttribute('aria-pressed',String(k===current)))
+}
+$('ratio').oninput=e=>divide(+e.target.value)
+$('prev').onclick=()=>show(current-1);$('next').onclick=()=>show(current+1)
+controls.forEach(el=>el.onclick=()=>divide(+el.dataset.percent))
+show(0);divide(50)
+$('scene').addEventListener('keydown', e=>{
+ if(e.key==='PageDown'||e.key==='PageUp'){show(current+(e.key==='PageDown'?1:-1));e.preventDefault()}
+})
+</script></body></html>
+

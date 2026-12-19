@@ -1,0 +1,86 @@
+{
+ "V52": {
+  "nef": {
+   "total": 12020,
+   "directions": [
+    39,
+    1439,
+    4589,
+    5953,
+    0
+   ]
+  },
+  "galerie": {
+   "total": 273395,
+   "directions": [
+    5408,
+    116886,
+    151101,
+    0,
+    0
+   ]
+  },
+  "angle": {
+   "total": 103738,
+   "directions": [
+    134,
+    55105,
+    47882,
+    617,
+    0
+   ]
+  },
+  "bas_cote": {
+   "total": 0,
+   "directions": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "V53": {
+  "nef": {
+   "total": 0,
+   "directions": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "galerie": {
+   "total": 0,
+   "directions": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "angle": {
+   "total": 0,
+   "directions": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "bas_cote": {
+   "total": 0,
+   "directions": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ }
+}
