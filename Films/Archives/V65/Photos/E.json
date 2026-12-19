@@ -1,0 +1,36 @@
+{
+ "id": "E",
+ "titre": "Le mur du jardin haut",
+ "lieu": "Passages",
+ "plan": "P049",
+ "image": 451,
+ "eye": [
+  -39.50473,
+  31.61356,
+  59.69785
+ ],
+ "look": [
+  -43.6,
+  30.48,
+  58.92
+ ],
+ "mm": 19,
+ "light": "ouest",
+ "ev": 0.32,
+ "secondes": 67.24,
+ "blender": "4.5.17 LTS",
+ "spp": 80,
+ "taille": [
+  3840,
+  2160
+ ],
+ "octets": 3562686,
+ "soleil": [
+  -126.0,
+  47.856
+ ],
+ "ciel": "kloofendal_48d_partly_cloudy",
+ "exposition": 0.49000000953674316,
+ "sha256": "4b1ae4f476250a09edd96ff51e8e967dae49523375bec481c619af3e35d0b9c1",
+ "scene": "7ad99d5744d4e55dc46d945cc0a88bad77876aa3485d63f76c14f6d2a9a791cf"
+}

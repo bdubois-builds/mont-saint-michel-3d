@@ -1,0 +1,36 @@
+{
+ "id": "H",
+ "titre": "La montée aux Poulains",
+ "lieu": "Passages",
+ "plan": "P015",
+ "image": 792,
+ "eye": [
+  -45.34433,
+  -84.43219,
+  27.54345
+ ],
+ "look": [
+  -51.5,
+  -82.85,
+  26.1
+ ],
+ "mm": 28,
+ "light": "matin",
+ "ev": 0.26,
+ "secondes": 85.66,
+ "blender": "4.5.17 LTS",
+ "spp": 80,
+ "taille": [
+  3840,
+  2160
+ ],
+ "octets": 3966802,
+ "soleil": [
+  -56.0,
+  47.856
+ ],
+ "ciel": "kloofendal_48d_partly_cloudy",
+ "exposition": 0.3700000047683716,
+ "sha256": "b653e86987eac9067a3a81c3588700bf0f90d38f3f95cb11363b810a0066764a",
+ "scene": "7ad99d5744d4e55dc46d945cc0a88bad77876aa3485d63f76c14f6d2a9a791cf"
+}

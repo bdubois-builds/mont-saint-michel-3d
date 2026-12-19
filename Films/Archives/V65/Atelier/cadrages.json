@@ -1,0 +1,202 @@
+[
+ {
+  "id": "A",
+  "titre": "Au pied du calvaire",
+  "lieu": "Passages",
+  "plan": "P034",
+  "image": 58,
+  "eye": [
+   96.92866,
+   -21.41082,
+   28.81336
+  ],
+  "look": [
+   94.13,
+   -21.02,
+   27.94
+  ],
+  "mm": 23,
+  "light": "matin",
+  "ev": 0.28
+ },
+ {
+  "id": "B",
+  "titre": "La ruelle de l’Église",
+  "lieu": "Passages",
+  "plan": "P027",
+  "image": 767,
+  "eye": [
+   108.38743,
+   2.84638,
+   22.4894
+  ],
+  "look": [
+   108.43,
+   5.78,
+   20.34
+  ],
+  "mm": 20,
+  "light": "matin",
+  "ev": 0.49
+ },
+ {
+  "id": "C",
+  "titre": "Le tournant du jardin haut",
+  "lieu": "Passages",
+  "plan": "P049",
+  "image": 493,
+  "eye": [
+   -36.18002,
+   32.78236,
+   59.95783
+  ],
+  "look": [
+   -34.29,
+   33.46,
+   59.78
+  ],
+  "mm": 22,
+  "light": "ouest",
+  "ev": 0.32
+ },
+ {
+  "id": "D",
+  "titre": "La promenade et son muret",
+  "lieu": "Passages",
+  "plan": "P049",
+  "image": 463,
+  "eye": [
+   -38.47372,
+   32.05124,
+   59.74284
+  ],
+  "look": [
+   -36.74,
+   32.78,
+   58.78
+  ],
+  "mm": 21,
+  "light": "ouest",
+  "ev": 0.32
+ },
+ {
+  "id": "E",
+  "titre": "Le mur du jardin haut",
+  "lieu": "Passages",
+  "plan": "P049",
+  "image": 451,
+  "eye": [
+   -39.50473,
+   31.61356,
+   59.69785
+  ],
+  "look": [
+   -43.6,
+   30.48,
+   58.92
+  ],
+  "mm": 19,
+  "light": "ouest",
+  "ev": 0.32
+ },
+ {
+  "id": "F",
+  "titre": "La courtine du chemin de ronde",
+  "lieu": "Passages",
+  "plan": "P009",
+  "image": 523,
+  "eye": [
+   56.70969,
+   -117.57816,
+   16.28304
+  ],
+  "look": [
+   54.7635,
+   -116.9747,
+   15.8055
+  ],
+  "mm": 24,
+  "light": "matin",
+  "ev": 0.18
+ },
+ {
+  "id": "G",
+  "titre": "Le retour du parapet",
+  "lieu": "Passages",
+  "plan": "P009",
+  "image": 394,
+  "eye": [
+   62.51411,
+   -113.86826,
+   16.44528
+  ],
+  "look": [
+   63.6673,
+   -115.2189,
+   15.9323
+  ],
+  "mm": 24,
+  "light": "matin",
+  "ev": 0.18
+ },
+ {
+  "id": "H",
+  "titre": "La montée aux Poulains",
+  "lieu": "Passages",
+  "plan": "P015",
+  "image": 792,
+  "eye": [
+   -45.34433,
+   -84.43219,
+   27.54345
+  ],
+  "look": [
+   -51.5,
+   -82.85,
+   26.1
+  ],
+  "mm": 28,
+  "light": "matin",
+  "ev": 0.26
+ },
+ {
+  "id": "I",
+  "titre": "Les Poulains, côté ouest",
+  "lieu": "Passages",
+  "plan": "P015",
+  "image": 480,
+  "eye": [
+   -67.59202,
+   -64.24815,
+   22.67608
+  ],
+  "look": [
+   -70.33,
+   -67.04,
+   21.94
+  ],
+  "mm": 32,
+  "light": "matin",
+  "ev": 0.26
+ },
+ {
+  "id": "J",
+  "titre": "Les Poulains, côté est",
+  "lieu": "Passages",
+  "plan": "P015",
+  "image": 704,
+  "eye": [
+   -51.44252,
+   -78.73177,
+   26.24235
+  ],
+  "look": [
+   -53.45,
+   -80.64,
+   25.56
+  ],
+  "mm": 25,
+  "light": "matin",
+  "ev": 0.26
+ }
+]

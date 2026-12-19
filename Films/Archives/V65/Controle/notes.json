@@ -1,0 +1,212 @@
+{
+ "couverture": "F",
+ "zones": [
+  {
+   "id": "A",
+   "titre": "Au pied du calvaire",
+   "plan": "P034",
+   "temps": "00:03,8",
+   "eye": [
+    96.92866,
+    -21.41082,
+    28.81336
+   ],
+   "constat": "Au pied de la croix, la bande droite de l’ancien trajet rencontrait un gradin 46,7 cm au-dessus du niveau prévu.",
+   "reprise": "L’allée contourne le socle par le sud. Le départ et l’arrivée restent fixes. Quelques gravillons se sont accumulés au pied de la pierre.",
+   "limite": "La vue fixe montre le socle conservé. Le plan du carnet permet de suivre le déplacement de la caméra sur les 58 premières images du plan P034.",
+   "coupe": 54,
+   "detail": [
+    0.434,
+    0.778,
+    3
+   ]
+  },
+  {
+   "id": "B",
+   "titre": "La ruelle de l’Église",
+   "plan": "P027",
+   "temps": "00:51,1",
+   "eye": [
+    108.38743,
+    2.84638,
+    22.4894
+   ],
+   "constat": "Au débouché de la volée, une découpe oblique laissait la pointe de la dernière marche sans appui. Le saut atteignait 27,2 cm à droite.",
+   "reprise": "Une pierre de retour en granit prolonge le giron sur 49,6 cm et suit le biais des pavés. Le saut entre les deux sondes tombe à 16,1 cm.",
+   "limite": "Regarder au pied de l’escalier, côté droit. La cote ne vaut qu’entre les deux points de contrôle, à 30 cm de l’axe.",
+   "coupe": 56,
+   "detail": [
+    0.512,
+    0.638,
+    4
+   ]
+  },
+  {
+   "id": "C",
+   "titre": "Le tournant du jardin haut",
+   "plan": "P049",
+   "temps": "00:32,8",
+   "eye": [
+    -36.18002,
+    32.78236,
+    59.95783
+   ],
+   "constat": "Les deux voies du tournant se rejoignent sur une même arête. En arrivant par la gauche, les sauts atteignaient 27,8 et 26,5 cm.",
+   "reprise": "Le bord du palier et ses pavés ont été abaissés progressivement sur 10,1 cm au maximum. Les deux mesures passent à 19,1 et 17,6 cm.",
+   "limite": "Les deux profils se croisent sur le même palier. Le mur et l’ombre masquent une partie de la correction sur la vue de face.",
+   "coupe": 48,
+   "detail": [
+    0.478,
+    0.44,
+    2.5
+   ]
+  },
+  {
+   "id": "D",
+   "titre": "La promenade et son muret",
+   "plan": "P049",
+   "temps": "00:30,8",
+   "eye": [
+    -38.47372,
+    32.05124,
+    59.74284
+   ],
+   "constat": "Une partie du parement sous la promenade dépassait sur le sentier. La sonde remontait sur la maçonnerie, 25 cm au-dessus du sol voisin.",
+   "reprise": "Le parement recule progressivement derrière les pavés. L’écart de niveau mesuré sur le côté droit de la voie est ramené à 3 mm.",
+   "limite": "Le chiffre décrit la continuité du sol à cet endroit. Le couronnement du mur de gauche est détaillé sur la fiche suivante.",
+   "coupe": 34,
+   "detail": [
+    0.434,
+    0.704,
+    2.5
+   ]
+  },
+  {
+   "id": "E",
+   "titre": "Le mur du jardin haut",
+   "plan": "P049",
+   "temps": "00:30,0",
+   "eye": [
+    -39.50473,
+    31.61356,
+    59.69785
+   ],
+   "constat": "Depuis le haut du jardin, le jour entre parapet et soutènement se lisait comme une longue fente sombre, large de 23 à 25 cm.",
+   "reprise": "Cinquante dalles de liaison couvrent 34,36 m. Quand les niveaux divergent, une face verticale termine la dalle côté extérieur.",
+   "limite": "La différence de hauteur des deux ouvrages est conservée. La forme précise de la liaison reste à confirmer sur une vue du dessus.",
+   "coupe": 63,
+   "detail": [
+    0.705,
+    0.745,
+    2
+   ]
+  },
+  {
+   "id": "F",
+   "titre": "La courtine du chemin de ronde",
+   "plan": "P009",
+   "temps": "00:34,8",
+   "eye": [
+    56.70969,
+    -117.57816,
+    16.28304
+   ],
+   "constat": "Au changement de direction, les extrémités droites des pierres se recouvraient sur le dessus du mur et dans le corps de la courtine.",
+   "reprise": "Trois joints partagés relient quatre pans. Sur le dessus, les recouvrements en plan passent de 0,291 m² au total à zéro.",
+   "limite": "La coupe suit le retour de la maçonnerie. Regarder l’arête qui part de l’angle vers l’escalier et les joints qui la bordent.",
+   "coupe": 46,
+   "detail": [
+    0.41,
+    0.65,
+    2
+   ]
+  },
+  {
+   "id": "G",
+   "titre": "Le retour du parapet",
+   "plan": "P009",
+   "temps": "00:26,2",
+   "eye": [
+    62.51411,
+    -113.86826,
+    16.44528
+   ],
+   "constat": "Face à la baie, deux pierres dépassaient dans l’angle. La plus haute laissait une fine ligne d’ombre triangulaire sur l’autre.",
+   "reprise": "Les pans voisins se rejoignent sur une même coupe. Les trois recouvrements du couronnement totalisaient 0,276 m² en plan. Ils ont disparu.",
+   "limite": "Les mesures portent sur ce retour et ses deux joints voisins. Elles ne décrivent pas l’ensemble du rempart.",
+   "coupe": 50,
+   "detail": [
+    0.45,
+    0.58,
+    1.6
+   ]
+  },
+  {
+   "id": "H",
+   "titre": "La montée aux Poulains",
+   "plan": "P015",
+   "temps": "00:52,7",
+   "eye": [
+    -45.34433,
+    -84.43219,
+    27.54345
+   ],
+   "constat": "En descendant la rue du regard, le premier rang de pierres cache le second. Leur séparation est difficile à apprécier depuis le haut.",
+   "reprise": "Deux sections du parapet sont reliées au soutènement. L’intervention conserve le profil général de la rue, ses pavés et ses toitures.",
+   "limite": "Les vues I et J isolent les deux sections. Trois travées restent en l’état près du retour du mur M68, où les niveaux divergent.",
+   "coupe": 54,
+   "detail": [
+    0.73,
+    0.492,
+    4
+   ]
+  },
+  {
+   "id": "I",
+   "titre": "Les Poulains, côté ouest",
+   "plan": "P015",
+   "temps": "00:31,9",
+   "eye": [
+    -67.59202,
+    -64.24815,
+    22.67608
+   ],
+   "constat": "À l’ouest, les deux rangs de pierre s’écartent de 25 à 26 cm. Le muret longe la pente en suivant les toits.",
+   "reprise": "Quatorze dalles suivent le dénivelé sur 9,21 m. Les joints en travers reprennent le rythme du bord intérieur.",
+   "limite": "Le raccord s’arrête au changement de pente. Cette restitution du dessus du mur doit être confrontée à une photographie rapprochée.",
+   "coupe": 45,
+   "detail": [
+    0.48,
+    0.55,
+    2.5
+   ]
+  },
+  {
+   "id": "J",
+   "titre": "Les Poulains, côté est",
+   "plan": "P015",
+   "temps": "00:46,9",
+   "eye": [
+    -51.44252,
+    -78.73177,
+    26.24235
+   ],
+   "constat": "À l’est, la largeur libre entre les deux couronnements varie de 24 à 26 cm. Le décalage entre leurs niveaux approche 9,5 cm.",
+   "reprise": "Dix dalles supplémentaires relient les deux rives sur 6,58 m, en suivant les hauteurs de chaque côté.",
+   "limite": "Au-delà de cette portion, la différence de niveau augmente. La modélisation s’arrête avant le retour en attendant un relevé local.",
+   "coupe": 50,
+   "detail": [
+    0.47,
+    0.54,
+    2.5
+   ]
+  }
+ ],
+ "bilan": [
+  "Sur 2,74 km de voies, les 355 raccords restent continus. Les 111 384 sondes latérales n’ont rencontré aucun obstacle dans la zone testée.",
+  "Les quatre ressauts ciblés passent sous le seuil de contrôle de 24 cm. Au calvaire, l’itinéraire contourne le socle. Il reste 29 alertes de pente à examiner.",
+  "Deux angles de courtine ont été retaillés. Au jardin haut et aux Poulains, 74 dalles relient les maçonneries sur 50,15 m. Ces liaisons restent des hypothèses de restitution.",
+  "Le relevé repère encore 112 groupes de murs en recouvrement ou à proximité, dont 78 près des voies. Chacun demande une lecture de ses niveaux et de sa fonction avant intervention.",
+  "Les 30 436 positions de la visite ont été contrôlées. Aucune traversée de paroi détectée. Parmi les vues à relire, 66 frôlent un bord et 564 se situent sur une forte pente."
+ ]
+}

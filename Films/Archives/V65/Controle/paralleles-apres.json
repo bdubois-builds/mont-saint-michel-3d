@@ -1,0 +1,3292 @@
+{
+ "bilan": {
+  "intersections_xy": 15011,
+  "rives": 20675,
+  "triangles": 20140,
+  "maillages": 141,
+  "groupes": 112,
+  "pres_des_voies": 78,
+  "recouvrement": 76,
+  "proximite": 36
+ },
+ "groupes": [
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "V41 • Bastion • chape du parapet",
+    "V41 • Bastion • chape du parapet"
+   ],
+   "faces": [
+    1013,
+    1362
+   ],
+   "xyz": [
+    132.1961,
+    46.0908,
+    20.01
+   ],
+   "voie": {
+    "id": "w34589637",
+    "nom": "Chemin des Remparts",
+    "axe": [
+     132.4646,
+     43.5082,
+     17.9516
+    ],
+    "distance_xy_m": 2.596,
+    "hauteur_relative_m": 2.058
+   },
+   "paires": 83,
+   "ecart_z_med_m": 0.0837,
+   "surface_20cm_m2": 1.1657,
+   "surface_3cm_m2": 0.2606
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "V41 • Bastion • chape du parapet",
+    "V41 • Bastion • chape du parapet"
+   ],
+   "faces": [
+    181,
+    556
+   ],
+   "xyz": [
+    142.2949,
+    33.4963,
+    20.0068
+   ],
+   "voie": {
+    "id": "w34589637",
+    "nom": "Chemin des Remparts",
+    "axe": [
+     139.862,
+     33.98,
+     17.9392
+    ],
+    "distance_xy_m": 2.481,
+    "hauteur_relative_m": 2.068
+   },
+   "paires": 92,
+   "ecart_z_med_m": 0.0995,
+   "surface_20cm_m2": 1.154,
+   "surface_3cm_m2": 0.2446
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "V42 • 05 · Parapet et couvertines",
+    "V42 • 05 · Parapet et couvertines"
+   ],
+   "faces": [
+    4,
+    46
+   ],
+   "xyz": [
+    48.0724,
+    44.8192,
+    52.792
+   ],
+   "voie": {
+    "id": "w537969287",
+    "nom": "",
+    "axe": [
+     46.8268,
+     44.8898,
+     51.9975
+    ],
+    "distance_xy_m": 1.248,
+    "hauteur_relative_m": 0.794
+   },
+   "paires": 147,
+   "ecart_z_med_m": 0.159,
+   "surface_20cm_m2": 3.1363,
+   "surface_3cm_m2": 0.1246
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Courtines et mâchicoulis",
+    "Courtines et mâchicoulis"
+   ],
+   "faces": [
+    10766,
+    10804
+   ],
+   "xyz": [
+    59.959,
+    72.822,
+    41.7028
+   ],
+   "voie": {
+    "id": "w537969294",
+    "nom": "",
+    "axe": [
+     60.4588,
+     71.4668,
+     40.6923
+    ],
+    "distance_xy_m": 1.444,
+    "hauteur_relative_m": 1.011
+   },
+   "paires": 6,
+   "ecart_z_med_m": 0.0001,
+   "surface_20cm_m2": 0.1083,
+   "surface_3cm_m2": 0.1083
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    5929,
+    5939
+   ],
+   "xyz": [
+    38.5944,
+    -62.1699,
+    35.6964
+   ],
+   "voie": {
+    "id": "w948341885",
+    "nom": "",
+    "axe": [
+     38.1543,
+     -61.3907,
+     34.8888
+    ],
+    "distance_xy_m": 0.895,
+    "hauteur_relative_m": 0.808
+   },
+   "paires": 10,
+   "ecart_z_med_m": 0.0192,
+   "surface_20cm_m2": 0.1057,
+   "surface_3cm_m2": 0.1057
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Courtines et mâchicoulis",
+    "Courtines et mâchicoulis"
+   ],
+   "faces": [
+    9888,
+    9916
+   ],
+   "xyz": [
+    75.429,
+    84.1488,
+    35.1996
+   ],
+   "voie": {
+    "id": "w949131545",
+    "nom": "Chemin des Remparts",
+    "axe": [
+     76.7557,
+     83.2169,
+     35.5472
+    ],
+    "distance_xy_m": 1.621,
+    "hauteur_relative_m": -0.348
+   },
+   "paires": 4,
+   "ecart_z_med_m": 0.0004,
+   "surface_20cm_m2": 0.092,
+   "surface_3cm_m2": 0.092
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    11161,
+    11171
+   ],
+   "xyz": [
+    100.4141,
+    -97.584,
+    15.8528
+   ],
+   "voie": {
+    "id": "w948973056",
+    "nom": "Chemin des Remparts",
+    "axe": [
+     100.9281,
+     -98.3126,
+     15.0212
+    ],
+    "distance_xy_m": 0.892,
+    "hauteur_relative_m": 0.832
+   },
+   "paires": 4,
+   "ecart_z_med_m": 0.0019,
+   "surface_20cm_m2": 0.059,
+   "surface_3cm_m2": 0.059
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    14321,
+    14331
+   ],
+   "xyz": [
+    55.4295,
+    15.5495,
+    53.0055
+   ],
+   "voie": {
+    "id": "w949337164",
+    "nom": "Chemin de Ronde Abbatial",
+    "axe": [
+     54.44,
+     15.0883,
+     51.9572
+    ],
+    "distance_xy_m": 1.092,
+    "hauteur_relative_m": 1.048
+   },
+   "paires": 2,
+   "ecart_z_med_m": 0.0121,
+   "surface_20cm_m2": 0.0571,
+   "surface_3cm_m2": 0.0571
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Sud • Chaperons à coupe commune",
+    "Sud • Chaperons à coupe commune"
+   ],
+   "faces": [
+    44,
+    84
+   ],
+   "xyz": [
+    35.494,
+    -61.5507,
+    35.5667
+   ],
+   "voie": {
+    "id": "w948341885",
+    "nom": "",
+    "axe": [
+     36.1093,
+     -62.6335,
+     34.7349
+    ],
+    "distance_xy_m": 1.245,
+    "hauteur_relative_m": 0.832
+   },
+   "paires": 14,
+   "ecart_z_med_m": 0.0529,
+   "surface_20cm_m2": 0.1497,
+   "surface_3cm_m2": 0.0547
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    20201,
+    20211
+   ],
+   "xyz": [
+    54.1098,
+    -2.1682,
+    48.5198
+   ],
+   "voie": {
+    "id": "w949339110",
+    "nom": "Chemin de Ronde Abbatial",
+    "axe": [
+     57.9227,
+     -1.3933,
+     47.5403
+    ],
+    "distance_xy_m": 3.891,
+    "hauteur_relative_m": 0.979
+   },
+   "paires": 2,
+   "ecart_z_med_m": 0.0003,
+   "surface_20cm_m2": 0.0544,
+   "surface_3cm_m2": 0.0544
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    20161,
+    20891
+   ],
+   "xyz": [
+    55.0267,
+    -1.5328,
+    50.4967
+   ],
+   "voie": {
+    "id": "w949339113",
+    "nom": "Chemin de Ronde Abbatial",
+    "axe": [
+     57.7055,
+     0.271,
+     48.0612
+    ],
+    "distance_xy_m": 3.229,
+    "hauteur_relative_m": 2.436
+   },
+   "paires": 2,
+   "ecart_z_med_m": 0.0033,
+   "surface_20cm_m2": 0.0536,
+   "surface_3cm_m2": 0.0536
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Courtines et mâchicoulis",
+    "Courtines et mâchicoulis"
+   ],
+   "faces": [
+    9294,
+    9322
+   ],
+   "xyz": [
+    85.1993,
+    77.3342,
+    35.1557
+   ],
+   "voie": {
+    "id": "w949131545",
+    "nom": "Chemin des Remparts",
+    "axe": [
+     83.852,
+     78.221,
+     35.5117
+    ],
+    "distance_xy_m": 1.613,
+    "hauteur_relative_m": -0.356
+   },
+   "paires": 2,
+   "ecart_z_med_m": 0.002,
+   "surface_20cm_m2": 0.0532,
+   "surface_3cm_m2": 0.0532
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Murs • 029.0 • M59",
+    "Sud • Chaperons à coupe commune"
+   ],
+   "faces": [
+    207,
+    1024
+   ],
+   "xyz": [
+    -26.5057,
+    -61.5111,
+    39.2067
+   ],
+   "voie": {
+    "id": "w41669745",
+    "nom": "",
+    "axe": [
+     -26.392,
+     -62.402,
+     38.3094
+    ],
+    "distance_xy_m": 0.898,
+    "hauteur_relative_m": 0.897
+   },
+   "paires": 21,
+   "ecart_z_med_m": 0.0316,
+   "surface_20cm_m2": 0.1413,
+   "surface_3cm_m2": 0.0525
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Courtines et mâchicoulis",
+    "Courtines et mâchicoulis"
+   ],
+   "faces": [
+    6975,
+    7003
+   ],
+   "xyz": [
+    141.3533,
+    10.6188,
+    17.7376
+   ],
+   "voie": {
+    "id": "w1539813856",
+    "nom": "Chemin des Remparts",
+    "axe": [
+     135.8082,
+     10.5933,
+     18.0904
+    ],
+    "distance_xy_m": 5.545,
+    "hauteur_relative_m": -0.353
+   },
+   "paires": 2,
+   "ecart_z_med_m": 0.0014,
+   "surface_20cm_m2": 0.0476,
+   "surface_3cm_m2": 0.0476
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Courtines et mâchicoulis",
+    "Courtines et mâchicoulis"
+   ],
+   "faces": [
+    9692,
+    9720
+   ],
+   "xyz": [
+    80.7124,
+    86.2136,
+    35.1979
+   ],
+   "voie": {
+    "id": "w949131545",
+    "nom": "Chemin des Remparts",
+    "axe": [
+     80.554,
+     84.666,
+     35.5484
+    ],
+    "distance_xy_m": 1.556,
+    "hauteur_relative_m": -0.35
+   },
+   "paires": 2,
+   "ecart_z_med_m": 0.0001,
+   "surface_20cm_m2": 0.0466,
+   "surface_3cm_m2": 0.0466
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Courtines et mâchicoulis",
+    "Courtines et mâchicoulis"
+   ],
+   "faces": [
+    7059,
+    7087
+   ],
+   "xyz": [
+    141.1702,
+    13.11,
+    17.7624
+   ],
+   "voie": {
+    "id": "w1539813856",
+    "nom": "Chemin des Remparts",
+    "axe": [
+     135.74,
+     12.368,
+     18.1117
+    ],
+    "distance_xy_m": 5.481,
+    "hauteur_relative_m": -0.349
+   },
+   "paires": 2,
+   "ecart_z_med_m": 0.0006,
+   "surface_20cm_m2": 0.0462,
+   "surface_3cm_m2": 0.0462
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Courtines et mâchicoulis",
+    "Courtines et mâchicoulis"
+   ],
+   "faces": [
+    4992,
+    5020
+   ],
+   "xyz": [
+    128.366,
+    -62.5828,
+    16.0025
+   ],
+   "voie": {
+    "id": "w949128743",
+    "nom": "Chemin des Remparts",
+    "axe": [
+     127.3276,
+     -61.9856,
+     16.3542
+    ],
+    "distance_xy_m": 1.198,
+    "hauteur_relative_m": -0.352
+   },
+   "paires": 2,
+   "ecart_z_med_m": 0.001,
+   "surface_20cm_m2": 0.0436,
+   "surface_3cm_m2": 0.0436
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Courtines et mâchicoulis",
+    "Courtines et mâchicoulis"
+   ],
+   "faces": [
+    9518,
+    9546
+   ],
+   "xyz": [
+    84.9354,
+    83.7079,
+    35.1929
+   ],
+   "voie": {
+    "id": "w949131545",
+    "nom": "Chemin des Remparts",
+    "axe": [
+     83.594,
+     82.7728,
+     35.5427
+    ],
+    "distance_xy_m": 1.635,
+    "hauteur_relative_m": -0.35
+   },
+   "paires": 2,
+   "ecart_z_med_m": 0.0003,
+   "surface_20cm_m2": 0.0435,
+   "surface_3cm_m2": 0.0435
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Courtines et mâchicoulis",
+    "Courtines et mâchicoulis"
+   ],
+   "faces": [
+    6835,
+    6863
+   ],
+   "xyz": [
+    139.3314,
+    7.0404,
+    17.5948
+   ],
+   "voie": {
+    "id": "w949128746",
+    "nom": "Chemin des Remparts",
+    "axe": [
+     135.7862,
+     6.5685,
+     17.8673
+    ],
+    "distance_xy_m": 3.577,
+    "hauteur_relative_m": -0.273
+   },
+   "paires": 2,
+   "ecart_z_med_m": 0.0094,
+   "surface_20cm_m2": 0.0424,
+   "surface_3cm_m2": 0.0424
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Courtines et mâchicoulis",
+    "Courtines et mâchicoulis"
+   ],
+   "faces": [
+    9636,
+    9664
+   ],
+   "xyz": [
+    82.3243,
+    85.7653,
+    35.1994
+   ],
+   "voie": {
+    "id": "w949131545",
+    "nom": "Chemin des Remparts",
+    "axe": [
+     81.715,
+     84.416,
+     35.5504
+    ],
+    "distance_xy_m": 1.481,
+    "hauteur_relative_m": -0.351
+   },
+   "paires": 2,
+   "ecart_z_med_m": 0.0,
+   "surface_20cm_m2": 0.0413,
+   "surface_3cm_m2": 0.0413
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    19041,
+    19051
+   ],
+   "xyz": [
+    11.2843,
+    -43.939,
+    44.839
+   ],
+   "voie": {
+    "id": "w41663631",
+    "nom": "Chemin de Ronde Abbatial",
+    "axe": [
+     12.7593,
+     -49.5438,
+     43.6133
+    ],
+    "distance_xy_m": 5.796,
+    "hauteur_relative_m": 1.226
+   },
+   "paires": 2,
+   "ecart_z_med_m": 0.015,
+   "surface_20cm_m2": 0.0441,
+   "surface_3cm_m2": 0.0412
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    6984,
+    6994
+   ],
+   "xyz": [
+    58.8776,
+    -49.7138,
+    35.4396
+   ],
+   "voie": {
+    "id": "w948341885",
+    "nom": "",
+    "axe": [
+     58.2168,
+     -48.6644,
+     34.6645
+    ],
+    "distance_xy_m": 1.24,
+    "hauteur_relative_m": 0.775
+   },
+   "paires": 4,
+   "ecart_z_med_m": 0.031,
+   "surface_20cm_m2": 0.0688,
+   "surface_3cm_m2": 0.0411
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Courtines et mâchicoulis",
+    "Courtines et mâchicoulis"
+   ],
+   "faces": [
+    7115,
+    7143
+   ],
+   "xyz": [
+    140.4415,
+    14.6194,
+    17.7714
+   ],
+   "voie": {
+    "id": "w1539813856",
+    "nom": "Chemin des Remparts",
+    "axe": [
+     135.524,
+     13.8923,
+     18.1217
+    ],
+    "distance_xy_m": 4.971,
+    "hauteur_relative_m": -0.35
+   },
+   "paires": 2,
+   "ecart_z_med_m": 0.0004,
+   "surface_20cm_m2": 0.0411,
+   "surface_3cm_m2": 0.0411
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Courtines et mâchicoulis",
+    "Courtines et mâchicoulis"
+   ],
+   "faces": [
+    9490,
+    9518
+   ],
+   "xyz": [
+    85.3617,
+    82.9882,
+    35.1903
+   ],
+   "voie": {
+    "id": "w949131545",
+    "nom": "Chemin des Remparts",
+    "axe": [
+     83.984,
+     82.1696,
+     35.5397
+    ],
+    "distance_xy_m": 1.603,
+    "hauteur_relative_m": -0.349
+   },
+   "paires": 2,
+   "ecart_z_med_m": 0.0002,
+   "surface_20cm_m2": 0.0408,
+   "surface_3cm_m2": 0.0408
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Courtines et mâchicoulis",
+    "Courtines et mâchicoulis"
+   ],
+   "faces": [
+    9462,
+    9490
+   ],
+   "xyz": [
+    85.6723,
+    82.2116,
+    35.1878
+   ],
+   "voie": {
+    "id": "w949131545",
+    "nom": "Chemin des Remparts",
+    "axe": [
+     84.1302,
+     81.8036,
+     35.5381
+    ],
+    "distance_xy_m": 1.595,
+    "hauteur_relative_m": -0.35
+   },
+   "paires": 2,
+   "ecart_z_med_m": 0.0002,
+   "surface_20cm_m2": 0.0403,
+   "surface_3cm_m2": 0.0403
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Courtines et mâchicoulis",
+    "Courtines et mâchicoulis"
+   ],
+   "faces": [
+    6891,
+    6919
+   ],
+   "xyz": [
+    140.4256,
+    8.2936,
+    17.6883
+   ],
+   "voie": {
+    "id": "w1539813856",
+    "nom": "Chemin des Remparts",
+    "axe": [
+     135.8016,
+     8.3412,
+     18.0438
+    ],
+    "distance_xy_m": 4.624,
+    "hauteur_relative_m": -0.356
+   },
+   "paires": 2,
+   "ecart_z_med_m": 0.0022,
+   "surface_20cm_m2": 0.0402,
+   "surface_3cm_m2": 0.0402
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    1194,
+    1204
+   ],
+   "xyz": [
+    -36.6625,
+    -62.5907,
+    37.8325
+   ],
+   "voie": {
+    "id": "w41669745",
+    "nom": "",
+    "axe": [
+     -35.084,
+     -63.62,
+     37.8554
+    ],
+    "distance_xy_m": 1.884,
+    "hauteur_relative_m": -0.023
+   },
+   "paires": 2,
+   "ecart_z_med_m": 0.0215,
+   "surface_20cm_m2": 0.0655,
+   "surface_3cm_m2": 0.0262
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    15581,
+    15591
+   ],
+   "xyz": [
+    -47.6879,
+    13.6697,
+    61.2091
+   ],
+   "voie": {
+    "id": "w949680061",
+    "nom": "",
+    "axe": [
+     -48.5866,
+     13.5143,
+     60.129
+    ],
+    "distance_xy_m": 0.912,
+    "hauteur_relative_m": 1.08
+   },
+   "paires": 6,
+   "ecart_z_med_m": 0.0345,
+   "surface_20cm_m2": 0.0939,
+   "surface_3cm_m2": 0.0256
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    13781,
+    13791
+   ],
+   "xyz": [
+    54.1643,
+    66.5654,
+    40.647
+   ],
+   "voie": {
+    "id": "w537969261",
+    "nom": "Chemin des Remparts",
+    "axe": [
+     57.24,
+     66.336,
+     38.6361
+    ],
+    "distance_xy_m": 3.084,
+    "hauteur_relative_m": 2.011
+   },
+   "paires": 2,
+   "ecart_z_med_m": 0.0151,
+   "surface_20cm_m2": 0.0418,
+   "surface_3cm_m2": 0.0241
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    8457,
+    8467
+   ],
+   "xyz": [
+    45.3204,
+    -28.9038,
+    48.0891
+   ],
+   "voie": {
+    "id": "w41663631",
+    "nom": "Chemin de Ronde Abbatial",
+    "axe": [
+     47.362,
+     -30.5397,
+     46.8431
+    ],
+    "distance_xy_m": 2.616,
+    "hauteur_relative_m": 1.246
+   },
+   "paires": 2,
+   "ecart_z_med_m": 0.0428,
+   "surface_20cm_m2": 0.0556,
+   "surface_3cm_m2": 0.0222
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    784,
+    794
+   ],
+   "xyz": [
+    7.0275,
+    -50.3531,
+    43.5025
+   ],
+   "voie": {
+    "id": "w41663631",
+    "nom": "Chemin de Ronde Abbatial",
+    "axe": [
+     7.319,
+     -51.259,
+     42.6886
+    ],
+    "distance_xy_m": 0.952,
+    "hauteur_relative_m": 0.814
+   },
+   "paires": 6,
+   "ecart_z_med_m": 0.0472,
+   "surface_20cm_m2": 0.0455,
+   "surface_3cm_m2": 0.022
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    11271,
+    11281
+   ],
+   "xyz": [
+    105.0386,
+    14.5982,
+    22.4389
+   ],
+   "voie": {
+    "id": "w41667868",
+    "nom": "Grande Rue",
+    "axe": [
+     106.6574,
+     15.1417,
+     20.7343
+    ],
+    "distance_xy_m": 1.708,
+    "hauteur_relative_m": 1.705
+   },
+   "paires": 9,
+   "ecart_z_med_m": 0.0809,
+   "surface_20cm_m2": 0.0697,
+   "surface_3cm_m2": 0.0214
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    6660,
+    6666
+   ],
+   "xyz": [
+    45.7836,
+    -34.313,
+    46.3485
+   ],
+   "voie": {
+    "id": "w41663631",
+    "nom": "Chemin de Ronde Abbatial",
+    "axe": [
+     44.8934,
+     -32.093,
+     46.6911
+    ],
+    "distance_xy_m": 2.392,
+    "hauteur_relative_m": -0.343
+   },
+   "paires": 2,
+   "ecart_z_med_m": 0.0266,
+   "surface_20cm_m2": 0.049,
+   "surface_3cm_m2": 0.0161
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "V57 • Jardin sud • Chaperons et joints d’angle",
+    "V57 • Jardin sud • Chaperons et joints d’angle"
+   ],
+   "faces": [
+    269,
+    519
+   ],
+   "xyz": [
+    47.1835,
+    -37.2603,
+    39.612
+   ],
+   "voie": {
+    "id": "w948597646",
+    "nom": "Venelle du Tripot",
+    "axe": [
+     48.095,
+     -36.702,
+     38.4875
+    ],
+    "distance_xy_m": 1.069,
+    "hauteur_relative_m": 1.125
+   },
+   "paires": 11,
+   "ecart_z_med_m": 0.1052,
+   "surface_20cm_m2": 0.1045,
+   "surface_3cm_m2": 0.0155
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    11331,
+    11341
+   ],
+   "xyz": [
+    102.0137,
+    14.269,
+    25.3328
+   ],
+   "voie": {
+    "id": "w71128553",
+    "nom": "Parvis de l'Église",
+    "axe": [
+     102.0491,
+     13.0999,
+     22.8358
+    ],
+    "distance_xy_m": 1.17,
+    "hauteur_relative_m": 2.497
+   },
+   "paires": 2,
+   "ecart_z_med_m": 0.0469,
+   "surface_20cm_m2": 0.0412,
+   "surface_3cm_m2": 0.0152
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murs • 027.0 • M68"
+   ],
+   "faces": [
+    1644,
+    64
+   ],
+   "xyz": [
+    -49.0032,
+    -86.5682,
+    26.2524
+   ],
+   "voie": {
+    "id": "w1416099781",
+    "nom": "Montée aux Poulains",
+    "axe": [
+     -46.233,
+     -83.6817,
+     25.796
+    ],
+    "distance_xy_m": 4.001,
+    "hauteur_relative_m": 0.456
+   },
+   "paires": 14,
+   "ecart_z_med_m": 0.0262,
+   "surface_20cm_m2": 0.0446,
+   "surface_3cm_m2": 0.015
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    7503,
+    7509
+   ],
+   "xyz": [
+    56.6007,
+    -25.1897,
+    43.1274
+   ],
+   "voie": {
+    "id": "w948597641",
+    "nom": "Venelle du Tripot",
+    "axe": [
+     55.513,
+     -24.616,
+     42.3096
+    ],
+    "distance_xy_m": 1.23,
+    "hauteur_relative_m": 0.818
+   },
+   "paires": 4,
+   "ecart_z_med_m": 0.0772,
+   "surface_20cm_m2": 0.0843,
+   "surface_3cm_m2": 0.0147
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    7540,
+    7546
+   ],
+   "xyz": [
+    53.9407,
+    -30.9573,
+    41.1556
+   ],
+   "voie": {
+    "id": "w948597643",
+    "nom": "Venelle du Tripot",
+    "axe": [
+     52.5816,
+     -30.1631,
+     40.6098
+    ],
+    "distance_xy_m": 1.574,
+    "hauteur_relative_m": 0.546
+   },
+   "paires": 4,
+   "ecart_z_med_m": 0.092,
+   "surface_20cm_m2": 0.0829,
+   "surface_3cm_m2": 0.0143
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    10691,
+    10701
+   ],
+   "xyz": [
+    114.2348,
+    -40.5895,
+    13.4875
+   ],
+   "voie": {
+    "id": "w948742292",
+    "nom": "Impasse de la Tour Basse",
+    "axe": [
+     113.943,
+     -41.468,
+     12.681
+    ],
+    "distance_xy_m": 0.926,
+    "hauteur_relative_m": 0.807
+   },
+   "paires": 2,
+   "ecart_z_med_m": 0.0563,
+   "surface_20cm_m2": 0.0414,
+   "surface_3cm_m2": 0.0143
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    5624,
+    5630
+   ],
+   "xyz": [
+    26.2736,
+    -78.4539,
+    29.6978
+   ],
+   "voie": {
+    "id": "w948335742",
+    "nom": "Escalier des Monteux",
+    "axe": [
+     25.5416,
+     -78.8934,
+     28.9545
+    ],
+    "distance_xy_m": 0.854,
+    "hauteur_relative_m": 0.743
+   },
+   "paires": 2,
+   "ecart_z_med_m": 0.0478,
+   "surface_20cm_m2": 0.0408,
+   "surface_3cm_m2": 0.014
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    3200,
+    3206
+   ],
+   "xyz": [
+    53.3205,
+    35.1271,
+    46.3233
+   ],
+   "voie": {
+    "id": "w41665654",
+    "nom": "Chemin de Ronde de la Barbacane",
+    "axe": [
+     56.1232,
+     35.4812,
+     43.837
+    ],
+    "distance_xy_m": 2.825,
+    "hauteur_relative_m": 2.486
+   },
+   "paires": 3,
+   "ecart_z_med_m": 0.1232,
+   "surface_20cm_m2": 0.0836,
+   "surface_3cm_m2": 0.012
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    14881,
+    14891
+   ],
+   "xyz": [
+    58.9224,
+    2.017,
+    49.5456
+   ],
+   "voie": {
+    "id": "w949339113",
+    "nom": "Chemin de Ronde Abbatial",
+    "axe": [
+     57.5909,
+     1.8509,
+     48.9204
+    ],
+    "distance_xy_m": 1.342,
+    "hauteur_relative_m": 0.625
+   },
+   "paires": 6,
+   "ecart_z_med_m": 0.0836,
+   "surface_20cm_m2": 0.05,
+   "surface_3cm_m2": 0.0111
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    9413,
+    9423
+   ],
+   "xyz": [
+    98.17,
+    -20.3727,
+    27.5694
+   ],
+   "voie": {
+    "id": "w948635369",
+    "nom": "",
+    "axe": [
+     98.0792,
+     -21.4819,
+     26.719
+    ],
+    "distance_xy_m": 1.113,
+    "hauteur_relative_m": 0.85
+   },
+   "paires": 2,
+   "ecart_z_med_m": 0.0592,
+   "surface_20cm_m2": 0.0416,
+   "surface_3cm_m2": 0.01
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    2997,
+    15491
+   ],
+   "xyz": [
+    -64.7715,
+    8.7192,
+    59.8246
+   ],
+   "voie": {
+    "id": "w949713956",
+    "nom": "",
+    "axe": [
+     -66.7854,
+     8.8456,
+     59.1362
+    ],
+    "distance_xy_m": 2.018,
+    "hauteur_relative_m": 0.688
+   },
+   "paires": 4,
+   "ecart_z_med_m": 0.0841,
+   "surface_20cm_m2": 0.0796,
+   "surface_3cm_m2": 0.0065
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Murs • 056.0 • M70",
+    "V42 • 05 · Parapet et couvertines"
+   ],
+   "faces": [
+    101,
+    574
+   ],
+   "xyz": [
+    48.403,
+    49.6282,
+    51.6235
+   ],
+   "voie": {
+    "id": "w537969287",
+    "nom": "",
+    "axe": [
+     46.8746,
+     49.64,
+     51.9889
+    ],
+    "distance_xy_m": 1.528,
+    "hauteur_relative_m": -0.365
+   },
+   "paires": 19,
+   "ecart_z_med_m": 0.1226,
+   "surface_20cm_m2": 0.0425,
+   "surface_3cm_m2": 0.0059
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Murs • 039.0 • M170",
+    "V57 • Jardin sud • Chaperons et joints d’angle"
+   ],
+   "faces": [
+    15,
+    9
+   ],
+   "xyz": [
+    57.6091,
+    -47.864,
+    35.9948
+   ],
+   "voie": {
+    "id": "w34589634",
+    "nom": "Venelle du Tripot",
+    "axe": [
+     58.1381,
+     -47.3801,
+     34.7921
+    ],
+    "distance_xy_m": 0.717,
+    "hauteur_relative_m": 1.203
+   },
+   "paires": 4,
+   "ecart_z_med_m": 0.0799,
+   "surface_20cm_m2": 0.0414,
+   "surface_3cm_m2": 0.0053
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    7917,
+    7927
+   ],
+   "xyz": [
+    80.9327,
+    -46.4033,
+    26.6673
+   ],
+   "voie": {
+    "id": "w948587916",
+    "nom": "Escalier du Gué",
+    "axe": [
+     80.42,
+     -47.0009,
+     25.7945
+    ],
+    "distance_xy_m": 0.787,
+    "hauteur_relative_m": 0.873
+   },
+   "paires": 2,
+   "ecart_z_med_m": 0.0841,
+   "surface_20cm_m2": 0.0416,
+   "surface_3cm_m2": 0.0046
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murs • 016.0 • M03"
+   ],
+   "faces": [
+    634,
+    939
+   ],
+   "xyz": [
+    45.6355,
+    52.6012,
+    52.7191
+   ],
+   "voie": {
+    "id": "w537969287",
+    "nom": "",
+    "axe": [
+     46.9035,
+     52.5184,
+     51.9523
+    ],
+    "distance_xy_m": 1.271,
+    "hauteur_relative_m": 0.767
+   },
+   "paires": 7,
+   "ecart_z_med_m": 0.1077,
+   "surface_20cm_m2": 0.0501,
+   "surface_3cm_m2": 0.0037
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    19701,
+    19711
+   ],
+   "xyz": [
+    45.569,
+    -26.5484,
+    48.3212
+   ],
+   "voie": {
+    "id": "w41663631",
+    "nom": "Chemin de Ronde Abbatial",
+    "axe": [
+     48.5911,
+     -28.9444,
+     46.943
+    ],
+    "distance_xy_m": 3.857,
+    "hauteur_relative_m": 1.378
+   },
+   "paires": 4,
+   "ecart_z_med_m": 0.0742,
+   "surface_20cm_m2": 0.0441,
+   "surface_3cm_m2": 0.0032
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    15611,
+    15621
+   ],
+   "xyz": [
+    -47.5891,
+    12.6299,
+    61.5176
+   ],
+   "voie": {
+    "id": "w949680061",
+    "nom": "",
+    "axe": [
+     -48.308,
+     12.365,
+     60.8673
+    ],
+    "distance_xy_m": 0.766,
+    "hauteur_relative_m": 0.65
+   },
+   "paires": 2,
+   "ecart_z_med_m": 0.0704,
+   "surface_20cm_m2": 0.041,
+   "surface_3cm_m2": 0.0032
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    11551,
+    11561
+   ],
+   "xyz": [
+    101.7687,
+    14.7548,
+    23.553
+   ],
+   "voie": {
+    "id": "w71128553",
+    "nom": "Parvis de l'Église",
+    "axe": [
+     103.3276,
+     14.608,
+     22.765
+    ],
+    "distance_xy_m": 1.566,
+    "hauteur_relative_m": 0.788
+   },
+   "paires": 2,
+   "ecart_z_med_m": 0.1278,
+   "surface_20cm_m2": 0.0421,
+   "surface_3cm_m2": 0.0021
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    2728,
+    20971
+   ],
+   "xyz": [
+    -98.1935,
+    -47.3327,
+    16.3801
+   ],
+   "voie": {
+    "id": "w948229042",
+    "nom": "",
+    "axe": [
+     -101.328,
+     -49.217,
+     14.9192
+    ],
+    "distance_xy_m": 3.657,
+    "hauteur_relative_m": 1.461
+   },
+   "paires": 2,
+   "ecart_z_med_m": 0.0802,
+   "surface_20cm_m2": 0.0532,
+   "surface_3cm_m2": 0.0
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Tour du Roy • enceinte et parapet",
+    "Tour du Roy • enceinte et parapet"
+   ],
+   "faces": [
+    556,
+    574
+   ],
+   "xyz": [
+    49.8789,
+    -120.4191,
+    13.905
+   ],
+   "voie": {
+    "id": "w948846339",
+    "nom": "",
+    "axe": [
+     50.834,
+     -115.1209,
+     14.1917
+    ],
+    "distance_xy_m": 5.384,
+    "hauteur_relative_m": -0.287
+   },
+   "paires": 6,
+   "ecart_z_med_m": 0.2,
+   "surface_20cm_m2": 0.0459,
+   "surface_3cm_m2": 0.0
+  },
+  {
+   "type": "proximite",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    1279,
+    15961
+   ],
+   "xyz": [
+    -37.6915,
+    33.5657,
+    59.0699
+   ],
+   "voie": {
+    "id": "w949713956",
+    "nom": "",
+    "axe": [
+     -37.4518,
+     32.312,
+     58.1992
+    ],
+    "distance_xy_m": 1.276,
+    "hauteur_relative_m": 0.871
+   },
+   "paires": 18,
+   "ecart_z_med_m": 0.0815,
+   "longueur_m": 12.5743,
+   "intervalle_med_m": 0.2477
+  },
+  {
+   "type": "proximite",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    2344,
+    17091
+   ],
+   "xyz": [
+    -13.3326,
+    50.3943,
+    49.8597
+   ],
+   "voie": {
+    "id": "w537969285",
+    "nom": "",
+    "axe": [
+     -12.882,
+     47.331,
+     49.6555
+    ],
+    "distance_xy_m": 3.096,
+    "hauteur_relative_m": 0.204
+   },
+   "paires": 16,
+   "ecart_z_med_m": 0.0732,
+   "longueur_m": 10.7026,
+   "intervalle_med_m": 0.248
+  },
+  {
+   "type": "proximite",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    1644,
+    4362
+   ],
+   "xyz": [
+    -49.0824,
+    -85.7805,
+    26.3307
+   ],
+   "voie": {
+    "id": "w1416099781",
+    "nom": "Montée aux Poulains",
+    "axe": [
+     -46.7248,
+     -83.2143,
+     25.6855
+    ],
+    "distance_xy_m": 3.485,
+    "hauteur_relative_m": 0.645
+   },
+   "paires": 16,
+   "ecart_z_med_m": 0.083,
+   "longueur_m": 10.5335,
+   "intervalle_med_m": 0.257
+  },
+  {
+   "type": "proximite",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    1522,
+    4245
+   ],
+   "xyz": [
+    -69.2641,
+    -67.7057,
+    22.0151
+   ],
+   "voie": {
+    "id": "w1416099781",
+    "nom": "Montée aux Poulains",
+    "axe": [
+     -66.859,
+     -64.8983,
+     21.2406
+    ],
+    "distance_xy_m": 3.697,
+    "hauteur_relative_m": 0.775
+   },
+   "paires": 9,
+   "ecart_z_med_m": 0.0267,
+   "longueur_m": 6.4122,
+   "intervalle_med_m": 0.2559
+  },
+  {
+   "type": "proximite",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    8657,
+    14821
+   ],
+   "xyz": [
+    59.2871,
+    -2.4116,
+    48.1563
+   ],
+   "voie": {
+    "id": "w41663631",
+    "nom": "Chemin de Ronde Abbatial",
+    "axe": [
+     58.183,
+     -2.667,
+     47.5501
+    ],
+    "distance_xy_m": 1.133,
+    "hauteur_relative_m": 0.606
+   },
+   "paires": 6,
+   "ecart_z_med_m": 0.0791,
+   "longueur_m": 3.4337,
+   "intervalle_med_m": 0.4014
+  },
+  {
+   "type": "proximite",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murs • 065.0 • M60"
+   ],
+   "faces": [
+    315,
+    49
+   ],
+   "xyz": [
+    62.8189,
+    -77.6158,
+    17.9738
+   ],
+   "voie": {
+    "id": "w41665111",
+    "nom": "Escalier de la Poste",
+    "axe": [
+     63.686,
+     -78.7498,
+     17.1166
+    ],
+    "distance_xy_m": 1.428,
+    "hauteur_relative_m": 0.857
+   },
+   "paires": 12,
+   "ecart_z_med_m": 0.0337,
+   "longueur_m": 2.7632,
+   "intervalle_med_m": 0.2565
+  },
+  {
+   "type": "proximite",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    1394,
+    15741
+   ],
+   "xyz": [
+    -65.8105,
+    21.9388,
+    58.8543
+   ],
+   "voie": {
+    "id": "w949713956",
+    "nom": "",
+    "axe": [
+     -65.3333,
+     20.6417,
+     58.0582
+    ],
+    "distance_xy_m": 1.382,
+    "hauteur_relative_m": 0.796
+   },
+   "paires": 3,
+   "ecart_z_med_m": 0.0674,
+   "longueur_m": 1.7449,
+   "intervalle_med_m": 0.2318
+  },
+  {
+   "type": "proximite",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murs • 065.0 • M60"
+   ],
+   "faces": [
+    335,
+    26
+   ],
+   "xyz": [
+    66.5954,
+    -74.4892,
+    18.7785
+   ],
+   "voie": {
+    "id": "w71128575",
+    "nom": "Escalier de la Poste",
+    "axe": [
+     67.5032,
+     -75.8835,
+     17.9704
+    ],
+    "distance_xy_m": 1.664,
+    "hauteur_relative_m": 0.808
+   },
+   "paires": 7,
+   "ecart_z_med_m": 0.0352,
+   "longueur_m": 1.6179,
+   "intervalle_med_m": 0.2563
+  },
+  {
+   "type": "proximite",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murs • 011.0 • M60"
+   ],
+   "faces": [
+    365,
+    53
+   ],
+   "xyz": [
+    72.6035,
+    -69.5153,
+    20.1585
+   ],
+   "voie": {
+    "id": "w71128557",
+    "nom": "Escalier de la Poste",
+    "axe": [
+     73.9971,
+     -71.1944,
+     19.4797
+    ],
+    "distance_xy_m": 2.182,
+    "hauteur_relative_m": 0.679
+   },
+   "paires": 7,
+   "ecart_z_med_m": 0.0866,
+   "longueur_m": 1.5992,
+   "intervalle_med_m": 0.2561
+  },
+  {
+   "type": "proximite",
+   "ouvrages": [
+    "V57 • Jardin sud • Chaperons et joints d’angle",
+    "V57 • Jardin sud • Chaperons et joints d’angle"
+   ],
+   "faces": [
+    809,
+    819
+   ],
+   "xyz": [
+    58.4659,
+    -46.6691,
+    36.3052
+   ],
+   "voie": {
+    "id": "w34589634",
+    "nom": "Venelle du Tripot",
+    "axe": [
+     57.9672,
+     -47.1973,
+     34.9238
+    ],
+    "distance_xy_m": 0.726,
+    "hauteur_relative_m": 1.381
+   },
+   "paires": 3,
+   "ecart_z_med_m": 0.0042,
+   "longueur_m": 1.4824,
+   "intervalle_med_m": 0.0208
+  },
+  {
+   "type": "proximite",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    2733,
+    4929
+   ],
+   "xyz": [
+    -99.2146,
+    -48.4354,
+    16.0382
+   ],
+   "voie": {
+    "id": "w948229042",
+    "nom": "",
+    "axe": [
+     -101.166,
+     -49.494,
+     14.9192
+    ],
+    "distance_xy_m": 2.22,
+    "hauteur_relative_m": 1.119
+   },
+   "paires": 2,
+   "ecart_z_med_m": 0.181,
+   "longueur_m": 1.2765,
+   "intervalle_med_m": 0.2839
+  },
+  {
+   "type": "proximite",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    7276,
+    7514
+   ],
+   "xyz": [
+    56.1752,
+    -26.7078,
+    42.9859
+   ],
+   "voie": {
+    "id": "w948597642",
+    "nom": "Venelle du Tripot",
+    "axe": [
+     54.8412,
+     -26.0083,
+     42.149
+    ],
+    "distance_xy_m": 1.506,
+    "hauteur_relative_m": 0.837
+   },
+   "paires": 2,
+   "ecart_z_med_m": 0.0598,
+   "longueur_m": 1.2524,
+   "intervalle_med_m": 0.3646
+  },
+  {
+   "type": "proximite",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    16021,
+    16081
+   ],
+   "xyz": [
+    -84.4404,
+    11.96,
+    56.9276
+   ],
+   "voie": {
+    "id": "w949712906",
+    "nom": "",
+    "axe": [
+     -85.3073,
+     10.0326,
+     56.6034
+    ],
+    "distance_xy_m": 2.113,
+    "hauteur_relative_m": 0.324
+   },
+   "paires": 1,
+   "ecart_z_med_m": 0.0007,
+   "longueur_m": 1.2509,
+   "intervalle_med_m": 0.226
+  },
+  {
+   "type": "proximite",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    16331,
+    16511
+   ],
+   "xyz": [
+    -74.8687,
+    22.8115,
+    51.6793
+   ],
+   "voie": {
+    "id": "w949713957",
+    "nom": "",
+    "axe": [
+     -74.0896,
+     21.5612,
+     50.9196
+    ],
+    "distance_xy_m": 1.473,
+    "hauteur_relative_m": 0.76
+   },
+   "paires": 1,
+   "ecart_z_med_m": 0.1493,
+   "longueur_m": 1.2412,
+   "intervalle_med_m": 0.2531
+  },
+  {
+   "type": "proximite",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    16341,
+    16521
+   ],
+   "xyz": [
+    -76.0365,
+    22.117,
+    51.8692
+   ],
+   "voie": {
+    "id": "w949713957",
+    "nom": "",
+    "axe": [
+     -75.2839,
+     20.8376,
+     51.1348
+    ],
+    "distance_xy_m": 1.484,
+    "hauteur_relative_m": 0.734
+   },
+   "paires": 1,
+   "ecart_z_med_m": 0.1825,
+   "longueur_m": 1.2334,
+   "intervalle_med_m": 0.2573
+  },
+  {
+   "type": "proximite",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    2156,
+    13991
+   ],
+   "xyz": [
+    35.6197,
+    52.694,
+    48.2797
+   ],
+   "voie": {
+    "id": "w949337147",
+    "nom": "",
+    "axe": [
+     37.944,
+     51.327,
+     46.3851
+    ],
+    "distance_xy_m": 2.697,
+    "hauteur_relative_m": 1.895
+   },
+   "paires": 1,
+   "ecart_z_med_m": 0.0153,
+   "longueur_m": 1.2229,
+   "intervalle_med_m": 0.2397
+  },
+  {
+   "type": "proximite",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    360,
+    6002
+   ],
+   "xyz": [
+    71.8962,
+    -70.1008,
+    19.8735
+   ],
+   "voie": {
+    "id": "w71128557",
+    "nom": "Escalier de la Poste",
+    "axe": [
+     73.1729,
+     -71.8366,
+     18.8024
+    ],
+    "distance_xy_m": 2.155,
+    "hauteur_relative_m": 1.071
+   },
+   "paires": 1,
+   "ecart_z_med_m": 0.0374,
+   "longueur_m": 1.2068,
+   "intervalle_med_m": 0.2562
+  },
+  {
+   "type": "proximite",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    330,
+    5985
+   ],
+   "xyz": [
+    65.7995,
+    -75.1482,
+    18.4223
+   ],
+   "voie": {
+    "id": "w71128575",
+    "nom": "Escalier de la Poste",
+    "axe": [
+     66.7822,
+     -76.3855,
+     17.4222
+    ],
+    "distance_xy_m": 1.58,
+    "hauteur_relative_m": 1.0
+   },
+   "paires": 1,
+   "ecart_z_med_m": 0.0437,
+   "longueur_m": 1.2004,
+   "intervalle_med_m": 0.2564
+  },
+  {
+   "type": "proximite",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    1532,
+    4255
+   ],
+   "xyz": [
+    -67.0481,
+    -69.1647,
+    22.4325
+   ],
+   "voie": {
+    "id": "w1416099781",
+    "nom": "Montée aux Poulains",
+    "axe": [
+     -64.8526,
+     -66.6773,
+     21.6808
+    ],
+    "distance_xy_m": 3.318,
+    "hauteur_relative_m": 0.752
+   },
+   "paires": 1,
+   "ecart_z_med_m": 0.0369,
+   "longueur_m": 1.19,
+   "intervalle_med_m": 0.2596
+  },
+  {
+   "type": "proximite",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    325,
+    5979
+   ],
+   "xyz": [
+    64.7762,
+    -75.9953,
+    18.1336
+   ],
+   "voie": {
+    "id": "w41665111",
+    "nom": "Escalier de la Poste",
+    "axe": [
+     65.738,
+     -77.1743,
+     17.2404
+    ],
+    "distance_xy_m": 1.522,
+    "hauteur_relative_m": 0.893
+   },
+   "paires": 1,
+   "ecart_z_med_m": 0.0046,
+   "longueur_m": 1.1729,
+   "intervalle_med_m": 0.2564
+  },
+  {
+   "type": "proximite",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    1527,
+    4250
+   ],
+   "xyz": [
+    -68.1561,
+    -68.4352,
+    22.222
+   ],
+   "voie": {
+    "id": "w1416099781",
+    "nom": "Montée aux Poulains",
+    "axe": [
+     -65.8083,
+     -65.8302,
+     21.4711
+    ],
+    "distance_xy_m": 3.507,
+    "hauteur_relative_m": 0.751
+   },
+   "paires": 1,
+   "ecart_z_med_m": 0.0212,
+   "longueur_m": 1.169,
+   "intervalle_med_m": 0.2587
+  },
+  {
+   "type": "proximite",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murs • 032.0 • M56"
+   ],
+   "faces": [
+    15681,
+    69
+   ],
+   "xyz": [
+    -68.2477,
+    9.8479,
+    59.8278
+   ],
+   "voie": {
+    "id": "w949713956",
+    "nom": "",
+    "axe": [
+     -66.7547,
+     9.7478,
+     59.0338
+    ],
+    "distance_xy_m": 1.496,
+    "hauteur_relative_m": 0.794
+   },
+   "paires": 5,
+   "ecart_z_med_m": 0.0515,
+   "longueur_m": 1.1511,
+   "intervalle_med_m": 0.2257
+  },
+  {
+   "type": "proximite",
+   "ouvrages": [
+    "Remblais et soutènements ouest",
+    "Remblais et soutènements ouest"
+   ],
+   "faces": [
+    204,
+    222
+   ],
+   "xyz": [
+    -51.1526,
+    8.4321,
+    66.6583
+   ],
+   "voie": {
+    "id": "w949680064",
+    "nom": "",
+    "axe": [
+     -53.0907,
+     5.7749,
+     64.195
+    ],
+    "distance_xy_m": 3.289,
+    "hauteur_relative_m": 2.463
+   },
+   "paires": 3,
+   "ecart_z_med_m": 0.0,
+   "longueur_m": 1.005,
+   "intervalle_med_m": 0.19
+  },
+  {
+   "type": "proximite",
+   "ouvrages": [
+    "Remblais et soutènements ouest",
+    "Remblais et soutènements ouest"
+   ],
+   "faces": [
+    296,
+    314
+   ],
+   "xyz": [
+    -57.1332,
+    2.9826,
+    66.6583
+   ],
+   "voie": {
+    "id": "w949680064",
+    "nom": "",
+    "axe": [
+     -53.0548,
+     5.6458,
+     64.195
+    ],
+    "distance_xy_m": 4.871,
+    "hauteur_relative_m": 2.463
+   },
+   "paires": 3,
+   "ecart_z_med_m": 0.0,
+   "longueur_m": 1.005,
+   "intervalle_med_m": 0.19
+  },
+  {
+   "type": "proximite",
+   "ouvrages": [
+    "Tour du Roy • enceinte et parapet",
+    "Tour du Roy • enceinte et parapet"
+   ],
+   "faces": [
+    388,
+    406
+   ],
+   "xyz": [
+    42.178,
+    -118.3029,
+    9.9817
+   ],
+   "voie": {
+    "id": "w71128549",
+    "nom": "Boulevard de l'Avancée",
+    "axe": [
+     41.0503,
+     -113.815,
+     8.4144
+    ],
+    "distance_xy_m": 4.627,
+    "hauteur_relative_m": 1.567
+   },
+   "paires": 3,
+   "ecart_z_med_m": 0.0,
+   "longueur_m": 1.005,
+   "intervalle_med_m": 0.39
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Courtines et mâchicoulis",
+    "Courtines et mâchicoulis"
+   ],
+   "faces": [
+    3038,
+    3076
+   ],
+   "xyz": [
+    110.496,
+    -98.5919,
+    15.5683
+   ],
+   "voie": null,
+   "paires": 30,
+   "ecart_z_med_m": 0.0002,
+   "surface_20cm_m2": 0.3881,
+   "surface_3cm_m2": 0.3881
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "V42 • 05 · Parapet et couvertines",
+    "V42 • 05 · Parapet et couvertines"
+   ],
+   "faces": [
+    2332,
+    2338
+   ],
+   "xyz": [
+    45.8857,
+    49.5028,
+    55.8325
+   ],
+   "voie": null,
+   "paires": 471,
+   "ecart_z_med_m": 0.135,
+   "surface_20cm_m2": 5.5295,
+   "surface_3cm_m2": 0.2941
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    7997,
+    20881
+   ],
+   "xyz": [
+    46.799,
+    -28.1077,
+    49.7847
+   ],
+   "voie": null,
+   "paires": 9,
+   "ecart_z_med_m": 0.0417,
+   "surface_20cm_m2": 0.1332,
+   "surface_3cm_m2": 0.0758
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murs • 048.0 • M58"
+   ],
+   "faces": [
+    2282,
+    5
+   ],
+   "xyz": [
+    2.6295,
+    56.9137,
+    48.1343
+   ],
+   "voie": null,
+   "paires": 24,
+   "ecart_z_med_m": 0.0034,
+   "surface_20cm_m2": 0.0598,
+   "surface_3cm_m2": 0.0518
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    8697,
+    8707
+   ],
+   "xyz": [
+    68.7375,
+    -27.3301,
+    38.5335
+   ],
+   "voie": null,
+   "paires": 4,
+   "ecart_z_med_m": 0.0297,
+   "surface_20cm_m2": 0.0772,
+   "surface_3cm_m2": 0.0494
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    8357,
+    8367
+   ],
+   "xyz": [
+    36.6292,
+    -23.7135,
+    47.88
+   ],
+   "voie": null,
+   "paires": 2,
+   "ecart_z_med_m": 0.0,
+   "surface_20cm_m2": 0.043,
+   "surface_3cm_m2": 0.043
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    20171,
+    20181
+   ],
+   "xyz": [
+    50.9572,
+    -1.6675,
+    48.52
+   ],
+   "voie": null,
+   "paires": 2,
+   "ecart_z_med_m": 0.0,
+   "surface_20cm_m2": 0.0412,
+   "surface_3cm_m2": 0.0412
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    18001,
+    18011
+   ],
+   "xyz": [
+    41.8819,
+    13.8923,
+    46.86
+   ],
+   "voie": null,
+   "paires": 4,
+   "ecart_z_med_m": 0.0,
+   "surface_20cm_m2": 0.0411,
+   "surface_3cm_m2": 0.0411
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    3907,
+    3913
+   ],
+   "xyz": [
+    -18.5823,
+    -91.8723,
+    35.6034
+   ],
+   "voie": null,
+   "paires": 2,
+   "ecart_z_med_m": 0.0034,
+   "surface_20cm_m2": 0.0408,
+   "surface_3cm_m2": 0.0408
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    20801,
+    20811
+   ],
+   "xyz": [
+    47.2334,
+    -7.7454,
+    48.43
+   ],
+   "voie": null,
+   "paires": 2,
+   "ecart_z_med_m": 0.0,
+   "surface_20cm_m2": 0.0406,
+   "surface_3cm_m2": 0.0406
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    2118,
+    2128
+   ],
+   "xyz": [
+    -5.6542,
+    -92.4085,
+    33.2757
+   ],
+   "voie": null,
+   "paires": 2,
+   "ecart_z_med_m": 0.0206,
+   "surface_20cm_m2": 0.0671,
+   "surface_3cm_m2": 0.0268
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    10043,
+    10053
+   ],
+   "xyz": [
+    87.1136,
+    7.3566,
+    35.3904
+   ],
+   "voie": null,
+   "paires": 2,
+   "ecart_z_med_m": 0.0813,
+   "surface_20cm_m2": 0.0457,
+   "surface_3cm_m2": 0.0136
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    6012,
+    6018
+   ],
+   "xyz": [
+    47.4453,
+    -64.5387,
+    34.6046
+   ],
+   "voie": null,
+   "paires": 2,
+   "ecart_z_med_m": 0.0646,
+   "surface_20cm_m2": 0.0445,
+   "surface_3cm_m2": 0.0135
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    1592,
+    1602
+   ],
+   "xyz": [
+    -59.6555,
+    -77.9172,
+    22.0104
+   ],
+   "voie": null,
+   "paires": 2,
+   "ecart_z_med_m": 0.0477,
+   "surface_20cm_m2": 0.0404,
+   "surface_3cm_m2": 0.0135
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    4458,
+    4806
+   ],
+   "xyz": [
+    -51.9851,
+    -37.0372,
+    52.8401
+   ],
+   "voie": null,
+   "paires": 3,
+   "ecart_z_med_m": 0.1782,
+   "surface_20cm_m2": 0.0631,
+   "surface_3cm_m2": 0.0133
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    2046,
+    2056
+   ],
+   "xyz": [
+    -20.9978,
+    -93.8661,
+    33.5822
+   ],
+   "voie": null,
+   "paires": 2,
+   "ecart_z_med_m": 0.0422,
+   "surface_20cm_m2": 0.051,
+   "surface_3cm_m2": 0.0111
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    13301,
+    13311
+   ],
+   "xyz": [
+    85.0339,
+    30.5781,
+    33.0833
+   ],
+   "voie": null,
+   "paires": 2,
+   "ecart_z_med_m": 0.0677,
+   "surface_20cm_m2": 0.0421,
+   "surface_3cm_m2": 0.0111
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    3865,
+    3871
+   ],
+   "xyz": [
+    -22.4491,
+    -91.6395,
+    35.4474
+   ],
+   "voie": null,
+   "paires": 2,
+   "ecart_z_med_m": 0.133,
+   "surface_20cm_m2": 0.0445,
+   "surface_3cm_m2": 0.0044
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    2056,
+    2062
+   ],
+   "xyz": [
+    -20.9964,
+    -94.8544,
+    32.3802
+   ],
+   "voie": null,
+   "paires": 2,
+   "ecart_z_med_m": 0.1292,
+   "surface_20cm_m2": 0.0408,
+   "surface_3cm_m2": 0.0022
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "V56 • 27 · Chaperons de rive",
+    "V56 • 27 · Chaperons de rive"
+   ],
+   "faces": [
+    672,
+    690
+   ],
+   "xyz": [
+    43.1387,
+    0.4743,
+    76.5625
+   ],
+   "voie": null,
+   "paires": 240,
+   "ecart_z_med_m": 0.1758,
+   "surface_20cm_m2": 4.3504,
+   "surface_3cm_m2": 0.0
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "V56 • 27 · Chaperons de rive",
+    "V56 • 27 · Chaperons de rive"
+   ],
+   "faces": [
+    2346,
+    2364
+   ],
+   "xyz": [
+    47.1802,
+    10.5877,
+    76.5625
+   ],
+   "voie": null,
+   "paires": 246,
+   "ecart_z_med_m": 0.1758,
+   "surface_20cm_m2": 3.785,
+   "surface_3cm_m2": 0.0
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Tour du Roy • enceinte et parapet",
+    "Tour du Roy • enceinte et parapet"
+   ],
+   "faces": [
+    472,
+    490
+   ],
+   "xyz": [
+    44.4799,
+    -125.2196,
+    13.905
+   ],
+   "voie": null,
+   "paires": 6,
+   "ecart_z_med_m": 0.2,
+   "surface_20cm_m2": 0.0459,
+   "surface_3cm_m2": 0.0
+  },
+  {
+   "type": "recouvrement",
+   "ouvrages": [
+    "Tour du Roy • enceinte et parapet",
+    "Tour du Roy • enceinte et parapet"
+   ],
+   "faces": [
+    514,
+    532
+   ],
+   "xyz": [
+    49.0374,
+    -123.6359,
+    13.905
+   ],
+   "voie": null,
+   "paires": 6,
+   "ecart_z_med_m": 0.2,
+   "surface_20cm_m2": 0.0459,
+   "surface_3cm_m2": 0.0
+  },
+  {
+   "type": "proximite",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    19571,
+    19641
+   ],
+   "xyz": [
+    8.2227,
+    -42.7372,
+    44.66
+   ],
+   "voie": null,
+   "paires": 4,
+   "ecart_z_med_m": 0.0,
+   "longueur_m": 2.6228,
+   "intervalle_med_m": 0.266
+  },
+  {
+   "type": "proximite",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    19551,
+    19661
+   ],
+   "xyz": [
+    7.761,
+    -41.28,
+    44.6601
+   ],
+   "voie": null,
+   "paires": 3,
+   "ecart_z_med_m": 0.0012,
+   "longueur_m": 2.0304,
+   "intervalle_med_m": 0.3255
+  },
+  {
+   "type": "proximite",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    240,
+    5511
+   ],
+   "xyz": [
+    47.3119,
+    -78.3816,
+    19.7289
+   ],
+   "voie": null,
+   "paires": 2,
+   "ecart_z_med_m": 0.1001,
+   "longueur_m": 1.3368,
+   "intervalle_med_m": 0.2579
+  },
+  {
+   "type": "proximite",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    19531,
+    19691
+   ],
+   "xyz": [
+    7.9992,
+    -38.8713,
+    44.6658
+   ],
+   "voie": null,
+   "paires": 1,
+   "ecart_z_med_m": 0.0115,
+   "longueur_m": 1.2363,
+   "intervalle_med_m": 0.2867
+  },
+  {
+   "type": "proximite",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    215,
+    5416
+   ],
+   "xyz": [
+    40.7703,
+    -80.5325,
+    22.6875
+   ],
+   "voie": null,
+   "paires": 1,
+   "ecart_z_med_m": 0.1471,
+   "longueur_m": 1.1398,
+   "intervalle_med_m": 0.3165
+  },
+  {
+   "type": "proximite",
+   "ouvrages": [
+    "Remblais et soutènements ouest",
+    "Remblais et soutènements ouest"
+   ],
+   "faces": [
+    42,
+    60
+   ],
+   "xyz": [
+    -42.5824,
+    -7.9954,
+    66.6583
+   ],
+   "voie": null,
+   "paires": 3,
+   "ecart_z_med_m": 0.0,
+   "longueur_m": 1.005,
+   "intervalle_med_m": 0.19
+  },
+  {
+   "type": "proximite",
+   "ouvrages": [
+    "Remblais et soutènements ouest",
+    "Remblais et soutènements ouest"
+   ],
+   "faces": [
+    96,
+    114
+   ],
+   "xyz": [
+    -42.7166,
+    5.2378,
+    66.6583
+   ],
+   "voie": null,
+   "paires": 3,
+   "ecart_z_med_m": 0.0,
+   "longueur_m": 1.005,
+   "intervalle_med_m": 0.19
+  },
+  {
+   "type": "proximite",
+   "ouvrages": [
+    "Remblais et soutènements ouest",
+    "Remblais et soutènements ouest"
+   ],
+   "faces": [
+    150,
+    168
+   ],
+   "xyz": [
+    -45.9681,
+    8.0562,
+    66.6583
+   ],
+   "voie": null,
+   "paires": 3,
+   "ecart_z_med_m": 0.0,
+   "longueur_m": 1.005,
+   "intervalle_med_m": 0.19
+  },
+  {
+   "type": "proximite",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    1966,
+    16951
+   ],
+   "xyz": [
+    -100.4494,
+    16.7178,
+    39.1307
+   ],
+   "voie": null,
+   "paires": 1,
+   "ecart_z_med_m": 0.0351,
+   "longueur_m": 0.9483,
+   "intervalle_med_m": 0.2349
+  },
+  {
+   "type": "proximite",
+   "ouvrages": [
+    "Murs • 049.0 • M27",
+    "Murs • 049.0 • M27"
+   ],
+   "faces": [
+    2,
+    20
+   ],
+   "xyz": [
+    0.2503,
+    54.6813,
+    48.6656
+   ],
+   "voie": null,
+   "paires": 4,
+   "ecart_z_med_m": 0.0687,
+   "longueur_m": 0.7641,
+   "intervalle_med_m": 0.2285
+  },
+  {
+   "type": "proximite",
+   "ouvrages": [
+    "Murets, terrasses et garde-corps",
+    "Murets, terrasses et garde-corps"
+   ],
+   "faces": [
+    19561,
+    19651
+   ],
+   "xyz": [
+    7.9601,
+    -42.0145,
+    44.66
+   ],
+   "voie": null,
+   "paires": 1,
+   "ecart_z_med_m": 0.0,
+   "longueur_m": 0.754,
+   "intervalle_med_m": 0.3133
+  }
+ ],
+ "triangles_par_ouvrage": {
+  "Courtines et mâchicoulis": 646,
+  "Murets, terrasses et garde-corps": 4989,
+  "Murs • 000.0 • Saint-Pierre": 75,
+  "Murs • 001.0 • Grande Rue": 72,
+  "Murs • 002.0 • Grande Rue": 156,
+  "Murs • 003.0 • Jardin sud": 388,
+  "Murs • 004.0 • Jardin sud": 50,
+  "Murs • 005.0 • M153": 22,
+  "Murs • 006.0 • M177": 31,
+  "Murs • 007.0 • M174": 27,
+  "Murs • 008.0 • M79": 119,
+  "Murs • 009.0 • M84": 44,
+  "Murs • 010.0 • M84": 91,
+  "Murs • 011.0 • M60": 82,
+  "Murs • 012.0 • M98": 58,
+  "Murs • 013.0 • M133": 28,
+  "Murs • 014.0 • M66": 204,
+  "Murs • 015.0 • M125": 51,
+  "Murs • 016.0 • M03": 149,
+  "Murs • 017.0 • M179": 17,
+  "Murs • 018.0 • M139": 84,
+  "Murs • 019.0 • M11": 50,
+  "Murs • 020.0 • M37": 48,
+  "Murs • 021.0 • M104": 51,
+  "Murs • 022.0 • M89": 113,
+  "Murs • 023.0 • M01": 305,
+  "Murs • 024.0 • M02": 399,
+  "Murs • 025.0 • M87": 101,
+  "Murs • 026.0 • M158": 16,
+  "Murs • 027.0 • M68": 89,
+  "Murs • 028.0 • M61": 324,
+  "Murs • 029.0 • M59": 274,
+  "Murs • 030.0 • M134": 35,
+  "Murs • 031.0 • M56": 62,
+  "Murs • 032.0 • M56": 90,
+  "Murs • 033.0 • M74": 129,
+  "Murs • 034.0 • M74": 33,
+  "Murs • 035.0 • M100": 71,
+  "Murs • 036.0 • M76": 117,
+  "Murs • 037.0 • M143": 34,
+  "Murs • 038.0 • M101": 112,
+  "Murs • 039.0 • M170": 35,
+  "Murs • 040.0 • M142": 28,
+  "Murs • 041.0 • M67": 169,
+  "Murs • 042.0 • M69": 41,
+  "Murs • 043.0 • M162": 81,
+  "Murs • 044.0 • M62": 162,
+  "Murs • 045.0 • M62": 47,
+  "Murs • 046.0 • M64": 40,
+  "Murs • 047.0 • M64": 81,
+  "Murs • 048.0 • M58": 29,
+  "Murs • 049.0 • M27": 80,
+  "Murs • 050.0 • M144": 31,
+  "Murs • 051.0 • M26": 33,
+  "Murs • 052.0 • M97": 33,
+  "Murs • 053.0 • M04": 212,
+  "Murs • 054.0 • M110": 37,
+  "Murs • 055.0 • M155": 4,
+  "Murs • 056.0 • M70": 171,
+  "Murs • 057.0 • M112": 60,
+  "Murs • 058.0 • M108": 82,
+  "Murs • 059.0 • M105": 54,
+  "Murs • 060.0 • M131": 42,
+  "Murs • 061.0 • M59": 120,
+  "Murs • 062.0 • M95": 36,
+  "Murs • 063.0 • M83": 48,
+  "Murs • 064.0 • M83": 47,
+  "Murs • 065.0 • M60": 129,
+  "Murs • 066.0 • M107": 63,
+  "Murs • 067.0 • M111": 69,
+  "Murs • 068.0 • M107": 44,
+  "Murs • 069.0 • M102": 67,
+  "Murs • 070.0 • M77": 54,
+  "Murs • 071.0 • M78": 103,
+  "Murs • 072.0 • M78": 52,
+  "Murs • 073.0 • M77": 23,
+  "Murs • 074.0 • M77": 34,
+  "Murs • 075.0 • M77": 50,
+  "Murs • 076.0 • M180": 37,
+  "Murs • 077.0 • M103": 62,
+  "Murs • 078.0 • M157": 31,
+  "Murs • 079.0 • M93": 48,
+  "Murs • 080.0 • M29": 24,
+  "Murs • 081.0 • M106": 19,
+  "Murs • 082.0 • M106": 48,
+  "Murs • 083.0 • M75": 61,
+  "Murs • 084.0 • M168": 38,
+  "Murs • 085.0 • M75": 44,
+  "Murs • 086.0 • M121": 12,
+  "Murs • 087.0 • M123": 142,
+  "Murs • 088.0 • M80": 20,
+  "Murs • 089.0 • M14": 185,
+  "Murs • 090.0 • M05": 82,
+  "Murs • 092.0 • M132": 50,
+  "Murs • 094.0 • M119": 79,
+  "Murs • 095.0 • M23": 45,
+  "Murs • 096.0 • M140": 15,
+  "Murs • 097.0 • M09": 73,
+  "Murs • 098.0 • M32": 33,
+  "Murs • 099.0 • M28": 23,
+  "Murs • 100.0 • M135": 39,
+  "Murs • 101.0 • M149": 37,
+  "Murs • 102.0 • M148": 27,
+  "Murs • 103.0 • M33": 6,
+  "Murs • 103.1 • M33": 14,
+  "Murs • 104.0 • M130": 45,
+  "Murs • 105.0 • M10": 127,
+  "Murs • 107.0 • M114": 67,
+  "Murs • 108.0 • M147": 23,
+  "Murs • 109.0 • M109": 10,
+  "Murs • 110.0 • M154": 30,
+  "Murs • 111.0 • M97": 48,
+  "Murs • 112.0 • M08": 98,
+  "Murs • 113.0 • M43": 113,
+  "Murs • 114.0 • M50": 19,
+  "Murs • 115.0 • M136": 37,
+  "Murs • 116.0 • M46": 54,
+  "Murs • 117.0 • M166": 16,
+  "Murs • 118.0 • M146": 77,
+  "Murs • 119.0 • M90": 97,
+  "Murs • 120.0 • M56": 36,
+  "Murs • 121.0 • M65": 50,
+  "Murs • 122.0 • M127": 36,
+  "Murs • 123.0 • M128": 37,
+  "Murs • 124.0 • M178": 57,
+  "Murs • 125.0 • Retour": 27,
+  "Remblais et soutènements ouest": 96,
+  "Saint-Pierre • Cimetière et garde-corps": 6,
+  "Sud • Chaperons à coupe commune": 1289,
+  "Tour du Roy • enceinte et parapet": 78,
+  "V29 • Parement • aile du soutènement": 6,
+  "V29 • Parement • escalier du palier": 112,
+  "V29 • Parement • parapet du Châtelet": 432,
+  "V29 • Parement • perron à deux niveaux": 78,
+  "V29 • Parement • rive de la première volée": 64,
+  "V41 • Bastion • chape du parapet": 674,
+  "V42 • 05 · Parapet et couvertines": 786,
+  "V56 • 27 · Chaperons de rive": 1076,
+  "V57 • Gabriel • Couvrement de la courtine": 193,
+  "V57 • Jardin sud • Chaperons et joints d’angle": 493,
+  "V64 • Saint-Pierre • Joue et quatre chaperons": 32
+ },
+ "scene": "7ad99d5744d4e55dc46d945cc0a88bad77876aa3485d63f76c14f6d2a9a791cf",
+ "licence": "Axes adaptés du projet • © contributeurs OpenStreetMap, ODbL 1.0 • https://www.openstreetmap.org/copyright",
+ "methode": "Sélection des chaperons par nom et matériau sur les maillages évalués, sans instanciation. Triangles montants d’au moins 5 cm². Les recouvrements sont additionnés par paires de faces, puis par proximité spatiale de 76 cm et par paire de maillages. Les seuils de 3 et 20 cm portent sur la distance verticale entre surfaces. Les contacts élémentaires inférieurs à 1 cm² et les groupes sous 400 cm² sont ignorés. Filtre des consoles et fondations basses de la courtine et des sépultures de Saint-Pierre. Rives opposées de 18 cm au moins, écart angulaire sous 8°, intervalle de 2 à 44 cm, dénivelé maximal 20 cm, intervalle libre en son centre, longueur cumulée minimale 75 cm. Rattachement indicatif au point de voie le plus proche à moins de 6 m en plan et de −40 cm à +2,5 m en hauteur relative. Une jonction ou un joint de construction peut déclencher le contrôle. Un ouvrage sans chaperon identifiable peut lui échapper."
+}

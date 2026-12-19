@@ -1,0 +1,35 @@
+{
+ "scene": "7ad99d5744d4e55dc46d945cc0a88bad77876aa3485d63f76c14f6d2a9a791cf",
+ "ouvrages": {
+  "V65 • Tablette du jardin haut": {
+   "surface_m2": 8.30127,
+   "recouvrement_interne_m2": 0.0,
+   "trous_interieurs": 0,
+   "coupes_completes": 785,
+   "sondes": 3925,
+   "coupes_incompletes": 0,
+   "exemples": [],
+   "difference_max_aux_bords_m": 0.29852
+  },
+  "V65 • Tablette des Poulains • Ouest": {
+   "surface_m2": 2.36626,
+   "recouvrement_interne_m2": 0.0,
+   "trous_interieurs": 0,
+   "coupes_completes": 215,
+   "sondes": 1075,
+   "coupes_incompletes": 0,
+   "exemples": [],
+   "difference_max_aux_bords_m": 0.00443
+  },
+  "V65 • Tablette des Poulains • Est": {
+   "surface_m2": 1.65641,
+   "recouvrement_interne_m2": 0.0,
+   "trous_interieurs": 0,
+   "coupes_completes": 150,
+   "sondes": 750,
+   "coupes_incompletes": 0,
+   "exemples": [],
+   "difference_max_aux_bords_m": 0.00471
+  }
+ }
+}

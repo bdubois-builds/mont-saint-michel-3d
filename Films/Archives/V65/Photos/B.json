@@ -1,0 +1,36 @@
+{
+ "id": "B",
+ "titre": "La ruelle de l’Église",
+ "lieu": "Passages",
+ "plan": "P027",
+ "image": 767,
+ "eye": [
+  108.38743,
+  2.84638,
+  22.4894
+ ],
+ "look": [
+  108.43,
+  5.78,
+  20.34
+ ],
+ "mm": 20,
+ "light": "matin",
+ "ev": 0.49,
+ "secondes": 87.22,
+ "blender": "4.5.17 LTS",
+ "spp": 80,
+ "taille": [
+  3840,
+  2160
+ ],
+ "octets": 3577192,
+ "soleil": [
+  -56.0,
+  47.856
+ ],
+ "ciel": "kloofendal_48d_partly_cloudy",
+ "exposition": 0.6000000238418579,
+ "sha256": "0123bedd8af93095565e7fff40d4832fb9ea9247aec627700fdbc2c6eb0f0bc0",
+ "scene": "7ad99d5744d4e55dc46d945cc0a88bad77876aa3485d63f76c14f6d2a9a791cf"
+}

@@ -1,0 +1,36 @@
+{
+ "id": "F",
+ "titre": "La courtine du chemin de ronde",
+ "lieu": "Passages",
+ "plan": "P009",
+ "image": 523,
+ "eye": [
+  56.70969,
+  -117.57816,
+  16.28304
+ ],
+ "look": [
+  54.7635,
+  -116.9747,
+  15.8055
+ ],
+ "mm": 24,
+ "light": "matin",
+ "ev": 0.18,
+ "secondes": 108.95,
+ "blender": "4.5.17 LTS",
+ "spp": 80,
+ "taille": [
+  3840,
+  2160
+ ],
+ "octets": 5187996,
+ "soleil": [
+  -56.0,
+  47.856
+ ],
+ "ciel": "kloofendal_48d_partly_cloudy",
+ "exposition": 0.28999999165534973,
+ "sha256": "4ade4f9b44710d4daba4bed627180af15bd7c8174a3df59ca56876a5a49eb038",
+ "scene": "3310469f30f9a6ca6a484885693e0a429c48583c689ae87f094d60e8934b7087"
+}

@@ -1,0 +1,36 @@
+{
+ "id": "G",
+ "titre": "Le retour du parapet",
+ "lieu": "Passages",
+ "plan": "P009",
+ "image": 394,
+ "eye": [
+  62.51411,
+  -113.86826,
+  16.44528
+ ],
+ "look": [
+  63.6673,
+  -115.2189,
+  15.9323
+ ],
+ "mm": 24,
+ "light": "matin",
+ "ev": 0.18,
+ "secondes": 71.18,
+ "blender": "4.5.17 LTS",
+ "spp": 80,
+ "taille": [
+  3840,
+  2160
+ ],
+ "octets": 2943912,
+ "soleil": [
+  -56.0,
+  47.856
+ ],
+ "ciel": "kloofendal_48d_partly_cloudy",
+ "exposition": 0.28999999165534973,
+ "sha256": "f6d4cfa3089ca3d6c3a5f422703623739acceda71040f3549a455423634fda40",
+ "scene": "7ad99d5744d4e55dc46d945cc0a88bad77876aa3485d63f76c14f6d2a9a791cf"
+}

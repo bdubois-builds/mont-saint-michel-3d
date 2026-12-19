@@ -1,0 +1,686 @@
+{
+ "scene": "7ad99d5744d4e55dc46d945cc0a88bad77876aa3485d63f76c14f6d2a9a791cf",
+ "vertical": {
+  "voies": 348,
+  "longueur": 2740.085,
+  "stations": 27933,
+  "sondages": 139665,
+  "alertes": 29,
+  "prioritaires": 0,
+  "etat": {
+   "libre": 319,
+   "a_verifier": 29
+  },
+  "classe": {
+   "pente": 29
+  },
+  "objets": 1053,
+  "bandes": {
+   "axe": {
+    "sol": 27577,
+    "pente": 356
+   },
+   "gauche": {
+    "sol": 27582,
+    "pente": 351
+   },
+   "droite": {
+    "sol": 27547,
+    "pente": 386
+   },
+   "rive_gauche": {
+    "sol": 25074,
+    "haut": 2453,
+    "pente": 358,
+    "vegetation": 36,
+    "vide": 3,
+    "bas": 9
+   },
+   "rive_droite": {
+    "haut": 2767,
+    "sol": 24727,
+    "pente": 391,
+    "vegetation": 4,
+    "vide": 34,
+    "bas": 10
+   }
+  }
+ },
+ "raccords": {
+  "voies": 348,
+  "raccords": 355,
+  "composantes": 1,
+  "segments_doubles": 0,
+  "bandes": {
+   "libre": 350,
+   "pente_ou_vegetation": 5
+  },
+  "etats": {
+   "continu": 355
+  },
+  "types": {
+   "embranchement": 60,
+   "bout_a_bout": 294,
+   "croisement": 1
+  },
+  "extremites_liees": 664,
+  "terminaisons": 32,
+  "raccords_absents": 0,
+  "nouveaux_raccords": 0
+ },
+ "cibles": [
+  {
+   "voie": "w948635360",
+   "avant": {
+    "classe": "haut",
+    "station": 24,
+    "xyz": [
+     94.6198,
+     -21.658,
+     27.4628
+    ],
+    "bande": "droite",
+    "objet": "V24 • 04   Croix et emmarchement • arêtes",
+    "ecart": 0.4672,
+    "debut": 24,
+    "fin": 24,
+    "prioritaire": false
+   },
+   "apres": []
+  },
+  {
+   "voie": "w949028513",
+   "avant": {
+    "classe": "ressaut",
+    "station": 17,
+    "xyz": [
+     108.2716,
+     5.4828,
+     19.7819
+    ],
+    "bande": "droite",
+    "objet": "Pavés et marches • réseau public",
+    "ecart": -0.2721,
+    "debut": 17,
+    "fin": 17,
+    "prioritaire": false
+   },
+   "apres": [],
+   "sondes": [
+    [
+     108.57563,
+     5.39629,
+     19.84198
+    ],
+    [
+     108.57131,
+     5.49581,
+     19.78185
+    ]
+   ],
+   "altitudes": [
+    19.91524,
+    19.75399
+   ],
+   "objets": [
+    "Marches • pierres et nez adoucis",
+    "V65 • Ruelle de l’Église • pierre de retour"
+   ],
+   "saut_m": -0.16125
+  },
+  {
+   "voie": "w949681037",
+   "avant": {
+    "classe": "ressaut",
+    "station": 4,
+    "xyz": [
+     -34.4228,
+     33.6766,
+     59.5501
+    ],
+    "bande": "gauche",
+    "objet": "Marches • pierres et nez adoucis",
+    "ecart": -0.2785,
+    "debut": 4,
+    "fin": 4,
+    "prioritaire": false
+   },
+   "apres": [],
+   "sondes": [
+    [
+     -34.20753,
+     33.44722,
+     59.65028
+    ],
+    [
+     -34.29285,
+     33.40623,
+     59.55006
+    ]
+   ],
+   "altitudes": [
+    59.85488,
+    59.6637
+   ],
+   "objets": [
+    "Pavés des venelles et courtines • 5.001",
+    "Marches • pierres et nez adoucis"
+   ],
+   "saut_m": -0.19117
+  },
+  {
+   "voie": "w949712892",
+   "avant": {
+    "classe": "ressaut",
+    "station": 23,
+    "xyz": [
+     -33.992,
+     33.649,
+     59.9151
+    ],
+    "bande": "gauche",
+    "objet": "Marches • pierres et nez adoucis",
+    "ecart": -0.2652,
+    "debut": 23,
+    "fin": 23,
+    "prioritaire": false
+   },
+   "apres": [],
+   "sondes": [
+    [
+     -34.229,
+     33.44093,
+     59.92832
+    ],
+    [
+     -34.26753,
+     33.53043,
+     59.91515
+    ]
+   ],
+   "altitudes": [
+    59.83923,
+    59.66307
+   ],
+   "objets": [
+    "Pavés et marches • réseau public",
+    "Marches • pierres et nez adoucis"
+   ],
+   "saut_m": -0.17616
+  },
+  {
+   "voie": "w949713956",
+   "avant": {
+    "classe": "ressaut",
+    "station": 13,
+    "xyz": [
+     -37.152,
+     32.3756,
+     58.2196
+    ],
+    "bande": "droite",
+    "objet": "V26 • Jardin haut • parement sous la promenade",
+    "ecart": 0.2502,
+    "debut": 13,
+    "fin": 13,
+    "prioritaire": false
+   },
+   "apres": [],
+   "sondes": [
+    [
+     -37.13667,
+     32.68892,
+     58.22637
+    ],
+    [
+     -37.22589,
+     32.66637,
+     58.21964
+    ]
+   ],
+   "altitudes": [
+    58.23118,
+    58.23422
+   ],
+   "objets": [
+    "Pavés et marches • réseau public",
+    "Pierres de sentier • 4"
+   ],
+   "saut_m": 0.00304
+  }
+ ],
+ "changements": [
+  {
+   "voie": "w41669746",
+   "avant": [
+    {
+     "classe": "pente",
+     "station": 11,
+     "xyz": [
+      -15.0626,
+      -55.6469,
+      34.9525
+     ],
+     "bande": "droite",
+     "objet": "Pavés des venelles et courtines • 4",
+     "ecart": 0.0167,
+     "debut": 11,
+     "fin": 12,
+     "prioritaire": false
+    }
+   ],
+   "apres": [
+    {
+     "classe": "pente",
+     "station": 11,
+     "xyz": [
+      -15.0626,
+      -55.6469,
+      34.9525
+     ],
+     "bande": "droite",
+     "objet": "Pavés des venelles et courtines • 4.001",
+     "ecart": 0.0167,
+     "debut": 11,
+     "fin": 12,
+     "prioritaire": false
+    }
+   ]
+  },
+  {
+   "voie": "w211285902",
+   "avant": [
+    {
+     "classe": "pente",
+     "station": 39,
+     "xyz": [
+      2.8289,
+      -112.7601,
+      6.7808
+     ],
+     "bande": "droite",
+     "objet": "Pavés des venelles et courtines • 4",
+     "ecart": 0.0317,
+     "debut": 38,
+     "fin": 39,
+     "prioritaire": false
+    }
+   ],
+   "apres": [
+    {
+     "classe": "pente",
+     "station": 39,
+     "xyz": [
+      2.8289,
+      -112.7601,
+      6.7808
+     ],
+     "bande": "droite",
+     "objet": "Pavés des venelles et courtines • 4.001",
+     "ecart": 0.0317,
+     "debut": 38,
+     "fin": 39,
+     "prioritaire": false
+    }
+   ]
+  },
+  {
+   "voie": "w948635360",
+   "avant": [
+    {
+     "classe": "haut",
+     "station": 24,
+     "xyz": [
+      94.6198,
+      -21.658,
+      27.4628
+     ],
+     "bande": "droite",
+     "objet": "V24 • 04   Croix et emmarchement • arêtes",
+     "ecart": 0.4672,
+     "debut": 24,
+     "fin": 24,
+     "prioritaire": false
+    }
+   ],
+   "apres": []
+  },
+  {
+   "voie": "w948635361",
+   "avant": [
+    {
+     "classe": "pente",
+     "station": 21,
+     "xyz": [
+      98.4011,
+      -21.4961,
+      26.6459
+     ],
+     "bande": "gauche",
+     "objet": "Pavés des venelles et courtines • 4",
+     "ecart": -0.0021,
+     "debut": 21,
+     "fin": 22,
+     "prioritaire": false
+    }
+   ],
+   "apres": [
+    {
+     "classe": "pente",
+     "station": 21,
+     "xyz": [
+      98.4011,
+      -21.4961,
+      26.6459
+     ],
+     "bande": "gauche",
+     "objet": "Pavés des venelles et courtines • 4.001",
+     "ecart": -0.0021,
+     "debut": 21,
+     "fin": 22,
+     "prioritaire": false
+    }
+   ]
+  },
+  {
+   "voie": "w948956206",
+   "avant": [
+    {
+     "classe": "pente",
+     "station": 81,
+     "xyz": [
+      57.1361,
+      -117.8732,
+      14.6832
+     ],
+     "bande": "droite",
+     "objet": "Pavés des venelles et courtines • 4",
+     "ecart": 0.0085,
+     "debut": 81,
+     "fin": 82,
+     "prioritaire": false
+    }
+   ],
+   "apres": [
+    {
+     "classe": "pente",
+     "station": 81,
+     "xyz": [
+      57.1361,
+      -117.8732,
+      14.6832
+     ],
+     "bande": "droite",
+     "objet": "Pavés des venelles et courtines • 4.001",
+     "ecart": 0.0085,
+     "debut": 81,
+     "fin": 82,
+     "prioritaire": false
+    }
+   ]
+  },
+  {
+   "voie": "w948965564",
+   "avant": [
+    {
+     "classe": "pente",
+     "station": 9,
+     "xyz": [
+      97.1483,
+      -99.7924,
+      14.8892
+     ],
+     "bande": "droite",
+     "objet": "Pavés des venelles et courtines • 4",
+     "ecart": 0.0215,
+     "debut": 9,
+     "fin": 11,
+     "prioritaire": false
+    }
+   ],
+   "apres": [
+    {
+     "classe": "pente",
+     "station": 9,
+     "xyz": [
+      97.1483,
+      -99.7924,
+      14.8892
+     ],
+     "bande": "droite",
+     "objet": "Pavés des venelles et courtines • 4.001",
+     "ecart": 0.0215,
+     "debut": 9,
+     "fin": 11,
+     "prioritaire": false
+    }
+   ]
+  },
+  {
+   "voie": "w949028513",
+   "avant": [
+    {
+     "classe": "ressaut",
+     "station": 17,
+     "xyz": [
+      108.2716,
+      5.4828,
+      19.7819
+     ],
+     "bande": "droite",
+     "objet": "Pavés et marches • réseau public",
+     "ecart": -0.2721,
+     "debut": 17,
+     "fin": 17,
+     "prioritaire": false
+    }
+   ],
+   "apres": []
+  },
+  {
+   "voie": "w949649978",
+   "avant": [
+    {
+     "classe": "pente",
+     "station": 39,
+     "xyz": [
+      39.8349,
+      -103.1177,
+      18.3688
+     ],
+     "bande": "gauche",
+     "objet": "Pavés des venelles et courtines • 4",
+     "ecart": 0.0101,
+     "debut": 38,
+     "fin": 39,
+     "prioritaire": false
+    }
+   ],
+   "apres": [
+    {
+     "classe": "pente",
+     "station": 39,
+     "xyz": [
+      39.8349,
+      -103.1177,
+      18.3688
+     ],
+     "bande": "gauche",
+     "objet": "Pavés des venelles et courtines • 4.001",
+     "ecart": 0.0101,
+     "debut": 38,
+     "fin": 39,
+     "prioritaire": false
+    }
+   ]
+  },
+  {
+   "voie": "w949681037",
+   "avant": [
+    {
+     "classe": "ressaut",
+     "station": 4,
+     "xyz": [
+      -34.4228,
+      33.6766,
+      59.5501
+     ],
+     "bande": "gauche",
+     "objet": "Marches • pierres et nez adoucis",
+     "ecart": -0.2785,
+     "debut": 4,
+     "fin": 4,
+     "prioritaire": false
+    }
+   ],
+   "apres": []
+  },
+  {
+   "voie": "w949712892",
+   "avant": [
+    {
+     "classe": "ressaut",
+     "station": 23,
+     "xyz": [
+      -33.992,
+      33.649,
+      59.9151
+     ],
+     "bande": "gauche",
+     "objet": "Marches • pierres et nez adoucis",
+     "ecart": -0.2652,
+     "debut": 23,
+     "fin": 23,
+     "prioritaire": false
+    }
+   ],
+   "apres": []
+  },
+  {
+   "voie": "w949713956",
+   "avant": [
+    {
+     "classe": "ressaut",
+     "station": 13,
+     "xyz": [
+      -37.152,
+      32.3756,
+      58.2196
+     ],
+     "bande": "droite",
+     "objet": "V26 • Jardin haut • parement sous la promenade",
+     "ecart": 0.2502,
+     "debut": 13,
+     "fin": 13,
+     "prioritaire": false
+    }
+   ],
+   "apres": []
+  },
+  {
+   "voie": "w1416099780",
+   "avant": [
+    {
+     "classe": "pente",
+     "station": 38,
+     "xyz": [
+      -87.2102,
+      -66.8247,
+      12.6785
+     ],
+     "bande": "droite",
+     "objet": "Pavés des venelles et courtines • 4",
+     "ecart": 0.0097,
+     "debut": 37,
+     "fin": 38,
+     "prioritaire": false
+    }
+   ],
+   "apres": [
+    {
+     "classe": "pente",
+     "station": 38,
+     "xyz": [
+      -87.2102,
+      -66.8247,
+      12.6785
+     ],
+     "bande": "droite",
+     "objet": "Pavés des venelles et courtines • 4.001",
+     "ecart": 0.0097,
+     "debut": 37,
+     "fin": 38,
+     "prioritaire": false
+    }
+   ]
+  },
+  {
+   "voie": "w1416099781",
+   "avant": [
+    {
+     "classe": "pente",
+     "station": 287,
+     "xyz": [
+      -66.9296,
+      -64.8357,
+      21.2251
+     ],
+     "bande": "axe",
+     "objet": "Pavés des venelles et courtines • 4",
+     "ecart": 0.0133,
+     "debut": 286,
+     "fin": 287,
+     "prioritaire": false
+    }
+   ],
+   "apres": [
+    {
+     "classe": "pente",
+     "station": 287,
+     "xyz": [
+      -66.9296,
+      -64.8357,
+      21.2251
+     ],
+     "bande": "axe",
+     "objet": "Pavés des venelles et courtines • 4.001",
+     "ecart": 0.0133,
+     "debut": 286,
+     "fin": 287,
+     "prioritaire": false
+    }
+   ]
+  }
+ ],
+ "lateral": {
+  "voies": 348,
+  "stations": 27933,
+  "transversales": 83799,
+  "longitudinales": 27585,
+  "sondages": 111384,
+  "objets": 807,
+  "rayons_avec_contact": 0,
+  "groupes": 0,
+  "voies_avec_contact": 0,
+  "classes": {}
+ },
+ "camera": {
+  "plans": 50,
+  "images": 30436,
+  "objets": 862,
+  "intervalles": 30386,
+  "groupes": 552,
+  "signalees": 629,
+  "alertes": {
+   "traversee": 0,
+   "tete": 0,
+   "cadre_bouche": 0,
+   "centre_proche": 0,
+   "bord_proche": 66,
+   "sans_appui": 0,
+   "oeil_bas": 0,
+   "oeil_haut": 0,
+   "pente_forte": 564
+  }
+ }
+}
