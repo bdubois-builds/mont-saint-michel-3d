@@ -1,0 +1,182 @@
+{
+ "tour du Roy": {
+  "coupe_m": 10.9,
+  "lidar": {
+   "centre": [
+    43.7,
+    -119.28
+   ],
+   "rayon_m": 5.48,
+   "echos": 43,
+   "eqm_m": 0.11
+  },
+  "maquette": {
+   "centre": [
+    44.25,
+    -118.14
+   ],
+   "rayon_m": 7.14
+  },
+  "ecart_du_centre_m": 1.27,
+  "ecart_du_rayon_m": 1.66,
+  "plate_forme_m": {
+   "lidar": 17.21,
+   "maquette": 17.2
+  },
+  "couronne_m": {
+   "lidar": 22.41,
+   "maquette": 23.48
+  },
+  "pied_m": 5.9
+ },
+ "tour de l'Arcade": {
+  "coupe_m": 8.8,
+  "lidar": {
+   "centre": [
+    65.54,
+    -114.98
+   ],
+   "rayon_m": 9.13,
+   "echos": 83,
+   "eqm_m": 0.21
+  },
+  "maquette": {
+   "centre": [
+    63.69,
+    -113.81
+   ],
+   "rayon_m": 9.6
+  },
+  "ecart_du_centre_m": 2.19,
+  "ecart_du_rayon_m": 0.47,
+  "plate_forme_m": {
+   "lidar": 5.88,
+   "maquette": 14.96
+  },
+  "couronne_m": {
+   "lidar": 20.42,
+   "maquette": 19.95
+  },
+  "pied_m": 5.8
+ },
+ "tour de la Liberté": {
+  "coupe_m": 10.0,
+  "lidar": {
+   "centre": [
+    110.02,
+    -90.16
+   ],
+   "rayon_m": 8.65,
+   "echos": 213,
+   "eqm_m": 0.71
+  },
+  "maquette": {
+   "centre": [
+    109.23,
+    -90.46
+   ],
+   "rayon_m": 9.85
+  },
+  "ecart_du_centre_m": 0.84,
+  "ecart_du_rayon_m": 1.2,
+  "plate_forme_m": {
+   "lidar": 15.98,
+   "maquette": 15.23
+  },
+  "couronne_m": {
+   "lidar": 20.52,
+   "maquette": 22.13
+  },
+  "pied_m": 5.7
+ },
+ "tour Basse": {
+  "coupe_m": 8.5,
+  "lidar": {
+   "centre": [
+    136.16,
+    -34.05
+   ],
+   "rayon_m": 8.39,
+   "echos": 148,
+   "eqm_m": 0.13
+  },
+  "maquette": {
+   "centre": [
+    136.54,
+    -34.56
+   ],
+   "rayon_m": 8.76
+  },
+  "ecart_du_centre_m": 0.63,
+  "ecart_du_rayon_m": 0.38,
+  "plate_forme_m": {
+   "lidar": 12.58,
+   "maquette": 16.75
+  },
+  "couronne_m": {
+   "lidar": 17.58,
+   "maquette": 17.91
+  },
+  "pied_m": 5.2
+ },
+ "tour Cholet": {
+  "coupe_m": 9.9,
+  "lidar": {
+   "centre": [
+    129.98,
+    10.86
+   ],
+   "rayon_m": 10.59,
+   "echos": 81,
+   "eqm_m": 0.17
+  },
+  "maquette": {
+   "centre": [
+    132.7,
+    10.61
+   ],
+   "rayon_m": 9.52
+  },
+  "ecart_du_centre_m": 2.73,
+  "ecart_du_rayon_m": -1.08,
+  "plate_forme_m": {
+   "lidar": 27.12,
+   "maquette": 27.16
+  },
+  "couronne_m": {
+   "lidar": 29.45,
+   "maquette": 29.83
+  },
+  "pied_m": 4.9
+ },
+ "tour du Nord": {
+  "coupe_m": 29.5,
+  "lidar": {
+   "centre": [
+    77.97,
+    78.76
+   ],
+   "rayon_m": 7.0,
+   "echos": 209,
+   "eqm_m": 0.44
+  },
+  "maquette": {
+   "centre": [
+    78.32,
+    78.75
+   ],
+   "rayon_m": 8.53
+  },
+  "ecart_du_centre_m": 0.35,
+  "ecart_du_rayon_m": 1.53,
+  "plate_forme_m": {
+   "lidar": 36.8,
+   "maquette": 35.68
+  },
+  "couronne_m": {
+   "lidar": 36.8,
+   "maquette": 37.28
+  },
+  "pied_m": 9.4
+ }
+}

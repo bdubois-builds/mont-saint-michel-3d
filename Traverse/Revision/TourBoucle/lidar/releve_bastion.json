@@ -1,0 +1,304 @@
+{
+ "faces": {
+  "sud": {
+   "mur": {
+    "p0": [
+     134.664,
+     26.972
+    ],
+    "p1": [
+     142.394,
+     33.572
+    ],
+    "s_moyen": -1.712,
+    "pente": 0.0266,
+    "n": 57,
+    "eqm": 0.028
+   },
+   "rive_interieure": {
+    "p0": [
+     133.912,
+     27.808
+    ],
+    "p1": [
+     141.722,
+     34.319
+    ],
+    "s_moyen": -2.777,
+    "pente": 0.0382,
+    "n": 10,
+    "eqm": 0.043
+   },
+   "crete": {
+    "p0": [
+     134.413,
+     27.251
+    ],
+    "p1": [
+     142.304,
+     33.672
+    ],
+    "s_moyen": -1.967,
+    "pente": 0.0502,
+    "n": 11,
+    "eqm": 0.031
+   },
+   "rive_exterieure": {
+    "p0": [
+     135.283,
+     26.285
+    ],
+    "p1": [
+     142.746,
+     33.182
+    ],
+    "s_moyen": -0.987,
+    "pente": -0.0129,
+    "n": 8,
+    "eqm": 0.037
+   },
+   "z_crete": 20.31,
+   "z_rive_interieure": 19.76,
+   "z_rive_exterieure": 19.51,
+   "z_plateforme": 17.94,
+   "n_plateforme": 97,
+   "parement_n": 32,
+   "parement_z": [
+    17.19,
+    17.23,
+    17.29,
+    17.54
+   ],
+   "parement_s_median": -1.063,
+   "mur_z_max_sous_corbeaux": 15.1,
+   "z_pied": 5.11,
+   "epaisseur_en_tete": 1.79,
+   "encorbellement": 0.65
+  },
+  "est": {
+   "mur": {
+    "p0": [
+     142.239,
+     32.492
+    ],
+    "p1": [
+     143.557,
+     45.568
+    ],
+    "s_moyen": -1.055,
+    "pente": 0.0242,
+    "n": 90,
+    "eqm": 0.036
+   },
+   "rive_interieure": {
+    "p0": [
+     141.156,
+     32.575
+    ],
+    "p1": [
+     142.527,
+     45.647
+    ],
+    "s_moyen": -2.115,
+    "pente": 0.0283,
+    "n": 11,
+    "eqm": 0.057
+   },
+   "crete": {
+    "p0": [
+     141.901,
+     32.518
+    ],
+    "p1": [
+     143.351,
+     45.584
+    ],
+    "s_moyen": -1.328,
+    "pente": 0.0343,
+    "n": 13,
+    "eqm": 0.048
+   },
+   "rive_exterieure": {
+    "p0": [
+     142.974,
+     32.436
+    ],
+    "p1": [
+     144.225,
+     45.517
+    ],
+    "s_moyen": -0.351,
+    "pente": 0.0192,
+    "n": 8,
+    "eqm": 0.023
+   },
+   "z_crete": 20.27,
+   "z_rive_interieure": 19.79,
+   "z_rive_exterieure": 19.4,
+   "z_plateforme": 17.91,
+   "n_plateforme": 122,
+   "parement_n": 38,
+   "parement_z": [
+    17.19,
+    17.24,
+    17.32,
+    17.44
+   ],
+   "parement_s_median": -0.407,
+   "mur_z_max_sous_corbeaux": 14.67,
+   "z_pied": 4.73,
+   "epaisseur_en_tete": 1.76,
+   "encorbellement": 0.65
+  },
+  "nord": {
+   "mur": {
+    "p0": [
+     144.393,
+     44.799
+    ],
+    "p1": [
+     130.872,
+     46.249
+    ],
+    "s_moyen": -0.528,
+    "pente": 0.0258,
+    "n": 134,
+    "eqm": 0.029
+   },
+   "rive_interieure": {
+    "p0": [
+     144.294,
+     43.575
+    ],
+    "p1": [
+     130.793,
+     45.28
+    ],
+    "s_moyen": -1.628,
+    "pente": 0.0447,
+    "n": 14,
+    "eqm": 0.031
+   },
+   "crete": {
+    "p0": [
+     NaN,
+     NaN
+    ],
+    "p1": [
+     NaN,
+     NaN
+    ],
+    "s_moyen": NaN,
+    "pente": NaN,
+    "n": 0,
+    "eqm": NaN
+   },
+   "rive_exterieure": {
+    "p0": [
+     144.44,
+     45.377
+    ],
+    "p1": [
+     130.921,
+     46.863
+    ],
+    "s_moyen": 0.07,
+    "pente": 0.0285,
+    "n": 15,
+    "eqm": 0.051
+   },
+   "z_crete": 20.28,
+   "z_rive_interieure": 19.85,
+   "z_rive_exterieure": 19.56,
+   "z_plateforme": 17.9,
+   "n_plateforme": 128,
+   "parement_n": 42,
+   "parement_z": [
+    17.27,
+    17.34,
+    17.45,
+    17.68
+   ],
+   "parement_s_median": 0.075,
+   "mur_z_max_sous_corbeaux": 15.18,
+   "z_pied": 4.86,
+   "epaisseur_en_tete": 1.7,
+   "encorbellement": 0.6
+  },
+  "nord-ouest": {
+   "mur": {
+    "p0": [
+     131.568,
+     45.668
+    ],
+    "p1": [
+     123.106,
+     39.517
+    ],
+    "s_moyen": -1.179,
+    "pente": -0.0061,
+    "n": 80,
+    "eqm": 0.031
+   },
+   "rive_interieure": {
+    "p0": [
+     132.232,
+     44.744
+    ],
+    "p1": [
+     123.748,
+     38.622
+    ],
+    "s_moyen": -2.298,
+    "pente": -0.0025,
+    "n": 11,
+    "eqm": 0.047
+   },
+   "crete": {
+    "p0": [
+     131.677,
+     45.518
+    ],
+    "p1": [
+     123.318,
+     39.221
+    ],
+    "s_moyen": -1.453,
+    "pente": -0.0232,
+    "n": 11,
+    "eqm": 0.061
+   },
+   "rive_exterieure": {
+    "p0": [
+     131.248,
+     46.115
+    ],
+    "p1": [
+     122.69,
+     40.096
+    ],
+    "s_moyen": -0.547,
+    "pente": 0.0095,
+    "n": 12,
+    "eqm": 0.054
+   },
+   "z_crete": 20.37,
+   "z_rive_interieure": 19.88,
+   "z_rive_exterieure": 19.64,
+   "z_plateforme": 17.93,
+   "n_plateforme": 99,
+   "parement_n": 30,
+   "parement_z": [
+    17.48,
+    17.5,
+    17.55,
+    17.6
+   ],
+   "parement_s_median": -0.545,
+   "mur_z_max_sous_corbeaux": 15.5,
+   "z_pied": 5.96,
+   "epaisseur_en_tete": 1.75,
+   "encorbellement": 0.63
+  }
+ }
+}

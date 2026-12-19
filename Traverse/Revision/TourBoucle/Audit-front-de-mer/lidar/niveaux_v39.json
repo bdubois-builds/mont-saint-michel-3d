@@ -1,0 +1,62 @@
+{
+ "tour du Roy": {
+  "disque_interieur_median_m": {
+   "lidar": 17.2,
+   "maquette": 17.19
+  },
+  "p95_m": {
+   "lidar": 20.2,
+   "maquette": 22.59
+  }
+ },
+ "tour de la Liberté": {
+  "disque_interieur_median_m": {
+   "lidar": 12.91,
+   "maquette": 16.16
+  },
+  "p95_m": {
+   "lidar": 18.92,
+   "maquette": 19.11
+  }
+ },
+ "tour Basse": {
+  "disque_interieur_median_m": {
+   "lidar": 12.56,
+   "maquette": 16.76
+  },
+  "p95_m": {
+   "lidar": 16.79,
+   "maquette": 17.83
+  },
+  "rayon_du_parement_m": {
+   "lidar": 8.56,
+   "maquette": 9.1
+  }
+ },
+ "tour Cholet": {
+  "disque_interieur_median_m": {
+   "lidar": 18.09,
+   "maquette": 18.11
+  },
+  "p95_m": {
+   "lidar": 19.27,
+   "maquette": 28.38
+  }
+ },
+ "tour du Nord": {
+  "disque_interieur_median_m": {
+   "lidar": 35.53,
+   "maquette": 35.59
+  },
+  "p95_m": {
+   "lidar": 36.8,
+   "maquette": 36.69
+  }
+ },
+ "tour de l'Arcade": {
+  "sommet_m": {
+   "lidar": 24.06,
+   "maquette": 23.56
+  }
+ }
+}

@@ -1,0 +1,306 @@
+{
+ "version_de_depart": "Mont-V39.blend, sha256 8790991f39f391c8f132d29b0c880e7d8e1a3e20fc8444438c8b7f90b2507144",
+ "resultat": "Mont-V40.blend, 318 162 169 octets, sha256 38a9595b1f6ccc559be6a8e9773b57b12f4d3e218ffd12300fb6eaf058e0080e (non versé, se reconstruit avec tour_boucle.py)",
+ "repere": "Blender, 1 unité = 1 m, Z NGF-IGN69",
+ "releve_V39": {
+  "chemin_de_ronde_du_bastion_m": 18.0,
+  "tete_de_l_ancien_parapet_m": 19.05,
+  "epaisseur_de_l_ancien_parapet_m": 0.67,
+  "egout_de_l_ancienne_maison_m": 23.3,
+  "faitage_de_l_ancienne_maison_m": 27.3,
+  "nu_exterieur_du_mur_en_tete": [
+   [
+    135.9,
+    25.6
+   ],
+   [
+    143.45,
+    32.4
+   ],
+   [
+    144.45,
+    45.5
+   ],
+   [
+    130.9,
+    46.6
+   ],
+   [
+    122.4,
+    40.5
+   ]
+  ],
+  "emprise_OSM_du_logis": [
+   [
+    124.85,
+    34.77
+   ],
+   [
+    131.63,
+    29.68
+   ],
+   [
+    138.91,
+    34.49
+   ],
+   [
+    139.41,
+    39.16
+   ],
+   [
+    137.57,
+    41.55
+   ],
+   [
+    133.25,
+    41.88
+   ]
+  ]
+ },
+ "V40": {
+  "logis": {
+   "tete_des_murs_m": 21.05,
+   "rive_d_egout_m": 20.85,
+   "depart_du_coyau_m": 22.15,
+   "faitage_m": 28.3,
+   "largeur_des_murs_m": 10.64,
+   "souches": "une sur le faîtage, deux sortant des pans de croupe"
+  },
+  "parapet": {
+   "epaisseur_m": 1.84,
+   "encorbellement_m": 0.65,
+   "rive_interieure_m": 19.82,
+   "crete_m": 20.31,
+   "crete_au_nu_interieur_m": 0.8,
+   "rive_exterieure_m": 19.52,
+   "bas_du_parement_m": 17.25,
+   "source_epaisseur": "Gout 1910, t. 2, p. 571",
+   "source_profil": "LiDAR HD"
+  },
+  "mur": {
+   "tete_m": 17.25,
+   "corbeaux": "trois ressauts de 0,31 m, pas de 0,62 m",
+   "talus_de_pied": "0,55 m sous 7,60 m",
+   "canonnieres": 5,
+   "raccords": "retours de 1,7 m et 1,3 m vers les courtines de la maquette"
+  },
+  "guerite": {
+   "plan": "équerre posée sur les deux parapets",
+   "aile_nord_m": [
+    2.9,
+    1.86
+   ],
+   "aile_est_m": [
+    3.05,
+    1.86
+   ],
+   "appui_des_pans_de_bois_m": 19.6,
+   "egout_m": 21.21,
+   "tete_des_murs_m": 22.33,
+   "pente_des_appentis": 0.72
+  },
+  "objets": [
+   "V40 • Logis • murs de moellons",
+   "V40 • Logis • granit taillé",
+   "V40 • Logis • menuiseries",
+   "V40 • Logis • couverture d’ardoise",
+   "V40 • Logis • souches",
+   "V40 • Bastion • parapet",
+   "V40 • Bastion • chape du parapet",
+   "V40 • Bastion • linteaux des niches",
+   "V40 • Guérite de l’éperon",
+   "V40 • Guérite • couverture",
+   "V40 • Guérite • pans de bois",
+   "V40 • Guérite • chaînes d’angle",
+   "V40 • Bastion • mur",
+   "V40 • Bastion • corbeaux et chaînes",
+   "V40 • Bastion • pavé repris"
+  ],
+  "faces": 19280
+ },
+ "ancien_etat": {
+  "097   Bastion de la Tour Boucle": "masqué",
+  "Baies   ·   Bastion de la Tour Boucle": "masqué",
+  "Vitrage et détails · Baies   ·   Bastion de la Tour Boucle": "masqué",
+  "Joints debout • 097   Bastion de la Tour Boucle": "masqué",
+  "Courtines et mâchicoulis": 2232,
+  "Tours, échauguettes et clochetons": 252,
+  "Couverture · 097   Bastion de la Tour Boucle": "masqué",
+  "Couverture · Baies   ·   Bastion de la Tour Boucle": "masqué",
+  "Tours de l'est • assises et embrasures": 2792,
+  "Courtines • talus de fondation": 3467,
+  "Souches de cheminée • bourg": 80,
+  "V25 • Courtines • blocage": 1588,
+  "V25 • Archères • ébrasements": 176,
+  "V25 • Couvre-murs • granit": 440,
+  "V25 • Couvre-murs • granit • arêtes": 440,
+  "V25 • Archères • piédroits et linteaux • arêtes": 704,
+  "V25 • Moellons • chemin de ronde": 10008,
+  "V25 • Moellons • parement extérieur": 10232,
+  "Pavés et marches • réseau public": 218
+ },
+ "rendus": {
+  "avant": [
+   "07-tour-boucle-greve",
+   "08-tour-boucle-haut",
+   "17-boucle-depuis-le-sud",
+   "18-boucle-depuis-la-ronde",
+   "19-guerite-depuis-la-ronde",
+   "20-guerite-depuis-le-parapet",
+   "24-jonction-sud"
+  ],
+  "apres": [
+   "07-tour-boucle-greve",
+   "08-tour-boucle-haut",
+   "17-boucle-depuis-le-sud",
+   "18-boucle-depuis-la-ronde",
+   "19-guerite-depuis-la-ronde",
+   "20-guerite-depuis-le-parapet",
+   "21-guerite-contre-plongee",
+   "22-guerite-depuis-le-sud",
+   "23-croupe-depuis-l-eperon",
+   "24-jonction-sud",
+   "25-jonction-nord-ouest"
+  ],
+  "reglages": "Cycles sur processeur, 1 100 px, 14 échantillons, débruitage OIDN, scène allégée (voir outils/vues_legeres.py) ; le détail de chaque vue est dans le fichier .json voisin"
+ },
+ "lidar": {
+  "source": "IGN, LiDAR HD, dalle LHD_FXX_0367_6847, vol du 4 mars 2026, édition du 20 novembre 2026, Licence Ouverte 2.0",
+  "extrait": "lidar/boucle.npy : 59 152 points, x de 108 à 160 m et y de 12 à 60 m dans le repère de la maquette, lus par plages HTTP dans la dalle COPC",
+  "plate_forme_m": [
+   17.9,
+   17.94
+  ],
+  "mur_de_la_maquette_V39_trop_au_large_m": {
+   "sud": 1.97,
+   "est": 1.36,
+   "nord": 0.64,
+   "nord-ouest": 1.17
+  },
+  "faces": {
+   "sud": {
+    "mur_eqm_m": 0.028,
+    "echos_du_mur": 57,
+    "rive_interieure_m": 19.76,
+    "crete_m": 20.31,
+    "rive_exterieure_m": 19.51,
+    "bas_du_parement_m": 17.19,
+    "epaisseur_en_tete_m": 1.79,
+    "encorbellement_m": 0.65,
+    "pied_m": 5.11
+   },
+   "est": {
+    "mur_eqm_m": 0.036,
+    "echos_du_mur": 90,
+    "rive_interieure_m": 19.79,
+    "crete_m": 20.27,
+    "rive_exterieure_m": 19.4,
+    "bas_du_parement_m": 17.19,
+    "epaisseur_en_tete_m": 1.76,
+    "encorbellement_m": 0.65,
+    "pied_m": 4.73
+   },
+   "nord": {
+    "mur_eqm_m": 0.029,
+    "echos_du_mur": 134,
+    "rive_interieure_m": 19.85,
+    "crete_m": 20.28,
+    "rive_exterieure_m": 19.56,
+    "bas_du_parement_m": 17.27,
+    "epaisseur_en_tete_m": 1.7,
+    "encorbellement_m": 0.6,
+    "pied_m": 4.86
+   },
+   "nord-ouest": {
+    "mur_eqm_m": 0.031,
+    "echos_du_mur": 80,
+    "rive_interieure_m": 19.88,
+    "crete_m": 20.37,
+    "rive_exterieure_m": 19.64,
+    "bas_du_parement_m": 17.48,
+    "epaisseur_en_tete_m": 1.75,
+    "encorbellement_m": 0.63,
+    "pied_m": 5.96
+   }
+  },
+  "logis": {
+   "faitage_m": 28.3,
+   "rive_d_egout_m": 20.85,
+   "demi_largeur_aux_rives_m": 5.6,
+   "pente_des_longs_pans": "1,43 (55°) puis coyau de 0,96 (44°) sur les 1,30 m du bas",
+   "longueur_du_faitage_m": 8.54,
+   "pignon": "biais de 2,2 m sur la largeur",
+   "souche_du_faitage_m": 29.1,
+   "souches_de_croupe_m": 26.05
+  },
+  "guerite": {
+   "tete_des_murs_m": 22.38,
+   "aile_nord_m": [
+    2.9,
+    1.86
+   ],
+   "aile_est_m": [
+    3.05,
+    1.86
+   ],
+   "pente_des_appentis": 0.72
+  },
+  "courtines_de_la_maquette_trop_au_large_m": {
+   "sud": 0.9,
+   "nord-ouest": 1.2
+  },
+  "controle": {
+   "methode": "rayon vertical de chaque écho au-dessus de 19 m vers les ouvrages V40 ; écart = altitude de l'écho moins altitude de la surface ; la maquette garde sa plate-forme 7 cm au-dessus du relevé",
+   "apres": {
+    "parapet": {
+     "echos": 1722,
+     "mediane": -0.07,
+     "mediane_abs": 0.108,
+     "p90_abs": 0.242,
+     "part_sous_20cm": 0.836
+    },
+    "guérite": {
+     "echos": 270,
+     "mediane": -0.11,
+     "mediane_abs": 0.123,
+     "p90_abs": 2.139,
+     "part_sous_20cm": 0.611
+    },
+    "toit du logis": {
+     "echos": 2755,
+     "mediane": -0.007,
+     "mediane_abs": 0.095,
+     "p90_abs": 0.379,
+     "part_sous_20cm": 0.797
+    }
+   },
+   "avant_revision_484bc80": {
+    "parapet": {
+     "echos": 830,
+     "mediane": -0.387,
+     "mediane_abs": 0.422,
+     "p90_abs": 0.97,
+     "part_sous_20cm": 0.264
+    },
+    "guérite": {
+     "echos": 174,
+     "mediane": 0.195,
+     "mediane_abs": 0.376,
+     "p90_abs": 2.2,
+     "part_sous_20cm": 0.201
+    },
+    "toit du logis": {
+     "echos": 2176,
+     "mediane": 1.564,
+     "mediane_abs": 1.564,
+     "p90_abs": 2.413,
+     "part_sous_20cm": 0.001
+    }
+   },
+   "echos_sans_ouvrage_dessous": {
+    "avant": 1720,
+    "apres": 177
+   }
+  }
+ }
+}
