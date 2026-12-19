@@ -1,0 +1,62 @@
+{
+  "kloofendal_48d_partly_cloudy_puresky": {
+    "name": "kloofendal_48d_partly_cloudy_puresky",
+    "path": "Ciels/kloofendal_48d_partly_cloudy_puresky_4k.hdr",
+    "sha256": "3061c00a16ecae748e84fd6c44c04804f539c118bb66325db858bad87b11bf88",
+    "az": -34.233,
+    "alt": 47.856,
+    "mean": 0.46241578459739685,
+    "peak": 74608.84375,
+    "limit": 5.5668050026893665
+  },
+  "qwantani_morning_puresky": {
+    "name": "qwantani_morning_puresky",
+    "path": "Ciels/qwantani_morning_puresky_4k.hdr",
+    "sha256": "f896e72279e2bb294cfb7a5548181996d17c3810bb96761221eed2d8f393de73",
+    "az": -36.079,
+    "alt": 20.171,
+    "mean": 0.3943074941635132,
+    "peak": 147822.1875,
+    "limit": 3.0563330667018893
+  },
+  "kloofendal_28d_misty_puresky": {
+    "name": "kloofendal_28d_misty_puresky",
+    "path": "Ciels/kloofendal_28d_misty_puresky_4k.hdr",
+    "sha256": "18dd8b719b900b4397d36da13518276e24ce355b8d4c89fa8f27bf4d31c4f221",
+    "az": 10.767,
+    "alt": 28.521,
+    "mean": 1.0604761838912964,
+    "peak": 7419.41748046875,
+    "limit": 11.79523754119873
+  },
+  "kloppenheim_06_puresky": {
+    "name": "kloppenheim_06_puresky",
+    "path": "Ciels/kloppenheim_06_puresky_4k.hdr",
+    "sha256": "1bebd7cbbfb5c48a642f03d93bffbabb2c42d0b109061f37a72259d1cbdb3053",
+    "az": -40.298,
+    "alt": 4.614,
+    "mean": 0.7766939997673035,
+    "peak": 46.21659851074219,
+    "limit": 5.136912822723389
+  },
+  "qwantani_late_afternoon_puresky": {
+    "name": "qwantani_late_afternoon_puresky",
+    "path": "Ciels/qwantani_late_afternoon_puresky_4k.hdr",
+    "sha256": "d820fa7a84732f69641655dcbea33b01ff78e6a4833ee3ca6f3bc938a0c09bb7",
+    "az": -36.079,
+    "alt": 19.116,
+    "mean": 0.4445628821849823,
+    "peak": 138458.328125,
+    "limit": 3.580293655395508
+  },
+  "qwantani_dawn_puresky": {
+    "name": "qwantani_dawn_puresky",
+    "path": "Ciels/qwantani_dawn_puresky_4k.hdr",
+    "sha256": "62f7763a04916700972069a34ebc1f966e3ed26e5c7a96008749497b37d2ba1d",
+    "az": -34.849,
+    "alt": 8.218,
+    "mean": 1.1346337795257568,
+    "peak": 8.442950248718262,
+    "limit": 7.565770503997804
+  }
+}
