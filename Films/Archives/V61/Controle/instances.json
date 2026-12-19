@@ -1,0 +1,66 @@
+{
+ "scene": "342da4ede8d2879d9a0d85ea5ca3713b7492d1763749845c8ad7665c981fed0e",
+ "copies": 12,
+ "bronze": {
+  "sommets": 13467,
+  "z_min": 24.350000381469727,
+  "z_max": 26.100000381469727,
+  "sommet_socle": 24.35
+ },
+ "parcours": [
+  {
+   "id": "PO",
+   "appuis": 2655,
+   "anomalies": 0,
+   "couverture": 2655
+  },
+  {
+   "id": "PO-C",
+   "appuis": 666,
+   "anomalies": 0,
+   "couverture": 666
+  },
+  {
+   "id": "SP1",
+   "appuis": 3798,
+   "anomalies": 0,
+   "couverture": 3798
+  },
+  {
+   "id": "SP2",
+   "appuis": 3915,
+   "anomalies": 0,
+   "couverture": 3915
+  },
+  {
+   "id": "TI",
+   "appuis": 5958,
+   "anomalies": 0,
+   "couverture": 5958
+  },
+  {
+   "id": "CO1",
+   "appuis": 2772,
+   "anomalies": 0,
+   "couverture": 2772
+  },
+  {
+   "id": "CO3",
+   "appuis": 1593,
+   "anomalies": 0,
+   "couverture": 1593
+  },
+  {
+   "id": "CO4",
+   "appuis": 2682,
+   "anomalies": 0,
+   "couverture": 2682
+  },
+  {
+   "id": "CO5",
+   "appuis": 3807,
+   "anomalies": 0,
+   "couverture": 3807
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "id": "MH3",
+ "titre": "Le retour vers la cour haute",
+ "eye": [
+  67.52073669433594,
+  -62.405296325683594,
+  24.48499870300293
+ ],
+ "look": [
+  69.00065612792969,
+  -65.68429565429688,
+  24.19099998474121
+ ],
+ "mm": 19,
+ "ev": 0.308,
+ "shift": 0.019,
+ "light": "matin",
+ "lieu": "Séjour sur la terrasse",
+ "secondes": 90.92,
+ "blender": "4.5.17 LTS",
+ "spp": 80,
+ "taille": [
+  3840,
+  2160
+ ],
+ "octets": 2575464,
+ "soleil": [
+  -56.0,
+  47.856
+ ],
+ "ciel": "kloofendal_48d_partly_cloudy",
+ "exposition": 0.4180000126361847,
+ "sha256": "8bd23b9db54e690bab0b0930fb25854a71797178a9ec2b3a39bd50180321799e"
+}

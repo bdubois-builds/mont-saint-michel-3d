@@ -1,0 +1,34 @@
+{
+ "id": "TI2",
+ "titre": "La porte et l’armure",
+ "eye": [
+  93.24822998046875,
+  23.168577194213867,
+  29.51799964904785
+ ],
+ "look": [
+  90.16203308105469,
+  22.883272171020508,
+  29.613000869750977
+ ],
+ "mm": 17,
+ "ev": 0.53,
+ "shift": 0,
+ "light": "matin",
+ "lieu": "Du verger au logis",
+ "secondes": 137.38,
+ "blender": "4.5.17 LTS",
+ "spp": 80,
+ "taille": [
+  3840,
+  2160
+ ],
+ "octets": 3829535,
+ "soleil": [
+  -56.0,
+  47.856
+ ],
+ "ciel": "kloofendal_48d_partly_cloudy",
+ "exposition": 0.6399999856948853,
+ "sha256": "db5388d9ca20294613b34210dbdf2bf759d92ea0d0993826f96227244eefca0e"
+}

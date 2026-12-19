@@ -1,0 +1,34 @@
+{
+ "id": "CO5",
+ "titre": "Le portillon depuis la ruelle",
+ "eye": [
+  76.2915267944336,
+  -60.08020782470703,
+  24.812000274658203
+ ],
+ "look": [
+  73.47349548339844,
+  -63.684181213378906,
+  23.854999542236328
+ ],
+ "mm": 18.5,
+ "ev": 0.44,
+ "shift": 0.015,
+ "light": "matin",
+ "lieu": "De la ruelle à la maison",
+ "secondes": 77.05,
+ "blender": "4.5.17 LTS",
+ "spp": 80,
+ "taille": [
+  3840,
+  2160
+ ],
+ "octets": 3617739,
+ "soleil": [
+  -56.0,
+  47.856
+ ],
+ "ciel": "kloofendal_48d_partly_cloudy",
+ "exposition": 0.550000011920929,
+ "sha256": "3d35bac7e63a1e0c365c0cfbc7793085b3f225ec4eccb787d1cdd034faf341eb"
+}

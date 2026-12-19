@@ -1,0 +1,34 @@
+{
+ "id": "OF1",
+ "titre": "La cour et le soupirail",
+ "eye": [
+  78.15225219726562,
+  -76.1737060546875,
+  15.035652160644531
+ ],
+ "look": [
+  80.65885162353516,
+  -74.70802307128906,
+  14.704651832580566
+ ],
+ "mm": 19.5,
+ "ev": 0.21,
+ "shift": 0,
+ "light": "nacre",
+ "lieu": "Cellier sous les combles",
+ "secondes": 88.6,
+ "blender": "4.5.17 LTS",
+ "spp": 80,
+ "taille": [
+  3840,
+  2160
+ ],
+ "octets": 1907309,
+ "soleil": [
+  -91.0,
+  28.521
+ ],
+ "ciel": "kloofendal_28d_misty",
+ "exposition": 0.3799999952316284,
+ "sha256": "d30d02f9e86cc5ec5a8ac0178f3ed6394c184877ae1c58e52ceb9d348ffe62af"
+}

@@ -1,0 +1,212 @@
+[
+ {
+  "id": "CO5",
+  "camera": "CO5 • Le portillon depuis la ruelle",
+  "debut": 1,
+  "fin": 25
+ },
+ {
+  "id": "CO1",
+  "camera": "CO1 • La terrasse au-dessus de l’escalier de la Poste",
+  "debut": 26,
+  "fin": 50
+ },
+ {
+  "id": "CO2",
+  "camera": "CO2 • Le banc et le seuil de la maison 057",
+  "debut": 51,
+  "fin": 75
+ },
+ {
+  "id": "MH1",
+  "camera": "MH1 • Depuis la terrasse, la cheminée",
+  "debut": 76,
+  "fin": 100
+ },
+ {
+  "id": "MH2",
+  "camera": "MH2 • Le couvert et le vaisselier",
+  "debut": 101,
+  "fin": 125
+ },
+ {
+  "id": "MH3",
+  "camera": "MH3 • Le retour vers la cour haute",
+  "debut": 126,
+  "fin": 150
+ },
+ {
+  "id": "CO3",
+  "camera": "CO3 • Les deux paliers entre les maisons 008 et 070",
+  "debut": 151,
+  "fin": 175
+ },
+ {
+  "id": "OF1",
+  "camera": "OF1 • La cour et le soupirail",
+  "debut": 176,
+  "fin": 200
+ },
+ {
+  "id": "OF2",
+  "camera": "OF2 • Le cellier à cidre",
+  "debut": 201,
+  "fin": 225
+ },
+ {
+  "id": "OF3",
+  "camera": "OF3 • Les pommes et la porte sur cour",
+  "debut": 226,
+  "fin": 250
+ },
+ {
+  "id": "CO4",
+  "camera": "CO4 • La ruelle du Cimetière au pied de la maison 058",
+  "debut": 251,
+  "fin": 275
+ },
+ {
+  "id": "FA3",
+  "camera": "FA3 • Les croisées de la ruelle de l’Église",
+  "debut": 276,
+  "fin": 300
+ },
+ {
+  "id": "SP1",
+  "camera": "SP1 • Le porche de Saint-Pierre depuis le parvis",
+  "debut": 301,
+  "fin": 325
+ },
+ {
+  "id": "TI1",
+  "camera": "TI1 • Les marches du logis",
+  "debut": 326,
+  "fin": 350
+ },
+ {
+  "id": "TI2",
+  "camera": "TI2 • La porte et l’armure",
+  "debut": 351,
+  "fin": 375
+ },
+ {
+  "id": "PO1",
+  "camera": "PO1 • La devanture sur la cour du Boulevard",
+  "debut": 376,
+  "fin": 400
+ },
+ {
+  "id": "PO2",
+  "camera": "PO2 • Les deux battants de la Mère Poulard",
+  "debut": 401,
+  "fin": 425
+ },
+ {
+  "id": "PO3",
+  "camera": "PO3 • Du seuil à la batterie de cuisine",
+  "debut": 426,
+  "fin": 450
+ },
+ {
+  "id": "PO4",
+  "camera": "PO4 • La cour vue depuis le passe",
+  "debut": 451,
+  "fin": 475
+ },
+ {
+  "id": "SP2",
+  "camera": "SP2 • Les vantaux ouverts sur les verrières",
+  "debut": 476,
+  "fin": 500
+ },
+ {
+  "id": "SP3",
+  "camera": "SP3 • Du passage latéral au chœur",
+  "debut": 501,
+  "fin": 525
+ },
+ {
+  "id": "SP4",
+  "camera": "SP4 • Les lustres de la nef et le retable",
+  "debut": 526,
+  "fin": 550
+ },
+ {
+  "id": "TI3",
+  "camera": "TI3 • Du cintre à la chambre",
+  "debut": 551,
+  "fin": 575
+ },
+ {
+  "id": "TI4",
+  "camera": "TI4 • La table du cabinet",
+  "debut": 576,
+  "fin": 600
+ },
+ {
+  "id": "FA1",
+  "camera": "FA1 • La ruelle des Cocus",
+  "debut": 601,
+  "fin": 625
+ },
+ {
+  "id": "FA2",
+  "camera": "FA2 • Le lin derrière les grilles",
+  "debut": 626,
+  "fin": 650
+ },
+ {
+  "id": "Marche PO",
+  "camera": "Marche • PO",
+  "debut": 651,
+  "fin": 985
+ },
+ {
+  "id": "Marche PO-C",
+  "camera": "Marche • PO-C",
+  "debut": 986,
+  "fin": 1069
+ },
+ {
+  "id": "Marche SP1",
+  "camera": "Marche • SP1",
+  "debut": 1070,
+  "fin": 1548
+ },
+ {
+  "id": "Marche SP2",
+  "camera": "Marche • SP2",
+  "debut": 1549,
+  "fin": 2042
+ },
+ {
+  "id": "Marche TI",
+  "camera": "Marche • TI",
+  "debut": 2043,
+  "fin": 2794
+ },
+ {
+  "id": "Marche CO1",
+  "camera": "Marche • CO1",
+  "debut": 2795,
+  "fin": 3144
+ },
+ {
+  "id": "Marche CO3",
+  "camera": "Marche • CO3",
+  "debut": 3145,
+  "fin": 3345
+ },
+ {
+  "id": "Marche CO4",
+  "camera": "Marche • CO4",
+  "debut": 3346,
+  "fin": 3684
+ },
+ {
+  "id": "Marche CO5",
+  "camera": "Marche • CO5",
+  "debut": 3685,
+  "fin": 4164
+ }
+]

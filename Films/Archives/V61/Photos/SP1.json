@@ -1,0 +1,34 @@
+{
+ "id": "SP1",
+ "titre": "Le porche de Saint-Pierre depuis le parvis",
+ "eye": [
+  102.9777812,
+  14.081830800000002,
+  24.37
+ ],
+ "look": [
+  101.2483008,
+  9.8086384,
+  25.39
+ ],
+ "mm": 17,
+ "ev": 0.51,
+ "shift": 0.005,
+ "light": "nacre",
+ "lieu": "Saint-Pierre et le parvis",
+ "secondes": 134.72,
+ "blender": "4.5.17 LTS",
+ "spp": 80,
+ "taille": [
+  3840,
+  2160
+ ],
+ "octets": 4613904,
+ "soleil": [
+  -91.0,
+  28.521
+ ],
+ "ciel": "kloofendal_28d_misty",
+ "exposition": 0.6800000071525574,
+ "sha256": "1c9edc71538e1a02c8d6866bf33ab0ae689930b04ed1a64044100f50e84fc41f"
+}
