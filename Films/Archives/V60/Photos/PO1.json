@@ -1,0 +1,34 @@
+{
+ "id": "PO1",
+ "titre": "La devanture sur la cour du Boulevard",
+ "eye": [
+  34.8300895690918,
+  -115.85363006591797,
+  9.89799976348877
+ ],
+ "look": [
+  36.232887268066406,
+  -110.58811950683594,
+  10.300999641418457
+ ],
+ "mm": 19.8,
+ "ev": 0.43,
+ "shift": 0.018,
+ "light": "matin",
+ "lieu": "L’auberge sur le boulevard",
+ "secondes": 88.03,
+ "blender": "4.5.17 LTS",
+ "spp": 80,
+ "taille": [
+  3840,
+  2160
+ ],
+ "octets": 3241951,
+ "soleil": [
+  -56.0,
+  47.856
+ ],
+ "ciel": "kloofendal_48d_partly_cloudy",
+ "exposition": 0.5400000214576721,
+ "sha256": "299a1bf79c0b638a0ea1c8b1c054300ef9d368b9c8ddcf52b9f5cff7ea00a786"
+}

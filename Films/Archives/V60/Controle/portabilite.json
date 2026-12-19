@@ -1,0 +1,26 @@
+{
+ "scene": "45b36cc619478b1ed2b32e5bb6c1c1eebbbbe993869fe7c8342c6090f6ef8f71",
+ "objets": 7711,
+ "liaisons": [
+  {
+   "bibliotheque": "Accords/Scenes/Mont-V58-Finition.blend",
+   "taille": 13277913
+  },
+  {
+   "bibliotheque": "Accords/Scenes/Mont-V58-Passage.blend",
+   "taille": 264162
+  },
+  {
+   "bibliotheque": "Accords/Scenes/Mont-V58.blend",
+   "taille": 596825845
+  },
+  {
+   "bibliotheque": "Tournage/Traverse-Tournage.blend",
+   "taille": 759759727
+  },
+  {
+   "bibliotheque": "Village/Scenes/Village.blend",
+   "taille": 32819258
+  }
+ ]
+}

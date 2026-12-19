@@ -1,0 +1,1264 @@
+{
+ "poulard": {
+  "objets": 61,
+  "decoupes": [
+   {
+    "objet": "003   Hôtel principal des Établissements Poulard",
+    "volumes": 1,
+    "faces": 1
+   },
+   {
+    "objet": "Moellons • 003   Hôtel principal des Établissements Poulard",
+    "volumes": 1,
+    "faces": 3571
+   },
+   {
+    "objet": "Baies   ·   Hôtel principal des Établissements Poulard",
+    "volumes": 1,
+    "faces": 456
+   },
+   {
+    "objet": "Couverture · Baies   ·   Hôtel principal des Établissements",
+    "volumes": 1,
+    "faces": 426
+   },
+   {
+    "objet": "Vitrage et détails · Baies   ·   Hôtel principal des Établ",
+    "volumes": 1,
+    "faces": 285
+   },
+   {
+    "objet": "Sur les rives • mousses, herbes et feuilles",
+    "volumes": 1,
+    "faces": 714
+   },
+   {
+    "objet": "Versants et grève du Mont",
+    "volumes": 1,
+    "faces": 174
+   }
+  ],
+  "details": {
+   "emprise": "003   Hôtel principal des Établissements Poulard",
+   "ouverture": [
+    36.64788055419922,
+    -110.90396118164062,
+    8.460000038146973
+   ],
+   "seuil": [
+    36.59382247924805,
+    -111.16747283935547,
+    8.460000038146973
+   ],
+   "origine": "w317549747",
+   "palier": [
+    [
+     35.66790008544922,
+     -104.75354766845703,
+     8.460000038146973
+    ],
+    [
+     35.68416213989258,
+     -104.65275573730469,
+     8.460000038146973
+    ],
+    [
+     35.692203521728516,
+     -104.61357116699219,
+     8.623499870300293
+    ],
+    [
+     35.690494537353516,
+     -104.39170837402344,
+     8.623499870300293
+    ],
+    [
+     35.69853591918945,
+     -104.35252380371094,
+     8.771499633789062
+    ],
+    [
+     35.69683074951172,
+     -104.13065338134766,
+     8.771499633789062
+    ],
+    [
+     35.70486831665039,
+     -104.09146881103516,
+     8.919500350952148
+    ],
+    [
+     35.70315933227539,
+     -103.86959838867188,
+     8.919500350952148
+    ],
+    [
+     35.71119689941406,
+     -103.83041381835938,
+     9.067500114440918
+    ],
+    [
+     35.70949172973633,
+     -103.6085433959961,
+     9.067500114440918
+    ],
+    [
+     35.717529296875,
+     -103.5693588256836,
+     9.215499877929688
+    ],
+    [
+     35.715824127197266,
+     -103.34748840332031,
+     9.215499877929688
+    ],
+    [
+     35.72386169433594,
+     -103.30830383300781,
+     9.363499641418457
+    ],
+    [
+     35.72032928466797,
+     -103.1146469116211,
+     9.363499641418457
+    ]
+   ],
+   "source": [
+    "P099",
+    "P101",
+    "P104"
+   ],
+   "largeur_utile_salle_m": [
+    8.54,
+    6.384
+   ],
+   "couches_retirees": [
+    "devanture opaque",
+    "fenêtres du volume primitif",
+    "terrain sous la salle",
+    "dallage et façade de visite"
+   ],
+   "mobilier": "Trois tables de quatre, quatre et deux couverts.",
+   "hypotheses": "Les deux battants sont ouverts. La distribution intérieure et les cotes de seuil sont interprétées."
+  }
+ },
+ "saint": {
+  "objets": 124,
+  "decoupes": [
+   {
+    "objet": "Moellons • Saint-Pierre • Nef, bas-côtés et portail",
+    "volumes": 1,
+    "faces": 1904
+   }
+  ],
+  "details": {
+   "seuil": [
+    101.1739985,
+    10.310116299999999,
+    23.808
+   ],
+   "largeur_tableaux": 1.52,
+   "sol_nef": 23.81,
+   "sol_sanctuaire": 23.97,
+   "anciens_retires": 57,
+   "etat": "Croix du chœur selon P374 et P386, verrières et mobilier interprétés. Le tableau V23 est déposé.",
+   "raccord": "Bancs, piédroits et vantaux du bourg. Dallage retaillé à la forme du chevet et du collatéral.",
+   "sources": [
+    "P362",
+    "P371",
+    "P374",
+    "P378",
+    "P380",
+    "P386",
+    "R339",
+    "R341"
+   ],
+   "limites": "Dimensions de maquette. Vitraux, lustres, décor et mobilier interprétés."
+  }
+ },
+ "tiphaine": {
+  "objets": 29,
+  "decoupes": [
+   {
+    "objet": "V41 • L06 • Pignons et assise du verger",
+    "volumes": 1,
+    "faces": 1
+   },
+   {
+    "objet": "Versants et grève du Mont",
+    "volumes": 2,
+    "faces": 49
+   },
+   {
+    "objet": "V33 • 28 • Talus de la sente",
+    "volumes": 2,
+    "faces": 43691
+   },
+   {
+    "objet": "V41 • L06 • Pignons et assise du verger",
+    "volumes": 1,
+    "faces": 1
+   }
+  ],
+  "details": {
+   "statut": "Localisation identifiée, cotes, armure, logette et distribution intérieure interprétées.",
+   "sources": [
+    "village-grande-rue_124.jpg",
+    "village-grande-rue_125.jpg",
+    "village-grande-rue_127.jpg",
+    "village-grande-rue_128.jpg",
+    "village-grande-rue_129.jpg",
+    "village-grande-rue_130.jpg",
+    "village-grande-rue_131.jpg",
+    "village-grande-rue_132.jpg",
+    "village-grande-rue_122.jpg",
+    "village-grande-rue_123.jpg",
+    "village-grande-rue_126.jpg"
+   ],
+   "emprise": "https://www.openstreetmap.org/way/41665649",
+   "escalier": "https://www.openstreetmap.org/way/50505949",
+   "credit": "© les contributeurs d’OpenStreetMap, ODbL 1.0",
+   "seuil_mont": [
+    90.14200592041016,
+    23.45107650756836,
+    28.236000061035156
+   ],
+   "adaptation_xyz": [
+    0.815,
+    0.626,
+    0.963
+   ],
+   "sol_mont": 28.229,
+   "racines_retires": 11,
+   "vues": [
+    "TI1",
+    "TI2",
+    "TI3",
+    "TI4"
+   ]
+  }
+ },
+ "cours": {
+  "objets": 8,
+  "decoupes": [
+   {
+    "objet": "Versants et grève du Mont",
+    "volumes": 1,
+    "faces": 113
+   },
+   {
+    "objet": "Versants et grève du Mont",
+    "volumes": 1,
+    "faces": 79
+   }
+  ],
+  "details": {
+   "implantations_retirees": {
+    "Graminées": 15,
+    "Estran • Jardins 06": 9,
+    "Estran • Jardins 08": 7,
+    "Estran • Jardins 04": 10,
+    "Estran • Jardins 07": 11,
+    "Estran • Jardins 09": 7,
+    "Estran • Jardins 05": 3,
+    "Estran • Prairies fleuries 11": 1
+   }
+  }
+ },
+ "facades": {
+  "objets": 2,
+  "decoupes": [
+   {
+    "objet": "Moellons • 011   Hôtel - Restaurant Le Mouton Blanc",
+    "volumes": 9,
+    "faces": 3284
+   },
+   {
+    "objet": "Moellons • 017   Maison",
+    "volumes": 10,
+    "faces": 2952
+   },
+   {
+    "objet": "Moellons • 020   Maison",
+    "volumes": 2,
+    "faces": 409
+   },
+   {
+    "objet": "Moellons • 022   Maison",
+    "volumes": 2,
+    "faces": 614
+   },
+   {
+    "objet": "044   Maison",
+    "volumes": 5,
+    "faces": 5
+   },
+   {
+    "objet": "Moellons • 044   Maison",
+    "volumes": 13,
+    "faces": 2730
+   },
+   {
+    "objet": "061   Maison",
+    "volumes": 5,
+    "faces": 9
+   },
+   {
+    "objet": "Moellons • 061   Maison",
+    "volumes": 18,
+    "faces": 4222
+   }
+  ],
+  "details": {
+   "total": {
+    "maisons_examinees": 22,
+    "baies_examinees": 363,
+    "sondes_par_passe": 89661,
+    "masques_avant": 7957,
+    "baies_obstruees": 53,
+    "masques_apres": 0,
+    "baies_degagees": 54,
+    "maisons_reprises": 6,
+    "faces_neuves": 3093,
+    "agrafes": 42,
+    "tableaux": 10,
+    "rideaux": 4,
+    "sondes_tableaux": 2470,
+    "mur_avant": 2470,
+    "mur_apres": 0
+   },
+   "details": {
+    "011   Hôtel - Restaurant Le Mouton Blanc": [
+     {
+      "face": 31,
+      "rayons_masques": 104,
+      "origine": [
+       113.4385,
+       -43.287,
+       12.9484
+      ],
+      "retrait_m": 0
+     },
+     {
+      "face": 317,
+      "rayons_masques": 109,
+      "origine": [
+       112.8389,
+       -45.5469,
+       12.7472
+      ],
+      "retrait_m": 0
+     },
+     {
+      "face": 629,
+      "rayons_masques": 137,
+      "origine": [
+       112.2392,
+       -47.8067,
+       12.7472
+      ],
+      "retrait_m": 0
+     },
+     {
+      "face": 941,
+      "rayons_masques": 130,
+      "origine": [
+       113.4385,
+       -43.287,
+       15.5136
+      ],
+      "retrait_m": 0
+     },
+     {
+      "face": 1169,
+      "rayons_masques": 139,
+      "origine": [
+       112.8389,
+       -45.5469,
+       15.5136
+      ],
+      "retrait_m": 0
+     },
+     {
+      "face": 1397,
+      "rayons_masques": 136,
+      "origine": [
+       112.2392,
+       -47.8067,
+       15.5136
+      ],
+      "retrait_m": 0
+     },
+     {
+      "face": 1625,
+      "rayons_masques": 100,
+      "origine": [
+       113.4385,
+       -43.287,
+       18.1999
+      ],
+      "retrait_m": 0
+     },
+     {
+      "face": 1853,
+      "rayons_masques": 113,
+      "origine": [
+       112.8389,
+       -45.5469,
+       18.1999
+      ],
+      "retrait_m": 0
+     },
+     {
+      "face": 2081,
+      "rayons_masques": 123,
+      "origine": [
+       112.2392,
+       -47.8067,
+       18.1999
+      ],
+      "retrait_m": 0
+     }
+    ],
+    "017   Maison": [
+     {
+      "face": 8619,
+      "rayons_masques": 130,
+      "origine": [
+       103.6642,
+       -6.4266,
+       25.0376
+      ],
+      "retrait_m": 0
+     },
+     {
+      "face": 8899,
+      "rayons_masques": 122,
+      "origine": [
+       103.6642,
+       -6.4266,
+       28.1399
+      ],
+      "retrait_m": 0
+     },
+     {
+      "face": 9219,
+      "rayons_masques": 98,
+      "origine": [
+       103.2006,
+       -8.6577,
+       24.9928
+      ],
+      "retrait_m": 0
+     },
+     {
+      "face": 9499,
+      "rayons_masques": 142,
+      "origine": [
+       102.9455,
+       -11.1143,
+       24.9928
+      ],
+      "retrait_m": 0
+     },
+     {
+      "face": 9779,
+      "rayons_masques": 138,
+      "origine": [
+       103.2006,
+       -8.6577,
+       28.0951
+      ],
+      "retrait_m": 0
+     },
+     {
+      "face": 10059,
+      "rayons_masques": 107,
+      "origine": [
+       102.9455,
+       -11.1143,
+       28.0951
+      ],
+      "retrait_m": 0
+     },
+     {
+      "face": 10446,
+      "rayons_masques": 105,
+      "origine": [
+       102.8453,
+       -13.6649,
+       24.989
+      ],
+      "retrait_m": 0
+     },
+     {
+      "face": 10726,
+      "rayons_masques": 151,
+      "origine": [
+       102.9002,
+       -16.3071,
+       24.989
+      ],
+      "retrait_m": 0
+     },
+     {
+      "face": 11006,
+      "rayons_masques": 118,
+      "origine": [
+       102.8453,
+       -13.6649,
+       28.0913
+      ],
+      "retrait_m": 0
+     },
+     {
+      "face": 11286,
+      "rayons_masques": 103,
+      "origine": [
+       102.9002,
+       -16.3071,
+       28.0913
+      ],
+      "retrait_m": 0
+     }
+    ],
+    "020   Maison": [
+     {
+      "face": 41,
+      "rayons_masques": 142,
+      "origine": [
+       90.8969,
+       -33.1427,
+       27.6385
+      ],
+      "retrait_m": 0
+     },
+     {
+      "face": 2387,
+      "rayons_masques": 58,
+      "origine": [
+       96.052,
+       -33.556,
+       28.863
+      ],
+      "retrait_m": 0
+     }
+    ],
+    "022   Maison": [
+     {
+      "face": 2602,
+      "rayons_masques": 128,
+      "origine": [
+       78.5594,
+       1.4298,
+       37.6506
+      ],
+      "retrait_m": 0
+     },
+     {
+      "face": 3208,
+      "rayons_masques": 113,
+      "origine": [
+       78.5594,
+       1.4298,
+       40.4018
+      ],
+      "retrait_m": 0
+     }
+    ],
+    "044   Maison": [
+     {
+      "face": 4739,
+      "rayons_masques": 36,
+      "origine": [
+       101.6987,
+       -67.8946,
+       13.6401
+      ],
+      "retrait_m": 0
+     },
+     {
+      "face": 4947,
+      "rayons_masques": 84,
+      "origine": [
+       102.9148,
+       -64.5097,
+       13.6401
+      ],
+      "retrait_m": 0
+     },
+     {
+      "face": 5705,
+      "rayons_masques": 208,
+      "origine": [
+       102.7598,
+       -62.3939,
+       13.2951
+      ],
+      "retrait_m": 0.114
+     },
+     {
+      "face": 6209,
+      "rayons_masques": 213,
+      "origine": [
+       101.6071,
+       -61.7471,
+       13.3318
+      ],
+      "retrait_m": 0.114
+     },
+     {
+      "face": 6401,
+      "rayons_masques": 33,
+      "origine": [
+       101.6071,
+       -61.7471,
+       16.2182
+      ],
+      "retrait_m": 0
+     },
+     {
+      "face": 6713,
+      "rayons_masques": 204,
+      "origine": [
+       100.2661,
+       -60.9942,
+       13.3686
+      ],
+      "retrait_m": 0.114
+     },
+     {
+      "face": 6921,
+      "rayons_masques": 153,
+      "origine": [
+       100.2661,
+       -60.9942,
+       16.2549
+      ],
+      "retrait_m": 0
+     },
+     {
+      "face": 7349,
+      "rayons_masques": 195,
+      "origine": [
+       98.7365,
+       -60.1354,
+       13.4173
+      ],
+      "retrait_m": 0.114
+     },
+     {
+      "face": 7629,
+      "rayons_masques": 190,
+      "origine": [
+       98.7365,
+       -60.1354,
+       16.3037
+      ],
+      "retrait_m": 0
+     },
+     {
+      "face": 8057,
+      "rayons_masques": 192,
+      "origine": [
+       97.2071,
+       -59.2769,
+       13.5841
+      ],
+      "retrait_m": 0.114
+     },
+     {
+      "face": 8331,
+      "rayons_masques": 218,
+      "origine": [
+       97.2071,
+       -59.2769,
+       16.3524
+      ],
+      "retrait_m": 0
+     },
+     {
+      "face": 8759,
+      "rayons_masques": 195,
+      "origine": [
+       95.6775,
+       -58.4184,
+       16.4012
+      ],
+      "retrait_m": 0
+     },
+     {
+      "face": 9205,
+      "rayons_masques": 212,
+      "origine": [
+       94.148,
+       -57.5593,
+       16.4499
+      ],
+      "retrait_m": 0
+     }
+    ],
+    "061   Maison": [
+     {
+      "face": 41,
+      "rayons_masques": 0,
+      "origine": [
+       96.0358,
+       -57.7802,
+       13.9647
+      ],
+      "retrait_m": 0.099
+     },
+     {
+      "face": 655,
+      "rayons_masques": 183,
+      "origine": [
+       97.5652,
+       -58.6387,
+       13.7991
+      ],
+      "retrait_m": 0.099
+     },
+     {
+      "face": 955,
+      "rayons_masques": 188,
+      "origine": [
+       97.5652,
+       -58.6387,
+       16.7892
+      ],
+      "retrait_m": 0
+     },
+     {
+      "face": 1295,
+      "rayons_masques": 214,
+      "origine": [
+       99.0947,
+       -59.4972,
+       15.6246
+      ],
+      "retrait_m": 0
+     },
+     {
+      "face": 1595,
+      "rayons_masques": 215,
+      "origine": [
+       99.094,
+       -59.4983,
+       18.6147
+      ],
+      "retrait_m": 0
+     },
+     {
+      "face": 1935,
+      "rayons_masques": 205,
+      "origine": [
+       100.6244,
+       -60.356,
+       13.7137
+      ],
+      "retrait_m": 0.099
+     },
+     {
+      "face": 2235,
+      "rayons_masques": 199,
+      "origine": [
+       100.6244,
+       -60.356,
+       16.7838
+      ],
+      "retrait_m": 0
+     },
+     {
+      "face": 2535,
+      "rayons_masques": 118,
+      "origine": [
+       100.6214,
+       -60.3613,
+       19.9059
+      ],
+      "retrait_m": 0
+     },
+     {
+      "face": 2665,
+      "rayons_masques": 210,
+      "origine": [
+       101.9654,
+       -61.1089,
+       12.8176
+      ],
+      "retrait_m": 0.099
+     },
+     {
+      "face": 2931,
+      "rayons_masques": 206,
+      "origine": [
+       101.9654,
+       -61.1089,
+       15.8877
+      ],
+      "retrait_m": 0
+     },
+     {
+      "face": 3197,
+      "rayons_masques": 202,
+      "origine": [
+       101.9639,
+       -61.1116,
+       19.0097
+      ],
+      "retrait_m": 0
+     },
+     {
+      "face": 3327,
+      "rayons_masques": 219,
+      "origine": [
+       103.115,
+       -61.754,
+       11.6266
+      ],
+      "retrait_m": 0.099
+     },
+     {
+      "face": 3593,
+      "rayons_masques": 213,
+      "origine": [
+       103.115,
+       -61.754,
+       14.6967
+      ],
+      "retrait_m": 0
+     },
+     {
+      "face": 3859,
+      "rayons_masques": 188,
+      "origine": [
+       103.115,
+       -61.754,
+       17.8188
+      ],
+      "retrait_m": 0
+     },
+     {
+      "face": 6563,
+      "rayons_masques": 117,
+      "origine": [
+       104.4189,
+       -60.8229,
+       14.2871
+      ],
+      "retrait_m": 0
+     },
+     {
+      "face": 6863,
+      "rayons_masques": 135,
+      "origine": [
+       105.638,
+       -58.2021,
+       14.2871
+      ],
+      "retrait_m": 0
+     },
+     {
+      "face": 7163,
+      "rayons_masques": 137,
+      "origine": [
+       104.4189,
+       -60.8229,
+       17.4091
+      ],
+      "retrait_m": 0
+     },
+     {
+      "face": 7265,
+      "rayons_masques": 129,
+      "origine": [
+       105.638,
+       -58.2021,
+       17.4091
+      ],
+      "retrait_m": 0
+     }
+    ]
+   },
+   "note": "Essai du seul parement de moellons rapporté, hors maison 003 étudiée à part. Treize colonnes et dix-neuf rangs de rayons par baie dans les 32 derniers millimètres. Les dix tableaux de la ruelle sont aussi contrôlés dans le gros œuvre sur toute leur profondeur. Le sondage ne vaut ni contrôle de tout obstacle ni relevé des intérieurs."
+  }
+ },
+ "bilan": {
+  "objets": 7711,
+  "remplacements": [
+   [
+    "Cour du Boulevard   ·   devanture rouge 01",
+    null
+   ],
+   [
+    "003   Hôtel principal des Établissements Poulard",
+    "003   Hôtel principal des Établissements Poulard"
+   ],
+   [
+    "Moellons • 003   Hôtel principal des Établissements Poulard",
+    "Moellons • 003   Hôtel principal des Établissements Poulard"
+   ],
+   [
+    "Baies   ·   Hôtel principal des Établissements Poulard",
+    "Baies   ·   Hôtel principal des Établissements Poulard"
+   ],
+   [
+    "Couverture · Baies   ·   Hôtel principal des Établissements",
+    "Couverture · Baies   ·   Hôtel principal des Établissements"
+   ],
+   [
+    "Vitrage et détails · Baies   ·   Hôtel principal des Établ",
+    "Vitrage et détails · Baies   ·   Hôtel principal des Établ"
+   ],
+   [
+    "Sur les rives • mousses, herbes et feuilles",
+    "Sur les rives • mousses, herbes et feuilles"
+   ],
+   [
+    "Versants et grève du Mont",
+    "Versants et grève du Mont"
+   ],
+   [
+    "Moellons • Saint-Pierre • Nef, bas-côtés et portail",
+    "Moellons • Saint-Pierre • Nef, bas-côtés et portail"
+   ],
+   [
+    "Tableau du maître-autel • cadrage UV",
+    null
+   ],
+   [
+    "05  /  Retable de pierre et de bois doré.005",
+    null
+   ],
+   [
+    "05  /  Retable de pierre et de bois doré.004",
+    null
+   ],
+   [
+    "05  /  Retable de pierre et de bois doré.003",
+    null
+   ],
+   [
+    "05  /  Retable de pierre et de bois doré.002",
+    null
+   ],
+   [
+    "05  /  Retable de pierre et de bois doré.001",
+    null
+   ],
+   [
+    "05  /  Retable de pierre et de bois doré",
+    null
+   ],
+   [
+    "Réverbération de la nef",
+    null
+   ],
+   [
+    "Retour du porche",
+    null
+   ],
+   [
+    "Reflet du bas-côté",
+    null
+   ],
+   [
+    "Reflet des cierges.003",
+    null
+   ],
+   [
+    "Reflet des cierges.002",
+    null
+   ],
+   [
+    "Reflet des cierges.001",
+    null
+   ],
+   [
+    "Reflet des cierges",
+    null
+   ],
+   [
+    "Rebond du berceau",
+    null
+   ],
+   [
+    "Lumière des baies.003",
+    null
+   ],
+   [
+    "Lumière des baies.002",
+    null
+   ],
+   [
+    "Lumière des baies.001",
+    null
+   ],
+   [
+    "Lumière des baies",
+    null
+   ],
+   [
+    "Jour des pans coupés.001",
+    null
+   ],
+   [
+    "Jour des pans coupés",
+    null
+   ],
+   [
+    "Diffuse • dallage",
+    null
+   ],
+   [
+    "Ciel diffus du parvis",
+    null
+   ],
+   [
+    "Chapelle latérale",
+    null
+   ],
+   [
+    "Bleu du vitrail",
+    null
+   ],
+   [
+    "10  /  Porche • dalles du seuil.002",
+    null
+   ],
+   [
+    "10  /  Porche • dalles du seuil.001",
+    null
+   ],
+   [
+    "10  /  Porche • dalles du seuil",
+    null
+   ],
+   [
+    "09  /  Clôture du chœur et lutrin.004",
+    null
+   ],
+   [
+    "09  /  Clôture du chœur et lutrin.003",
+    null
+   ],
+   [
+    "09  /  Clôture du chœur et lutrin.002",
+    null
+   ],
+   [
+    "09  /  Clôture du chœur et lutrin.001",
+    null
+   ],
+   [
+    "09  /  Clôture du chœur et lutrin",
+    null
+   ],
+   [
+    "07  /  Lustres et pendeloques",
+    null
+   ],
+   [
+    "06  /  Autel, cierges et croix.002",
+    null
+   ],
+   [
+    "06  /  Autel, cierges et croix.001",
+    null
+   ],
+   [
+    "06  /  Autel, cierges et croix",
+    null
+   ],
+   [
+    "04  /  Chevet à pans et vitreries.003",
+    null
+   ],
+   [
+    "04  /  Chevet à pans et vitreries.002",
+    null
+   ],
+   [
+    "04  /  Chevet à pans et vitreries.001",
+    null
+   ],
+   [
+    "04  /  Chevet à pans et vitreries",
+    null
+   ],
+   [
+    "03  /  Berceaux lambrissés et entraits.003",
+    null
+   ],
+   [
+    "03  /  Berceaux lambrissés et entraits.002",
+    null
+   ],
+   [
+    "03  /  Berceaux lambrissés et entraits.001",
+    null
+   ],
+   [
+    "03  /  Berceaux lambrissés et entraits",
+    null
+   ],
+   [
+    "02  /  Nef enduite et arc triomphal.006",
+    null
+   ],
+   [
+    "02  /  Nef enduite et arc triomphal.005",
+    null
+   ],
+   [
+    "02  /  Nef enduite et arc triomphal.004",
+    null
+   ],
+   [
+    "02  /  Nef enduite et arc triomphal.003",
+    null
+   ],
+   [
+    "02  /  Nef enduite et arc triomphal.002",
+    null
+   ],
+   [
+    "02  /  Nef enduite et arc triomphal.001",
+    null
+   ],
+   [
+    "02  /  Nef enduite et arc triomphal",
+    null
+   ],
+   [
+    "01  /  Dalles, sanctuaire et marches.004",
+    null
+   ],
+   [
+    "01  /  Dalles, sanctuaire et marches.003",
+    null
+   ],
+   [
+    "01  /  Dalles, sanctuaire et marches.002",
+    null
+   ],
+   [
+    "01  /  Dalles, sanctuaire et marches.001",
+    null
+   ],
+   [
+    "01  /  Dalles, sanctuaire et marches",
+    null
+   ],
+   [
+    "11  /  Tableaux • ébrasement et arc surbaissé",
+    "11  /  Tableaux • ébrasement et arc surbaissé"
+   ],
+   [
+    "11  /  Tableaux • ébrasement et arc surbaissé.001",
+    "11  /  Tableaux • ébrasement et arc surbaissé.001"
+   ],
+   [
+    "Graminées",
+    "Graminées"
+   ],
+   [
+    "Estran • Jardins 06",
+    "Estran • Jardins 06"
+   ],
+   [
+    "Estran • Jardins 07",
+    "Estran • Jardins 07"
+   ],
+   [
+    "Estran • Jardins 09",
+    "Estran • Jardins 09"
+   ],
+   [
+    "Estran • Jardins 05",
+    "Estran • Jardins 05"
+   ],
+   [
+    "Estran • Prairies fleuries 11",
+    "Estran • Prairies fleuries 11"
+   ],
+   [
+    "Feuillu • port bas 148",
+    null
+   ],
+   [
+    "V41 • L06 • Pignons et assise du verger",
+    "V41 • L06 • Pignons et assise du verger"
+   ],
+   [
+    "V33 • 28 • Talus de la sente",
+    "V33 • 28 • Talus de la sente"
+   ],
+   [
+    "Estran • Jardins 08",
+    "Estran • Jardins 08"
+   ],
+   [
+    "Estran • Jardins 04",
+    "Estran • Jardins 04"
+   ],
+   [
+    "Moellons • 011   Hôtel - Restaurant Le Mouton Blanc",
+    "Moellons • 011   Hôtel - Restaurant Le Mouton Blanc"
+   ],
+   [
+    "Moellons • 017   Maison",
+    "Moellons • 017   Maison"
+   ],
+   [
+    "Moellons • 020   Maison",
+    "Moellons • 020   Maison"
+   ],
+   [
+    "Moellons • 022   Maison",
+    "Moellons • 022   Maison"
+   ],
+   [
+    "Baies   ·   Maison.020",
+    "Baies   ·   Maison.020"
+   ],
+   [
+    "Vitrage et détails · Baies   ·   Maison.020",
+    "Vitrage et détails · Baies   ·   Maison.020"
+   ],
+   [
+    "044   Maison",
+    "044   Maison"
+   ],
+   [
+    "Moellons • 044   Maison",
+    "Moellons • 044   Maison"
+   ],
+   [
+    "Baies   ·   Maison.025",
+    "Baies   ·   Maison.025"
+   ],
+   [
+    "Vitrage et détails · Baies   ·   Maison.025",
+    "Vitrage et détails · Baies   ·   Maison.025"
+   ],
+   [
+    "061   Maison",
+    "061   Maison"
+   ],
+   [
+    "Moellons • 061   Maison",
+    "Moellons • 061   Maison"
+   ]
+  ],
+  "bibliotheques": [
+   "Mont-V58-Finition.blend",
+   "Mont-V58-Passage.blend",
+   "Mont-V58.blend",
+   "Traverse-Tournage.blend",
+   "Village.blend"
+  ],
+  "vues": 19
+ }
+}

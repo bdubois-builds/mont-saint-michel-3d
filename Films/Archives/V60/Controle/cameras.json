@@ -1,0 +1,110 @@
+{
+ "scene": "45b36cc619478b1ed2b32e5bb6c1c1eebbbbe993869fe7c8342c6090f6ef8f71",
+ "fps": 25,
+ "prises": [
+  {
+   "id": "PO",
+   "debut": 476,
+   "fin": 810,
+   "images": 335,
+   "erreur_xy_mm": 0.0041,
+   "vitesse_max_m_s": 1.017,
+   "rotation_max_deg_image": 2.02,
+   "distance_surface_min_m": 0.2525,
+   "regard_z_min": 1.5096,
+   "regard_z_max": 1.6114,
+   "contacts": []
+  },
+  {
+   "id": "PO-C",
+   "debut": 811,
+   "fin": 894,
+   "images": 84,
+   "erreur_xy_mm": 0.0041,
+   "vitesse_max_m_s": 0.873,
+   "rotation_max_deg_image": 0.568,
+   "distance_surface_min_m": 0.6261,
+   "regard_z_min": 1.56,
+   "regard_z_max": 1.56,
+   "contacts": []
+  },
+  {
+   "id": "SP1",
+   "debut": 895,
+   "fin": 1373,
+   "images": 479,
+   "erreur_xy_mm": 0.0039,
+   "vitesse_max_m_s": 0.906,
+   "rotation_max_deg_image": 1.945,
+   "distance_surface_min_m": 0.4704,
+   "regard_z_min": 1.5291,
+   "regard_z_max": 1.5998,
+   "contacts": []
+  },
+  {
+   "id": "SP2",
+   "debut": 1374,
+   "fin": 1867,
+   "images": 494,
+   "erreur_xy_mm": 0.0038,
+   "vitesse_max_m_s": 0.906,
+   "rotation_max_deg_image": 2.286,
+   "distance_surface_min_m": 0.3778,
+   "regard_z_min": 1.524,
+   "regard_z_max": 1.5944,
+   "contacts": []
+  },
+  {
+   "id": "TI",
+   "debut": 1868,
+   "fin": 2619,
+   "images": 752,
+   "erreur_xy_mm": 0.0042,
+   "vitesse_max_m_s": 0.896,
+   "rotation_max_deg_image": 3.378,
+   "distance_surface_min_m": 0.3054,
+   "regard_z_min": 1.5411,
+   "regard_z_max": 1.5789,
+   "contacts": []
+  },
+  {
+   "id": "CO1",
+   "debut": 2620,
+   "fin": 2772,
+   "images": 153,
+   "erreur_xy_mm": 0.0052,
+   "vitesse_max_m_s": 0.879,
+   "rotation_max_deg_image": 1.934,
+   "distance_surface_min_m": 0.1921,
+   "regard_z_min": 1.5593,
+   "regard_z_max": 1.5611,
+   "contacts": []
+  },
+  {
+   "id": "CO3",
+   "debut": 2773,
+   "fin": 2889,
+   "images": 117,
+   "erreur_xy_mm": 0.0051,
+   "vitesse_max_m_s": 0.899,
+   "rotation_max_deg_image": 1.331,
+   "distance_surface_min_m": 0.2888,
+   "regard_z_min": 1.5282,
+   "regard_z_max": 1.5923,
+   "contacts": []
+  },
+  {
+   "id": "CO4",
+   "debut": 2890,
+   "fin": 3228,
+   "images": 339,
+   "erreur_xy_mm": 0.0042,
+   "vitesse_max_m_s": 0.908,
+   "rotation_max_deg_image": 0.577,
+   "distance_surface_min_m": 0.5309,
+   "regard_z_min": 1.5318,
+   "regard_z_max": 1.5866,
+   "contacts": []
+  }
+ ]
+}

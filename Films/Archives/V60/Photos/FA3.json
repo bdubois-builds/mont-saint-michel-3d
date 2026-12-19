@@ -1,0 +1,34 @@
+{
+ "id": "FA3",
+ "titre": "Les croisées de la ruelle de l’Église",
+ "eye": [
+  101.86,
+  -19.01,
+  25.39
+ ],
+ "look": [
+  102.08,
+  -12.11,
+  24.88
+ ],
+ "mm": 17,
+ "ev": 1.24,
+ "shift": 0.015,
+ "light": "nacre",
+ "lieu": "Tableaux et vitrages",
+ "secondes": 81.62,
+ "blender": "4.5.17 LTS",
+ "spp": 80,
+ "taille": [
+  3840,
+  2160
+ ],
+ "octets": 4802779,
+ "soleil": [
+  -91.0,
+  28.521
+ ],
+ "ciel": "kloofendal_28d_misty",
+ "exposition": 1.409999966621399,
+ "sha256": "3bcfc8e2075135049224ddbee44a417f1bc97353a4d6929220c38a01a953f592"
+}

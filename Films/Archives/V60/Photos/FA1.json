@@ -1,0 +1,34 @@
+{
+ "id": "FA1",
+ "titre": "La ruelle des Cocus",
+ "eye": [
+  98.4,
+  -59.51,
+  14.42
+ ],
+ "look": [
+  93.46,
+  -56.78,
+  15.44
+ ],
+ "mm": 15.5,
+ "ev": 1.54,
+ "shift": 0.015,
+ "light": "nacre",
+ "lieu": "Tableaux et vitrages",
+ "secondes": 84.67,
+ "blender": "4.5.17 LTS",
+ "spp": 80,
+ "taille": [
+  3840,
+  2160
+ ],
+ "octets": 4045023,
+ "soleil": [
+  -91.0,
+  28.521
+ ],
+ "ciel": "kloofendal_28d_misty",
+ "exposition": 1.7100000381469727,
+ "sha256": "c93e9b30473e557b0a2ed604bea14b8ecd48ad9fcb19a65a6be04864a9a817d6"
+}
