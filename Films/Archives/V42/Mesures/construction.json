@@ -1,0 +1,23 @@
+{
+  "camera": "V27 • Du jardin au parvis",
+  "frame": 1,
+  "anciens": 6650,
+  "source": "6f8d6404c084a72887dd5b42c07fb98940f368a0ea0f1ca2cf881b32ed78a6ca",
+  "objets_ajoutes": {
+    "V42 • 01 · Piédroits et arcades": 924,
+    "V42 • 02 · Claveaux et sommiers": 576,
+    "V42 • 03 · Sol de la cour basse": 187,
+    "V42 • 04 · Ronde haute et escarpe": 2082,
+    "V42 • 05 · Parapet et couvertines": 2358,
+    "V42 • 06 · Volée de pierre et limon": 270,
+    "V42 • 07 · Retour couvert": 36,
+    "V42 • 08 · Couverture et rives": 1140,
+    "V42 • 09 · Ferronnerie": 624,
+    "V42 • 10 · Dallage de granit": 1257
+  },
+  "sommets_masques": {
+    "Passage haut · barbacane": 32,
+    "Murets, terrasses et garde-corps": 496
+  },
+  "objets": 6660
+}
