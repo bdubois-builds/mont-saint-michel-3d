@@ -1,0 +1,4026 @@
+[
+ {
+  "ordre": "110",
+  "id": "B03",
+  "ref": "C027",
+  "titre": "Au-dessus des remparts",
+  "angle": "Angle voisin",
+  "avis": "Garder",
+  "constat": "Les toits suivent la courbe du rempart jusque sous les logis. Le ciel pâle sépare bien la flèche de la mer.",
+  "action": "Ouvrir le film sur cette diagonale. Conserver de l’air au-dessus de la statue pendant toute l’approche.",
+  "chapitre": 1,
+  "zone": "La baie",
+  "photo": {
+   "id": "C027",
+   "titre": "Mont-Saint-Michel vu du ciel.jpg",
+   "auteur": "Amaustan",
+   "licence": "CC BY-SA 4.0",
+   "conditions": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mont-Saint-Michel_vu_du_ciel.jpg",
+   "origine": "https://github.com/bdubois-builds/mont-saint-michel-3d/blob/8a6e83c4f9f4e4a5991df14d5159719834753a8d/Traverse/References/par-zone/site/vues-aeriennes/commons/depuis-SE/aerien_004.jpg",
+   "traitement": "Copie exacte du fichier de référence dans le dépôt.",
+   "date": "2018-09-09",
+   "sha256": "7f3b73949a57ee9b22b4641b82d19bdf2323330f44576454f7f5ba42e909b12e"
+  },
+  "prise": {
+   "id": "B03",
+   "origine": "Étude V57",
+   "eye": [
+    271,
+    -339,
+    117
+   ],
+   "look": [
+    6,
+    -1,
+    69
+   ],
+   "mm": 36.5,
+   "light": "levant",
+   "ev": 0.04,
+   "w": 3840,
+   "spp": 192,
+   "noise": 0.012000000104308128,
+   "blender": "4.5.17 LTS",
+   "gpu": [
+    "NVIDIA RTX 6000 Ada Generation"
+   ],
+   "seconds": 87.76,
+   "file": "4K/B03.jpg",
+   "sha256": "1d5998d8000dcb676437043c12d690c3357acaaee6845c2b0ed844d0d676f2d5",
+   "size": 4486737,
+   "resolution": [
+    3840,
+    2160
+   ],
+   "exposure": 0.3400000035762787,
+   "parameters": [
+    "qwantani_morning",
+    -23,
+    0.66,
+    5.8,
+    [
+     1.0,
+     0.805,
+     0.61
+    ],
+    1.08,
+    0.3,
+    0.84
+   ]
+  },
+  "mm": 36.5,
+  "lumiere": "Soleil levant",
+  "n": "01"
+ },
+ {
+  "ordre": "120",
+  "id": "B01",
+  "ref": "C030",
+  "titre": "Le seuil de la baie",
+  "angle": "Plus à l’ouest",
+  "avis": "Vérifier",
+  "constat": "Le relief du rocher se lit sous les arbres. La chaussée se termine au bord du cadre et la ligne de côte se distingue à peine derrière l’île.",
+  "action": "Comparer la largeur de l’accès et le dessin des bancs de sable à marée équivalente avant de descendre la caméra.",
+  "chapitre": 1,
+  "zone": "La baie",
+  "photo": {
+   "id": "C030",
+   "titre": "Mont Saint-Michel 11 - postcard - panoramio.jpg",
+   "auteur": "marek7400",
+   "licence": "CC BY 3.0",
+   "conditions": "https://creativecommons.org/licenses/by/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mont_Saint-Michel_11_-_postcard_-_panoramio.jpg",
+   "origine": "https://github.com/bdubois-builds/mont-saint-michel-3d/blob/8a6e83c4f9f4e4a5991df14d5159719834753a8d/Traverse/References/par-zone/site/vues-aeriennes/commons/depuis-S/aerien_008.jpg",
+   "traitement": "Copie exacte du fichier de référence dans le dépôt.",
+   "date": "",
+   "sha256": "bf47d466c183e5f4525b9fcde18ffb564ca8dc1ebf9941146fc203316b89cfa2"
+  },
+  "prise": {
+   "id": "B01",
+   "origine": "Étude V57",
+   "eye": [
+    -121,
+    -454,
+    91.0
+   ],
+   "look": [
+    0,
+    -8,
+    69.0
+   ],
+   "mm": 43.6,
+   "light": "matin",
+   "ev": 0.1,
+   "w": 3840,
+   "noise": 0.014000000432133675,
+   "spp": 128,
+   "blender": "4.5.17 LTS",
+   "gpu": [
+    "NVIDIA RTX 6000 Ada Generation"
+   ],
+   "seconds": 91.99,
+   "file": "4K/B01.jpg",
+   "sha256": "8a210a57344d125174d311619ec7a3804c936d17742f0b3f4843488c025ef727",
+   "size": 4194236,
+   "resolution": [
+    3840,
+    2160
+   ],
+   "exposure": 0.20999999344348907,
+   "parameters": [
+    "kloofendal_48d_partly_cloudy",
+    -56,
+    0.88,
+    5.4,
+    [
+     1.0,
+     0.926,
+     0.803
+    ],
+    1.3,
+    0.11,
+    0.81
+   ]
+  },
+  "mm": 43.6,
+  "lumiere": "Matin clair",
+  "n": "02"
+ },
+ {
+  "ordre": "130",
+  "id": "B06",
+  "ref": "C016",
+  "titre": "À hauteur d’eau",
+  "angle": "Autre hauteur",
+  "avis": "Garder",
+  "constat": "La tour Gabriel et le front bâti se détachent sur le gris bleuté du large. L’eau est très régulière sur toute la largeur du plan.",
+  "action": "Privilégier une courte avancée. Pour un plan fixe prolongé, varier les rides et la rugosité au voisinage de la digue.",
+  "chapitre": 1,
+  "zone": "La baie",
+  "photo": {
+   "id": "C016",
+   "titre": "Mont sant michel.jpg",
+   "auteur": "Civa61",
+   "licence": "CC BY-SA 3.0",
+   "conditions": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mont_sant_michel.jpg",
+   "origine": "https://github.com/bdubois-builds/mont-saint-michel-3d/blob/8a6e83c4f9f4e4a5991df14d5159719834753a8d/Traverse/References/par-zone/site/greve-chaussee-passerelle/commons/passerelle-barrage_039.jpg",
+   "traitement": "Copie exacte du fichier de référence dans le dépôt.",
+   "date": "2013-08-28",
+   "sha256": "a29c01682264b23c0c8d570f3ebaa8dae258a9e79fc3a51e0d68391e4316e9fd"
+  },
+  "prise": {
+   "id": "B06",
+   "origine": "Étude V57",
+   "eye": [
+    -132,
+    -479,
+    20
+   ],
+   "look": [
+    0,
+    -12,
+    72
+   ],
+   "mm": 48,
+   "light": "ambre",
+   "ev": 0.03,
+   "w": 3840,
+   "spp": 176,
+   "noise": 0.012000000104308128,
+   "blender": "4.5.17 LTS",
+   "gpu": [
+    "NVIDIA RTX 6000 Ada Generation"
+   ],
+   "seconds": 82.27,
+   "file": "4K/B06.jpg",
+   "sha256": "14da839fd0e3a428fd9ebc74319830180d5cf2c395cff58a6d7a7c081bfea8da",
+   "size": 3903845,
+   "resolution": [
+    3840,
+    2160
+   ],
+   "exposure": 0.27000001072883606,
+   "parameters": [
+    "qwantani_late_afternoon",
+    -156,
+    0.66,
+    6.1,
+    [
+     1.0,
+     0.715,
+     0.47
+    ],
+    0.94,
+    0.24,
+    0.83
+   ]
+  },
+  "mm": 48,
+  "lumiere": "Fin d’après-midi",
+  "n": "03"
+ },
+ {
+  "ordre": "140",
+  "id": "B08",
+  "ref": "H08",
+  "titre": "Le bois à pleine mer",
+  "angle": "Marée différente",
+  "avis": "Garder",
+  "constat": "La masse des arbres rejoint la pierre de la Merveille. La vue depuis les grèves montre le même profil boisé, de plus loin et à marée basse.",
+  "action": "Conserver les reflets pour la respiration du montage. Contrôler le bas des feuillages et les rochers si le drone s’approche.",
+  "chapitre": 1,
+  "zone": "La baie",
+  "photo": {
+   "id": "H08",
+   "titre": "Mont Saint-Michel, Wattwanderung05.jpg",
+   "auteur": "Nikater",
+   "licence": "Public domain",
+   "conditions": "https://commons.wikimedia.org/wiki/File:Mont_Saint-Michel,_Wattwanderung05.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Mont_Saint-Michel,_Wattwanderung05.jpg",
+   "origine": "https://github.com/bdubois-builds/mont-saint-michel-3d/blob/8a6e83c4f9f4e4a5991df14d5159719834753a8d/Traverse/References/par-zone/site/greve-chaussee-passerelle/commons/exterieur-vue-baie_016.jpg",
+   "traitement": "Copie exacte du fichier de référence dans le dépôt.",
+   "date": "2013-07-16",
+   "sha256": "4fa6ee7e094b25136a091b35cb3b62bcf894583df62ab5386ef8f136d16ebfcd"
+  },
+  "prise": {
+   "id": "B08",
+   "origine": "Le nord à pleine mer",
+   "eye": [
+    -375.0,
+    378.0,
+    11.0
+   ],
+   "look": [
+    -364.1977259516716,
+    367.71212089061737,
+    12.571759954094887
+   ],
+   "mm": 49.0,
+   "light": "soir",
+   "ev": -0.02,
+   "w": 3840,
+   "spp": 160,
+   "noise": 0.012000000104308128,
+   "blender": "4.5.17 LTS",
+   "gpu": [
+    "NVIDIA RTX 6000 Ada Generation"
+   ],
+   "seconds": 90.03,
+   "file": "4K/B08.jpg",
+   "sha256": "1f30fef6cf13cb6019c237fe44c0f804b89ebc26c9cf0c508c7acfe2a5f1cd00",
+   "size": 4031638,
+   "resolution": [
+    3840,
+    2160
+   ],
+   "exposure": 0.3700000047683716,
+   "parameters": [
+    "kloppenheim_06",
+    169,
+    0.73,
+    4.1,
+    [
+     1.0,
+     0.59,
+     0.32
+    ],
+    1.65,
+    0.39,
+    0.95
+   ]
+  },
+  "mm": 49.0,
+  "lumiere": "Soleil couchant",
+  "n": "04"
+ },
+ {
+  "ordre": "150",
+  "id": "B09",
+  "ref": "C031",
+  "titre": "La première lumière",
+  "angle": "Autre angle et autre heure",
+  "avis": "Garder",
+  "constat": "Le soleil bas éclaire les façades du village et les pierres de la Merveille. La vue aérienne du soir montre les toits à contre-jour et la chaussée presque dans l’axe.",
+  "action": "Exploiter les premiers rayons sur le rempart avant de passer aux vues de détail. Conserver un peu de mer devant la tour Boucle.",
+  "chapitre": 1,
+  "zone": "La baie",
+  "photo": {
+   "id": "C031",
+   "titre": "Mont-Saint-Michel at sunset.jpg",
+   "auteur": "Giladtop",
+   "licence": "CC BY-SA 4.0",
+   "conditions": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mont-Saint-Michel_at_sunset.jpg",
+   "origine": "https://github.com/bdubois-builds/mont-saint-michel-3d/blob/8a6e83c4f9f4e4a5991df14d5159719834753a8d/Traverse/References/par-zone/site/vues-aeriennes/commons/depuis-E/aerien_001.jpg",
+   "traitement": "Copie exacte du fichier de référence dans le dépôt.",
+   "date": "2025-04-12",
+   "sha256": "a10a370afbc1dcb13726dfff297f06fb3ab8a8c9c8e07020ca1c6c6fb72b8272"
+  },
+  "prise": {
+   "id": "B09",
+   "origine": "Étude V57",
+   "eye": [
+    360,
+    313,
+    98
+   ],
+   "look": [
+    0,
+    19,
+    65
+   ],
+   "mm": 42.5,
+   "light": "aurore",
+   "ev": -0.08,
+   "w": 3840,
+   "spp": 168,
+   "noise": 0.012000000104308128,
+   "blender": "4.5.17 LTS",
+   "gpu": [
+    "NVIDIA RTX 6000 Ada Generation"
+   ],
+   "seconds": 71.38,
+   "file": "4K/B09.jpg",
+   "sha256": "3d226e081128b52c46da47ffd5517abb20ea7e10c85588e742b1650d4d741f8d",
+   "size": 4388322,
+   "resolution": [
+    3840,
+    2160
+   ],
+   "exposure": 0.3799999952316284,
+   "parameters": [
+    "qwantani_dawn",
+    14,
+    0.69,
+    3.75,
+    [
+     1.0,
+     0.545,
+     0.3
+    ],
+    1.25,
+    0.46,
+    1.05
+   ]
+  },
+  "mm": 42.5,
+  "lumiere": "Aurore",
+  "n": "05"
+ },
+ {
+  "ordre": "155",
+  "id": "A05",
+  "ref": "D11",
+  "titre": "Le versant nord-est",
+  "angle": "Versant voisin",
+  "avis": "Vérifier",
+  "constat": "La Merveille forme une longue façade au-dessus des arbres. La photo depuis les grèves montre un sous-bois sombre et une limite irrégulière au pied du rocher.",
+  "action": "Contrôler les houppiers et la transition entre le rocher et l’eau. Revoir la silhouette du bois en faisant le tour de l’abbaye.",
+  "chapitre": 1,
+  "zone": "La baie",
+  "photo": {
+   "id": "D11",
+   "titre": "Mont Saint-Michel from seaside - France - panoramio.jpg",
+   "auteur": "Sergey Ashmarin",
+   "licence": "CC BY-SA 3.0",
+   "conditions": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mont_Saint-Michel_from_seaside_-_France_-_panoramio.jpg",
+   "origine": "https://github.com/bdubois-builds/mont-saint-michel-3d/blob/8a6e83c4f9f4e4a5991df14d5159719834753a8d/Traverse/References/par-zone/site/vues-lointaines-baie/commons/depuis-NO/exterieur-vue-baie_108.jpg",
+   "traitement": "Copie exacte du fichier de référence dans le dépôt.",
+   "date": "",
+   "sha256": "012eba5dfc9ac453a0d715af0d32c124737913e9fe1322f5073ec7b1bf0ff183"
+  },
+  "prise": {
+   "id": "A05",
+   "origine": "Étude V57",
+   "eye": [
+    161,
+    193,
+    33
+   ],
+   "look": [
+    0,
+    22,
+    68
+   ],
+   "mm": 24.2,
+   "light": "levant",
+   "ev": 0.11,
+   "w": 3840,
+   "spp": 144,
+   "noise": 0.013000000268220901,
+   "blender": "4.5.17 LTS",
+   "gpu": [
+    "NVIDIA RTX 6000 Ada Generation"
+   ],
+   "seconds": 44.35,
+   "file": "4K/A05.jpg",
+   "sha256": "5e7d2acec4b4cf7aae5d86fc8bdfc071b43a69d11d9eabf6019c01285c184a8d",
+   "size": 4146433,
+   "resolution": [
+    3840,
+    2160
+   ],
+   "exposure": 0.4099999964237213,
+   "parameters": [
+    "qwantani_morning",
+    -23,
+    0.66,
+    5.8,
+    [
+     1.0,
+     0.805,
+     0.61
+    ],
+    1.08,
+    0.3,
+    0.84
+   ]
+  },
+  "mm": 24.2,
+  "lumiere": "Soleil levant",
+  "n": "06"
+ },
+ {
+  "ordre": "205",
+  "id": "A02",
+  "ref": "C132",
+  "titre": "La chapelle Saint-Aubert",
+  "angle": "Autre marée",
+  "avis": "Vérifier",
+  "constat": "Le petit oratoire se détache sur le ciel. La bande de lichen orangée se prolonge plus loin sur les rochers de la photo, prise à marée basse.",
+  "action": "Comparer la limite du lichen à marée équivalente. Donner aux blocs immergés une réponse plus sombre et plus brillante si la caméra approche.",
+  "chapitre": 2,
+  "zone": "Les remparts",
+  "photo": {
+   "id": "C132",
+   "titre": "Chapel of St Aubert - Mont Saint-Michel, France - panoramio.jpg",
+   "auteur": "Sergey Ashmarin",
+   "licence": "CC BY-SA 3.0",
+   "conditions": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Chapel_of_St_Aubert_-_Mont_Saint-Michel,_France_-_panoramio.jpg",
+   "origine": "https://github.com/bdubois-builds/mont-saint-michel-3d/blob/8a6e83c4f9f4e4a5991df14d5159719834753a8d/Traverse/References/par-zone/village/chapelle-saint-aubert/commons/chapelle-saint-aubert_014.jpg",
+   "traitement": "Copie exacte du fichier de référence dans le dépôt.",
+   "date": "",
+   "sha256": "cff8577398417531312e3c9ec7471c0a87c4197c0802403ce67eb0736fd07117"
+  },
+  "prise": {
+   "id": "A02",
+   "origine": "Le rocher de Saint-Aubert",
+   "eye": [
+    -149.0,
+    33.0,
+    8.470000267028809
+   ],
+   "look": [
+    -138.9131453037262,
+    43.963973701000214,
+    10.215463764965534
+   ],
+   "mm": 34,
+   "light": "ouest",
+   "ev": 0.02,
+   "w": 3840,
+   "spp": 144,
+   "noise": 0.013000000268220901,
+   "shift": 0.025,
+   "blender": "4.5.17 LTS",
+   "gpu": [
+    "NVIDIA RTX 6000 Ada Generation"
+   ],
+   "seconds": 40.0,
+   "file": "4K/A02.jpg",
+   "sha256": "6c85a901fda62d7fddc28d44c8965ae63ec060a9bea676cfed853512a1aa6851",
+   "size": 4930490,
+   "resolution": [
+    3840,
+    2160
+   ],
+   "exposure": 0.1899999976158142,
+   "parameters": [
+    "kloofendal_48d_partly_cloudy",
+    -126,
+    0.85,
+    5.3,
+    [
+     1.0,
+     0.914,
+     0.79
+    ],
+    1.34,
+    0.17,
+    0.86
+   ]
+  },
+  "mm": 34,
+  "lumiere": "Lumière d’ouest",
+  "n": "07"
+ },
+ {
+  "ordre": "210",
+  "id": "B07",
+  "ref": "C096",
+  "titre": "Les Fanils et la tour Gabriel",
+  "angle": "De face",
+  "avis": "Reprendre",
+  "constat": "L’arc muré et les deux hauteurs de toiture sont lisibles. Les assises orangées du soubassement changent brusquement de couleur au raccord du mur gris.",
+  "action": "Accorder la taille des moellons et la patine humide de part et d’autre du raccord. Conserver les bandeaux et l’enduit plus clair.",
+  "chapitre": 2,
+  "zone": "Les remparts",
+  "photo": {
+   "id": "C096",
+   "titre": "FranceNormandieLeMontSaintMichelFanilsTourGabriel.jpg",
+   "auteur": "Ikmo-ned",
+   "licence": "CC BY-SA 3.0",
+   "conditions": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:FranceNormandieLeMontSaintMichelFanilsTourGabriel.jpg",
+   "origine": "https://github.com/bdubois-builds/mont-saint-michel-3d/blob/8a6e83c4f9f4e4a5991df14d5159719834753a8d/Traverse/References/par-zone/remparts/tour-gabriel/commons/remparts-tours_106.jpg",
+   "traitement": "Copie exacte du fichier de référence dans le dépôt.",
+   "date": "2009-06-18",
+   "sha256": "127cd6b560f1313bd1c397dfd8262671e4d2ee0984170105770c8d23f35e65df"
+  },
+  "prise": {
+   "id": "B07",
+   "origine": "Étude V57",
+   "eye": [
+    -164,
+    -132,
+    26
+   ],
+   "look": [
+    -92,
+    -64,
+    16.2
+   ],
+   "mm": 37,
+   "light": "ambre",
+   "ev": 0.03,
+   "w": 3840,
+   "spp": 160,
+   "noise": 0.012000000104308128,
+   "blender": "4.5.17 LTS",
+   "gpu": [
+    "NVIDIA RTX 6000 Ada Generation"
+   ],
+   "seconds": 116.24,
+   "file": "4K/B07.jpg",
+   "sha256": "8116c5ee7ce38bb724ecfdd96f79ca883641b292f5ba33fda341fe8d928bbb0f",
+   "size": 6956665,
+   "resolution": [
+    3840,
+    2160
+   ],
+   "exposure": 0.27000001072883606,
+   "parameters": [
+    "qwantani_late_afternoon",
+    -156,
+    0.66,
+    6.1,
+    [
+     1.0,
+     0.715,
+     0.47
+    ],
+    0.94,
+    0.24,
+    0.83
+   ]
+  },
+  "mm": 37,
+  "lumiere": "Fin d’après-midi",
+  "n": "08",
+  "matiere": {
+   "fichier": "Matieres/Diffus-B07.jpg",
+   "sha256": "6c8704098ed072ccff9ff308f5167fb88aa1bd357ffdddd28aef8b4d59fdf7ad",
+   "lieu": "Les Fanils",
+   "mesures": [
+    {
+     "id": "B07",
+     "repere": "A",
+     "zone": "Mur ancien",
+     "x": 2020,
+     "y": 1420,
+     "cote_px": 110,
+     "R_diffus": 110,
+     "V_diffus": 103,
+     "B_diffus": 88,
+     "Y_diffus": 103,
+     "R_tirage": 175,
+     "V_tirage": 154,
+     "B_tirage": 129,
+     "Y_tirage": 157
+    },
+    {
+     "id": "B07",
+     "repere": "B",
+     "zone": "Soubassement",
+     "x": 2340,
+     "y": 1465,
+     "cote_px": 140,
+     "R_diffus": 122,
+     "V_diffus": 101,
+     "B_diffus": 79,
+     "Y_diffus": 105,
+     "R_tirage": 189,
+     "V_tirage": 157,
+     "B_tirage": 129,
+     "Y_tirage": 163
+    },
+    {
+     "id": "B07",
+     "repere": "C",
+     "zone": "Pied de façade",
+     "x": 2820,
+     "y": 1465,
+     "cote_px": 130,
+     "R_diffus": 120,
+     "V_diffus": 100,
+     "B_diffus": 79,
+     "Y_diffus": 104,
+     "R_tirage": 182,
+     "V_tirage": 149,
+     "B_tirage": 120,
+     "Y_tirage": 155
+    }
+   ],
+   "titre": "Le raccord des Fanils",
+   "lecture": "Le raccord reste visible sans éclairage. À droite, le rouge dépasse le bleu de 43 niveaux, contre 22 à gauche. Les gris restent proches. Les sondages identifient le mur de grève des Fanils et la reprise en granit blond de la V57.",
+   "suite": "Revoir la part d’ocre, la taille des pierres et les joints là où les deux parements se rejoignent. Conserver la différence de matériau entre enduit et soubassement."
+  }
+ },
+ {
+  "ordre": "220",
+  "id": "A04",
+  "ref": "C099",
+  "titre": "Vers la tour Gabriel",
+  "angle": "Côté cour",
+  "avis": "Garder",
+  "constat": "Les feuillages ouvrent une fenêtre sur le toit conique. Le retour du mur et les ressauts de la tour se lisent en contre-jour.",
+  "action": "Garder la tour dans l’ouverture des branches. Contrôler la pente du toit et le pied du muret dans le virage.",
+  "chapitre": 2,
+  "zone": "Les remparts",
+  "photo": {
+   "id": "C099",
+   "titre": "FranceNormandieLeMontSaintMichelTourGabrielMoulin.jpg",
+   "auteur": "Ikmo-ned",
+   "licence": "CC BY-SA 4.0",
+   "conditions": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:FranceNormandieLeMontSaintMichelTourGabrielMoulin.jpg",
+   "origine": "https://github.com/bdubois-builds/mont-saint-michel-3d/blob/8a6e83c4f9f4e4a5991df14d5159719834753a8d/Traverse/References/par-zone/remparts/tour-gabriel/commons/remparts-tours_098.jpg",
+   "traitement": "Copie exacte du fichier de référence dans le dépôt.",
+   "date": "2015-11-15",
+   "sha256": "78ac1903e651098da8d195527b613300a5e1da3d1b7b9e95f2aa711be43f99af"
+  },
+  "prise": {
+   "id": "A04",
+   "origine": "Les abords de la tour Gabriel",
+   "eye": [
+    -83.91000366210938,
+    -49.85639953613281,
+    19.31100082397461
+   ],
+   "look": [
+    -98.37672597169876,
+    -45.956958919763565,
+    18.598044019192457
+   ],
+   "mm": 20.5,
+   "light": "ouest",
+   "ev": 0.39,
+   "w": 3840,
+   "spp": 144,
+   "noise": 0.014000000432133675,
+   "shift": 0.043,
+   "blender": "4.5.17 LTS",
+   "gpu": [
+    "NVIDIA RTX 6000 Ada Generation"
+   ],
+   "seconds": 86.19,
+   "file": "4K/A04.jpg",
+   "sha256": "f742dc22cc9aa5ca20b9d7701555805ce78dfd279e0e8a6fad8a17fe818320d8",
+   "size": 6034696,
+   "resolution": [
+    3840,
+    2160
+   ],
+   "exposure": 0.5600000023841858,
+   "parameters": [
+    "kloofendal_48d_partly_cloudy",
+    -126,
+    0.85,
+    5.3,
+    [
+     1.0,
+     0.914,
+     0.79
+    ],
+    1.34,
+    0.17,
+    0.86
+   ]
+  },
+  "mm": 20.5,
+  "lumiere": "Lumière d’ouest",
+  "n": "09"
+ },
+ {
+  "ordre": "225",
+  "id": "E05",
+  "ref": "C075",
+  "titre": "La tour de la Liberté",
+  "angle": "Point de vue relevé",
+  "avis": "Vérifier",
+  "constat": "Le sommet de la tour forme un balcon devant les maisons. Les assises du parapet sont nettes, le fût et la courtine paraissent presque de la même valeur.",
+  "action": "Contrôler l’ombre des consoles et les traces d’humidité près de l’eau. Vérifier la lecture des embrasures à hauteur de grève.",
+  "chapitre": 2,
+  "zone": "Les remparts",
+  "photo": {
+   "id": "C075",
+   "titre": "Tour de la Liberté (Le Mont-Saint-Michel, Manche, France).jpg",
+   "auteur": "Edouard Hue (EdouardHue)",
+   "licence": "CC BY-SA 3.0",
+   "conditions": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Tour_de_la_Libert%C3%A9_(Le_Mont-Saint-Michel,_Manche,_France).jpg",
+   "origine": "https://github.com/bdubois-builds/mont-saint-michel-3d/blob/8a6e83c4f9f4e4a5991df14d5159719834753a8d/Traverse/References/par-zone/remparts/tour-de-la-liberte/commons/remparts-tours_113.jpg",
+   "traitement": "Copie exacte du fichier de référence dans le dépôt.",
+   "date": "2011-09-10",
+   "sha256": "e629f4d9f5a92f626acfeb6712ce2a259b5ead0833c4ae74ee55002ac7fc0044"
+  },
+  "prise": {
+   "id": "E05",
+   "origine": "V25 • La Liberté depuis la baie • 1–144",
+   "eye": [
+    134.40737915039062,
+    -105.15784454345703,
+    20.75
+   ],
+   "look": [
+    122,
+    -94,
+    16.25
+   ],
+   "mm": 26,
+   "light": "matin",
+   "ev": -0.02,
+   "w": 3840,
+   "spp": 128,
+   "noise": 0.014999999664723873,
+   "blender": "4.5.17 LTS",
+   "gpu": [
+    "NVIDIA RTX 6000 Ada Generation"
+   ],
+   "seconds": 75.47,
+   "file": "4K/E05.jpg",
+   "sha256": "f096a304dab6c5418420ec5eab0f994c4bf80ae7b323682bb30590a6dadfc3fa",
+   "size": 6935849,
+   "resolution": [
+    3840,
+    2160
+   ],
+   "exposure": 0.09000000357627869,
+   "parameters": [
+    "kloofendal_48d_partly_cloudy",
+    -56,
+    0.88,
+    5.4,
+    [
+     1.0,
+     0.926,
+     0.803
+    ],
+    1.3,
+    0.11,
+    0.81
+   ]
+  },
+  "mm": 26,
+  "lumiere": "Matin clair",
+  "n": "10"
+ },
+ {
+  "ordre": "230",
+  "id": "E04",
+  "ref": "Wm131",
+  "titre": "Le chemin de ronde",
+  "angle": "Même chemin",
+  "avis": "Reprendre",
+  "constat": "La fenêtre et le garde-corps encadrent la baie. Le sol de pierre paraît très sec et la jonction au pied du mur reste presque sans relief.",
+  "action": "Rendre le fil d’eau plus lisible, varier quelques dalles et limiter la bande humide aux points bas. Conserver la largeur de passage.",
+  "chapitre": 2,
+  "zone": "Les remparts",
+  "photo": {
+   "id": "Wm131",
+   "titre": "Panoramax m131 (remparts)",
+   "auteur": "msm50170",
+   "licence": "CC BY-SA 4.0",
+   "conditions": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/main-pictures/99/f1/bf/5b/389b-4313-92b8-632399cec7eb.jpg",
+   "origine": "remparts/chemin-de-ronde/panoramax/panoramax_m131_99f1bf5b.jpg",
+   "traitement": "Référence du dossier Remparts-Est reproduite sans modification.",
+   "date": "",
+   "sha256": "71113683741ce6dea32053d973221000124b6aba351f85da0a536bbe1adbdcc2"
+  },
+  "prise": {
+   "id": "E04",
+   "origine": "V41 • Remparts • Liberté, Basse, Boucle, Nord",
+   "eye": [
+    129.75833129882812,
+    -53.00846862792969,
+    18.189929962158203
+   ],
+   "look": [
+    132.95304138958454,
+    -38.36525160074234,
+    17.58163122087717
+   ],
+   "mm": 22,
+   "light": "matin",
+   "ev": 0.41,
+   "w": 3840,
+   "spp": 128,
+   "noise": 0.014999999664723873,
+   "blender": "4.5.17 LTS",
+   "gpu": [
+    "NVIDIA RTX 6000 Ada Generation"
+   ],
+   "seconds": 61.69,
+   "file": "4K/E04.jpg",
+   "sha256": "9bf651964176730b708999a8eb0f9c2efc916be4280e60d462d27adfdacfad00",
+   "size": 4505643,
+   "resolution": [
+    3840,
+    2160
+   ],
+   "exposure": 0.5199999809265137,
+   "parameters": [
+    "kloofendal_48d_partly_cloudy",
+    -56,
+    0.88,
+    5.4,
+    [
+     1.0,
+     0.926,
+     0.803
+    ],
+    1.3,
+    0.11,
+    0.81
+   ]
+  },
+  "mm": 22,
+  "lumiere": "Matin clair",
+  "n": "11"
+ },
+ {
+  "ordre": "240",
+  "id": "B05",
+  "ref": "C059",
+  "titre": "Les maisons sur la courtine",
+  "angle": "Détail comparable",
+  "avis": "Reprendre",
+  "constat": "La galerie vitrée domine le chemin de ronde. Des coulures verticales très régulières répètent presque le même motif sur tout le parement.",
+  "action": "Faire varier les traces aux sorties d’eau, vérifier la largeur des joints et casser la répétition sous les consoles.",
+  "chapitre": 2,
+  "zone": "Les remparts",
+  "photo": {
+   "id": "C059",
+   "titre": "Turm Basse 01.jpg",
+   "auteur": "Olaf Meister",
+   "licence": "CC BY-SA 4.0",
+   "conditions": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Turm_Basse_01.jpg",
+   "origine": "https://github.com/bdubois-builds/mont-saint-michel-3d/blob/8a6e83c4f9f4e4a5991df14d5159719834753a8d/Traverse/References/par-zone/remparts/tour-basse/commons/remparts-tours_071.jpg",
+   "traitement": "Copie exacte du fichier de référence dans le dépôt.",
+   "date": "2022-07-28",
+   "sha256": "f967cde6322aac98320ae880a7741c0c4c984ffacde7ce250b0c7d638c6c2dd8"
+  },
+  "prise": {
+   "id": "B05",
+   "origine": "Étude V57",
+   "eye": [
+    199,
+    2,
+    33
+   ],
+   "look": [
+    124,
+    6,
+    20
+   ],
+   "mm": 43,
+   "light": "levant",
+   "ev": 0.15,
+   "w": 3840,
+   "spp": 152,
+   "noise": 0.013000000268220901,
+   "blender": "4.5.17 LTS",
+   "gpu": [
+    "NVIDIA RTX 6000 Ada Generation"
+   ],
+   "seconds": 87.89,
+   "file": "4K/B05.jpg",
+   "sha256": "61b0b5a9f8a5019228d5ea76b7c84aa3ce6f225a1f36da0422bf6a7f34a73eea",
+   "size": 7426759,
+   "resolution": [
+    3840,
+    2160
+   ],
+   "exposure": 0.44999998807907104,
+   "parameters": [
+    "qwantani_morning",
+    -23,
+    0.66,
+    5.8,
+    [
+     1.0,
+     0.805,
+     0.61
+    ],
+    1.08,
+    0.3,
+    0.84
+   ]
+  },
+  "mm": 43,
+  "lumiere": "Soleil levant",
+  "n": "12"
+ },
+ {
+  "ordre": "250",
+  "id": "E06",
+  "ref": "C063",
+  "titre": "La tour Boucle",
+  "angle": "Depuis la baie",
+  "avis": "Vérifier",
+  "constat": "Le toit et la tourelle se détachent sur les maisons. La tour est très claire et les fentes de tir se lisent à peine. La photo prise sur la grève accentue l’ombre des mâchicoulis.",
+  "action": "Vérifier le retrait des embrasures et le relief des consoles. Recouper la hauteur de la courtine avec le LiDAR avant de déplacer la tour.",
+  "chapitre": 2,
+  "zone": "Les remparts",
+  "photo": {
+   "id": "C063",
+   "titre": "Turm Boucle in Mont-Saint-Michel 2.jpg",
+   "auteur": "Olaf Meister",
+   "licence": "CC BY-SA 4.0",
+   "conditions": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Turm_Boucle_in_Mont-Saint-Michel_2.jpg",
+   "origine": "https://github.com/bdubois-builds/mont-saint-michel-3d/blob/8a6e83c4f9f4e4a5991df14d5159719834753a8d/Traverse/References/par-zone/remparts/tour-boucle/commons/remparts-tours_083.jpg",
+   "traitement": "Copie exacte du fichier de référence dans le dépôt.",
+   "date": "2022-07-28",
+   "sha256": "9b65887540cd61ba2dcd5688cb5b6a9900921a257ba78f10b3b4355cc2961ad8"
+  },
+  "prise": {
+   "id": "E06",
+   "origine": "Étude V57",
+   "eye": [
+    185,
+    44,
+    17
+   ],
+   "look": [
+    136,
+    36,
+    17
+   ],
+   "mm": 31.4,
+   "light": "levant",
+   "ev": 0.01,
+   "w": 3840,
+   "spp": 136,
+   "noise": 0.014000000432133675,
+   "shift": 0.009,
+   "blender": "4.5.17 LTS",
+   "gpu": [
+    "NVIDIA RTX 6000 Ada Generation"
+   ],
+   "seconds": 84.82,
+   "file": "4K/E06.jpg",
+   "sha256": "2d8226ed95a8d540abafdc806c374ebf971396843aa2d02052662a6ab8ea0221",
+   "size": 7046554,
+   "resolution": [
+    3840,
+    2160
+   ],
+   "exposure": 0.3100000023841858,
+   "parameters": [
+    "qwantani_morning",
+    -23,
+    0.66,
+    5.8,
+    [
+     1.0,
+     0.805,
+     0.61
+    ],
+    1.08,
+    0.3,
+    0.84
+   ]
+  },
+  "mm": 31.4,
+  "lumiere": "Soleil levant",
+  "n": "13"
+ },
+ {
+  "ordre": "310",
+  "id": "E01",
+  "ref": "C093",
+  "titre": "La porte du Roy",
+  "angle": "Axe voisin",
+  "avis": "Vérifier",
+  "constat": "La tour, le portillon et les chaînes du pont se lisent d’un coup d’œil. La devanture rouge sombre et les reflets presque noirs prennent beaucoup de place.",
+  "action": "Relever le relief du blason et la profondeur des vitrines. Observer les deux vantaux depuis l’axe du pont avant de franchir le seuil.",
+  "chapitre": 3,
+  "zone": "Le village",
+  "photo": {
+   "id": "C093",
+   "titre": "Streets in Mont Saint-Michel.jpg",
+   "auteur": "Avi1111 dr. avishai teicher",
+   "licence": "CC BY-SA 4.0",
+   "conditions": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Streets_in_Mont_Saint-Michel.jpg",
+   "origine": "https://github.com/bdubois-builds/mont-saint-michel-3d/blob/8a6e83c4f9f4e4a5991df14d5159719834753a8d/Traverse/References/par-zone/remparts/tour-du-roi/commons/village-portes-entree_037.jpg",
+   "traitement": "Copie exacte du fichier de référence dans le dépôt.",
+   "date": "2017-06-20",
+   "sha256": "882e52b507fa9a26de924c30ac5a1a69fd2a5328cfa8333210994f3b5ecda7b8"
+  },
+  "prise": {
+   "id": "E01",
+   "origine": "02  Porte du Roy",
+   "eye": [
+    28.41444969177246,
+    -111.68395233154297,
+    9.730634689331055
+   ],
+   "look": [
+    43.19636195898056,
+    -112.42304787784815,
+    12.169653624296188
+   ],
+   "mm": 17.2,
+   "light": "matin",
+   "ev": 0.88,
+   "w": 3840,
+   "spp": 128,
+   "noise": 0.014999999664723873,
+   "shift": 0.033,
+   "blender": "4.5.17 LTS",
+   "gpu": [
+    "NVIDIA RTX 6000 Ada Generation"
+   ],
+   "seconds": 88.52,
+   "file": "4K/E01.jpg",
+   "sha256": "cb3ede5cd25b001e28d65ca82ecea5be651ed5d87e141d4d20a6e03853f5be67",
+   "size": 5769175,
+   "resolution": [
+    3840,
+    2160
+   ],
+   "exposure": 0.9900000095367432,
+   "parameters": [
+    "kloofendal_48d_partly_cloudy",
+    -56,
+    0.88,
+    5.4,
+    [
+     1.0,
+     0.926,
+     0.803
+    ],
+    1.3,
+    0.11,
+    0.81
+   ]
+  },
+  "mm": 17.2,
+  "lumiere": "Matin clair",
+  "n": "14"
+ },
+ {
+  "ordre": "320",
+  "id": "G02",
+  "ref": "R117",
+  "titre": "Au droit de la poste",
+  "angle": "Même passage",
+  "avis": "Vérifier",
+  "constat": "Le passage couvert se détache au fond, derrière la devanture de la poste. Les blocs de droite sont plus réguliers que sur la vue de rue, prise quelques pas plus loin.",
+  "action": "Garder les lettres lisibles et vérifier le joint au pied du mur. Doser le reflet du ciel sur les pavés.",
+  "chapitre": 3,
+  "zone": "Le village",
+  "photo": {
+   "id": "R117",
+   "titre": "Panoramax 4d6f7d48",
+   "auteur": "amcrepin",
+   "licence": "Licence Ouverte 2.0 (etalab)",
+   "conditions": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
+   "source": "https://panoramax.openstreetmap.fr/#focus=pic&pic=4d6f7d48-7473-4648-b015-097e6cc2c46d",
+   "origine": "https://github.com/bdubois-builds/mont-saint-michel-3d/blob/55bf89d176108a79489bbb6c978dc06419f677fc/Traverse/References/par-zone/village/grande-rue/panoramax/grande-rue-basse-entree/panoramax_4d6f7d48.jpg",
+   "traitement": "Orientation, réduction et compression JPEG. Source non incorporée au modèle.",
+   "date": "",
+   "sha256": "3458342a61ede0f52e1233487cae80b52c4c4275a2d29fef092d859eb9e9267a"
+  },
+  "prise": {
+   "id": "G02",
+   "origine": "Étude V57",
+   "eye": [
+    61.86363,
+    -108.117955,
+    10.175
+   ],
+   "look": [
+    68.47102553225105,
+    -102.00961346802897,
+    10.349579345887973
+   ],
+   "mm": 17.5,
+   "light": "nacre",
+   "ev": 0.79,
+   "w": 3840,
+   "spp": 128,
+   "noise": 0.014999999664723873,
+   "shift": 0.05,
+   "blender": "4.5.17 LTS",
+   "gpu": [
+    "NVIDIA RTX 6000 Ada Generation"
+   ],
+   "seconds": 72.69,
+   "file": "4K/G02.jpg",
+   "sha256": "7f36a9e7a981e081b112ceac55143568fc181696accd51642855979c14e92327",
+   "size": 6495696,
+   "resolution": [
+    3840,
+    2160
+   ],
+   "exposure": 0.9599999785423279,
+   "parameters": [
+    "kloofendal_28d_misty",
+    -91,
+    1.23,
+    3.75,
+    [
+     1.0,
+     0.891,
+     0.76
+    ],
+    2.6,
+    0.17,
+    0.92
+   ]
+  },
+  "mm": 17.5,
+  "lumiere": "Ciel voilé",
+  "n": "15"
+ },
+ {
+  "ordre": "325",
+  "id": "G01",
+  "ref": "R011",
+  "titre": "Sous la maison de l’Artichaut",
+  "angle": "Axe voisin",
+  "avis": "Garder",
+  "constat": "L’ombre du passage et le jour de l’autre côté du pont donnent de la profondeur à la rue. La lanterne fournit un repère au premier plan.",
+  "action": "Traverser le passage à hauteur de visiteur. Conserver du détail dans les poutres et éviter une variation brutale d’exposition à la sortie.",
+  "chapitre": 3,
+  "zone": "Le village",
+  "photo": {
+   "id": "R011",
+   "titre": "Panoramax 93106744",
+   "auteur": "amcrepin",
+   "licence": "Licence Ouverte 2.0 (etalab)",
+   "conditions": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
+   "source": "https://panoramax.openstreetmap.fr/#focus=pic&pic=93106744-5a23-449e-8bf4-50bcd1ce021d",
+   "origine": "https://github.com/bdubois-builds/mont-saint-michel-3d/blob/55bf89d176108a79489bbb6c978dc06419f677fc/Traverse/References/par-zone/portes-chatelet-grand-degre/porte-du-roy/panoramax/porte-du-roy-boulevard/panoramax_93106744.jpg",
+   "traitement": "Orientation, réduction et compression JPEG. Source non incorporée au modèle.",
+   "date": "",
+   "sha256": "2d69d5bf563b4fd5ad7c9398a5fa112dd10c7ea0402fc164e0bf47428b7770d1"
+  },
+  "prise": {
+   "id": "G01",
+   "origine": "Étude V57",
+   "eye": [
+    73.178,
+    -104.073,
+    9.75
+   ],
+   "look": [
+    81.59365268568331,
+    -101.08570186631636,
+    10.869308637190949
+   ],
+   "mm": 17.3,
+   "light": "nacre",
+   "ev": 0.93,
+   "w": 3840,
+   "spp": 128,
+   "noise": 0.014999999664723873,
+   "shift": 0.026,
+   "blender": "4.5.17 LTS",
+   "gpu": [
+    "NVIDIA RTX 6000 Ada Generation"
+   ],
+   "seconds": 121.38,
+   "file": "4K/G01.jpg",
+   "sha256": "e668895047559c01c7774e88d3f26d2ee1525aedf68d32290aa00cd003803a13",
+   "size": 6081438,
+   "resolution": [
+    3840,
+    2160
+   ],
+   "exposure": 1.100000023841858,
+   "parameters": [
+    "kloofendal_28d_misty",
+    -91,
+    1.23,
+    3.75,
+    [
+     1.0,
+     0.891,
+     0.76
+    ],
+    2.6,
+    0.17,
+    0.92
+   ]
+  },
+  "mm": 17.3,
+  "lumiere": "Ciel voilé",
+  "n": "16"
+ },
+ {
+  "ordre": "335",
+  "id": "G04",
+  "ref": "R192",
+  "titre": "Au coude des Lutins",
+  "angle": "Même coude",
+  "avis": "Reprendre",
+  "constat": "Le pan de bois vert et le médaillon bleu situent la boutique. Le petit auvent de la photo et son soubassement de pierre disparaissent derrière une large vitrine sombre dans la restitution.",
+  "action": "Recaler l’angle sur la petite baie en saillie. Vérifier le débord du store, les croisillons et la transparence des vitrages.",
+  "chapitre": 3,
+  "zone": "Le village",
+  "photo": {
+   "id": "R192",
+   "titre": "Stone houses of the medieval town (village) (32923524635).jpg",
+   "auteur": "Jorge Láscar from Melbourne, Australia",
+   "licence": "CC BY 2.0",
+   "conditions": "https://creativecommons.org/licenses/by/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Stone_houses_of_the_medieval_town_(village)_(32923524635).jpg",
+   "origine": "https://github.com/bdubois-builds/mont-saint-michel-3d/blob/55bf89d176108a79489bbb6c978dc06419f677fc/Traverse/References/par-zone/village/maisons-remarquables/commons/facades/cc_6c4f6f2b0e_413.jpg",
+   "traitement": "Orientation, réduction et compression JPEG. Source non incorporée au modèle.",
+   "date": "",
+   "sha256": "35136c7387576c2afe6b032bf7d376f64c5ad468c8c142decc518351c7132e4c"
+  },
+  "prise": {
+   "id": "G04",
+   "origine": "Étude V57",
+   "eye": [
+    87.2531,
+    -95.46975,
+    9.352
+   ],
+   "look": [
+    95.26410815746549,
+    -91.40874278153017,
+    9.928154297246293
+   ],
+   "mm": 16.8,
+   "light": "nacre",
+   "ev": 0.71,
+   "w": 3840,
+   "spp": 128,
+   "noise": 0.014999999664723873,
+   "shift": 0.035,
+   "blender": "4.5.17 LTS",
+   "gpu": [
+    "NVIDIA RTX 6000 Ada Generation"
+   ],
+   "seconds": 84.9,
+   "file": "4K/G04.jpg",
+   "sha256": "a049825beab9cf5916308e6bdfe339e08c67ab1d82e70312cdecc984a5107889",
+   "size": 5213766,
+   "resolution": [
+    3840,
+    2160
+   ],
+   "exposure": 0.8799999952316284,
+   "parameters": [
+    "kloofendal_28d_misty",
+    -91,
+    1.23,
+    3.75,
+    [
+     1.0,
+     0.891,
+     0.76
+    ],
+    2.6,
+    0.17,
+    0.92
+   ]
+  },
+  "mm": 16.8,
+  "lumiere": "Ciel voilé",
+  "n": "17"
+ },
+ {
+  "ordre": "345",
+  "id": "G03",
+  "ref": "R136",
+  "titre": "Face à la Sirène",
+  "angle": "Même portion",
+  "avis": "Garder",
+  "constat": "La sirène et les deux clés croisées se répondent au-dessus de la rue. Le décalage des enseignes à gauche et l’absence de passants rendent le passage plus large à l’œil.",
+  "action": "Conserver ces deux repères pendant l’avancée. Vérifier la superposition des enseignes et les reflets à l’entrée de la crêperie.",
+  "chapitre": 3,
+  "zone": "Le village",
+  "photo": {
+   "id": "R136",
+   "titre": "Panoramax 08c3e558",
+   "auteur": "amcrepin",
+   "licence": "Licence Ouverte 2.0 (etalab)",
+   "conditions": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
+   "source": "https://panoramax.openstreetmap.fr/#focus=pic&pic=08c3e558-3a86-4939-9292-dda05ada9133",
+   "origine": "https://github.com/bdubois-builds/mont-saint-michel-3d/blob/55bf89d176108a79489bbb6c978dc06419f677fc/Traverse/References/par-zone/village/grande-rue/panoramax/grande-rue-rue/panoramax_08c3e558.jpg",
+   "traitement": "Orientation, réduction et compression JPEG. Source non incorporée au modèle.",
+   "date": "",
+   "sha256": "bcb28d7c431d9ed3ed7247be7c5728da1e75d6e401887c26dcfb4546c9a04b7e"
+  },
+  "prise": {
+   "id": "G03",
+   "origine": "Étude V57",
+   "eye": [
+    91.09056700000001,
+    -92.115676,
+    9.408999999999999
+   ],
+   "look": [
+    92.1166072698028,
+    -83.23558944855003,
+    10.453656591329018
+   ],
+   "mm": 17.0,
+   "light": "nacre",
+   "ev": 0.74,
+   "w": 3840,
+   "spp": 128,
+   "noise": 0.014999999664723873,
+   "shift": 0.033,
+   "blender": "4.5.17 LTS",
+   "gpu": [
+    "NVIDIA RTX 6000 Ada Generation"
+   ],
+   "seconds": 79.08,
+   "file": "4K/G03.jpg",
+   "sha256": "eb16845cf63aea1a17fc68a5829e400b2b08931e0a3cb72f1ce1bc9a860d6c15",
+   "size": 5178384,
+   "resolution": [
+    3840,
+    2160
+   ],
+   "exposure": 0.9100000262260437,
+   "parameters": [
+    "kloofendal_28d_misty",
+    -91,
+    1.23,
+    3.75,
+    [
+     1.0,
+     0.891,
+     0.76
+    ],
+    2.6,
+    0.17,
+    0.92
+   ]
+  },
+  "mm": 17.0,
+  "lumiere": "Ciel voilé",
+  "n": "18"
+ },
+ {
+  "ordre": "360",
+  "id": "G05",
+  "ref": "R214",
+  "titre": "L’auberge du Mouton Blanc",
+  "angle": "Détail comparable",
+  "avis": "Vérifier",
+  "constat": "Les deux arcs suivent la pente comme sur la photographie. Les reflets blancs rectangulaires des vitrages attirent l’œil sous l’enseigne circulaire.",
+  "action": "Vérifier les vantaux de la boutique et la source des reflets blancs. Conserver le léger éclairage sur l’inscription de l’arc.",
+  "chapitre": 3,
+  "zone": "Le village",
+  "photo": {
+   "id": "R214",
+   "titre": "Façade de l'ancienne hôtellerie de l'escu de Bretaigne (Le Mont-Saint-Michel, Manche, France).jpg",
+   "auteur": "Edouard Hue (EdouardHue)",
+   "licence": "CC BY-SA 3.0",
+   "conditions": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Façade_de_l'ancienne_hôtellerie_de_l'escu_de_Bretaigne_(Le_Mont-Saint-Michel,_Manche,_France).jpg",
+   "origine": "https://github.com/bdubois-builds/mont-saint-michel-3d/blob/55bf89d176108a79489bbb6c978dc06419f677fc/Traverse/References/par-zone/village/maisons-remarquables/commons/hotellerie-escu-de-bretaigne/cc_1aa3e44aa8_011.jpg",
+   "traitement": "Orientation, réduction et compression JPEG. Source non incorporée au modèle.",
+   "date": "",
+   "sha256": "8797a30d327a40ecf1e6052ed36a830b552559a8d676c4bac07c1a2a47818d65"
+  },
+  "prise": {
+   "id": "G05",
+   "origine": "Étude V57",
+   "eye": [
+    112.1590032,
+    -40.4180864,
+    14.653099999999998
+   ],
+   "look": [
+    113.1056270792549,
+    -49.339108270322455,
+    13.932524210801985
+   ],
+   "mm": 16.5,
+   "light": "nacre",
+   "ev": 0.75,
+   "w": 3840,
+   "spp": 128,
+   "noise": 0.014999999664723873,
+   "shift": 0.03,
+   "blender": "4.5.17 LTS",
+   "gpu": [
+    "NVIDIA RTX 6000 Ada Generation"
+   ],
+   "seconds": 80.48,
+   "file": "4K/G05.jpg",
+   "sha256": "d352a4279af6b939b905bb51571fa7a39f3ec41c4a36722d304e29a053f96f30",
+   "size": 5176462,
+   "resolution": [
+    3840,
+    2160
+   ],
+   "exposure": 0.9200000166893005,
+   "parameters": [
+    "kloofendal_28d_misty",
+    -91,
+    1.23,
+    3.75,
+    [
+     1.0,
+     0.891,
+     0.76
+    ],
+    2.6,
+    0.17,
+    0.92
+   ]
+  },
+  "mm": 16.5,
+  "lumiere": "Ciel voilé",
+  "n": "19"
+ },
+ {
+  "ordre": "375",
+  "id": "V01",
+  "ref": "C171",
+  "titre": "Le clocher de Saint-Pierre",
+  "angle": "Vue décalée",
+  "avis": "Vérifier",
+  "constat": "Le clocher carré sépare les terrasses funéraires du toit de la nef. Les joints du soubassement et le cadran se détachent particulièrement dans la restitution.",
+  "action": "Comparer les baies du clocher et la taille du cadran. Contrôler le raccord entre la clôture et les tombes de la terrasse inférieure.",
+  "chapitre": 3,
+  "zone": "Le village",
+  "photo": {
+   "id": "C171",
+   "titre": "Eglise au mont st michel - panoramio.jpg",
+   "auteur": "chisloup",
+   "licence": "CC BY 3.0",
+   "conditions": "https://creativecommons.org/licenses/by/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Eglise_au_mont_st_michel_-_panoramio.jpg",
+   "origine": "https://github.com/bdubois-builds/mont-saint-michel-3d/blob/8a6e83c4f9f4e4a5991df14d5159719834753a8d/Traverse/References/par-zone/village/saint-pierre-cimetiere/commons/village-saint-pierre-cimetiere_032.jpg",
+   "traitement": "Copie exacte du fichier de référence dans le dépôt.",
+   "date": "",
+   "sha256": "862da368df928059965a2eb61704ec86f333b62d8dadf730f2154b2244632a16"
+  },
+  "prise": {
+   "id": "V01",
+   "origine": "Étude V57",
+   "eye": [
+    96.240395,
+    -19.948876,
+    28.93955
+   ],
+   "look": [
+    92.98586053122496,
+    -11.733701978826842,
+    30.648035057996335
+   ],
+   "mm": 16,
+   "light": "matin",
+   "ev": 0.22,
+   "w": 3840,
+   "spp": 128,
+   "noise": 0.014999999664723873,
+   "shift": 0.067,
+   "blender": "4.5.17 LTS",
+   "gpu": [
+    "NVIDIA RTX 6000 Ada Generation"
+   ],
+   "seconds": 58.97,
+   "file": "4K/V01.jpg",
+   "sha256": "67b57fd3676358762dd6e2c1c914519703b140a53da1ea3b7cccb620a7b5456d",
+   "size": 6171729,
+   "resolution": [
+    3840,
+    2160
+   ],
+   "exposure": 0.33000001311302185,
+   "parameters": [
+    "kloofendal_48d_partly_cloudy",
+    -56,
+    0.88,
+    5.4,
+    [
+     1.0,
+     0.926,
+     0.803
+    ],
+    1.3,
+    0.11,
+    0.81
+   ]
+  },
+  "mm": 16,
+  "lumiere": "Matin clair",
+  "n": "20"
+ },
+ {
+  "ordre": "380",
+  "id": "V02",
+  "ref": "C173",
+  "titre": "Le porche de Saint-Pierre",
+  "angle": "Axe voisin",
+  "avis": "Reprendre",
+  "constat": "La statue, le pignon et les marches se répondent bien. Le vantail paraît rose vif. Une petite fente sombre coupe le couronnement du muret à gauche des marches claires.",
+  "action": "Vérifier le joint et l’assise des dalles au palier. Tester le matériau carmin du vantail sous un ciel voilé. Contrôler la jonction du pignon et de la toiture.",
+  "chapitre": 3,
+  "zone": "Le village",
+  "photo": {
+   "id": "C173",
+   "titre": "Eglise Saint-Pierre du Mont Saint-Michel.jpg",
+   "auteur": "paterm",
+   "licence": "CC BY-SA 3.0",
+   "conditions": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Eglise_Saint-Pierre_du_Mont_Saint-Michel.jpg",
+   "origine": "https://github.com/bdubois-builds/mont-saint-michel-3d/blob/8a6e83c4f9f4e4a5991df14d5159719834753a8d/Traverse/References/par-zone/village/saint-pierre-cimetiere/commons/village-saint-pierre-cimetiere_034.jpg",
+   "traitement": "Copie exacte du fichier de référence dans le dépôt.",
+   "date": "2015-07-11",
+   "sha256": "c6b0824e935487b20f6fe61ad9b2b41ddc222e26e399183eb70911343fa74b92"
+  },
+  "prise": {
+   "id": "V02",
+   "origine": "Étude V57",
+   "eye": [
+    106.086,
+    17.9984,
+    22.91
+   ],
+   "look": [
+    101.80997483203606,
+    10.32630091384289,
+    24.87328917256888
+   ],
+   "mm": 16.8,
+   "light": "matin",
+   "ev": 0.48,
+   "w": 3840,
+   "spp": 128,
+   "noise": 0.014999999664723873,
+   "shift": 0.046,
+   "blender": "4.5.17 LTS",
+   "gpu": [
+    "NVIDIA RTX 6000 Ada Generation"
+   ],
+   "seconds": 68.33,
+   "file": "4K/V02.jpg",
+   "sha256": "e75afeb084966c799f7c7f9323ba25f97e1e55b9efd4f79e96344ea7742c849c",
+   "size": 6347894,
+   "resolution": [
+    3840,
+    2160
+   ],
+   "exposure": 0.5899999737739563,
+   "parameters": [
+    "kloofendal_48d_partly_cloudy",
+    -56,
+    0.88,
+    5.4,
+    [
+     1.0,
+     0.926,
+     0.803
+    ],
+    1.3,
+    0.11,
+    0.81
+   ]
+  },
+  "mm": 16.8,
+  "lumiere": "Matin clair",
+  "n": "21"
+ },
+ {
+  "ordre": "390",
+  "id": "V03",
+  "ref": "C174",
+  "titre": "Les toits du bourg",
+  "angle": "Contrechamp",
+  "avis": "Vérifier",
+  "constat": "La Grande Rue disparaît entre deux rangs de toits. Les toitures et les petits jardins suivent la courbe des remparts. La photographie montre l’autre côté des toits depuis le Mont.",
+  "action": "Examiner à 100 % les noues et les pignons mitoyens. Contrôler en priorité les raccords entre les façades de la Grande Rue et les arrière-cours.",
+  "chapitre": 3,
+  "zone": "Le village",
+  "photo": {
+   "id": "C174",
+   "titre": "2017-04 Mont Saint-Michel 16.jpg",
+   "auteur": "Antoine Lamielle",
+   "licence": "CC BY-SA 4.0",
+   "conditions": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2017-04_Mont_Saint-Michel_16.jpg",
+   "origine": "https://github.com/bdubois-builds/mont-saint-michel-3d/blob/8a6e83c4f9f4e4a5991df14d5159719834753a8d/Traverse/References/par-zone/village/toits-du-bourg/commons/toits-du-bourg/cc_da2d5ea108_020.jpg",
+   "traitement": "Copie exacte du fichier de référence dans le dépôt.",
+   "date": "2017-04-08",
+   "sha256": "fab1e23c607100d83ca232b4153f6ff7fb2f452a3c543ad093322cb1e0cf4657"
+  },
+  "prise": {
+   "id": "V03",
+   "origine": "11  Le bourg",
+   "eye": [
+    244.0,
+    -156.0,
+    146.0
+   ],
+   "look": [
+    233.22146886587143,
+    -148.59352952241898,
+    138.6537451148033
+   ],
+   "mm": 46.6,
+   "light": "matin",
+   "ev": -0.05,
+   "w": 3840,
+   "spp": 128,
+   "noise": 0.014999999664723873,
+   "blender": "4.5.17 LTS",
+   "gpu": [
+    "NVIDIA RTX 6000 Ada Generation"
+   ],
+   "seconds": 107.91,
+   "file": "4K/V03.jpg",
+   "sha256": "3ee78cb276b53e4fa440e28346a10deadafcdca4f51f48e9c1103915ddf465f9",
+   "size": 7735856,
+   "resolution": [
+    3840,
+    2160
+   ],
+   "exposure": 0.05999999865889549,
+   "parameters": [
+    "kloofendal_48d_partly_cloudy",
+    -56,
+    0.88,
+    5.4,
+    [
+     1.0,
+     0.926,
+     0.803
+    ],
+    1.3,
+    0.11,
+    0.81
+   ]
+  },
+  "mm": 46.6,
+  "lumiere": "Matin clair",
+  "n": "22"
+ },
+ {
+  "ordre": "410",
+  "id": "J01",
+  "ref": "R03",
+  "titre": "Le muret de la montée",
+  "angle": "Même rue",
+  "avis": "Reprendre",
+  "constat": "Les blocs du muret s’agrandissent d’un coup à gauche. Le passage entre le petit appareil et les gros blocs gris se lit même à distance, sous le feuillage.",
+  "action": "Réduire la taille de quelques blocs et varier les joints. Garder le bord du mur continu dans la courbe et dégager les pieds de façade.",
+  "chapitre": 4,
+  "zone": "Les jardins",
+  "photo": {
+   "id": "R03",
+   "titre": "Mont Saint-Michel, Frankreich06.jpg",
+   "auteur": "Nikater",
+   "licence": "Public domain",
+   "conditions": "https://commons.wikimedia.org/wiki/File:Mont_Saint-Michel,_Frankreich06.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Mont_Saint-Michel,_Frankreich06.jpg",
+   "origine": "V29 • Au Pot de Cuivre, vue depuis le bas",
+   "traitement": "Vignette de consultation V29, reprise sans nouvelle modification.",
+   "date": "",
+   "sha256": "8c7ff0c82f58e9a7bc4471cdc24d1dbcb5fdc6c8c738e6c0561a25601f4f56cd"
+  },
+  "prise": {
+   "id": "J01",
+   "origine": "Étude V57",
+   "eye": [
+    106.4,
+    16.2,
+    23.15
+   ],
+   "look": [
+    101.67310480991301,
+    23.710022146578225,
+    24.65200509481074
+   ],
+   "mm": 19.0,
+   "light": "nacre",
+   "ev": 0.73,
+   "w": 3840,
+   "spp": 128,
+   "noise": 0.014999999664723873,
+   "shift": 0.022,
+   "blender": "4.5.17 LTS",
+   "gpu": [
+    "NVIDIA RTX 6000 Ada Generation"
+   ],
+   "seconds": 74.74,
+   "file": "4K/J01.jpg",
+   "sha256": "7ee4717ed4c696b91bd8d6b41b76b260568470ceab2bdefe9842881281060e14",
+   "size": 6090893,
+   "resolution": [
+    3840,
+    2160
+   ],
+   "exposure": 0.8999999761581421,
+   "parameters": [
+    "kloofendal_28d_misty",
+    -91,
+    1.23,
+    3.75,
+    [
+     1.0,
+     0.891,
+     0.76
+    ],
+    2.6,
+    0.17,
+    0.92
+   ]
+  },
+  "mm": 19.0,
+  "lumiere": "Ciel voilé",
+  "n": "23"
+ },
+ {
+  "ordre": "420",
+  "id": "J02",
+  "ref": "R09",
+  "titre": "Les marches et les pots",
+  "angle": "Même montée",
+  "avis": "Reprendre",
+  "constat": "La végétation déborde sur les dalles de couronnement. À gauche des premières marches, deux bouts de mur se suivent presque bord à bord. La photo montre un seul parement en petits moellons.",
+  "action": "Vérifier en plan si les deux retours servent des niveaux distincts. Reprendre le raccord du parapet et réduire le module de la pierre en conservant les pots.",
+  "chapitre": 4,
+  "zone": "Les jardins",
+  "photo": {
+   "id": "R09",
+   "titre": "Panoramax t127f (haut)",
+   "auteur": "thosam",
+   "licence": "CC BY-SA 4.0",
+   "conditions": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://panoramax.openstreetmap.fr/images/a2/40/02/aa/ad03-4a35-82f9-743b934e255c.jpg",
+   "origine": "V29 • Resserrement de la rue",
+   "traitement": "Vignette de consultation V29, reprise sans nouvelle modification.",
+   "date": "",
+   "sha256": "5f0d20c0e355c94f7ba0a813bfcf84a4968f9c7e61f9cf4b11e0d38c3862b341"
+  },
+  "prise": {
+   "id": "J02",
+   "origine": "Étude V57",
+   "eye": [
+    100.65,
+    29.75,
+    25.21
+   ],
+   "look": [
+    94.65964183505866,
+    36.42241377966044,
+    25.98103444216472
+   ],
+   "mm": 25,
+   "light": "nacre",
+   "ev": 0.68,
+   "w": 3840,
+   "spp": 128,
+   "noise": 0.014999999664723873,
+   "shift": 0.018,
+   "blender": "4.5.17 LTS",
+   "gpu": [
+    "NVIDIA RTX 6000 Ada Generation"
+   ],
+   "seconds": 80.53,
+   "file": "4K/J02.jpg",
+   "sha256": "b511788832475bad1726bb93471452a944d0313b43078c658e0f05b072923a92",
+   "size": 6071491,
+   "resolution": [
+    3840,
+    2160
+   ],
+   "exposure": 0.8500000238418579,
+   "parameters": [
+    "kloofendal_28d_misty",
+    -91,
+    1.23,
+    3.75,
+    [
+     1.0,
+     0.891,
+     0.76
+    ],
+    2.6,
+    0.17,
+    0.92
+   ]
+  },
+  "mm": 25,
+  "lumiere": "Ciel voilé",
+  "n": "24"
+ },
+ {
+  "ordre": "430",
+  "id": "J04",
+  "ref": "R17",
+  "titre": "Entre les arrière-cours",
+  "angle": "Agencement voisin",
+  "avis": "Vérifier",
+  "constat": "Deux escaliers encadrent les petites cours. Une bande de roche affleure entre la maison et le palier de gauche. Le changement de niveau est plus facile à lire depuis le haut.",
+  "action": "Contrôler les angles masqués depuis la rue. Distinguer deux niveaux de soutènement d’un éventuel mur en double avant de retoucher la géométrie.",
+  "chapitre": 4,
+  "zone": "Les jardins",
+  "photo": {
+   "id": "R17",
+   "titre": "Fr Mont-Saint-Michel Streets 3.JPG",
+   "auteur": "Pethrus",
+   "licence": "CC BY-SA 3.0",
+   "conditions": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Fr_Mont-Saint-Michel_Streets_3.JPG",
+   "origine": "V29 • Contrechamp au jardin",
+   "traitement": "Vignette de consultation V29, reprise sans nouvelle modification.",
+   "date": "",
+   "sha256": "669220604a2c0642b7c04ea232e16539e84652a1592aed50e7eca4c232e197d8"
+  },
+  "prise": {
+   "id": "J04",
+   "origine": "Étude V57",
+   "eye": [
+    100.0,
+    38.35,
+    47.48
+   ],
+   "look": [
+    94.88110215103725,
+    36.712705539249214,
+    40.260848320391446
+   ],
+   "mm": 21.5,
+   "light": "nacre",
+   "ev": 0.95,
+   "w": 3840,
+   "spp": 128,
+   "noise": 0.014999999664723873,
+   "shift": 0.015,
+   "blender": "4.5.17 LTS",
+   "gpu": [
+    "NVIDIA RTX 6000 Ada Generation"
+   ],
+   "seconds": 81.48,
+   "file": "4K/J04.jpg",
+   "sha256": "da59577a72e25e8c8bc435ae46b4a59643b9b3a11ac664c55695c53c0866d3cd",
+   "size": 7684308,
+   "resolution": [
+    3840,
+    2160
+   ],
+   "exposure": 1.1200000047683716,
+   "parameters": [
+    "kloofendal_28d_misty",
+    -91,
+    1.23,
+    3.75,
+    [
+     1.0,
+     0.891,
+     0.76
+    ],
+    2.6,
+    0.17,
+    0.92
+   ]
+  },
+  "mm": 21.5,
+  "lumiere": "Ciel voilé",
+  "n": "25"
+ },
+ {
+  "ordre": "445",
+  "id": "J03",
+  "ref": "J014",
+  "titre": "La Croix de Jérusalem",
+  "angle": "Vue plus large",
+  "avis": "Reprendre",
+  "constat": "La croix sombre se confond avec le mur. Le gazon forme une nappe pâle ponctuée de brins isolés. La photo montre une pelouse plus dense et un sol nu au pied du calvaire.",
+  "action": "Densifier les touffes par groupes, varier leur hauteur et dégager le sol au pied du mur. Vérifier la clarté du montant de la croix sur un cliché récent.",
+  "chapitre": 4,
+  "zone": "Les jardins",
+  "photo": {
+   "id": "J014",
+   "titre": "Calvaire des jardins de la Croix de Jérusalem (Le Mont-Saint-Michel).jpg",
+   "auteur": "EdouardHue",
+   "licence": "CC BY-SA 3.0",
+   "conditions": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Calvaire_des_jardins_de_la_Croix_de_J%C3%A9rusalem_(Le_Mont-Saint-Michel).jpg",
+   "origine": "https://github.com/bdubois-builds/mont-saint-michel-3d/blob/55bf89d176108a79489bbb6c978dc06419f677fc/Traverse/References/par-zone/village/jardins/commons/jardins_014.jpg",
+   "traitement": "Orientation, réduction et compression JPEG.",
+   "date": "",
+   "sha256": "6c86c19523594649b32b4e703f92e9b93d61681d23d158da1bf37a3b6c7fec78"
+  },
+  "prise": {
+   "id": "J03",
+   "origine": "Étude V57",
+   "eye": [
+    59.39,
+    61.92,
+    40.05
+   ],
+   "look": [
+    60.072484532337064,
+    52.97031813120358,
+    39.38862524015391
+   ],
+   "mm": 21.5,
+   "light": "nacre",
+   "ev": 0.78,
+   "w": 3840,
+   "spp": 128,
+   "noise": 0.014999999664723873,
+   "shift": 0.03,
+   "blender": "4.5.17 LTS",
+   "gpu": [
+    "NVIDIA RTX 6000 Ada Generation"
+   ],
+   "seconds": 71.22,
+   "file": "4K/J03.jpg",
+   "sha256": "8c1031012ea0c54bb1d4084c7b8a284fa002858defe4ecaac069234ccd2426d0",
+   "size": 6774483,
+   "resolution": [
+    3840,
+    2160
+   ],
+   "exposure": 0.949999988079071,
+   "parameters": [
+    "kloofendal_28d_misty",
+    -91,
+    1.23,
+    3.75,
+    [
+     1.0,
+     0.891,
+     0.76
+    ],
+    2.6,
+    0.17,
+    0.92
+   ]
+  },
+  "mm": 21.5,
+  "lumiere": "Ciel voilé",
+  "n": "26"
+ },
+ {
+  "ordre": "450",
+  "id": "J05",
+  "ref": "YJ24",
+  "titre": "À l’ombre des contreforts",
+  "angle": "Sens inverse",
+  "avis": "Vérifier",
+  "constat": "Le chemin file entre le pied de la Merveille et les arbres de la pente. Le soubassement gris et ses assises nettes contrastent avec les traces d’humidité visibles sur la photo.",
+  "action": "Comparer la largeur de l’allée et le retrait des plantes. Réserver une transition progressive vers l’ombre au montage.",
+  "chapitre": 4,
+  "zone": "Les jardins",
+  "photo": {
+   "id": "YJ24",
+   "titre": "Мон-сен-Мишель.Контрфорсы Чуда.jpg",
+   "auteur": "Витольд Муратов",
+   "licence": "CC BY-SA 3.0",
+   "conditions": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%BE%D0%BD-%D1%81%D0%B5%D0%BD-%D0%9C%D0%B8%D1%88%D0%B5%D0%BB%D1%8C.%D0%9A%D0%BE%D0%BD%D1%82%D1%80%D1%84%D0%BE%D1%80%D1%81%D1%8B_%D0%A7%D1%83%D0%B4%D0%B0.jpg",
+   "origine": "village/jardins/commons/jardins_024.jpg",
+   "traitement": "Référence du dossier Versant-Nord reproduite sans modification.",
+   "date": "",
+   "sha256": "9da29e39aa04bb3034fce5064db6273f44eabde846aea1a6fccd6bb960e91048"
+  },
+  "prise": {
+   "id": "J05",
+   "origine": "Étude V57",
+   "eye": [
+    27.50938,
+    50.983722,
+    50.854866
+   ],
+   "look": [
+    19.035853610895266,
+    48.10370420822429,
+    51.8061010141795
+   ],
+   "mm": 21.5,
+   "light": "nacre",
+   "ev": 1.4,
+   "w": 3840,
+   "spp": 128,
+   "noise": 0.014999999664723873,
+   "shift": 0.053,
+   "blender": "4.5.17 LTS",
+   "gpu": [
+    "NVIDIA RTX 6000 Ada Generation"
+   ],
+   "seconds": 74.79,
+   "file": "4K/J05.jpg",
+   "sha256": "7c54263ff1060649b7dd2e3c94cbca930b4218889b2f42e47d97ca76f5851ec4",
+   "size": 6282575,
+   "resolution": [
+    3840,
+    2160
+   ],
+   "exposure": 1.5700000524520874,
+   "parameters": [
+    "kloofendal_28d_misty",
+    -91,
+    1.23,
+    3.75,
+    [
+     1.0,
+     0.891,
+     0.76
+    ],
+    2.6,
+    0.17,
+    0.92
+   ]
+  },
+  "mm": 21.5,
+  "lumiere": "Ciel voilé",
+  "n": "27"
+ },
+ {
+  "ordre": "455",
+  "id": "A03",
+  "ref": "Pj12",
+  "titre": "Le sentier des jardins",
+  "angle": "Même axe",
+  "avis": "Vérifier",
+  "constat": "L’angle de l’abbaye se reconnaît à la tour et aux trois petites baies. Sous les murs, le modèle montre un chemin clair, la photo une langue de pelouse bordée de conifères.",
+  "action": "Identifier la terrasse exacte de la photo avant de déplacer l’allée. Vérifier la continuité de la pelouse et les joints au pied du soutènement.",
+  "chapitre": 4,
+  "zone": "Les jardins",
+  "photo": {
+   "id": "Pj12",
+   "titre": "Exterior of Abbey - Mont Saint Michel (France) 001.JPG",
+   "auteur": "Jordiferrer",
+   "licence": "CC BY-SA 4.0",
+   "conditions": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Exterior_of_Abbey_-_Mont_Saint_Michel_(France)_001.JPG",
+   "origine": "https://github.com/bdubois-builds/mont-saint-michel-3d/blob/8a6e83c4f9f4e4a5991df14d5159719834753a8d/Traverse/References/par-zone/village/jardins/commons/jardins_018.jpg",
+   "traitement": "Copie exacte du fichier de référence dans le dépôt.",
+   "date": "2014-07-01",
+   "sha256": "300d08220dbd2bc294631243cbdf50f1e4532d50b95d71bfe5b6ee4051ad749a"
+  },
+  "prise": {
+   "id": "A03",
+   "origine": "Le sentier des jardins",
+   "eye": [
+    -91.87439727783203,
+    25.337600708007812,
+    49.07099914550781
+   ],
+   "look": [
+    -76.92739325761795,
+    24.145186580717564,
+    48.66453931480646
+   ],
+   "mm": 19.2,
+   "light": "ouest",
+   "ev": 0.24,
+   "w": 3840,
+   "spp": 128,
+   "noise": 0.014000000432133675,
+   "shift": 0.023,
+   "blender": "4.5.17 LTS",
+   "gpu": [
+    "NVIDIA RTX 6000 Ada Generation"
+   ],
+   "seconds": 65.91,
+   "file": "4K/A03.jpg",
+   "sha256": "d67e1b584fd43f0a849252ae7895fb884821c585bb38d5dfbf1e142098f24fce",
+   "size": 7366849,
+   "resolution": [
+    3840,
+    2160
+   ],
+   "exposure": 0.4099999964237213,
+   "parameters": [
+    "kloofendal_48d_partly_cloudy",
+    -126,
+    0.85,
+    5.3,
+    [
+     1.0,
+     0.914,
+     0.79
+    ],
+    1.34,
+    0.17,
+    0.86
+   ]
+  },
+  "mm": 19.2,
+  "lumiere": "Lumière d’ouest",
+  "n": "28"
+ },
+ {
+  "ordre": "460",
+  "id": "J06",
+  "ref": "D52",
+  "titre": "La Merveille en contre-plongée",
+  "angle": "Vue décalée",
+  "avis": "Vérifier",
+  "constat": "Les contreforts guident le regard vers les fenêtres géminées. À gauche, un grand rectangle de pierres bleutées tranche sur les maçonneries voisines.",
+  "action": "Comparer le parement autour de l’arc et la hauteur des reprises de maçonnerie. Vérifier les zones de ruissellement au bas des piles.",
+  "chapitre": 4,
+  "zone": "Les jardins",
+  "photo": {
+   "id": "D52",
+   "titre": "Mont Saint-Michel - Abbaye - Merveille Façade (05).jpg",
+   "auteur": "AlSepPhoenix",
+   "licence": "CC BY 4.0",
+   "conditions": "https://creativecommons.org/licenses/by/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mont_Saint-Michel_-_Abbaye_-_Merveille_Fa%C3%A7ade_(05).jpg",
+   "origine": "https://github.com/bdubois-builds/mont-saint-michel-3d/blob/8a6e83c4f9f4e4a5991df14d5159719834753a8d/Traverse/References/par-zone/abbaye/exterieur/merveille-faces/commons/merveille-exterieur_008.jpg",
+   "traitement": "Copie exacte du fichier de référence dans le dépôt.",
+   "date": "2026-10-28",
+   "sha256": "66e3df3b9cacb60e8c4d5261ab89688701bd9030986577c9df2db52524c30c66"
+  },
+  "prise": {
+   "id": "J06",
+   "origine": "Étude V57",
+   "eye": [
+    10.575646,
+    50.16166,
+    51.252167
+   ],
+   "look": [
+    7.674717258699756,
+    44.792100886806644,
+    57.866730278691975
+   ],
+   "mm": 16.1,
+   "light": "nacre",
+   "ev": 0.98,
+   "w": 3840,
+   "spp": 128,
+   "noise": 0.014999999664723873,
+   "shift": 0.052,
+   "blender": "4.5.17 LTS",
+   "gpu": [
+    "NVIDIA RTX 6000 Ada Generation"
+   ],
+   "seconds": 66.29,
+   "file": "4K/J06.jpg",
+   "sha256": "d67b3e5da735a57aaa9f2614e327f7c4302443466ae0019668bf259c58eda220",
+   "size": 6225171,
+   "resolution": [
+    3840,
+    2160
+   ],
+   "exposure": 1.149999976158142,
+   "parameters": [
+    "kloofendal_28d_misty",
+    -91,
+    1.23,
+    3.75,
+    [
+     1.0,
+     0.891,
+     0.76
+    ],
+    2.6,
+    0.17,
+    0.92
+   ]
+  },
+  "mm": 16.1,
+  "lumiere": "Ciel voilé",
+  "n": "29"
+ },
+ {
+  "ordre": "465",
+  "id": "J07",
+  "ref": "C145",
+  "titre": "Les quatre bancs du jardin sud",
+  "angle": "Vue en plongée",
+  "avis": "Reprendre",
+  "constat": "Les quatre bancs suivent bien le mur. Leurs plages de terre sont très rondes. Au premier plan, le retour du parapet est plus anguleux que sur la photographie.",
+  "action": "Reprendre le retour du muret au palier et le raccord vers la maison à gauche. Varier l’usure du gazon autour des bancs et du passage.",
+  "chapitre": 4,
+  "zone": "Les jardins",
+  "photo": {
+   "id": "C145",
+   "titre": "Vue extérieur du Mont-Saint-Michel-2009-10-30 02.JPG",
+   "auteur": "Crochet.david (talk)",
+   "licence": "CC BY-SA 3.0",
+   "conditions": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Vue_ext%C3%A9rieur_du_Mont-Saint-Michel-2009-10-30_02.JPG",
+   "origine": "https://github.com/bdubois-builds/mont-saint-michel-3d/blob/8a6e83c4f9f4e4a5991df14d5159719834753a8d/Traverse/References/par-zone/village/jardins/commons/vues-plongeantes/cc3_abf4c89839.jpg",
+   "traitement": "Copie exacte du fichier de référence dans le dépôt.",
+   "date": "2009-12-13",
+   "sha256": "48c5d66defc60b226096af76b30ab0b517619e2b1d973e983b639f45dba7711a"
+  },
+  "prise": {
+   "id": "J07",
+   "origine": "Étude V57",
+   "eye": [
+    -12.536,
+    -46.572,
+    69
+   ],
+   "look": [
+    0.29200000000000026,
+    -70.512,
+    35.75
+   ],
+   "mm": 25.8,
+   "light": "matin",
+   "ev": 0.01,
+   "w": 3840,
+   "spp": 144,
+   "noise": 0.013000000268220901,
+   "shift": -0.008,
+   "blender": "4.5.17 LTS",
+   "gpu": [
+    "NVIDIA RTX 6000 Ada Generation"
+   ],
+   "seconds": 124.71,
+   "file": "4K/J07.jpg",
+   "sha256": "75b969c19af06a711902e20eff64db74ca6b9e0bdeff68c08b93ca1575504f2d",
+   "size": 7295975,
+   "resolution": [
+    3840,
+    2160
+   ],
+   "exposure": 0.11999999731779099,
+   "parameters": [
+    "kloofendal_48d_partly_cloudy",
+    -56,
+    0.88,
+    5.4,
+    [
+     1.0,
+     0.926,
+     0.803
+    ],
+    1.3,
+    0.11,
+    0.81
+   ]
+  },
+  "mm": 25.8,
+  "lumiere": "Matin clair",
+  "n": "30",
+  "matiere": {
+   "fichier": "Matieres/Diffus-J07.jpg",
+   "sha256": "374feea73bd02ea0978e967f5769cd22e9d348fac2372b5ee9e8b2e36328ddeb",
+   "lieu": "Le jardin sud",
+   "mesures": [
+    {
+     "id": "J07",
+     "repere": "A",
+     "zone": "Bord du gazon",
+     "x": 1625,
+     "y": 985,
+     "cote_px": 160,
+     "R_diffus": 67,
+     "V_diffus": 84,
+     "B_diffus": 32,
+     "Y_diffus": 73,
+     "R_tirage": 111,
+     "V_tirage": 129,
+     "B_tirage": 68,
+     "Y_tirage": 117
+    },
+    {
+     "id": "J07",
+     "repere": "B",
+     "zone": "Centre du gazon",
+     "x": 2490,
+     "y": 1300,
+     "cote_px": 150,
+     "R_diffus": 67,
+     "V_diffus": 85,
+     "B_diffus": 32,
+     "Y_diffus": 74,
+     "R_tirage": 109,
+     "V_tirage": 128,
+     "B_tirage": 64,
+     "Y_tirage": 115
+    },
+    {
+     "id": "J07",
+     "repere": "C",
+     "zone": "Sol près du banc",
+     "x": 1665,
+     "y": 830,
+     "cote_px": 30,
+     "R_diffus": 132,
+     "V_diffus": 120,
+     "B_diffus": 104,
+     "Y_diffus": 122,
+     "R_tirage": 179,
+     "V_tirage": 169,
+     "B_tirage": 159,
+     "Y_tirage": 171
+    }
+   ],
+   "titre": "L’usure du gazon",
+   "lecture": "Le vert du bord et celui du milieu sont très proches sur les deux plages mesurées. La forme arrondie répétée autour des bancs existe aussi sans ombre. Les limites de sol méritent autant d’attention que les plantations.",
+   "suite": "S’appuyer sur la vue en plongée pour déplacer les lisières, laisser des zones d’herbe usée entre les bancs et réexaminer le muret au coude."
+  }
+ },
+ {
+  "ordre": "470",
+  "id": "E02",
+  "ref": "C191",
+  "titre": "Au pied de la Merveille",
+  "angle": "Axe voisin",
+  "avis": "Reprendre",
+  "constat": "L’escalier de droite guide l’œil jusqu’au chevet. Les longues pierres du parapet sont beaucoup plus marquées que la maçonnerie de la tour.",
+  "action": "Revoir l’échelle des blocs au premier plan, le contact avec les plantes et l’adoucissement des arêtes sur les marches.",
+  "chapitre": 4,
+  "zone": "Les jardins",
+  "photo": {
+   "id": "C191",
+   "titre": "Il Monastero di Mont Saint Michel - panoramio.jpg",
+   "auteur": "Itto Ogami",
+   "licence": "CC BY 3.0",
+   "conditions": "https://creativecommons.org/licenses/by/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Il_Monastero_di_Mont_Saint_Michel_-_panoramio.jpg",
+   "origine": "https://github.com/bdubois-builds/mont-saint-michel-3d/blob/8a6e83c4f9f4e4a5991df14d5159719834753a8d/Traverse/References/par-zone/abbaye/exterieur/chevet-arcs-boutants/commons/pinacles/cc4_f76f32d8cb.jpg",
+   "traitement": "Copie exacte du fichier de référence dans le dépôt.",
+   "date": "",
+   "sha256": "0a84ac5fb67ed99b1fb04b85d5bea75959b021c154f7cd22d3398f2a102533a9"
+  },
+  "prise": {
+   "id": "E02",
+   "origine": "15  La montée vers l’abbaye",
+   "eye": [
+    81.91000366210938,
+    76.0459976196289,
+    37.04999923706055
+   ],
+   "look": [
+    69.84265321493149,
+    68.92189490795135,
+    42.40034729242325
+   ],
+   "mm": 18.0,
+   "light": "matin",
+   "ev": 0.32,
+   "w": 3840,
+   "spp": 128,
+   "noise": 0.014999999664723873,
+   "shift": 0.033,
+   "blender": "4.5.17 LTS",
+   "gpu": [
+    "NVIDIA RTX 6000 Ada Generation"
+   ],
+   "seconds": 62.85,
+   "file": "4K/E02.jpg",
+   "sha256": "0e537b205f5766bc5191592ecb00728af8765d87777a94dc54df39287a4fd163",
+   "size": 5558036,
+   "resolution": [
+    3840,
+    2160
+   ],
+   "exposure": 0.4300000071525574,
+   "parameters": [
+    "kloofendal_48d_partly_cloudy",
+    -56,
+    0.88,
+    5.4,
+    [
+     1.0,
+     0.926,
+     0.803
+    ],
+    1.3,
+    0.11,
+    0.81
+   ]
+  },
+  "mm": 18.0,
+  "lumiere": "Matin clair",
+  "n": "31"
+ },
+ {
+  "ordre": "490",
+  "id": "E03",
+  "ref": "C114",
+  "titre": "Le Châtelet",
+  "angle": "Vue plus basse",
+  "avis": "Garder",
+  "constat": "La lumière rasante découpe les consoles des deux tours. La porte reste lisible dans l’ombre, avec un point de lumière au fond du passage.",
+  "action": "Faire monter la caméra dans l’axe du portail en conservant la découpe de ciel à gauche. Surveiller la déformation des bords au grand-angle.",
+  "chapitre": 4,
+  "zone": "Les jardins",
+  "photo": {
+   "id": "C114",
+   "titre": "Mont Saint-Michel hdsr IMG 3745.jpg",
+   "auteur": "Hyppolyte de Saint-Rambert",
+   "licence": "CC BY-SA 4.0",
+   "conditions": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mont_Saint-Michel_hdsr_IMG_3745.jpg",
+   "origine": "https://github.com/bdubois-builds/mont-saint-michel-3d/blob/8a6e83c4f9f4e4a5991df14d5159719834753a8d/Traverse/References/par-zone/portes-chatelet-grand-degre/chatelet/commons/montee-chatelet-grand-degre_020.jpg",
+   "traitement": "Copie exacte du fichier de référence dans le dépôt.",
+   "date": "2009-07-22",
+   "sha256": "5bab7935826857bdac8da0cbba3fa597f8f393a58765bfb070db5499afd5e9a8"
+  },
+  "prise": {
+   "id": "E03",
+   "origine": "06  Grand Degré",
+   "eye": [
+    49.7331657409668,
+    31.564666748046875,
+    53.198848724365234
+   ],
+   "look": [
+    48.00756847113371,
+    18.29084974527359,
+    59.96849438548088
+   ],
+   "mm": 14.4,
+   "light": "matin",
+   "ev": 0.82,
+   "w": 3840,
+   "spp": 128,
+   "noise": 0.014999999664723873,
+   "shift": 0.073,
+   "blender": "4.5.17 LTS",
+   "gpu": [
+    "NVIDIA RTX 6000 Ada Generation"
+   ],
+   "seconds": 74.36,
+   "file": "4K/E03.jpg",
+   "sha256": "6d401e394e46a691e5ecf7511a3b2de7b60f7796d85e890d8541d8f7e1bbf911",
+   "size": 6061805,
+   "resolution": [
+    3840,
+    2160
+   ],
+   "exposure": 0.9300000071525574,
+   "parameters": [
+    "kloofendal_48d_partly_cloudy",
+    -56,
+    0.88,
+    5.4,
+    [
+     1.0,
+     0.926,
+     0.803
+    ],
+    1.3,
+    0.11,
+    0.81
+   ]
+  },
+  "mm": 14.4,
+  "lumiere": "Matin clair",
+  "n": "32"
+ },
+ {
+  "ordre": "510",
+  "id": "B04",
+  "ref": "C183",
+  "titre": "Les logis sur le roc",
+  "angle": "Angle voisin",
+  "avis": "Vérifier",
+  "constat": "Les ombres séparent nettement les contreforts du logis. Les parties planes entre les grandes piles restent très uniformes près du sol.",
+  "action": "Comparer les percements et la profondeur des retraits. Vérifier l’ombre de contact au pied de chaque pile côté jardin.",
+  "chapitre": 5,
+  "zone": "L’abbaye",
+  "photo": {
+   "id": "C183",
+   "titre": "Mont Saint-Michel, overview of the walls.jpg",
+   "auteur": "Vi..Cult...",
+   "licence": "CC BY-SA 3.0",
+   "conditions": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Mont_Saint-Michel,_overview_of_the_walls.jpg",
+   "origine": "https://github.com/bdubois-builds/mont-saint-michel-3d/blob/8a6e83c4f9f4e4a5991df14d5159719834753a8d/Traverse/References/par-zone/abbaye/exterieur/chevet-arcs-boutants/commons/pinacles/cc4_6393ec6f40.jpg",
+   "traitement": "Copie exacte du fichier de référence dans le dépôt.",
+   "date": "2008-02-13",
+   "sha256": "1cb11f3b70043dedea7203f613a2c798715ae4c74fd7a4cf838e932bcb413c9c"
+  },
+  "prise": {
+   "id": "B04",
+   "origine": "Étude V57",
+   "eye": [
+    116,
+    -192,
+    95
+   ],
+   "look": [
+    5,
+    -5,
+    76
+   ],
+   "mm": 62,
+   "light": "levant",
+   "ev": -0.03,
+   "w": 3840,
+   "spp": 164,
+   "noise": 0.013000000268220901,
+   "blender": "4.5.17 LTS",
+   "gpu": [
+    "NVIDIA RTX 6000 Ada Generation"
+   ],
+   "seconds": 118.86,
+   "file": "4K/B04.jpg",
+   "sha256": "8b379d8a3be895369d202b639941046a5fa65336ad7f5775b1c76d4e8ee6bdf6",
+   "size": 6368679,
+   "resolution": [
+    3840,
+    2160
+   ],
+   "exposure": 0.27000001072883606,
+   "parameters": [
+    "qwantani_morning",
+    -23,
+    0.66,
+    5.8,
+    [
+     1.0,
+     0.805,
+     0.61
+    ],
+    1.08,
+    0.3,
+    0.84
+   ]
+  },
+  "mm": 62,
+  "lumiere": "Soleil levant",
+  "n": "33"
+ },
+ {
+  "ordre": "520",
+  "id": "A01",
+  "ref": "XT03",
+  "titre": "Le parvis occidental",
+  "angle": "Même axe",
+  "avis": "Garder",
+  "constat": "Le portail et le fronton restent centrés. Le décalage de la flèche rend la légère obliquité du cadre perceptible. Les pierres de la photo paraissent plus chaudes.",
+  "action": "Avancer sur le portail en gardant le fronton entier. Vérifier le cadre en début de mouvement pour éviter un saut de perspective.",
+  "chapitre": 5,
+  "zone": "L’abbaye",
+  "photo": {
+   "id": "XT03",
+   "titre": "LH-0920-44.jpg",
+   "auteur": "Liberaler Humanist",
+   "licence": "CC BY-SA 3.0",
+   "conditions": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:LH-0920-44.jpg",
+   "origine": "abbaye/exterieur/facade-ouest-terrasse/commons/terrasse-ouest-facade_002.jpg",
+   "traitement": "Référence du dossier Versant-Ouest reproduite sans modification.",
+   "date": "",
+   "sha256": "ae51df627c8bd00891d9a6e95fd97924c4e602f46dcb90f6441839b18025867e"
+  },
+  "prise": {
+   "id": "A01",
+   "origine": "07  Terrasse de l’Ouest",
+   "eye": [
+    -51.16699981689453,
+    -8.800000190734863,
+    81.54270935058594
+   ],
+   "look": [
+    -36.8425213098526,
+    -8.49918732047081,
+    85.98329815268517
+   ],
+   "mm": 17.7,
+   "light": "ouest",
+   "ev": 0.02,
+   "w": 3840,
+   "spp": 144,
+   "noise": 0.013000000268220901,
+   "shift": 0.051,
+   "blender": "4.5.17 LTS",
+   "gpu": [
+    "NVIDIA RTX 6000 Ada Generation"
+   ],
+   "seconds": 67.7,
+   "file": "4K/A01.jpg",
+   "sha256": "e3ce3d4bd68ebd0c03f4534f01633ffe22773af1f13f60196fe246ee1d9f9fe4",
+   "size": 4977475,
+   "resolution": [
+    3840,
+    2160
+   ],
+   "exposure": 0.1899999976158142,
+   "parameters": [
+    "kloofendal_48d_partly_cloudy",
+    -126,
+    0.85,
+    5.3,
+    [
+     1.0,
+     0.914,
+     0.79
+    ],
+    1.34,
+    0.17,
+    0.86
+   ]
+  },
+  "mm": 17.7,
+  "lumiere": "Lumière d’ouest",
+  "n": "34"
+ },
+ {
+  "ordre": "540",
+  "id": "A06",
+  "ref": "D54",
+  "titre": "Les lancettes du réfectoire",
+  "angle": "Vue depuis le haut",
+  "avis": "Vérifier",
+  "constat": "Les baies hautes ponctuent le mur entre les contreforts. L’ombre rend la limite entre les ouvertures et la pierre difficile à distinguer par endroits.",
+  "action": "Contrôler l’embrasure de chaque lancette. Tester un soleil plus rasant le long de cette façade avant de modifier les vitrages.",
+  "chapitre": 5,
+  "zone": "L’abbaye",
+  "photo": {
+   "id": "D54",
+   "titre": "Mont Saint-Michel - Abbaye - Merveille Façade (07).jpg",
+   "auteur": "AlSepPhoenix",
+   "licence": "CC BY 4.0",
+   "conditions": "https://creativecommons.org/licenses/by/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mont_Saint-Michel_-_Abbaye_-_Merveille_Fa%C3%A7ade_(07).jpg",
+   "origine": "https://github.com/bdubois-builds/mont-saint-michel-3d/blob/8a6e83c4f9f4e4a5991df14d5159719834753a8d/Traverse/References/par-zone/abbaye/exterieur/merveille-faces/commons/merveille-exterieur_010.jpg",
+   "traitement": "Copie exacte du fichier de référence dans le dépôt.",
+   "date": "2026-10-28",
+   "sha256": "4b90772dca7d0e6e5e8ee649dcfdd11aaf14e33f3aa161fc41d6839036dce6d0"
+  },
+  "prise": {
+   "id": "A06",
+   "origine": "Drone • 23-nordest",
+   "eye": [
+    53.0,
+    80.0,
+    93.0
+   ],
+   "look": [
+    44.278124153614044,
+    68.37083488702774,
+    89.29981063306332
+   ],
+   "mm": 31,
+   "light": "levant",
+   "ev": 0.39,
+   "w": 3840,
+   "spp": 136,
+   "noise": 0.014000000432133675,
+   "shift": 0.02,
+   "blender": "4.5.17 LTS",
+   "gpu": [
+    "NVIDIA RTX 6000 Ada Generation"
+   ],
+   "seconds": 69.91,
+   "file": "4K/A06.jpg",
+   "sha256": "1e3d8da54a8504a63d75fa665a801c60d7ec49dd24eaa83b1c6612494c0c0719",
+   "size": 6271463,
+   "resolution": [
+    3840,
+    2160
+   ],
+   "exposure": 0.6899999976158142,
+   "parameters": [
+    "qwantani_morning",
+    -23,
+    0.66,
+    5.8,
+    [
+     1.0,
+     0.805,
+     0.61
+    ],
+    1.08,
+    0.3,
+    0.84
+   ]
+  },
+  "mm": 31,
+  "lumiere": "Soleil levant",
+  "n": "35"
+ },
+ {
+  "ordre": "565",
+  "id": "A07",
+  "ref": "C240",
+  "titre": "La couronne du chevet",
+  "angle": "Vue surélevée",
+  "avis": "Reprendre",
+  "constat": "Des fragments triangulaires émergent d’une toiture plate en bas à droite. Les rayons lancés à travers cette zone touchent alternativement les objets Merveille et Descente.",
+  "action": "Examiner le point (2 867, 1 969) dans le JPEG 4K. Contrôler le recouvrement des deux maillages avant d’animer le survol de la toiture.",
+  "chapitre": 5,
+  "zone": "L’abbaye",
+  "photo": {
+   "id": "C240",
+   "titre": "Mont Saint Michel 2019 13.jpg",
+   "auteur": "Selmoval",
+   "licence": "CC BY-SA 4.0",
+   "conditions": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mont_Saint_Michel_2019_13.jpg",
+   "origine": "https://github.com/bdubois-builds/mont-saint-michel-3d/blob/8a6e83c4f9f4e4a5991df14d5159719834753a8d/Traverse/References/par-zone/abbaye/exterieur/vues-generales-abbaye/commons/abbaye-exterieur-divers_060.jpg",
+   "traitement": "Copie exacte du fichier de référence dans le dépôt.",
+   "date": "2019-08-09",
+   "sha256": "e7ef9e01d818cc78984ff0760669954de5a43d365245188a680c65cd7e3eec0e"
+  },
+  "prise": {
+   "id": "A07",
+   "origine": "Photo • ChevetEst",
+   "eye": [
+    111.0,
+    22.0,
+    108.0
+   ],
+   "look": [
+    96.29704570770264,
+    19.57329821586609,
+    106.28703727573156
+   ],
+   "mm": 49.7,
+   "light": "levant",
+   "ev": -0.15,
+   "w": 3840,
+   "spp": 144,
+   "noise": 0.013000000268220901,
+   "shift": 0.021,
+   "blender": "4.5.17 LTS",
+   "gpu": [
+    "NVIDIA RTX 6000 Ada Generation"
+   ],
+   "seconds": 91.39,
+   "file": "4K/A07.jpg",
+   "sha256": "d9c69a5fa00d377f9213f68bd98d8c498691b590ec0ad9d487f8e31e42770c75",
+   "size": 4693867,
+   "resolution": [
+    3840,
+    2160
+   ],
+   "exposure": 0.15000000596046448,
+   "parameters": [
+    "qwantani_morning",
+    -23,
+    0.66,
+    5.8,
+    [
+     1.0,
+     0.805,
+     0.61
+    ],
+    1.08,
+    0.3,
+    0.84
+   ]
+  },
+  "mm": 49.7,
+  "lumiere": "Soleil levant",
+  "n": "36",
+  "matiere": {
+   "fichier": "Matieres/Diffus-A07.jpg",
+   "sha256": "af8a93b0b8014b8863321c9b420e2871ca902a0de18e79a97f89befc3f67d10d",
+   "lieu": "Le chevet",
+   "mesures": [
+    {
+     "id": "A07",
+     "repere": "A",
+     "zone": "Pinacle de gauche",
+     "x": 1120,
+     "y": 720,
+     "cote_px": 70,
+     "R_diffus": 125,
+     "V_diffus": 115,
+     "B_diffus": 98,
+     "Y_diffus": 116,
+     "R_tirage": 148,
+     "V_tirage": 133,
+     "B_tirage": 114,
+     "Y_tirage": 135
+    },
+    {
+     "id": "A07",
+     "repere": "B",
+     "zone": "Base de la pile",
+     "x": 1110,
+     "y": 1340,
+     "cote_px": 100,
+     "R_diffus": 127,
+     "V_diffus": 117,
+     "B_diffus": 100,
+     "Y_diffus": 118,
+     "R_tirage": 166,
+     "V_tirage": 149,
+     "B_tirage": 129,
+     "Y_tirage": 152
+    },
+    {
+     "id": "A07",
+     "repere": "C",
+     "zone": "Haut du chevet",
+     "x": 1860,
+     "y": 750,
+     "cote_px": 90,
+     "R_diffus": 106,
+     "V_diffus": 100,
+     "B_diffus": 92,
+     "Y_diffus": 101,
+     "R_tirage": 144,
+     "V_tirage": 130,
+     "B_tirage": 116,
+     "Y_tirage": 133
+    }
+   ],
+   "titre": "La pile et la verrière",
+   "lecture": "Sur la pile de gauche, les gris diffus sont proches en haut et en bas, 116 et 118 sur 255. Dans le tirage ils passent à 135 et 152. L’éclairage accentue l’écart. Le mur au-dessus de la baie est déjà plus gris dans la passe diffuse.",
+   "suite": "En bas à droite, rapprocher les maillages « Merveille » et « Descente » dans Blender. Examiner les fragments qui traversent la couverture claire avant de modifier les teintes."
+  }
+ },
+ {
+  "ordre": "610",
+  "id": "C01",
+  "ref": "C249",
+  "titre": "À l’angle des galeries",
+  "angle": "Deux angles du cloître",
+  "avis": "Vérifier",
+  "constat": "Les arcades dessinent le même V. Les baies du fond changent de côté. Le lambris est plus neuf et moins contrasté dans la restitution.",
+  "action": "Essayer un soleil plus latéral pour allonger les ombres. Comparer le dessin du jardin de 2015 à son état actuel avant toute modification.",
+  "chapitre": 6,
+  "zone": "Les intérieurs",
+  "photo": {
+   "id": "C249",
+   "titre": "Cloître Abbaye du Mont Saint-Michel 2015-05-28.jpg",
+   "auteur": "Benh LIEU SONG (Flickr)",
+   "licence": "CC BY-SA 4.0",
+   "conditions": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Clo%C3%AEtre_Abbaye_du_Mont_Saint-Michel_2015-05-28.jpg",
+   "origine": "https://github.com/bdubois-builds/mont-saint-michel-3d/blob/8a6e83c4f9f4e4a5991df14d5159719834753a8d/Traverse/References/par-zone/abbaye/interieur/cloitre/commons/merveille-cloitre_010.jpg",
+   "traitement": "Copie exacte du fichier de référence dans le dépôt.",
+   "date": "2015-05-28",
+   "sha256": "5d7d9fd43e590abee8735e01568c3175df573aa3cbd544e2c81fc3e8913d2f56"
+  },
+  "prise": {
+   "id": "C01",
+   "origine": "01 • Deux galeries",
+   "eye": [
+    -24.95733070373535,
+    15.793146133422852,
+    79.77000427246094
+   ],
+   "look": [
+    -15.90063738822937,
+    27.750416040420532,
+    79.77000671627121
+   ],
+   "mm": 13.35,
+   "light": "matin",
+   "ev": 1.43,
+   "w": 3840,
+   "spp": 128,
+   "noise": 0.01600000075995922,
+   "blender": "4.5.17 LTS",
+   "gpu": [
+    "NVIDIA RTX 6000 Ada Generation"
+   ],
+   "seconds": 108.64,
+   "file": "4K/C01.jpg",
+   "sha256": "092c30d091c960f96eecf2d6b78109aaeec7a0e884977c56a124847a3b5660ef",
+   "size": 5934846,
+   "resolution": [
+    3840,
+    2160
+   ],
+   "exposure": 1.5399999618530273,
+   "parameters": [
+    "kloofendal_48d_partly_cloudy",
+    -56,
+    0.88,
+    5.4,
+    [
+     1.0,
+     0.926,
+     0.803
+    ],
+    1.3,
+    0.11,
+    0.81
+   ]
+  },
+  "mm": 13.3,
+  "lumiere": "Matin clair",
+  "n": "37"
+ },
+ {
+  "ordre": "620",
+  "id": "C02",
+  "ref": "C251",
+  "titre": "Les colonnes en quinconce",
+  "angle": "Angle voisin",
+  "avis": "Garder",
+  "constat": "La seconde rangée de fûts se découvre entre les colonnes du premier plan. Les taches de soleil dessinent un chemin parallèle au mur.",
+  "action": "Décaler lentement la caméra vers le jardin pour faire jouer les deux rangées. Surveiller le scintillement des joints fins.",
+  "chapitre": 6,
+  "zone": "Les intérieurs",
+  "photo": {
+   "id": "C251",
+   "titre": "Мон-сен-Мишель.Крестный ход++.jpg",
+   "auteur": "Витольд Муратов",
+   "licence": "CC BY-SA 3.0",
+   "conditions": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%BE%D0%BD-%D1%81%D0%B5%D0%BD-%D0%9C%D0%B8%D1%88%D0%B5%D0%BB%D1%8C.%D0%9A%D1%80%D0%B5%D1%81%D1%82%D0%BD%D1%8B%D0%B9_%D1%85%D0%BE%D0%B4%2B%2B.jpg",
+   "origine": "https://github.com/bdubois-builds/mont-saint-michel-3d/blob/8a6e83c4f9f4e4a5991df14d5159719834753a8d/Traverse/References/par-zone/abbaye/interieur/cloitre/commons/merveille-cloitre_029.jpg",
+   "traitement": "Copie exacte du fichier de référence dans le dépôt.",
+   "date": "",
+   "sha256": "eddabf13606ac902c1f860f746ed7f0e7504df5635888fbaf8be18f8b8292abc"
+  },
+  "prise": {
+   "id": "C02",
+   "origine": "02 • En quinconce",
+   "eye": [
+    -23.41838836669922,
+    34.00537872314453,
+    79.91999816894531
+   ],
+   "look": [
+    -8.475791215896606,
+    32.792347237467766,
+    80.41732509434223
+   ],
+   "mm": 28.5,
+   "light": "matin",
+   "ev": 1.37,
+   "w": 3840,
+   "spp": 128,
+   "noise": 0.01600000075995922,
+   "aperture": 6.3,
+   "focus": 3.6,
+   "blender": "4.5.17 LTS",
+   "gpu": [
+    "NVIDIA RTX 6000 Ada Generation"
+   ],
+   "seconds": 106.16,
+   "file": "4K/C02.jpg",
+   "sha256": "01db962c751971e50d36070ae101eb155aa4ba39ef0cc9fa3bb7b0e53508f125",
+   "size": 4923810,
+   "resolution": [
+    3840,
+    2160
+   ],
+   "exposure": 1.4800000190734863,
+   "parameters": [
+    "kloofendal_48d_partly_cloudy",
+    -56,
+    0.88,
+    5.4,
+    [
+     1.0,
+     0.926,
+     0.803
+    ],
+    1.3,
+    0.11,
+    0.81
+   ]
+  },
+  "mm": 28.5,
+  "lumiere": "Matin clair",
+  "n": "38"
+ },
+ {
+  "ordre": "630",
+  "id": "C03",
+  "ref": "L25",
+  "titre": "Le ciel au-dessus du cloître",
+  "angle": "Vue plus large",
+  "avis": "Garder",
+  "constat": "La flèche perce au-dessus du transept. Un halo de nuage guide l’œil vers la statue, tandis que la rangée des arcades reste lisible dans l’ombre.",
+  "action": "Basculer très lentement de la toiture à la flèche. Limiter la rotation horizontale au grand-angle, particulièrement à droite.",
+  "chapitre": 6,
+  "zone": "Les intérieurs",
+  "photo": {
+   "id": "L25",
+   "titre": "Abbatiale de Mont Saint-Michel - P1000145.jpg",
+   "auteur": "Vi..Cult...",
+   "licence": "CC BY-SA 3.0",
+   "conditions": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Abbatiale_de_Mont_Saint-Michel_-_P1000145.jpg",
+   "origine": "https://github.com/bdubois-builds/mont-saint-michel-3d/blob/8a6e83c4f9f4e4a5991df14d5159719834753a8d/Traverse/References/par-zone/abbaye/interieur/cloitre/commons/merveille-cloitre_055.jpg",
+   "traitement": "Copie exacte du fichier de référence dans le dépôt.",
+   "date": "2008-02-13",
+   "sha256": "64713bf9cd81c9eb359da9a1ef47ab7e187aafaea6bd936d63fb276c96f85658"
+  },
+  "prise": {
+   "id": "C03",
+   "origine": "03 • La flèche",
+   "eye": [
+    -22.213308334350586,
+    31.66617202758789,
+    80.16000366210938
+   ],
+   "look": [
+    -13.006954908370972,
+    22.085620045661926,
+    87.12104371190071
+   ],
+   "mm": 12.8,
+   "light": "matin",
+   "ev": 0.77,
+   "w": 3840,
+   "spp": 128,
+   "noise": 0.014000000432133675,
+   "shift": 0.042,
+   "blender": "4.5.17 LTS",
+   "gpu": [
+    "NVIDIA RTX 6000 Ada Generation"
+   ],
+   "seconds": 73.08,
+   "file": "4K/C03.jpg",
+   "sha256": "9e99fa52b16fba5a5ac3e1aa3eac8a90039df2e2c730b7e9fe99d686a9ce6564",
+   "size": 4257184,
+   "resolution": [
+    3840,
+    2160
+   ],
+   "exposure": 0.8799999952316284,
+   "parameters": [
+    "kloofendal_48d_partly_cloudy",
+    -56,
+    0.88,
+    5.4,
+    [
+     1.0,
+     0.926,
+     0.803
+    ],
+    1.3,
+    0.11,
+    0.81
+   ]
+  },
+  "mm": 12.8,
+  "lumiere": "Matin clair",
+  "n": "39"
+ },
+ {
+  "ordre": "640",
+  "id": "C04",
+  "ref": "C256",
+  "titre": "Le préau de la Merveille",
+  "angle": "Angle voisin",
+  "avis": "Vérifier",
+  "constat": "Le pignon et ses souches se découpent entre les deux toitures. La bande d’ombre sur le gazon est très sombre. La photographie montre également des plantations basses.",
+  "action": "Vérifier sur une référence de même époque la composition du préau. Contrôler le niveau du gazon au pied des arcades.",
+  "chapitre": 6,
+  "zone": "Les intérieurs",
+  "photo": {
+   "id": "C256",
+   "titre": "50170 Mont Saint-Michel, France - panoramio (14).jpg",
+   "auteur": "Marco Usan",
+   "licence": "CC BY 3.0",
+   "conditions": "https://creativecommons.org/licenses/by/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:50170_Mont_Saint-Michel,_France_-_panoramio_(14).jpg",
+   "origine": "https://github.com/bdubois-builds/mont-saint-michel-3d/blob/8a6e83c4f9f4e4a5991df14d5159719834753a8d/Traverse/References/par-zone/abbaye/interieur/cloitre/commons/merveille-cloitre_031.jpg",
+   "traitement": "Copie exacte du fichier de référence dans le dépôt.",
+   "date": "",
+   "sha256": "f45107791f3a95d1faa019f7d17ba235d67d80ad913a45559d63357427c55e7b"
+  },
+  "prise": {
+   "id": "C04",
+   "origine": "Le jardin de la Merveille",
+   "eye": [
+    -23.062000274658203,
+    25.527999877929688,
+    79.94000244140625
+   ],
+   "look": [
+    -8.303235471248627,
+    27.173835963010788,
+    82.05426062643528
+   ],
+   "mm": 19,
+   "light": "matin",
+   "ev": 0.45,
+   "w": 3840,
+   "spp": 128,
+   "noise": 0.014999999664723873,
+   "shift": 0.042,
+   "blender": "4.5.17 LTS",
+   "gpu": [
+    "NVIDIA RTX 6000 Ada Generation"
+   ],
+   "seconds": 86.11,
+   "file": "4K/C04.jpg",
+   "sha256": "bcd4d5c2c27b585c86eb9afb9f7607a84ff461b46987b51e34fcac69d8401829",
+   "size": 5244680,
+   "resolution": [
+    3840,
+    2160
+   ],
+   "exposure": 0.5600000023841858,
+   "parameters": [
+    "kloofendal_48d_partly_cloudy",
+    -56,
+    0.88,
+    5.4,
+    [
+     1.0,
+     0.926,
+     0.803
+    ],
+    1.3,
+    0.11,
+    0.81
+   ]
+  },
+  "mm": 19,
+  "lumiere": "Matin clair",
+  "n": "40"
+ },
+ {
+  "ordre": "650",
+  "id": "I01",
+  "ref": "L10",
+  "titre": "L’allée de la nef",
+  "angle": "Même axe",
+  "avis": "Reprendre",
+  "constat": "Les bancs et les piles conduisent au chœur. L’allée très claire attire davantage le regard que sur la photographie, où de petites zones polies accrochent la lumière.",
+  "action": "Isoler l’éclairage du sol avant de toucher au granit. Tester des dalles plus irrégulières et une rugosité moindre dans la bande de passage.",
+  "chapitre": 6,
+  "zone": "Les intérieurs",
+  "photo": {
+   "id": "L10",
+   "titre": "Interior of Abbatiale de Mont Saint-Michel 02.jpg",
+   "auteur": "John Samuel",
+   "licence": "CC BY-SA 4.0",
+   "conditions": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Interior_of_Abbatiale_de_Mont_Saint-Michel_02.jpg",
+   "origine": "https://github.com/bdubois-builds/mont-saint-michel-3d/blob/8a6e83c4f9f4e4a5991df14d5159719834753a8d/Traverse/References/par-zone/abbaye/interieur/eglise-nef/commons/abbatiale-interieur_031.jpg",
+   "traitement": "Copie exacte du fichier de référence dans le dépôt.",
+   "date": "2012-12-23",
+   "sha256": "9f1693f6b4bb1d13b9b565805f521ddbe4bee928ab1cba1fee627f0a3076977b"
+  },
+  "prise": {
+   "id": "I01",
+   "origine": "02 • La nef romane",
+   "eye": [
+    -23.435462951660156,
+    -6.050373077392578,
+    81.61700439453125
+   ],
+   "look": [
+    -9.002802014350891,
+    -2.145104020833969,
+    82.81998776644468
+   ],
+   "mm": 16,
+   "light": "matin",
+   "ev": -0.08,
+   "w": 3840,
+   "spp": 144,
+   "noise": 0.014999999664723873,
+   "shift": 0.025,
+   "blender": "4.5.17 LTS",
+   "gpu": [
+    "NVIDIA RTX 6000 Ada Generation"
+   ],
+   "seconds": 343.99,
+   "file": "4K/I01.jpg",
+   "sha256": "d6f7f7eca071b9f85aeba2b84acd3a3ca9a4a39e9d1cd7cf30d70bf0ebcea3b9",
+   "size": 5408443,
+   "resolution": [
+    3840,
+    2160
+   ],
+   "exposure": 0.029999999329447746,
+   "parameters": [
+    "kloofendal_48d_partly_cloudy",
+    -56,
+    0.88,
+    5.4,
+    [
+     1.0,
+     0.926,
+     0.803
+    ],
+    1.3,
+    0.11,
+    0.81
+   ]
+  },
+  "mm": 16,
+  "lumiere": "Matin clair",
+  "n": "41",
+  "matiere": {
+   "fichier": "Matieres/Diffus-I01.jpg",
+   "sha256": "ae2c9583595fbabb48a3588db3225303f3ab1cf4be294c460f0c44aa204647fc",
+   "lieu": "La nef",
+   "mesures": [
+    {
+     "id": "I01",
+     "repere": "A",
+     "zone": "Allée centrale",
+     "x": 1925,
+     "y": 1875,
+     "cote_px": 170,
+     "R_diffus": 106,
+     "V_diffus": 108,
+     "B_diffus": 105,
+     "Y_diffus": 107,
+     "R_tirage": 160,
+     "V_tirage": 167,
+     "B_tirage": 175,
+     "Y_tirage": 166
+    },
+    {
+     "id": "I01",
+     "repere": "B",
+     "zone": "Bas-côté gauche",
+     "x": 200,
+     "y": 1730,
+     "cote_px": 110,
+     "R_diffus": 100,
+     "V_diffus": 102,
+     "B_diffus": 99,
+     "Y_diffus": 101,
+     "R_tirage": 51,
+     "V_tirage": 57,
+     "B_tirage": 61,
+     "Y_tirage": 55
+    },
+    {
+     "id": "I01",
+     "repere": "C",
+     "zone": "Bas-côté droit",
+     "x": 3650,
+     "y": 1730,
+     "cote_px": 110,
+     "R_diffus": 104,
+     "V_diffus": 105,
+     "B_diffus": 101,
+     "Y_diffus": 104,
+     "R_tirage": 53,
+     "V_tirage": 59,
+     "B_tirage": 63,
+     "Y_tirage": 58
+    }
+   ],
+   "titre": "Le reflet de la nef",
+   "lecture": "Les trois points du dallage utilisent le même matériau. Les gris diffus sont proches, de 101 à 107. Dans le tirage, le centre de l’allée atteint 166 sur 255, les bas-côtés 55 et 58. La couleur seule explique peu ce contraste.",
+   "suite": "Faire varier l’éclairage des verrières à caméra fixe. Examiner ensuite le reflet et la rugosité de l’allée avant d’assombrir la pierre."
+  }
+ },
+ {
+  "ordre": "660",
+  "id": "I02",
+  "ref": "C248",
+  "titre": "Les verrières du chœur",
+  "angle": "Vue plus large",
+  "avis": "Vérifier",
+  "constat": "Une nuance verdâtre apparaît au-dessus des grandes arcades sur les deux vues. La galerie haute est plus lumineuse dans le rendu. Les fenêtres du bas ont peu d’éclat.",
+  "action": "Conserver les nuances locales de la pierre. Vérifier la transmission des vitrages et l’équilibre entre le bas du sanctuaire et la voûte.",
+  "chapitre": 6,
+  "zone": "Les intérieurs",
+  "photo": {
+   "id": "C248",
+   "titre": "Le Mont-Saint-Michel Abbaye de Mont-Saint-Michel Abbatiale Innen Chor 3.jpg",
+   "auteur": "Zairon",
+   "licence": "CC BY-SA 4.0",
+   "conditions": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Le_Mont-Saint-Michel_Abbaye_de_Mont-Saint-Michel_Abbatiale_Innen_Chor_3.jpg",
+   "origine": "https://github.com/bdubois-builds/mont-saint-michel-3d/blob/8a6e83c4f9f4e4a5991df14d5159719834753a8d/Traverse/References/par-zone/abbaye/interieur/choeur-deambulatoire/commons/abbatiale-interieur_076.jpg",
+   "traitement": "Copie exacte du fichier de référence dans le dépôt.",
+   "date": "2019-06-22",
+   "sha256": "42576abaf36fcb836b8a19735af21e6340deb66abfb35e86a7d5f67e9a910b95"
+  },
+  "prise": {
+   "id": "I02",
+   "origine": "01 • Le chœur gothique",
+   "eye": [
+    2.376302719116211,
+    0.9339213371276855,
+    82.05699920654297
+   ],
+   "look": [
+    15.603801548480988,
+    4.513095021247864,
+    88.15804794430733
+   ],
+   "mm": 17,
+   "light": "matin",
+   "ev": -0.54,
+   "w": 3840,
+   "spp": 144,
+   "noise": 0.014999999664723873,
+   "shift": 0.03,
+   "blender": "4.5.17 LTS",
+   "gpu": [
+    "NVIDIA RTX 6000 Ada Generation"
+   ],
+   "seconds": 340.0,
+   "file": "4K/I02.jpg",
+   "sha256": "a665e5ef69852bf9846cc2123502eeb3625b0b0f5e9307507abc075493792163",
+   "size": 5871879,
+   "resolution": [
+    3840,
+    2160
+   ],
+   "exposure": -0.4300000071525574,
+   "parameters": [
+    "kloofendal_48d_partly_cloudy",
+    -56,
+    0.88,
+    5.4,
+    [
+     1.0,
+     0.926,
+     0.803
+    ],
+    1.3,
+    0.11,
+    0.81
+   ]
+  },
+  "mm": 17,
+  "lumiere": "Matin clair",
+  "n": "42"
+ },
+ {
+  "ordre": "670",
+  "id": "I03",
+  "ref": "L12",
+  "titre": "Les tribunes romanes",
+  "angle": "Même élévation",
+  "avis": "Vérifier",
+  "constat": "Les baies géminées forment un second rythme au-dessus des grandes arcades. Les pierres rouges ponctuent plus régulièrement les arcs dans le modèle.",
+  "action": "Comparer les reprises de maçonnerie et la profondeur des petites baies. Tester une lumière plus latérale sur les moulures.",
+  "chapitre": 6,
+  "zone": "Les intérieurs",
+  "photo": {
+   "id": "L12",
+   "titre": "Interior of Abbatiale de Mont Saint-Michel PA00110460 (2).jpg",
+   "auteur": "Ibex73",
+   "licence": "CC BY-SA 4.0",
+   "conditions": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Interior_of_Abbatiale_de_Mont_Saint-Michel_PA00110460_(2).jpg",
+   "origine": "https://github.com/bdubois-builds/mont-saint-michel-3d/blob/8a6e83c4f9f4e4a5991df14d5159719834753a8d/Traverse/References/par-zone/abbaye/interieur/eglise-nef/commons/abbatiale-interieur_036.jpg",
+   "traitement": "Copie exacte du fichier de référence dans le dépôt.",
+   "date": "2017-04-03",
+   "sha256": "47dd0975a5e6a8232dc5bae77df5e5132304122b03c7cac8dc67b5dfc198a3d3"
+  },
+  "prise": {
+   "id": "I03",
+   "origine": "Étude • 08-Tribunes",
+   "eye": [
+    -6.251658916473389,
+    -2.747433662414551,
+    81.80000305175781
+   ],
+   "look": [
+    -17.216549932956696,
+    2.005223900079727,
+    90.8655110001564
+   ],
+   "mm": 30,
+   "light": "matin",
+   "ev": 0.12,
+   "w": 3840,
+   "spp": 128,
+   "noise": 0.014999999664723873,
+   "blender": "4.5.17 LTS",
+   "gpu": [
+    "NVIDIA RTX 6000 Ada Generation"
+   ],
+   "seconds": 327.05,
+   "file": "4K/I03.jpg",
+   "sha256": "5a4da46e39904b139a8b43ae42ea23bd36bee4b3eb6d2dddb8b543fe26cd2ca5",
+   "size": 5699589,
+   "resolution": [
+    3840,
+    2160
+   ],
+   "exposure": 0.23000000417232513,
+   "parameters": [
+    "kloofendal_48d_partly_cloudy",
+    -56,
+    0.88,
+    5.4,
+    [
+     1.0,
+     0.926,
+     0.803
+    ],
+    1.3,
+    0.11,
+    0.81
+   ]
+  },
+  "mm": 30,
+  "lumiere": "Matin clair",
+  "n": "43"
+ },
+ {
+  "ordre": "680",
+  "id": "I04",
+  "ref": "C279",
+  "titre": "Les tables du réfectoire",
+  "angle": "Axe voisin",
+  "avis": "Vérifier",
+  "constat": "La longue perspective aboutit aux deux fenêtres du fond. Le dessin du carrelage et les arcs de la charpente structurent davantage le cadre que sur la photo.",
+  "action": "Contrôler le reflet des baies sur le sol et la silhouette des tables. Comparer l’écartement des lancettes avant une translation latérale.",
+  "chapitre": 6,
+  "zone": "Les intérieurs",
+  "photo": {
+   "id": "C279",
+   "titre": "Il refettorio nel Monastero - panoramio.jpg",
+   "auteur": "Itto Ogami",
+   "licence": "CC BY 3.0",
+   "conditions": "https://creativecommons.org/licenses/by/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Il_refettorio_nel_Monastero_-_panoramio.jpg",
+   "origine": "https://github.com/bdubois-builds/mont-saint-michel-3d/blob/8a6e83c4f9f4e4a5991df14d5159719834753a8d/Traverse/References/par-zone/abbaye/interieur/refectoire/commons/merveille-refectoire_009.jpg",
+   "traitement": "Copie exacte du fichier de référence dans le dépôt.",
+   "date": "",
+   "sha256": "f01d28a336a0d60aade314bab616bccf5e395e8a322b955d182dedcde7530c79"
+  },
+  "prise": {
+   "id": "I04",
+   "origine": "09 • La salle des moines",
+   "eye": [
+    5.717306137084961,
+    32.50168228149414,
+    79.80000305175781
+   ],
+   "look": [
+    20.638949871063232,
+    34.03287751227617,
+    79.80000191928929
+   ],
+   "mm": 19,
+   "light": "matin",
+   "ev": 0.68,
+   "w": 3840,
+   "spp": 144,
+   "noise": 0.014999999664723873,
+   "blender": "4.5.17 LTS",
+   "gpu": [
+    "NVIDIA RTX 6000 Ada Generation"
+   ],
+   "seconds": 120.15,
+   "file": "4K/I04.jpg",
+   "sha256": "c644b57990353e5194c016bbfe1f3ffea03729de40cf1860119cc81f895f9505",
+   "size": 5185397,
+   "resolution": [
+    3840,
+    2160
+   ],
+   "exposure": 0.7900000214576721,
+   "parameters": [
+    "kloofendal_48d_partly_cloudy",
+    -56,
+    0.88,
+    5.4,
+    [
+     1.0,
+     0.926,
+     0.803
+    ],
+    1.3,
+    0.11,
+    0.81
+   ]
+  },
+  "mm": 19,
+  "lumiere": "Matin clair",
+  "n": "44"
+ },
+ {
+  "ordre": "690",
+  "id": "I05",
+  "ref": "L34",
+  "titre": "La salle des Hôtes",
+  "angle": "Axe voisin",
+  "avis": "Garder",
+  "constat": "Les fûts isolés rythment les deux vaisseaux. La lumière des fenêtres glisse sur les dalles et fait ressortir les nervures des voûtes.",
+  "action": "Avancer lentement dans une travée. Garder la colonne la plus proche décalée pour préserver la vue sur le mur du fond.",
+  "chapitre": 6,
+  "zone": "Les intérieurs",
+  "photo": {
+   "id": "L34",
+   "titre": "Columns af the Salle des Hôtes - Mont St Michel (32768051702).jpg",
+   "auteur": "Jorge Láscar from Melbourne, Australia",
+   "licence": "CC BY 2.0",
+   "conditions": "https://creativecommons.org/licenses/by/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Columns_af_the_Salle_des_H%C3%B4tes_-_Mont_St_Michel_(32768051702).jpg",
+   "origine": "https://github.com/bdubois-builds/mont-saint-michel-3d/blob/8a6e83c4f9f4e4a5991df14d5159719834753a8d/Traverse/References/par-zone/abbaye/interieur/salle-des-hotes/commons/fondations-salle-des-hotes_033.jpg",
+   "traitement": "Copie exacte du fichier de référence dans le dépôt.",
+   "date": "",
+   "sha256": "a95e0f0616452eac547917272586eaa3d6ff6fd5654b0fd1af20533b6a2b85ff"
+  },
+  "prise": {
+   "id": "I05",
+   "origine": "Photo • F01",
+   "eye": [
+    7.541889190673828,
+    31.47256088256836,
+    70.75700378417969
+   ],
+   "look": [
+    21.788589894771576,
+    35.911844342947006,
+    72.28156524151564
+   ],
+   "mm": 17.8,
+   "light": "matin",
+   "ev": 0.67,
+   "w": 3840,
+   "spp": 144,
+   "noise": 0.014999999664723873,
+   "shift": 0.019,
+   "blender": "4.5.17 LTS",
+   "gpu": [
+    "NVIDIA RTX 6000 Ada Generation"
+   ],
+   "seconds": 112.49,
+   "file": "4K/I05.jpg",
+   "sha256": "6aa0747e2c6080f1b631b514b1dfc0aed9130ac0530ec48962b528f3fc95c6db",
+   "size": 5229868,
+   "resolution": [
+    3840,
+    2160
+   ],
+   "exposure": 0.7799999713897705,
+   "parameters": [
+    "kloofendal_48d_partly_cloudy",
+    -56,
+    0.88,
+    5.4,
+    [
+     1.0,
+     0.926,
+     0.803
+    ],
+    1.3,
+    0.11,
+    0.81
+   ]
+  },
+  "mm": 17.8,
+  "lumiere": "Matin clair",
+  "n": "45"
+ },
+ {
+  "ordre": "695",
+  "id": "I06",
+  "ref": "C261",
+  "titre": "Les Gros Piliers",
+  "angle": "Angle voisin",
+  "avis": "Vérifier",
+  "constat": "Les piles massives cachent et découvrent les baies de la crypte. La dominante chaude du rendu varie d’un support à l’autre.",
+  "action": "Observer les piles dans une même lumière, puis vérifier la couleur des joints à leur base avant tout changement de matériau.",
+  "chapitre": 6,
+  "zone": "Les intérieurs",
+  "photo": {
+   "id": "C261",
+   "titre": "Mont Saint-Michel - Abbaye - Gros piliers (02).jpg",
+   "auteur": "AlSepPhoenix",
+   "licence": "CC BY 4.0",
+   "conditions": "https://creativecommons.org/licenses/by/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mont_Saint-Michel_-_Abbaye_-_Gros_piliers_(02).jpg",
+   "origine": "https://github.com/bdubois-builds/mont-saint-michel-3d/blob/8a6e83c4f9f4e4a5991df14d5159719834753a8d/Traverse/References/par-zone/abbaye/interieur/crypte-gros-piliers/commons/fondations-crypte-gros-piliers_016.jpg",
+   "traitement": "Copie exacte du fichier de référence dans le dépôt.",
+   "date": "2026-10-28",
+   "sha256": "be30e9603c607741c4da16e5b3219d25f200372c9aa79c1f78952ca9dfd1f5b2"
+  },
+  "prise": {
+   "id": "I06",
+   "origine": "Photo • F05",
+   "eye": [
+    15.481480598449707,
+    1.0095244646072388,
+    73.16300201416016
+   ],
+   "look": [
+    21.677690088748932,
+    14.525039792060852,
+    75.14740127325058
+   ],
+   "mm": 22,
+   "light": "matin",
+   "ev": 0.49,
+   "w": 3840,
+   "spp": 144,
+   "noise": 0.014999999664723873,
+   "shift": 0.01,
+   "blender": "4.5.17 LTS",
+   "gpu": [
+    "NVIDIA RTX 6000 Ada Generation"
+   ],
+   "seconds": 102.31,
+   "file": "4K/I06.jpg",
+   "sha256": "0df285b1ccb49cb874b4926f931cade135f5c4fb2c945d709981f09e7ec88474",
+   "size": 5759423,
+   "resolution": [
+    3840,
+    2160
+   ],
+   "exposure": 0.6000000238418579,
+   "parameters": [
+    "kloofendal_48d_partly_cloudy",
+    -56,
+    0.88,
+    5.4,
+    [
+     1.0,
+     0.926,
+     0.803
+    ],
+    1.3,
+    0.11,
+    0.81
+   ]
+  },
+  "mm": 22,
+  "lumiere": "Matin clair",
+  "n": "46"
+ },
+ {
+  "ordre": "720",
+  "id": "F02",
+  "ref": "Hc35",
+  "titre": "Les arcs-boutants",
+  "angle": "À hauteur des pinacles",
+  "avis": "Vérifier",
+  "constat": "Les crochets se découpent sur le toit d’ardoise. Sur la photo de 2005, les reliefs portent de grandes taches de lichen ocre que le rendu laisse à peine deviner.",
+  "action": "Comparer avec un cliché récent du même côté avant de renforcer le lichen. Contrôler les appuis des arcs et le scintillement des crochets en mouvement.",
+  "chapitre": 7,
+  "zone": "Le ciel",
+  "photo": {
+   "id": "Hc35",
+   "titre": "Mont-Saint-Michel and its Bay-108190.jpg",
+   "auteur": "Francesco Bandarin",
+   "licence": "CC BY-SA 3.0 igo",
+   "conditions": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:Mont-Saint-Michel_and_its_Bay-108190.jpg",
+   "origine": "https://github.com/bdubois-builds/mont-saint-michel-3d/blob/8a6e83c4f9f4e4a5991df14d5159719834753a8d/Traverse/References/par-zone/abbaye/exterieur/chevet-arcs-boutants/commons/pinacles/cc4_01e5f7f15d.jpg",
+   "traitement": "Copie exacte du fichier de référence dans le dépôt.",
+   "date": "2005-05-06",
+   "sha256": "7e3875c9dbdaaf7ac72f21bfeb07807bc6cd5e6d75f7d4d2ea9914f9b96d63fb"
+  },
+  "prise": {
+   "id": "F02",
+   "origine": "Étude V57",
+   "eye": [
+    37,
+    -14,
+    107
+   ],
+   "look": [
+    9,
+    1,
+    104
+   ],
+   "mm": 26.5,
+   "light": "matin",
+   "ev": -0.12,
+   "w": 3840,
+   "spp": 168,
+   "noise": 0.012000000104308128,
+   "shift": 0.076,
+   "blender": "4.5.17 LTS",
+   "gpu": [
+    "NVIDIA RTX 6000 Ada Generation"
+   ],
+   "seconds": 120.09,
+   "file": "4K/F02.jpg",
+   "sha256": "794a0ceff37166e35afb53fc381d1a146a9d2cfd7a3715ed10ab97f8ff9210a1",
+   "size": 5345316,
+   "resolution": [
+    3840,
+    2160
+   ],
+   "exposure": -0.009999999776482582,
+   "parameters": [
+    "kloofendal_48d_partly_cloudy",
+    -56,
+    0.88,
+    5.4,
+    [
+     1.0,
+     0.926,
+     0.803
+    ],
+    1.3,
+    0.11,
+    0.81
+   ]
+  },
+  "mm": 26.5,
+  "lumiere": "Matin clair",
+  "n": "47",
+  "matiere": {
+   "fichier": "Matieres/Diffus-F02.jpg",
+   "sha256": "70e57e80eb378fde57c9360777e025c8184a0aae3dd8addda153245181eadd66",
+   "lieu": "Les pinacles",
+   "mesures": [
+    {
+     "id": "F02",
+     "repere": "A",
+     "zone": "Fût supérieur",
+     "x": 1815,
+     "y": 830,
+     "cote_px": 80,
+     "R_diffus": 119,
+     "V_diffus": 110,
+     "B_diffus": 93,
+     "Y_diffus": 110,
+     "R_tirage": 154,
+     "V_tirage": 145,
+     "B_tirage": 130,
+     "Y_tirage": 146
+    },
+    {
+     "id": "F02",
+     "repere": "B",
+     "zone": "Assise basse",
+     "x": 1820,
+     "y": 1710,
+     "cote_px": 110,
+     "R_diffus": 128,
+     "V_diffus": 119,
+     "B_diffus": 102,
+     "Y_diffus": 119,
+     "R_tirage": 152,
+     "V_tirage": 144,
+     "B_tirage": 132,
+     "Y_tirage": 145
+    },
+    {
+     "id": "F02",
+     "repere": "C",
+     "zone": "Mur en retrait",
+     "x": 2485,
+     "y": 1425,
+     "cote_px": 130,
+     "R_diffus": 111,
+     "V_diffus": 105,
+     "B_diffus": 96,
+     "Y_diffus": 106,
+     "R_tirage": 139,
+     "V_tirage": 132,
+     "B_tirage": 124,
+     "Y_tirage": 133
+    }
+   ],
+   "titre": "La teinte des pinacles",
+   "lecture": "Le haut et le bas du pinacle E03 utilisent le même matériau. Dans le rendu, le gris médian est de 146 en haut et 145 en bas. Le mur en retrait est à 133 et utilise un autre granit. La patine varie sur le fût lui-même.",
+   "suite": "Conserver le matériau du pinacle. Tester d’abord le granit des baies et l’ombre des arcs sous un ciel voilé, puis comparer la présence de lichen sur une photo récente."
+  }
+ },
+ {
+  "ordre": "740",
+  "id": "F03",
+  "ref": "K15",
+  "titre": "La flèche et la passerelle",
+  "angle": "Contre-plongée réelle",
+  "avis": "Garder",
+  "constat": "La flèche partage le cadre avec la passerelle qui se perd dans les grèves. Les parties dorées ressortent sur la patine verte, également visible sur la photographie.",
+  "action": "Faire pivoter le regard autour de la flèche. Garder de l’espace entre les ailes de l’archange et l’horizon.",
+  "chapitre": 7,
+  "zone": "Le ciel",
+  "photo": {
+   "id": "K15",
+   "titre": "Mont Saint-Michel, top of the spire.jpg",
+   "auteur": "Vi..Cult...",
+   "licence": "CC BY-SA 3.0",
+   "conditions": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Mont_Saint-Michel,_top_of_the_spire.jpg",
+   "origine": "https://github.com/bdubois-builds/mont-saint-michel-3d/blob/8a6e83c4f9f4e4a5991df14d5159719834753a8d/Traverse/References/par-zone/abbaye/exterieur/fleche-tour-croisee/commons/abbatiale-exterieur-fleche_089.jpg",
+   "traitement": "Copie exacte du fichier de référence dans le dépôt.",
+   "date": "2008-02-13",
+   "sha256": "a95ed617b18e91ee4765694d2c420c64a48971b8e02ab0053fbc66372fe1eddc"
+  },
+  "prise": {
+   "id": "F03",
+   "origine": "Étude V57",
+   "eye": [
+    -47.0,
+    61.0,
+    134.5
+   ],
+   "look": [
+    0.29,
+    0.46,
+    136.0
+   ],
+   "mm": 27.2,
+   "light": "soir",
+   "ev": -0.14,
+   "w": 3840,
+   "spp": 168,
+   "noise": 0.012000000104308128,
+   "blender": "4.5.17 LTS",
+   "gpu": [
+    "NVIDIA RTX 6000 Ada Generation"
+   ],
+   "seconds": 46.37,
+   "file": "4K/F03.jpg",
+   "sha256": "373998c29f5de1aef6bd80d093d0e7a835b48e55826dc4269bd7df21bde3a0e7",
+   "size": 3230781,
+   "resolution": [
+    3840,
+    2160
+   ],
+   "exposure": 0.25,
+   "parameters": [
+    "kloppenheim_06",
+    169,
+    0.73,
+    4.1,
+    [
+     1.0,
+     0.59,
+     0.32
+    ],
+    1.65,
+    0.39,
+    0.95
+   ]
+  },
+  "mm": 27.2,
+  "lumiere": "Soleil couchant",
+  "n": "48"
+ },
+ {
+  "ordre": "760",
+  "id": "F01",
+  "ref": "C203",
+  "titre": "L’archange et le dragon",
+  "angle": "Contre-plongée réelle",
+  "avis": "Garder",
+  "constat": "Le reflet doré se détache du ciel et le fût présente une patine verte. La photographie prise du pied de la flèche raccourcit la figure.",
+  "action": "Garder la pointe de l’épée sur le ciel. Tester une courte rotation et suivre l’éclat des ailes sans surexposer le visage.",
+  "chapitre": 7,
+  "zone": "Le ciel",
+  "photo": {
+   "id": "C203",
+   "titre": "Statue of Saint Michael and the dragon (Spire of Mont Saint-Michel Abbey) PA00110460 (9).jpg",
+   "auteur": "Ibex73",
+   "licence": "CC BY-SA 4.0",
+   "conditions": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Statue_of_Saint_Michael_and_the_dragon_(Spire_of_Mont_Saint-Michel_Abbey)_PA00110460_(9).jpg",
+   "origine": "https://github.com/bdubois-builds/mont-saint-michel-3d/blob/8a6e83c4f9f4e4a5991df14d5159719834753a8d/Traverse/References/par-zone/abbaye/exterieur/fleche-tour-croisee/commons/pinacles/cc4_c30df52daf.jpg",
+   "traitement": "Copie exacte du fichier de référence dans le dépôt.",
+   "date": "2017-04-03",
+   "sha256": "c708a381a048435c416c54d052f045d197dc396ebb4be544819b21bb86798059"
+  },
+  "prise": {
+   "id": "F01",
+   "origine": "Ange",
+   "eye": [
+    7.91499711675689,
+    -8.91333553061284,
+    155.0
+   ],
+   "look": [
+    0.33,
+    0.47,
+    155.72
+   ],
+   "mm": 34,
+   "light": "matin",
+   "ev": -0.16,
+   "w": 3840,
+   "spp": 160,
+   "noise": 0.010999999940395355,
+   "aperture": 5.6,
+   "blender": "4.5.17 LTS",
+   "gpu": [
+    "NVIDIA RTX 6000 Ada Generation"
+   ],
+   "seconds": 48.29,
+   "file": "4K/F01.jpg",
+   "sha256": "7c1aae8e1ad6ed5d755de7836aeb3336fd75e0c2f95a75efc4cd64259b721c4e",
+   "size": 2626456,
+   "resolution": [
+    3840,
+    2160
+   ],
+   "exposure": -0.05000000074505806,
+   "parameters": [
+    "kloofendal_48d_partly_cloudy",
+    -56,
+    0.88,
+    5.4,
+    [
+     1.0,
+     0.926,
+     0.803
+    ],
+    1.3,
+    0.11,
+    0.81
+   ]
+  },
+  "mm": 34,
+  "lumiere": "Matin clair",
+  "n": "49"
+ },
+ {
+  "ordre": "780",
+  "id": "B10",
+  "ref": "C034",
+  "titre": "Le dernier rayon",
+  "angle": "Depuis l’est",
+  "avis": "Garder",
+  "constat": "Les rayons passent sous la masse nuageuse. La façade côté village reste à l’ombre, comme sur la photographie. La mer reflète la lumière à côté du Mont.",
+  "action": "Terminer sur un mouvement de recul très lent. Préserver le rayon sur la baie et une lecture discrète des toits dans les basses lumières.",
+  "chapitre": 7,
+  "zone": "Le ciel",
+  "photo": {
+   "id": "C034",
+   "titre": "Mont Saint-Michel coucher de soleil.jpg",
+   "auteur": "Tim Tim (VD fr)",
+   "licence": "CC BY-SA 4.0",
+   "conditions": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mont_Saint-Michel_coucher_de_soleil.jpg",
+   "origine": "https://github.com/bdubois-builds/mont-saint-michel-3d/blob/8a6e83c4f9f4e4a5991df14d5159719834753a8d/Traverse/References/par-zone/site/vues-lointaines-baie/commons/secteur-inconnu/exterieur-vue-baie_008.jpg",
+   "traitement": "Copie exacte du fichier de référence dans le dépôt.",
+   "date": "2019-06-23",
+   "sha256": "dcbb78a3bb0f4d2859695ba138c346347c4b206c6076abfb83c74298a6356c04"
+  },
+  "prise": {
+   "id": "B10",
+   "origine": "Étude V57",
+   "eye": [
+    356,
+    -165,
+    57
+   ],
+   "look": [
+    0,
+    -18,
+    67
+   ],
+   "mm": 33.8,
+   "light": "soir",
+   "ev": -0.6,
+   "w": 3840,
+   "spp": 176,
+   "noise": 0.012000000104308128,
+   "blender": "4.5.17 LTS",
+   "gpu": [
+    "NVIDIA RTX 6000 Ada Generation"
+   ],
+   "seconds": 46.12,
+   "file": "4K/B10.jpg",
+   "sha256": "659f2d7ca29c6bdd38b0d079e81f31b959e34928652c782fa3f33caf5017d2cd",
+   "size": 3974489,
+   "resolution": [
+    3840,
+    2160
+   ],
+   "exposure": -0.20999999344348907,
+   "parameters": [
+    "kloppenheim_06",
+    169,
+    0.73,
+    4.1,
+    [
+     1.0,
+     0.59,
+     0.32
+    ],
+    1.65,
+    0.39,
+    0.95
+   ]
+  },
+  "mm": 33.8,
+  "lumiere": "Soleil couchant",
+  "n": "50"
+ }
+]
