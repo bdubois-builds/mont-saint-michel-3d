@@ -1,0 +1,1308 @@
+[
+ {
+  "photo": "F07",
+  "plan": "P023",
+  "image": 88,
+  "uv": [
+   0.345,
+   0.45
+  ],
+  "faces": [
+   {
+    "objet": "Versants et grève du Mont",
+    "face": 40297,
+    "xyz": [
+     -3.1675,
+     -57.4736,
+     36.7193
+    ],
+    "distance": 12.6387
+   },
+   {
+    "objet": "Sud • Murs du palier et enclos en moellons",
+    "face": 2049,
+    "xyz": [
+     -2.2209,
+     -56.8818,
+     36.6523
+    ],
+    "distance": 13.757
+   },
+   {
+    "objet": "Sud • Murs du palier et enclos en moellons",
+    "face": 9414,
+    "xyz": [
+     -2.1184,
+     -56.8178,
+     36.6451
+    ],
+    "distance": 13.8781
+   },
+   {
+    "objet": "Sud • Murs du palier et enclos en moellons",
+    "face": 9417,
+    "xyz": [
+     -2.0015,
+     -56.7447,
+     36.6368
+    ],
+    "distance": 14.0161
+   }
+  ]
+ },
+ {
+  "photo": "F07",
+  "plan": "P023",
+  "image": 88,
+  "uv": [
+   0.56,
+   0.68
+  ],
+  "faces": [
+   {
+    "objet": "Sud • Pré, quatre dégagements et deux allées",
+    "face": 21759,
+    "xyz": [
+     -8.8431,
+     -63.3376,
+     35.9047
+    ],
+    "distance": 5.3265
+   },
+   {
+    "objet": "Versants et grève du Mont",
+    "face": 36377,
+    "xyz": [
+     -8.3118,
+     -63.2505,
+     35.7384
+    ],
+    "distance": 5.89
+   },
+   {
+    "objet": "Murs • 069.0 • M102",
+    "face": 232,
+    "xyz": [
+     33.0395,
+     -56.4728,
+     22.7949
+    ],
+    "distance": 49.7465
+   },
+   {
+    "objet": "Murs • 069.0 • M102",
+    "face": 299,
+    "xyz": [
+     33.3331,
+     -56.4247,
+     22.703
+    ],
+    "distance": 50.0579
+   }
+  ]
+ },
+ {
+  "photo": "F07",
+  "plan": "P023",
+  "image": 88,
+  "uv": [
+   0.525,
+   0.79
+  ],
+  "faces": [
+   {
+    "objet": "Sud • Pré, quatre dégagements et deux allées",
+    "face": 19160,
+    "xyz": [
+     -10.3953,
+     -63.3537,
+     35.9295
+    ],
+    "distance": 3.884
+   },
+   {
+    "objet": "Versants et grève du Mont",
+    "face": 36374,
+    "xyz": [
+     -9.681,
+     -63.1876,
+     35.611
+    ],
+    "distance": 4.6836
+   },
+   {
+    "objet": "014   Maison Mal-Clos",
+    "face": 161,
+    "xyz": [
+     15.1061,
+     -57.423,
+     24.5586
+    ],
+    "distance": 32.4286
+   },
+   {
+    "objet": "014   Maison Mal-Clos",
+    "face": 152,
+    "xyz": [
+     19.2102,
+     -56.4685,
+     22.7286
+    ],
+    "distance": 37.0225
+   }
+  ]
+ },
+ {
+  "photo": "F07",
+  "plan": "P023",
+  "image": 88,
+  "uv": [
+   0.57,
+   0.85
+  ],
+  "faces": [
+   {
+    "objet": "Sud • Pré, quatre dégagements et deux allées",
+    "face": 18199,
+    "xyz": [
+     -10.7943,
+     -63.7257,
+     35.9285
+    ],
+    "distance": 3.4666
+   },
+   {
+    "objet": "Versants et grève du Mont",
+    "face": 35996,
+    "xyz": [
+     -10.346,
+     -63.6622,
+     35.7025
+    ],
+    "distance": 3.9727
+   },
+   {
+    "objet": "Murs • 069.0 • M102",
+    "face": 251,
+    "xyz": [
+     35.8946,
+     -57.1115,
+     12.3904
+    ],
+    "distance": 56.1699
+   },
+   {
+    "objet": "Murs • 069.0 • M102",
+    "face": 275,
+    "xyz": [
+     36.714,
+     -56.9954,
+     11.9773
+    ],
+    "distance": 57.0949
+   }
+  ]
+ },
+ {
+  "photo": "F13",
+  "plan": "P006",
+  "image": 202,
+  "uv": [
+   0.35,
+   0.82
+  ],
+  "faces": [
+   {
+    "objet": "Pavés et marches • réseau public",
+    "face": 2111,
+    "xyz": [
+     -35.8197,
+     -115.3321,
+     7.3076
+    ],
+    "distance": 4.279
+   },
+   {
+    "objet": "Versants et grève du Mont",
+    "face": 8122,
+    "xyz": [
+     -36.2853,
+     -115.3994,
+     7.0548
+    ],
+    "distance": 4.8131
+   },
+   {
+    "objet": "Pavés et marches • réseau public",
+    "face": 12004,
+    "xyz": [
+     -36.8345,
+     -115.4788,
+     6.7566
+    ],
+    "distance": 5.4431
+   },
+   {
+    "objet": "Pavés et marches • réseau public",
+    "face": 12000,
+    "xyz": [
+     -38.063,
+     -115.6563,
+     6.0897
+    ],
+    "distance": 6.8522
+   }
+  ]
+ },
+ {
+  "photo": "F13",
+  "plan": "P006",
+  "image": 202,
+  "uv": [
+   0.51,
+   0.83
+  ],
+  "faces": [
+   {
+    "objet": "Pavés et marches • réseau public",
+    "face": 2112,
+    "xyz": [
+     -35.4372,
+     -114.2111,
+     7.3825
+    ],
+    "distance": 3.9182
+   },
+   {
+    "objet": "Versants et grève du Mont",
+    "face": 8573,
+    "xyz": [
+     -35.9555,
+     -114.121,
+     7.0806
+    ],
+    "distance": 4.5248
+   },
+   {
+    "objet": "Pleine mer  •  niveau illustratif",
+    "face": 51987,
+    "xyz": [
+     -37.9261,
+     -113.7785,
+     5.9327
+    ],
+    "distance": 6.831
+   },
+   {
+    "objet": "Pavés et marches • réseau public",
+    "face": 14479,
+    "xyz": [
+     -38.1932,
+     -113.7321,
+     5.7771
+    ],
+    "distance": 7.1435
+   }
+  ]
+ },
+ {
+  "photo": "F13",
+  "plan": "P006",
+  "image": 202,
+  "uv": [
+   0.57,
+   0.88
+  ],
+  "faces": [
+   {
+    "objet": "Pavés et marches • réseau public",
+    "face": 2113,
+    "xyz": [
+     -34.9527,
+     -113.9242,
+     7.4461
+    ],
+    "distance": 3.5377
+   },
+   {
+    "objet": "Versants et grève du Mont",
+    "face": 8801,
+    "xyz": [
+     -35.4491,
+     -113.7736,
+     7.119
+    ],
+    "distance": 4.1509
+   },
+   {
+    "objet": "Pleine mer  •  niveau illustratif",
+    "face": 52427,
+    "xyz": [
+     -37.2097,
+     -113.2394,
+     5.959
+    ],
+    "distance": 6.326
+   },
+   {
+    "objet": "Pavés et marches • réseau public",
+    "face": 14477,
+    "xyz": [
+     -37.3102,
+     -113.209,
+     5.8928
+    ],
+    "distance": 6.4501
+   }
+  ]
+ },
+ {
+  "photo": "F13",
+  "plan": "P006",
+  "image": 202,
+  "uv": [
+   0.64,
+   0.76
+  ],
+  "faces": [
+   {
+    "objet": "Pavés des venelles et courtines • 4",
+    "face": 463611,
+    "xyz": [
+     -35.8253,
+     -113.1018,
+     7.4053
+    ],
+    "distance": 4.5316
+   },
+   {
+    "objet": "Pavés et marches • réseau public",
+    "face": 3022,
+    "xyz": [
+     -35.8452,
+     -113.0928,
+     7.395
+    ],
+    "distance": 4.5557
+   },
+   {
+    "objet": "Versants et grève du Mont",
+    "face": 9034,
+    "xyz": [
+     -36.3534,
+     -112.8627,
+     7.1328
+    ],
+    "distance": 5.1722
+   },
+   {
+    "objet": "Pavés et marches • réseau public",
+    "face": 14475,
+    "xyz": [
+     -36.5645,
+     -112.7672,
+     7.0239
+    ],
+    "distance": 5.4282
+   }
+  ]
+ },
+ {
+  "photo": "F13",
+  "plan": "P006",
+  "image": 202,
+  "uv": [
+   0.28,
+   0.69
+  ],
+  "faces": [
+   {
+    "objet": "Versants et grève du Mont",
+    "face": 7668,
+    "xyz": [
+     -39.0228,
+     -116.6212,
+     6.6707
+    ],
+    "distance": 7.649
+   },
+   {
+    "objet": "Pleine mer  •  niveau illustratif",
+    "face": 51106,
+    "xyz": [
+     -40.9046,
+     -117.1174,
+     5.9482
+    ],
+    "distance": 9.7248
+   },
+   {
+    "objet": "La baie • relief et côtes IGN",
+    "face": 45056,
+    "xyz": [
+     -43.072,
+     -117.6889,
+     5.1161
+    ],
+    "distance": 12.1159
+   }
+  ]
+ },
+ {
+  "photo": "F13",
+  "plan": "P006",
+  "image": 202,
+  "uv": [
+   0.64,
+   0.68
+  ],
+  "faces": [
+   {
+    "objet": "Versants et grève du Mont",
+    "face": 9269,
+    "xyz": [
+     -37.5348,
+     -112.3562,
+     7.0725
+    ],
+    "distance": 6.3799
+   },
+   {
+    "objet": "Pleine mer  •  niveau illustratif",
+    "face": 53302,
+    "xyz": [
+     -40.2297,
+     -111.1503,
+     5.9539
+    ],
+    "distance": 9.5371
+   },
+   {
+    "objet": "La baie • relief et côtes IGN",
+    "face": 48137,
+    "xyz": [
+     -42.1976,
+     -110.2698,
+     5.1371
+    ],
+    "distance": 11.8426
+   }
+  ]
+ },
+ {
+  "photo": "F14",
+  "plan": "P027",
+  "image": 79,
+  "uv": [
+   0.51,
+   0.76
+  ],
+  "faces": [
+   {
+    "objet": "Marches • pierres et nez adoucis",
+    "face": 42820,
+    "xyz": [
+     93.3578,
+     -49.9185,
+     18.9258
+    ],
+    "distance": 2.979
+   },
+   {
+    "objet": "Pavés et marches • réseau public",
+    "face": 8807,
+    "xyz": [
+     93.3699,
+     -49.9027,
+     18.9234
+    ],
+    "distance": 2.9991
+   },
+   {
+    "objet": "Marches • pierres et nez adoucis",
+    "face": 42813,
+    "xyz": [
+     93.6146,
+     -49.583,
+     18.8768
+    ],
+    "distance": 3.4044
+   },
+   {
+    "objet": "Versants et grève du Mont",
+    "face": 46348,
+    "xyz": [
+     94.0187,
+     -49.0551,
+     18.7997
+    ],
+    "distance": 4.0736
+   }
+  ]
+ },
+ {
+  "photo": "F14",
+  "plan": "P027",
+  "image": 79,
+  "uv": [
+   0.72,
+   0.88
+  ],
+  "faces": [
+   {
+    "objet": "V59 • 062 • Ardoises du bourg",
+    "face": 1284,
+    "xyz": [
+     95.9209,
+     -49.518,
+     18.1521
+    ],
+    "distance": 5.2761
+   },
+   {
+    "objet": "062   Maison",
+    "face": 68,
+    "xyz": [
+     95.9348,
+     -49.5092,
+     18.1485
+    ],
+    "distance": 5.2929
+   },
+   {
+    "objet": "Versants et grève du Mont",
+    "face": 46353,
+    "xyz": [
+     96.9956,
+     -48.8403,
+     17.8769
+    ],
+    "distance": 6.576
+   },
+   {
+    "objet": "062   Maison",
+    "face": 70,
+    "xyz": [
+     100.0693,
+     -46.9023,
+     17.0899
+    ],
+    "distance": 10.294
+   }
+  ]
+ },
+ {
+  "photo": "F14",
+  "plan": "P027",
+  "image": 79,
+  "uv": [
+   0.76,
+   0.562
+  ],
+  "faces": [
+   {
+    "objet": "Versants et grève du Mont",
+    "face": 46356,
+    "xyz": [
+     98.463,
+     -48.6438,
+     19.8727
+    ],
+    "distance": 7.8209
+   },
+   {
+    "objet": "V59 • 062 • Ardoises du bourg",
+    "face": 4096,
+    "xyz": [
+     99.5636,
+     -48.0659,
+     19.969
+    ],
+    "distance": 9.0677
+   },
+   {
+    "objet": "062   Maison",
+    "face": 68,
+    "xyz": [
+     99.5779,
+     -48.0584,
+     19.9702
+    ],
+    "distance": 9.0839
+   },
+   {
+    "objet": "062   Maison",
+    "face": 70,
+    "xyz": [
+     100.9382,
+     -47.3443,
+     20.0892
+    ],
+    "distance": 10.6248
+   }
+  ]
+ },
+ {
+  "photo": "F14",
+  "plan": "P027",
+  "image": 79,
+  "uv": [
+   0.738,
+   0.505
+  ],
+  "faces": [
+   {
+    "objet": "Versants et grève du Mont",
+    "face": 47210,
+    "xyz": [
+     99.9449,
+     -47.535,
+     20.5571
+    ],
+    "distance": 9.7153
+   },
+   {
+    "objet": "V59 • 062 • Ardoises du bourg",
+    "face": 5028,
+    "xyz": [
+     100.3204,
+     -47.3231,
+     20.6148
+    ],
+    "distance": 10.1503
+   },
+   {
+    "objet": "062   Maison",
+    "face": 68,
+    "xyz": [
+     100.3289,
+     -47.3183,
+     20.6161
+    ],
+    "distance": 10.1601
+   },
+   {
+    "objet": "062   Maison",
+    "face": 75,
+    "xyz": [
+     100.4471,
+     -47.2515,
+     20.6342
+    ],
+    "distance": 10.297
+   }
+  ]
+ },
+ {
+  "photo": "F14",
+  "plan": "P027",
+  "image": 79,
+  "uv": [
+   0.766,
+   0.62
+  ],
+  "faces": [
+   {
+    "objet": "Versants et grève du Mont",
+    "face": 46355,
+    "xyz": [
+     98.1833,
+     -48.8361,
+     19.4403
+    ],
+    "distance": 7.4626
+   },
+   {
+    "objet": "V59 • 062 • Ardoises du bourg",
+    "face": 3268,
+    "xyz": [
+     98.7342,
+     -48.5507,
+     19.4545
+    ],
+    "distance": 8.0832
+   },
+   {
+    "objet": "062   Maison",
+    "face": 68,
+    "xyz": [
+     98.7378,
+     -48.5489,
+     19.4546
+    ],
+    "distance": 8.0872
+   },
+   {
+    "objet": "062   Maison",
+    "face": 70,
+    "xyz": [
+     101.001,
+     -47.3763,
+     19.5132
+    ],
+    "distance": 10.6368
+   }
+  ]
+ },
+ {
+  "photo": "F14",
+  "plan": "P027",
+  "image": 79,
+  "uv": [
+   0.72,
+   0.29
+  ],
+  "faces": [
+   {
+    "objet": "V59 • 063 • Ardoises du bourg",
+    "face": 8963,
+    "xyz": [
+     101.9375,
+     -46.1877,
+     23.5262
+    ],
+    "distance": 12.7597
+   },
+   {
+    "objet": "063   Chapelle Saint-Sébastien",
+    "face": 27,
+    "xyz": [
+     101.9508,
+     -46.1799,
+     23.5317
+    ],
+    "distance": 12.7761
+   },
+   {
+    "objet": "063   Chapelle Saint-Sébastien",
+    "face": 0,
+    "xyz": [
+     103.5933,
+     -45.2177,
+     24.2055
+    ],
+    "distance": 14.7954
+   },
+   {
+    "objet": "V59 • 063 • Ardoises du bourg",
+    "face": 4412,
+    "xyz": [
+     103.5985,
+     -45.2146,
+     24.2076
+    ],
+    "distance": 14.8018
+   }
+  ]
+ },
+ {
+  "photo": "F14",
+  "plan": "P027",
+  "image": 79,
+  "uv": [
+   0.68,
+   0.47
+  ],
+  "faces": [
+   {
+    "objet": "Versants et grève du Mont",
+    "face": 47636,
+    "xyz": [
+     99.2783,
+     -46.9104,
+     20.9082
+    ],
+    "distance": 9.5384
+   },
+   {
+    "objet": "063   Chapelle Saint-Sébastien",
+    "face": 36,
+    "xyz": [
+     99.6398,
+     -46.6595,
+     20.985
+    ],
+    "distance": 9.9851
+   },
+   {
+    "objet": "Versants et grève du Mont",
+    "face": 49348,
+    "xyz": [
+     102.6559,
+     -44.566,
+     21.6255
+    ],
+    "distance": 13.712
+   },
+   {
+    "objet": "063   Chapelle Saint-Sébastien",
+    "face": 0,
+    "xyz": [
+     104.3628,
+     -43.3812,
+     21.988
+    ],
+    "distance": 15.8212
+   }
+  ]
+ },
+ {
+  "photo": "F15",
+  "plan": "P035",
+  "image": 39,
+  "uv": [
+   0.25,
+   0.66
+  ],
+  "faces": [
+   {
+    "objet": "Pavés des venelles et courtines • 4",
+    "face": 362978,
+    "xyz": [
+     84.0128,
+     -1.7127,
+     31.6604
+    ],
+    "distance": 3.4923
+   },
+   {
+    "objet": "Pavés et marches • réseau public",
+    "face": 5879,
+    "xyz": [
+     84.0163,
+     -1.6852,
+     31.6452
+    ],
+    "distance": 3.5239
+   },
+   {
+    "objet": "Pavés et marches • réseau public",
+    "face": 22171,
+    "xyz": [
+     84.0704,
+     -1.2678,
+     31.415
+    ],
+    "distance": 4.0037
+   },
+   {
+    "objet": "Versants et grève du Mont",
+    "face": 82279,
+    "xyz": [
+     84.1572,
+     -0.5974,
+     31.0451
+    ],
+    "distance": 4.7742
+   }
+  ]
+ },
+ {
+  "photo": "F15",
+  "plan": "P035",
+  "image": 39,
+  "uv": [
+   0.45,
+   0.57
+  ],
+  "faces": [
+   {
+    "objet": "Versants et grève du Mont",
+    "face": 82723,
+    "xyz": [
+     86.5506,
+     0.3503,
+     30.411
+    ],
+    "distance": 6.5708
+   },
+   {
+    "objet": "Saint-Pierre • Nef, bas-côtés et portail",
+    "face": 2700,
+    "xyz": [
+     86.9497,
+     1.0449,
+     30.0126
+    ],
+    "distance": 7.4656
+   },
+   {
+    "objet": "Saint-Pierre • 02  /  Nef enduite et arc triomphal",
+    "face": 2,
+    "xyz": [
+     87.6512,
+     2.2657,
+     29.3125
+    ],
+    "distance": 9.0381
+   },
+   {
+    "objet": "Saint-Pierre • 02  /  Nef enduite et arc triomphal",
+    "face": 4,
+    "xyz": [
+     87.7143,
+     2.3756,
+     29.2495
+    ],
+    "distance": 9.1795
+   }
+  ]
+ },
+ {
+  "photo": "F15",
+  "plan": "P035",
+  "image": 39,
+  "uv": [
+   0.78,
+   0.84
+  ],
+  "faces": [
+   {
+    "objet": "Pavés des venelles et courtines • 4",
+    "face": 605952,
+    "xyz": [
+     85.8264,
+     -3.9177,
+     31.5656
+    ],
+    "distance": 2.9501
+   },
+   {
+    "objet": "Pavés et marches • réseau public",
+    "face": 3761,
+    "xyz": [
+     85.8471,
+     -3.9099,
+     31.549
+    ],
+    "distance": 2.9778
+   },
+   {
+    "objet": "Pavés et marches • réseau public",
+    "face": 16373,
+    "xyz": [
+     86.7537,
+     -3.5676,
+     30.8215
+    ],
+    "distance": 4.1894
+   },
+   {
+    "objet": "Murets, terrasses et garde-corps",
+    "face": 9682,
+    "xyz": [
+     87.444,
+     -3.3069,
+     30.2676
+    ],
+    "distance": 5.1121
+   }
+  ]
+ },
+ {
+  "photo": "F15",
+  "plan": "P035",
+  "image": 39,
+  "uv": [
+   0.48,
+   0.89
+  ],
+  "faces": [
+   {
+    "objet": "Pavés et marches • réseau public",
+    "face": 5876,
+    "xyz": [
+     84.5685,
+     -3.2916,
+     31.621
+    ],
+    "distance": 2.4443
+   },
+   {
+    "objet": "Pavés des venelles et courtines • 6",
+    "face": 18776,
+    "xyz": [
+     84.5805,
+     -3.2733,
+     31.5994
+    ],
+    "distance": 2.475
+   },
+   {
+    "objet": "Versants et grève du Mont",
+    "face": 80961,
+    "xyz": [
+     85.1685,
+     -2.3692,
+     30.5366
+    ],
+    "distance": 3.9892
+   },
+   {
+    "objet": "Pavés et marches • réseau public",
+    "face": 16458,
+    "xyz": [
+     86.5465,
+     -0.2507,
+     28.0462
+    ],
+    "distance": 7.5373
+   }
+  ]
+ },
+ {
+  "photo": "F15",
+  "plan": "P035",
+  "image": 39,
+  "uv": [
+   0.5,
+   0.35
+  ],
+  "faces": [
+   {
+    "objet": "V59 • Saint-Pierre, nef • Ardoises du bourg",
+    "face": 564,
+    "xyz": [
+     87.9066,
+     1.1895,
+     31.5887
+    ],
+    "distance": 7.5317
+   },
+   {
+    "objet": "Saint-Pierre • Nef, bas-côtés et portail",
+    "face": 2709,
+    "xyz": [
+     87.9105,
+     1.1948,
+     31.5871
+    ],
+    "distance": 7.5385
+   },
+   {
+    "objet": "Saint-Pierre • 13  /  Caissons de chêne et filets de la nef",
+    "face": 1,
+    "xyz": [
+     89.9425,
+     4.0104,
+     30.7587
+    ],
+    "distance": 11.1083
+   },
+   {
+    "objet": "Saint-Pierre • 13  /  Caissons de chêne et filets de la ne",
+    "face": 2753,
+    "xyz": [
+     90.261,
+     4.4517,
+     30.6288
+    ],
+    "distance": 11.6677
+   }
+  ]
+ },
+ {
+  "photo": "F16",
+  "plan": "P042",
+  "image": 137,
+  "uv": [
+   0.09,
+   0.12
+  ],
+  "faces": [
+   {
+    "objet": "V29 • Balustrade du jardin, yuccas et pied du mur",
+    "face": 70401,
+    "xyz": [
+     57.5042,
+     66.8286,
+     40.4007
+    ],
+    "distance": 0.6349
+   },
+   {
+    "objet": "V29 • Balustrade du jardin, yuccas et pied du mur",
+    "face": 70016,
+    "xyz": [
+     57.5252,
+     66.9063,
+     40.4218
+    ],
+    "distance": 0.7181
+   },
+   {
+    "objet": "Murets, terrasses et garde-corps",
+    "face": 13533,
+    "xyz": [
+     57.5339,
+     66.9387,
+     40.4306
+    ],
+    "distance": 0.7528
+   },
+   {
+    "objet": "Murets, terrasses et garde-corps",
+    "face": 13535,
+    "xyz": [
+     57.6196,
+     67.2555,
+     40.5163
+    ],
+    "distance": 1.092
+   }
+  ]
+ },
+ {
+  "photo": "F16",
+  "plan": "P042",
+  "image": 137,
+  "uv": [
+   0.44,
+   0.55
+  ],
+  "faces": [
+   {
+    "objet": "Murets, terrasses et garde-corps",
+    "face": 13533,
+    "xyz": [
+     58.2476,
+     67.1245,
+     40.0929
+    ],
+    "distance": 1.2762
+   },
+   {
+    "objet": "Murets, terrasses et garde-corps",
+    "face": 13542,
+    "xyz": [
+     58.5324,
+     67.4046,
+     40.0465
+    ],
+    "distance": 1.6783
+   },
+   {
+    "objet": "Murets, terrasses et garde-corps",
+    "face": 13534,
+    "xyz": [
+     58.5554,
+     67.4272,
+     40.0427
+    ],
+    "distance": 1.7108
+   },
+   {
+    "objet": "Murets, terrasses et garde-corps",
+    "face": 13545,
+    "xyz": [
+     58.6549,
+     67.5251,
+     40.0265
+    ],
+    "distance": 1.8513
+   }
+  ]
+ },
+ {
+  "photo": "F16",
+  "plan": "P042",
+  "image": 137,
+  "uv": [
+   0.56,
+   0.86
+  ],
+  "faces": [
+   {
+    "objet": "Murets, terrasses et garde-corps",
+    "face": 13543,
+    "xyz": [
+     59.1921,
+     67.3705,
+     39.2647
+    ],
+    "distance": 2.3782
+   },
+   {
+    "objet": "Murets, terrasses et garde-corps",
+    "face": 13552,
+    "xyz": [
+     59.8011,
+     67.7444,
+     38.9433
+    ],
+    "distance": 3.1617
+   },
+   {
+    "objet": "Murets, terrasses et garde-corps",
+    "face": 13544,
+    "xyz": [
+     59.826,
+     67.7597,
+     38.9301
+    ],
+    "distance": 3.1938
+   },
+   {
+    "objet": "Pavés des venelles et courtines • 4",
+    "face": 257158,
+    "xyz": [
+     59.8944,
+     67.8017,
+     38.8941
+    ],
+    "distance": 3.2818
+   }
+  ]
+ },
+ {
+  "photo": "F16",
+  "plan": "P042",
+  "image": 137,
+  "uv": [
+   0.87,
+   0.24
+  ],
+  "faces": [
+   {
+    "objet": "V33 • 01 • Angle de la montée",
+    "face": 5370,
+    "xyz": [
+     60.5851,
+     66.4569,
+     40.7913
+    ],
+    "distance": 3.2952
+   },
+   {
+    "objet": "V33 • 01 • Angle de la montée",
+    "face": 3713,
+    "xyz": [
+     60.7009,
+     66.4648,
+     40.811
+    ],
+    "distance": 3.413
+   },
+   {
+    "objet": "V33 • 01 • Angle de la montée",
+    "face": 7064,
+    "xyz": [
+     60.788,
+     66.4707,
+     40.8258
+    ],
+    "distance": 3.5014
+   },
+   {
+    "objet": "V33 • 01 • Angle de la montée",
+    "face": 5360,
+    "xyz": [
+     60.8003,
+     66.4716,
+     40.8279
+    ],
+    "distance": 3.514
+   }
+  ]
+ }
+]

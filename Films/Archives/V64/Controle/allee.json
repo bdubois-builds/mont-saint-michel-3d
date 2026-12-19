@@ -1,0 +1,15 @@
+{
+ "avant": {
+  "poses_sur_pre": 214,
+  "marge_min_m": -1.014
+ },
+ "apres": {
+  "poses_sur_pre": 0,
+  "marge_min_m": 0.386
+ },
+ "axe": "w948343156",
+ "longueur_avant": 31.491727,
+ "longueur_apres": 32.026999,
+ "poses": 350,
+ "portee_max_m": 1.97
+}

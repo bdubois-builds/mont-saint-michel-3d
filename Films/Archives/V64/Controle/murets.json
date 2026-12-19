@@ -1,0 +1,4528 @@
+{
+ "methode": "Maillages évalués présents dans la scène et actifs au rendu au niveau de l’objet. Filtre sur le nom, sans développer les instances. Même contour 3D orienté, sommets arrondis au millimètre, départ cyclique libre. Exclusion des faces réduites à deux points ou moins. Les plans partiellement superposés, faces opposées et murs parallèles distincts nécessitent un contrôle visuel.",
+ "mots": [
+  "murs •",
+  "murets",
+  "muret ",
+  "parapet",
+  "soutèn",
+  "chaperon",
+  "garde-corps",
+  "mur ",
+  "courtine",
+  "couvertine",
+  "moellons de la rampe",
+  "joue et quatre",
+  "rambarde"
+ ],
+ "avant": {
+  "fichier": "Village/Scenes/Voirie.blend",
+  "sha256": "ee5e21982a46c6ca7b89a3387ba291363f16e13e8e640a8bb7a63a1d0ac0fea7",
+  "objets": {
+   "Avant-porte • assises du parapet": 78,
+   "Avant-porte • courtine et passage": 218,
+   "Bancs le long du mur sud": 2406,
+   "Chaperon • granit": 98,
+   "Chaperon • granit.001": 98,
+   "Chaperon • granit.002": 98,
+   "Chaperon • granit.003": 98,
+   "Chaperon • granit.004": 98,
+   "Chaperon • granit.005": 98,
+   "Chaperon • granit.006": 98,
+   "Chaperon • granit.007": 98,
+   "Chaperon • granit.008": 98,
+   "Chaperon • granit.009": 98,
+   "Chaperon • granit.010": 98,
+   "Chaperon • granit.011": 98,
+   "Chaperon • granit.012": 98,
+   "Chaperon • granit.013": 98,
+   "Chaperon • granit.014": 98,
+   "Chaperon • granit.015": 98,
+   "Chaperon • granit.016": 98,
+   "Chaperon • granit.017": 98,
+   "Chaperon • granit.018": 98,
+   "Chaperon • granit.019": 98,
+   "Chaperon • granit.020": 98,
+   "Chaperon • granit.021": 98,
+   "Chaperon • granit.022": 98,
+   "Chaperon • granit.023": 98,
+   "Chaperon • granit.024": 98,
+   "Chaperon • granit.025": 98,
+   "Chaperon • granit.026": 98,
+   "Chaperon • granit.027": 98,
+   "Chaperon • granit.028": 98,
+   "Chaperon • granit.029": 98,
+   "Chaperon • granit.030": 98,
+   "Chaperon • granit.031": 98,
+   "Chaperon • granit.032": 98,
+   "Chaperon • granit.033": 98,
+   "Chaperon • granit.034": 98,
+   "Chaperon • granit.035": 98,
+   "Chaperon • granit.036": 98,
+   "Chaperon • granit.037": 98,
+   "Chaperon • granit.038": 98,
+   "Chaperon • granit.039": 98,
+   "Chaperon • granit.040": 98,
+   "Chaperon • granit.041": 98,
+   "Chaperon • granit.042": 98,
+   "Chaperon • granit.043": 98,
+   "Chaperon • granit.044": 98,
+   "Chaperon • granit.045": 98,
+   "Chaperon • granit.046": 98,
+   "Chaperon • granit.047": 98,
+   "Chaperon • granit.048": 98,
+   "Chaperon • granit.049": 98,
+   "Chaperon • granit.050": 98,
+   "Chaperon • granit.051": 98,
+   "Chaperon • granit.052": 98,
+   "Chaperon • granit.053": 98,
+   "Chaperon • granit.054": 98,
+   "Chaperon • granit.055": 98,
+   "Chaperon • granit.056": 98,
+   "Chaperon • granit.057": 98,
+   "Chaperon • granit.058": 98,
+   "Chaperon • granit.059": 98,
+   "Chaperon • granit.060": 98,
+   "Chaperon • granit.061": 98,
+   "Chaperon • granit.062": 98,
+   "Chaperon • granit.063": 98,
+   "Chaperon • granit.064": 98,
+   "Chaperon • granit.065": 98,
+   "Chaperon • granit.066": 98,
+   "Chaperon • granit.067": 98,
+   "Chaperon • granit.068": 98,
+   "Chaperon • granit.069": 98,
+   "Chaperon • granit.070": 98,
+   "Chaperon • granit.071": 98,
+   "Chaperon • granit.072": 98,
+   "Chaperon • granit.073": 98,
+   "Chaperon • granit.074": 98,
+   "Chaperon • granit.075": 98,
+   "Chevet • claveaux, chaperons et retombées": 52535,
+   "Contre-mur nord • banquettes, embrasures et pierres de taille": 6008,
+   "Coursive de l’Avancée   ·   charpente et garde-corps de boi": 1146,
+   "Courtines et mâchicoulis": 11367,
+   "Courtines • talus de fondation": 16824,
+   "Gabarit • jardiniere-mur • haut • maille": 17750,
+   "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme": 608,
+   "Garde-corps du bas-côté sud": 618,
+   "Halle de la cour du Boulevard   ·   garde-corps en croix de Sa": 168,
+   "Le Boulevard • courtine méridionale": 322,
+   "Les Fanils • Éperon du mur de grève": 12896,
+   "Les trois portes du mur sud": 19671,
+   "Main courante   ·   Escalier du Gouffre, mur est": 88,
+   "Merveille • mur des Chevaliers": 24,
+   "Merveille • mur des Hôtes": 6,
+   "Moellons • Courtines et mâchicoulis": 16611,
+   "Moellons • Le Boulevard • courtine méridionale": 24926,
+   "Moellons • Murets, terrasses et garde-corps": 225423,
+   "Moellons • Remblais et soutènements ouest": 3454,
+   "Moellons • Saint-Pierre • Cimetière et garde-corps": 7040,
+   "Moellons • Tour du Roy • enceinte et parapet": 17677,
+   "Mur de la croix": 8086,
+   "Mur nord • réfectoire": 95297,
+   "Mur occidental, déambulatoire et chapelles": 46175,
+   "Mur sud et chaire • réfectoire": 84177,
+   "Muret • lit de chaux": 6,
+   "Muret • lit de chaux.001": 6,
+   "Muret • lit de chaux.002": 6,
+   "Muret • lit de chaux.003": 6,
+   "Muret • lit de chaux.004": 6,
+   "Murets, terrasses et garde-corps": 21372,
+   "Murs • 000.0 • Saint-Pierre": 440,
+   "Murs • 001.0 • Grande Rue": 435,
+   "Murs • 002.0 • Grande Rue": 921,
+   "Murs • 003.0 • Jardin sud": 2360,
+   "Murs • 004.0 • Jardin sud": 275,
+   "Murs • 005.0 • M153": 132,
+   "Murs • 006.0 • M177": 180,
+   "Murs • 007.0 • M174": 198,
+   "Murs • 008.0 • M79": 769,
+   "Murs • 009.0 • M84": 188,
+   "Murs • 010.0 • M84": 568,
+   "Murs • 011.0 • M60": 474,
+   "Murs • 012.0 • M98": 345,
+   "Murs • 013.0 • M133": 146,
+   "Murs • 014.0 • M66": 1208,
+   "Murs • 015.0 • M125": 284,
+   "Murs • 016.0 • M03": 942,
+   "Murs • 017.0 • M179": 147,
+   "Murs • 018.0 • M139": 532,
+   "Murs • 019.0 • M11": 302,
+   "Murs • 020.0 • M37": 347,
+   "Murs • 021.0 • M104": 374,
+   "Murs • 022.0 • M89": 671,
+   "Murs • 023.0 • M01": 1722,
+   "Murs • 024.0 • M02": 2517,
+   "Murs • 025.0 • M87": 600,
+   "Murs • 026.0 • M158": 240,
+   "Murs • 027.0 • M68": 524,
+   "Murs • 028.0 • M61": 1938,
+   "Murs • 029.0 • M59": 1642,
+   "Murs • 030.0 • M134": 209,
+   "Murs • 031.0 • M56": 374,
+   "Murs • 032.0 • M56": 512,
+   "Murs • 033.0 • M74": 758,
+   "Murs • 034.0 • M74": 172,
+   "Murs • 035.0 • M100": 417,
+   "Murs • 036.0 • M76": 688,
+   "Murs • 037.0 • M143": 205,
+   "Murs • 038.0 • M101": 760,
+   "Murs • 039.0 • M170": 200,
+   "Murs • 040.0 • M142": 178,
+   "Murs • 041.0 • M67": 1025,
+   "Murs • 042.0 • M69": 227,
+   "Murs • 043.0 • M162": 762,
+   "Murs • 044.0 • M62": 969,
+   "Murs • 045.0 • M62": 273,
+   "Murs • 046.0 • M64": 220,
+   "Murs • 047.0 • M64": 515,
+   "Murs • 048.0 • M58": 142,
+   "Murs • 049.0 • M27": 451,
+   "Murs • 050.0 • M144": 192,
+   "Murs • 051.0 • M26": 193,
+   "Murs • 052.0 • M97": 182,
+   "Murs • 053.0 • M04": 1293,
+   "Murs • 054.0 • M110": 299,
+   "Murs • 055.0 • M155": 129,
+   "Murs • 056.0 • M70": 1048,
+   "Murs • 057.0 • M112": 365,
+   "Murs • 058.0 • M108": 492,
+   "Murs • 059.0 • M105": 413,
+   "Murs • 060.0 • M131": 240,
+   "Murs • 061.0 • M59": 728,
+   "Murs • 062.0 • M95": 207,
+   "Murs • 063.0 • M83": 288,
+   "Murs • 064.0 • M83": 279,
+   "Murs • 065.0 • M60": 750,
+   "Murs • 066.0 • M107": 408,
+   "Murs • 067.0 • M111": 418,
+   "Murs • 068.0 • M107": 277,
+   "Murs • 069.0 • M102": 461,
+   "Murs • 070.0 • M77": 328,
+   "Murs • 071.0 • M78": 626,
+   "Murs • 072.0 • M78": 331,
+   "Murs • 073.0 • M77": 132,
+   "Murs • 074.0 • M77": 201,
+   "Murs • 075.0 • M77": 304,
+   "Murs • 076.0 • M180": 213,
+   "Murs • 077.0 • M103": 366,
+   "Murs • 078.0 • M157": 186,
+   "Murs • 079.0 • M93": 282,
+   "Murs • 080.0 • M29": 175,
+   "Murs • 081.0 • M106": 178,
+   "Murs • 082.0 • M106": 324,
+   "Murs • 083.0 • M75": 424,
+   "Murs • 084.0 • M168": 202,
+   "Murs • 085.0 • M75": 251,
+   "Murs • 086.0 • M121": 128,
+   "Murs • 087.0 • M123": 855,
+   "Murs • 088.0 • M80": 205,
+   "Murs • 089.0 • M14": 1234,
+   "Murs • 090.0 • M05": 639,
+   "Murs • 091.0 • M45": 127,
+   "Murs • 092.0 • M132": 298,
+   "Murs • 094.0 • M119": 465,
+   "Murs • 095.0 • M23": 218,
+   "Murs • 096.0 • M140": 122,
+   "Murs • 097.0 • M09": 433,
+   "Murs • 098.0 • M32": 196,
+   "Murs • 099.0 • M28": 189,
+   "Murs • 100.0 • M135": 256,
+   "Murs • 101.0 • M149": 207,
+   "Murs • 102.0 • M148": 170,
+   "Murs • 103.0 • M33": 38,
+   "Murs • 103.1 • M33": 86,
+   "Murs • 104.0 • M130": 271,
+   "Murs • 105.0 • M10": 1901,
+   "Murs • 107.0 • M114": 385,
+   "Murs • 108.0 • M147": 145,
+   "Murs • 109.0 • M109": 138,
+   "Murs • 110.0 • M154": 252,
+   "Murs • 111.0 • M97": 337,
+   "Murs • 112.0 • M08": 724,
+   "Murs • 113.0 • M43": 705,
+   "Murs • 114.0 • M50": 96,
+   "Murs • 115.0 • M136": 368,
+   "Murs • 116.0 • M46": 330,
+   "Murs • 117.0 • M166": 124,
+   "Murs • 118.0 • M146": 494,
+   "Murs • 119.0 • M90": 576,
+   "Murs • 120.0 • M56": 193,
+   "Murs • 121.0 • M65": 291,
+   "Murs • 122.0 • M127": 230,
+   "Murs • 123.0 • M128": 233,
+   "Murs • 124.0 • M178": 316,
+   "Murs • 125.0 • Retour": 176,
+   "Parapets de la terrasse • belvédères et couronnements": 1280,
+   "Parement   ·   Mur de clôture au nord du bâtiment à grandes": 77,
+   "Pavés des venelles et courtines • 10": 434,
+   "Pavés des venelles et courtines • 11": 102,
+   "Pavés des venelles et courtines • 3": 11989,
+   "Pavés des venelles et courtines • 4": 673077,
+   "Pavés des venelles et courtines • 5": 78109,
+   "Pavés des venelles et courtines • 6": 21454,
+   "Pavés des venelles et courtines • 7": 6050,
+   "Pavés des venelles et courtines • 8": 1800,
+   "Pavés des venelles et courtines • 9": 672,
+   "Pont • moellons du parapet et ressauts du soubassement": 5940,
+   "Pont-levis   ·   garde-corps de bois à treillis": 478,
+   "Remblais et soutènements ouest": 346,
+   "Saint-Pierre • Cimetière et garde-corps": 5925,
+   "Saint-Pierre • Raccord du mur occidental": 3,
+   "Sud • Appareil du mur de soutènement": 18044,
+   "Sud • Chaperons à coupe commune": 2150,
+   "Sud • Clos • deux assises sous le chaperon": 468,
+   "Terrasson • mur du fond et chéneau latéral": 24948,
+   "Tour du Roy • enceinte et parapet": 618,
+   "V24 • 02   Chaperons et piédroits • arêtes": 1242,
+   "V24 • 08   Mal Clos • soubassement et chaperon • arête": 4806,
+   "V24 • 08   Mal Clos • soubassement et chaperon • arêtes": 6048,
+   "V25 • Courtines • blocage": 1550,
+   "V25 • Couvre-murs • granit": 969,
+   "V25 • Couvre-murs • granit • arêtes": 8699,
+   "V25 • Couvre-murs • redents": 294,
+   "V25 • Couvre-murs • redents • arêtes": 2646,
+   "V26 • Jardin bas • mur de soutènement": 1632,
+   "V26 • Jardin bas • mur de soutènement • arêtes": 5886,
+   "V26 • Jardin bas • mur de soutènement • arêtes.001": 95364,
+   "V27 • Belvédères • appareil du garde-corps • arêtes": 52056,
+   "V27 • Jardin • lierre du soutènement": 15712,
+   "V28 • 09   Hypothèse • garde-corps démontable": 1652,
+   "V29 • Parement • aile du soutènement": 5210,
+   "V29 • Parement • mur de la Grande Rue": 38784,
+   "V29 • Parement • parapet du Châtelet": 57786,
+   "V30 • 12 • Découpes du pignon, couvertine et goutte d’ea": 6188,
+   "V32 • 07 • Mur de la Croix • moellons, lits et joints": 16824,
+   "V33 • 10 • Mur du verger": 26550,
+   "V33 • 13 • Mur des venelles": 10302,
+   "V33 • 19 • Mur en retour": 860,
+   "V33 • 38 • Sous la courtine": 15416,
+   "V41 • Bastion • chape du parapet": 1747,
+   "V41 • Bastion • parapet": 848,
+   "V41 • Coupe 02 • Courtines et mâchicoulis": 133,
+   "V41 • Coupe 05 • Courtines • talus de fondation": 197,
+   "V41 • Coupe 06 • Pavés des venelles et courtines • ": 36,
+   "V41 • Coupe 07 • Pavés des venelles et courtines • ": 3850,
+   "V41 • Coupe 08 • Pavés des venelles et courtines • ": 264,
+   "V41 • Coupe 09 • Pavés des venelles et courtines • ": 32,
+   "V41 • Coupe 10 • V25 • Courtines • blocage": 26,
+   "V41 • Coupe 12 • V25 • Couvre-murs • granit": 23,
+   "V41 • Coupe 13 • V25 • Couvre-murs • granit • arête": 23,
+   "V41 • Tour Basse • courtine haute": 2664,
+   "V41 • Tour Basse • parapet et bandeau": 1278,
+   "V42 • 05 · Parapet et couvertines": 2358,
+   "V43 • 05 · Courtine orientale": 54,
+   "V43 • 06 · Parapets et merlons": 114,
+   "V43 • 07 · Couvertines et chaînages": 192,
+   "V43 • 09 · Appuis du mur est": 36,
+   "V44 • 01 · Parapet ouest": 530,
+   "V44 • 02 · Parapet est": 892,
+   "V44 • 04 · Tablettes et chaperons": 284,
+   "V45 • 09 · Chaperon rampant": 443,
+   "V46 • 01 · Soutènement du jardin": 58,
+   "V46 • 03 · Parapet et couvertines": 390,
+   "V46 • 11 · Mur des logis et corniche": 822,
+   "V47 • 02 · Parement en assises du mur ouest": 23280,
+   "V47 • 04 · Parapet et contreforts du palier": 392,
+   "V47 • 08 · Chaperons et exutoires": 388,
+   "V48 • 01 · Mur percé de la galerie": 543,
+   "V50 • 05 · Chaperons des deux ailes": 1976,
+   "V51 • 17 · Mur et corniche de l’oratoire": 17866,
+   "V52 • Garde-corps ajouré": 13232,
+   "V53 • 07 · Mur de la coursière": 10838,
+   "V54 • 12 · Assises de la courtine": 39000,
+   "V55 • 01 · Mur des infirmeries": 65548,
+   "V56 • 27 · Chaperons de rive": 2700,
+   "V56 • 33 · Courtine biaise": 14204,
+   "V57 • Enclos • Soutènement unique": 3892,
+   "V57 • Fanils • Pavés de cour et de courtine": 2328,
+   "V57 • Gabriel • Couvrement de la courtine": 504,
+   "V57 • Gabriel • Fruit et pied de la courtine": 23718,
+   "V57 • Jardin sud • Chaperons et joints d’angle": 830,
+   "V57 • Jardin sud • Retour du bosquet et parapets": 15920,
+   "V57 • Réfectoire • Chaperon des rampants": 1008,
+   "V57 • Réfectoire • Granite du mur oriental": 6552,
+   "V62 • Jardin sud • Retour du soutènement et bordure plant": 3252
+  },
+  "faces": 2253968,
+  "repetitions": [
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     33
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     41
+    ],
+    "sommets_mm": [
+     [
+      77488,
+      77946,
+      35771
+     ],
+     [
+      77494,
+      77952,
+      35771
+     ],
+     [
+      77494,
+      77952,
+      35811
+     ],
+     [
+      77488,
+      77946,
+      35811
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     39
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     47
+    ],
+    "sommets_mm": [
+     [
+      77703,
+      77703,
+      35759
+     ],
+     [
+      77703,
+      77703,
+      35799
+     ],
+     [
+      77709,
+      77708,
+      35799
+     ],
+     [
+      77709,
+      77708,
+      35759
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     45
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     53
+    ],
+    "sommets_mm": [
+     [
+      77919,
+      77460,
+      35747
+     ],
+     [
+      77919,
+      77460,
+      35787
+     ],
+     [
+      77925,
+      77465,
+      35787
+     ],
+     [
+      77925,
+      77465,
+      35747
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     51
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     59
+    ],
+    "sommets_mm": [
+     [
+      78134,
+      77216,
+      35736
+     ],
+     [
+      78134,
+      77216,
+      35776
+     ],
+     [
+      78140,
+      77221,
+      35776
+     ],
+     [
+      78140,
+      77221,
+      35736
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     63
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     71
+    ],
+    "sommets_mm": [
+     [
+      78565,
+      76729,
+      35706
+     ],
+     [
+      78571,
+      76735,
+      35706
+     ],
+     [
+      78571,
+      76735,
+      35746
+     ],
+     [
+      78565,
+      76729,
+      35746
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     75
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     83
+    ],
+    "sommets_mm": [
+     [
+      78995,
+      76242,
+      35661
+     ],
+     [
+      78995,
+      76242,
+      35701
+     ],
+     [
+      79001,
+      76248,
+      35701
+     ],
+     [
+      79001,
+      76248,
+      35661
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     81
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     89
+    ],
+    "sommets_mm": [
+     [
+      79211,
+      75999,
+      35639
+     ],
+     [
+      79217,
+      76004,
+      35639
+     ],
+     [
+      79217,
+      76004,
+      35679
+     ],
+     [
+      79211,
+      75999,
+      35679
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     93
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     101
+    ],
+    "sommets_mm": [
+     [
+      79641,
+      75512,
+      35596
+     ],
+     [
+      79647,
+      75517,
+      35596
+     ],
+     [
+      79647,
+      75517,
+      35636
+     ],
+     [
+      79641,
+      75512,
+      35636
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     105
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     113
+    ],
+    "sommets_mm": [
+     [
+      80070,
+      75023,
+      35560
+     ],
+     [
+      80076,
+      75028,
+      35560
+     ],
+     [
+      80076,
+      75028,
+      35600
+     ],
+     [
+      80070,
+      75023,
+      35600
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     111
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     119
+    ],
+    "sommets_mm": [
+     [
+      80284,
+      74779,
+      35541
+     ],
+     [
+      80290,
+      74784,
+      35541
+     ],
+     [
+      80290,
+      74784,
+      35581
+     ],
+     [
+      80284,
+      74779,
+      35581
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     117
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     125
+    ],
+    "sommets_mm": [
+     [
+      80498,
+      74534,
+      35523
+     ],
+     [
+      80498,
+      74534,
+      35563
+     ],
+     [
+      80504,
+      74539,
+      35563
+     ],
+     [
+      80504,
+      74539,
+      35523
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     129
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     137
+    ],
+    "sommets_mm": [
+     [
+      77488,
+      77946,
+      35960
+     ],
+     [
+      77494,
+      77952,
+      35960
+     ],
+     [
+      77494,
+      77952,
+      36000
+     ],
+     [
+      77488,
+      77946,
+      36000
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     135
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     143
+    ],
+    "sommets_mm": [
+     [
+      77703,
+      77703,
+      35948
+     ],
+     [
+      77703,
+      77703,
+      35988
+     ],
+     [
+      77709,
+      77708,
+      35988
+     ],
+     [
+      77709,
+      77708,
+      35948
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     141
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     149
+    ],
+    "sommets_mm": [
+     [
+      77919,
+      77460,
+      35936
+     ],
+     [
+      77919,
+      77460,
+      35976
+     ],
+     [
+      77925,
+      77465,
+      35976
+     ],
+     [
+      77925,
+      77465,
+      35936
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     147
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     155
+    ],
+    "sommets_mm": [
+     [
+      78134,
+      77216,
+      35925
+     ],
+     [
+      78134,
+      77216,
+      35965
+     ],
+     [
+      78140,
+      77221,
+      35965
+     ],
+     [
+      78140,
+      77221,
+      35925
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     159
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     167
+    ],
+    "sommets_mm": [
+     [
+      78565,
+      76729,
+      35895
+     ],
+     [
+      78571,
+      76735,
+      35895
+     ],
+     [
+      78571,
+      76735,
+      35935
+     ],
+     [
+      78565,
+      76729,
+      35935
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     171
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     179
+    ],
+    "sommets_mm": [
+     [
+      78995,
+      76242,
+      35850
+     ],
+     [
+      78995,
+      76242,
+      35890
+     ],
+     [
+      79001,
+      76248,
+      35890
+     ],
+     [
+      79001,
+      76248,
+      35850
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     177
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     185
+    ],
+    "sommets_mm": [
+     [
+      79211,
+      75999,
+      35828
+     ],
+     [
+      79217,
+      76004,
+      35828
+     ],
+     [
+      79217,
+      76004,
+      35868
+     ],
+     [
+      79211,
+      75999,
+      35868
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     189
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     197
+    ],
+    "sommets_mm": [
+     [
+      79641,
+      75512,
+      35785
+     ],
+     [
+      79647,
+      75517,
+      35785
+     ],
+     [
+      79647,
+      75517,
+      35825
+     ],
+     [
+      79641,
+      75512,
+      35825
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     201
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     209
+    ],
+    "sommets_mm": [
+     [
+      80070,
+      75023,
+      35749
+     ],
+     [
+      80076,
+      75028,
+      35749
+     ],
+     [
+      80076,
+      75028,
+      35789
+     ],
+     [
+      80070,
+      75023,
+      35789
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     207
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     215
+    ],
+    "sommets_mm": [
+     [
+      80284,
+      74779,
+      35730
+     ],
+     [
+      80290,
+      74784,
+      35730
+     ],
+     [
+      80290,
+      74784,
+      35770
+     ],
+     [
+      80284,
+      74779,
+      35770
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     213
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     221
+    ],
+    "sommets_mm": [
+     [
+      80498,
+      74534,
+      35712
+     ],
+     [
+      80498,
+      74534,
+      35752
+     ],
+     [
+      80504,
+      74539,
+      35752
+     ],
+     [
+      80504,
+      74539,
+      35712
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     225
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     233
+    ],
+    "sommets_mm": [
+     [
+      77488,
+      77946,
+      36149
+     ],
+     [
+      77494,
+      77952,
+      36149
+     ],
+     [
+      77494,
+      77952,
+      36189
+     ],
+     [
+      77488,
+      77946,
+      36189
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     231
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     239
+    ],
+    "sommets_mm": [
+     [
+      77703,
+      77703,
+      36137
+     ],
+     [
+      77703,
+      77703,
+      36177
+     ],
+     [
+      77709,
+      77708,
+      36177
+     ],
+     [
+      77709,
+      77708,
+      36137
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     237
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     245
+    ],
+    "sommets_mm": [
+     [
+      77919,
+      77460,
+      36125
+     ],
+     [
+      77919,
+      77460,
+      36165
+     ],
+     [
+      77925,
+      77465,
+      36165
+     ],
+     [
+      77925,
+      77465,
+      36125
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     243
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     251
+    ],
+    "sommets_mm": [
+     [
+      78134,
+      77216,
+      36114
+     ],
+     [
+      78134,
+      77216,
+      36154
+     ],
+     [
+      78140,
+      77221,
+      36154
+     ],
+     [
+      78140,
+      77221,
+      36114
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     255
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     263
+    ],
+    "sommets_mm": [
+     [
+      78565,
+      76729,
+      36084
+     ],
+     [
+      78571,
+      76735,
+      36084
+     ],
+     [
+      78571,
+      76735,
+      36124
+     ],
+     [
+      78565,
+      76729,
+      36124
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     267
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     275
+    ],
+    "sommets_mm": [
+     [
+      78995,
+      76242,
+      36039
+     ],
+     [
+      78995,
+      76242,
+      36079
+     ],
+     [
+      79001,
+      76248,
+      36079
+     ],
+     [
+      79001,
+      76248,
+      36039
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     273
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     281
+    ],
+    "sommets_mm": [
+     [
+      79211,
+      75999,
+      36017
+     ],
+     [
+      79217,
+      76004,
+      36017
+     ],
+     [
+      79217,
+      76004,
+      36057
+     ],
+     [
+      79211,
+      75999,
+      36057
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     285
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     293
+    ],
+    "sommets_mm": [
+     [
+      79641,
+      75512,
+      35974
+     ],
+     [
+      79647,
+      75517,
+      35974
+     ],
+     [
+      79647,
+      75517,
+      36014
+     ],
+     [
+      79641,
+      75512,
+      36014
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     297
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     305
+    ],
+    "sommets_mm": [
+     [
+      80070,
+      75023,
+      35938
+     ],
+     [
+      80076,
+      75028,
+      35938
+     ],
+     [
+      80076,
+      75028,
+      35978
+     ],
+     [
+      80070,
+      75023,
+      35978
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     303
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     311
+    ],
+    "sommets_mm": [
+     [
+      80284,
+      74779,
+      35919
+     ],
+     [
+      80290,
+      74784,
+      35919
+     ],
+     [
+      80290,
+      74784,
+      35959
+     ],
+     [
+      80284,
+      74779,
+      35959
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     309
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     317
+    ],
+    "sommets_mm": [
+     [
+      80498,
+      74534,
+      35901
+     ],
+     [
+      80498,
+      74534,
+      35941
+     ],
+     [
+      80504,
+      74539,
+      35941
+     ],
+     [
+      80504,
+      74539,
+      35901
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     321
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     329
+    ],
+    "sommets_mm": [
+     [
+      77488,
+      77946,
+      36338
+     ],
+     [
+      77494,
+      77952,
+      36338
+     ],
+     [
+      77494,
+      77952,
+      36378
+     ],
+     [
+      77488,
+      77946,
+      36378
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     327
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     335
+    ],
+    "sommets_mm": [
+     [
+      77703,
+      77703,
+      36326
+     ],
+     [
+      77703,
+      77703,
+      36366
+     ],
+     [
+      77709,
+      77708,
+      36366
+     ],
+     [
+      77709,
+      77708,
+      36326
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     333
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     341
+    ],
+    "sommets_mm": [
+     [
+      77919,
+      77460,
+      36314
+     ],
+     [
+      77919,
+      77460,
+      36354
+     ],
+     [
+      77925,
+      77465,
+      36354
+     ],
+     [
+      77925,
+      77465,
+      36314
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     339
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     347
+    ],
+    "sommets_mm": [
+     [
+      78134,
+      77216,
+      36303
+     ],
+     [
+      78134,
+      77216,
+      36343
+     ],
+     [
+      78140,
+      77221,
+      36343
+     ],
+     [
+      78140,
+      77221,
+      36303
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     351
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     359
+    ],
+    "sommets_mm": [
+     [
+      78565,
+      76729,
+      36273
+     ],
+     [
+      78571,
+      76735,
+      36273
+     ],
+     [
+      78571,
+      76735,
+      36313
+     ],
+     [
+      78565,
+      76729,
+      36313
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     363
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     371
+    ],
+    "sommets_mm": [
+     [
+      78995,
+      76242,
+      36228
+     ],
+     [
+      78995,
+      76242,
+      36268
+     ],
+     [
+      79001,
+      76248,
+      36268
+     ],
+     [
+      79001,
+      76248,
+      36228
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     369
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     377
+    ],
+    "sommets_mm": [
+     [
+      79211,
+      75999,
+      36206
+     ],
+     [
+      79217,
+      76004,
+      36206
+     ],
+     [
+      79217,
+      76004,
+      36246
+     ],
+     [
+      79211,
+      75999,
+      36246
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     375
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     383
+    ],
+    "sommets_mm": [
+     [
+      79426,
+      75755,
+      36184
+     ],
+     [
+      79426,
+      75755,
+      36224
+     ],
+     [
+      79432,
+      75761,
+      36224
+     ],
+     [
+      79432,
+      75761,
+      36184
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     381
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     389
+    ],
+    "sommets_mm": [
+     [
+      79641,
+      75512,
+      36163
+     ],
+     [
+      79647,
+      75517,
+      36163
+     ],
+     [
+      79647,
+      75517,
+      36203
+     ],
+     [
+      79641,
+      75512,
+      36203
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     393
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     401
+    ],
+    "sommets_mm": [
+     [
+      80070,
+      75023,
+      36127
+     ],
+     [
+      80076,
+      75028,
+      36127
+     ],
+     [
+      80076,
+      75028,
+      36167
+     ],
+     [
+      80070,
+      75023,
+      36167
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     399
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     407
+    ],
+    "sommets_mm": [
+     [
+      80284,
+      74779,
+      36108
+     ],
+     [
+      80290,
+      74784,
+      36108
+     ],
+     [
+      80290,
+      74784,
+      36148
+     ],
+     [
+      80284,
+      74779,
+      36148
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     405
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     413
+    ],
+    "sommets_mm": [
+     [
+      80498,
+      74534,
+      36090
+     ],
+     [
+      80498,
+      74534,
+      36130
+     ],
+     [
+      80504,
+      74539,
+      36130
+     ],
+     [
+      80504,
+      74539,
+      36090
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     417
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     425
+    ],
+    "sommets_mm": [
+     [
+      77488,
+      77946,
+      36527
+     ],
+     [
+      77494,
+      77952,
+      36527
+     ],
+     [
+      77494,
+      77952,
+      36567
+     ],
+     [
+      77488,
+      77946,
+      36567
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     423
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     431
+    ],
+    "sommets_mm": [
+     [
+      77703,
+      77703,
+      36515
+     ],
+     [
+      77703,
+      77703,
+      36555
+     ],
+     [
+      77709,
+      77708,
+      36555
+     ],
+     [
+      77709,
+      77708,
+      36515
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     429
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     437
+    ],
+    "sommets_mm": [
+     [
+      77919,
+      77460,
+      36503
+     ],
+     [
+      77919,
+      77460,
+      36543
+     ],
+     [
+      77925,
+      77465,
+      36543
+     ],
+     [
+      77925,
+      77465,
+      36503
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     435
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     443
+    ],
+    "sommets_mm": [
+     [
+      78134,
+      77216,
+      36492
+     ],
+     [
+      78134,
+      77216,
+      36532
+     ],
+     [
+      78140,
+      77221,
+      36532
+     ],
+     [
+      78140,
+      77221,
+      36492
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     447
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     455
+    ],
+    "sommets_mm": [
+     [
+      78565,
+      76729,
+      36462
+     ],
+     [
+      78571,
+      76735,
+      36462
+     ],
+     [
+      78571,
+      76735,
+      36502
+     ],
+     [
+      78565,
+      76729,
+      36502
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     459
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     467
+    ],
+    "sommets_mm": [
+     [
+      78995,
+      76242,
+      36417
+     ],
+     [
+      78995,
+      76242,
+      36457
+     ],
+     [
+      79001,
+      76248,
+      36457
+     ],
+     [
+      79001,
+      76248,
+      36417
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     465
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     473
+    ],
+    "sommets_mm": [
+     [
+      79211,
+      75999,
+      36395
+     ],
+     [
+      79217,
+      76004,
+      36395
+     ],
+     [
+      79217,
+      76004,
+      36435
+     ],
+     [
+      79211,
+      75999,
+      36435
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     477
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     485
+    ],
+    "sommets_mm": [
+     [
+      79641,
+      75512,
+      36352
+     ],
+     [
+      79647,
+      75517,
+      36352
+     ],
+     [
+      79647,
+      75517,
+      36392
+     ],
+     [
+      79641,
+      75512,
+      36392
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     489
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     497
+    ],
+    "sommets_mm": [
+     [
+      80070,
+      75023,
+      36316
+     ],
+     [
+      80076,
+      75028,
+      36316
+     ],
+     [
+      80076,
+      75028,
+      36356
+     ],
+     [
+      80070,
+      75023,
+      36356
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     495
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     503
+    ],
+    "sommets_mm": [
+     [
+      80284,
+      74779,
+      36297
+     ],
+     [
+      80290,
+      74784,
+      36297
+     ],
+     [
+      80290,
+      74784,
+      36337
+     ],
+     [
+      80284,
+      74779,
+      36337
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     501
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     509
+    ],
+    "sommets_mm": [
+     [
+      80498,
+      74534,
+      36279
+     ],
+     [
+      80498,
+      74534,
+      36319
+     ],
+     [
+      80504,
+      74539,
+      36319
+     ],
+     [
+      80504,
+      74539,
+      36279
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Mur de la croix",
+     5549
+    ],
+    "b": [
+     "Mur de la croix",
+     5720
+    ],
+    "sommets_mm": [
+     [
+      36639,
+      31302,
+      78780
+     ],
+     [
+      36655,
+      31303,
+      78780
+     ],
+     [
+      36692,
+      30941,
+      78780
+     ],
+     [
+      36676,
+      30940,
+      78780
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Mur de la croix",
+     5931
+    ],
+    "b": [
+     "Mur de la croix",
+     6102
+    ],
+    "sommets_mm": [
+     [
+      36639,
+      31302,
+      79940
+     ],
+     [
+      36655,
+      31303,
+      79940
+     ],
+     [
+      36692,
+      30941,
+      79940
+     ],
+     [
+      36676,
+      30940,
+      79940
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Mur de la croix",
+     7075
+    ],
+    "b": [
+     "Mur de la croix",
+     7246
+    ],
+    "sommets_mm": [
+     [
+      36684,
+      30864,
+      78780
+     ],
+     [
+      36721,
+      30502,
+      78780
+     ],
+     [
+      36737,
+      30504,
+      78780
+     ],
+     [
+      36700,
+      30866,
+      78780
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Mur de la croix",
+     7457
+    ],
+    "b": [
+     "Mur de la croix",
+     7628
+    ],
+    "sommets_mm": [
+     [
+      36684,
+      30864,
+      79940
+     ],
+     [
+      36721,
+      30502,
+      79940
+     ],
+     [
+      36737,
+      30504,
+      79940
+     ],
+     [
+      36700,
+      30866,
+      79940
+     ]
+    ]
+   }
+  ]
+ },
+ "apres": {
+  "fichier": "Village/Scenes/Retouches.blend",
+  "sha256": "3310469f30f9a6ca6a484885693e0a429c48583c689ae87f094d60e8934b7087",
+  "objets": {
+   "Avant-porte • assises du parapet": 78,
+   "Avant-porte • courtine et passage": 218,
+   "Bancs le long du mur sud": 2406,
+   "Chaperon • granit": 98,
+   "Chaperon • granit.001": 98,
+   "Chaperon • granit.002": 98,
+   "Chaperon • granit.003": 98,
+   "Chaperon • granit.004": 98,
+   "Chaperon • granit.005": 98,
+   "Chaperon • granit.006": 98,
+   "Chaperon • granit.007": 98,
+   "Chaperon • granit.008": 98,
+   "Chaperon • granit.009": 98,
+   "Chaperon • granit.010": 98,
+   "Chaperon • granit.011": 98,
+   "Chaperon • granit.012": 98,
+   "Chaperon • granit.013": 98,
+   "Chaperon • granit.014": 98,
+   "Chaperon • granit.015": 98,
+   "Chaperon • granit.016": 98,
+   "Chaperon • granit.017": 98,
+   "Chaperon • granit.018": 98,
+   "Chaperon • granit.019": 98,
+   "Chaperon • granit.020": 98,
+   "Chaperon • granit.021": 98,
+   "Chaperon • granit.022": 98,
+   "Chaperon • granit.023": 98,
+   "Chaperon • granit.024": 98,
+   "Chaperon • granit.025": 98,
+   "Chaperon • granit.026": 98,
+   "Chaperon • granit.027": 98,
+   "Chaperon • granit.028": 98,
+   "Chaperon • granit.029": 98,
+   "Chaperon • granit.030": 98,
+   "Chaperon • granit.031": 98,
+   "Chaperon • granit.032": 98,
+   "Chaperon • granit.033": 98,
+   "Chaperon • granit.034": 98,
+   "Chaperon • granit.035": 98,
+   "Chaperon • granit.036": 98,
+   "Chaperon • granit.037": 98,
+   "Chaperon • granit.038": 98,
+   "Chaperon • granit.039": 98,
+   "Chaperon • granit.040": 98,
+   "Chaperon • granit.041": 98,
+   "Chaperon • granit.042": 98,
+   "Chaperon • granit.043": 98,
+   "Chaperon • granit.044": 98,
+   "Chaperon • granit.045": 98,
+   "Chaperon • granit.046": 98,
+   "Chaperon • granit.047": 98,
+   "Chaperon • granit.048": 98,
+   "Chaperon • granit.049": 98,
+   "Chaperon • granit.050": 98,
+   "Chaperon • granit.051": 98,
+   "Chaperon • granit.052": 98,
+   "Chaperon • granit.053": 98,
+   "Chaperon • granit.054": 98,
+   "Chaperon • granit.055": 98,
+   "Chaperon • granit.056": 98,
+   "Chaperon • granit.057": 98,
+   "Chaperon • granit.058": 98,
+   "Chaperon • granit.059": 98,
+   "Chaperon • granit.060": 98,
+   "Chaperon • granit.061": 98,
+   "Chaperon • granit.062": 98,
+   "Chaperon • granit.063": 98,
+   "Chaperon • granit.064": 98,
+   "Chaperon • granit.065": 98,
+   "Chaperon • granit.066": 98,
+   "Chaperon • granit.067": 98,
+   "Chaperon • granit.068": 98,
+   "Chaperon • granit.069": 98,
+   "Chaperon • granit.070": 98,
+   "Chaperon • granit.071": 98,
+   "Chaperon • granit.072": 98,
+   "Chaperon • granit.073": 98,
+   "Chaperon • granit.074": 98,
+   "Chaperon • granit.075": 98,
+   "Chevet • claveaux, chaperons et retombées": 52535,
+   "Contre-mur nord • banquettes, embrasures et pierres de taille": 6008,
+   "Coursive de l’Avancée   ·   charpente et garde-corps de boi": 1146,
+   "Courtines et mâchicoulis": 11367,
+   "Courtines • talus de fondation": 16824,
+   "Gabarit • jardiniere-mur • haut • maille": 17750,
+   "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme": 608,
+   "Garde-corps du bas-côté sud": 618,
+   "Halle de la cour du Boulevard   ·   garde-corps en croix de Sa": 168,
+   "Le Boulevard • courtine méridionale": 322,
+   "Les Fanils • Éperon du mur de grève": 12896,
+   "Les trois portes du mur sud": 19671,
+   "Main courante   ·   Escalier du Gouffre, mur est": 88,
+   "Merveille • mur des Chevaliers": 24,
+   "Merveille • mur des Hôtes": 6,
+   "Moellons • Courtines et mâchicoulis": 16611,
+   "Moellons • Le Boulevard • courtine méridionale": 24926,
+   "Moellons • Murets, terrasses et garde-corps": 225423,
+   "Moellons • Remblais et soutènements ouest": 3454,
+   "Moellons • Saint-Pierre • Cimetière et garde-corps": 7040,
+   "Moellons • Tour du Roy • enceinte et parapet": 17677,
+   "Mur de la croix": 8086,
+   "Mur nord • réfectoire": 95297,
+   "Mur occidental, déambulatoire et chapelles": 46175,
+   "Mur sud et chaire • réfectoire": 84177,
+   "Muret • lit de chaux": 6,
+   "Muret • lit de chaux.001": 6,
+   "Muret • lit de chaux.002": 6,
+   "Muret • lit de chaux.003": 6,
+   "Muret • lit de chaux.004": 6,
+   "Murets, terrasses et garde-corps": 21372,
+   "Murs • 000.0 • Saint-Pierre": 440,
+   "Murs • 001.0 • Grande Rue": 435,
+   "Murs • 002.0 • Grande Rue": 921,
+   "Murs • 003.0 • Jardin sud": 2360,
+   "Murs • 004.0 • Jardin sud": 275,
+   "Murs • 005.0 • M153": 132,
+   "Murs • 006.0 • M177": 180,
+   "Murs • 007.0 • M174": 198,
+   "Murs • 008.0 • M79": 769,
+   "Murs • 009.0 • M84": 188,
+   "Murs • 010.0 • M84": 568,
+   "Murs • 011.0 • M60": 474,
+   "Murs • 012.0 • M98": 345,
+   "Murs • 013.0 • M133": 146,
+   "Murs • 014.0 • M66": 1208,
+   "Murs • 015.0 • M125": 284,
+   "Murs • 016.0 • M03": 942,
+   "Murs • 017.0 • M179": 147,
+   "Murs • 018.0 • M139": 532,
+   "Murs • 019.0 • M11": 302,
+   "Murs • 020.0 • M37": 347,
+   "Murs • 021.0 • M104": 374,
+   "Murs • 022.0 • M89": 671,
+   "Murs • 023.0 • M01": 1722,
+   "Murs • 024.0 • M02": 2517,
+   "Murs • 025.0 • M87": 600,
+   "Murs • 026.0 • M158": 240,
+   "Murs • 027.0 • M68": 524,
+   "Murs • 028.0 • M61": 1938,
+   "Murs • 029.0 • M59": 1642,
+   "Murs • 030.0 • M134": 209,
+   "Murs • 031.0 • M56": 374,
+   "Murs • 032.0 • M56": 512,
+   "Murs • 033.0 • M74": 758,
+   "Murs • 034.0 • M74": 172,
+   "Murs • 035.0 • M100": 417,
+   "Murs • 036.0 • M76": 688,
+   "Murs • 037.0 • M143": 205,
+   "Murs • 038.0 • M101": 760,
+   "Murs • 039.0 • M170": 200,
+   "Murs • 040.0 • M142": 178,
+   "Murs • 041.0 • M67": 1025,
+   "Murs • 042.0 • M69": 227,
+   "Murs • 043.0 • M162": 762,
+   "Murs • 044.0 • M62": 969,
+   "Murs • 045.0 • M62": 273,
+   "Murs • 046.0 • M64": 220,
+   "Murs • 047.0 • M64": 515,
+   "Murs • 048.0 • M58": 142,
+   "Murs • 049.0 • M27": 451,
+   "Murs • 050.0 • M144": 192,
+   "Murs • 051.0 • M26": 193,
+   "Murs • 052.0 • M97": 182,
+   "Murs • 053.0 • M04": 1293,
+   "Murs • 054.0 • M110": 299,
+   "Murs • 055.0 • M155": 129,
+   "Murs • 056.0 • M70": 1048,
+   "Murs • 057.0 • M112": 365,
+   "Murs • 058.0 • M108": 492,
+   "Murs • 059.0 • M105": 413,
+   "Murs • 060.0 • M131": 240,
+   "Murs • 061.0 • M59": 728,
+   "Murs • 062.0 • M95": 207,
+   "Murs • 063.0 • M83": 288,
+   "Murs • 064.0 • M83": 279,
+   "Murs • 065.0 • M60": 750,
+   "Murs • 066.0 • M107": 408,
+   "Murs • 067.0 • M111": 418,
+   "Murs • 068.0 • M107": 277,
+   "Murs • 069.0 • M102": 461,
+   "Murs • 070.0 • M77": 328,
+   "Murs • 071.0 • M78": 626,
+   "Murs • 072.0 • M78": 331,
+   "Murs • 073.0 • M77": 132,
+   "Murs • 074.0 • M77": 201,
+   "Murs • 075.0 • M77": 304,
+   "Murs • 076.0 • M180": 213,
+   "Murs • 077.0 • M103": 366,
+   "Murs • 078.0 • M157": 186,
+   "Murs • 079.0 • M93": 282,
+   "Murs • 080.0 • M29": 175,
+   "Murs • 081.0 • M106": 178,
+   "Murs • 082.0 • M106": 324,
+   "Murs • 083.0 • M75": 424,
+   "Murs • 084.0 • M168": 202,
+   "Murs • 085.0 • M75": 251,
+   "Murs • 086.0 • M121": 128,
+   "Murs • 087.0 • M123": 855,
+   "Murs • 088.0 • M80": 205,
+   "Murs • 089.0 • M14": 1234,
+   "Murs • 090.0 • M05": 639,
+   "Murs • 092.0 • M132": 298,
+   "Murs • 094.0 • M119": 465,
+   "Murs • 095.0 • M23": 218,
+   "Murs • 096.0 • M140": 122,
+   "Murs • 097.0 • M09": 433,
+   "Murs • 098.0 • M32": 196,
+   "Murs • 099.0 • M28": 189,
+   "Murs • 100.0 • M135": 256,
+   "Murs • 101.0 • M149": 207,
+   "Murs • 102.0 • M148": 170,
+   "Murs • 103.0 • M33": 38,
+   "Murs • 103.1 • M33": 86,
+   "Murs • 104.0 • M130": 271,
+   "Murs • 105.0 • M10": 1901,
+   "Murs • 107.0 • M114": 385,
+   "Murs • 108.0 • M147": 145,
+   "Murs • 109.0 • M109": 138,
+   "Murs • 110.0 • M154": 252,
+   "Murs • 111.0 • M97": 337,
+   "Murs • 112.0 • M08": 724,
+   "Murs • 113.0 • M43": 705,
+   "Murs • 114.0 • M50": 96,
+   "Murs • 115.0 • M136": 368,
+   "Murs • 116.0 • M46": 330,
+   "Murs • 117.0 • M166": 124,
+   "Murs • 118.0 • M146": 494,
+   "Murs • 119.0 • M90": 576,
+   "Murs • 120.0 • M56": 193,
+   "Murs • 121.0 • M65": 291,
+   "Murs • 122.0 • M127": 230,
+   "Murs • 123.0 • M128": 233,
+   "Murs • 124.0 • M178": 316,
+   "Murs • 125.0 • Retour": 176,
+   "Parapets de la terrasse • belvédères et couronnements": 1280,
+   "Parement   ·   Mur de clôture au nord du bâtiment à grandes": 77,
+   "Pavés des venelles et courtines • 10": 434,
+   "Pavés des venelles et courtines • 11": 102,
+   "Pavés des venelles et courtines • 3": 11899,
+   "Pavés des venelles et courtines • 4": 670945,
+   "Pavés des venelles et courtines • 5": 77757,
+   "Pavés des venelles et courtines • 6": 21378,
+   "Pavés des venelles et courtines • 7": 6050,
+   "Pavés des venelles et courtines • 8": 1800,
+   "Pavés des venelles et courtines • 9": 672,
+   "Pont • moellons du parapet et ressauts du soubassement": 5940,
+   "Pont-levis   ·   garde-corps de bois à treillis": 478,
+   "Remblais et soutènements ouest": 346,
+   "Saint-Pierre • Cimetière et garde-corps": 5925,
+   "Saint-Pierre • Raccord du mur occidental": 3,
+   "Sud • Appareil du mur de soutènement": 18044,
+   "Sud • Chaperons à coupe commune": 2150,
+   "Sud • Clos • deux assises sous le chaperon": 468,
+   "Terrasson • mur du fond et chéneau latéral": 24948,
+   "Tour du Roy • enceinte et parapet": 618,
+   "V24 • 02   Chaperons et piédroits • arêtes": 1242,
+   "V24 • 08   Mal Clos • soubassement et chaperon • arête": 4806,
+   "V24 • 08   Mal Clos • soubassement et chaperon • arêtes": 6048,
+   "V25 • Courtines • blocage": 1550,
+   "V25 • Couvre-murs • granit": 969,
+   "V25 • Couvre-murs • granit • arêtes": 8699,
+   "V25 • Couvre-murs • redents": 294,
+   "V25 • Couvre-murs • redents • arêtes": 2646,
+   "V26 • Jardin bas • mur de soutènement": 1632,
+   "V26 • Jardin bas • mur de soutènement • arêtes": 5886,
+   "V26 • Jardin bas • mur de soutènement • arêtes.001": 95364,
+   "V27 • Belvédères • appareil du garde-corps • arêtes": 52056,
+   "V27 • Jardin • lierre du soutènement": 15712,
+   "V28 • 09   Hypothèse • garde-corps démontable": 1652,
+   "V29 • Parement • aile du soutènement": 5210,
+   "V29 • Parement • mur de la Grande Rue": 38784,
+   "V29 • Parement • parapet du Châtelet": 57786,
+   "V30 • 12 • Découpes du pignon, couvertine et goutte d’ea": 6188,
+   "V32 • 07 • Mur de la Croix • moellons, lits et joints": 16824,
+   "V33 • 10 • Mur du verger": 26550,
+   "V33 • 13 • Mur des venelles": 10302,
+   "V33 • 19 • Mur en retour": 860,
+   "V33 • 38 • Sous la courtine": 15416,
+   "V41 • Bastion • chape du parapet": 1747,
+   "V41 • Bastion • parapet": 848,
+   "V41 • Coupe 02 • Courtines et mâchicoulis": 133,
+   "V41 • Coupe 05 • Courtines • talus de fondation": 197,
+   "V41 • Coupe 06 • Pavés des venelles et courtines • ": 36,
+   "V41 • Coupe 07 • Pavés des venelles et courtines • ": 3850,
+   "V41 • Coupe 08 • Pavés des venelles et courtines • ": 264,
+   "V41 • Coupe 09 • Pavés des venelles et courtines • ": 32,
+   "V41 • Coupe 10 • V25 • Courtines • blocage": 26,
+   "V41 • Coupe 12 • V25 • Couvre-murs • granit": 23,
+   "V41 • Coupe 13 • V25 • Couvre-murs • granit • arête": 23,
+   "V41 • Tour Basse • courtine haute": 2664,
+   "V41 • Tour Basse • parapet et bandeau": 1278,
+   "V42 • 05 · Parapet et couvertines": 2358,
+   "V43 • 05 · Courtine orientale": 54,
+   "V43 • 06 · Parapets et merlons": 114,
+   "V43 • 07 · Couvertines et chaînages": 192,
+   "V43 • 09 · Appuis du mur est": 36,
+   "V44 • 01 · Parapet ouest": 530,
+   "V44 • 02 · Parapet est": 892,
+   "V44 • 04 · Tablettes et chaperons": 284,
+   "V45 • 09 · Chaperon rampant": 443,
+   "V46 • 01 · Soutènement du jardin": 58,
+   "V46 • 03 · Parapet et couvertines": 390,
+   "V46 • 11 · Mur des logis et corniche": 822,
+   "V47 • 02 · Parement en assises du mur ouest": 23280,
+   "V47 • 04 · Parapet et contreforts du palier": 392,
+   "V47 • 08 · Chaperons et exutoires": 388,
+   "V48 • 01 · Mur percé de la galerie": 543,
+   "V50 • 05 · Chaperons des deux ailes": 1976,
+   "V51 • 17 · Mur et corniche de l’oratoire": 17866,
+   "V52 • Garde-corps ajouré": 13232,
+   "V53 • 07 · Mur de la coursière": 10838,
+   "V54 • 12 · Assises de la courtine": 39000,
+   "V55 • 01 · Mur des infirmeries": 65548,
+   "V56 • 27 · Chaperons de rive": 2700,
+   "V56 • 33 · Courtine biaise": 14204,
+   "V57 • Enclos • Soutènement unique": 3892,
+   "V57 • Fanils • Pavés de cour et de courtine": 2328,
+   "V57 • Gabriel • Couvrement de la courtine": 504,
+   "V57 • Gabriel • Fruit et pied de la courtine": 23718,
+   "V57 • Jardin sud • Chaperons et joints d’angle": 830,
+   "V57 • Jardin sud • Retour du bosquet et parapets": 15920,
+   "V57 • Réfectoire • Chaperon des rampants": 1008,
+   "V57 • Réfectoire • Granite du mur oriental": 6552,
+   "V62 • Jardin sud • Retour du soutènement et bordure plant": 3252,
+   "V64 • Jardin sud • Moellons de la rampe du pré": 32574,
+   "V64 • Saint-Pierre • Joue et quatre chaperons": 64
+  },
+  "faces": 2283829,
+  "repetitions": [
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     33
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     41
+    ],
+    "sommets_mm": [
+     [
+      77488,
+      77946,
+      35771
+     ],
+     [
+      77494,
+      77952,
+      35771
+     ],
+     [
+      77494,
+      77952,
+      35811
+     ],
+     [
+      77488,
+      77946,
+      35811
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     39
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     47
+    ],
+    "sommets_mm": [
+     [
+      77703,
+      77703,
+      35759
+     ],
+     [
+      77703,
+      77703,
+      35799
+     ],
+     [
+      77709,
+      77708,
+      35799
+     ],
+     [
+      77709,
+      77708,
+      35759
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     45
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     53
+    ],
+    "sommets_mm": [
+     [
+      77919,
+      77460,
+      35747
+     ],
+     [
+      77919,
+      77460,
+      35787
+     ],
+     [
+      77925,
+      77465,
+      35787
+     ],
+     [
+      77925,
+      77465,
+      35747
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     51
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     59
+    ],
+    "sommets_mm": [
+     [
+      78134,
+      77216,
+      35736
+     ],
+     [
+      78134,
+      77216,
+      35776
+     ],
+     [
+      78140,
+      77221,
+      35776
+     ],
+     [
+      78140,
+      77221,
+      35736
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     63
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     71
+    ],
+    "sommets_mm": [
+     [
+      78565,
+      76729,
+      35706
+     ],
+     [
+      78571,
+      76735,
+      35706
+     ],
+     [
+      78571,
+      76735,
+      35746
+     ],
+     [
+      78565,
+      76729,
+      35746
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     75
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     83
+    ],
+    "sommets_mm": [
+     [
+      78995,
+      76242,
+      35661
+     ],
+     [
+      78995,
+      76242,
+      35701
+     ],
+     [
+      79001,
+      76248,
+      35701
+     ],
+     [
+      79001,
+      76248,
+      35661
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     81
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     89
+    ],
+    "sommets_mm": [
+     [
+      79211,
+      75999,
+      35639
+     ],
+     [
+      79217,
+      76004,
+      35639
+     ],
+     [
+      79217,
+      76004,
+      35679
+     ],
+     [
+      79211,
+      75999,
+      35679
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     93
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     101
+    ],
+    "sommets_mm": [
+     [
+      79641,
+      75512,
+      35596
+     ],
+     [
+      79647,
+      75517,
+      35596
+     ],
+     [
+      79647,
+      75517,
+      35636
+     ],
+     [
+      79641,
+      75512,
+      35636
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     105
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     113
+    ],
+    "sommets_mm": [
+     [
+      80070,
+      75023,
+      35560
+     ],
+     [
+      80076,
+      75028,
+      35560
+     ],
+     [
+      80076,
+      75028,
+      35600
+     ],
+     [
+      80070,
+      75023,
+      35600
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     111
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     119
+    ],
+    "sommets_mm": [
+     [
+      80284,
+      74779,
+      35541
+     ],
+     [
+      80290,
+      74784,
+      35541
+     ],
+     [
+      80290,
+      74784,
+      35581
+     ],
+     [
+      80284,
+      74779,
+      35581
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     117
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     125
+    ],
+    "sommets_mm": [
+     [
+      80498,
+      74534,
+      35523
+     ],
+     [
+      80498,
+      74534,
+      35563
+     ],
+     [
+      80504,
+      74539,
+      35563
+     ],
+     [
+      80504,
+      74539,
+      35523
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     129
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     137
+    ],
+    "sommets_mm": [
+     [
+      77488,
+      77946,
+      35960
+     ],
+     [
+      77494,
+      77952,
+      35960
+     ],
+     [
+      77494,
+      77952,
+      36000
+     ],
+     [
+      77488,
+      77946,
+      36000
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     135
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     143
+    ],
+    "sommets_mm": [
+     [
+      77703,
+      77703,
+      35948
+     ],
+     [
+      77703,
+      77703,
+      35988
+     ],
+     [
+      77709,
+      77708,
+      35988
+     ],
+     [
+      77709,
+      77708,
+      35948
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     141
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     149
+    ],
+    "sommets_mm": [
+     [
+      77919,
+      77460,
+      35936
+     ],
+     [
+      77919,
+      77460,
+      35976
+     ],
+     [
+      77925,
+      77465,
+      35976
+     ],
+     [
+      77925,
+      77465,
+      35936
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     147
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     155
+    ],
+    "sommets_mm": [
+     [
+      78134,
+      77216,
+      35925
+     ],
+     [
+      78134,
+      77216,
+      35965
+     ],
+     [
+      78140,
+      77221,
+      35965
+     ],
+     [
+      78140,
+      77221,
+      35925
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     159
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     167
+    ],
+    "sommets_mm": [
+     [
+      78565,
+      76729,
+      35895
+     ],
+     [
+      78571,
+      76735,
+      35895
+     ],
+     [
+      78571,
+      76735,
+      35935
+     ],
+     [
+      78565,
+      76729,
+      35935
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     171
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     179
+    ],
+    "sommets_mm": [
+     [
+      78995,
+      76242,
+      35850
+     ],
+     [
+      78995,
+      76242,
+      35890
+     ],
+     [
+      79001,
+      76248,
+      35890
+     ],
+     [
+      79001,
+      76248,
+      35850
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     177
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     185
+    ],
+    "sommets_mm": [
+     [
+      79211,
+      75999,
+      35828
+     ],
+     [
+      79217,
+      76004,
+      35828
+     ],
+     [
+      79217,
+      76004,
+      35868
+     ],
+     [
+      79211,
+      75999,
+      35868
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     189
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     197
+    ],
+    "sommets_mm": [
+     [
+      79641,
+      75512,
+      35785
+     ],
+     [
+      79647,
+      75517,
+      35785
+     ],
+     [
+      79647,
+      75517,
+      35825
+     ],
+     [
+      79641,
+      75512,
+      35825
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     201
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     209
+    ],
+    "sommets_mm": [
+     [
+      80070,
+      75023,
+      35749
+     ],
+     [
+      80076,
+      75028,
+      35749
+     ],
+     [
+      80076,
+      75028,
+      35789
+     ],
+     [
+      80070,
+      75023,
+      35789
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     207
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     215
+    ],
+    "sommets_mm": [
+     [
+      80284,
+      74779,
+      35730
+     ],
+     [
+      80290,
+      74784,
+      35730
+     ],
+     [
+      80290,
+      74784,
+      35770
+     ],
+     [
+      80284,
+      74779,
+      35770
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     213
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     221
+    ],
+    "sommets_mm": [
+     [
+      80498,
+      74534,
+      35712
+     ],
+     [
+      80498,
+      74534,
+      35752
+     ],
+     [
+      80504,
+      74539,
+      35752
+     ],
+     [
+      80504,
+      74539,
+      35712
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     225
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     233
+    ],
+    "sommets_mm": [
+     [
+      77488,
+      77946,
+      36149
+     ],
+     [
+      77494,
+      77952,
+      36149
+     ],
+     [
+      77494,
+      77952,
+      36189
+     ],
+     [
+      77488,
+      77946,
+      36189
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     231
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     239
+    ],
+    "sommets_mm": [
+     [
+      77703,
+      77703,
+      36137
+     ],
+     [
+      77703,
+      77703,
+      36177
+     ],
+     [
+      77709,
+      77708,
+      36177
+     ],
+     [
+      77709,
+      77708,
+      36137
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     237
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     245
+    ],
+    "sommets_mm": [
+     [
+      77919,
+      77460,
+      36125
+     ],
+     [
+      77919,
+      77460,
+      36165
+     ],
+     [
+      77925,
+      77465,
+      36165
+     ],
+     [
+      77925,
+      77465,
+      36125
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     243
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     251
+    ],
+    "sommets_mm": [
+     [
+      78134,
+      77216,
+      36114
+     ],
+     [
+      78134,
+      77216,
+      36154
+     ],
+     [
+      78140,
+      77221,
+      36154
+     ],
+     [
+      78140,
+      77221,
+      36114
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     255
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     263
+    ],
+    "sommets_mm": [
+     [
+      78565,
+      76729,
+      36084
+     ],
+     [
+      78571,
+      76735,
+      36084
+     ],
+     [
+      78571,
+      76735,
+      36124
+     ],
+     [
+      78565,
+      76729,
+      36124
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     267
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     275
+    ],
+    "sommets_mm": [
+     [
+      78995,
+      76242,
+      36039
+     ],
+     [
+      78995,
+      76242,
+      36079
+     ],
+     [
+      79001,
+      76248,
+      36079
+     ],
+     [
+      79001,
+      76248,
+      36039
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     273
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     281
+    ],
+    "sommets_mm": [
+     [
+      79211,
+      75999,
+      36017
+     ],
+     [
+      79217,
+      76004,
+      36017
+     ],
+     [
+      79217,
+      76004,
+      36057
+     ],
+     [
+      79211,
+      75999,
+      36057
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     285
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     293
+    ],
+    "sommets_mm": [
+     [
+      79641,
+      75512,
+      35974
+     ],
+     [
+      79647,
+      75517,
+      35974
+     ],
+     [
+      79647,
+      75517,
+      36014
+     ],
+     [
+      79641,
+      75512,
+      36014
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     297
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     305
+    ],
+    "sommets_mm": [
+     [
+      80070,
+      75023,
+      35938
+     ],
+     [
+      80076,
+      75028,
+      35938
+     ],
+     [
+      80076,
+      75028,
+      35978
+     ],
+     [
+      80070,
+      75023,
+      35978
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     303
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     311
+    ],
+    "sommets_mm": [
+     [
+      80284,
+      74779,
+      35919
+     ],
+     [
+      80290,
+      74784,
+      35919
+     ],
+     [
+      80290,
+      74784,
+      35959
+     ],
+     [
+      80284,
+      74779,
+      35959
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     309
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     317
+    ],
+    "sommets_mm": [
+     [
+      80498,
+      74534,
+      35901
+     ],
+     [
+      80498,
+      74534,
+      35941
+     ],
+     [
+      80504,
+      74539,
+      35941
+     ],
+     [
+      80504,
+      74539,
+      35901
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     321
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     329
+    ],
+    "sommets_mm": [
+     [
+      77488,
+      77946,
+      36338
+     ],
+     [
+      77494,
+      77952,
+      36338
+     ],
+     [
+      77494,
+      77952,
+      36378
+     ],
+     [
+      77488,
+      77946,
+      36378
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     327
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     335
+    ],
+    "sommets_mm": [
+     [
+      77703,
+      77703,
+      36326
+     ],
+     [
+      77703,
+      77703,
+      36366
+     ],
+     [
+      77709,
+      77708,
+      36366
+     ],
+     [
+      77709,
+      77708,
+      36326
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     333
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     341
+    ],
+    "sommets_mm": [
+     [
+      77919,
+      77460,
+      36314
+     ],
+     [
+      77919,
+      77460,
+      36354
+     ],
+     [
+      77925,
+      77465,
+      36354
+     ],
+     [
+      77925,
+      77465,
+      36314
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     339
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     347
+    ],
+    "sommets_mm": [
+     [
+      78134,
+      77216,
+      36303
+     ],
+     [
+      78134,
+      77216,
+      36343
+     ],
+     [
+      78140,
+      77221,
+      36343
+     ],
+     [
+      78140,
+      77221,
+      36303
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     351
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     359
+    ],
+    "sommets_mm": [
+     [
+      78565,
+      76729,
+      36273
+     ],
+     [
+      78571,
+      76735,
+      36273
+     ],
+     [
+      78571,
+      76735,
+      36313
+     ],
+     [
+      78565,
+      76729,
+      36313
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     363
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     371
+    ],
+    "sommets_mm": [
+     [
+      78995,
+      76242,
+      36228
+     ],
+     [
+      78995,
+      76242,
+      36268
+     ],
+     [
+      79001,
+      76248,
+      36268
+     ],
+     [
+      79001,
+      76248,
+      36228
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     369
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     377
+    ],
+    "sommets_mm": [
+     [
+      79211,
+      75999,
+      36206
+     ],
+     [
+      79217,
+      76004,
+      36206
+     ],
+     [
+      79217,
+      76004,
+      36246
+     ],
+     [
+      79211,
+      75999,
+      36246
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     375
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     383
+    ],
+    "sommets_mm": [
+     [
+      79426,
+      75755,
+      36184
+     ],
+     [
+      79426,
+      75755,
+      36224
+     ],
+     [
+      79432,
+      75761,
+      36224
+     ],
+     [
+      79432,
+      75761,
+      36184
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     381
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     389
+    ],
+    "sommets_mm": [
+     [
+      79641,
+      75512,
+      36163
+     ],
+     [
+      79647,
+      75517,
+      36163
+     ],
+     [
+      79647,
+      75517,
+      36203
+     ],
+     [
+      79641,
+      75512,
+      36203
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     393
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     401
+    ],
+    "sommets_mm": [
+     [
+      80070,
+      75023,
+      36127
+     ],
+     [
+      80076,
+      75028,
+      36127
+     ],
+     [
+      80076,
+      75028,
+      36167
+     ],
+     [
+      80070,
+      75023,
+      36167
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     399
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     407
+    ],
+    "sommets_mm": [
+     [
+      80284,
+      74779,
+      36108
+     ],
+     [
+      80290,
+      74784,
+      36108
+     ],
+     [
+      80290,
+      74784,
+      36148
+     ],
+     [
+      80284,
+      74779,
+      36148
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     405
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     413
+    ],
+    "sommets_mm": [
+     [
+      80498,
+      74534,
+      36090
+     ],
+     [
+      80498,
+      74534,
+      36130
+     ],
+     [
+      80504,
+      74539,
+      36130
+     ],
+     [
+      80504,
+      74539,
+      36090
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     417
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     425
+    ],
+    "sommets_mm": [
+     [
+      77488,
+      77946,
+      36527
+     ],
+     [
+      77494,
+      77952,
+      36527
+     ],
+     [
+      77494,
+      77952,
+      36567
+     ],
+     [
+      77488,
+      77946,
+      36567
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     423
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     431
+    ],
+    "sommets_mm": [
+     [
+      77703,
+      77703,
+      36515
+     ],
+     [
+      77703,
+      77703,
+      36555
+     ],
+     [
+      77709,
+      77708,
+      36555
+     ],
+     [
+      77709,
+      77708,
+      36515
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     429
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     437
+    ],
+    "sommets_mm": [
+     [
+      77919,
+      77460,
+      36503
+     ],
+     [
+      77919,
+      77460,
+      36543
+     ],
+     [
+      77925,
+      77465,
+      36543
+     ],
+     [
+      77925,
+      77465,
+      36503
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     435
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     443
+    ],
+    "sommets_mm": [
+     [
+      78134,
+      77216,
+      36492
+     ],
+     [
+      78134,
+      77216,
+      36532
+     ],
+     [
+      78140,
+      77221,
+      36532
+     ],
+     [
+      78140,
+      77221,
+      36492
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     447
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     455
+    ],
+    "sommets_mm": [
+     [
+      78565,
+      76729,
+      36462
+     ],
+     [
+      78571,
+      76735,
+      36462
+     ],
+     [
+      78571,
+      76735,
+      36502
+     ],
+     [
+      78565,
+      76729,
+      36502
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     459
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     467
+    ],
+    "sommets_mm": [
+     [
+      78995,
+      76242,
+      36417
+     ],
+     [
+      78995,
+      76242,
+      36457
+     ],
+     [
+      79001,
+      76248,
+      36457
+     ],
+     [
+      79001,
+      76248,
+      36417
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     465
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     473
+    ],
+    "sommets_mm": [
+     [
+      79211,
+      75999,
+      36395
+     ],
+     [
+      79217,
+      76004,
+      36395
+     ],
+     [
+      79217,
+      76004,
+      36435
+     ],
+     [
+      79211,
+      75999,
+      36435
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     477
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     485
+    ],
+    "sommets_mm": [
+     [
+      79641,
+      75512,
+      36352
+     ],
+     [
+      79647,
+      75517,
+      36352
+     ],
+     [
+      79647,
+      75517,
+      36392
+     ],
+     [
+      79641,
+      75512,
+      36392
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     489
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     497
+    ],
+    "sommets_mm": [
+     [
+      80070,
+      75023,
+      36316
+     ],
+     [
+      80076,
+      75028,
+      36316
+     ],
+     [
+      80076,
+      75028,
+      36356
+     ],
+     [
+      80070,
+      75023,
+      36356
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     495
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     503
+    ],
+    "sommets_mm": [
+     [
+      80284,
+      74779,
+      36297
+     ],
+     [
+      80290,
+      74784,
+      36297
+     ],
+     [
+      80290,
+      74784,
+      36337
+     ],
+     [
+      80284,
+      74779,
+      36337
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     501
+    ],
+    "b": [
+     "Garde-corps   ·   Tour du Nord, bord sud de la plate-forme",
+     509
+    ],
+    "sommets_mm": [
+     [
+      80498,
+      74534,
+      36279
+     ],
+     [
+      80498,
+      74534,
+      36319
+     ],
+     [
+      80504,
+      74539,
+      36319
+     ],
+     [
+      80504,
+      74539,
+      36279
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Mur de la croix",
+     5549
+    ],
+    "b": [
+     "Mur de la croix",
+     5720
+    ],
+    "sommets_mm": [
+     [
+      36639,
+      31302,
+      78780
+     ],
+     [
+      36655,
+      31303,
+      78780
+     ],
+     [
+      36692,
+      30941,
+      78780
+     ],
+     [
+      36676,
+      30940,
+      78780
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Mur de la croix",
+     5931
+    ],
+    "b": [
+     "Mur de la croix",
+     6102
+    ],
+    "sommets_mm": [
+     [
+      36639,
+      31302,
+      79940
+     ],
+     [
+      36655,
+      31303,
+      79940
+     ],
+     [
+      36692,
+      30941,
+      79940
+     ],
+     [
+      36676,
+      30940,
+      79940
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Mur de la croix",
+     7075
+    ],
+    "b": [
+     "Mur de la croix",
+     7246
+    ],
+    "sommets_mm": [
+     [
+      36684,
+      30864,
+      78780
+     ],
+     [
+      36721,
+      30502,
+      78780
+     ],
+     [
+      36737,
+      30504,
+      78780
+     ],
+     [
+      36700,
+      30866,
+      78780
+     ]
+    ]
+   },
+   {
+    "a": [
+     "Mur de la croix",
+     7457
+    ],
+    "b": [
+     "Mur de la croix",
+     7628
+    ],
+    "sommets_mm": [
+     [
+      36684,
+      30864,
+      79940
+     ],
+     [
+      36721,
+      30502,
+      79940
+     ],
+     [
+      36737,
+      30504,
+      79940
+     ],
+     [
+      36700,
+      30866,
+      79940
+     ]
+    ]
+   }
+  ]
+ },
+ "nouvelles_repetitions": 0
+}

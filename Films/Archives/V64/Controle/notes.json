@@ -1,0 +1,56 @@
+{
+  "zones": [
+    {
+      "id": "F14",
+      "titre": "Le toit de la venelle",
+      "plan": "P027",
+      "temps": "00:05,2",
+      "constat": "À droite des marches, une bande de terre et d’herbe traversait le toit de la maison 062. La roche dépassait les ardoises de près de 74 cm par endroits.",
+      "reprise": "Le relief a été abaissé sous la couverture. Huit points de plantation ont été retirés de son emprise. L’escalier et le toit ont gardé leur position.",
+      "limite": "Les 19 579 sommets contrôlés se trouvent désormais au-dessus du terrain. La marge minimale de 19 cm est une précaution de modélisation."
+    },
+    {
+      "id": "F07",
+      "titre": "Le pré du jardin sud",
+      "plan": "P023",
+      "temps": "00:05,8",
+      "constat": "Le bord du pré formait des dents le long de l’allée. À gauche, les joints du parement changeaient brusquement de direction au coude du mur.",
+      "reprise": "Le nouveau parement suit la rampe sur 12,14 m. Des brins et des graviers adoucissent la lisière. Dans la visite, la caméra suit l’allée entre les deux raccords existants.",
+      "limite": "Pour isoler la reprise du décor, les deux vues utilisent la position de la V63. La trajectoire corrigée se lit dans la scène Blender, au plan P023."
+    },
+    {
+      "id": "F13",
+      "titre": "La grève des Fanils",
+      "plan": "P006",
+      "temps": "00:13,4",
+      "constat": "Le bord du chemin se détachait du sable comme une marche continue. Le dénivelé médian atteignait 18,1 cm sur 130 profils de rive.",
+      "reprise": "La grève rejoint progressivement le tablier. Le dénivelé médian est ramené à 3,8 cm. La chaussée, les pavés et le niveau de l’eau conservent leurs cotes.",
+      "limite": "Sur les 830 échos au sol étudiés, l’écart médian au LiDAR HD de l’IGN passe de 13,5 à 8,6 cm. Ce contrôle local ne mesure pas la précision de tout le Mont."
+    },
+    {
+      "id": "F15",
+      "titre": "Le palier de Saint-Pierre",
+      "plan": "P035",
+      "temps": "00:02,5",
+      "constat": "À la jonction des venelles, les rangs de pavés se croisaient. Une lacune d’environ 1,12 m² séparait les deux supports de chaussée. Le couronnement du petit mur formait un angle brusque.",
+      "reprise": "Sur le palier, 171 pierres en granit couvrent 13,32 m². Le nouveau lit ferme la lacune. Quatre dalles coiffent les 1,55 m de muret repris.",
+      "limite": "Le tracé s’appuie sur les limites de la maquette. La disposition des pierres et la forme du couronnement restent à confirmer sur place."
+    },
+    {
+      "id": "F16",
+      "titre": "La montée de l’abbaye",
+      "plan": "P042",
+      "temps": "00:09,1",
+      "constat": "Des branches du tilleul traversaient le parement et s’avançaient dans le passage. Leur proximité avec l’objectif masquait la lecture de la maçonnerie.",
+      "reprise": "La ramure a été ramenée côté jardin. Un lierre de 146 feuilles suit le relief de la pierre, avec 95 points d’ancrage sur le mur.",
+      "limite": "Le lierre est une proposition de restitution. Ni l’espèce ni la répartition exacte des feuilles ne sont établies par le relevé."
+    }
+  ],
+  "bilan": [
+    "Les cinq vues sont rendues avec Blender Cycles en 1 920 × 1 080. Chaque paire conserve le point de vue, la focale, le ciel, le soleil et l’exposition de la V63.",
+    "Les 348 voies forment un seul réseau. Les 355 raccords testés restent continus. Aucun segment de voie en double n’a été détecté.",
+    "Les sondages latéraux n’ont relevé aucun contact. Il reste 34 voies à examiner, dont 29 pour la pente, quatre pour un ressaut et une pour une saillie.",
+    "Sur les 350 positions examinées au jardin sud, 214 empiétaient sur le pré. Toutes sont maintenant sur l’allée et les deux extrémités du parcours sont inchangées.",
+    "Sur les 30 436 images des 50 plans, aucune traversée de paroi n’a été détectée. Le rayon sous la caméra rencontre 564 fois une face raide. Sur 66 images, un objet passe près du bord du cadre."
+  ]
+}

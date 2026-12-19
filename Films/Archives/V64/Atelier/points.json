@@ -1,0 +1,182 @@
+[
+ {
+  "id": "F07",
+  "lieu": "Marche",
+  "titre": "La terrasse sous la ronde",
+  "eye": [
+   -13.8653,
+   -64.16072,
+   37.47673
+  ],
+  "look": [
+   -10.043228626886183,
+   -63.073634356652065,
+   37.01845582131362
+  ],
+  "mm": 19.302636780444285,
+  "light": "ouest",
+  "ev": 0.42,
+  "plan": "P023",
+  "image": 88,
+  "t": 5.8,
+  "secondes": 47.95,
+  "blender": "4.5.17 LTS",
+  "spp": 40,
+  "taille": [
+   1920,
+   1080
+  ],
+  "octets": 1203004,
+  "soleil": [
+   -126.0,
+   47.856
+  ],
+  "ciel": "kloofendal_48d_partly_cloudy",
+  "exposition": 0.5899999737739563,
+  "sha256": "8fc6afe5fe73782f4269cebb22e79643c34b1198a8aa08ab5e87865b8cb0e4fc"
+ },
+ {
+  "id": "F13",
+  "lieu": "Marche",
+  "titre": "Le long de la grève",
+  "eye": [
+   -32.08901,
+   -114.79292,
+   9.33287
+  ],
+  "look": [
+   -35.9735067084934,
+   -114.19890535016053,
+   8.58598853853503
+  ],
+  "mm": 19.302636780444285,
+  "light": "matin",
+  "ev": 0.42,
+  "plan": "P006",
+  "image": 202,
+  "t": 13.4,
+  "secondes": 44.26,
+  "blender": "4.5.17 LTS",
+  "spp": 40,
+  "taille": [
+   1920,
+   1080
+  ],
+  "octets": 784205,
+  "soleil": [
+   -56.0,
+   47.856
+  ],
+  "ciel": "kloofendal_48d_partly_cloudy",
+  "exposition": 0.5299999713897705,
+  "sha256": "79de0ccda4e17713c51da80ea6cb1246ecd1abfd33b2fdf1eb5a9340a22ce53e"
+ },
+ {
+  "id": "F14",
+  "lieu": "Marche",
+  "titre": "La venelle et la ruelle de l’Église",
+  "eye": [
+   91.55904,
+   -52.26825,
+   19.26887
+  ],
+  "look": [
+   93.90556484857973,
+   -49.085080079094624,
+   19.869911088147173
+  ],
+  "mm": 19.302636780444285,
+  "light": "ouest",
+  "ev": 0.42,
+  "plan": "P027",
+  "image": 79,
+  "t": 5.2,
+  "secondes": 37.98,
+  "blender": "4.5.17 LTS",
+  "spp": 40,
+  "taille": [
+   1920,
+   1080
+  ],
+  "octets": 906823,
+  "soleil": [
+   -126.0,
+   47.856
+  ],
+  "ciel": "kloofendal_48d_partly_cloudy",
+  "exposition": 0.5899999737739563,
+  "sha256": "db28689216140395029b05f8ae35014bcf5d3c35e924d8da6eb39dc1e1b7950e"
+ },
+ {
+  "id": "F15",
+  "lieu": "Marche",
+  "titre": "Le flanc de la nef",
+  "eye": [
+   83.61924,
+   -4.75106,
+   33.33667
+  ],
+  "look": [
+   85.78407926274342,
+   -1.7514892538223252,
+   31.814813796162177
+  ],
+  "mm": 19.302636780444285,
+  "light": "matin",
+  "ev": 0.42,
+  "plan": "P035",
+  "image": 39,
+  "t": 2.533333333333333,
+  "secondes": 40.04,
+  "blender": "4.5.17 LTS",
+  "spp": 40,
+  "taille": [
+   1920,
+   1080
+  ],
+  "octets": 1218470,
+  "soleil": [
+   -56.0,
+   47.856
+  ],
+  "ciel": "kloofendal_48d_partly_cloudy",
+  "exposition": 0.5299999713897705,
+  "sha256": "e7913c0fdfebd2c528f116d94b65d4c72d30a13f8c5e44f77e3054af918564e8"
+ },
+ {
+  "id": "F16",
+  "lieu": "Marche",
+  "titre": "Du portillon à la montée de l’abbaye",
+  "eye": [
+   57.34383,
+   66.23561,
+   40.24022
+  ],
+  "look": [
+   60.48489064467393,
+   68.6989942294618,
+   39.98433689286043
+  ],
+  "mm": 19.302636780444285,
+  "light": "ouest",
+  "ev": 0.42,
+  "plan": "P042",
+  "image": 137,
+  "t": 9.066666666666666,
+  "secondes": 51.92,
+  "blender": "4.5.17 LTS",
+  "spp": 40,
+  "taille": [
+   1920,
+   1080
+  ],
+  "octets": 840661,
+  "soleil": [
+   -126.0,
+   47.856
+  ],
+  "ciel": "kloofendal_48d_partly_cloudy",
+  "exposition": 0.5899999737739563,
+  "sha256": "ba830222fe95c9e4e75ac0d6f92bf53aa085e609aa7a4d542c2dcb54f2cbf4be"
+ }
+]

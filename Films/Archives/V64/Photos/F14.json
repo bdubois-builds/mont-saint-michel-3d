@@ -1,0 +1,36 @@
+{
+ "id": "F14",
+ "lieu": "Marche",
+ "titre": "La venelle et la ruelle de l’Église",
+ "eye": [
+  91.55904,
+  -52.26825,
+  19.26887
+ ],
+ "look": [
+  93.90556484857973,
+  -49.085080079094624,
+  19.869911088147173
+ ],
+ "mm": 19.302636780444285,
+ "light": "ouest",
+ "ev": 0.42,
+ "plan": "P027",
+ "image": 79,
+ "t": 5.2,
+ "secondes": 70.27,
+ "blender": "4.5.17 LTS",
+ "spp": 40,
+ "taille": [
+  1920,
+  1080
+ ],
+ "octets": 878999,
+ "soleil": [
+  -126.0,
+  47.856
+ ],
+ "ciel": "kloofendal_48d_partly_cloudy",
+ "exposition": 0.5899999737739563,
+ "sha256": "1bbb83e4ba4602f32fba179608a9da21a18796ba4c93edfbc86210b52a37c3a8"
+}
