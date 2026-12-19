@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="fr">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Le versant sud · Film de contrôle V51</title>
+<style>
+:root{--pin:#153c35;--vert:#285e4d;--fauve:#944629;--papier:#f7f6f0;--bord:#c7cdc3;background:var(--papier);color:var(--pin);font:16px/1.5 system-ui,sans-serif}
+*{box-sizing:border-box}
+body{max-width:1330px;margin:auto;padding:0 clamp(12px,3.4vw,45px) 35px}
+button,a,input{-webkit-tap-highlight-color:transparent}
+a{color:var(--vert);text-underline-offset:4px}
+button{background:transparent;border:1px solid var(--bord);color:inherit;font:inherit;border-radius:4px;padding:.5rem .86rem;cursor:pointer}
+button:focus-visible,a:focus-visible,#pair:focus-within{outline:3px solid var(--fauve);outline-offset:3px}
+button:hover{background:#e6ece6}
+button[aria-pressed=true],.action{background:var(--pin);color:white;border-color:var(--pin)}
+.action:hover{background:#325e50}
+header,.title,.tools,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header,footer{font-size:.82rem;padding:18px 0;border-bottom:1px solid var(--bord)}
+header>span,.overline,.chip,.tag{font-size:.72rem;font-weight:650;text-transform:uppercase;letter-spacing:.1em}
+.title{padding:22px 0 21px}
+h1,h2{margin:0;font:normal clamp(1.9rem,3.85vw,3.75rem)/1.1 Georgia,serif;letter-spacing:-.033em}
+h2{font-size:clamp(1.55rem,2.4vw,2.3rem);line-height:1.13;margin:.55rem 0}
+.overline{color:var(--fauve)}
+main{display:grid;grid-template-columns:minmax(0,1fr) minmax(225px,23.5%);gap:clamp(20px,3vw,44px)}
+aside p{margin:.7rem 0 1.2rem;font-size:1.02rem;line-height:1.52;color:#354c44}
+video,#pair{display:block;position:relative;background:#1b302a;width:100%;aspect-ratio:2/1;border-radius:4px;overflow:hidden}
+#pair{user-select:none;--x:50%}
+#pair img{width:100%;position:absolute;inset:0;pointer-events:none}
+#old{clip-path:inset(0 calc(100% - var(--x)) 0 0)}
+#cursor{position:absolute;inset:0 auto 0 var(--x);width:2px;background:#fff;box-shadow:0 0 5px #0007}
+#cursor:after{content:'‹  ›';position:absolute;top:50%;left:1px;transform:translate(-50%,-50%);background:#133b34cc;border:2px solid #fff;border-radius:50%;color:#fff;line-height:32px;width:36px;height:36px;text-align:center;font-size:19px}
+.chip{position:absolute;top:9px;left:9px;background:#172e28df;color:white;border-radius:3px;padding:5px 9px}
+#after{left:auto;right:9px}
+input{position:absolute;inset:0;margin:0;opacity:0;cursor:ew-resize;width:100%;height:100%;touch-action:pan-y}
+.tools{margin-top:11px;font-size:.88rem}
+.tag{color:var(--fauve);margin:24px 0 10px}
+nav{display:grid;grid-template-columns:repeat(7,1fr);gap:10px}
+nav button{display:grid;gap:4px;align-content:start;text-align:left;padding:5px 5px 7px;font-size:.83rem}
+nav img{border-radius:2px;width:100%;display:block;aspect-ratio:2/1}
+nav button span{padding:0 4px;line-height:1.28}
+.time{font-variant-numeric:tabular-nums;font-size:.72rem;letter-spacing:.08em;opacity:.82}
+footer{border-top:1px solid var(--bord);border-bottom:0;margin-top:24px}
+[hidden]{display:none!important}
+@media(max-width:890px){main{grid-template-columns:1fr;gap:18px}nav{grid-template-columns:repeat(4,1fr)}aside p{margin:.45rem 0 .75rem}.title{padding:16px 0}}
+@media(max-width:560px){nav{grid-template-columns:repeat(2,1fr)}header{padding:12px 0}header>span{font-size:.64rem}button{font-size:.87rem}.title{gap:6px}h1{font-size:2.15rem}.tools{gap:6px}.tools button{padding:.4rem .55rem;font-size:.8rem}.tools span{font-size:.8rem}aside p{font-size:.96rem}}
+</style></head>
+<body>
+<header><span>Mont-Saint-Michel &nbsp; / &nbsp; Étude 51</span><a href="Drone-V51.mp4">Ouvrir le MP4 ↗</a></header>
+<div class="title"><h1>Le versant sud</h1><span class="overline">12 s &nbsp; / &nbsp; deux plans &nbsp; / &nbsp; 24 i/s</span></div>
+<main>
+<div>
+<video id="film" playsinline controls preload="metadata" poster="arrets/051-0000.jpg" src="Drone-V51.mp4"></video>
+<div id="pair" hidden>
+<img id="New" alt=""><img id="old" alt="">
+<span id="before" class="chip">V50</span><span id="after" class="chip">V51</span>
+<div id="cursor"></div>
+<input id="ratio" type="range" min="0" max="100" value="50" aria-label="Part de l’ancienne version">
+</div>
+<div class="tools" id="playing"><button id="play" class="action">Lire le film</button><button id="nearest">Comparer au plus près</button></div>
+<div class="tools" id="viewing" hidden><div><button data-cut="100">Avant</button> <button data-cut="50">Les deux</button> <button data-cut="0">Après</button></div><button class="action" id="again">Reprendre le vol</button></div>
+</div>
+<aside aria-live="polite"><div class="overline" id="mark"></div><h2 id="where"></h2><p id="desc"></p><a id="focus" href="Feuille-de-vol.pdf">Voir la feuille de vol ↗</a></aside>
+</main>
+<div class="tag">Sept arrêts sur image &nbsp; / &nbsp; comparer avec la V50</div>
+<nav id="stops" aria-label="Comparer la même image avant et après"></nav>
+<footer><span>Rendu de contrôle sous Blender Cycles. La lumière et les cadrages sont communs aux deux versions.</span><a href="LIRE.md">Sources et méthode</a></footer>
+<script>
+const data=__REPERES__
+const $=id=>document.getElementById(id), v=$('film')
+const src=(f,k)=>'arrets/0'+k+'-'+String(f).padStart(4,'0')+'.jpg'
+const stamp=f=>[0,Math.floor(f/24),f%24].map(j=>String(j).padStart(2,'0')).join(' · ')
+const cut=[...document.querySelectorAll('[data-cut]')]
+const buttons=data.map(([i,n],k)=>{
+ const b=document.createElement('button');b.innerHTML='<img alt="" src="'+src(i,51)+'"><span class="time">'+stamp(i)+'</span><span>'+n+'</span>'
+ b.onclick=()=>compare(k);$('stops').appendChild(b);return b
+})
+let chosen=-1
+function describe(when,where,what){
+ $('mark').textContent=when;$('where').textContent=where;$('desc').textContent=what
+}
+function divide(x){
+ $('ratio').value=x;$('pair').style.setProperty('--x',x+'%')
+ $('ratio').setAttribute('aria-valuetext',x+' % avant, '+(100-x)+' % après')
+ $('before').hidden=x<24;$('after').hidden=x>76;$('cursor').hidden=x===0||x===100
+ cut.forEach(el=>el.setAttribute('aria-pressed',String(+el.dataset.cut===x)))
+}
+function mode(k){
+ chosen=k
+ v.hidden=$('playing').hidden=k!==-1
+ $('pair').hidden=$('viewing').hidden=k===-1
+ buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(k===j)))
+}
+function compare(k){
+ v.pause();mode(k)
+ const [i,n,d]=data[k]
+ $('New').src=src(i,51);$('old').src=src(i,50);$('New').alt=n+' dans la V51';$('old').alt=n+' dans la V50'
+ describe('Image '+(i+1)+' / 288',n,d+' Fais glisser la séparation pour comparer.');divide(50)
+}
+function chapter(){
+ if(chosen!==-1)return
+ if(v.currentTime<7)describe('01  /  00 à 07 s','Des infirmeries à la nef','Le vol longe le comble cintré puis se rapproche de la façade romane. Pour examiner un raccord, sélectionne un arrêt sur image.')
+ else describe('02  /  07 à 12 s','À hauteur de la galerie','La caméra descend vers les arcades de l’oratoire. Suis le bandeau au-dessus des colonnettes jusqu’à l’angle des deux façades.')
+ $('play').textContent=v.ended?'Revoir le film':v.paused?'Lire le film':'Pause'
+}
+function nearest(){
+ const frame=Math.min(287,Math.floor(24*v.currentTime))
+ let k=0
+ data.forEach(([n],i)=>{if((n<168)===(frame<168)&&((data[k][0]<168)!==(n<168)||Math.abs(n-frame)<Math.abs(data[k][0]-frame)))k=i})
+ compare(k)
+}
+v.onplay=v.onpause=v.onended=v.ontimeupdate=chapter
+$('play').onclick=()=>v.paused?v.play():v.pause()
+$('nearest').onclick=nearest
+$('again').onclick=()=>{
+ const t=data[chosen][0]/24
+ mode(-1);v.currentTime=t;chapter();v.play()
+}
+$('ratio').oninput=e=>divide(+e.target.value)
+cut.forEach(b=>b.onclick=()=>divide(+b.dataset.cut))
+mode(-1);chapter()
+</script></body></html>

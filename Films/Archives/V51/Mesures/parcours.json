@@ -1,0 +1,27 @@
+{
+  "Ouest": {
+    "rayons": 36,
+    "libres_ou_vitrail": 36,
+    "autres": {}
+  },
+  "Sud": {
+    "rayons": 54,
+    "libres_ou_vitrail": 54,
+    "autres": {}
+  },
+  "Clair-étage": {
+    "rayons": 180,
+    "libres_ou_vitrail": 180,
+    "autres": {}
+  },
+  "Collatéral": {
+    "rayons": 135,
+    "libres_ou_vitrail": 135,
+    "autres": {}
+  },
+  "Orgue": {
+    "rayons": 45,
+    "libres_ou_vitrail": 45,
+    "autres": {}
+  }
+}

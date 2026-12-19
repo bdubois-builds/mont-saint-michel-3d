@@ -1,0 +1,188 @@
+{
+  "positions_visite": 722,
+  "distance_visite_m": 5.606,
+  "images_integrees": 14,
+  "materiaux": [
+    "V55 • Ardoise • Bleuté",
+    "V55 • Ardoise • Cendré",
+    "V55 • Ardoise • Foncé",
+    "V55 • Ardoise • Glauque",
+    "V55 • Ardoise • Graphite",
+    "V55 • Barlotières",
+    "V55 • Bistre",
+    "V55 • Chaux vieillie",
+    "V55 • Chêne vieilli",
+    "V55 • Empierrement humide 1",
+    "V55 • Empierrement humide 2",
+    "V55 • Empierrement humide 3",
+    "V55 • Empierrement humide 4",
+    "V55 • Empierrement humide 5",
+    "V55 • Feuilles de l’année",
+    "V55 • Fond des jours",
+    "V55 • Granit blond",
+    "V55 • Granite rosé",
+    "V55 • Gris bleu",
+    "V55 • Gris de rive",
+    "V55 • Gris lin",
+    "V55 • Gris perle",
+    "V55 • Herbe sèche",
+    "V55 • Herbe tendre",
+    "V55 • Lichen",
+    "V55 • Lichen de pente",
+    "V55 • Lierre du rocher 1",
+    "V55 • Lierre du rocher 2",
+    "V55 • Lierre du rocher 3",
+    "V55 • Lierre du rocher 4",
+    "V55 • Mousses du glacis",
+    "V55 • Ocre clair",
+    "V55 • Patine brune",
+    "V55 • Pierre fauve",
+    "V55 • Plomb des verres",
+    "V55 • Plomb du raccord",
+    "V55 • Rameaux patinés",
+    "V55 • Sable",
+    "V55 • Schiste de soubassement",
+    "V55 • Terre de pente",
+    "V55 • Verre gris vert 1",
+    "V55 • Verre gris vert 2",
+    "V55 • Verre gris vert 3",
+    "V55 • Volet grisé",
+    "V55 • Zinc patiné"
+  ],
+  "cameras": 14,
+  "objets": {
+    "V55 • 01 · Mur des infirmeries": {
+      "triangles": 177272,
+      "distance": 17.1546,
+      "image": 2112
+    },
+    "V55 • 02 · Arcs, piédroits et appuis": {
+      "triangles": 23184,
+      "distance": 15.7314,
+      "image": 2092
+    },
+    "V55 • 03 · Tableaux ébrasés": {
+      "triangles": 2556,
+      "distance": 18.1254,
+      "image": 2118
+    },
+    "V55 • 04 · Verres et fonds des baies": {
+      "triangles": 928,
+      "distance": 18.3278,
+      "image": 2118
+    },
+    "V55 • 05 · Plombs, grilles et descente d’eau": {
+      "triangles": 6120,
+      "distance": 16.3483,
+      "image": 2098
+    },
+    "V55 • 06 · Châssis et menuiserie": {
+      "triangles": 1880,
+      "distance": 13.2202,
+      "image": 2098
+    },
+    "V55 • 07 · Cordon sous les grandes croisées": {
+      "triangles": 5796,
+      "distance": 18.3619,
+      "image": 2113
+    },
+    "V55 • 08 · Petite travée du couchant": {
+      "triangles": 36556,
+      "distance": 12.9581,
+      "image": 2098
+    },
+    "V55 • 09 · Ardoises du retour": {
+      "triangles": 14976,
+      "distance": 14.3895,
+      "image": 2112
+    },
+    "V55 • 10 · Charpente et rives du rampant": {
+      "triangles": 140,
+      "distance": 14.2927,
+      "image": 2112
+    },
+    "V55 • 11 · Noyau du renfort oblique": {
+      "triangles": 48,
+      "distance": 20.8217,
+      "image": 2239
+    },
+    "V55 • 12 · Appareil du talus et joues": {
+      "triangles": 44172,
+      "distance": 20.9169,
+      "image": 2238
+    },
+    "V55 • 13 · Jour dans le fruit du renfort": {
+      "triangles": 2848,
+      "distance": 20.7767,
+      "image": 2240
+    },
+    "V55 • 14 · Grille en retrait": {
+      "triangles": 408,
+      "distance": 21.8057,
+      "image": 2304
+    },
+    "V55 • 15 · Petit massif de la galerie": {
+      "triangles": 6512,
+      "distance": 19.5315,
+      "image": 2097
+    },
+    "V55 • 16 · Tables en pente": {
+      "triangles": 2220,
+      "distance": 19.5158,
+      "image": 2124
+    },
+    "V55 • 17 · Échelle métallique": {
+      "triangles": 504,
+      "distance": 25.9439,
+      "image": 2120
+    },
+    "V55 • 18 · Lit du glacis": {
+      "triangles": 12,
+      "distance": 29.4438,
+      "image": 2139
+    },
+    "V55 • 19 · Perré du Poulain": {
+      "triangles": 263360,
+      "distance": 29.2076,
+      "image": 2139
+    },
+    "V55 • 20 · Éclats et lichens": {
+      "triangles": 15922,
+      "distance": 30.4757,
+      "image": 2156
+    },
+    "V55 • 21 · Pignon et raccord du Saut-Gaultier": {
+      "triangles": 28640,
+      "distance": 13.2823,
+      "image": 2125
+    },
+    "V55 • 22 · Branches de la cour et du rocher": {
+      "triangles": 71380,
+      "distance": 20.6385,
+      "image": 1408
+    },
+    "V55 • 23 · Feuilles des arbustes": {
+      "triangles": 280800,
+      "distance": 25.9301,
+      "image": 2179
+    },
+    "V55 • 24 · Lierre entre les deux contreforts": {
+      "triangles": 119280,
+      "distance": 22.6083,
+      "image": 2218
+    },
+    "V55 • 25 · Petites graminées du perré": {
+      "triangles": 31968,
+      "distance": 29.672,
+      "image": 2137
+    },
+    "V55 • 26 · Buissons de l’éperon ouest": {
+      "triangles": 194400,
+      "distance": 20.526,
+      "image": 1408
+    }
+  },
+  "image_proche": 2098,
+  "distance_minimale_m": 12.9581,
+  "positions": 2304
+}

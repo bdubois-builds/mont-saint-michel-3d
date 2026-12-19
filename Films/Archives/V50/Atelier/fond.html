@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sur le parvis · Mont-Saint-Michel</title>
+<style>
+:root{--ink:#173b34;--clay:#934622;--paper:#f8f6ef;--rule:#cdcec5;--muted:#4b635d}
+*{box-sizing:border-box}body{font:16px/1.48 system-ui;margin:auto;padding:20px 4.5% 36px;max-width:1440px;color:var(--ink);background:var(--paper)}
+header,nav,footer,.scale{display:flex;align-items:center;flex-wrap:wrap;gap:10px 23px}
+header,footer{border-bottom:1px solid var(--rule);font-size:.86rem;padding-bottom:13px}
+b,small,dt,label,summary{font-weight:650;text-transform:uppercase;letter-spacing:.06em;font-size:.74rem}
+header b{margin-right:auto}a{color:inherit;text-underline-offset:4px}
+h1{font:normal clamp(35px,4.4vw,60px)/1.07 Georgia,serif;letter-spacing:-.04em;margin:25px 0 8px}
+p{margin:6px 0 17px;color:var(--muted);max-width:85ch}button,select{font:inherit;letter-spacing:normal;text-transform:none;color:inherit;background:transparent;border:1px solid #7f9484;padding:9px 13px;border-radius:3px;cursor:pointer}
+select{font-size:1rem;font-weight:480;display:block;margin-top:5px}button[aria-pressed=true]{background:var(--ink);color:white}
+nav{align-items:flex-end;margin:15px 0}nav div{display:flex;gap:4px}
+main{display:grid;grid-template-columns:minmax(0,2.5fr) minmax(255px,1fr);gap:3%;align-items:start}
+figure{margin:0}canvas{display:block;width:100%;height:auto;aspect-ratio:1.45;background:#ece9de;cursor:crosshair;touch-action:manipulation}
+.scale{font-size:.78rem;margin-top:12px;gap:6px 14px}i{display:inline-block;width:.72rem;height:.72rem;border-radius:50%;background:var(--c);margin-right:4px}
+aside{padding:8px 0;border-block:1px solid var(--rule)}#compte{color:var(--clay)}
+#med{font:normal clamp(31px,3vw,48px) Georgia,serif;margin:0 0 8px}
+dl{display:grid;grid-template-columns:1fr auto;gap:9px 6px;align-items:baseline;font-variant-numeric:tabular-nums;margin:13px 0}
+dd{margin:0;text-align:right;font-size:.97rem}#point{margin:14px 0 8px;padding-top:14px;border-top:1px solid var(--rule)}
+#sit{font-size:.85rem;margin:8px 0}aside p{font-size:.89rem}label[for=indice]{display:block}
+input{width:100%;accent-color:var(--ink)}details{border-top:1px solid var(--rule);margin-top:24px;padding:13px 0}
+details p{font-size:.9rem}summary{cursor:pointer}footer{border-top:1px solid var(--rule);border-bottom:0;padding-top:12px}
+@media(max-width:790px){main{grid-template-columns:1fr;gap:16px}nav{gap:9px}select{padding:7px 6px;font-size:.9rem}.scale{font-size:.75rem}header b{flex-basis:100%}canvas{aspect-ratio:1.08}aside{border-bottom:0}h1{margin:16px 0 7px}}
+</style></head><body>
+<header><b>Mont-Saint-Michel &nbsp; / &nbsp; V50</b><a href="Comparer.html">Comparer les rendus</a><a href="Mont-V50.pdf">Carnet PDF</a></header>
+<h1>Le relief du parvis</h1>
+<p>Les points indiquent la hauteur du modèle par rapport au relevé. Choisis une zone ou touche la carte pour examiner une mesure.</p>
+<nav><label>Zone<select id="zone"><option>Terrasse entière</option><option>Carré initial</option><option>Degré central</option><option>Passage nord</option><option>Ressauts</option></select></label>
+<label>Bande IGN<select id="bande"><option value="0">Les deux</option><option>21</option><option>22</option></select></label>
+<div><button id="a" aria-pressed="false">V49</button><button id="b" aria-pressed="true">V50</button></div><button id="max">Plus grand écart</button></nav>
+<main><figure><canvas id="carte" aria-label="Plan et écarts verticaux. Sélection des points également possible par curseur."></canvas>
+<figcaption class="scale"><span><i style="--c:#164e80"></i>Sous −15 cm</span><span><i style="--c:#40a3b1"></i>−15 à −5</span><span><i style="--c:#637752"></i>±5 cm</span><span><i style="--c:#d18c31"></i>+5 à +15</span><span><i style="--c:#a33019"></i>Au-dessus de +15 cm</span></figcaption></figure>
+<aside><small id="compte"></small><p>Écart médian absolu</p><div id="med"></div>
+<small id="centile"></small>
+<div id="point" aria-live="polite"><b id="num"></b><dl>
+<dt>Altitude IGN</dt><dd id="alt"></dd>
+<dt>V49</dt><dd id="avant"></dd>
+<dt>V50</dt><dd id="apres"></dd></dl><p id="sit"></p></div>
+<label for="indice">Parcourir les mesures</label><input type="range" id="indice" min="0" step="1" value="0">
+</aside></main>
+<details><summary>Lire les écarts et les limites du relevé</summary>
+<p>Plan orienté avec la baie à gauche et la façade à droite. Les lignes suivent les contours de la V50. Les altitudes sont en mètres NGF. Les coordonnées X et Y suivent le repère du Mont. Une valeur positive indique une surface plus haute dans le modèle.</p>
+<p>Sur l’ensemble de la terrasse, on garde un premier retour classé bâtiment par maille de 50 cm et par bande, le plus proche du centre. Le carré initial reprend les 106 positions stables de l’alerte V49 avec son propre échantillonnage. Les points du secteur et ceux du carré ne s’additionnent pas. La carte conserve les retours atypiques, même sous le niveau de la terrasse.</p>
+<p>La hauteur du premier triangle à la verticale est lue sur une grille de six pixels par mètre. Les bords des marches, les personnes et les objets présents pendant la prise de vue peuvent influencer les mesures. Le même relevé a servi au réglage. Un écart faible ne suffit pas à établir la forme historique d’un ouvrage.</p></details>
+<footer><span>© IGN · LiDAR HD 0367-6847 · Licence Ouverte 2.0</span><a href="Mesures/points.csv">Tableau CSV</a><a href="Mesures/carre.csv">Carré initial</a></footer>
+<script>
+const [glob,carre,formes]=/*TABLEAU*/;
+const $=i=>document.getElementById(i),cv=$('carte'),c=cv.getContext('2d'),fmt=(n,d=1)=>n.toLocaleString('fr-FR',{minimumFractionDigits:d,maximumFractionDigits:d});
+let v=8,idx=0,pts=[],pixels=[];
+const ecart=x=>Math.abs(x[v]),signe=x=>(x>0?'+':'')+fmt(100*x)+' cm',texte=(k,t)=>$(k).textContent=t;
+function tracer(){
+ const w=cv.clientWidth,h=cv.clientHeight,d=Math.min(3,window.devicePixelRatio||1);
+ cv.width=w*d;cv.height=h*d;c.setTransform(d,0,0,d,0,0);
+ const rect=$('zone').selectedIndex===0?[.05,34,-10,18.9]:[Math.min(...pts.map(p=>p[0]))-.8,Math.max(...pts.map(p=>p[0]))+.8,Math.min(...pts.map(p=>p[1]))-.8,Math.max(...pts.map(p=>p[1]))+.8];
+ const s=Math.min((w-18)/(rect[1]-rect[0]),(h-28)/(rect[3]-rect[2]));
+ const point=([u,n])=>[w/2+s*((rect[1]+rect[0])/2-u),h/2+s*((rect[2]+rect[3])/2-n)];
+ for(let forme of formes){
+   c.beginPath();forme.forEach((p,i)=>i?c.lineTo(...point(p)):c.moveTo(...point(p)));
+   c.closePath();c.fillStyle='#fdfbf5';c.fill();c.strokeStyle='#999889';c.lineWidth=1;c.stroke()
+ }
+ pixels=pts.map(point);const radius=Math.min(6,Math.max(1.35,s*.077));
+ function pastille(i,r,color){
+   c.beginPath();c.arc(...pixels[i],r,0,Math.PI*2);c.fillStyle=color;c.fill()
+ }
+ for(let j=0;j<pts.length;j++){
+   let e=pts[j][v];pastille(j,radius,e<-.15?'#164e80':e<-.05?'#40a3b1':e<=.05?'#637752':e<=.15?'#d18c31':'#a33019')
+ }
+ let p=pts[idx];c.beginPath();c.arc(...pixels[idx],radius+5,0,Math.PI*2);
+ c.lineWidth=4;c.strokeStyle='white';c.stroke();c.lineWidth=2;c.strokeStyle='#102d27';c.stroke();
+ c.fillStyle='#173b34';c.font='bold 11px system-ui';c.fillText('BAIE',10,14);c.textAlign='right';c.fillText('FAÇADE',w-10,14);
+ let metres=s>50?1:5;c.fillRect(12,h-12,metres*s,2);c.textAlign='left';c.fillText(metres+' m',17+metres*s,h-8);
+ texte('num','Point '+(idx+1)+' · Bande '+p[9]);texte('alt',fmt(p[4],2)+' m');
+ texte('avant',fmt(p[5],2)+' m  /  '+signe(p[7]));texte('apres',fmt(p[6],2)+' m  /  '+signe(p[8]));
+ texte('sit','X '+fmt(p[2],2)+' m   ·   Y '+fmt(p[3],2)+' m');$('indice').value=idx
+}
+function maj(reset=true){
+ const sel=$('zone'),bb=+$('bande').value,i=sel.selectedIndex;
+ pts=(i===1?carre:glob).filter(p=>(!bb||p[9]===bb)&&(i<2||p[10]===sel.value));
+ if(reset)idx=Math.floor(pts.length/2);
+ $('indice').max=pts.length-1;
+ for(const [b,k]of [['a',7],['b',8]])$(b).setAttribute('aria-pressed',String(k===v));
+ const vals=pts.map(ecart).sort((a,b)=>a-b);
+ function q(f){let x=(vals.length-1)*f,i=Math.floor(x);return vals[i]+(vals[Math.ceil(x)]-vals[i])*(x-i)}
+ texte('compte',(v===7?'V49':'V50')+' · '+fmt(pts.length,0)+' points');
+ texte('med',fmt(100*q(.5))+' cm');texte('centile','90e centile   '+fmt(100*q(.9))+' cm');tracer()
+}
+$('a').onclick=()=>{v=7;maj(false)};$('b').onclick=()=>{v=8;maj(false)};
+$('zone').onchange=$('bande').onchange=()=>maj();
+$('max').onclick=()=>{idx=pts.reduce((i,p,j)=>ecart(p)>ecart(pts[i])?j:i,0);tracer()};
+$('indice').oninput=()=>{idx=+$('indice').value;tracer()};
+cv.onclick=e=>{let r=cv.getBoundingClientRect(),dist=Infinity;pixels.forEach(([x,y],i)=>{let d=Math.hypot(x+r.left-e.clientX,y+r.top-e.clientY);if(d<dist){idx=i;dist=d}});tracer()};
+window.addEventListener('resize',tracer);maj();
+</script></body></html>
+

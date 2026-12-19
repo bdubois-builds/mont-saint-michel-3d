@@ -1,0 +1,95 @@
+{
+  "camera": "V27 • Du jardin au parvis",
+  "frame": 1,
+  "anciens": 6763,
+  "source": "c24bd37dc747937a770d98511500900cc00164531b7c994127ef4a570215e98e",
+  "objets_ajoutes": [
+    [
+      "V50 • 01 · Forme continue du parvis",
+      2606,
+      4828,
+      1,
+      3289.18002
+    ],
+    [
+      "V50 • 02 · Terrasse basse et belvédères",
+      14919,
+      11192,
+      623,
+      9.51324
+    ],
+    [
+      "V50 • 03 · Parvis devant les trois portes",
+      21210,
+      15912,
+      886,
+      13.36411
+    ],
+    [
+      "V50 • 04 · Passage de la Merveille",
+      16326,
+      12248,
+      682,
+      10.27538
+    ],
+    [
+      "V50 • 05 · Chaperons des deux ailes",
+      2634,
+      1976,
+      110,
+      2.70229
+    ],
+    [
+      "V50 • 06 · Retour au midi",
+      3294,
+      2472,
+      138,
+      1.48605
+    ],
+    [
+      "V50 • 07 · Ressauts de la nef et retour nord",
+      5568,
+      4184,
+      236,
+      2.52326
+    ],
+    [
+      "V50 • 08 · Assises des murs de la terrasse",
+      5436,
+      4530,
+      453,
+      1.24677
+    ],
+    [
+      "V50 • 09 · Marches devant le portail",
+      252,
+      198,
+      15,
+      0.25949
+    ],
+    [
+      "V50 • 10 · Marches côté Merveille",
+      240,
+      188,
+      14,
+      0.18249
+    ],
+    [
+      "V50 • 11 · Rampant du passage nord",
+      264,
+      214,
+      21,
+      0.51511
+    ]
+  ],
+  "reprises": {
+    "Parvis de l’Ouest • dallage et belvédère": 1704,
+    "Terrasse • dallage et marches": 52724,
+    "V27 • Parvis • joues appareillées • arêtes": 234,
+    "V27 • Parvis • joues appareillées • arêtes.001": 66,
+    "V27 • Parvis • joues appareillées • arêtes.002": 48,
+    "V27 • Parvis • joues appareillées • arêtes.003": 108,
+    "V27 • Parvis • couronnement des cinq girons • arêtes": 210
+  },
+  "objets": 6774
+}

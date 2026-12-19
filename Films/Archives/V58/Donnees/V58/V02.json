@@ -1,0 +1,48 @@
+{
+  "id": "V02",
+  "origine": "Étude V57",
+  "eye": [
+    106.086,
+    17.9984,
+    22.91
+  ],
+  "look": [
+    101.80997483203606,
+    10.32630091384289,
+    24.87328917256888
+  ],
+  "mm": 16.8,
+  "light": "matin",
+  "ev": 0.48,
+  "w": 3840,
+  "spp": 128,
+  "noise": 0.014999999664723873,
+  "shift": 0.046,
+  "blender": "4.5.17 LTS",
+  "gpu": [
+    "NVIDIA RTX 6000 Ada Generation"
+  ],
+  "seconds": 167.58,
+  "file": "Photos/V02.jpg",
+  "sha256": "95e3df6b641720cacc8c18d5be939f4332e3979edeab48159c12ce5ae52b5fb1",
+  "size": 6343557,
+  "resolution": [
+    3840,
+    2160
+  ],
+  "exposure": 0.5899999737739563,
+  "parameters": [
+    "kloofendal_48d_partly_cloudy",
+    -56,
+    0.88,
+    5.4,
+    [
+      1.0,
+      0.926,
+      0.803
+    ],
+    1.3,
+    0.11,
+    0.81
+  ]
+}
