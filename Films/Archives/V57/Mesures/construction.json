@@ -1,0 +1,619 @@
+{
+  "camera": "V27 • Du jardin au parvis",
+  "frame": 1,
+  "anciens": 6923,
+  "source": "c051de8c67a5e8b0f465a066770990240ab9ca0fe7059e62f3bd22a24f00abf3",
+  "objets_ajoutes": [
+    [
+      "V57 • Maison 022 • Retours maçonnés",
+      23216,
+      17412,
+      970
+    ],
+    [
+      "V57 • Maison 022 • Pierre des deux terrasses",
+      14268,
+      10696,
+      600
+    ],
+    [
+      "V57 • Maison 022 • Soubassement",
+      16,
+      12,
+      2
+    ],
+    [
+      "V57 • Maison 022 • Portes-fenêtres côté baie",
+      1040,
+      832,
+      88
+    ],
+    [
+      "V57 • Maison 022 • Bardage de schiste",
+      7220,
+      5976,
+      622
+    ],
+    [
+      "V57 • Maison 022 • Paliers et seuils",
+      2068,
+      1722,
+      173
+    ],
+    [
+      "V57 • Maison 022 • Fer et claustras",
+      1860,
+      1304,
+      132
+    ],
+    [
+      "V57 • Maison 022 • Fauteuils et bains de soleil",
+      3384,
+      2340,
+      234
+    ],
+    [
+      "V57 • Maison 022 • Guéridons",
+      648,
+      354,
+      15
+    ],
+    [
+      "V57 • Maison 022 • Terre cuite et feuillages",
+      8424,
+      6096,
+      942
+    ],
+    [
+      "V57 • Grande Rue • Chéneaux",
+      192,
+      144,
+      24
+    ],
+    [
+      "V57 • Bourg • 080 • Demi-croupe • Voliges et consoles",
+      350,
+      261,
+      27
+    ],
+    [
+      "V57 • Bourg • 080 • Demi-croupe • Couverture",
+      2292,
+      1716,
+      285
+    ],
+    [
+      "V57 • Bourg • 080 • Demi-croupe • Rives",
+      168,
+      130,
+      13
+    ],
+    [
+      "V57 • Bourg • 080 • Demi-croupe • Zinguerie",
+      56,
+      40,
+      6
+    ],
+    [
+      "V57 • Bourg • 043 • Retour sur rue • Voliges et consoles",
+      488,
+      366,
+      41
+    ],
+    [
+      "V57 • Bourg • 043 • Retour sur rue • Couverture",
+      4160,
+      3120,
+      520
+    ],
+    [
+      "V57 • Bourg • 043 • Retour sur rue • Rives",
+      104,
+      80,
+      8
+    ],
+    [
+      "V57 • Bourg • 043 • Retour sur rue • Zinguerie",
+      112,
+      82,
+      13
+    ],
+    [
+      "V57 • Bourg • 039 • Auvent • Voliges et consoles",
+      450,
+      337,
+      38
+    ],
+    [
+      "V57 • Bourg • 039 • Auvent • Couverture",
+      2494,
+      1869,
+      311
+    ],
+    [
+      "V57 • Bourg • 039 • Auvent • Rives",
+      96,
+      80,
+      8
+    ],
+    [
+      "V57 • Bourg • 039 • Auvent • Zinguerie",
+      104,
+      76,
+      12
+    ],
+    [
+      "V57 • Jardin sud • Fûts",
+      38976,
+      29232,
+      1624
+    ],
+    [
+      "V57 • Jardin sud • Bandeaux",
+      1152,
+      864,
+      48
+    ],
+    [
+      "V57 • Jardin sud • Calottes et blocage",
+      2496,
+      1932,
+      6
+    ],
+    [
+      "V57 • Jardin sud • Blocage du degré",
+      304,
+      228,
+      38
+    ],
+    [
+      "V57 • Jardin sud • Retour du bosquet et parapets",
+      19104,
+      15920,
+      1592
+    ],
+    [
+      "V57 • Jardin sud • Chaperons et joints d’angle",
+      996,
+      830,
+      83
+    ],
+    [
+      "V57 • Jardin sud • Pignons du petit comble",
+      13696,
+      10272,
+      572
+    ],
+    [
+      "V57 • Jardin sud • Deux pans d’ardoise",
+      6380,
+      5314,
+      533
+    ],
+    [
+      "V57 • Jardin sud • Faîtière et rives",
+      408,
+      250,
+      19
+    ],
+    [
+      "V57 • Jardin sud • Huis du pignon",
+      212,
+      176,
+      18
+    ],
+    [
+      "V57 • Gabriel • Assise continue",
+      3216,
+      2412,
+      402
+    ],
+    [
+      "V57 • Gabriel • Fruit en appareil rayonnant",
+      14568,
+      10926,
+      607
+    ],
+    [
+      "V57 • Gabriel • Crénelage et tablette",
+      9120,
+      6840,
+      380
+    ],
+    [
+      "V57 • Gabriel • Lits de couronnement",
+      448,
+      336,
+      56
+    ],
+    [
+      "V57 • Gabriel • Dalles du moulin",
+      17856,
+      13392,
+      744
+    ],
+    [
+      "V57 • Gabriel • Abri de l’escalier",
+      4176,
+      3132,
+      176
+    ],
+    [
+      "V57 • Gabriel • Vantail et ferrures",
+      312,
+      222,
+      23
+    ],
+    [
+      "V57 • Gabriel • Couverture de l’abri",
+      880,
+      660,
+      38
+    ],
+    [
+      "V57 • Gabriel • Liaison des deux retours",
+      128,
+      96,
+      16
+    ],
+    [
+      "V57 • Gabriel • Pierres des retours",
+      1248,
+      936,
+      52
+    ],
+    [
+      "V57 • Fanils • Front mer et pied de marée",
+      18952,
+      14214,
+      807
+    ],
+    [
+      "V57 • Fanils • Embrasures, grilles et petits bois",
+      1820,
+      1400,
+      120
+    ],
+    [
+      "V57 • Fanils • Porte sur cour et seuil",
+      2040,
+      1562,
+      131
+    ],
+    [
+      "V57 • Fanils • Retours du petit logis",
+      23464,
+      17598,
+      987
+    ],
+    [
+      "V57 • Fanils • Corniche et gouttes de rive",
+      1276,
+      962,
+      59
+    ],
+    [
+      "V57 • Fanils • Logette et jour sur le glacis",
+      2916,
+      2188,
+      126
+    ],
+    [
+      "V57 • Fanils • Volige et sous-face",
+      68,
+      54,
+      10
+    ],
+    [
+      "V57 • Fanils • Ardoises des quatre versants",
+      15704,
+      11778,
+      1963
+    ],
+    [
+      "V57 • Fanils • Arêtiers, faîtage et égouts",
+      972,
+      586,
+      50
+    ],
+    [
+      "V57 • Fanils • Souche et tabatière",
+      160,
+      116,
+      8
+    ],
+    [
+      "V57 • Enclos • Maçonnerie de l’assise",
+      8,
+      6,
+      1
+    ],
+    [
+      "V57 • Enclos • Bardage de l’atelier",
+      576,
+      478,
+      49
+    ],
+    [
+      "V57 • Enclos • Doubles châssis",
+      168,
+      136,
+      16
+    ],
+    [
+      "V57 • Enclos • Ossature et couverture de tôle",
+      424,
+      350,
+      35
+    ],
+    [
+      "V57 • Enclos • Rameaux des lierres",
+      6000,
+      4200,
+      600
+    ],
+    [
+      "V57 • Enclos • Feuillage de la terrasse",
+      15360,
+      11520,
+      1920
+    ],
+    [
+      "V57 • Gabriel • Fruit et pied de la courtine",
+      31624,
+      23718,
+      1323
+    ],
+    [
+      "V57 • Gabriel • Couvrement de la courtine",
+      672,
+      504,
+      28
+    ],
+    [
+      "V57 • Gabriel • Revers et tableaux",
+      264,
+      220,
+      22
+    ],
+    [
+      "V57 • Gabriel • Chemin de ronde",
+      3032,
+      2274,
+      129
+    ],
+    [
+      "V57 • Enclos • Soutènement unique",
+      5176,
+      3892,
+      222
+    ],
+    [
+      "V57 • Enclos • Dalles de couronnement",
+      336,
+      252,
+      14
+    ],
+    [
+      "V57 • Fanils • Assise des raccords de sol",
+      3104,
+      2328,
+      388
+    ],
+    [
+      "V57 • Fanils • Pavés de cour et de courtine",
+      3104,
+      2328,
+      388
+    ],
+    [
+      "V57 • Enclos • Annexe de plain-pied",
+      320,
+      266,
+      27
+    ],
+    [
+      "V57 • Enclos • Bac nervuré et profils",
+      456,
+      380,
+      38
+    ],
+    [
+      "V57 • Enclos • Retour le long de la voie",
+      4920,
+      3690,
+      217
+    ],
+    [
+      "V57 • Enclos • Prunus et cépées",
+      11892,
+      7928,
+      991
+    ],
+    [
+      "V57 • Enclos • Houppiers et drapés de lierre",
+      194400,
+      145800,
+      24300
+    ],
+    [
+      "V57 • Absidiole • Claveaux et piédroits",
+      3240,
+      2430,
+      135
+    ],
+    [
+      "V57 • Absidiole • Vitrages et fers",
+      660,
+      462,
+      60
+    ],
+    [
+      "V57 • Absidiole • Noyau",
+      6080,
+      4560,
+      760
+    ],
+    [
+      "V57 • Absidiole • Parement courbe",
+      16896,
+      12672,
+      704
+    ],
+    [
+      "V57 • Absidiole • Modillons et couronne",
+      3048,
+      2286,
+      127
+    ],
+    [
+      "V57 • Absidiole • Ardoise et épi",
+      7776,
+      5784,
+      948
+    ],
+    [
+      "V57 • Absidiole • Contrefort nord",
+      14532,
+      10900,
+      608
+    ],
+    [
+      "V57 • Absidiole • Larmier du bras nord",
+      1016,
+      762,
+      43
+    ],
+    [
+      "V57 • Absidiole • Plomb et chéneau",
+      400,
+      320,
+      38
+    ],
+    [
+      "V57 • Absidiole • Retour de la terrasse",
+      4808,
+      3966,
+      421
+    ],
+    [
+      "V57 • Chevet • Assises entre crypte et chapelles",
+      96904,
+      72678,
+      4085
+    ],
+    [
+      "V57 • Chevet • Appuis, cordons et modillons",
+      27504,
+      20628,
+      1146
+    ],
+    [
+      "V57 • Chevet • Contreforts des culées",
+      10854,
+      9018,
+      459
+    ],
+    [
+      "V57 • Chevet • Larmiers et tores",
+      4412,
+      3656,
+      155
+    ],
+    [
+      "V57 • Chevet • Éperons des chapelles",
+      16422,
+      13634,
+      697
+    ],
+    [
+      "V57 • Réfectoire • Blocage du pignon",
+      312,
+      234,
+      39
+    ],
+    [
+      "V57 • Réfectoire • Granite du mur oriental",
+      8736,
+      6552,
+      364
+    ],
+    [
+      "V57 • Réfectoire • Jour haut et ferrures",
+      418,
+      309,
+      22
+    ],
+    [
+      "V57 • Réfectoire • Chaperon des rampants",
+      1344,
+      1008,
+      56
+    ],
+    [
+      "V57 • Réfectoire • Joues et solins du comble",
+      184,
+      152,
+      16
+    ]
+  ],
+  "reprises": {
+    "Baies   ·   Maison.009": 956,
+    "Vitrage et détails · Baies   ·   Maison.009": 6,
+    "Murs • 093.0 • M99": 337,
+    "Tours, échauguettes et clochetons": 346,
+    "Tour Gabriel • moulin et couronnement": 508,
+    "107   Maison": 14,
+    "Les Fanils • Retour ouest vers la tour Gabriel": 175,
+    "Baies   ·   Maison.053": 726,
+    "Vitrage et détails · Baies   ·   Maison.053": 3,
+    "Logis des Fanils • encadrements, bandeaux et chaînes": 311,
+    "Murets, terrasses et garde-corps": 1108,
+    "Murs • 033.0 • M74": 103,
+    "Murs • 050.0 • M144": 492,
+    "Bras du transept • couvertures, balustrades et pignons": 197,
+    "Chevet • terrasse, balustrade et appuis des arcs-boutants": 14,
+    "Chevet • remplages de la terrasse des pinacles": 1214,
+    "Zinc • Bacs à patine variable": 17,
+    "Zinc • Joints debout et agrafures": 53,
+    "Zinc • Relevés et solins": 17,
+    "Abbatiale": 18851,
+    "Châtelet et logis": 1685,
+    "Tribunes et bâtiments monastiques": 5103,
+    "Merveille": 14719
+  },
+  "accord": [
+    "V56 • Chaux vieillie",
+    "V56 • Granit blond",
+    "V56 • Ocre clair",
+    "V56 • Gris lin",
+    "V56 • Gris perle",
+    "V56 • Granite rosé",
+    "V56 • Gris bleu",
+    "V56 • Sable",
+    "V56 • Bistre"
+  ],
+  "objets": 7015,
+  "solins": {
+    "Merveille": {
+      "toit": 0,
+      "nord": 785,
+      "masque": 14719
+    },
+    "Abbatiale": {
+      "toit": 0,
+      "nord": 0,
+      "masque": 18851
+    },
+    "Châtelet et logis": {
+      "toit": 5727,
+      "nord": 0,
+      "masque": 1685
+    },
+    "Tribunes et bâtiments monastiques": {
+      "toit": 561,
+      "nord": 0,
+      "masque": 5103
+    }
+  }
+}

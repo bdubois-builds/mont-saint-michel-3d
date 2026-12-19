@@ -10,7 +10,7 @@ import urllib.request
 import urllib.error
 
 BASE = "https://raw.githubusercontent.com/bdubois-builds/mont-saint-michel-3d/"
-BRANCHE = "etude/atlas-v57"
+BRANCHE = "06149637d5c1659c27a4abe3c6c48ef6f9675948"
 INDEX = "4c8cb61d1b98c5c799c9a05e2ac99f308735ec57605e322fb33cf7163284c9b0"
 ARCHIVE = Path(__file__).resolve().parent
 BIB = "Traverse-Tournage.blend"
